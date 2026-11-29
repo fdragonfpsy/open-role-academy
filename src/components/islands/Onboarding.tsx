@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
+import { useLayoutEffect, useMemo, useRef, useState } from 'preact/hooks';
 import type { Lang } from '../../config/site';
 import {
   LEVELS,
@@ -41,7 +41,7 @@ export default function Onboarding({ lang, roles, items }: Props) {
   const doneRef = useRef<HTMLDivElement>(null);
 
   // Focus management: move focus to the result panel when placement ends.
-  useEffect(() => {
+  useLayoutEffect(() => {
     if (phase.kind === 'done') doneRef.current?.focus();
   }, [phase.kind]);
 

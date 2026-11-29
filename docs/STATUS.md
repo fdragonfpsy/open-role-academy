@@ -1,5 +1,12 @@
 # Status
 
+## 2026-11-29 — QA #137 fixed (focus before paint, e2e without retries)
+
+**Done**
+- Focus effects in QuizItemView/Onboarding/MasteryCheck now `useLayoutEffect`; unit e2e uses deterministic waits, no retries, 4x CPU throttling (3 repeated runs and full `npm run e2e` green). Decision logged.
+
+**Next:** #136 (legal units withhold verifiable facts) belongs to the quality agent; #138 is an owner issue (quality agent schedule). Roadmap has no open builder tasks (Phase 5 owner-gated). Counts unchanged: 14 roles · 130 competencies · 728 units · 1420 items · 843 resources.
+
 ## 2026-11-26 — QA nit #107; no open roadmap tasks left
 
 **Done**

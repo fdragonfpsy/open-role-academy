@@ -31,6 +31,8 @@ async function run(browser, lang) {
   const tag = `[${lang}]`;
   const t = T[lang];
   const page = await browser.newPage();
+  // Emulate a slow device (4x CPU throttling) so hydration/re-render races show up here, not for real users.
+  await page.context().newCDPSession(page).then((c) => c.send('Emulation.setCPUThrottlingRate', { rate: 4 }));
   const errors = [];
   page.on('console', (m) => m.type() === 'error' && errors.push(m.text()));
   page.on('pageerror', (e) => errors.push(String(e)));
@@ -45,15 +47,11 @@ async function run(browser, lang) {
   check(skipOk, `${tag} skip-placement button reachable`);
   await page.keyboard.press('Enter');
   await page.waitForSelector(`a[href="${prefix}/dashboard"]`);
-  // The island may still re-render after skipping placement and detach the focused link (slow runners),
-  // so retry focusing the link by keyboard and pressing Enter until navigation happens.
-  let dashNav = false;
-  for (let attempt = 0; attempt < 3 && !dashNav; attempt++) {
-    await tabTo(page, () => document.activeElement?.getAttribute('href')?.endsWith('/dashboard'), 'dashboard link');
-    await page.keyboard.press('Enter');
-    dashNav = await page.waitForURL(`**${prefix}/dashboard`, { timeout: 8000 }).then(() => true, () => false);
-  }
-  if (!dashNav) await page.waitForURL(`**${prefix}/dashboard`, { timeout: 1000 });
+  // Focus lands on the panel before paint; wait for that signal, then one Tab + Enter must work.
+  await page.waitForFunction(() => document.activeElement?.getAttribute('role') === 'status');
+  await tabTo(page, () => document.activeElement?.getAttribute('href')?.endsWith('/dashboard'), 'dashboard link');
+  await page.keyboard.press('Enter');
+  await page.waitForURL(`**${prefix}/dashboard`);
   await page.waitForSelector('#next-title');
 
   // Learning path + recommended unit.
@@ -87,28 +85,20 @@ async function run(browser, lang) {
   await page.waitForSelector('fieldset');
   let asked = 0;
   while (await page.locator('fieldset').count()) {
-    // The item view focuses its stem in a post-paint effect; tabbing before that lets it steal focus from the radio.
+    // Deterministic readiness: the stem has focus (set before paint), then one Tab/Space/Enter sequence must work.
     await page.waitForFunction(() => document.activeElement?.tagName === 'P' && document.activeElement.getAttribute('tabindex') === '-1');
     if (!(await tabTo(page, () => document.activeElement?.name?.startsWith('q-'), 'answer input'))) break;
     await page.keyboard.press('Space');
-    // Let the island commit the selection before submitting (slower CI runners raced here).
-    // The submit button is disabled until the island's state holds a selection; Enter before that does nothing.
-    const anyChecked = () => page.locator('form button[type=submit]:not([disabled])').count().then((n) => n > 0);
-    for (let tries = 0; tries < 5 && !(await anyChecked()); tries++) {
-      await page.waitForTimeout(400);
-      if (!(await anyChecked()) && tries >= 2) await page.keyboard.press('Space');
-    }
-    await page.waitForTimeout(150);
+    await page.waitForSelector('form button[type=submit]:not([disabled])');
     await page.keyboard.press('Enter');
     await page.waitForSelector('[role=status][aria-live=polite]');
-    await page.waitForTimeout(100);
-    await tabTo(page, () => document.activeElement?.type === 'submit', 'next button');
+    // After checking, focus moves to the action button before paint.
+    await page.waitForFunction(() => document.activeElement?.type === 'submit');
     const before = await page.locator('fieldset').first().innerText().catch(() => '');
     await page.keyboard.press('Enter');
     asked++;
     // Wait until the next question (or the result view) replaced the answered one; slow runners raced here.
     await page.waitForFunction((prev) => { const f = document.querySelector('fieldset'); return !f || f.innerText !== prev; }, before);
-    await page.waitForTimeout(100);
     if (asked > 6) break;
   }
   check(asked >= 3 && asked <= 5, `${tag} mastery check asked ${asked} items (3-5)`);
@@ -119,15 +109,11 @@ async function run(browser, lang) {
   check(resultText.length > 10, `${tag} mastery result shown`);
 
   // Back to dashboard by keyboard; state updated.
-  // The island may still re-render after skipping placement and detach the focused link (slow runners),
-  // so retry focusing the link by keyboard and pressing Enter until navigation happens.
-  let dashNav2 = false;
-  for (let attempt = 0; attempt < 3 && !dashNav2; attempt++) {
-    await tabTo(page, () => document.activeElement?.getAttribute('href')?.endsWith('/dashboard'), 'dashboard link');
-    await page.keyboard.press('Enter');
-    dashNav2 = await page.waitForURL(`**${prefix}/dashboard`, { timeout: 8000 }).then(() => true, () => false);
-  }
-  if (!dashNav2) await page.waitForURL(`**${prefix}/dashboard`, { timeout: 1000 });
+  // Focus lands on the panel before paint; wait for that signal, then one Tab + Enter must work.
+  await page.waitForFunction(() => document.activeElement?.getAttribute('role') === 'status');
+  await tabTo(page, () => document.activeElement?.getAttribute('href')?.endsWith('/dashboard'), 'dashboard link');
+  await page.keyboard.press('Enter');
+  await page.waitForURL(`**${prefix}/dashboard`);
   await page.waitForSelector('#comp-title ~ ul');
   const after = await page.locator('#comp-title ~ ul').innerText();
   check(after !== before, `${tag} dashboard competency ratings updated after mastery check`);
