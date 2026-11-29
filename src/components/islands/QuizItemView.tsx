@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'preact/hooks';
+import { useEffect, useLayoutEffect, useRef, useState } from 'preact/hooks';
 import type { Lang } from '../../config/site';
 import { t } from '../../i18n';
 import type { QuizItem } from '../../lib/types';
@@ -31,7 +31,8 @@ export function QuizItemView({ lang, item, index, total, onDone, isLast }: Props
   };
 
   // Focus management: new question -> stem; answer checked -> action button (disabled inputs would drop focus to <body>).
-  useEffect(() => stemRef.current?.focus(), []);
+  // Layout effect: focus lands before first paint, so it can never steal focus from a control the user already tabbed to.
+  useLayoutEffect(() => stemRef.current?.focus(), []);
   useEffect(() => {
     if (checked) submitRef.current?.focus();
   }, [checked]);

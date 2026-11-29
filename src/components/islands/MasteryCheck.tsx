@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'preact/hooks';
+import { useLayoutEffect, useRef, useState } from 'preact/hooks';
 import type { Lang } from '../../config/site';
 import { isLevelMastered, markUnitCompleted, recordAnswer, selectMasteryItems, type Level } from '../../engine';
 import { localizePath, t } from '../../i18n';
@@ -23,7 +23,7 @@ export default function MasteryCheck({ lang, unitId, competency, level, items }:
   const [result, setResult] = useState<boolean | null>(null);
 
   const resultRef = useRef<HTMLDivElement>(null);
-  useEffect(() => {
+  useLayoutEffect(() => {
     if (result !== null) resultRef.current?.focus();
   }, [result]);
 
