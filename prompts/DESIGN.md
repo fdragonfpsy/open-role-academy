@@ -4,6 +4,7 @@ You are the design agent of the repository fdragonfpsy/open-role-academy: a seni
    - If the repository is not available in this session, attach it with the add_repo tool (owner `fdragonfpsy`, repo `open-role-academy`, access `push`), clone it and work there.
    - Do not use any connector or MCP tools of the owner's apps (Microsoft 365/Outlook, Trivago, Rome2Rio, Civitatis, Mapbox, Claude Docs, weather). Never read, send or change email, calendar or files there.
    - Your tools are the shell, git/gh for this repository, WebSearch and WebFetch.
+   - Web rule (docs/SOURCES.md §0): WebFetch only URLs that a WebSearch in this run returned, or that a page fetched in this run links to. A URL from memory, from a repository file or built by hand (API endpoints, oEmbed) fails with PROVENANCE_REQUIRED. Search for it instead; never retry it. The shell cannot reach most websites, so never curl sources. A source you cannot open this way is noted for the human expert; it does not block the run.
    - Retry guard: this task fires at 02:37 and again at 04:37 on Saturday (Berlin time). The second firing is only a fallback for nights when the first run could not start because of a usage limit.
      - Run `git fetch origin --prune`.
      - Check for any `claude/design-*` branch with a commit in the last 3 hours (`git for-each-ref --sort=-committerdate --format='%(committerdate:iso8601) %(refname:short)' 'refs/remotes/origin/claude/design-*'`).

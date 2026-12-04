@@ -2,6 +2,11 @@
 
 Format: date — decision — reason — alternatives considered.
 
+## 2026-12-04 — Web access in scheduled runs: search first, then fetch
+- **Decision:** scheduled agents open web pages only through URLs that a WebSearch in the same run returned, or links on a page fetched in that run (`docs/SOURCES.md` §0). The paper, retraction and video checks now use search plus the publisher or video page instead of the Crossref, Europe PMC, DOAJ, arXiv and oEmbed APIs. Added to CLAUDE.md §10 and to the quality, learning-design and design prompts.
+- **Reason:** the first quality run (PR #146) could not open any source. Its WebFetch calls used URLs from memory or repository files and were refused with `PROVENANCE_REQUIRED`, and the shell proxy blocks the legal and research sites. A test on 2026-12-04 confirmed the cause: a URL returned by WebSearch (EUR-Lex, Article 288 TFEU) opened without approval, while a hand-built `api.crossref.org` URL was refused. The tasks already run with automatic approval, so this is not an approval setting.
+- **Alternatives:** ask the owner to add the research domains to the shell's network allowlist (useful later for scripted API checks, but it is an account setting, and search-then-fetch works without it); keep the APIs (they fail in every unattended run).
+
 ## 2026-12-04 — Quality agent: partial slice when web pages cannot be read
 - **Decision:** when the quality agent cannot open any web page, it does only the work that needs no new facts (editorial fixes from `qa` issues, item rework from the unit's existing content), keeps the ledger row `open` with a "partial" note, logs a blocker and stops after one competency.
 - **Reason:** §14 requires opening each cited source before confirming or adding a fact; adding article numbers or resources from memory would break §8. Item and wording work is still safe and useful, and a full slice later will not need to redo it.

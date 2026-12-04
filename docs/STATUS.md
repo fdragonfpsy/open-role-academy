@@ -1,5 +1,12 @@
 # Status
 
+## 2026-12-04 (owner session, 21:00) — web access fixed for scheduled agents
+
+- Cause of the quality agent's "no web access": WebFetch accepts only URLs that a WebSearch (or a fetched page) returned in the same run; hand-built API URLs and URLs copied from repo files are refused (`PROVENANCE_REQUIRED`). Tested and confirmed.
+- Fix: search-then-fetch rule in `docs/SOURCES.md` §0, CLAUDE.md §10.9 and the quality, learning-design and design prompts (repo and live tasks). Paper, retraction and video checks no longer use APIs.
+- Next: the quality agent finishes row 1 (`legal-foundations-sources-of-law`, fact-check and research) on Saturday 20:07; the 22:07 fallback tonight stops at the retry guard as intended.
+- Counts unchanged: 14 roles, 130 competencies, 728 units, 1420 items, 843 resources.
+
 ## 2026-12-04 (quality agent, Fri evening) — partial slice: legal-foundations-sources-of-law; stopped (no web access)
 
 **Done**
