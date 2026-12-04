@@ -186,7 +186,7 @@ Token hygiene:
 A separate weekly run reviews the builder's work with fresh context and steers the project. It does not approve PRs; it audits merged work, measures progress and adjusts the plan within strict limits.
 
 **QA part**
-- Scope: everything merged since the last report (`docs/WEEKLY.md`). Sample at least 1 unit (en and de) and 4 items per new competency, plus every engine or UI change. For learning-design elements (§15), check them against `docs/LEARNING-DESIGN.md`: whether the evidence fits, dark patterns, accessibility, and en/de.
+- Scope: everything merged since the last report (`docs/WEEKLY.md`). Sample at least 1 unit (en and de) and 4 items per new competency, plus every engine or UI change. For learning-design elements (§15), check them against `docs/LEARNING-DESIGN.md`: whether the evidence fits, dark patterns, accessibility, and en/de. For design slices (§16), check them against `docs/DESIGN.md`: contrast, focus, decoration inside learning content, asset licences, third-party requests, invented social proof, and performance.
 - Check facts against cited sources, licenses and attribution (§6), item quality (§8), en/de wording and parity, accessibility of new UI.
 - Findings become GitHub issues labeled `qa` with severity (`blocker`, `fix`, `nit`), file paths and a concrete fix. Small, clear fixes may be done directly in a `claude/qa-*` PR with `automerge`.
 
@@ -210,7 +210,8 @@ The builder made all roles in breadth; the **quality agent** now makes them trus
 - Quality agent: every evening except Sunday (own scheduled task, prompt `prompts/QUALITY.md`), same windows as §11.
 - Builder: **Sunday evening only** (open `qa` issues labeled `blocker`/`fix`, open roadmap tasks, maintenance). On other days the builder does nothing if it is started.
 - Weekly review (§13): Saturday night; it audits the quality agent's work too.
-- Learning-design agent (§15): Sunday night.
+- Learning-design agent (§15): Sunday night, 02:07.
+- Design agent (§16): Sunday night, 04:37, after the learning-design agent.
 - Never run two instances on the same branch; the quality agent works only on `claude/quality-*` branches.
 
 **Order of work** (ledger: `docs/QUALITY.md`, one row per competency)
@@ -259,5 +260,34 @@ The **learning-design agent** turns "read text, then take a quiz" into active, m
 - new roles or competencies;
 - changing content facts (that is the quality agent's job);
 - runtime LLMs, tracking or analytics;
-- changing §2, §6, §9, §11 or §13–§15;
+- changing §2, §6, §9, §11 or §13–§16;
+- marking content as reviewed.
+
+## 16. Visual design (fifth instance)
+
+The **design agent** makes the site look clear, distinctive and inviting, so that people want to start learning. It must not cost usability, accessibility, performance or learning. Its binding playbook is `docs/DESIGN.md`: the evidence (first impressions, simplicity and familiarity, emotional design versus seductive details, readability, WCAG 2.2, Core Web Vitals, self-hosted fonts), the brief, rules, tools, asset licences and an ordered backlog.
+
+**Schedule:** once a week on **Sunday night at 04:37** (Europe/Berlin), after the learning-design agent (§15), inside the §11 weekend window (no new slice after 07:00, hard stop 07:45). It uses its own scheduled task with the prompt `prompts/DESIGN.md` and works only on `claude/design-*` branches. If a `claude/learning-*` PR is still open, it waits up to 45 minutes and otherwise leaves that PR's files alone.
+
+**One run = one slice** from the backlog:
+1. Take screenshots before and after (desktop and mobile, en and de) and critique them against the playbook.
+2. Work with design tokens only.
+3. Pass the full checks and e2e.
+4. Open a PR with `automerge` and the Cloudflare preview URL.
+
+**Rules** (details in the playbook, §3):
+- usability beats beauty;
+- no decoration or motion inside learning content (seductive details hurt learning);
+- WCAG 2.2 AA, with a contrast check on every token pair;
+- fonts, icons and images self-hosted and openly licensed (OFL, ISC/MIT, CC0 or own work), recorded in `docs/ASSETS.md`, with no third-party requests;
+- no invented social proof, and no imitation of other brands or characters;
+- the agent restyles, but never changes learning flows, engine logic or content facts (open a `qa` issue instead).
+
+**Models:** main session **sonnet**. Use **opus** once for the critique of the D1 design direction, and otherwise only after one failed fix of a tricky build failure. Use **haiku** for mechanical work. The weekly review (opus) audits each slice.
+
+**Not allowed:**
+- new roles, competencies or features;
+- changing content facts or learning behaviour;
+- tracking, analytics or third-party embeds;
+- changing §2, §6, §9, §11 or §13–§16;
 - marking content as reviewed.
