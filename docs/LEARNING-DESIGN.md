@@ -1,0 +1,224 @@
+# Learning design playbook
+
+This is the working base for the **learning-design agent** (CLAUDE.md §15). It says what research shows about how adults learn and stay motivated, what that means for this platform, and which interactive elements to build next, in order.
+
+Owner request (2026-12-04): reading text and then answering a quiz is boring. Make learning interactive and engaging, based on what research shows. Include gamification. Add **one element per week** that improves learning for **every role and the core track**.
+
+## 1. What research shows (verified 2026-12-04)
+
+Each row has the evidence strength as this project rates it: **strong** means several meta-analyses or a major review agree; **moderate** means one meta-analysis, or results that depend a lot on the setting; **practice** means design guidance plus case studies, with no meta-analysis. When you build an element, use the strength given here. Never claim more in UI copy or docs.
+
+| Principle | What the evidence says | Strength | Source |
+|---|---|---|---|
+| Retrieval practice (testing effect) | Practice tests helped learning more than restudying and more than every other comparison condition (118 articles, 272 effect sizes). Dunlosky et al. rate practice testing as "high utility"; rereading and highlighting score low. Low-stakes quizzing tends to *reduce* test anxiety (g = −0.54). | strong | Adesope, Trevisan & Sundararajan 2017, *Rev. Educ. Res.* 87(3) [doi](https://doi.org/10.3102/0034654316689306); Dunlosky et al. 2013, *PSPI* 14(1) [doi](https://doi.org/10.1177/1529100612453266); test-anxiety meta-analysis, *Educ. Psychol. Rev.* 2023 [link](https://link.springer.com/article/10.1007/s10648-023-09801-w) |
+| Spacing | Dunlosky rates distributed practice "high utility". Spaced vs. massed retrieval practice: g = 0.74 (Latimier et al. 2021, as summarised in the review linked here). | strong | Dunlosky et al. 2013; review with summary [PMC10950551](https://pmc.ncbi.nlm.nih.gov/articles/PMC10950551) |
+| Generative and constructive activity (ICAP) | Interactive > Constructive > Active > Passive. Reading alone is passive, highlighting is active, explaining in your own words is constructive. Replications are mixed: one experiment found passive best when cognitive load was high, and teachers struggle to design truly interactive tasks. | moderate | Chi & Wylie 2014, *Educ. Psychol.* 49(4) [pdf](https://csi.asu.edu/wp-content/uploads/2018/01/ChiWylie2014ICAP.pdf); Chi et al. 2018 [pdf](https://education.asu.edu/sites/default/files/lcl/chi_et_al-2018-cognitive_science.pdf) |
+| Self-explanation prompts | Prompting learners to explain why: g = 0.55 (64 reports, 69 effect sizes), stable across settings. | strong (one large meta-analysis, consistent with Dunlosky's "moderate utility") | Bisra et al. 2018, *Educ. Psychol. Rev.* 30 [doi](https://doi.org/10.1007/s10648-018-9434-x) |
+| Pre-questions (pretesting) | Guessing before learning helps when the correct answer is studied afterwards. Benefit for the pre-questioned content: g = 0.54 (k = 97). Almost no benefit for other content, so pre-questions must target the unit's key points. | moderate–strong | Pan & Carpenter 2023, *Educ. Psychol. Rev.* 35:97 [doi](https://doi.org/10.1007/s10648-023-09814-5); St. Hilaire, Chan & Ahn 2024, *Psychon. Bull. Rev.* 31 [doi](https://doi.org/10.3758/s13423-023-02353-8) |
+| Feedback | Mean d = 0.48 with large heterogeneity. Feedback that carries more information works better (why, not only right/wrong). Effects are larger on cognitive than on motivational outcomes. | strong | Wisniewski, Zierer & Hattie 2020, *Front. Psychol.* 10:3087 [doi](https://doi.org/10.3389/fpsyg.2019.03087) |
+| Confidence and hypercorrection | Errors made with high confidence are corrected more often after feedback than low-confidence errors. The effect holds for a week, but some high-confidence errors come back, so they belong in review. | moderate (robust lab effect, little field data) | Butterfield & Metcalfe 2001; Metcalfe & Finn 2011 [PMC3079415](https://pmc.ncbi.nlm.nih.gov/articles/PMC3079415); Butler, Fazio & Marsh 2011 [PubMed](https://pubmed.ncbi.nlm.nih.gov/21989771/) |
+| Interleaving | Mixed practice beats blocked practice: g = 0.42 overall, but heterogeneity is very high. The benefit is largest when categories are similar and must be told apart; be cautious with expository text. | moderate | Brunmair & Richter 2019, *Psychol. Bull.* 145(11) [PubMed](https://pubmed.ncbi.nlm.nih.gov/31556629/) |
+| Expertise reversal | What helps novices (full worked examples, heavy guidance) can hurt experienced learners, who do better solving first. Adapt guidance to the level. | strong (many experiments, cognitive load theory) | Kalyuga et al. 2003, *Educ. Psychol.* 38; Kalyuga 2007, *Educ. Psychol. Rev.* 19 [pdf](https://www.uky.edu/~gmswan3/EDC608/Kalyuga2007_Article_ExpertiseReversalEffectAndItsI.pdf) |
+| If-then plans (transfer to work) | Implementation intentions ("If situation X, then I do Y") improved goal attainment: d = .65 (94 tests). The outcome is behaviour, not test scores, so use them for applying learning at work. | strong for behaviour | Gollwitzer & Sheeran 2006, *Adv. Exp. Soc. Psychol.* 38 [doi](https://doi.org/10.1016/S0065-2601(06)38002-1) |
+| Scenario-based learning | Realistic job decisions with consequences and feedback are recommended for workforce learning. In a workplace case study, engagement was highest when scenarios mirrored real tasks and allowed "safe failure", and it dropped when scenarios were repetitive or overloaded. | practice | Clark 2013, *Scenario-Based e-Learning* (Wiley/Pfeiffer); workplace branching-scenario case study, *IJOTB* 29(1) [link](https://www.emerald.com/ijotb/article/29/1/110/1297056/Enhancing-workplace-e-learning-with-branching) |
+
+### Gamification: what the evidence supports
+
+- **Effects are real but mostly small.** Sailer & Homner 2020 (*Educ. Psychol. Rev.* 32, [doi](https://doi.org/10.1007/s10648-019-09498-w)) found cognitive g = .49, motivational g = .36 and behavioural g = .25. Only the cognitive effect held in the rigorous studies. **Game fiction** (narrative) and **social interaction** moderated behavioural outcomes; competition worked best when combined with collaboration.
+- Bai, Hew & Huang 2020 (*Educ. Res. Rev.* 30) found g = 0.504 on performance across 30 interventions. Learners enjoyed gamification for feedback, recognition and goal-setting.
+- **Intrinsic motivation:** Li, Hew & Du 2024 (*ETR&D* 72, [doi](https://doi.org/10.1007/s11423-023-10337-7)) found only g = 0.257. Autonomy and relatedness rose, but the feeling of competence barely did. Points and badges do not build competence; real mastery and informative feedback do.
+- **Element choice matters.** Huang et al. 2020 (*ETR&D* 68, [doi](https://doi.org/10.1007/s11423-020-09807-z)) found different effects for 14 different elements.
+- **Novelty fades.** Rodrigues et al. 2022 (*IJETHE* 19:13, [doi](https://doi.org/10.1186/s41239-021-00314-6)) saw the effect drop after about 4 weeks and partly recover after 6–10 weeks. Design for the long run, not for a first-week wow.
+- **It can backfire.** In a semester-long course with a leaderboard and badges (Hanus & Fox 2015, *Comput. Educ.* 80), learners became less motivated and less satisfied over time, and they scored lower on the final exam through lower intrinsic motivation.
+- Larger pooled estimates exist (Li, Ma & Shi 2023: g = 0.822; a 2026 SAGE Open meta-analysis: d = 1.12). Their heterogeneity is high and quality is mixed. Plan with **small-to-moderate** effects.
+
+**Consequence for this platform:** gamification is a frame around good learning tasks, not a replacement for them. The biggest lever against "boring" is to move learners from passive reading to retrieval, generation, decisions and application (ICAP). Game elements then make progress and mastery visible (competence), offer choice (autonomy) and add story and characters (fiction and relatedness, since we have no social features).
+
+## 2. Design rules for every element
+
+1. **Name the learning process** the element triggers (retrieval, generation, self-explanation, spacing, feedback, transfer or motivation) and the ICAP mode it moves the learner to. If you can't name one, don't build it.
+2. **Evidence:** link the row in §1. If a needed claim is not in §1, verify it (max 5 searches) and add it with source and strength, or drop it.
+3. **Cheap for the learner:** at most about 2 extra minutes per unit, always skippable, never blocks reading or the mastery check.
+4. **For everyone:** the element works for every published role and the core track. Either it is generic (uses objectives, sections, worked example, key takeaways and items, which every unit has), or the run ships the component, schema, authoring guide and one example per role family, and adds rollout tasks to `docs/ROADMAP.md` (Phase L) for the builder.
+5. **Level-aware** where expertise reversal applies: foundation gets more guidance, advanced gets "try first".
+6. **en/de:** every string in `src/i18n/en.ts` and `de.ts`. German uses du-form and inclusive wording where it reads naturally. The i18n test must pass.
+7. **WCAG 2.2 AA:**
+   - Full keyboard path, visible focus, `aria-live` for feedback.
+   - No colour-only cues.
+   - **No time limits.**
+   - Honour `prefers-reduced-motion` (no animation, no confetti).
+   - Targets at least 24 px.
+8. **Data:**
+   - New learner data lives only in `localStorage` through the existing progress store, as optional fields or a versioned migration.
+   - It is included in JSON export/import, with a round-trip test.
+   - Free text (notes, plans) never leaves the browser and is **not** synced to Supabase. Syncing anything new needs an owner decision and a privacy-policy update (CLAUDE.md §2, §9).
+9. **Engine:** sequencing and mastery stay as in CLAUDE.md §7. Pre-questions, confidence ratings and self-checks must not change θ unless §7 is changed on purpose, with tests and an update to `docs/ENGINE.md`.
+10. **Tests:** unit tests for any logic; an e2e test (in `tests-e2e/`) for the keyboard path of the new interaction; the full check command must be green.
+
+### Forbidden patterns (dark patterns and myths)
+
+- Leaderboards or any ranking against other people. There are no accounts for most learners, and the evidence shows harm (Hanus & Fox 2015).
+- Points or rewards for time on page, clicks or logins. Reward mastery and real practice only.
+- Timers, countdowns, "only X minutes left".
+- Loss-framed daily streaks, guilt messages, "you'll lose your progress".
+- Random or variable rewards (loot), fake scarcity, artificial locks on content.
+- Celebration animations without a reduced-motion fallback.
+- Any tracking, analytics or third-party embed (CLAUDE.md §2).
+- **Learning-styles** matching ("visual learner"). There is no adequate evidence for it (Pashler et al. 2008, *PSPI* 9(3), [doi](https://doi.org/10.1111/j.1539-6053.2009.01038.x)). Also no "learning pyramid" percentages and no "attention span" claims.
+- A runtime LLM (CLAUDE.md §7.3).
+
+**Opt-out:** the first game-like element also adds one setting, "Hide game elements / Spielelemente ausblenden" (stored locally). Every later game-like element respects it. Learning elements (retrieval, self-explanation) are not game elements and stay on.
+
+## 3. Element backlog (one per weekly run, top to bottom)
+
+Status: `open` · `in-progress` · `done (date, PR)`. The agent may swap two neighbouring elements if a dependency requires it, and must log why.
+
+| # | Element | Learning process | Needs new content? | Status |
+|---|---|---|---|---|
+| L1 | Recall before reveal: key takeaways | retrieval (free recall), generation | no | open |
+| L2 | Mastery map with level-ups + "hide game elements" setting | competence feedback, progress (gamification) | no | open |
+| L3 | Pre-question at the start of a unit | pretesting, curiosity | no (uses items) | open |
+| L4 | Confidence rating with hypercorrection feedback | metacognition, feedback | no | open |
+| L5 | Decision scenarios ("What would you do?") | application, transfer, safe failure | yes: component + 1 per role + rollout tasks | open |
+| L6 | Transfer plan (if-then) | implementation intention, relevance | no | open |
+| L7 | Level-adapted worked example + self-explanation prompt | self-explanation, expertise reversal | no | open |
+| L8 | Role missions (story frame) | game fiction, relevance | small: 1 line per competency en/de | open |
+| L9 | Mixed review sessions | interleaving, spacing | no | open |
+| L10 | Personal weekly goal (no streak pressure) | goal setting, spacing behaviour | no | open |
+| L11 | Step mode for long units | segmenting, cognitive load | no | open |
+| L12 | Milestone badges for real mastery | recognition (informational) | no | open |
+
+### L1 — Recall before reveal: key takeaways
+- **Why:** retrieval practice and generation (§1, strong). It turns the end of every unit from passive into constructive.
+- **What:**
+  - The "Key takeaways" / "Das Wichtigste in Kürze" section starts collapsed, with the prompt "Before you look: what are the 3 most important points? Think or type them."
+  - An optional textarea (local only, not stored by default).
+  - A "Show takeaways" button.
+  - After the reveal: "Which points did you have?" A checkbox per takeaway gives a self-score that is shown to the learner and not used by the engine.
+  - A "Skip" link opens the section at once.
+- **How for all units:** a remark/rehype plugin or a wrapper finds the H2 whose text matches the takeaways heading in either language. The validator gets a check that every unit has exactly one such section. No content edits.
+- **Accept:**
+  - Works on all 728 units; without JS the section shows normally (progressive enhancement).
+  - Keyboard e2e: reach the prompt, reveal, check items, continue to the mastery check.
+  - The reveal moves focus to the list.
+  - Reduced motion is respected.
+
+### L2 — Mastery map with level-ups
+- **Why:** informational competence feedback (SDT). Gamification that rewards real mastery; competence is the need points don't meet (Li, Hew & Du 2024).
+- **What:**
+  - On the dashboard, the role's competencies appear as a map or grid: current level against target, using the existing engine mastery.
+  - Prerequisites are shown as links between them.
+  - When a mastery check lifts a competency to a new level: a short "Level up" moment naming the competency and level, with a static version under reduced motion.
+  - Role progress is "X of Y targets reached", never points.
+  - Adds the global "Hide game elements" setting.
+- **Accept:**
+  - Uses only the existing `LearnerState`.
+  - Map readable as a list for screen readers.
+  - Level-up shown once per level (stored flag), included in export/import.
+  - The setting hides the map styling and level-up moments but keeps plain progress text.
+
+### L3 — Pre-question at the start of a unit
+- **Why:** pretesting (§1). The item must target the unit's objectives.
+- **What:**
+  - Before the text: "Quick guess before you start: no score." One item of the unit's competency and level, with feedback shown only after the learner has read on (it is revealed at the end, or a "see answer" link jumps there).
+  - The item is excluded from the mastery check of that unit, or repeated there on purpose. Pick one, document the choice and the reason.
+- **Accept:**
+  - No θ change.
+  - Deterministic item choice (testable).
+  - Skippable.
+  - Works for every unit. If there is no item at the unit's level, use the nearest level; the validator already guarantees ≥ 6 items per competency.
+
+### L4 — Confidence rating with hypercorrection feedback
+- **Why:** metacognition plus attention to surprising errors (§1).
+- **What:**
+  - In `QuizItemView`, after choosing an answer: "How sure are you?" Options: guess / fairly sure / sure.
+  - A confident error gets a feedback line: "You were sure, so this is worth remembering."
+  - The dashboard shows a simple calibration line ("When you were sure, you were right X of Y times").
+  - Confident errors go into review even outside mastered competencies, if the engine change is small and tested. Otherwise list it as a follow-up.
+- **Accept:**
+  - Optional (one click, can be skipped).
+  - No θ change.
+  - Stored locally, round-trip tested.
+
+### L5 — Decision scenarios
+- **Why:** application and transfer with safe failure (practice evidence). It is the strongest answer to "boring" for workplace learners.
+- **What:**
+  - New content type `scenarios/<competency>.yaml` (Zod schema, en/de parity in the validator): setting, 2–3 decision points with 3 options each, consequence text and an explanation for each option.
+  - Each scenario cites its unit's sources: no new facts.
+  - A `Scenario` island in the unit page before the mastery check.
+- **This run:**
+  - The component, the schema, the validator rule and `docs/SCENARIOS.md` (authoring guide: realistic, no trick choices, Germany/EU label for legal topics).
+  - One scenario per published role family plus one for the core track.
+  - Rollout tasks in `docs/ROADMAP.md` Phase L, one per role, for the builder's Sunday runs.
+- **Accept:**
+  - Keyboard path in e2e.
+  - Units without a scenario render unchanged.
+
+### L6 — Transfer plan (if-then)
+- **Why:** implementation intentions for applying learning at work (§1, strong for behaviour).
+- **What:**
+  - After a passed mastery check: "When will you use this? If … then I will …", with two short inputs.
+  - Saved locally and listed on the dashboard under "My plans".
+  - On the next visit after 7 days: "Did you try it?" Options: yes / not yet / not relevant. No nagging.
+- **Accept:**
+  - Free text local only, in export/import.
+  - Can be deleted.
+  - Never sent anywhere.
+
+### L7 — Level-adapted worked example + self-explanation
+- **Why:** expertise reversal plus self-explanation (§1).
+- **What:**
+  - Foundation: the worked example is shown in full, followed by one prompt, "Why does step … work? Explain it to yourself in one sentence", with an optional textarea.
+  - Advanced: "Try first". The example's result and table are collapsed behind "Show the solution" after a short "How would you handle it?" prompt.
+  - Practitioner: as foundation, with the prompt before the solution.
+- **How:** generic, using the existing "Worked example" / "Beispiel" heading, like L1.
+- **Accept:** works on all units with that heading; the validator reports units without one.
+
+### L8 — Role missions (story frame)
+- **Why:** game fiction moderates behavioural outcomes (Sailer & Homner 2020). It also adds relevance.
+- **What:**
+  - The learning path is framed as "Your first months as …" for each role.
+  - Each competency is a mission with a one-line in-world brief (en/de). The brief is written from the competency description: no new facts, no fake people presented as real.
+  - Respects "Hide game elements".
+- **Accept:**
+  - One brief per competency of every published role and the core track, validated for parity.
+  - Plain path view unchanged when hidden.
+
+### L9 — Mixed review sessions
+- **Why:** spacing plus interleaving (§1). Interleave mainly across related competencies of the same role.
+- **What:** a "Mixed review (10 min)" session that draws due cards from the Leitner queue and orders them so the same competency never comes twice in a row. The order is deterministic.
+- **Accept:** a pure engine function with unit tests; `docs/ENGINE.md` updated; §7 boxes unchanged.
+
+### L10 — Personal weekly goal
+- **Why:** goals plus distributed practice. Gamified goal-setting was liked by learners (Bai et al. 2020).
+- **What:**
+  - The learner sets "units per week" (1–5) or "no goal".
+  - The dashboard shows this week's progress and a count of **weeks** with the goal met.
+  - A missed week resets nothing. No reminders or notifications.
+- **Accept:** stored locally; respects "Hide game elements"; no loss framing in en or de copy.
+
+### L11 — Step mode for long units
+- **Why:** segmenting long expository text lowers cognitive load (Mayer's segmenting principle, *Multimedia Learning*, 3rd ed., 2020). **Verify** this before building and add it to §1.
+- **What:**
+  - An optional "Step through" toggle shows one H2 section at a time, with a progress bar and "Next".
+  - The default stays the full page, which is better for searching and skimming.
+- **Accept:** toggle remembered locally; full page without JS; keyboard e2e.
+
+### L12 — Milestone badges for real mastery
+- **Why:** recognition that informs. The evidence is weakest here (§1, gamification), so it comes last.
+- **What:** a few badges for real milestones only, such as "all foundation targets of your role reached" or "core track at practitioner". They come as an unexpected acknowledgement with no badge catalogue to grind.
+- **Accept:** no badges for activity; respects "Hide game elements".
+
+## 4. What we cannot measure (owner decision needed)
+
+The platform has no analytics (CLAUDE.md §2), so we cannot see whether an element increases engagement or learning. The weekly review can only judge design quality against this playbook. Options that would need an owner decision and a privacy-policy update:
+
+1. A local, opt-in "Was this helpful?" signal, aggregated only on the learner's device, which has no value for the project.
+2. For signed-in Supabase users, aggregate counts with consent.
+3. A small, voluntary feedback form that links out.
+
+The agent does not build any of these. It may propose them in an `owner` issue.
+
+## 5. Log
+
+Newest first. One entry per run: date, element, PR, evidence check result, what was deferred.

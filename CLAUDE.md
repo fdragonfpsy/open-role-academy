@@ -186,7 +186,7 @@ Token hygiene:
 A separate weekly run reviews the builder's work with fresh context and steers the project. It does not approve PRs; it audits merged work, measures progress and adjusts the plan within strict limits.
 
 **QA part**
-- Scope: everything merged since the last report (`docs/WEEKLY.md`). Sample at least 1 unit (en and de) and 4 items per new competency, plus every engine or UI change.
+- Scope: everything merged since the last report (`docs/WEEKLY.md`). Sample at least 1 unit (en and de) and 4 items per new competency, plus every engine or UI change. For learning-design elements (§15), check them against `docs/LEARNING-DESIGN.md`: whether the evidence fits, dark patterns, accessibility, and en/de.
 - Check facts against cited sources, licenses and attribution (§6), item quality (§8), en/de wording and parity, accessibility of new UI.
 - Findings become GitHub issues labeled `qa` with severity (`blocker`, `fix`, `nit`), file paths and a concrete fix. Small, clear fixes may be done directly in a `claude/qa-*` PR with `automerge`.
 
@@ -210,6 +210,7 @@ The builder made all roles in breadth; the **quality agent** now makes them trus
 - Quality agent: every evening except Sunday (own scheduled task, prompt `prompts/QUALITY.md`), same windows as §11.
 - Builder: **Sunday evening only** (open `qa` issues labeled `blocker`/`fix`, open roadmap tasks, maintenance). On other days the builder does nothing if it is started.
 - Weekly review (§13): Saturday night; it audits the quality agent's work too.
+- Learning-design agent (§15): Sunday night.
 - Never run two instances on the same branch; the quality agent works only on `claude/quality-*` branches.
 
 **Order of work** (ledger: `docs/QUALITY.md`, one row per competency)
@@ -229,3 +230,34 @@ The builder made all roles in breadth; the **quality agent** now makes them trus
 **Models:** main session **sonnet** (medium effort). Use an **opus** subagent only to settle a disputed legal, tax or safety fact; **haiku** subagents for link and license checks and running the validator.
 
 **Not allowed:** new roles or competencies, engine or UI changes (file a `qa` issue for the builder instead), changing §2, §6, §9, §11 or §13/§14, or marking content as reviewed.
+
+## 15. Learning design and engagement (fourth instance)
+
+The **learning-design agent** turns "read text, then take a quiz" into active, motivating learning. It works from what research shows, not from trends. Its binding playbook is `docs/LEARNING-DESIGN.md`: the evidence with sources and strength, design rules, forbidden patterns and an ordered element backlog.
+
+**Schedule:** once a week on **Sunday night** (02:07 Europe/Berlin, inside the §11 weekend window; no new slice after 07:00, hard stop 07:45), using its own scheduled task with the prompt `prompts/LEARNING-DESIGN.md`. It works only on `claude/learning-*` branches.
+
+**One run = one element** from the backlog, built for every published role and the core track:
+1. Do a short evidence check first (max 5 searches); never invent studies or effect sizes.
+2. Build the element: generic if possible; otherwise the component, schema and authoring guide plus one example per role family, with rollout tasks in `docs/ROADMAP.md` Phase L for the builder.
+3. Test it (unit and e2e keyboard path); all checks green.
+4. Update the playbook's backlog and log, then open a PR with `automerge`.
+
+**Rules** (details in the playbook, §2):
+- learning tasks before game layers;
+- gamification rewards mastery, never time or clicks;
+- no leaderboards, timers, loss-framed streaks or variable rewards;
+- one "hide game elements" setting;
+- en/de;
+- WCAG 2.2 AA with no time limits and reduced motion respected;
+- new learner data only in localStorage and in export/import (free text never synced; anything new for Supabase needs an owner decision and a privacy-policy update);
+- pre-questions, confidence ratings and self-checks don't change θ unless §7 is changed on purpose, with tests and `docs/ENGINE.md` updated.
+
+**Models:** main session **sonnet**. Use **haiku** subagents for mechanical work. Use **opus** only for a tricky build or engine failure after one failed fix. The research base was set up by opus on 2026-12-04; the weekly review (opus) audits each element.
+
+**Not allowed:**
+- new roles or competencies;
+- changing content facts (that is the quality agent's job);
+- runtime LLMs, tracking or analytics;
+- changing §2, §6, §9, §11 or §13–§15;
+- marking content as reviewed.
