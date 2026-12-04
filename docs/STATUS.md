@@ -1,5 +1,21 @@
 # Status
 
+## 2026-12-04 (quality agent, Fri evening) — partial slice: legal-foundations-sources-of-law; stopped (no web access)
+
+**Done**
+- `legal-foundations-sources-of-law` (en/de, 3 units, 9 items), editorial and item work only, no new facts:
+  - #136: removed the "no section numbers, deadlines or amounts" sentence and the duplicate disclaimer in the takeaways; one short "education, not legal advice" note stays.
+  - #57: Wikipedia narration rewritten in the teaching voice.
+  - de foundation: a regulation is "anzuwenden", not "umzusetzen" (matches en and the cited EU portal).
+  - 6 items reworked: plausible misconceptions instead of absurd distractors; the three advanced items are now review/judgement scenarios; explanations say why each wrong option is wrong; 0 validator warnings for this competency.
+- Ledger row 1 stays `open` (partial). No human-review entry yet: no claims were added.
+
+**Stop reason:** the fact-check and research steps of §14 need web pages, and none could be read in this unattended run: WebFetch needs an approval nobody can give (PROVENANCE_REQUIRED), the shell proxy refuses eur-lex.europa.eu, gesetze-im-internet.de and api.crossref.org, and WebSearch returns titles and links only. Without reading the official texts no article numbers (#136 point 1), licences, retractions or videos can be confirmed, so the run stopped after one partial slice instead of spending usage on work it cannot finish. Logged in `docs/BLOCKERS.md`.
+
+**Next:** once web access works, finish row 1 (fact-check against TFEU Art. 288/267, GG Art. 20/31/80, BGB § 134, BVerfGG § 31; research base; knowledge note; human-review entry), then rows 2–3.
+
+**Counts:** roles 14 · competencies 130 · units 728 · items 1420 · resources 843
+
 ## 2026-12-04 (owner session) — four agents set up, e2e runner fixed
 
 **Done**

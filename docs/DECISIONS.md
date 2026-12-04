@@ -2,6 +2,11 @@
 
 Format: date — decision — reason — alternatives considered.
 
+## 2026-12-04 — Quality agent: partial slice when web pages cannot be read
+- **Decision:** when the quality agent cannot open any web page, it does only the work that needs no new facts (editorial fixes from `qa` issues, item rework from the unit's existing content), keeps the ledger row `open` with a "partial" note, logs a blocker and stops after one competency.
+- **Reason:** §14 requires opening each cited source before confirming or adding a fact; adding article numbers or resources from memory would break §8. Item and wording work is still safe and useful, and a full slice later will not need to redo it.
+- **Alternatives:** stop without any change (loses safe work); mark the row `done` (would skip the fact-check); add well-known articles from memory (unverified, against §8 and §14).
+
 ## 2026-12-04 — Fallback firings with retry guard; design agent moved to Saturday night (owner decision)
 - **Decision:**
   - The quality, learning-design and design agents fire twice per slot: quality at 20:07 and 22:07 (Mon–Sat), learning-design at 02:07 and 04:07 (Sun), design at 02:37 and 04:37 (Sat, moved from Sunday 04:37).
