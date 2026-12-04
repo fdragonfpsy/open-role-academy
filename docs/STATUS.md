@@ -4,9 +4,9 @@
 
 **Done**
 - Agents and their scheduled tasks (Europe/Berlin):
-  - quality agent (§14), Mon–Sat 20:07;
-  - learning-design agent (§15), Sun 02:07;
-  - design agent (§16), Sun 04:37;
+  - quality agent (§14), Mon–Sat 20:07, fallback 22:07;
+  - learning-design agent (§15), Sun 02:07, fallback 04:07;
+  - design agent (§16), Sat 02:37, fallback 04:37 (after the weekly review);
   - weekly review (§13), Sat 02:07;
   - builder, Sundays only per §14. Its schedule still fires daily; it stops itself on other days.
   - Quality, learning-design and design agents run on sonnet; the weekly review on opus.
@@ -20,9 +20,9 @@
 - Roadmap phases are now owned by their agents.
 - #137 (fixed in #140) and #138 (quality agent now scheduled) are closed.
 
-**Known risk:** runs fail when the Pro plan's 5-hour or weekly limit is exhausted at start time. The builder failed this way on 12, 14 and 19 Nov and on 1 Dec ("monthly spend limit" on extra usage, deliberately left low). A missed run is not retried.
+**Known risk:** runs fail when the Pro plan's 5-hour or weekly limit is exhausted at start time; fallback firings with a retry guard (CLAUDE.md §11) now catch the 5-hour case. The builder failed this way on 12, 14 and 19 Nov and on 1 Dec ("monthly spend limit" on extra usage, deliberately left low). A missed run is not retried.
 
-**Next:** quality agent starts with Legal & Compliance (`legal-foundations-sources-of-law`; also covers #136). Learning-design L1 and design D1 on Sunday 6 Dec.
+**Next:** quality agent starts with Legal & Compliance (`legal-foundations-sources-of-law`; also covers #136). Design D1 on Saturday 5 Dec (02:37), learning-design L1 on Sunday 6 Dec (02:07).
 
 **Counts:** roles 14 · competencies 130 · units 728 · items 1420 · resources 843
 

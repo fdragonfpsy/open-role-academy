@@ -2,6 +2,17 @@
 
 Format: date — decision — reason — alternatives considered.
 
+## 2026-12-04 — Fallback firings with retry guard; design agent moved to Saturday night (owner decision)
+- **Decision:**
+  - The quality, learning-design and design agents fire twice per slot: quality at 20:07 and 22:07 (Mon–Sat), learning-design at 02:07 and 04:07 (Sun), design at 02:37 and 04:37 (Sat, moved from Sunday 04:37).
+  - A retry guard stops the second firing if a branch or PR with the agent's prefix shows activity in the last 3 hours.
+  - Each run pushes a heartbeat commit as soon as it starts a slice.
+- **Reason:**
+  - 4 of 25 builder runs failed with "You've hit your org's monthly spend limit": the plan's 5-hour or weekly limit was used up at start time, and extra usage is capped on purpose ($0). A failed run is not retried, so the evening was lost.
+  - The learning-design (02:07) and design (04:37) runs shared one 5-hour window on Sunday, so a long first run could starve the second.
+  - On Saturday the design agent comes right after the weekly review: Sunday build → Saturday audit → Saturday styling.
+- **Alternatives:** Raising the spend limit (costs money, §2); one firing at a later hour (does not help when the limit is still used up); running learning-design and design back to back in one session (same 5-hour window problem); a lock file on `main` (needs a commit to `main` outside PRs).
+
 ## 2026-12-04 — e2e runner works in agent sessions; agent ownership of roadmap phases (owner check-up)
 - **Decision:**
   - `npm run e2e` now runs `scripts/e2e.sh`. It installs Playwright if missing, starts `astro preview` if nothing answers on `BASE_URL`, and runs the suite.

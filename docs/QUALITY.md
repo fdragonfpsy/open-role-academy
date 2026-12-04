@@ -2,6 +2,8 @@
 
 Maintained by the quality agent (CLAUDE.md §14). One row per competency, in work order (high-risk first; see §14 for the exact rule). Status: `open` → `done`.
 
+Status values: `open`, `in-progress` (heartbeat of a running slice, see CLAUDE.md §11), `done`.
+
 | # | Role | Competency | Status | Date | Facts fixed | Non-Wikipedia sources | Papers · videos | Items reworked | Human-review risk |
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | legal-compliance | `legal-foundations-sources-of-law` | open | | | |  | | |

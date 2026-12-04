@@ -96,7 +96,7 @@ Owner request (2026-12-04): after the learning-design agent, a graphic and web d
 
 Status: `open` · `in-progress` · `done (date, PR)`.
 
-**Rule for each run:** if the learning-design agent merged a new element since the last design run and it looks out of place, style it first (as its own small slice, or as part of the current slice if the files overlap).
+**Rule for each run** (Saturday night, after the weekly review has audited last Sunday's learning-design element): if that element looks out of place, style it first, as its own small slice or as part of the current slice if the files overlap.
 
 | # | Slice | What "done" means | Status |
 |---|---|---|---|
