@@ -4,6 +4,7 @@
 //   node tests-e2e/auth.e2e.mjs
 // Env: DIST_AUTH (default dist-auth-test), DIST_DEFAULT (default dist; the normal build, flag off). Requires `playwright`.
 import { createRequire } from 'node:module';
+import { launchOptions } from './launch.mjs';
 import { createServer } from 'node:http';
 import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
 import { extname, join, resolve } from 'node:path';
@@ -494,7 +495,7 @@ async function run(browser, lang) {
   }
 }
 
-const browser = await chromium.launch();
+const browser = await chromium.launch(launchOptions(chromium));
 try {
   for (const lang of ['en', 'de']) await run(browser, lang);
 } finally {

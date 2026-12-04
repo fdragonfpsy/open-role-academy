@@ -1,6 +1,7 @@
 // Mobile e2e: no horizontal overflow at 320px, minimum touch target sizes, on key pages (en and de).
 // Usage: npm run build && npm run preview (other shell), then `node tests-e2e/mobile.e2e.mjs`. Env: BASE_URL, SHOT_DIR (optional screenshots).
 import { createRequire } from 'node:module';
+import { launchOptions } from './launch.mjs';
 
 const require = createRequire(import.meta.url);
 const { chromium, devices } = require('playwright');
@@ -82,7 +83,7 @@ async function pagesFor(ctx, lang, tag) {
   await page.close();
 }
 
-const browser = await chromium.launch();
+const browser = await chromium.launch(launchOptions(chromium));
 const configs = [
   ['320px', { viewport: { width: 320, height: 640 }, hasTouch: true, isMobile: true }],
   ['iPhone13', devices['iPhone 13']],

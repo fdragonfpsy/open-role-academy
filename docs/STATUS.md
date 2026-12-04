@@ -1,5 +1,31 @@
 # Status
 
+## 2026-12-04 (owner session) — four agents set up, e2e runner fixed
+
+**Done**
+- Agents and their scheduled tasks (Europe/Berlin):
+  - quality agent (§14), Mon–Sat 20:07;
+  - learning-design agent (§15), Sun 02:07;
+  - design agent (§16), Sun 04:37;
+  - weekly review (§13), Sat 02:07;
+  - builder, Sundays only per §14. Its schedule still fires daily; it stops itself on other days.
+  - Quality, learning-design and design agents run on sonnet; the weekly review on opus.
+- Playbooks:
+  - `docs/LEARNING-DESIGN.md`: evidence base and backlog L1–L12;
+  - `docs/DESIGN.md`: evidence, brief and backlog D1–D10;
+  - `docs/SOURCES.md`: research base with open-access papers, videos (link only) and the source catalogue;
+  - `docs/knowledge/` for knowledge notes.
+- Schema: `paper`/`report`, `doi`, `year`, `studyType`, new licence ids. The validator enforces link-only videos.
+- e2e runner works in agent sessions (system Chrome fallback, self-starting preview).
+- Roadmap phases are now owned by their agents.
+- #137 (fixed in #140) and #138 (quality agent now scheduled) are closed.
+
+**Known risk:** runs fail when the Pro plan's 5-hour or weekly limit is exhausted at start time. The builder failed this way on 12, 14 and 19 Nov and on 1 Dec ("monthly spend limit" on extra usage, deliberately left low). A missed run is not retried.
+
+**Next:** quality agent starts with Legal & Compliance (`legal-foundations-sources-of-law`; also covers #136). Learning-design L1 and design D1 on Sunday 6 Dec.
+
+**Counts:** roles 14 · competencies 130 · units 728 · items 1420 · resources 843
+
 ## 2026-11-29 — QA #137 fixed (focus before paint, e2e without retries)
 
 **Done**

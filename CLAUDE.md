@@ -72,7 +72,7 @@ Digital & AI literacy · Communication & collaboration · Information security &
 - `competencies/<id>.yaml` — `id`, `title{en,de}`, `description{en,de}`, `prerequisites[]`, `track: core|role`, `frameworkRefs[]`.
 - `units/<lang>/<competency>-<level>.mdx` — frontmatter: `id`, `competency`, `level`, `objectives[]`, `minutes`, `resources[]` (resource ids), `status: ai-draft|reviewed`, `sources[]`. Body: a short original explanation (300–800 words), worked example, key takeaways, then the curated resources.
 - `items/<competency>.yaml` — assessment items: `id`, `level`, `difficulty` (number, see 7.2), `type: single|multi`, `stem{en,de}`, `options[{en,de,correct}]`, `explanation{en,de}`, `source`.
-- `resources/<id>.yaml` — `id`, `url`, `title`, `provider`, `language`, `format` (article|video|course|book|interactive), `minutes`, `license` (SPDX-style id, e.g. `CC-BY-4.0`, or `free-access` for non-open but free), `licenseUrl`, `licenseVerifiedOn` (ISO date), `mode: embed|link`, `competencies[]`, `levels[]`.
+- `resources/<id>.yaml` — `id`, `url`, `title`, `provider`, `language`, `format` (article|video|course|book|interactive|paper|report; papers also need `doi`, `year`, `studyType`), `minutes`, `license` (SPDX-style id, e.g. `CC-BY-4.0`, or `free-access` for non-open but free), `licenseUrl`, `licenseVerifiedOn` (ISO date), `mode: embed|link`, `competencies[]`, `levels[]`.
 
 A content validator script (`npm run validate:content`) must enforce:
 - schema validity;
@@ -147,7 +147,7 @@ The catalogue, order of evidence and checks are in `docs/SOURCES.md`. **Videos o
 1. Read `CLAUDE.md`, `docs/ROADMAP.md`, `docs/STATUS.md`, `docs/BLOCKERS.md`.
 2. Pick the **first unchecked task(s)** in `docs/ROADMAP.md` that fit into this session. Prefer finishing a phase over starting a new one.
 3. Work on a branch named `claude/<short-task-name>`. Small, coherent commits with clear messages.
-4. Before opening a PR, run: `npm run lint && npm run typecheck && npm test && npm run validate:content && npm run build`. All must pass. Never disable a check to make it pass.
+4. Before opening a PR, run: `npm run lint && npm run typecheck && npm test && npm run validate:content && npm run build`. All must pass. Never disable a check to make it pass. For UI changes also run `npm run e2e`. It installs Playwright, uses a system Chrome when Playwright's browser cannot be downloaded, and starts a preview server if none is running.
 5. Update: tick tasks in `docs/ROADMAP.md`, add a dated entry to `docs/STATUS.md` (what was done, what is next, counts of roles/competencies/units/items/resources), log decisions in `docs/DECISIONS.md`.
 6. Open a pull request into `main` with label `automerge`. The `automerge` workflow merges it when CI is green. Do not wait for human review.
 7. If CI fails on your PR and you cannot fix it in this session: leave the PR open, remove the `automerge` label, describe the cause in the PR description, and add an entry to `docs/BLOCKERS.md` in the same PR. The next session starts by fixing open, failing `claude/*` PRs before picking new roadmap tasks.
@@ -213,7 +213,7 @@ The builder made all roles in breadth; the **quality agent** now makes them trus
 
 **Schedule and roles**
 - Quality agent: every evening except Sunday (own scheduled task, prompt `prompts/QUALITY.md`), same windows as §11.
-- Builder: **Sunday evening only** (open `qa` issues labeled `blocker`/`fix`, open roadmap tasks, maintenance). On other days the builder does nothing if it is started.
+- Builder: **Sunday evening only**. It handles open `qa` issues labeled `blocker`/`fix`, open roadmap tasks and maintenance. It does not touch Phases Q, L or D, which belong to the quality, learning-design and design agents; the only exception is rollout tasks marked `(builder)`. It never starts paused (⏸) tasks. On other days the builder does nothing if it is started.
 - Weekly review (§13): Saturday night; it audits the quality agent's work too.
 - Learning-design agent (§15): Sunday night, 02:07.
 - Design agent (§16): Sunday night, 04:37, after the learning-design agent.
