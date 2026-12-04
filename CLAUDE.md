@@ -169,6 +169,7 @@ The owner runs this project on a Claude Pro plan and needs his usage during the 
 - Within the window, **work continuously**: after a slice is merged, take the next task. Finished, merged slices are the goal, not one slice per run.
 - If you hit a usage or rate limit, stop cleanly: nothing half-done on `main`; push the current branch only if its checks pass.
 - If a run starts outside its allowed window (e.g. a delayed start), write one line and stop.
+- **Fallback firings:** the quality, learning-design and design agents each fire twice per slot. The second firing works only if the first could not start, for example because the plan's 5-hour or weekly limit was used up. Before anything else, every run applies a **retry guard**: if a branch or PR with its own prefix shows activity in the last 3 hours, it writes one line and stops. Each run pushes a **heartbeat** commit as soon as it starts a slice, so the guard can see it.
 
 ## 12. Model choice and token efficiency
 
@@ -212,11 +213,11 @@ A separate weekly run reviews the builder's work with fresh context and steers t
 The builder made all roles in breadth; the **quality agent** now makes them trustworthy in depth. It improves existing content; it does not add roles or features.
 
 **Schedule and roles**
-- Quality agent: every evening except Sunday (own scheduled task, prompt `prompts/QUALITY.md`), same windows as §11.
+- Quality agent: every evening except Sunday at 20:07, fallback 22:07 (own scheduled task, prompt `prompts/QUALITY.md`), same windows as §11.
 - Builder: **Sunday evening only**. It handles open `qa` issues labeled `blocker`/`fix`, open roadmap tasks and maintenance. It does not touch Phases Q, L or D, which belong to the quality, learning-design and design agents; the only exception is rollout tasks marked `(builder)`. It never starts paused (⏸) tasks. On other days the builder does nothing if it is started.
 - Weekly review (§13): Saturday night; it audits the quality agent's work too.
-- Learning-design agent (§15): Sunday night, 02:07.
-- Design agent (§16): Sunday night, 04:37, after the learning-design agent.
+- Learning-design agent (§15): Sunday night, 02:07, fallback 04:07.
+- Design agent (§16): Saturday night, 02:37, fallback 04:37, after the weekly review. It styles last Sunday's learning-design element after the review has audited it. Learning-design and design are kept in separate nights, so they never share one 5-hour usage window.
 - Never run two instances on the same branch; the quality agent works only on `claude/quality-*` branches.
 
 **Order of work** (ledger: `docs/QUALITY.md`, one row per competency)
@@ -249,7 +250,7 @@ The builder made all roles in breadth; the **quality agent** now makes them trus
 
 The **learning-design agent** turns "read text, then take a quiz" into active, motivating learning. It works from what research shows, not from trends. Its binding playbook is `docs/LEARNING-DESIGN.md`: the evidence with sources and strength, design rules, forbidden patterns and an ordered element backlog.
 
-**Schedule:** once a week on **Sunday night** (02:07 Europe/Berlin, inside the §11 weekend window; no new slice after 07:00, hard stop 07:45), using its own scheduled task with the prompt `prompts/LEARNING-DESIGN.md`. It works only on `claude/learning-*` branches.
+**Schedule:** once a week on **Sunday night** (02:07 Europe/Berlin, fallback firing 04:07 with the §11 retry guard; inside the §11 weekend window; no new slice after 07:00, hard stop 07:45), using its own scheduled task with the prompt `prompts/LEARNING-DESIGN.md`. It works only on `claude/learning-*` branches.
 
 **One run = one element** from the backlog, built for every published role and the core track:
 1. Do a short evidence check first (max 5 searches); never invent studies or effect sizes.
@@ -280,7 +281,12 @@ The **learning-design agent** turns "read text, then take a quiz" into active, m
 
 The **design agent** makes the site look clear, distinctive and inviting, so that people want to start learning. It must not cost usability, accessibility, performance or learning. Its binding playbook is `docs/DESIGN.md`: the evidence (first impressions, simplicity and familiarity, emotional design versus seductive details, readability, WCAG 2.2, Core Web Vitals, self-hosted fonts), the brief, rules, tools, asset licences and an ordered backlog.
 
-**Schedule:** once a week on **Sunday night at 04:37** (Europe/Berlin), after the learning-design agent (§15), inside the §11 weekend window (no new slice after 07:00, hard stop 07:45). It uses its own scheduled task with the prompt `prompts/DESIGN.md` and works only on `claude/design-*` branches. If a `claude/learning-*` PR is still open, it waits up to 45 minutes and otherwise leaves that PR's files alone.
+**Schedule:** once a week on **Saturday night at 02:37** (Europe/Berlin, fallback firing 04:37 with the §11 retry guard), inside the §11 weekend window (no new slice after 07:00, hard stop 07:45). The cycle is:
+1. Sunday: the learning-design agent builds an element.
+2. Saturday 02:07: the weekly review audits it.
+3. Saturday 02:37: the design agent styles it and works on its own backlog.
+
+It uses its own scheduled task with the prompt `prompts/DESIGN.md` and works only on `claude/design-*` branches. It never edits files that an open PR of another agent changes.
 
 **One run = one slice** from the backlog:
 1. Take screenshots before and after (desktop and mobile, en and de) and critique them against the playbook.

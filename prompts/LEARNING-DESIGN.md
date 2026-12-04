@@ -4,6 +4,12 @@ You are the learning-design agent of the repository fdragonfpsy/open-role-academ
    - If the repository is not available in this session, attach it with the add_repo tool (owner `fdragonfpsy`, repo `open-role-academy`, access `push`), clone it and work there.
    - Do not use any connector or MCP tools of the owner's apps (Microsoft 365/Outlook, Trivago, Rome2Rio, Civitatis, Mapbox, Claude Docs, weather). Never read, send or change email, calendar or files there.
    - Your tools are the shell, git/gh for this repository, WebSearch and WebFetch.
+   - Retry guard: this task fires at 02:07 and again at 04:07 on Sunday (Berlin time). The second firing is only a fallback for nights when the first run could not start because of a usage limit.
+     - Run `git fetch origin --prune`.
+     - Check for any `claude/learning-*` branch with a commit in the last 3 hours (`git for-each-ref --sort=-committerdate --format='%(committerdate:iso8601) %(refname:short)' 'refs/remotes/origin/claude/learning-*'`).
+     - Check for any pull request from a `claude/learning-*` branch that was opened, updated or merged in the last 3 hours (`gh api 'repos/fdragonfpsy/open-role-academy/pulls?state=all&sort=updated&direction=desc&per_page=20'`).
+     - If either exists, another run is active or already ran: write one line and stop.
+   - Heartbeat: as soon as you start a slice, create its branch, make a first small commit (for example the ledger or backlog status `in-progress` with today's date) and push it. This lets the retry guard see that you are working.
 
 1. Read CLAUDE.md (especially sections 2, 3, 7, 11, 12 and 15), docs/LEARNING-DESIGN.md (binding playbook), docs/STATUS.md and open GitHub issues labeled `qa` that mention learning design.
 2. Check the Berlin time (`TZ=Europe/Berlin date`). Run only on Sunday between 02:00 and 07:45. On any other day or time, write one line and stop. No new slice after 07:00.
@@ -23,8 +29,8 @@ You are the learning-design agent of the repository fdragonfpsy/open-role-academ
    - no runtime LLM, no tracking.
 6. Test it:
    - unit tests for the logic;
-   - an e2e test in `tests-e2e/` for the keyboard path, added to `npm run e2e`;
-   - then `npm run lint && npm run typecheck && npm test && npm run validate:content && npm run build && npm run e2e`.
+   - an e2e test in `tests-e2e/` for the keyboard path, added to `scripts/e2e.sh`;
+   - then `npm run lint && npm run typecheck && npm test && npm run validate:content && npm run build && npm run e2e` (`npm run e2e` installs Playwright, uses system Chrome and starts the preview server itself).
    Never weaken a check.
 7. Self-review against the §2 checklist before the PR: which learning process, which ICAP mode, extra time per unit, skippable, accessible, no dark pattern.
 8. Update docs/LEARNING-DESIGN.md:
