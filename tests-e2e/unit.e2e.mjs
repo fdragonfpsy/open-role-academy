@@ -1,6 +1,7 @@
 // Keyboard-only e2e: skip placement -> dashboard -> recommended unit -> attribution/AI label -> mastery check -> dashboard updates.
 // Usage: npm run build && npm run preview (other shell), then `npm run e2e`. Env: BASE_URL. Requires `playwright`.
 import { createRequire } from 'node:module';
+import { launchOptions } from './launch.mjs';
 
 const require = createRequire(import.meta.url);
 const { chromium } = require('playwright');
@@ -122,7 +123,7 @@ async function run(browser, lang) {
   await page.close();
 }
 
-const browser = await chromium.launch();
+const browser = await chromium.launch(launchOptions(chromium));
 try {
   for (const lang of ['en', 'de']) await run(browser, lang);
 } finally {

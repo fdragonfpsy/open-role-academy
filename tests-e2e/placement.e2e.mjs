@@ -2,6 +2,7 @@
 // Usage: npm run build && npm run preview (in another shell), then `npm run e2e`.
 // Env: BASE_URL (default http://localhost:4321). Requires `playwright` to be available (not a project dependency).
 import { createRequire } from 'node:module';
+import { launchOptions } from './launch.mjs';
 
 const require = createRequire(import.meta.url);
 const { chromium } = require('playwright');
@@ -151,7 +152,7 @@ async function run(browser, lang) {
   await page.close();
 }
 
-const browser = await chromium.launch();
+const browser = await chromium.launch(launchOptions(chromium));
 try {
   for (const lang of ['en', 'de']) await run(browser, lang);
 } finally {

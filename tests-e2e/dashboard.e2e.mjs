@@ -1,6 +1,7 @@
 // Keyboard-only e2e of the dashboard (en and de): accessible bars, export, import round-trip, invalid import, review queue.
 // Usage: npm run build && npm run preview (other shell), then `npm run e2e`. Env: BASE_URL. Requires `playwright`.
 import { createRequire } from 'node:module';
+import { launchOptions } from './launch.mjs';
 import { readFileSync, writeFileSync, mkdtempSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
@@ -133,7 +134,7 @@ async function run(browser, lang, dir) {
 }
 
 const dir = mkdtempSync(join(tmpdir(), 'ora-e2e-'));
-const browser = await chromium.launch();
+const browser = await chromium.launch(launchOptions(chromium));
 try {
   for (const lang of ['en', 'de']) await run(browser, lang, dir);
 } finally {

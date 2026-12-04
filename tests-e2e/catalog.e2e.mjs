@@ -1,6 +1,7 @@
 // Keyboard-only catalog e2e (en + de): lists units, level filter, Pagefind search in the right language, no console errors.
 // Usage: npm run build && npm run preview (other shell), then `node tests-e2e/catalog.e2e.mjs`. Env: BASE_URL.
 import { createRequire } from 'node:module';
+import { launchOptions } from './launch.mjs';
 
 const require = createRequire(import.meta.url);
 const { chromium } = require('playwright');
@@ -70,7 +71,7 @@ async function run(browser, lang) {
   await ctx.close();
 }
 
-const browser = await chromium.launch();
+const browser = await chromium.launch(launchOptions(chromium));
 for (const lang of ['en', 'de']) await run(browser, lang);
 await browser.close();
 if (failures.length) {

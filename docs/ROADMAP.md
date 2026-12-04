@@ -168,14 +168,16 @@ One role per task, in the order of CLAUDE.md §4.3. Each task = framework + cont
   - [x] content batch 2: one-to-one-coaching, team-building-psychological-safety, motivation-engagement-wellbeing
   - [x] content batch 3: meetings-decision-making, leading-change (check existing units for the 4 reused competencies); then `status: published` and quality pass
 
-## Phase 5 — Optional extensions (only after Phase 4, still $0)
+## Phase 5 — Optional extensions (only after Phase 4, still $0) ⏸ owner decision needed
 
-- [ ] Optional AI tutor via Cloudflare Workers AI free allocation: explain-this-unit only, strict per-IP and per-day limits, labeled, never used for scoring; update privacy policy first
-- [ ] Anonymous, cookie-less aggregate item statistics to calibrate item difficulty (only if it can be done without personal data)
+⏸ Paused: both tasks need an owner decision and, for the AI tutor, a privacy-policy update first (CLAUDE.md §9). No agent starts them on its own.
+
+- [ ] ⏸ Optional AI tutor via Cloudflare Workers AI free allocation: explain-this-unit only, strict per-IP and per-day limits, labeled, never used for scoring; update privacy policy first
+- [ ] ⏸ Anonymous, cookie-less aggregate item statistics to calibrate item difficulty (only if it can be done without personal data)
 
 ## Phase Q — Quality deepening (quality agent, CLAUDE.md §14)
 
-Progress is tracked per competency in `docs/QUALITY.md`; tick a role when all its competencies are `done`.
+**Owned by the quality agent. The builder does not work on these tasks.** Progress is tracked per competency in `docs/QUALITY.md`; tick a role when all its competencies are `done`.
 - [ ] Legal & Compliance
 - [ ] Human Resources
 - [ ] Finance & Accounting
@@ -193,7 +195,7 @@ Progress is tracked per competency in `docs/QUALITY.md`; tick a role when all it
 
 ## Phase L — Learning design and engagement (learning-design agent, CLAUDE.md §15)
 
-One element per Sunday-night run; the backlog, specs and log are in `docs/LEARNING-DESIGN.md` §3. The learning-design agent adds rollout tasks for content-heavy elements here (for the builder).
+**Owned by the learning-design agent. The builder works only on rollout tasks here that are explicitly marked `(builder)`.** One element per Sunday-night run; the backlog, specs and log are in `docs/LEARNING-DESIGN.md` §3. The learning-design agent adds rollout tasks for content-heavy elements here, marked `(builder)`.
 - [ ] L1 Recall before reveal (key takeaways)
 - [ ] L2 Mastery map with level-ups + "hide game elements" setting
 - [ ] L3 Pre-question at unit start
@@ -209,7 +211,7 @@ One element per Sunday-night run; the backlog, specs and log are in `docs/LEARNI
 
 ## Phase D — Visual design (design agent, CLAUDE.md §16)
 
-One slice per Sunday-night run; the brief, rules, backlog and log are in `docs/DESIGN.md` §5.
+**Owned by the design agent. The builder does not work on these tasks.** One slice per Sunday-night run; the brief, rules, backlog and log are in `docs/DESIGN.md` §5.
 - [ ] D1 Design foundation (direction, tokens, self-hosted font, screenshot and contrast scripts)
 - [ ] D2 Home page
 - [ ] D3 Unit reading experience

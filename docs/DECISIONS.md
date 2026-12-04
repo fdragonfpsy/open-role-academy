@@ -2,6 +2,15 @@
 
 Format: date — decision — reason — alternatives considered.
 
+## 2026-12-04 — e2e runner works in agent sessions; agent ownership of roadmap phases (owner check-up)
+- **Decision:**
+  - `npm run e2e` now runs `scripts/e2e.sh`. It installs Playwright if missing, starts `astro preview` if nothing answers on `BASE_URL`, and runs the suite.
+  - All e2e scripts launch the browser through `tests-e2e/launch.mjs`. It uses Playwright's own browser when installed (CI), otherwise a system Chrome or Chromium, or `E2E_CHROME_PATH`.
+  - ROADMAP Phases Q, L and D are marked as owned by the quality, learning-design and design agents. The builder skips them, except rollout tasks marked `(builder)`.
+  - Phase 5 is marked ⏸ (owner decision).
+- **Reason:** In the cloud sessions the agents run in, `npx playwright install` fails (download blocked), so the e2e check that the learning-design and design agents must pass could not run at all. The builder's "top to bottom" rule would otherwise have picked up Phases Q, L and D on Sundays and collided with the specialised agents.
+- **Alternatives:** Making Playwright a devDependency (heavier install for every run, and still no browser download); skipping e2e in agent runs (would weaken a check); giving each agent its own roadmap file (more files to keep in sync).
+
 ## 2026-12-04 — Research base, videos and more open sources for the quality agent (owner decision)
 - **Decision:** The quality agent (CLAUDE.md §14) now also builds a research base for each competency and links videos:
   - It searches open-access papers (systematic reviews and meta-analyses first, newest first) via Crossref, Europe PMC, DOAJ, arXiv and discipline repositories, and uses official sources (OECD, ILO, European Commission, Destatis, NIST and others).
