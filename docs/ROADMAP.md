@@ -207,6 +207,20 @@ One element per Sunday-night run; the backlog, specs and log are in `docs/LEARNI
 - [ ] L11 Step mode for long units
 - [ ] L12 Milestone badges for real mastery
 
+## Phase D — Visual design (design agent, CLAUDE.md §16)
+
+One slice per Sunday-night run; the brief, rules, backlog and log are in `docs/DESIGN.md` §5.
+- [ ] D1 Design foundation (direction, tokens, self-hosted font, screenshot and contrast scripts)
+- [ ] D2 Home page
+- [ ] D3 Unit reading experience
+- [ ] D4 Quiz and mastery check
+- [ ] D5 Dashboard
+- [ ] D6 Onboarding / start
+- [ ] D7 Catalog
+- [ ] D8 Illustration set
+- [ ] D9 Dark mode
+- [ ] D10 Polish and performance
+
 ## Maintenance (every 10th routine run, or when nothing else is open)
 
 - [ ] Re-verify licenses older than 180 days; fix or remove broken links from link-check issues
