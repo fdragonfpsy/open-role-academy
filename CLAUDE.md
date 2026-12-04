@@ -152,6 +152,7 @@ The catalogue, order of evidence and checks are in `docs/SOURCES.md`. **Videos o
 6. Open a pull request into `main` with label `automerge`. The `automerge` workflow merges it when CI is green. Do not wait for human review.
 7. If CI fails on your PR and you cannot fix it in this session: leave the PR open, remove the `automerge` label, describe the cause in the PR description, and add an entry to `docs/BLOCKERS.md` in the same PR. The next session starts by fixing open, failing `claude/*` PRs before picking new roadmap tasks.
 8. Stay within one session's budget: better one finished, tested slice than three half-built ones.
+9. Web access in unattended runs: WebFetch only URLs that a WebSearch in this run returned or that a fetched page links to; the shell cannot reach most websites. Details: `docs/SOURCES.md` §0.
 
 ## 11. Work windows and usage budget
 

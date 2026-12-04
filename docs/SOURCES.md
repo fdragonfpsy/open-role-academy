@@ -11,6 +11,20 @@ This is the binding playbook for finding material (CLAUDE.md §6 and §14). The 
 - 843 resources: 710 are CC BY-SA (almost all Wikipedia), 0 are videos, 0 are papers.
 - Learners are mostly sent to Wikipedia.
 
+## 0. Web access in scheduled runs (binding, learned 2026-12-04)
+
+Scheduled runs are unattended, so nobody can approve a tool request. Two limits follow:
+
+- **WebFetch only opens URLs that a WebSearch in this run returned, or that a page fetched in this run links to.** A URL typed from memory, built from a pattern (API endpoints, oEmbed, `doi.org/<doi>`) or copied from a repository file fails with `PROVENANCE_REQUIRED`. Do not retry it; search for it instead. Tested on 2026-12-04: a search result's EUR-Lex URL opened; a hand-built `api.crossref.org` URL was refused.
+- **The shell cannot reach most websites.** The egress proxy allows package registries and GitHub, but answers 403 for EUR-Lex, gesetze-im-internet.de, Crossref and similar sites. Never use `curl` or scripts to fetch sources.
+
+**Working pattern:**
+1. **Search with the source in the query.** Examples: `site:gesetze-im-internet.de BGB 622`, `EUR-Lex Article 288 TFEU`, `"<paper title>" open access`, `"<video title>" YouTube <channel>`. Use `mode: "standard"`; switch to `"extended"` only when the standard result is thin or off-target.
+2. **Fetch a URL exactly as the search returned it.** A link on a fetched page (for example the DOI link or "PDF" link on a journal page) may be fetched next.
+3. **If the fetched page is thin** (EUR-Lex often returns only navigation), the search result's own page content counts as reading the source, but only if it shows the exact provision or sentence you are checking. Otherwise try another result from the same official site, or hedge or delete the claim (CLAUDE.md §8).
+4. **Subagents follow the same rule.** They must search before they fetch, so give them titles and sites, not only URLs.
+5. **When a source cannot be opened this way,** record it in the knowledge note under "Open questions for a human expert" and continue. It is not a blocker for the whole run.
+
 ## 1. Order of evidence (use the highest that fits the claim)
 
 1. **Law, standards and official guidance** for rules, duties and deadlines. Examples: EUR-Lex, gesetze-im-internet.de, EDPB, BSI, NIST, BAuA. The primary text always beats a paper about it.
@@ -28,17 +42,24 @@ This is the binding playbook for finding material (CLAUDE.md §6 and §14). The 
 
 ## 2. Paper workflow (per competency, max ~6 searches)
 
-1. **Find.** Use WebSearch (`"<topic>" systematic review OR meta-analysis 2022..2026`) and these open APIs through WebFetch (no key, no account):
-   - Crossref: `https://api.crossref.org/works?query=<topic>&filter=type:journal-article,from-pub-date:2021&rows=20`
-   - Europe PMC (occupational health, psychology, life sciences): `https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=<topic> AND OPEN_ACCESS:y&format=json`
-   - DOAJ (open-access journals and articles): `https://doaj.org/api/search/articles/<topic>`
-   - arXiv (computing, AI, quantitative finance): `http://export.arxiv.org/api/query?search_query=all:<topic>`
-   - Discipline repositories: **SSOAR** (social sciences, GESIS), **EconStor** (economics, ZBW), **PsychArchives** (psychology, ZPID), **Zenodo**.
-   - Not used: the OpenAlex API has required a registered key since 13 Feb 2026, and agents must not create accounts or hold keys (CLAUDE.md §2).
+1. **Find** with WebSearch, then fetch the result pages (§0). Hand-built API URLs do not work in scheduled runs.
+   - General: `<topic> systematic review OR meta-analysis 2022..2026 open access`.
+   - Aim the search at open venues by adding a site:
+     - `site:europepmc.org` or `site:ncbi.nlm.nih.gov/pmc` (occupational health, psychology, life sciences);
+     - `site:doaj.org` (open-access journals);
+     - `site:arxiv.org` (computing, AI, quantitative finance);
+     - `site:ssoar.info` (social sciences, GESIS);
+     - `site:econstor.eu` (economics, ZBW);
+     - `site:psycharchives.org` (psychology, ZPID);
+     - `site:zenodo.org`.
+   - Not used: the OpenAlex API has required a registered key since 13 Feb 2026, and agents must not create accounts or hold keys (CLAUDE.md §2). The Crossref, Europe PMC, DOAJ and arXiv APIs are fine for a human or a local script, but not for scheduled agents (§0).
 2. **Check before use (all must hold):**
    - **Free to read in full** on a legal page: the publisher's open-access page, PubMed Central or Europe PMC, or an institutional repository. Abstract-only or paywalled papers are not resources; they may be cited only for a claim the abstract itself states.
    - **Peer review and venue:** the journal is listed in DOAJ or belongs to a recognised publisher or society. No predatory venues.
-   - **Not retracted:** look up `https://api.crossref.org/works/<doi>` and check `updated-by` and `update-to` (Crossref includes Retraction Watch data).
+   - **Not retracted:**
+     - Open the publisher's landing page, which shows retraction and correction notices next to the article.
+     - Search `"<title>" retraction OR retracted` and `site:retractionwatch.com "<title>"`.
+     - Any hit you cannot rule out means the paper is not used.
    - **The licence is read from the paper itself.** CC BY is common; CC BY-NC or ND means link only. No licence stated (free to read) means `free-access`, link only.
 3. **Use:**
    - Paraphrase findings in your own words in the unit and cite the paper in `sources[]` with `usage: cited`.
@@ -69,7 +90,7 @@ This is the binding playbook for finding material (CLAUDE.md §6 and §14). The 
   - Canonical URL without tracking parameters (`si=`, `feature=`, `pp=`).
   - Provider = channel name.
   - Licence: `free-access` for the standard YouTube licence, or the CC licence the video states.
-  - Verify the video exists via `https://www.youtube.com/oembed?url=<video-url>&format=json`, which returns title and channel.
+  - Verify that the video exists: search `"<video title>" <channel>` and fetch the video URL the search returns. The page shows the title, channel and description. A hand-built oEmbed URL does not work in scheduled runs (§0).
 - Videos are **extras**; units must make sense without them.
 
 ## 4. Source catalogue (licences checked 2026-12-04 where marked ✔; otherwise check per item)
