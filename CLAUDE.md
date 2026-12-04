@@ -98,7 +98,12 @@ A content validator script (`npm run validate:content`) must enforce:
 - Record `licenseVerifiedOn` for every resource. Re-verify resources older than 180 days during maintenance runs.
 
 ### Preferred sources (verify license per resource, every time)
-OERSI (oersi.org, German OER search index), OpenStax, OpenLearn (Open University), Saylor Academy, Wikibooks/Wikipedia, MIT OpenCourseWare (NC → link only), Khan Academy (NC → link only), EU sources (ESCO, DigComp, EU publications), German public sources (e.g. BSI for IT security basics, official statutes on gesetze-im-internet.de for legal basics), Microsoft Learn / vendor docs (link only unless the license says otherwise).
+OERSI (oersi.org, German OER search index), OpenStax, OpenLearn (Open University), Saylor Academy, Wikibooks/Wikipedia, MIT OpenCourseWare (NC → link only), Khan Academy (NC → link only), EU sources (ESCO, DigComp, EU publications), German public sources (e.g. BSI for IT security basics, official statutes on gesetze-im-internet.de for legal basics), Microsoft Learn / vendor docs (link only unless the license says otherwise). Since 2026-12-04 the list also includes:
+- open-access research: peer-reviewed papers, preferably systematic reviews and meta-analyses, found via Crossref, Europe PMC, DOAJ, arXiv, SSOAR, EconStor, PsychArchives;
+- open reports and data: OECD, ILO, European Commission, Eurostat, Destatis, NIST;
+- videos from credible channels (public institutions, universities, ZDF Terra X CC clips, TIB AV-Portal).
+
+The catalogue, order of evidence and checks are in `docs/SOURCES.md`. **Videos on YouTube, Vimeo and similar platforms are always `mode: link`, never embedded (§2).**
 
 ## 7. Adaptive learning engine (`src/engine/`, pure TypeScript, fully unit-tested)
 
@@ -187,7 +192,7 @@ A separate weekly run reviews the builder's work with fresh context and steers t
 
 **QA part**
 - Scope: everything merged since the last report (`docs/WEEKLY.md`). Sample at least 1 unit (en and de) and 4 items per new competency, plus every engine or UI change. For learning-design elements (§15), check them against `docs/LEARNING-DESIGN.md`: whether the evidence fits, dark patterns, accessibility, and en/de. For design slices (§16), check them against `docs/DESIGN.md`: contrast, focus, decoration inside learning content, asset licences, third-party requests, invented social proof, and performance.
-- Check facts against cited sources, licenses and attribution (§6), item quality (§8), en/de wording and parity, accessibility of new UI.
+- Check facts against cited sources, licenses and attribution (§6), item quality (§8), en/de wording and parity, accessibility of new UI. For claims based on papers, check that the paper says it (effect sizes, sample sizes, year), that it is free to read and that it is not retracted. For linked videos, check that they still exist and agree with the unit.
 - Findings become GitHub issues labeled `qa` with severity (`blocker`, `fix`, `nit`), file paths and a concrete fix. Small, clear fixes may be done directly in a `claude/qa-*` PR with `automerge`.
 
 **Project-management part**
@@ -220,15 +225,23 @@ The builder made all roles in breadth; the **quality agent** now makes them trus
 
 **One slice = one competency, all of this:**
 1. **Fact-check** every factual claim in its units (en and de): numbers, laws, articles, deadlines, standards, definitions. Open the cited source and confirm it; for laws prefer the official text (EUR-Lex, gesetze-im-internet.de). Fix, hedge or delete what cannot be confirmed. No new unsourced facts.
-2. **Sources:** every competency gets at least 2 non-Wikipedia resources from the preferred list (§6), license-checked; Wikipedia may stay as an extra.
+2. **Sources and research base** (playbook: `docs/SOURCES.md`):
+   - every competency gets at least 2 non-Wikipedia resources from §6, license-checked; Wikipedia may stay as an extra;
+   - search open-access research (max ~6 searches; systematic reviews and meta-analyses first, newest first) and official sources;
+   - check full-text access, venue, retraction status and licence;
+   - use findings only in your own words, cited in `sources[]`;
+   - add one good video per language where one exists (link only);
+   - write or update the knowledge note `docs/knowledge/<competency>.md`.
 3. **Items:** advanced items must require application or judgement (a scenario, a calculation, a trade-off), not recall; no obviously absurd distractors; no length or absolute-word cues in either language (the validator warnings must be 0 for this competency); explanations teach why the wrong options are wrong.
 4. **en/de:** both versions say the same thing; natural German, du-form.
 5. **Human review list:** add the competency to `docs/HUMAN-REVIEW.md` with risk level (high/medium/low), the 1–3 units a human expert should read first and the exact claims worth checking. Never set `status: reviewed`; only a human does that.
 6. Update the ledger row (date, what changed, counts) and open a PR with `automerge`.
 
-**Pace:** at most **3 competencies per run**. Depth beats speed; a finished, checked competency is the unit of progress. This also keeps weekly usage steady instead of spending it in one night.
+**Pace:** at most **3 competencies per run**, fewer if the research needs it. Depth beats speed; a finished, checked competency is the unit of progress. This also keeps weekly usage steady instead of spending it in one night.
 
-**Models:** main session **sonnet** (medium effort). Use an **opus** subagent only to settle a disputed legal, tax or safety fact; **haiku** subagents for link and license checks and running the validator.
+**Refresh mode:** when every competency in `docs/QUALITY.md` is done, re-research instead (`docs/SOURCES.md` §6): every 3 months for fast fields (AI, AI regulation, security, data protection, tax and e-invoicing), every 6 months for the rest.
+
+**Models:** main session **sonnet** (medium effort). Use an **opus** subagent only to settle a disputed legal, tax or safety fact, or to judge whether a study supports a claim. Use **haiku** subagents for link, licence, video-existence and retraction checks and for running the validator.
 
 **Not allowed:** new roles or competencies, engine or UI changes (file a `qa` issue for the builder instead), changing §2, §6, §9, §11 or §13/§14, or marking content as reviewed.
 

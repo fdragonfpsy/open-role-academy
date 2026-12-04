@@ -316,3 +316,43 @@ describe('repository content', () => {
     expect(validateContent(bundle, { today }).filter((i) => i.level === 'error')).toEqual([]);
   });
 });
+
+describe('papers and videos (docs/SOURCES.md)', () => {
+  it('keeps video platform links as link-only videos', () => {
+    const b = validBundle();
+    const r = d(b.resources[0]!.data);
+    r.url = 'https://www.youtube.com/watch?v=abc123';
+    r.format = 'video';
+    r.license = 'CC-BY-4.0';
+    r.mode = 'embed';
+    expect(messages(b)).toMatch(/must use mode: link/);
+    r.mode = 'link';
+    r.format = 'article';
+    expect(messages(b)).toMatch(/must use format: video/);
+    r.format = 'video';
+    expect(messages(b)).not.toMatch(/video platform/);
+  });
+
+  it('warns about tracking parameters in video URLs', () => {
+    const b = validBundle();
+    const r = d(b.resources[0]!.data);
+    r.url = 'https://youtu.be/abc123?si=XYZ';
+    r.format = 'video';
+    const w = validateContent(b, { today: TODAY }).filter((e) => e.level === 'warning');
+    expect(w.map((e) => e.message).join('\n')).toMatch(/tracking parameters/);
+  });
+
+  it('requires doi, studyType and year for papers', () => {
+    const b = validBundle();
+    const r = d(b.resources[0]!.data);
+    r.format = 'paper';
+    const m = messages(b);
+    expect(m).toMatch(/needs a doi/);
+    expect(m).toMatch(/needs a studyType/);
+    expect(m).toMatch(/needs a year/);
+    r.doi = '10.1007/s10648-019-09498-w';
+    r.studyType = 'meta-analysis';
+    r.year = 2020;
+    expect(messages(b)).not.toMatch(/format: paper/);
+  });
+});

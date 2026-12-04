@@ -1,25 +1,151 @@
-# Sources and license notes
+# Sources, research base and videos
 
-Every resource is stored in `src/content/resources/<id>.yaml` with `license`, `licenseUrl` and `licenseVerifiedOn`. This file summarises the source types and how they may be used (CLAUDE.md §6).
+This is the binding playbook for finding material (CLAUDE.md §6 and §14). The **quality agent** follows it for every competency. Licences decide *how* a source may be used (§6); this file decides *which* sources to look for and how to judge them.
 
-## Source types
+**Owner request (2026-12-04):**
+- Use the newest openly accessible scientific papers in every field as a knowledge base.
+- Link good YouTube videos.
+- Draw on other public sources of knowledge.
 
-| Source | Typical license | Allowed use |
+**Starting point (2026-12-04):**
+- 843 resources: 710 are CC BY-SA (almost all Wikipedia), 0 are videos, 0 are papers.
+- Learners are mostly sent to Wikipedia.
+
+## 1. Order of evidence (use the highest that fits the claim)
+
+1. **Law, standards and official guidance** for rules, duties and deadlines. Examples: EUR-Lex, gesetze-im-internet.de, EDPB, BSI, NIST, BAuA. The primary text always beats a paper about it.
+2. **Systematic reviews and meta-analyses** (peer-reviewed, open access) for "what works" claims. Examples: feedback, onboarding, leadership, negotiation, security awareness, forecasting.
+3. **Official reports and statistics** for context and numbers, always with year and source. Examples: OECD, ILO, Eurostat, Destatis, Eurofound, Cedefop, ENISA.
+4. **Open textbooks and courses** for foundations: OpenStax, OpenLearn, Saylor, open textbooks.
+5. **Single peer-reviewed studies:** only when recent and directly relevant, and described as one study ("a 2024 study of 300 call-centre agents found …").
+6. **Preprints** (arXiv, PsyArXiv, SSRN, bioRxiv): never the only basis for a fact; only as "emerging" with a label.
+7. **Wikipedia:** orientation and an extra link. It is not counted as one of the two required non-Wikipedia resources.
+
+**"Newest" means:**
+- Prefer work from the last 5 years.
+- For fast fields (AI, AI regulation, cybersecurity, data protection, e-invoicing, tax changes), prefer the last 2 years and check that nothing newer replaced it.
+- Older classics stay when nothing newer exists; say how old they are.
+
+## 2. Paper workflow (per competency, max ~6 searches)
+
+1. **Find.** Use WebSearch (`"<topic>" systematic review OR meta-analysis 2022..2026`) and these open APIs through WebFetch (no key, no account):
+   - Crossref: `https://api.crossref.org/works?query=<topic>&filter=type:journal-article,from-pub-date:2021&rows=20`
+   - Europe PMC (occupational health, psychology, life sciences): `https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=<topic> AND OPEN_ACCESS:y&format=json`
+   - DOAJ (open-access journals and articles): `https://doaj.org/api/search/articles/<topic>`
+   - arXiv (computing, AI, quantitative finance): `http://export.arxiv.org/api/query?search_query=all:<topic>`
+   - Discipline repositories: **SSOAR** (social sciences, GESIS), **EconStor** (economics, ZBW), **PsychArchives** (psychology, ZPID), **Zenodo**.
+   - Not used: the OpenAlex API has required a registered key since 13 Feb 2026, and agents must not create accounts or hold keys (CLAUDE.md §2).
+2. **Check before use (all must hold):**
+   - **Free to read in full** on a legal page: the publisher's open-access page, PubMed Central or Europe PMC, or an institutional repository. Abstract-only or paywalled papers are not resources; they may be cited only for a claim the abstract itself states.
+   - **Peer review and venue:** the journal is listed in DOAJ or belongs to a recognised publisher or society. No predatory venues.
+   - **Not retracted:** look up `https://api.crossref.org/works/<doi>` and check `updated-by` and `update-to` (Crossref includes Retraction Watch data).
+   - **The licence is read from the paper itself.** CC BY is common; CC BY-NC or ND means link only. No licence stated (free to read) means `free-access`, link only.
+3. **Use:**
+   - Paraphrase findings in your own words in the unit and cite the paper in `sources[]` with `usage: cited`.
+   - Effect sizes, sample sizes and years only exactly as the paper states them.
+   - Say how strong the evidence is ("a meta-analysis of 49 studies" vs. "one study").
+   - Never copy passages.
+4. **Link:**
+   - Add a paper as a learner resource (`format: paper`, `doi`, `year`, `studyType`) only when it is readable for the level: usually **advanced**, sometimes practitioner.
+   - For foundation, prefer a plain-language summary from an official or university source.
+5. **Record:** add the finding to the competency's knowledge note (§5).
+
+## 3. Video workflow (aim: one good video per competency and language, where one exists)
+
+- **Where to look:**
+  - Channels of public institutions, universities and open-education projects: BSI, BAuA, EU agencies, OECD, ILO, Bundesbank, Khan Academy, OpenLearn, MIT OCW, CrashCourse-style education channels.
+  - ZDF **Terra X** clips, which are published under CC BY 4.0 or CC BY-SA 4.0 ([ZDF flyer](https://presseportal.zdf.de/fileadmin/zdf_upload/Wissenswertes/210114_creative-commons-clips.pdf)).
+  - The **TIB AV-Portal** (scientific and OER videos, often CC BY).
+  - YouTube search with the "Creative Commons" filter as a bonus, not a requirement.
+- **Quality bar:**
+  - Accurate against the unit and its sources (watch the transcript or description if you cannot watch).
+  - ≤ 20 minutes, or give a start time in `note`.
+  - Current for rule-based topics (law, tax, security: ≤ 3 years, otherwise check that nothing changed).
+  - Matches the resource `language`.
+  - Captions preferred.
+  - No sponsored product pitches, no clickbait, no influencer selling a course, no paywall.
+- **Technical rules (the validator enforces them):**
+  - `format: video`, `mode: link`, never embedded (CLAUDE.md §2: no third-party iframes).
+  - Canonical URL without tracking parameters (`si=`, `feature=`, `pp=`).
+  - Provider = channel name.
+  - Licence: `free-access` for the standard YouTube licence, or the CC licence the video states.
+  - Verify the video exists via `https://www.youtube.com/oembed?url=<video-url>&format=json`, which returns title and channel.
+- Videos are **extras**; units must make sense without them.
+
+## 4. Source catalogue (licences checked 2026-12-04 where marked ✔; otherwise check per item)
+
+**Cross-cutting**
+
+| Source | What for | Licence / use |
 |---|---|---|
-| Wikipedia / Wikibooks (en, de) | CC BY-SA 4.0 (text) | embed/adapt with attribution (makes the unit CC BY-SA); currently link only |
-| OpenStax | CC BY 4.0 for many books, but e.g. *Organizational Behavior* is CC BY-NC-SA 4.0 | verify per book; NC → link only |
-| OpenLearn (Open University) | CC BY-NC-SA 4.0 (most free courses) | **link only** |
-| MIT OpenCourseWare | CC BY-NC-SA 4.0 | **link only** |
-| Khan Academy | CC BY-NC-SA (most content) | **link only** |
-| Saylor Academy | mostly CC BY 3.0 — verify per course | depends on course |
-| OERSI search results | varies per resource | verify each resource |
-| BSI (German Federal Office for Information Security) | free access, no open license stated | **link only** |
-| EU sources (ESCO, DigComp, EU publications) | EU reuse policy, often CC BY 4.0 — verify per document | framework references; link |
-| gesetze-im-internet.de (German statutes) | official texts, free access | link and cite |
-| ITIL (PeopleCert) | proprietary framework | reference by name only; describe via open sources (e.g. Wikipedia), never copy ITIL text |
-| Vendor docs (e.g. Microsoft Learn) | free access, proprietary | **link only** unless stated otherwise |
+| OERSI, twillo, OER Commons, Open Textbook Library | finding OER | varies, check per item |
+| OpenStax, OpenLearn, Saylor, MIT OCW, Khan Academy | foundations | see §6 table (often NC → link) |
+| Europe PMC, DOAJ, Crossref, arXiv, SSOAR, EconStor, PsychArchives, Zenodo | research base | per paper |
+| TIB AV-Portal | videos (tech, science, OER) | often CC BY ✔ (per video) |
+| ZDF Terra X CC clips | short explainer videos | CC BY 4.0 / CC BY-SA 4.0 ✔ |
+| OECD publications and data | economy, skills, work, tax, digital | CC BY 4.0 for content from 1 Jul 2024 ✔; older: OECD terms, link |
+| ILO publications | work, employment, OSH, HR | CC BY 4.0 from 3 May 2023 unless stated ✔; video licences vary, check |
+| European Commission (incl. JRC, ESCO, DigComp) | EU policy, frameworks, PM² | CC BY 4.0 default since 2019 ✔ (check each document) |
+| Eurostat, Eurofound, Cedefop, ENISA, EU-OSHA | statistics, work, skills, security, OSH | EU reuse rules; **EU-OSHA OSHwiki has no open licence → link** ✔ |
+| Destatis (GENESIS data) | German statistics | Datenlizenz Deutschland – Namensnennung 2.0 (`DL-DE-BY-2.0`) ✔ → link |
+| NIST (CSF 2.0, SP 800 series) | security, risk, privacy | US public domain; may be copyrighted abroad ✔ → link, cite |
+| MDN Web Docs | web development | CC BY-SA 2.5+ ✔ |
+| GOV.UK, NCSC | guidance, design, security | Open Government Licence v3.0 (`OGL-UK-3.0`) — check per page, link |
 
-## Resources in use
+**German public sources (link and cite; licences mostly not open)**
+- **IT:** BSI.
+- **Work:** BAuA, DGUV, BMAS.
+- **Tax:** BMF and Bundeszentralamt für Steuern.
+- **Finance:** Deutsche Bundesbank.
+- **Data protection:** BfDI, Datenschutzkonferenz (DSK) short papers.
+- **Statutes:** gesetze-im-internet.de.
+- **Jobs and skills:** Bundesagentur für Arbeit (BERUFENET).
+- **Background:** bpb, often CC BY-NC-ND → link only.
+
+**Starting points by role family** (look here first, then papers)
+
+| Role | Official / open sources | Research focus for papers |
+|---|---|---|
+| IT Support & Ops | BSI, NIST CSF 2.0 and SP 800-61, ENISA, CISA | security awareness, incident response, service desk metrics |
+| Finance & Accounting, Controlling | HGB and UStG (gesetze-im-internet), BMF, Bundesbank, OECD tax, EconStor | budgeting, forecasting accuracy, internal controls, fraud |
+| Human Resources | gesetze-im-internet (ArbZG, BUrlG, KSchG, AGG), BMAS, BAuA, Eurofound, ILO | structured interviews, onboarding, performance feedback, pay transparency |
+| Sales, Marketing, Customer Service | EUR-Lex consumer law, UWG, Verbraucherzentrale (link), OECD consumer policy | negotiation, customer satisfaction, complaint handling, persuasion ethics |
+| Project Management | European Commission PM² (check licence), open PM textbooks | estimation, agile vs. plan-driven, team coordination |
+| Procurement & Supply Chain | EUR-Lex procurement directives, LkSG (gesetze-im-internet), BAFA, OECD due diligence | supplier risk, sustainable procurement |
+| Data & Analytics | Eurostat, Destatis, OECD data, The Turing Way (check licence) | data quality, visual literacy, reproducibility |
+| Software Development | MDN, OWASP (check licence), NIST SSDF | code review, testing, secure development |
+| Legal & Compliance | EUR-Lex (GDPR, AI Act), EDPB, BfDI, DSK, gesetze-im-internet | compliance programme effectiveness, whistleblowing |
+| People Leadership | Eurofound, ILO, SSOAR, PsychArchives | feedback, psychological safety, delegation, leadership training |
+| Core track | DigComp 3.0, BSI, EU sources, OpenStax | digital skills, information literacy, AI use at work |
+
+## 5. Knowledge notes (`docs/knowledge/<competency>.md`)
+
+One file per competency, written by the quality agent and read by every agent working on that competency. It is not shown to learners. Format:
+
+```
+# <competency id> — knowledge note
+Last research: YYYY-MM-DD · next refresh: YYYY-MM-DD
+
+## Key findings (newest first)
+- <finding in own words> — <authors year>, <study type, n/k>, <journal>, doi:<doi>, licence <id>, OA: <url>. Used in: <unit ids or "not yet">.
+
+## Official sources
+- <title> — <publisher, year/version>, <url>. Covers: <what>.
+
+## Videos checked
+- <title> — <channel, year, minutes, language>, <url>: used / rejected (<reason>).
+
+## Open questions for a human expert
+- …
+```
+
+## 6. Refresh after the first pass
+
+When every row in `docs/QUALITY.md` is done, the quality agent switches to **refresh mode**:
+- Fast fields (AI, AI regulation, cybersecurity, data protection, tax and e-invoicing) are re-searched every 3 months; all other competencies every 6 months.
+- A refresh updates the knowledge note, fixes outdated claims, replaces dead or outdated links and videos, and records the date.
+
+## Appendix: early resources (2026-11, historical)
 
 | Resource id | Provider | License | Mode | Verified |
 |---|---|---|---|---|

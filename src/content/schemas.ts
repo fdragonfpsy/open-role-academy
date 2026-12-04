@@ -117,6 +117,10 @@ export const LICENSES = [
   'CC-BY-NC-SA-4.0',
   'CC-BY-ND-4.0',
   'CC-BY-NC-ND-4.0',
+  'CC-BY-3.0-DE',
+  'CC-BY-SA-2.5',
+  'DL-DE-BY-2.0',
+  'OGL-UK-3.0',
   'free-access',
 ] as const;
 
@@ -128,7 +132,23 @@ export const EMBED_LICENSES: readonly string[] = [
   'CC-BY-3.0',
   'CC-BY-SA-4.0',
   'CC-BY-SA-3.0',
+  'CC-BY-3.0-DE',
+  'CC-BY-SA-2.5',
 ];
+
+/** Video platforms: always `mode: link`, never embedded (CLAUDE.md §2: no third-party iframes). */
+export const VIDEO_PLATFORM_HOSTS: readonly string[] = ['youtube.com', 'youtu.be', 'vimeo.com', 'dailymotion.com'];
+
+/** Kind of evidence behind a paper or report (docs/SOURCES.md, evidence order). */
+export const STUDY_TYPES = [
+  'meta-analysis',
+  'systematic-review',
+  'review',
+  'primary-study',
+  'guideline',
+  'official-report',
+  'preprint',
+] as const;
 
 export const resourceSchema = z.object({
   id: slug,
@@ -136,7 +156,7 @@ export const resourceSchema = z.object({
   title: z.string().min(1),
   provider: z.string().min(1),
   language: lang,
-  format: z.enum(['article', 'video', 'course', 'book', 'interactive']),
+  format: z.enum(['article', 'video', 'course', 'book', 'interactive', 'paper', 'report']),
   minutes: z.number().int().positive(),
   license: z.enum(LICENSES),
   licenseUrl: z.url(),
@@ -145,6 +165,11 @@ export const resourceSchema = z.object({
   competencies: z.array(slug).min(1),
   levels: z.array(level).min(1),
   note: z.string().optional(),
+  /** Papers: DOI without the https://doi.org/ prefix, e.g. 10.1007/s10648-019-09498-w. */
+  doi: z.string().regex(/^10\.\d{4,9}\/\S+$/, 'must be a bare DOI like 10.1234/abc').optional(),
+  /** Year of publication (papers, reports, videos), for freshness checks. */
+  year: z.number().int().min(1900).max(2100).optional(),
+  studyType: z.enum(STUDY_TYPES).optional(),
 });
 
 export type Role = z.infer<typeof roleSchema>;
