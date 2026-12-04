@@ -191,6 +191,22 @@ Progress is tracked per competency in `docs/QUALITY.md`; tick a role when all it
 - [ ] People Leadership
 - [ ] Core track
 
+## Phase L — Learning design and engagement (learning-design agent, CLAUDE.md §15)
+
+One element per Sunday-night run; the backlog, specs and log are in `docs/LEARNING-DESIGN.md` §3. The learning-design agent adds rollout tasks for content-heavy elements here (for the builder).
+- [ ] L1 Recall before reveal (key takeaways)
+- [ ] L2 Mastery map with level-ups + "hide game elements" setting
+- [ ] L3 Pre-question at unit start
+- [ ] L4 Confidence rating with hypercorrection feedback
+- [ ] L5 Decision scenarios (component, schema, 1 per role; rollout tasks follow)
+- [ ] L6 Transfer plan (if-then)
+- [ ] L7 Level-adapted worked example + self-explanation
+- [ ] L8 Role missions (story frame)
+- [ ] L9 Mixed review sessions
+- [ ] L10 Personal weekly goal
+- [ ] L11 Step mode for long units
+- [ ] L12 Milestone badges for real mastery
+
 ## Maintenance (every 10th routine run, or when nothing else is open)
 
 - [ ] Re-verify licenses older than 180 days; fix or remove broken links from link-check issues
