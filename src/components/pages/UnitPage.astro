@@ -48,7 +48,7 @@ const items = (await getQuizItems(lang)).filter((i) => i.competency === unit.com
                 {r.title}
               </a>{' '}
               <span class="text-sm text-slate-700">
-                ({r.mode === 'embed' ? t(lang, 'unit.openLink') : t(lang, 'unit.linkOnly')}, {r.format}, {r.language.toUpperCase()}, {r.minutes}{' '}
+                ({r.mode === 'embed' ? t(lang, 'unit.openLink') : t(lang, 'unit.linkOnly')}, {t(lang, `format.${r.format}`)}, {r.language.toUpperCase()}, {r.minutes}{' '}
                 {t(lang, 'unit.minutes')}) · {t(lang, 'unit.author')}: {r.provider} · {t(lang, 'unit.source')}:{' '}
                 <a class="underline" href={r.url} rel="noopener noreferrer">{new URL(r.url).hostname}</a> · {t(lang, 'unit.license')}:{' '}
                 <a class="underline" href={r.licenseUrl} rel="noopener noreferrer">{r.license}</a> · {t(lang, 'unit.changes')}: {t(lang, 'unit.noChanges')}

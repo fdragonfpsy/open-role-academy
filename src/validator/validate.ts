@@ -1,6 +1,7 @@
 import type { z } from 'zod';
 import {
   EMBED_LICENSES,
+  VIDEO_PLATFORM_HOSTS,
   competencySchema,
   itemFileSchema,
   resourceSchema,
@@ -160,6 +161,24 @@ export function validateContent(bundle: ContentBundle, opts: ValidateOptions): I
     // 3. License whitelist for embed
     if (data.mode === 'embed' && !EMBED_LICENSES.includes(data.license))
       err(file, `license ${data.license} does not allow mode: embed (link only)`);
+    // Videos on platforms are linked, never embedded (§2), and marked as videos
+    let host = '';
+    try {
+      host = new URL(data.url).hostname.replace(/^www\./, '').replace(/^m\./, '');
+    } catch {
+      /* schema already rejects invalid URLs */
+    }
+    if (VIDEO_PLATFORM_HOSTS.some((h) => host === h || host.endsWith(`.${h}`))) {
+      if (data.mode !== 'link') err(file, 'video platform resources must use mode: link (no embedding, §2)');
+      if (data.format !== 'video') err(file, 'video platform resources must use format: video');
+      if (/[?&](si|feature|pp)=/.test(data.url)) warn(file, 'remove tracking parameters (si=, feature=, pp=) from the video URL');
+    }
+    // Papers need a DOI and a study type; preprints are never the only evidence (docs/SOURCES.md)
+    if (data.format === 'paper') {
+      if (!data.doi) err(file, 'format: paper needs a doi');
+      if (!data.studyType) err(file, 'format: paper needs a studyType');
+      if (!data.year) err(file, 'format: paper needs a year');
+    }
     if (data.licenseVerifiedOn > opts.today) err(file, 'licenseVerifiedOn is in the future');
     else if (daysBetween(data.licenseVerifiedOn, opts.today) > LICENSE_MAX_AGE_DAYS)
       warn(file, `license verified more than ${LICENSE_MAX_AGE_DAYS} days ago — re-verify`);

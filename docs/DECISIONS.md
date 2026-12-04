@@ -2,6 +2,18 @@
 
 Format: date — decision — reason — alternatives considered.
 
+## 2026-12-04 — Research base, videos and more open sources for the quality agent (owner decision)
+- **Decision:** The quality agent (CLAUDE.md §14) now also builds a research base for each competency and links videos:
+  - It searches open-access papers (systematic reviews and meta-analyses first, newest first) via Crossref, Europe PMC, DOAJ, arXiv and discipline repositories, and uses official sources (OECD, ILO, European Commission, Destatis, NIST and others).
+  - It adds one good video per language where one exists, always link-only.
+  - It records findings in `docs/knowledge/<competency>.md`.
+  - The schema gets `format: paper|report`, `doi`, `year`, `studyType` and new licence ids (`CC-BY-3.0-DE`, `CC-BY-SA-2.5`, `DL-DE-BY-2.0`, `OGL-UK-3.0`).
+  - The validator enforces link-only videos on video platforms, `format: video`, no tracking parameters, and DOI, year and study type for papers.
+  - Format labels on the unit page are now translated.
+  - After the first pass, refresh mode re-researches fast fields every 3 months and the rest every 6 months.
+- **Reason:** 710 of 843 resources are Wikipedia; there are no videos and no papers. The owner wants current research as the knowledge base and videos for engagement. Papers need guardrails: free full text, a peer-reviewed venue, a retraction check and correct licences. Otherwise "newest" turns into weak or retracted evidence. Videos must not be embedded: third-party iframes are banned (§2), and German courts have treated sending visitors' IP addresses to US services without consent as a GDPR violation.
+- **Alternatives:** The OpenAlex API (requires a registered key since 13 Feb 2026; agents must not hold accounts or keys); embedding YouTube via youtube-nocookie (still a third-party request); a separate "research agent" (would duplicate the quality agent's per-competency fact-check and compete for the same evening slots); papers as foundation-level reading (too hard; used as the evidence base and as advanced resources instead).
+
 ## 2026-12-04 — Fifth instance: design agent after the learning-design agent (owner decision)
 - **Decision:** A design agent (CLAUDE.md §16) runs on Sunday nights at 04:37 Berlin, after the learning-design agent, and ships one visual slice per week from `docs/DESIGN.md`. That playbook holds the research base, brief, rules, tools, asset licences and backlog D1–D10. The agent runs on sonnet, with one opus critique of the D1 design direction.
 - **Reason:** The site is clean and accessible but generic: default Tailwind colours, system font, no brand, no imagery, no visual progress. First impressions form within about 50 ms and favour simple, familiar layouts, so a deliberate visual identity is worth building. Research also limits it: decoration next to learning content (seductive details) lowers learning, and beauty does not make up for poor usability. A separate agent with its own playbook keeps these limits explicit. Sunday 04:37 leaves the learning-design agent about 2.5 hours, and the designer waits up to 45 minutes for an open learning PR so the two do not edit the same files.
