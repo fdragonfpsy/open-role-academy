@@ -6,7 +6,7 @@ Status values: `open`, `in-progress` (heartbeat of a running slice, see CLAUDE.m
 
 | # | Role | Competency | Status | Date | Facts fixed | Non-Wikipedia sources | Papers · videos | Items reworked | Human-review risk |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | legal-compliance | `legal-foundations-sources-of-law` | open | | | |  | | |
+| 1 | legal-compliance | `legal-foundations-sources-of-law` | in-progress | 2026-12-04 | | |  | | |
 | 2 | legal-compliance | `contract-law-basics` | open | | | |  | | |
 | 3 | legal-compliance | `gdpr-data-protection-compliance` | open | | | |  | | |
 | 4 | legal-compliance | `compliance-management-governance` | open | | | |  | | |
