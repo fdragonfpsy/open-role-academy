@@ -1,5 +1,11 @@
 # Status
 
+## 2026-12-05 (weekly review #4) — QA fixes in legal-foundations-sources-of-law
+
+- Report in `docs/WEEKLY.md`. Item fixes (en+de): `lf-p-conflict` (Art. 72(3) GG exception; new distractor; source gesetze-im-internet.de), `lf-p-directive` (2 strawman distractors replaced), `lf-a-caselaw` (§ 31 BVerfGG hedge). Quality agent: keep these when finishing row 1.
+- Next: quality agent finishes row 1, then rows 2–3 (Sat 20:07).
+- Counts: roles 14 · competencies 130 · units 728 · items 1420 · resources 843
+
 ## 2026-12-04 (owner session, 21:00) — web access fixed for scheduled agents
 
 - Cause of the quality agent's "no web access": WebFetch accepts only URLs that a WebSearch (or a fetched page) returned in the same run; hand-built API URLs and URLs copied from repo files are refused (`PROVENANCE_REQUIRED`). Tested and confirmed.
