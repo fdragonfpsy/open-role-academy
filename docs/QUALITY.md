@@ -8,7 +8,7 @@ Status values: `open`, `in-progress` (heartbeat of a running slice, see CLAUDE.m
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | legal-compliance | `legal-foundations-sources-of-law` | done | 2026-12-05 | 1 (2026-12-04, de: regulations are applied) + 2026-12-05: Art. 288 TFEU wording (decision addressees, opinions), ordinances issued by government/minister (not "authorities"), primacy = set aside not void; added verified Art. 20(3), 31, 72(3), 80(1) GG, § 134 BGB, § 31 BVerfGG, Art. 267 TFEU (#136) | 12 new (EUR-Lex ×2, Commission, gesetze-im-internet ×5, bpb ×2, EPRS, 1 paper) | 1 · 0 (no suitable video found, see knowledge note) | 6 (2026-12-04) + 4 explanations/sources (2026-12-05) | medium |
 | 2 | legal-compliance | `contract-law-basics` | done | 2026-12-05 | #136/#57: disclaimer and Wikipedia narration removed; added verified § 150, § 125, §§ 305, 305b, 307, 309 No. 7, 310(1), 437 BGB, Rome I Art. 3/4/6, Brussels Ia summary; B2B AGB control stated correctly (§ 307 applies) | 12 new (gesetze-im-internet ×6, EUR-Lex ×2, Uni Potsdam, Verbraucherzentrale, 1 paper) | 1 · 0 (DGS-only bpb clip rejected, see knowledge note) | 9 (all rewritten: scenarios, plausible distractors, teaching explanations; 0 warnings) | high |
-| 3 | legal-compliance | `gdpr-data-protection-compliance` | open | | | |  | | |
+| 3 | legal-compliance | `gdpr-data-protection-compliance` | in-progress | 2026-12-05 | | |  | | |
 | 4 | legal-compliance | `compliance-management-governance` | open | | | |  | | |
 | 5 | legal-compliance | `anti-corruption-whistleblower-protection` | open | | | |  | | |
 | 6 | legal-compliance | `employment-law-basics` | open | | | |  | | |
