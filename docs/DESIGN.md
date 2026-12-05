@@ -100,7 +100,7 @@ Status: `open` · `in-progress` · `done (date, PR)`.
 
 | # | Slice | What "done" means | Status |
 |---|---|---|---|
-| D1 | Design foundation | Written direction (brief → token plan: 4–6 named colours, type families and roles, type scale, spacing, radii and elevation by hierarchy, the one signature element), checked against §2's defaults list. Self-hosted OFL font with licence. Tokens in `@theme`; header, footer and base layout moved onto tokens; mobile navigation that does not wrap awkwardly. Screenshot script and contrast check added. `docs/ASSETS.md` started. Direction summary added to §6 of this file. | done (2026-12-05, PR #PRNUM) |
+| D1 | Design foundation | Written direction (brief → token plan: 4–6 named colours, type families and roles, type scale, spacing, radii and elevation by hierarchy, the one signature element), checked against §2's defaults list. Self-hosted OFL font with licence. Tokens in `@theme`; header, footer and base layout moved onto tokens; mobile navigation that does not wrap awkwardly. Screenshot script and contrast check added. `docs/ASSETS.md` started. Direction summary added to §6 of this file. | done (2026-12-05, PR #149) |
 | D2 | Home page | A hero that says what this is for and has one primary action, built around the signature element. Roles shown with a Lucide icon each, the core track clearly marked, sensible order (core track, then §4.3 order) instead of alphabetical. "How it works" as a real sequence. Honest trust line. A great first view on mobile. | open |
 | D3 | Unit reading experience | Measure 60–75 characters, a type rhythm for h2/h3, long titles handled typographically (no content change), the objectives panel restyled, distinct but calm styles for worked example, tables and key takeaways, the AI-draft label integrated. No decoration inside content. | open |
 | D4 | Quiz and mastery check | Large, clearly separated answer options; checked, correct and incorrect states with icon plus text; calm feedback; a satisfying (reduced-motion-safe) completion state; consistent styles for the learning-design elements L1–L4. | open |
@@ -149,8 +149,8 @@ Defined in D1 (2026-12-05). Source of truth: `@theme` in `src/styles/global.css`
 
 Newest first. One entry per run: date, slice, PR, preview URL, what changed, what you removed (Chanel rule), what was deferred.
 
-### 2026-12-05 — D1 Design foundation (PR #PRNUM)
-- Preview: PREVIEWURL
+### 2026-12-05 — D1 Design foundation (PR #149)
+- Preview: https://claude-design-d1-foundation.open-role-academy.pages.dev (first deploy: https://2569aa96.open-role-academy.pages.dev)
 - Before: default Tailwind slate/blue, system font, text-only "OR" favicon, mobile nav wrapping to two ragged lines, AI-draft label in amber.
 - Changed: design direction and tokens (§6); default palette removed and every component migrated to tokens; Atkinson Hyperlegible Next self-hosted (2 woff2, OFL, preloaded, metric fallback); header with level-track mark, current-page bar and a three-item mobile strip; footer on two lines; two-tone focus ring; level-track blocks on the dashboard; violet `note` for AI-draft and notices; `scripts/screenshots.mjs`; `tests/contrast.test.ts` (41 pairs); `docs/ASSETS.md`.
 - Opus critique of the plan (once, as required): adopted brighter petrol, own colours for focus and AI-draft, one track geometry with a non-colour target cue, no dotted trust line, larger `lg` step.
