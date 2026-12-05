@@ -7,12 +7,12 @@ export function SyncStatus({ lang, status, onRetry }: { lang: Lang; status: Stat
   if (status === 'local') return null;
   const text = t(lang, `sync.${status}`);
   return (
-    <p role="status" data-testid="sync-status" data-status={status} class="text-sm text-slate-700">
+    <p role="status" data-testid="sync-status" data-status={status} class="text-sm text-muted">
       {text}
       {(status === 'pending' || status === 'failed') && onRetry && (
         <>
           {' '}
-          <button type="button" class="min-h-11 px-2 font-semibold text-blue-800 underline" onClick={onRetry}>
+          <button type="button" class="min-h-11 px-2 font-semibold text-brand underline" onClick={onRetry}>
             {t(lang, 'sync.retry')}
           </button>
         </>

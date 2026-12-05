@@ -95,7 +95,7 @@ async function run(browser, lang, dir) {
   check(stored[ITEM.id] && stored[ITEM.id].due > '2020-01-01', `${tag} review answer rescheduled the card`);
 
   // Export via keyboard.
-  await tabTo(page, () => document.activeElement?.tagName === 'BUTTON' && document.activeElement.className.includes('border-blue-800') && !!document.activeElement.closest('section:not([aria-labelledby])'), 'export button');
+  await tabTo(page, () => document.activeElement?.tagName === 'BUTTON' && document.activeElement.className.includes('border-brand') && !!document.activeElement.closest('section:not([aria-labelledby])'), 'export button');
   const [download] = await Promise.all([page.waitForEvent('download'), page.keyboard.press('Enter')]);
   const file = join(dir, `export-${lang}.json`);
   await download.saveAs(file);

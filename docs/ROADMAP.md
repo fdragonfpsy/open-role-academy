@@ -212,7 +212,7 @@ One role per task, in the order of CLAUDE.md §4.3. Each task = framework + cont
 ## Phase D — Visual design (design agent, CLAUDE.md §16)
 
 **Owned by the design agent. The builder does not work on these tasks.** One slice per Sunday-night run; the brief, rules, backlog and log are in `docs/DESIGN.md` §5.
-- [ ] D1 Design foundation (direction, tokens, self-hosted font, screenshot and contrast scripts)
+- [x] D1 Design foundation (direction, tokens, self-hosted font, screenshot and contrast scripts)
 - [ ] D2 Home page
 - [ ] D3 Unit reading experience
 - [ ] D4 Quiz and mastery check

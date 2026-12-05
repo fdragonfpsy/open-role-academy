@@ -1,0 +1,10 @@
+# Assets and licences
+
+Every font, icon and image in the site, with its licence. Rules: `docs/DESIGN.md` §1 (asset licences) and §3. Self-hosted only; no request to a third-party host. Add a row before adding an asset.
+
+| Asset | Path | Source | Licence | Checked | Notes |
+|---|---|---|---|---|---|
+| Atkinson Hyperlegible Next, variable 200–800, normal, latin subset | `public/fonts/atkinson-hyperlegible-next-wght.woff2` | npm `@fontsource-variable/atkinson-hyperlegible-next` 5.3.0 (Fontsource build of the Braille Institute font, github.com/googlefonts/atkinson-hyperlegible-next) | SIL OFL 1.1, `public/fonts/OFL-atkinson-hyperlegible-next.txt` | 2026-12-05 | 34 KB. Latin subset U+0000–00FF and punctuation (covers ä ö ü ß „ “ €). Preloaded. Unmodified. |
+| Atkinson Hyperlegible Next, variable 200–800, italic, latin subset | `public/fonts/atkinson-hyperlegible-next-wght-italic.woff2` | same | SIL OFL 1.1 | 2026-12-05 | 38 KB. Loaded only when italic text appears. |
+| Level-track logo mark (three steps) | inline SVG in `src/layouts/BaseLayout.astro` | own work | CC BY-SA 4.0 (project content licence) | 2026-12-05 | Decorative, `aria-hidden`. Colours from tokens. |
+| Favicon (level-track mark on petrol) | `public/favicon.svg` | own work | CC BY-SA 4.0 | 2026-12-05 | Replaces the earlier "OR" text favicon. |

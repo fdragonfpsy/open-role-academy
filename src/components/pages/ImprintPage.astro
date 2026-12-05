@@ -15,7 +15,7 @@ const email = '{{CONTACT_EMAIL}}';
 
 <BaseLayout lang={lang} title={t(lang, 'footer.imprint')}>
   <h1 class="mb-4 text-2xl font-bold sm:text-3xl">{t(lang, 'footer.imprint')}</h1>
-  <p class="mb-6 rounded border border-amber-700 bg-amber-50 p-3 text-sm">{t(lang, 'legal.placeholderNote')}</p>
+  <p class="mb-6 rounded-md border border-note bg-note-soft p-3 text-sm">{t(lang, 'legal.placeholderNote')}</p>
   {
     lang === 'de' ? (
       <div class="space-y-4">
@@ -37,7 +37,7 @@ const email = '{{CONTACT_EMAIL}}';
       </div>
     ) : (
       <div class="space-y-4">
-        <p class="text-sm text-slate-700">
+        <p class="text-sm text-muted">
           The legally binding imprint for operators in Germany is the German version (Impressum).
         </p>
         <h2 class="text-xl font-semibold">Information pursuant to § 5 DDG (German Digital Services Act)</h2>

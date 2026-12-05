@@ -30,9 +30,9 @@ export default function MasteryCheck({ lang, unitId, competency, level, items }:
   if (!loaded) return null;
   if (!state) {
     return (
-      <p class="rounded border border-slate-300 bg-slate-50 p-4">
+      <p class="rounded-md border border-line bg-paper p-4">
         {t(lang, 'mastery.needStart')}{' '}
-        <a class="text-blue-800 underline" href={localizePath(lang, '/start')}>
+        <a class="text-brand underline" href={localizePath(lang, '/start')}>
           {t(lang, 'nav.start')}
         </a>
       </p>
@@ -41,9 +41,9 @@ export default function MasteryCheck({ lang, unitId, competency, level, items }:
 
   if (result !== null) {
     return (
-      <div ref={resultRef} tabIndex={-1} role="status" class={`rounded-lg border p-5 ${result ? 'border-green-700 bg-green-50' : 'border-amber-600 bg-amber-50'}`}>
+      <div ref={resultRef} tabIndex={-1} role="status" class={`rounded-lg border p-5 ${result ? 'border-ok bg-ok-soft' : 'border-note bg-note-soft'}`}>
         <p class="mb-3 font-semibold">{result ? t(lang, 'mastery.passed') : t(lang, 'mastery.failed')}</p>
-        <a class="inline-block rounded bg-blue-800 min-h-11 px-4 py-2 font-semibold text-white" href={localizePath(lang, '/dashboard')}>
+        <a class="inline-block rounded-md bg-brand min-h-11 px-4 py-2 font-semibold text-on-brand" href={localizePath(lang, '/dashboard')}>
           {t(lang, 'placement.toDashboard')}
         </a>
         <SyncStatus lang={lang} status={status} onRetry={retry} />
@@ -55,7 +55,7 @@ export default function MasteryCheck({ lang, unitId, competency, level, items }:
     return (
       <button
         type="button"
-        class="rounded bg-blue-800 min-h-11 px-4 py-2 font-semibold text-white"
+        class="rounded-md bg-brand min-h-11 px-4 py-2 font-semibold text-on-brand"
         onClick={() => {
           const selected = selectMasteryItems(items, level, state.competencies[competency]) as QuizItem[];
           setQueue(selected);

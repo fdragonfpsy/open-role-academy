@@ -49,13 +49,13 @@ interface User {
 }
 
 const btn =
-  'inline-flex min-h-11 min-w-11 items-center justify-center rounded border border-blue-900 bg-blue-900 px-4 py-2 font-semibold text-white hover:bg-blue-800 disabled:opacity-60';
+  'inline-flex min-h-11 min-w-11 items-center justify-center rounded-md border border-brand-strong bg-brand-strong px-4 py-2 font-semibold text-on-brand hover:bg-brand disabled:opacity-60';
 const btnSecondary =
-  'inline-flex min-h-11 min-w-11 items-center justify-center rounded border border-slate-500 bg-white px-4 py-2 font-semibold text-slate-900 hover:bg-slate-100';
+  'inline-flex min-h-11 min-w-11 items-center justify-center rounded-md border border-line-strong bg-surface px-4 py-2 font-semibold text-ink hover:bg-sunken';
 const btnDanger =
-  'inline-flex min-h-11 min-w-11 items-center justify-center rounded border border-red-800 bg-red-800 px-4 py-2 font-semibold text-white hover:bg-red-700';
-const linkBtn = 'inline-flex min-h-11 items-center text-blue-800 underline underline-offset-4 hover:text-blue-950';
-const input = 'mt-1 block min-h-11 w-full rounded border border-slate-500 bg-white px-3 py-2';
+  'inline-flex min-h-11 min-w-11 items-center justify-center rounded-md border border-danger bg-danger px-4 py-2 font-semibold text-on-brand hover:bg-danger-strong';
+const linkBtn = 'inline-flex min-h-11 items-center text-brand underline underline-offset-4 hover:text-brand-strong';
+const input = 'mt-1 block min-h-11 w-full rounded-md border border-line-strong bg-surface px-3 py-2';
 
 const fmt = (s: string, vars: Record<string, string>) => s.replace(/\{(\w+)\}/g, (_, k: string) => vars[k] ?? '');
 const dismissKey = (uid: string) => `open-role-academy.import-dismissed.${uid}`;
@@ -125,7 +125,7 @@ function Field(props: {
         onInput={(e) => props.onInput((e.currentTarget as HTMLInputElement).value)}
       />
       {props.hint && (
-        <p id={`${props.id}-hint`} class="mt-1 text-sm text-slate-700">
+        <p id={`${props.id}-hint`} class="mt-1 text-sm text-muted">
           {props.hint}
         </p>
       )}
@@ -485,7 +485,7 @@ export default function AccountPanel({ lang, roles }: Props) {
       {busy ? t(lang, 'auth.busy') : t(lang, key)}
     </button>
   );
-  const spamHint = <p class="mt-2 rounded border border-amber-600 bg-amber-50 p-3">{t(lang, 'auth.sent.spam')}</p>;
+  const spamHint = <p class="mt-2 rounded-md border border-note bg-note-soft p-3">{t(lang, 'auth.sent.spam')}</p>;
   const emailField = (
     <Field id="auth-email" label={t(lang, 'auth.email')} type="email" autocomplete="email" value={email} onInput={setEmail} invalid={errorField === 'auth-email'} />
   );
@@ -503,7 +503,7 @@ export default function AccountPanel({ lang, roles }: Props) {
   const levelLabel = (l: string) => t(lang, `level.${l}` as UiKey);
   const fieldError = (f: ProfileField) =>
     profileErrors[f] ? (
-      <p id={`profile-${f}-err`} class="mt-1 text-red-900">
+      <p id={`profile-${f}-err`} class="mt-1 text-danger">
         {t(lang, profileErrors[f] as UiKey)}
       </p>
     ) : null;
@@ -513,20 +513,20 @@ export default function AccountPanel({ lang, roles }: Props) {
       <input id={id} type="radio" name={name} value={value} checked={checked} aria-invalid={invalid ? 'true' : undefined} class="mt-2.5 h-6 w-6 shrink-0" onChange={onPick} />
       <label for={id} class="min-h-11 py-2">
         {label}
-        {hint && <span class="block text-sm text-slate-700">{hint}</span>}
+        {hint && <span class="block text-sm text-muted">{hint}</span>}
       </label>
     </div>
   );
 
   const profileSection = () => (
-    <section class="mb-6 rounded border border-slate-400 p-4" aria-labelledby="profile-h">
+    <section class="mb-6 rounded-md border border-line-strong p-4" aria-labelledby="profile-h">
       <h3 id="profile-h" ref={profileHeadingRef} tabIndex={-1} class="mb-2 text-lg font-semibold outline-none focus:underline">
         {t(lang, 'profile.title')}
       </h3>
       {editing ? (
         <form noValidate onSubmit={onProfileSave} class="space-y-5" aria-describedby="profile-minimal">
           <p>{t(lang, 'profile.intro')}</p>
-          <p id="profile-minimal" class="rounded border border-slate-400 bg-slate-50 p-3 text-sm">
+          <p id="profile-minimal" class="rounded-md border border-line-strong bg-paper p-3 text-sm">
             {t(lang, 'profile.minimal')}
           </p>
           <div>
@@ -563,7 +563,7 @@ export default function AccountPanel({ lang, roles }: Props) {
             <label for="profile-goal" class="block font-medium">
               {t(lang, 'profile.goal')}
             </label>
-            <p id="profile-goal-hint" class="text-sm text-slate-700">
+            <p id="profile-goal-hint" class="text-sm text-muted">
               {t(lang, 'profile.goal.hint')}
             </p>
             <textarea
@@ -576,7 +576,7 @@ export default function AccountPanel({ lang, roles }: Props) {
               aria-describedby={describedBy('goal', 'profile-goal-hint profile-goal-count ')}
               onInput={(e) => setField('goal', (e.currentTarget as HTMLTextAreaElement).value)}
             />
-            <p id="profile-goal-count" class={`mt-1 text-sm ${goalLength(draft.goal.trim()) > GOAL_MAX ? 'font-semibold text-red-900' : 'text-slate-700'}`}>
+            <p id="profile-goal-count" class={`mt-1 text-sm ${goalLength(draft.goal.trim()) > GOAL_MAX ? 'font-semibold text-danger' : 'text-muted'}`}>
               {fmt(t(lang, 'profile.goal.count'), { n: String(goalLength(draft.goal)), max: String(GOAL_MAX) })}
             </p>
             {fieldError('goal')}
@@ -599,7 +599,7 @@ export default function AccountPanel({ lang, roles }: Props) {
               aria-describedby={describedBy('weeklyMinutes', 'profile-minutes-hint ')}
               onInput={(e) => setField('weeklyMinutes', (e.currentTarget as HTMLInputElement).value)}
             />
-            <p id="profile-minutes-hint" class="mt-1 text-sm text-slate-700">
+            <p id="profile-minutes-hint" class="mt-1 text-sm text-muted">
               {t(lang, 'profile.minutes.hint')}
             </p>
             <div class="mt-1 flex flex-wrap gap-2">
@@ -695,7 +695,7 @@ export default function AccountPanel({ lang, roles }: Props) {
           <>
             {emailField}
             <Field id="auth-password" label={t(lang, 'auth.password')} type="password" autocomplete="new-password" value={password} onInput={setPassword} hint={t(lang, 'auth.passwordHint')} invalid={errorField === 'auth-password'} />
-            <p class="text-sm text-slate-700">
+            <p class="text-sm text-muted">
               {t(lang, 'auth.signUp.consent')}{' '}
               <a class="underline" href={localizePath(lang, '/privacy')}>
                 {t(lang, 'auth.signUp.privacyLink')}
@@ -768,7 +768,7 @@ export default function AccountPanel({ lang, roles }: Props) {
         {heading('auth.me.title')}
         <p class="mb-6">{fmt(t(lang, 'auth.me.signedInAs'), { email: user?.email ?? '' })}</p>
         {offer && (
-          <section class="mb-6 rounded border border-blue-800 bg-blue-50 p-4" aria-labelledby="auth-import-h">
+          <section class="mb-6 rounded-md border border-brand bg-brand-soft p-4" aria-labelledby="auth-import-h">
             <h3 id="auth-import-h" class="mb-2 text-lg font-semibold">
               {t(lang, 'auth.import.title')}
             </h3>
@@ -805,7 +805,7 @@ export default function AccountPanel({ lang, roles }: Props) {
             {t(lang, 'auth.me.signOut')}
           </button>
         </div>
-        <section class="rounded border border-red-800 p-4" aria-labelledby="auth-delete-h">
+        <section class="rounded-md border border-danger p-4" aria-labelledby="auth-delete-h">
           <h3 id="auth-delete-h" class="mb-2 text-lg font-semibold">
             {t(lang, 'auth.delete.title')}
           </h3>
@@ -825,10 +825,10 @@ export default function AccountPanel({ lang, roles }: Props) {
   return (
     <div class="max-w-xl">
       <div role="alert" id="auth-error" class="mb-4 empty:hidden">
-        {error && <p class="rounded border border-red-800 bg-red-50 p-3 text-red-900">{t(lang, error)}</p>}
+        {error && <p class="rounded-md border border-danger bg-danger-soft p-3 text-danger">{t(lang, error)}</p>}
       </div>
       <div role="status" class="mb-4 empty:hidden">
-        {info && <p class="rounded border border-green-800 bg-green-50 p-3 text-green-900">{info}</p>}
+        {info && <p class="rounded-md border border-ok bg-ok-soft p-3 text-ok">{info}</p>}
       </div>
       {body}
     </div>
