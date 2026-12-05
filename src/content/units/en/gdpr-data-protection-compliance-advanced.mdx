@@ -9,6 +9,9 @@ objectives:
 - Explain the role of the data protection officer and supervisory authorities and how to document accountability.
 minutes: 25
 resources:
+- gesetze-bdsg-38
+- youreurope-data-protection-gdpr
+- edps-data-protection-explained-videos
 - wikipedia-de-datenschutzbeauftragter
 - wikipedia-data-protection-officer
 - wikipedia-de-bundesdatenschutzgesetz
@@ -16,6 +19,18 @@ resources:
 - eurlex-de-dsgvo-verordnung-2016-679
 status: ai-draft
 sources:
+- title: 'Bundesdatenschutzgesetz, § 38'
+  author: Bundesministerium der Justiz
+  url: https://www.gesetze-im-internet.de/bdsg_2018/__38.html
+  license: free-access
+  licenseUrl: https://www.gesetze-im-internet.de/bdsg_2018/__38.html
+  usage: cited
+- title: 'Your Europe: Data protection under GDPR'
+  author: European Union
+  url: https://europa.eu/youreurope/business/governance-and-sustainability/digital-and-data-compliance/data-protection-gdpr/index_en.htm
+  license: free-access
+  licenseUrl: https://europa.eu/youreurope/business/governance-and-sustainability/digital-and-data-compliance/data-protection-gdpr/index_en.htm
+  usage: cited
 - title: Datenschutzbeauftragter
   author: Wikipedia contributors
   url: https://de.wikipedia.org/wiki/Datenschutzbeauftragter
@@ -50,40 +65,35 @@ sources:
 
 ## Why this matters
 
-As a lead you organise data protection so that it works under pressure: new projects, incidents, audits. This unit covers the management instruments of the GDPR at concept level. This unit is education, not legal advice. It describes concepts for Germany and the EU only, with no section numbers, deadlines or amounts; check the current official texts and involve legal counsel for individual cases.
+As a lead you organise data protection so that it works under pressure: new projects, incidents, audits. This unit covers the management instruments of the GDPR. It is education, not legal advice: check the current official texts and involve your data protection officer or counsel for individual cases.
 
-## Data protection impact assessment
+## Data protection impact assessment (Art. 35–36 GDPR)
 
-Where processing is likely to result in a high risk to people's rights and freedoms, the regulation requires an impact assessment (DPIA) before the processing starts. At concept level it contains a description of the processing and its purposes, an assessment of necessity and proportionality, an assessment of the risks to the persons, and the measures planned to address them. Supervisory authorities publish lists of processing types for which a DPIA is required; consult your authority's current lists rather than relying on memory. Where residual risk stays high, the regulation provides for consulting the authority.
+Where processing is likely to result in a high risk to people's rights and freedoms, the controller must carry out a data protection impact assessment (DPIA) before the processing starts (Art. 35(1)). It is required in particular for systematic and extensive evaluation of people based on automated processing, including profiling, with legal or similarly significant effects; for large-scale processing of special categories or criminal-offence data; and for large-scale systematic monitoring of publicly accessible areas (Art. 35(3)). Supervisory authorities publish lists of further cases (Art. 35(4)); check your authority's current list.
 
-## Handling a personal data breach
+A DPIA contains at least a description of the processing and its purposes, an assessment of necessity and proportionality, an assessment of the risks to the persons, and the measures planned to address them (Art. 35(7)). If it shows a high risk that the planned measures do not reduce, the controller must consult the supervisory authority before starting (Art. 36(1)).
 
-A breach is a security incident leading to accidental or unlawful destruction, loss, alteration, unauthorised disclosure of or access to personal data. Stages, in concept: detect and contain; assess the risk to persons; decide on notification of the supervisory authority and of the affected persons according to the regulation (check the conditions and deadlines in the text itself); document every breach, including those not reported; learn and improve. Agree beforehand who decides and who is reachable, because clocks can start before you know all the facts.
+## Handling a personal data breach (Art. 33–34 GDPR)
 
-## The data protection officer
+A personal data breach is a breach of security leading to accidental or unlawful destruction, loss, alteration, unauthorised disclosure of or access to personal data (Art. 4(12)). The controller must notify the supervisory authority without undue delay and, where feasible, within **72 hours** of becoming aware of it, unless the breach is unlikely to result in a risk to people; a later notification must give reasons for the delay (Art. 33(1)). A processor must tell the controller without undue delay (Art. 33(2)). If the breach is likely to result in a high risk, the affected persons must also be told without undue delay (Art. 34(1)). Every breach is documented, including those not reported (Art. 33(5)).
 
-The regulation requires a data protection officer (DPO) in certain situations, and German law adds conditions of its own (see the German article on the Datenschutzbeauftragter and the BDSG article). The DPO advises, monitors compliance, cooperates with the authority and acts as contact point. The role must be able to act independently and should not be given tasks that cause a conflict of interest. The organisation stays responsible for compliance; the DPO does not take over the controller's duties.
+Stages: detect and contain; assess the risk; decide on notification; document; learn. Agree beforehand who decides and who is reachable, because the 72 hours run from awareness, often before you know all the facts.
 
-## Supervisory authorities
+## The data protection officer (Art. 37–39 GDPR, § 38 BDSG)
 
-Independent authorities supervise application of the GDPR. In Germany the competent authority depends on the organisation and the federal state, so identify yours before an incident. Authorities can investigate, issue orders and impose sanctions; the regulation text governs the details.
+A DPO is mandatory for public bodies, and where core activities involve large-scale regular and systematic monitoring of people or large-scale processing of special categories (Art. 37(1)). Germany adds a rule for private bodies: a DPO is required if, as a rule, at least 20 persons are constantly engaged in automated processing of personal data, and regardless of headcount where processing requires a DPIA or data are processed commercially for transfer or for market or opinion research (§ 38(1) BDSG). The DPO advises, monitors compliance, advises on DPIAs and cooperates with the authority (Art. 39(1)); receives no instructions on these tasks, may not be dismissed or penalised for performing them and reports to the highest management level (Art. 38(3)); and may have other tasks only without a conflict of interests (Art. 38(6)). The organisation stays responsible for compliance.
 
-## Joint controllers and transfers
+## Joint controllers, transfers and sanctions
 
-Where two parties jointly decide purposes and means, they are joint controllers and must agree how to share duties. Transfers of personal data to countries outside the EU/EEA need an additional legal mechanism; do not assume that a vendor's location or assurance is enough, and ask counsel.
-
-## Accountability in practice
-
-Keep evidence: the record of processing activities, DPIAs, processor agreements, breach log, training records, decisions and reasons. Review them regularly and assign owners.
+Joint controllers must set out their respective responsibilities in an arrangement, whose essence is made available to the persons concerned (Art. 26). Transfers to countries outside the EU/EEA are allowed only under the conditions of Chapter V, so that the level of protection is not undermined (Art. 44); do not rely on a vendor's assurance alone. Fines can reach EUR 10 million or 2 % of worldwide annual turnover for breaches such as Art. 25–39 duties, and EUR 20 million or 4 % for breaches of the principles, lawful bases, data subject rights or transfer rules, whichever is higher (Art. 83(4), (5)).
 
 ## Worked example
 
-Illustration only; invented company and project. A team plans a new tool that analyses employees' work patterns. You ask: is high risk likely? You do not answer alone: you start a DPIA, involve the DPO and the works council as relevant, check the authority's current lists, log the decision with reasons and set a review date.
+Illustration only; invented company and project. A team plans a tool that scores employees' work patterns. Systematic evaluation with significant effects points to a DPIA. You start one with the DPO, involve the works council as relevant, check the authority's list, log the decision with reasons and set a review date.
 
 ## Key takeaways
 
-- A DPIA is required before processing likely to result in high risk; use the authority's current lists.
-- Breach handling is detect, assess, decide on notification, document and learn; check conditions and deadlines in the regulation text.
-- The DPO advises and monitors independently; responsibility stays with the organisation.
-- Joint controllers and third-country transfers need counsel.
-- This unit is education, not legal advice. It describes concepts for Germany and the EU only, with no section numbers, deadlines or amounts; check the current official texts and involve legal counsel for individual cases.
+- DPIA before likely high-risk processing (Art. 35); consult the authority if high risk remains (Art. 36).
+- Breach: authority within 72 hours where feasible unless no risk; persons if high risk; document every breach.
+- DPO duties come from Art. 37 GDPR and, in Germany, § 38 BDSG (20 persons); the DPO acts independently.
+- Joint controllers need an arrangement; transfers need a Chapter V basis; fines reach EUR 20 million or 4 %.

@@ -5,214 +5,214 @@ items:
   difficulty: 900
   type: single
   stem:
-    en: Which of the following is generally personal data?
-    de: Welches der folgenden Beispiele sind grundsätzlich personenbezogene Daten?
+    en: Which of these is personal data under the GDPR?
+    de: Was davon sind personenbezogene Daten im Sinne der DSGVO?
   options:
-  - en: An email address that identifies a named employee
-    de: Eine E-Mail-Adresse, die eine namentlich bekannte Mitarbeiterin identifiziert
+  - en: A customer number that the support team can look up to find the customer's name
+    de: Eine Kundennummer, über die das Support-Team den Namen der Kundin nachschlagen kann
     correct: true
-  - en: The total sales figure of a company over a whole financial year
-    de: Die Gesamtumsatzzahl eines Unternehmens über ein ganzes Geschäftsjahr
+  - en: The total revenue of a company in one financial year, published in its annual report
+    de: Der Gesamtumsatz eines Unternehmens in einem Geschäftsjahr, veröffentlicht im Jahresbericht
     correct: false
-  - en: A fully anonymised statistic that cannot be linked back to any person
-    de: Eine vollständig anonymisierte Statistik, die keiner Person mehr zugeordnet werden kann
+  - en: A statistic on average order value, anonymised so that no person can be identified from it
+    de: Eine Statistik zum durchschnittlichen Bestellwert, so anonymisiert, dass keine Person daraus erkennbar ist
     correct: false
-  - en: The name of a software product that the company buys from a vendor
-    de: Der Name eines Softwareprodukts, das das Unternehmen von einem Anbieter kauft
+  - en: The product name of a software tool that the company licenses from a vendor
+    de: Der Produktname eines Software-Tools, das das Unternehmen bei einem Anbieter lizenziert
     correct: false
   explanation:
-    en: Personal data is information relating to an identified or identifiable person. Aggregated or anonymised data without such a link is not.
-    de: Personenbezogene Daten sind Informationen, die sich auf eine identifizierte oder identifizierbare Person beziehen. Aggregierte oder anonymisierte Daten ohne diesen Bezug sind es nicht.
-  source: https://de.wikipedia.org/wiki/Personenbezogene_Daten
+    en: Personal data is any information relating to an identified or identifiable natural person (Art. 4(1) GDPR). A number is enough if it can be linked to a person, as here. Company revenue and product names are not about a natural person, and truly anonymised statistics no longer identify anyone.
+    de: Personenbezogene Daten sind alle Informationen, die sich auf eine identifizierte oder identifizierbare natürliche Person beziehen (Art. 4 Nr. 1 DSGVO). Eine Nummer genügt, wenn sie sich einer Person zuordnen lässt, wie hier. Unternehmensumsatz und Produktnamen betreffen keine natürliche Person, und wirklich anonymisierte Statistiken identifizieren niemanden mehr.
+  source: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679
 - id: gd-f-roles
   level: foundation
   difficulty: 960
   type: single
   stem:
-    en: Who is the 'controller' under the GDPR?
-    de: Wer ist 'Verantwortlicher' im Sinne der DSGVO?
+    en: Your company uses an external payroll service. It calculates salaries following your instructions and for your purposes. Who is the controller?
+    de: Dein Unternehmen nutzt einen externen Lohnabrechnungsdienst. Er berechnet die Gehälter nach deinen Weisungen und für deine Zwecke. Wer ist Verantwortlicher?
   options:
-  - en: The party that decides on the purposes and means of processing
-    de: Die Stelle, die über Zwecke und Mittel der Verarbeitung entscheidet
+  - en: Your company, because it decides on the purposes and means of the processing
+    de: Dein Unternehmen, weil es über Zwecke und Mittel der Verarbeitung entscheidet
     correct: true
-  - en: The person whose personal data is being processed in the case
-    de: Die Person, deren personenbezogene Daten im Fall verarbeitet werden
+  - en: The payroll service, because it holds the data and runs the calculation
+    de: Der Lohnabrechnungsdienst, weil er die Daten hält und die Berechnung durchführt
     correct: false
-  - en: The supervisory authority that checks compliance in the member state
-    de: Die Aufsichtsbehörde, die im Mitgliedstaat die Einhaltung prüft
+  - en: The employees, because the salary data is about them and they can request it
+    de: Die Beschäftigten, weil die Gehaltsdaten sie betreffen und sie Auskunft verlangen können
     correct: false
-  - en: Any employee who has once opened a file that contains personal data
-    de: Jede Beschäftigte, die einmal eine Datei mit personenbezogenen Daten geöffnet hat
+  - en: The supervisory authority, because it oversees how the salary data is protected
+    de: Die Aufsichtsbehörde, weil sie überwacht, wie die Gehaltsdaten geschützt werden
     correct: false
   explanation:
-    en: The controller decides why and how data is processed. The person concerned is the data subject; a processor acts on the controller's instructions.
-    de: Der Verantwortliche entscheidet, warum und wie Daten verarbeitet werden. Die Person, auf die sich die Daten beziehen, ist die betroffene Person; ein Auftragsverarbeiter handelt nach Weisung des Verantwortlichen.
-  source: https://en.wikipedia.org/wiki/General_Data_Protection_Regulation
+    en: The controller decides on the purposes and means of processing (Art. 4(7) GDPR). A service that processes on your behalf and on your instructions is a processor (Art. 4(8)), even though it holds the data. The employees are the data subjects, and the authority supervises but does not control the processing.
+    de: Verantwortlicher ist, wer über Zwecke und Mittel der Verarbeitung entscheidet (Art. 4 Nr. 7 DSGVO). Ein Dienst, der in deinem Auftrag und nach deinen Weisungen verarbeitet, ist Auftragsverarbeiter (Art. 4 Nr. 8), auch wenn er die Daten hält. Die Beschäftigten sind betroffene Personen, und die Behörde beaufsichtigt, steuert die Verarbeitung aber nicht.
+  source: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679
 - id: gd-f-principle
   level: foundation
   difficulty: 1030
   type: single
   stem:
-    en: Contact data collected for a service contract is later wanted for an unrelated marketing idea. Which principle is most directly relevant?
-    de: Kontaktdaten, die für einen Dienstleistungsvertrag erhoben wurden, sollen später für eine ganz andere Marketingidee genutzt werden. Welcher Grundsatz ist am ehesten einschlägig?
+    en: Contact data collected to deliver a service is later wanted for an unrelated marketing campaign. Which principle should you check first?
+    de: Kontaktdaten, die zur Erbringung einer Dienstleistung erhoben wurden, sollen später für eine fremde Marketingaktion genutzt werden. Welchen Grundsatz prüfst du zuerst?
   options:
-  - en: Purpose limitation
-    de: Zweckbindung
+  - en: 'Purpose limitation: is the new purpose compatible with the one the data was collected for?'
+    de: 'Zweckbindung: Ist der neue Zweck mit dem vereinbar, für den die Daten erhoben wurden?'
     correct: true
-  - en: Storage limitation
-    de: Speicherbegrenzung
+  - en: 'Storage limitation: has the data been kept longer than the original service contract actually required?'
+    de: 'Speicherbegrenzung: Wurden die Daten länger aufbewahrt, als der Dienstleistungsvertrag erforderte?'
     correct: false
-  - en: Integrity and confidentiality
-    de: Integrität und Vertraulichkeit
+  - en: 'Accuracy: are the contact details still correct and up to date for the campaign?'
+    de: 'Richtigkeit: Sind die Kontaktdaten für die Aktion noch korrekt und aktuell?'
     correct: false
-  - en: Accuracy of the stored data
-    de: Richtigkeit der gespeicherten Daten
+  - en: 'Integrity and confidentiality: is the marketing tool secure enough for the contact data?'
+    de: 'Integrität und Vertraulichkeit: Ist das Marketing-Tool sicher genug für die Kontaktdaten?'
     correct: false
   explanation:
-    en: Data collected for specified purposes should not be used in ways incompatible with them. Check whether the new purpose is compatible.
-    de: Für festgelegte Zwecke erhobene Daten sollen nicht unvereinbar weiterverwendet werden. Prüfe, ob der neue Zweck vereinbar ist.
+    en: Art. 5(1)(b) GDPR requires data to be collected for specified purposes and not further processed in a way incompatible with them. Reuse for a new purpose raises this question first. Storage, accuracy and security also matter, but they do not answer whether the new use is allowed at all.
+    de: Art. 5 Abs. 1 Buchst. b DSGVO verlangt, dass Daten für festgelegte Zwecke erhoben und nicht in damit unvereinbarer Weise weiterverarbeitet werden. Eine Nutzung für einen neuen Zweck wirft zuerst diese Frage auf. Speicherdauer, Richtigkeit und Sicherheit zählen ebenfalls, beantworten aber nicht, ob die neue Nutzung überhaupt zulässig ist.
   source: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679
 - id: gd-p-basis
   level: practitioner
   difficulty: 1150
   type: single
   stem:
-    en: When should the lawful basis for a processing purpose be chosen and recorded?
-    de: Wann sollte die Rechtsgrundlage für einen Verarbeitungszweck gewählt und dokumentiert werden?
+    en: A person asks for access to their data on 10 April. The request is complex, and your team needs more time. What does the GDPR require?
+    de: Eine Person verlangt am 10. April Auskunft über ihre Daten. Die Anfrage ist komplex, und dein Team braucht mehr Zeit. Was verlangt die DSGVO?
   options:
-  - en: Before the processing starts, separately for each purpose
-    de: Vor Beginn der Verarbeitung, getrennt für jeden Zweck
+  - en: Answer within one month; if you extend by up to two months, tell the person and the reasons within that month
+    de: Innerhalb eines Monats antworten; bei Verlängerung um bis zu zwei Monate die Person in diesem Monat mit Gründen informieren
     correct: true
-  - en: After the first complaint, once a person has asked how the data is used
-    de: Nach der ersten Beschwerde, sobald eine Person fragt, wie die Daten verwendet werden
+  - en: Answer within three months, because the regulation gives three months for complex requests right from the start
+    de: Innerhalb von drei Monaten antworten, weil die Verordnung für komplexe Anfragen schon von Anfang an drei Monate vorsieht
     correct: false
-  - en: Once per year, together for all purposes of the company in a single note
-    de: Einmal im Jahr, gemeinsam für alle Zwecke des Unternehmens in einer einzigen Notiz
+  - en: Answer within one month, after which the extension of two months applies automatically without notice
+    de: Innerhalb eines Monats antworten, danach gilt die Verlängerung um zwei Monate automatisch ohne Mitteilung
     correct: false
-  - en: Only when data is sent to another country outside the EU and the EEA
-    de: Nur wenn Daten in ein Land außerhalb der EU und des EWR übermittelt werden
+  - en: Answer when the review is finished, as long as you confirm receipt of the request within one month
+    de: Antworten, wenn die Prüfung fertig ist, solange du den Eingang der Anfrage innerhalb eines Monats bestätigst
     correct: false
   explanation:
-    en: A lawful basis is needed for each purpose, and the controller should be able to show it. Choose it before processing.
-    de: Für jeden Zweck braucht es eine Rechtsgrundlage, und der Verantwortliche soll sie nachweisen können. Wähle sie vor der Verarbeitung.
+    en: 'Art. 12(3) GDPR: answer without undue delay and in any event within one month of receipt. Where necessary, given complexity and number of requests, the period can be extended by two further months, but the person must be told about the extension and the reasons within one month. Three months is the outer limit, not the default; the extension is not automatic; and a receipt confirmation is not an answer.'
+    de: 'Art. 12 Abs. 3 DSGVO: unverzüglich, in jedem Fall innerhalb eines Monats nach Eingang antworten. Wenn nötig, mit Blick auf Komplexität und Anzahl der Anträge, kann die Frist um weitere zwei Monate verlängert werden, die Person ist aber innerhalb eines Monats über die Verlängerung und die Gründe zu informieren. Drei Monate sind die Obergrenze, nicht die Regel; die Verlängerung wirkt nicht automatisch; und eine Eingangsbestätigung ist keine Antwort.'
   source: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679
 - id: gd-p-consent
   level: practitioner
   difficulty: 1240
   type: single
   stem:
-    en: Which feature is part of valid consent?
-    de: Welches Merkmal gehört zu einer wirksamen Einwilligung?
+    en: 'A newsletter sign-up form has a pre-ticked box: "I agree to receive offers from partner companies." Unsubscribing requires a signed letter. What is the main problem?'
+    de: 'Ein Newsletter-Formular hat ein vorangekreuztes Kästchen: "Ich bin einverstanden, Angebote von Partnerunternehmen zu erhalten." Abmelden geht nur per unterschriebenem Brief. Was ist das Hauptproblem?'
   options:
-  - en: It is freely given, specific, informed and unambiguous
-    de: Sie ist freiwillig, für den bestimmten Fall, informiert und unmissverständlich
+  - en: A pre-ticked box is not an unambiguous act of consent, and withdrawing must be as easy as giving consent
+    de: Ein vorangekreuztes Kästchen ist keine unmissverständliche Einwilligung, und der Widerruf muss so einfach sein wie die Erteilung
     correct: true
-  - en: It is assumed from silence or from a pre-ticked box on the form
-    de: Sie wird aus Schweigen oder aus einem vorangekreuzten Kästchen im Formular abgeleitet
+  - en: The form is fine as long as the privacy notice names all partner companies somewhere on the company website
+    de: Das Formular ist in Ordnung, solange die Datenschutzerklärung die Partnerunternehmen irgendwo auf der Website nennt
     correct: false
-  - en: It is given once for all future purposes of the company in advance
-    de: Sie wird einmal für alle künftigen Zwecke des Unternehmens im Voraus erteilt
+  - en: The form is fine for consent, but the newsletter needs a contract basis because the person signed up
+    de: Für die Einwilligung ist das Formular in Ordnung, aber der Newsletter braucht eine Vertragsgrundlage, weil sich die Person angemeldet hat
     correct: false
-  - en: It can only be withdrawn through a lengthy written procedure by post
-    de: Sie kann nur über ein aufwendiges schriftliches Verfahren per Post widerrufen werden
+  - en: A signed letter is a reasonable proof of identity, so the withdrawal process meets the requirements
+    de: Ein unterschriebener Brief ist ein angemessener Identitätsnachweis, daher erfüllt das Widerrufsverfahren die Anforderungen
     correct: false
   explanation:
-    en: Consent must be a clear, informed choice and withdrawal must be as easy as giving it. Pre-ticked boxes do not qualify.
-    de: Eine Einwilligung muss eine klare, informierte Entscheidung sein, und der Widerruf muss so einfach sein wie die Erteilung. Vorangekreuzte Kästchen genügen nicht.
+    en: Consent must be a freely given, specific, informed and unambiguous indication of wishes by a statement or clear affirmative action (Art. 4(11) GDPR); a pre-ticked box is not an action of the person (EDPB guidelines on consent). Withdrawal must be as easy as giving consent (Art. 7(3)). Naming partners elsewhere does not fix this, a sign-up is not a contract that requires partner offers, and a letter makes withdrawal harder than consent.
+    de: Eine Einwilligung ist eine freiwillige, für den bestimmten Fall, informiert und unmissverständlich abgegebene Willensbekundung durch Erklärung oder eindeutige bestätigende Handlung (Art. 4 Nr. 11 DSGVO); ein vorangekreuztes Kästchen ist keine Handlung der Person (EDSA-Leitlinien zur Einwilligung). Der Widerruf muss so einfach sein wie die Erteilung (Art. 7 Abs. 3). Partner anderswo zu nennen heilt das nicht, eine Anmeldung ist kein Vertrag, der Partnerangebote erfordert, und ein Brief macht den Widerruf schwerer als die Einwilligung.
   source: https://www.edpb.europa.eu/system/files/documents/files/file1/edpb_guidelines_202005_consent_de.pdf
 - id: gd-p-processor
   level: practitioner
   difficulty: 1330
   type: single
   stem:
-    en: A cloud provider will process customer data on your behalf. What is needed?
-    de: Ein Cloud-Anbieter soll in deinem Auftrag Kundendaten verarbeiten. Was ist nötig?
+    en: Your cloud provider, a processor under a signed Art. 28 contract, wants to move part of the service to a new sub-processor. What does the GDPR require?
+    de: Dein Cloud-Anbieter, Auftragsverarbeiter mit unterschriebenem Vertrag nach Art. 28, will einen Teil des Dienstes an einen neuen Unterauftragsverarbeiter geben. Was verlangt die DSGVO?
   options:
-  - en: A written processing agreement that fixes the processor's duties and your instructions
-    de: Ein schriftlicher Auftragsverarbeitungsvertrag, der Pflichten des Anbieters und deine Weisungen festlegt
+  - en: Your prior specific or general written authorisation; under a general one you must be told and able to object
+    de: Deine vorherige gesonderte oder allgemeine schriftliche Genehmigung; bei allgemeiner Genehmigung Information und Widerspruchsmöglichkeit
     correct: true
-  - en: Nothing, because the provider takes over all responsibility once data is uploaded
-    de: Nichts, weil der Anbieter mit dem Hochladen die gesamte Verantwortung übernimmt
+  - en: Nothing further, because the existing contract with the provider already covers any sub-processor it chooses
+    de: Nichts weiter, weil der bestehende Vertrag mit dem Anbieter bereits jeden Unterauftragnehmer abdeckt, den der Anbieter später auswählt
     correct: false
-  - en: Only a verbal assurance from the sales contact that the provider is secure
-    de: Nur eine mündliche Zusicherung der Vertriebskontakts, dass der Anbieter sicher ist
+  - en: A new consent from each customer whose data will be processed by the sub-processor
+    de: Eine neue Einwilligung jeder Kundin und jedes Kunden, deren Daten der Unterauftragnehmer verarbeitet
     correct: false
-  - en: A consent form signed by every employee of your company who uses the service
-    de: Eine Einwilligung, die jede Beschäftigte deines Unternehmens unterschreibt, die den Dienst nutzt
+  - en: A notification to the supervisory authority before the sub-processor starts its work
+    de: Eine Meldung an die Aufsichtsbehörde, bevor der Unterauftragnehmer seine Arbeit aufnimmt
     correct: false
   explanation:
-    en: When a processor works for you, the regulation requires a contract with defined content. The controller stays responsible.
-    de: Arbeitet ein Auftragsverarbeiter für dich, verlangt die Verordnung einen Vertrag mit festgelegtem Inhalt. Der Verantwortliche bleibt verantwortlich.
-  source: https://de.wikipedia.org/wiki/Auftragsverarbeitung
+    en: 'Art. 28(2) GDPR: a processor may engage another processor only with the controller''s prior specific or general written authorisation; with a general authorisation it must inform the controller of changes so the controller can object. The original contract does not authorise just any sub-processor. Customer consent is not the mechanism here, and there is no general duty to notify the authority.'
+    de: 'Art. 28 Abs. 2 DSGVO: Ein Auftragsverarbeiter darf einen weiteren Auftragsverarbeiter nur mit vorheriger gesonderter oder allgemeiner schriftlicher Genehmigung des Verantwortlichen einsetzen; bei einer allgemeinen Genehmigung muss er über Änderungen informieren, damit der Verantwortliche widersprechen kann. Der ursprüngliche Vertrag genehmigt nicht jeden beliebigen Unterauftragnehmer. Die Einwilligung der Kundschaft ist hier nicht das Mittel, und eine allgemeine Meldepflicht an die Behörde gibt es nicht.'
+  source: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679
 - id: gd-a-dpia
   level: advanced
   difficulty: 1480
   type: single
   stem:
-    en: When is a data protection impact assessment (DPIA) considered?
-    de: Wann kommt eine Datenschutz-Folgenabschätzung (DSFA) in Betracht?
+    en: A team wants to roll out software that scores employees' productivity from activity logs and feeds the score into bonus decisions. As lead, what is your assessment?
+    de: Ein Team will Software einführen, die die Produktivität von Beschäftigten aus Aktivitätsprotokollen bewertet und den Wert in Bonusentscheidungen einfließen lässt. Wie bewertest du das als Leitung?
   options:
-  - en: Before processing that is likely to result in a high risk to people
-    de: Vor einer Verarbeitung, die voraussichtlich ein hohes Risiko für Personen mit sich bringt
+  - en: 'A DPIA before rollout: systematic evaluation with significant effects points to high risk; involve the DPO and works council as relevant'
+    de: 'Vor der Einführung eine DSFA: Systematische Bewertung mit erheblicher Wirkung deutet auf hohes Risiko; Datenschutzbeauftragte und bei Bedarf Betriebsrat einbeziehen'
     correct: true
-  - en: After a breach, as a replacement for notifying the authority and persons
-    de: Nach einer Verletzung, als Ersatz für die Meldung an Behörde und Betroffene
+  - en: No DPIA, because employee data processed for HR purposes is covered by the employment contract
+    de: Keine DSFA, weil Beschäftigtendaten für Personalzwecke durch den Arbeitsvertrag abgedeckt sind
     correct: false
-  - en: For every processing activity, however small and however low the risk is
-    de: Für jede Verarbeitungstätigkeit, egal wie klein und wie gering das Risiko ist
+  - en: Start the rollout and run a DPIA within the first months, once real data shows how risky the scoring is
+    de: Mit der Einführung beginnen und in den ersten Monaten eine DSFA durchführen, sobald echte Daten zeigen, wie riskant die Bewertung ist
     correct: false
-  - en: Only when the controller has appointed a data protection officer for the unit
-    de: Nur wenn der Verantwortliche eine Datenschutzbeauftragte für den Bereich benannt hat
+  - en: A DPIA is needed, but because a DPO exists the DPO carries it out and decides on the rollout
+    de: Eine DSFA ist nötig, aber weil es Datenschutzbeauftragte gibt, führen diese sie durch und entscheiden über die Einführung
     correct: false
   explanation:
-    en: A DPIA is a risk assessment done before high-risk processing. Authorities publish lists; check your authority's current ones.
-    de: Eine DSFA ist eine Risikobewertung vor einer Verarbeitung mit hohem Risiko. Behörden veröffentlichen Listen; prüfe die aktuellen deiner Behörde.
+    en: 'Art. 35(1) and (3)(a) GDPR: a DPIA is required before processing likely to result in high risk, in particular systematic and extensive evaluation of personal aspects based on automated processing with legal or similarly significant effects, which bonus decisions are. A contract basis does not remove the DPIA duty. Running it after rollout reverses the order. The DPO advises on the DPIA (Art. 39(1)(c)); the controller carries it out and decides.'
+    de: 'Art. 35 Abs. 1 und Abs. 3 Buchst. a DSGVO: Eine DSFA ist vor einer Verarbeitung mit voraussichtlich hohem Risiko nötig, insbesondere bei systematischer und umfassender Bewertung persönlicher Aspekte auf Grundlage automatisierter Verarbeitung mit rechtlicher oder ähnlich erheblicher Wirkung, und Bonusentscheidungen haben eine solche Wirkung. Eine vertragliche Grundlage beseitigt die DSFA-Pflicht nicht. Sie nach der Einführung durchzuführen, kehrt die Reihenfolge um. Datenschutzbeauftragte beraten zur DSFA (Art. 39 Abs. 1 Buchst. c); durchführen und entscheiden muss der Verantwortliche.'
   source: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679
 - id: gd-a-breach
   level: advanced
   difficulty: 1550
   type: single
   stem:
-    en: A laptop with customer data is lost. What is the sound first approach?
-    de: Ein Laptop mit Kundendaten geht verloren. Was ist der sinnvolle erste Ansatz?
+    en: On Monday 9:00 your team learns that an unencrypted laptop with customer names, addresses and bank details was stolen on Saturday. What should you plan for?
+    de: Am Montag um 9 Uhr erfährt dein Team, dass am Samstag ein unverschlüsselter Laptop mit Namen, Adressen und Bankdaten von Kundschaft gestohlen wurde. Womit planst du?
   options:
-  - en: Contain, assess the risk, check notification conditions in the regulation and document
-    de: Eindämmen, Risiko bewerten, Meldebedingungen in der Verordnung prüfen und dokumentieren
+  - en: Notify the authority without undue delay, where feasible within 72 hours of becoming aware; consider telling customers given likely high risk; document
+    de: Der Behörde unverzüglich melden, möglichst binnen 72 Stunden ab Kenntnis; wegen voraussichtlich hohen Risikos die Kundschaft benachrichtigen; dokumentieren
     correct: true
-  - en: Wait for a few weeks to see whether the laptop turns up before telling anyone
-    de: Einige Wochen abwarten, ob der Laptop auftaucht, bevor jemand informiert wird
+  - en: Notify the authority by Tuesday 9:00, because the 72 hours started with the theft on Saturday
+    de: Der Behörde bis Dienstag 9 Uhr melden, weil die 72 Stunden mit dem Diebstahl am Samstag begonnen haben
     correct: false
-  - en: Document it only if the authority has been notified, otherwise it is not recorded
-    de: Nur dokumentieren, wenn die Behörde benachrichtigt wurde, sonst bleibt es unprotokolliert
+  - en: Wait a few days for the police, since a notification is due only once the data has been misused
+    de: Einige Tage auf die Polizei warten, weil eine Meldung erst fällig ist, wenn die Daten missbraucht wurden
     correct: false
-  - en: Leave the decision to the finder, since the loss concerns only hardware assets
-    de: Die Entscheidung dem Finder überlassen, da der Verlust nur Hardware betrifft
+  - en: Notify the customers first; the authority needs a report only if customers complain to it
+    de: Zuerst die Kundschaft benachrichtigen; die Behörde braucht eine Meldung nur, wenn sich Kundschaft dort beschwert
     correct: false
   explanation:
-    en: Breach handling means detect, assess, decide on notification and document, including breaches that are not reported. Check deadlines in the regulation.
-    de: Der Umgang mit Verletzungen heißt erkennen, bewerten, Meldung entscheiden und dokumentieren, auch nicht gemeldete Fälle. Fristen im Verordnungstext prüfen.
+    en: 'Art. 33(1) GDPR: notify the authority without undue delay and, where feasible, within 72 hours after becoming aware of the breach, unless it is unlikely to result in a risk. The clock runs from awareness (Monday), not from the theft. Bank details on an unencrypted device suggest a high risk, so Art. 34 makes informing customers likely. Notification does not wait for proven misuse, and the authority duty does not depend on complaints. Document everything (Art. 33(5)).'
+    de: 'Art. 33 Abs. 1 DSGVO: der Behörde unverzüglich und möglichst binnen 72 Stunden nach Bekanntwerden melden, außer die Verletzung führt voraussichtlich nicht zu einem Risiko. Die Frist läuft ab Kenntnis (Montag), nicht ab dem Diebstahl. Bankdaten auf einem unverschlüsselten Gerät deuten auf ein hohes Risiko, daher wird nach Art. 34 eine Benachrichtigung der Kundschaft wahrscheinlich. Die Meldung wartet nicht auf nachgewiesenen Missbrauch, und die Pflicht gegenüber der Behörde hängt nicht von Beschwerden ab. Alles dokumentieren (Art. 33 Abs. 5).'
   source: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679
 - id: gd-a-dpo
   level: advanced
   difficulty: 1620
   type: single
   stem:
-    en: Which statement about the data protection officer (DPO) is correct?
-    de: Welche Aussage über die oder den Datenschutzbeauftragten (DSB) ist richtig?
+    en: A German company with 35 office staff, all working daily with the CRM and email containing customer data, has no DPO. Its core activities involve no large-scale monitoring or special categories. What applies?
+    de: Ein deutsches Unternehmen mit 35 Büroangestellten, die alle täglich mit CRM und E-Mails mit Kundendaten arbeiten, hat keine Datenschutzbeauftragten. Die Kerntätigkeit umfasst weder umfangreiche Überwachung noch besondere Kategorien. Was gilt?
   options:
-  - en: The DPO advises and monitors independently, while the organisation stays responsible
-    de: Die DSB berät und überwacht unabhängig, während die Organisation verantwortlich bleibt
+  - en: A DPO is required under § 38(1) BDSG, as at least 20 persons are constantly engaged in automated processing
+    de: Nach § 38 Abs. 1 BDSG ist zu benennen, weil mindestens 20 Personen ständig mit automatisierter Verarbeitung beschäftigt sind
     correct: true
-  - en: The DPO takes over all legal responsibility for compliance from the controller
-    de: Die DSB übernimmt vom Verantwortlichen die gesamte rechtliche Verantwortung für die Einhaltung
+  - en: No DPO is required, because Art. 37 GDPR applies to public bodies and large-scale monitoring or special categories
+    de: Keine Benennungspflicht, weil Art. 37 DSGVO nur für Behörden sowie für umfangreiche Überwachung oder besondere Kategorien gilt
     correct: false
-  - en: The DPO decides which purposes of processing the business may pursue this year
-    de: Die DSB entscheidet, welche Verarbeitungszwecke das Unternehmen in diesem Jahr verfolgen darf
+  - en: No DPO is required as long as the managing director takes on the DPO tasks in addition to running the business
+    de: Keine Benennungspflicht, solange die Geschäftsführung die Aufgaben der Datenschutzbeauftragten zusätzlich übernimmt
     correct: false
-  - en: The DPO is the supervisory authority's employee placed inside the company
-    de: Die DSB ist Beschäftigte der Aufsichtsbehörde und ins Unternehmen entsandt
+  - en: A DPO is required only once the company reaches 250 employees, the threshold the GDPR uses for its records duty
+    de: Eine Pflicht entsteht erst ab 250 Beschäftigten, der Schwelle, die die DSGVO für das Verzeichnis nutzt
     correct: false
   explanation:
-    en: The DPO is an advisory and monitoring role, independent in its tasks, and a contact point. Compliance duties stay with the controller.
-    de: Die DSB hat beratende und überwachende Aufgaben, ist darin unabhängig und Anlaufstelle. Die Pflichten zur Einhaltung bleiben beim Verantwortlichen.
-  source: https://de.wikipedia.org/wiki/Datenschutzbeauftragter
+    en: 'Art. 37(1) GDPR alone would not require a DPO here, but Germany adds § 38(1) BDSG: a DPO is required if, as a rule, at least 20 persons are constantly engaged in automated processing of personal data. A managing director doing the job would face a conflict of interests (Art. 38(6) GDPR), and the 250-employee figure belongs to the Art. 30(5) record exemption, not to the DPO duty.'
+    de: 'Art. 37 Abs. 1 DSGVO allein würde hier keine Benennung verlangen, aber Deutschland ergänzt § 38 Abs. 1 BDSG: Zu benennen ist, soweit in der Regel mindestens 20 Personen ständig mit der automatisierten Verarbeitung personenbezogener Daten beschäftigt sind. Übernähme die Geschäftsführung die Aufgabe, entstünde ein Interessenkonflikt (Art. 38 Abs. 6 DSGVO), und die Zahl 250 gehört zur Ausnahme beim Verzeichnis (Art. 30 Abs. 5), nicht zur Benennungspflicht.'
+  source: https://www.gesetze-im-internet.de/bdsg_2018/__38.html
