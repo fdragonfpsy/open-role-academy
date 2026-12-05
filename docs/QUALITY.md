@@ -6,7 +6,7 @@ Status values: `open`, `in-progress` (heartbeat of a running slice, see CLAUDE.m
 
 | # | Role | Competency | Status | Date | Facts fixed | Non-Wikipedia sources | Papers · videos | Items reworked | Human-review risk |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | legal-compliance | `legal-foundations-sources-of-law` | in-progress (partial 2026-12-04: editorial + items; fact-check and research in progress) | 2026-12-05 | 1 (de: regulations are applied, not transposed) | 0 (pending) | 0 · 0 (pending) | 6 | — |
+| 1 | legal-compliance | `legal-foundations-sources-of-law` | done | 2026-12-05 | 1 (2026-12-04, de: regulations are applied) + 2026-12-05: Art. 288 TFEU wording (decision addressees, opinions), ordinances issued by government/minister (not "authorities"), primacy = set aside not void; added verified Art. 20(3), 31, 72(3), 80(1) GG, § 134 BGB, § 31 BVerfGG, Art. 267 TFEU (#136) | 12 new (EUR-Lex ×2, Commission, gesetze-im-internet ×5, bpb ×2, EPRS, 1 paper) | 1 · 0 (no suitable video found, see knowledge note) | 6 (2026-12-04) + 4 explanations/sources (2026-12-05) | medium |
 | 2 | legal-compliance | `contract-law-basics` | open | | | |  | | |
 | 3 | legal-compliance | `gdpr-data-protection-compliance` | open | | | |  | | |
 | 4 | legal-compliance | `compliance-management-governance` | open | | | |  | | |

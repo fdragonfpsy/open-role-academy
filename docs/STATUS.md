@@ -1,5 +1,14 @@
 # Status
 
+## 2026-12-05 (quality agent, Sat evening) — row 1 done: legal-foundations-sources-of-law
+
+- Fact-check against official texts (TFEU Art. 288/267, GG Art. 20(3)/31/72(3)/80(1), BGB § 134, BVerfGG § 31; Art. 288/267 and Art. 31 read via legislation.gov.uk and bpb copies because EUR-Lex/gesetze pages were thin or blocked). #136 done for this competency: verified articles now stated and cited.
+- Units (en/de): Art. 288 wording incl. decisions/opinions; ordinances issued by government/minister under Art. 80 GG; Art. 72(3) GG exception; primacy of EU law from case law (Costa v ENEL, Declaration 17) with "set aside, not void"; advanced: Art. 267 TFEU, § 31 BVerfGG, PSPP 2020 as a risk pointer.
+- Research base: 12 new non-Wikipedia resources (1 open-access paper, 1 EPRS report); no suitable video found (knowledge note lists the rejected candidates). Knowledge note `docs/knowledge/legal-foundations-sources-of-law.md`; human-review row (medium).
+- Items: 4 explanations/sources updated (lf-f-regdir, lf-f-rank, lf-p-directive source, lf-a-caselaw source); weekly-review fixes kept.
+- Checks: lint, typecheck, 155 tests, validate:content (0 errors, 23 pre-existing warnings), build green.
+- Counts: roles 14 · competencies 130 · units 728 · items 1420 · resources 855
+
 ## 2026-12-05 (design agent, Sat 02:37) — D1 design foundation
 
 - Done: design direction and tokens (`docs/DESIGN.md` §6), default Tailwind palette removed and all components migrated to tokens, self-hosted Atkinson Hyperlegible Next (OFL, 2 woff2), new header (level-track mark, current-page bar, three-item mobile strip), footer, focus ring, dashboard level-track blocks, AI-draft label in violet `note`. New: `scripts/screenshots.mjs`, `tests/contrast.test.ts`, `docs/ASSETS.md`. No behaviour or content changes.
