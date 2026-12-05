@@ -2,6 +2,51 @@
 
 QA and project-management reports by the weekly review run (CLAUDE.md §13). Newest first.
 
+## 2026-12-05 — Weekly review #4 (scope: PRs #139–#147, merged 2026-11-28 to 2026-12-04)
+
+**Done this week (counts)**
+- 9 PRs merged: 1 weekly review (#139), 1 builder slice (#140, fixes #137), 1 partial quality slice (#146), 6 owner setup sessions (#141–#145, #147). 0 open, 0 started but not merged. Roadmap: 0 boxes ticked. Phases Q (quality, 14 tasks), L (learning design, 12) and D (design, 10) were added. Phase Q ledger: 0 of 130 rows done, 1 partial.
+- Content: unchanged at 14 roles · 130 competencies · 728 units · 1420 items · 843 resources. Tests 111 → 114 (validator: link-only videos, paper metadata).
+- CI: 9 PR runs + 1 link-check run, **0 failures**, `main` never red. Locally on `main`: lint, typecheck, 114 tests, validate:content (0 errors, 23 warnings, all absolute-word cues still waiting for Phase Q) and build all pass.
+
+**Runs (Berlin time)**
+| Run | PRs | Note |
+|---|---|---|
+| Sat 28 Nov, 02:15 | #139 | weekly review #3 |
+| Sun 29 Nov, 20:12 | #140 | builder, 1 slice (#137); nothing else open for the builder |
+| Mon 30 Nov – Thu 3 Dec | — | no output: the quality agent had no schedule yet (#138); builder off by design |
+| Fri 4 Dec, 16:44–20:48 | #141–#145, #147 | owner sessions (daytime, not routine runs) |
+| Fri 4 Dec, 20:20 | #146 | quality agent, first run: 1 partial slice, stopped (no web access, fixed the same evening in #147) |
+Every routine merge falls inside the §11 windows.
+
+**QA verdict: the week's changes are sound. The first quality slice improved the items, but it also added one legal claim that is wrong. It was written without web access.**
+Sampled: all 9 items of `legal-foundations-sources-of-law` (en+de), the practitioner unit (en) in full, the foundation unit diff (de), the focus fix (#140), and the schema, validator and i18n changes (#143). I checked the legal claims against gesetze-im-internet.de (Art. 72 GG, § 31 BVerfGG). I checked all 4 DigComp labels in use against the JRC DigComp 3.0 page.
+- Facts: **one error.** The new explanation of `lf-p-conflict` said "later over earlier only works between rules of the same rank". Art. 72(3) sentence 3 GG says that in the deviation areas (hunting, nature conservation, water management and others) the later law prevails between federal and state law. So one distractor ("state law prevails if passed after the federal law") was also true in those areas. **Fixed here:** new distractor (specific over general), and the explanation now cites Art. 31 GG and names the Art. 72(3) exception. `lf-a-caselaw` said German judgments "formally decide only the case". It now names the Federal Constitutional Court exception (§ 31 BVerfGG). The rest is correct: Art. 288 TFEU regulation and directive wording, lex specialis and lex posterior, contract below statute, steps of subsumption.
+- Items (§8/§14): 5 of the 6 reworked items are clearly better. The advanced items are now real review and judgement scenarios with teaching explanations. `lf-p-directive` still had two strawman distractors ("directives are never relevant", "companies never read implementing acts"). **Fixed here** with two plausible misconceptions (apply the directive text directly; wait for EU guidance) and a fuller explanation. The competency still has 0 validator warnings.
+- en/de: unit and items are parallel. German is natural and uses du-form. The "anzuwenden, nicht umzusetzen" fix is correct.
+- Licensing (§6): no new resources this week. The validator now enforces link-only videos and paper metadata. Good.
+- UI: #140 moves focus in `useLayoutEffect`, and e2e has no retry loops. That closes #137 properly. Resource formats are now translated on the unit page (en/de keys present).
+- DigComp 3.0: all labels (areas 1, 2 and 4; competences 1.1–1.3, 2.1, 2.4, 2.5, 4.1, 4.2) match the JRC page. This has been carried over since report #2 and is now closed.
+- Not checked: a full axe scan (no visual change this week).
+
+**Problems found**
+1. **Phase Q barely moved.** The first week had 1 partial competency out of 130. The cause was setup, not the agent: no schedule until 4 Dec (#138), then no web access (fixed in #147). The real pace starts tonight (Sat 20:07).
+2. **A fact was written without a source.** The quality agent could not open any source, but it still added a new legal rule in an explanation ("only between rules of the same rank"), and the rule was wrong. §14 already forbids new unsourced facts. The prompt keeps that rule; the agent must also apply it to explanations.
+3. The `source` of `lf-p-subsumption` points to the hierarchy-of-norms article, not to a source on subsumption (nit; the quality agent's research step for row 1 will replace it).
+4. The builder has no open tasks (#136 and #57 move with Phase Q per competency). Sunday builder runs will mostly be maintenance. This is fine.
+5. §12 model use still cannot be fully checked from git. The quality agent's commits name its model in the co-author line, which matches §14.
+
+**Changes made (this PR, `claude/pm-weekly-2026-12-05`)**
+- Items: `legal-foundations-sources-of-law` — `lf-p-conflict` (fact fix, Art. 72(3) GG, source now gesetze-im-internet.de), `lf-p-directive` (2 distractors, explanation), `lf-a-caselaw` (§ 31 BVerfGG hedge), en+de.
+- STATUS entry so that tonight's quality run knows row 1 items were changed.
+- No roadmap, check or script changes: nothing recurring needed a new check this week.
+
+**Recommendations for the owner**
+- Phase Q pace: judge it next week. 1 week = 6 quality evenings × max 3 = 18 competencies. At that rate the 130 rows take about 7–8 weeks.
+- Run windows: no change. Throughput this week was limited by setup, not by windows.
+- Still open: apply the Supabase migration (BLOCKERS); fill in the legal placeholders and the Cloudflare steps in `docs/LAUNCH.md`; delete the stale branch `claude/admiring-mayer-dn6uyq` (4th report in a row).
+- Compare this report with the plan's usage meter. Note what one 3-competency quality run costs, so the cap can be tuned.
+
 ## 2026-11-28 — Weekly review #3 (scope: PRs #109–#135, merged 2026-11-21 to 2026-11-27)
 
 **Done this week (counts)**
