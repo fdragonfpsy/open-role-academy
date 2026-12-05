@@ -1,5 +1,13 @@
 # Status
 
+## 2026-12-05 (quality agent, Sat evening) — row 2 done: contract-law-basics
+
+- Fact-check against gesetze-im-internet.de (BGB §§ 150, 305, 305b, 307, 309, 310, 437), buzer.de (§ 125), Rome I as adopted text, and the EUR-Lex summary of Brussels Ia. #136 and #57 are done for this competency: the disclaimer and the Wikipedia narration are gone, and the verified rules are stated and cited.
+- Correction: the practitioner unit implied the AGB control mostly protects consumers. Now it says that § 307 BGB also applies between businesses, while §§ 308–309 do not apply directly (§ 310(1)).
+- Research base: 12 new non-Wikipedia resources, including 1 open-access systematic review (Kelly & Chicksand 2024). No usable video: a DGS-only bpb clip was rejected and the English options are UK/US law. Knowledge note added; human-review row (high).
+- Items: all 9 rewritten (en/de). They are now scenarios with plausible distractors and explanations that teach why the wrong options are wrong. 0 validator warnings for this competency.
+- Counts: roles 14 · competencies 130 · units 728 · items 1420 · resources 866
+
 ## 2026-12-05 (quality agent, Sat evening) — row 1 done: legal-foundations-sources-of-law
 
 - Fact-check against official texts (TFEU Art. 288/267, GG Art. 20(3)/31/72(3)/80(1), BGB § 134, BVerfGG § 31; Art. 288/267 and Art. 31 read via legislation.gov.uk and bpb copies because EUR-Lex/gesetze pages were thin or blocked). #136 done for this competency: verified articles now stated and cited.
