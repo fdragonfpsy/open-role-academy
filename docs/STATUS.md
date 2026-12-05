@@ -1,5 +1,13 @@
 # Status
 
+## 2026-12-05 (quality agent, Sat evening) — row 3 done: gdpr-data-protection-compliance
+
+- Fact-check against the GDPR as adopted (legislation.gov.uk copy; EUR-Lex pages give agents navigation only) and BDSG § 38. #136/#57 done for this competency: the units now state Art. 6 bases, Art. 12(3) one month + two, Art. 28, Art. 30(5), Art. 33 72 hours, Art. 34, Art. 35/36, Art. 37–39, § 38 BDSG and the Art. 83 fine tiers.
+- Research base: 6 new non-Wikipedia resources, including the first video (EDPS "Data Protection ExPLAINed", en). The 2024 IEEE Access systematic review is not used yet (metadata unconfirmed). Knowledge note added (3-month refresh); human-review row (high).
+- Items: all 9 rewritten (en/de) as scenarios; validator warnings now 22 (the absolute-word warning for this competency is gone).
+- Counts: roles 14 · competencies 130 · units 728 · items 1420 · resources 872
+- Stop reason: 3 competencies done (CLAUDE.md §14 cap of 3 per run).
+
 ## 2026-12-05 (quality agent, Sat evening) — row 2 done: contract-law-basics
 
 - Fact-check against gesetze-im-internet.de (BGB §§ 150, 305, 305b, 307, 309, 310, 437), buzer.de (§ 125), Rome I as adopted text, and the EUR-Lex summary of Brussels Ia. #136 and #57 are done for this competency: the disclaimer and the Wikipedia narration are gone, and the verified rules are stated and cited.
