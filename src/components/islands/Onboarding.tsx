@@ -78,16 +78,16 @@ export default function Onboarding({ lang, roles, items }: Props) {
           begin(false);
         }}
       >
-        {hasExisting && <p class="rounded border border-amber-600 bg-amber-50 p-3">{t(lang, 'start.existing')}</p>}
+        {hasExisting && <p class="rounded-md border border-note bg-note-soft p-3">{t(lang, 'start.existing')}</p>}
         <fieldset>
           <legend class="mb-2 font-semibold">{t(lang, 'start.role')}</legend>
           <div class="space-y-2">
             {roles.map((r) => (
-              <label key={r.id} class="flex items-start gap-3 rounded border border-slate-300 p-3">
+              <label key={r.id} class="flex items-start gap-3 rounded-md border border-line p-3">
                 <input type="radio" name="role" class="mt-1" checked={roleId === r.id} onChange={() => setRoleId(r.id)} />
                 <span>
                   <span class="font-medium">{r.title}</span>
-                  <span class="block text-sm text-slate-700">{r.summary}</span>
+                  <span class="block text-sm text-muted">{r.summary}</span>
                 </span>
               </label>
             ))}
@@ -97,21 +97,21 @@ export default function Onboarding({ lang, roles, items }: Props) {
           <legend class="mb-2 font-semibold">{t(lang, 'start.level')}</legend>
           <div class="space-y-2">
             {LEVELS.map((l) => (
-              <label key={l} class="flex items-start gap-3 rounded border border-slate-300 p-3">
+              <label key={l} class="flex items-start gap-3 rounded-md border border-line p-3">
                 <input type="radio" name="level" class="mt-1" checked={level === l} onChange={() => setLevel(l)} />
                 <span>
                   <span class="font-medium">{t(lang, `level.${l}`)}</span>
-                  <span class="block text-sm text-slate-700">{t(lang, `level.${l}.hint`)}</span>
+                  <span class="block text-sm text-muted">{t(lang, `level.${l}.hint`)}</span>
                 </span>
               </label>
             ))}
           </div>
         </fieldset>
         <div class="flex flex-wrap gap-3">
-          <button type="submit" class="rounded bg-blue-800 min-h-11 px-4 py-2 font-semibold text-white">
+          <button type="submit" class="rounded-md bg-brand min-h-11 px-4 py-2 font-semibold text-on-brand">
             {t(lang, 'start.begin')}
           </button>
-          <button type="button" class="rounded border border-blue-800 min-h-11 px-4 py-2 font-semibold text-blue-800" onClick={() => begin(true)}>
+          <button type="button" class="rounded-md border border-brand min-h-11 px-4 py-2 font-semibold text-brand" onClick={() => begin(true)}>
             {t(lang, 'start.skip')}
           </button>
         </div>
@@ -121,9 +121,9 @@ export default function Onboarding({ lang, roles, items }: Props) {
 
   if (phase.kind === 'done' || !state) {
     return (
-      <div ref={doneRef} tabIndex={-1} class="rounded-lg border border-green-700 bg-green-50 p-5" role="status">
+      <div ref={doneRef} tabIndex={-1} class="rounded-lg border border-ok bg-ok-soft p-5" role="status">
         <p class="mb-3 font-semibold">{t(lang, 'placement.done')}</p>
-        <a class="inline-block rounded bg-blue-800 min-h-11 px-4 py-2 font-semibold text-white" href={localizePath(lang, '/dashboard')}>
+        <a class="inline-block rounded-md bg-brand min-h-11 px-4 py-2 font-semibold text-on-brand" href={localizePath(lang, '/dashboard')}>
           {t(lang, 'placement.toDashboard')}
         </a>
         <SyncStatus lang={lang} status={progress.status} onRetry={progress.retry} />

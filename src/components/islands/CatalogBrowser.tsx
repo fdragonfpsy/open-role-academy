@@ -9,7 +9,7 @@ interface Props {
   catalog: CatalogData;
 }
 
-const field = 'mt-1 block min-h-11 w-full rounded border border-slate-500 bg-white px-3 py-2';
+const field = 'mt-1 block min-h-11 w-full rounded-md border border-line-strong bg-surface px-3 py-2';
 
 /** Role and level filters. Without JavaScript the full lists are still rendered (server side). */
 export default function CatalogBrowser({ lang, catalog }: Props) {
@@ -26,7 +26,7 @@ export default function CatalogBrowser({ lang, catalog }: Props) {
 
   return (
     <div>
-      <form class="mb-6 grid gap-4 rounded border border-slate-300 bg-white p-4 sm:grid-cols-2" onSubmit={(e) => e.preventDefault()}>
+      <form class="mb-6 grid gap-4 rounded-md border border-line bg-surface p-4 sm:grid-cols-2" onSubmit={(e) => e.preventDefault()}>
         <h2 class="text-lg font-semibold sm:col-span-2">{t(lang, 'catalog.filters')}</h2>
         <div>
           <label for="filter-role" class="font-medium">{t(lang, 'catalog.filterRole')}</label>
@@ -46,7 +46,7 @@ export default function CatalogBrowser({ lang, catalog }: Props) {
             ))}
           </select>
         </div>
-        <p role="status" aria-live="polite" class="text-sm text-slate-700 sm:col-span-2" id="filter-count">
+        <p role="status" aria-live="polite" class="text-sm text-muted sm:col-span-2" id="filter-count">
           {units.length} {t(lang, 'catalog.filterCount')}
         </p>
       </form>
@@ -55,9 +55,9 @@ export default function CatalogBrowser({ lang, catalog }: Props) {
         <h2 id="cat-roles" class="mb-3 text-2xl font-semibold">{t(lang, 'catalog.roles')}</h2>
         <ul class="space-y-3" id="catalog-roles">
           {roles.map((r) => (
-            <li class="rounded border border-slate-300 bg-white p-4">
+            <li class="rounded-md border border-line bg-surface p-4">
               <span class="font-semibold">{r.title}</span>
-              <p class="text-slate-700">{r.summary}</p>
+              <p class="text-muted">{r.summary}</p>
             </li>
           ))}
         </ul>
@@ -67,11 +67,11 @@ export default function CatalogBrowser({ lang, catalog }: Props) {
         <h2 id="cat-competencies" class="mb-3 text-2xl font-semibold">{t(lang, 'catalog.competencies')}</h2>
         <ul class="space-y-3" id="catalog-competencies">
           {competencies.map((c) => (
-            <li class="rounded border border-slate-300 bg-white p-4">
+            <li class="rounded-md border border-line bg-surface p-4">
               <span class="font-semibold">{c.title}</span>{' '}
-              <span class="text-sm text-slate-700">({t(lang, `catalog.track.${c.track}`)})</span>
-              <p class="text-slate-700">{c.description}</p>
-              <p class="mt-1 text-sm text-slate-700">
+              <span class="text-sm text-muted">({t(lang, `catalog.track.${c.track}`)})</span>
+              <p class="text-muted">{c.description}</p>
+              <p class="mt-1 text-sm text-muted">
                 {t(lang, 'catalog.usedBy')}: {c.roleIds.map(roleTitle).join(', ')}
               </p>
             </li>
@@ -84,15 +84,15 @@ export default function CatalogBrowser({ lang, catalog }: Props) {
         {units.length === 0 && <p>{t(lang, 'catalog.noUnits')}</p>}
         <ul class="space-y-3" id="catalog-units">
           {units.map((u) => (
-            <li class="rounded border border-slate-300 bg-white p-4">
-              <a class="font-semibold text-blue-800 underline" href={localizePath(lang, `/units/${u.id}`)}>
+            <li class="rounded-md border border-line bg-surface p-4">
+              <a class="font-semibold text-brand underline" href={localizePath(lang, `/units/${u.id}`)}>
                 {u.title}
               </a>
-              <p class="text-sm text-slate-700">
+              <p class="text-sm text-muted">
                 {competencyTitle(u.competency)} · {t(lang, `level.${u.level}`)} · {u.minutes} {t(lang, 'unit.minutes')}
               </p>
               {u.status === 'ai-draft' && (
-                <p class="mt-1 inline-block rounded border border-amber-700 bg-amber-50 px-2 py-1 text-sm font-medium text-amber-900">
+                <p class="mt-1 inline-block rounded-md border border-note bg-note-soft px-2 py-1 text-sm font-medium text-note">
                   {t(lang, 'aiDraft.label')}
                 </p>
               )}

@@ -40,7 +40,7 @@ export function QuizItemView({ lang, item, index, total, onDone, isLast }: Props
   const name = `q-${item.id}`;
   return (
     <form
-      class="rounded-lg border border-slate-300 bg-white p-5"
+      class="rounded-lg border border-line bg-surface p-5"
       onSubmit={(e) => {
         e.preventDefault();
         if (!checked) setChecked(true);
@@ -48,7 +48,7 @@ export function QuizItemView({ lang, item, index, total, onDone, isLast }: Props
       }}
     >
       <fieldset>
-        <legend class="mb-1 text-sm text-slate-600">
+        <legend class="mb-1 text-sm text-muted">
           {t(lang, 'quiz.question')} {index + 1} {t(lang, 'quiz.of')} {total} ·{' '}
           {multi ? t(lang, 'quiz.selectAll') : t(lang, 'quiz.selectOne')}
         </legend>
@@ -56,9 +56,9 @@ export function QuizItemView({ lang, item, index, total, onDone, isLast }: Props
         <div class="space-y-2">
           {item.options.map((o, i) => {
             const id = `${name}-${i}`;
-            const state = checked ? (o.correct ? 'border-green-700 bg-green-50' : selected.includes(i) ? 'border-red-700 bg-red-50' : 'border-slate-300') : 'border-slate-300';
+            const state = checked ? (o.correct ? 'border-ok bg-ok-soft' : selected.includes(i) ? 'border-danger bg-danger-soft' : 'border-line') : 'border-line';
             return (
-              <label key={id} for={id} class={`flex cursor-pointer items-start gap-3 rounded border p-3 ${state}`}>
+              <label key={id} for={id} class={`flex cursor-pointer items-start gap-3 rounded-md border p-3 ${state}`}>
                 <input
                   id={id}
                   type={multi ? 'checkbox' : 'radio'}
@@ -75,8 +75,8 @@ export function QuizItemView({ lang, item, index, total, onDone, isLast }: Props
         </div>
       </fieldset>
       {checked && (
-        <div class="mt-4 rounded bg-slate-100 p-3" role="status" aria-live="polite">
-          <p class={`font-semibold ${isCorrect ? 'text-green-800' : 'text-red-800'}`}>
+        <div class="mt-4 rounded-md bg-sunken p-3" role="status" aria-live="polite">
+          <p class={`font-semibold ${isCorrect ? 'text-ok' : 'text-danger'}`}>
             {isCorrect ? t(lang, 'quiz.correct') : t(lang, 'quiz.incorrect')}
           </p>
           <p class="mt-1">{item.explanation}</p>
@@ -86,7 +86,7 @@ export function QuizItemView({ lang, item, index, total, onDone, isLast }: Props
         ref={submitRef}
         type="submit"
         disabled={selected.length === 0}
-        class="mt-4 rounded bg-blue-800 min-h-11 px-4 py-2 font-semibold text-white disabled:opacity-50"
+        class="mt-4 rounded-md bg-brand min-h-11 px-4 py-2 font-semibold text-on-brand disabled:opacity-50"
       >
         {!checked ? t(lang, 'quiz.check') : isLast ? t(lang, 'quiz.finish') : t(lang, 'quiz.next')}
       </button>

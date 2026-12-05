@@ -53,7 +53,7 @@ export default function CatalogSearch({ lang }: Props) {
   };
 
   return (
-    <section aria-labelledby="catalog-search-title" class="mb-8 rounded border border-slate-300 bg-white p-4">
+    <section aria-labelledby="catalog-search-title" class="mb-8 rounded-md border border-line bg-surface p-4">
       <h2 id="catalog-search-title" class="mb-2 text-lg font-semibold">{t(lang, 'catalog.search')}</h2>
       <form role="search" class="flex flex-wrap items-end gap-3" onSubmit={run}>
         <div class="min-w-0 flex-1">
@@ -61,24 +61,24 @@ export default function CatalogSearch({ lang }: Props) {
           <input
             id="catalog-q"
             type="search"
-            class="mt-1 block min-h-11 w-full rounded border border-slate-500 bg-white px-3 py-2"
+            class="mt-1 block min-h-11 w-full rounded-md border border-line-strong bg-surface px-3 py-2"
             aria-describedby="catalog-q-hint"
             value={query}
             onInput={(e) => setQuery(e.currentTarget.value)}
           />
-          <p id="catalog-q-hint" class="mt-1 text-sm text-slate-700">{t(lang, 'catalog.searchHint')}</p>
+          <p id="catalog-q-hint" class="mt-1 text-sm text-muted">{t(lang, 'catalog.searchHint')}</p>
         </div>
-        <button type="submit" class="min-h-11 rounded bg-blue-800 px-5 py-2 font-semibold text-white">
+        <button type="submit" class="min-h-11 rounded-md bg-brand px-5 py-2 font-semibold text-on-brand">
           {t(lang, 'catalog.searchButton')}
         </button>
       </form>
-      <p role="status" aria-live="polite" id="catalog-search-status" class="mt-3 text-sm text-slate-700">{status}</p>
+      <p role="status" aria-live="polite" id="catalog-search-status" class="mt-3 text-sm text-muted">{status}</p>
       {hits && hits.length > 0 && (
         <ul class="mt-2 space-y-3" id="catalog-search-results">
           {hits.map((h) => (
-            <li class="rounded border border-slate-300 p-3">
-              <a class="font-semibold text-blue-800 underline" href={h.url}>{h.title}</a>
-              <p class="text-sm text-slate-700" dangerouslySetInnerHTML={{ __html: h.excerpt }} />
+            <li class="rounded-md border border-line p-3">
+              <a class="font-semibold text-brand underline" href={h.url}>{h.title}</a>
+              <p class="text-sm text-muted" dangerouslySetInnerHTML={{ __html: h.excerpt }} />
             </li>
           ))}
         </ul>

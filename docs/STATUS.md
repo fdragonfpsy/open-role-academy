@@ -1,5 +1,13 @@
 # Status
 
+## 2026-12-05 (design agent, Sat 02:37) — D1 design foundation
+
+- Done: design direction and tokens (`docs/DESIGN.md` §6), default Tailwind palette removed and all components migrated to tokens, self-hosted Atkinson Hyperlegible Next (OFL, 2 woff2), new header (level-track mark, current-page bar, three-item mobile strip), footer, focus ring, dashboard level-track blocks, AI-draft label in violet `note`. New: `scripts/screenshots.mjs`, `tests/contrast.test.ts`, `docs/ASSETS.md`. No behaviour or content changes.
+- Checks: lint, typecheck, 155 tests, validate:content (0 errors, 23 pre-existing warnings), build, e2e (238 checks) all green.
+- Next: D2 home page (next Saturday), after styling Sunday's first learning-design element if needed.
+- Stop reason: one slice per run (D1 merged).
+- Counts: roles 14 · competencies 130 · units 728 · items 1420 · resources 843
+
 ## 2026-12-05 (weekly review #4) — QA fixes in legal-foundations-sources-of-law
 
 - Report in `docs/WEEKLY.md`. Item fixes (en+de): `lf-p-conflict` (Art. 72(3) GG exception; new distractor; source gesetze-im-internet.de), `lf-p-directive` (2 strawman distractors replaced), `lf-a-caselaw` (§ 31 BVerfGG hedge). Quality agent: keep these when finishing row 1.

@@ -1,14 +1,135 @@
 @import 'tailwindcss';
 
-:root {
-  color-scheme: light;
+/*
+ * Design tokens (docs/DESIGN.md §6). Components use these names only.
+ * The default Tailwind palette is removed, so a raw `bg-slate-*` or `text-blue-*` does nothing.
+ * Every text and UI pair is checked by tests/contrast.test.ts.
+ */
+@theme {
+  --color-*: initial;
+  --color-transparent: transparent;
+  --color-current: currentColor;
+
+  /* Frame */
+  --color-paper: #f4f6f5;
+  --color-surface: #ffffff;
+  --color-sunken: #e8eceb;
+  --color-ink: #18222b;
+  --color-muted: #475560;
+  --color-line: #cdd5d8;
+  --color-line-strong: #6e7b83;
+
+  /* Brand: petrol */
+  --color-brand: #0a6273;
+  --color-brand-strong: #074552;
+  --color-brand-soft: #e1eff1;
+  --color-on-brand: #ffffff;
+
+  /* Signal: saffron-ochre, reserved for progress and the level track */
+  --color-signal: #c46a00;
+  --color-signal-soft: #fbe7c7;
+
+  /* States */
+  --color-ok: #1f6b3b;
+  --color-ok-soft: #e3f2e7;
+  --color-danger: #a3282b;
+  --color-danger-strong: #7f1d20;
+  --color-danger-soft: #fbe6e6;
+  /* Notes and the AI-draft label: violet, so that amber only ever means progress */
+  --color-note: #5a3e8c;
+  --color-note-soft: #efeaf7;
+
+  /* Focus ring: ink outside, surface inside (works on every background) */
+  --color-focus: #18222b;
+
+  --font-sans: 'Atkinson Hyperlegible Next', 'Atkinson Fallback', ui-sans-serif, system-ui, sans-serif;
+
+  /* Type scale (17 px base) */
+  --text-xs: 0.8125rem;
+  --text-xs--line-height: 1.45;
+  --text-sm: 0.875rem;
+  --text-sm--line-height: 1.5;
+  --text-base: 1.0625rem;
+  --text-base--line-height: 1.6;
+  --text-lg: 1.3125rem;
+  --text-lg--line-height: 1.35;
+  --text-xl: 1.5rem;
+  --text-xl--line-height: 1.3;
+  --text-2xl: 1.875rem;
+  --text-2xl--line-height: 1.2;
+  --text-3xl: 2.375rem;
+  --text-3xl--line-height: 1.15;
+
+  /* Radius by hierarchy: sm = badges, inputs; md (default `rounded-md`) = buttons, panels; lg = one feature panel */
+  --radius-sm: 0.25rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.875rem;
+
+  /* Elevation: flat by default; `shadow-raised` only for interactive cards */
+  --shadow-raised: 0 1px 2px rgb(24 34 43 / 0.08), 0 2px 6px rgb(24 34 43 / 0.06);
+}
+
+/* Self-hosted, SIL OFL 1.1 (public/fonts/OFL-atkinson-hyperlegible-next.txt, docs/ASSETS.md). */
+@font-face {
+  font-family: 'Atkinson Hyperlegible Next';
+  font-style: normal;
+  font-weight: 200 800;
+  font-display: swap;
+  src: url('/fonts/atkinson-hyperlegible-next-wght.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Atkinson Hyperlegible Next';
+  font-style: italic;
+  font-weight: 200 800;
+  font-display: swap;
+  src: url('/fonts/atkinson-hyperlegible-next-wght-italic.woff2') format('woff2');
+}
+/* Metric-matched fallback so that the font swap does not shift the layout. */
+@font-face {
+  font-family: 'Atkinson Fallback';
+  src: local('Arial'), local('Liberation Sans'), local('Helvetica');
+  size-adjust: 98.9%;
+  ascent-override: 99.5%;
+  descent-override: 32%;
+  line-gap-override: 0%;
+}
+
+@layer base {
+  :root {
+    color-scheme: light;
+  }
+  h1,
+  h2,
+  h3 {
+    letter-spacing: -0.01em;
+    hyphens: auto;
+    text-wrap: balance;
+  }
+  h1 {
+    font-weight: 700;
+  }
+  :focus-visible {
+    outline: 3px solid var(--color-focus);
+    outline-offset: 2px;
+    box-shadow: 0 0 0 2px var(--color-surface);
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      transition-duration: 0.01ms !important;
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      scroll-behavior: auto !important;
+    }
+  }
 }
 
 .prose-unit h2 {
-  @apply mt-8 mb-3 text-xl font-semibold;
+  @apply mt-8 mb-3 text-xl font-bold;
 }
 .prose-unit h3 {
-  @apply mt-6 mb-2 text-lg font-semibold;
+  @apply mt-6 mb-2 text-lg font-bold;
 }
 .prose-unit p,
 .prose-unit ul,
@@ -22,18 +143,21 @@
   @apply list-decimal pl-6;
 }
 .prose-unit a {
-  @apply text-blue-800 underline;
+  @apply text-brand underline;
 }
 .prose-unit code {
-  @apply rounded bg-slate-200 px-1 font-mono text-sm;
+  @apply rounded-sm bg-sunken px-1 font-mono text-sm;
 }
 .prose-unit pre {
-  @apply mb-4 overflow-x-auto rounded bg-slate-100 p-3 text-sm;
+  @apply mb-4 overflow-x-auto rounded-md bg-sunken p-3 text-sm;
 }
 .prose-unit table {
   @apply mb-4 block max-w-full overflow-x-auto text-sm;
 }
 .prose-unit th,
 .prose-unit td {
-  @apply border border-slate-300 px-2 py-1 text-left;
+  @apply border border-line px-2 py-1 text-left;
+}
+.prose-unit th {
+  @apply bg-sunken;
 }

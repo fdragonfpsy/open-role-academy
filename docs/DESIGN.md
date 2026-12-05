@@ -100,7 +100,7 @@ Status: `open` · `in-progress` · `done (date, PR)`.
 
 | # | Slice | What "done" means | Status |
 |---|---|---|---|
-| D1 | Design foundation | Written direction (brief → token plan: 4–6 named colours, type families and roles, type scale, spacing, radii and elevation by hierarchy, the one signature element), checked against §2's defaults list. Self-hosted OFL font with licence. Tokens in `@theme`; header, footer and base layout moved onto tokens; mobile navigation that does not wrap awkwardly. Screenshot script and contrast check added. `docs/ASSETS.md` started. Direction summary added to §6 of this file. | open |
+| D1 | Design foundation | Written direction (brief → token plan: 4–6 named colours, type families and roles, type scale, spacing, radii and elevation by hierarchy, the one signature element), checked against §2's defaults list. Self-hosted OFL font with licence. Tokens in `@theme`; header, footer and base layout moved onto tokens; mobile navigation that does not wrap awkwardly. Screenshot script and contrast check added. `docs/ASSETS.md` started. Direction summary added to §6 of this file. | done (2026-12-05, PR #149) |
 | D2 | Home page | A hero that says what this is for and has one primary action, built around the signature element. Roles shown with a Lucide icon each, the core track clearly marked, sensible order (core track, then §4.3 order) instead of alphabetical. "How it works" as a real sequence. Honest trust line. A great first view on mobile. | open |
 | D3 | Unit reading experience | Measure 60–75 characters, a type rhythm for h2/h3, long titles handled typographically (no content change), the objectives panel restyled, distinct but calm styles for worked example, tables and key takeaways, the AI-draft label integrated. No decoration inside content. | open |
 | D4 | Quiz and mastery check | Large, clearly separated answer options; checked, correct and incorrect states with icon plus text; calm feedback; a satisfying (reduced-motion-safe) completion state; consistent styles for the learning-design elements L1–L4. | open |
@@ -113,8 +113,46 @@ Status: `open` · `in-progress` · `done (date, PR)`.
 
 ## 6. Design system (filled in by D1, then kept current)
 
-_Not defined yet. D1 writes here: the direction in two sentences, the colour tokens with hex values and contrast pairs, type families and scale, spacing and radius scale, elevation, motion rules, the signature element, and what was rejected and why._
+Defined in D1 (2026-12-05). Source of truth: `@theme` in `src/styles/global.css`; contrast pairs in `tests/contrast.test.ts`.
+
+**Direction.** "Workbench, not classroom": a calm, cool, grown-up frame in petrol and ink, with one warm saffron-ochre signal colour that only ever means progress and level. Boldness is spent on one signature element, the **level track**; everything around it stays quiet and flat.
+
+**Signature element: the level track.** Three steps (Foundation, Practitioner, Advanced), always in one geometry: separate blocks, the reached part solid `signal`, the part still needed for the target outlined (`signal` border on `signal-soft`, so it does not rely on colour alone), the rest `sunken`. Used in the logo mark and favicon (as rising steps) and in the dashboard bars; D2 builds the home hero around it, D5 develops the dashboard version.
+
+**Colour tokens** (Tailwind default palette removed; use only these)
+| Token | Hex | Use | Key contrast |
+|---|---|---|---|
+| `paper` | #F4F6F5 | page background (cool grey, not cream) | — |
+| `surface` | #FFFFFF | header, footer, panels, inputs | — |
+| `sunken` | #E8ECEB | code, table headers, empty track | ink 13.5 |
+| `ink` | #18222B | text, headings, focus ring | 14.9 on paper |
+| `muted` | #475560 | secondary text | 7.1 on paper |
+| `line` | #CDD5D8 | decorative dividers and panel borders (no contrast duty) | — |
+| `line-strong` | #6E7B83 | borders of controls and outline buttons | 4.0 on paper |
+| `brand` / `brand-strong` / `brand-soft` | #0A6273 / #074552 / #E1EFF1 | primary actions, links, current nav; hover; info panel | white on brand 7.0 |
+| `on-brand` | #FFFFFF | text on brand and danger | — |
+| `signal` / `signal-soft` | #C46A00 / #FBE7C7 | progress and level track only | signal 3.6 on paper |
+| `ok` / `ok-soft` | #1F6B3B / #E3F2E7 | correct, passed | 5.6 |
+| `danger` / `danger-strong` / `danger-soft` | #A3282B / #7F1D20 / #FBE6E6 | wrong, delete | 6.1 |
+| `note` / `note-soft` | #5A3E8C / #EFEAF7 | AI-draft label, notices, "not yet" states | 7.1 |
+| `focus` | #18222B | 3 px outline, 2 px offset, 2 px `surface` inner ring | 14.9 on paper |
+
+**Type.** One family, Atkinson Hyperlegible Next (OFL), variable 200–800, two self-hosted woff2 files, normal preloaded, metric-matched Arial/Liberation fallback. Body 400, labels 600, headings 700 with −0.01em tracking, `text-wrap: balance` and `hyphens: auto` (long German compounds). Scale (rem, line height): xs .8125/1.45 · sm .875/1.5 · base 1.0625 (17 px)/1.6 · lg 1.3125/1.35 · xl 1.5/1.3 · 2xl 1.875/1.2 · 3xl 2.375/1.15. Unit measure (60–75 ch) is D3.
+
+**Space, radius, elevation, motion.** Spacing: Tailwind's 4 px base. Radius by hierarchy: `rounded-sm` 4 px (badges, chips, inputs, track blocks), `rounded-md` 8 px (buttons, panels; bare `rounded` is not used), `rounded-lg` 14 px (one feature panel per page). Elevation: flat with a border by default; `shadow-raised` only for interactive cards (not used yet). Motion: colour transitions only; everything is cut to ~0 under `prefers-reduced-motion`; no entrance animations.
+
+**Header and footer.** Logo mark plus name top left; nav as text links with a 3 px `brand` bar under the current page (`aria-current="page"`); language switch as a small outline chip. Under 640 px the nav becomes an equal-width strip under the logo row (no hamburger, wraps at 200 % zoom). Not sticky. Footer: licences on two lines, links on the right, no `A · B · C` trust string.
+
+**Rejected.** Amber for the AI-draft label (three oranges: progress, warning, focus were too close); an orange focus ring (invisible on `signal`); a second display font (file budget, no clear gain); a hamburger menu; a darker, duller petrol (#0B5566, read as "insurance portal"); ascending bar-chart logo (read as a phone-signal icon; now steps that match the track).
 
 ## 7. Log
 
 Newest first. One entry per run: date, slice, PR, preview URL, what changed, what you removed (Chanel rule), what was deferred.
+
+### 2026-12-05 — D1 Design foundation (PR #149)
+- Preview: https://claude-design-d1-foundation.open-role-academy.pages.dev (first deploy: https://2569aa96.open-role-academy.pages.dev)
+- Before: default Tailwind slate/blue, system font, text-only "OR" favicon, mobile nav wrapping to two ragged lines, AI-draft label in amber.
+- Changed: design direction and tokens (§6); default palette removed and every component migrated to tokens; Atkinson Hyperlegible Next self-hosted (2 woff2, OFL, preloaded, metric fallback); header with level-track mark, current-page bar and a three-item mobile strip; footer on two lines; two-tone focus ring; level-track blocks on the dashboard; violet `note` for AI-draft and notices; `scripts/screenshots.mjs`; `tests/contrast.test.ts` (41 pairs); `docs/ASSETS.md`.
+- Opus critique of the plan (once, as required): adopted brighter petrol, own colours for focus and AI-draft, one track geometry with a non-colour target cue, no dotted trust line, larger `lg` step.
+- Removed before shipping: the brand text colour on the current nav item (the bar alone marks it).
+- Deferred: axe scan in e2e (D10); screenshots as a CI artifact (optional, later); unit measure (D3); home hero around the level track (D2); hover states for primary buttons (D4); the dashboard's `A · B · C` meta line (D5).

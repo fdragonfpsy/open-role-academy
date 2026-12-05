@@ -63,7 +63,7 @@ export default function Dashboard({ lang, roles, competencies, units, items }: P
   };
 
   const importControl = (
-    <label class="inline-block cursor-pointer rounded border border-blue-800 min-h-11 px-4 py-2 font-semibold text-blue-800">
+    <label class="inline-block cursor-pointer rounded-md border border-brand min-h-11 px-4 py-2 font-semibold text-brand">
       {t(lang, 'dashboard.import')}
       <input type="file" accept="application/json,.json" class="sr-only" onChange={onImport} />
     </label>
@@ -75,7 +75,7 @@ export default function Dashboard({ lang, roles, competencies, units, items }: P
       <div class="space-y-4">
         <p>{t(lang, 'dashboard.empty')}</p>
         <div class="flex flex-wrap gap-3">
-          <a class="inline-block rounded bg-blue-800 min-h-11 px-4 py-2 font-semibold text-white" href={localizePath(lang, '/start')}>
+          <a class="inline-block rounded-md bg-brand min-h-11 px-4 py-2 font-semibold text-on-brand" href={localizePath(lang, '/start')}>
             {t(lang, 'nav.start')}
           </a>
           {importControl}
@@ -109,10 +109,10 @@ export default function Dashboard({ lang, roles, competencies, units, items }: P
   const reached = gaps.filter((g) => g.levelGap === 0).length;
   return (
     <div class="space-y-8">
-      <section aria-labelledby="next-title" class="rounded-lg border border-blue-800 bg-blue-50 p-5">
+      <section aria-labelledby="next-title" class="rounded-lg border border-brand bg-brand-soft p-5">
         <h2 id="next-title" class="mb-2 text-lg font-semibold">{t(lang, 'dashboard.next')}</h2>
         {next ? (
-          <a class="text-lg text-blue-800 underline" href={localizePath(lang, `/units/${next.unit.id}`)}>
+          <a class="text-lg text-brand underline" href={localizePath(lang, `/units/${next.unit.id}`)}>
             {unitView(next.unit.id)?.title ?? next.unit.id} · {levelLabel(lang, next.level)}
           </a>
         ) : (
@@ -122,7 +122,7 @@ export default function Dashboard({ lang, roles, competencies, units, items }: P
 
       <section aria-labelledby="comp-title">
         <h2 id="comp-title" class="mb-1 text-lg font-semibold">{t(lang, 'dashboard.competencies')}</h2>
-        <p class="mb-3 text-sm text-slate-700" data-testid="progress">
+        <p class="mb-3 text-sm text-muted" data-testid="progress">
           {t(lang, 'dashboard.progress')}: {reached} / {gaps.length}
         </p>
         <ul class="space-y-4">
@@ -133,13 +133,13 @@ export default function Dashboard({ lang, roles, competencies, units, items }: P
               <li key={g.competency}>
                 <div class="flex flex-wrap justify-between gap-2">
                   <span class="font-medium">{compTitle(g.competency)}</span>
-                  <span class="text-sm text-slate-700">
+                  <span class="text-sm text-muted">
                     {t(lang, 'dashboard.current')}: {levelLabel(lang, g.mastered)} · {t(lang, 'dashboard.target')}:{' '}
                     {levelLabel(lang, g.target)} · {t(lang, 'dashboard.rating')}: {Math.round(state.competencies[g.competency]?.rating ?? 0)}
                   </span>
                 </div>
                 <div
-                  class="mt-1 flex h-3 overflow-hidden rounded bg-slate-200"
+                  class="mt-1 flex h-3 gap-0.5"
                   role="meter"
                   aria-valuemin={0}
                   aria-valuemax={LEVELS.length}
@@ -149,7 +149,7 @@ export default function Dashboard({ lang, roles, competencies, units, items }: P
                   {LEVELS.map((l, i) => (
                     <div
                       key={l}
-                      class={`flex-1 border-r border-white ${i < current ? 'bg-green-700' : i < target ? 'bg-amber-300' : 'bg-slate-200'}`}
+                      class={`flex-1 rounded-sm ${i < current ? 'bg-signal' : i < target ? 'border border-signal bg-signal-soft' : 'bg-sunken'}`}
                     />
                   ))}
                 </div>
@@ -167,10 +167,10 @@ export default function Dashboard({ lang, roles, competencies, units, items }: P
           <ol class="list-decimal space-y-1 pl-6">
             {path.map((step) => (
               <li key={step.unit.id}>
-                <a class="text-blue-800 underline" href={localizePath(lang, `/units/${step.unit.id}`)}>
+                <a class="text-brand underline" href={localizePath(lang, `/units/${step.unit.id}`)}>
                   {unitView(step.unit.id)?.title ?? step.unit.id}
                 </a>{' '}
-                <span class="text-sm text-slate-700">
+                <span class="text-sm text-muted">
                   ({levelLabel(lang, step.level)}, {unitView(step.unit.id)?.minutes} {t(lang, 'unit.minutes')})
                 </span>
               </li>
@@ -212,7 +212,7 @@ export default function Dashboard({ lang, roles, competencies, units, items }: P
             </ul>
             <button
               type="button"
-              class="rounded bg-blue-800 min-h-11 px-4 py-2 font-semibold text-white"
+              class="rounded-md bg-brand min-h-11 px-4 py-2 font-semibold text-on-brand"
               onClick={() => {
                 setReviewing(due.map((c) => items.find((i) => i.id === c.itemId)).filter((i): i is QuizItem => !!i));
                 setReviewIndex(0);
@@ -224,17 +224,17 @@ export default function Dashboard({ lang, roles, competencies, units, items }: P
         )}
       </section>
 
-      <section class="space-y-3 border-t border-slate-300 pt-6">
-        <p class="text-sm text-slate-700">{t(lang, 'dashboard.storage')}</p>
+      <section class="space-y-3 border-t border-line pt-6">
+        <p class="text-sm text-muted">{t(lang, 'dashboard.storage')}</p>
         <SyncStatus lang={lang} status={status} onRetry={retry} />
         <div class="flex flex-wrap gap-3">
-          <button type="button" class="rounded border border-blue-800 min-h-11 px-4 py-2 font-semibold text-blue-800" onClick={download}>
+          <button type="button" class="rounded-md border border-brand min-h-11 px-4 py-2 font-semibold text-brand" onClick={download}>
             {t(lang, 'dashboard.export')}
           </button>
           {importControl}
           <button
             type="button"
-            class="rounded border border-red-800 min-h-11 px-4 py-2 font-semibold text-red-800"
+            class="rounded-md border border-danger min-h-11 px-4 py-2 font-semibold text-danger"
             onClick={() => {
               if (window.confirm(t(lang, 'dashboard.resetConfirm'))) {
                 clear();

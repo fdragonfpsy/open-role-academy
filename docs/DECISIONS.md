@@ -2,6 +2,16 @@
 
 Format: date — decision — reason — alternatives considered.
 
+## 2026-12-05 — Design foundation D1: tokens only, one self-hosted font, level track as signature
+- **Decision:**
+  - Colours live as semantic tokens in Tailwind 4 `@theme` (`src/styles/global.css`); the default Tailwind palette is removed (`--color-*: initial`), so a raw `bg-slate-*` or `text-blue-*` no longer renders. All components were migrated mechanically to the tokens.
+  - Palette: petrol brand (#0A6273) on cool grey paper, one saffron-ochre signal colour (#C46A00) reserved for progress and the level track, violet `note` for the AI-draft label and notices, ink focus ring with a white inner ring.
+  - One font family: Atkinson Hyperlegible Next (SIL OFL 1.1), two self-hosted latin woff2 files, normal weight preloaded, metric-matched local fallback against layout shift.
+  - Signature element: the level track (three steps Foundation, Practitioner, Advanced) as logo mark, favicon and dashboard bars.
+  - Tests: `tests/contrast.test.ts` checks every token pair (text 4.5:1, UI 3:1). `scripts/screenshots.mjs` takes design screenshots (uses the same Playwright setup as e2e; Playwright stays a non-dependency).
+- **Reason:** `docs/DESIGN.md` §3.1 requires tokens first; removing the default palette enforces it. Atkinson Hyperlegible Next is built for legibility, covers German and stays within the 2-file budget. An opus critique of the first plan moved the AI-draft label off amber (three oranges were too close: progress, warning and focus) and replaced an orange focus ring with a two-tone ink ring that works on every background.
+- **Alternatives:** keep the default palette and only add tokens (ad-hoc colours would creep back); a second display font (over budget, no clear gain); amber for the AI-draft label (would read as progress); an orange focus ring (invisible on the signal colour); a hamburger menu on mobile (hides navigation; a three-item strip fits at 320 px).
+
 ## 2026-12-04 — Web access in scheduled runs: search first, then fetch
 - **Decision:** scheduled agents open web pages only through URLs that a WebSearch in the same run returned, or links on a page fetched in that run (`docs/SOURCES.md` §0). The paper, retraction and video checks now use search plus the publisher or video page instead of the Crossref, Europe PMC, DOAJ, arXiv and oEmbed APIs. Added to CLAUDE.md §10 and to the quality, learning-design and design prompts.
 - **Reason:** the first quality run (PR #146) could not open any source. Its WebFetch calls used URLs from memory or repository files and were refused with `PROVENANCE_REQUIRED`, and the shell proxy blocks the legal and research sites. A test on 2026-12-04 confirmed the cause: a URL returned by WebSearch (EUR-Lex, Article 288 TFEU) opened without approval, while a hand-built `api.crossref.org` URL was refused. The tasks already run with automatic approval, so this is not an approval setting.

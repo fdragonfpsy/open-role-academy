@@ -24,14 +24,14 @@ const items = (await getQuizItems(lang)).filter((i) => i.competency === unit.com
 
 <BaseLayout lang={lang} title={unit.title}>
   <article data-pagefind-body={indexed ? '' : undefined}>
-    <p class="text-sm text-slate-700">
+    <p class="text-sm text-muted">
       {t(lang, 'unit.competency')}: {competency?.data.title[lang]} · {t(lang, 'unit.level')}: {t(lang, `level.${unit.level}`)} ·
       {unit.minutes}
       {t(lang, 'unit.minutes')}
     </p>
     <h1 class="mt-1 mb-3 text-2xl font-bold sm:text-3xl">{unit.title}</h1>
     {unit.status === 'ai-draft' && <AiDraftBadge lang={lang} />}
-    <section class="mt-6 rounded border border-slate-300 bg-white p-4" aria-labelledby="objectives">
+    <section class="mt-6 rounded-md border border-line bg-surface p-4" aria-labelledby="objectives">
       <h2 id="objectives" class="mb-2 font-semibold">{t(lang, 'unit.objectives')}</h2>
       <ul class="list-disc pl-6">{unit.objectives.map((o) => <li>{o}</li>)}</ul>
     </section>
@@ -43,11 +43,11 @@ const items = (await getQuizItems(lang)).filter((i) => i.competency === unit.com
       <ul class="space-y-3">
         {
           resources.map((r) => (
-            <li class="rounded border border-slate-300 bg-white p-3">
-              <a href={r.url} class="font-medium text-blue-800 underline" rel="noopener noreferrer">
+            <li class="rounded-md border border-line bg-surface p-3">
+              <a href={r.url} class="font-medium text-brand underline" rel="noopener noreferrer">
                 {r.title}
               </a>{' '}
-              <span class="text-sm text-slate-700">
+              <span class="text-sm text-muted">
                 ({r.mode === 'embed' ? t(lang, 'unit.openLink') : t(lang, 'unit.linkOnly')}, {t(lang, `format.${r.format}`)}, {r.language.toUpperCase()}, {r.minutes}{' '}
                 {t(lang, 'unit.minutes')}) · {t(lang, 'unit.author')}: {r.provider} · {t(lang, 'unit.source')}:{' '}
                 <a class="underline" href={r.url} rel="noopener noreferrer">{new URL(r.url).hostname}</a> · {t(lang, 'unit.license')}:{' '}
