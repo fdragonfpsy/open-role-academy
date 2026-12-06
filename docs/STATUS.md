@@ -1,5 +1,13 @@
 # Status
 
+## 2026-12-06 (builder, Sun evening) — maintenance: dependency update
+
+- No open `qa` issues for the builder (#136 and #57 are in the quality agent's per-competency work). Phases Q, L, D belong to other agents; Phase 5 is paused. Stale branch `claude/admiring-mayer-dn6uyq` (Nov 11, superseded by merged #13/#14) was left on the remote because the delete did not take effect.
+- Done: minor/patch dependency update (astro 7.4.14, preact 11.3.0, eslint 10.16, supabase-js 2.120 and others; TypeScript stays on 6, the 7 major is not taken). License re-verification: no resource is older than 180 days (oldest 2026-11-11).
+- Checks: lint, typecheck, 164 tests, validate:content (0 errors, 22 warnings), build green. e2e not run (no UI change).
+- Next: builder has no open roadmap task; the other agents continue their phases.
+- Counts: roles 14 · competencies 130 · units 728 · items 1420 · resources 872
+
 ## 2026-12-06 (learning-design agent, Sun 02:07) — L1 recall before reveal
 
 - Done: on every unit page the key-takeaways list starts hidden behind a recall prompt. It offers an optional notes field (not saved), "Show takeaways" / "Skip and show", and after the reveal a self-check with a score that only the learner sees. Logic is in `src/lib/recall.ts`, the page script in `src/lib/recall-ui.ts`, en/de strings are under `recall.*`. The validator now requires exactly one takeaways section per unit (all 728 pass). Tests: `tests/recall.test.ts`, `tests-e2e/recall.e2e.mjs` (keyboard, skip, no-JS, reduced motion, target size).
