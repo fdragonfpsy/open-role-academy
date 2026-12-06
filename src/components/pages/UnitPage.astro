@@ -20,6 +20,15 @@ const resources = unit.resources
   .filter((r) => r !== undefined);
 const indexed = (await getRoles(lang)).some((r) => r.competencies.some((c) => c.id === unit.competency));
 const items = (await getQuizItems(lang)).filter((i) => i.competency === unit.competency);
+const recallStrings = {
+  prompt: t(lang, 'recall.prompt'),
+  notesLabel: t(lang, 'recall.notesLabel'),
+  reveal: t(lang, 'recall.reveal'),
+  skip: t(lang, 'recall.skip'),
+  checkLegend: t(lang, 'recall.checkLegend'),
+  score: t(lang, 'recall.score'),
+  hint: t(lang, 'recall.hint'),
+};
 ---
 
 <BaseLayout lang={lang} title={unit.title}>
@@ -35,9 +44,10 @@ const items = (await getQuizItems(lang)).filter((i) => i.competency === unit.com
       <h2 id="objectives" class="mb-2 font-semibold">{t(lang, 'unit.objectives')}</h2>
       <ul class="list-disc pl-6">{unit.objectives.map((o) => <li>{o}</li>)}</ul>
     </section>
-    <div class="prose-unit mt-6">
+    <div class="prose-unit mt-6" data-recall-root>
       <Content />
     </div>
+    <script is:inline type="application/json" id="recall-strings" set:html={JSON.stringify(recallStrings).replace(/</g, '\\u003c')} />
     <section class="mt-8" aria-labelledby="resources">
       <h2 id="resources" class="mb-3 text-xl font-semibold">{t(lang, 'unit.resources')}</h2>
       <ul class="space-y-3">
@@ -85,3 +95,8 @@ const items = (await getQuizItems(lang)).filter((i) => i.competency === unit.com
     </section>
   </article>
 </BaseLayout>
+
+<script>
+  import { initRecall } from '../../lib/recall-ui';
+  initRecall();
+</script>

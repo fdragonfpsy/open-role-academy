@@ -1,5 +1,14 @@
 # Status
 
+## 2026-12-06 (learning-design agent, Sun 02:07) — L1 recall before reveal
+
+- Done: on every unit page the key-takeaways list starts hidden behind a recall prompt. It offers an optional notes field (not saved), "Show takeaways" / "Skip and show", and after the reveal a self-check with a score that only the learner sees. Logic is in `src/lib/recall.ts`, the page script in `src/lib/recall-ui.ts`, en/de strings are under `recall.*`. The validator now requires exactly one takeaways section per unit (all 728 pass). Tests: `tests/recall.test.ts`, `tests-e2e/recall.e2e.mjs` (keyboard, skip, no-JS, reduced motion, target size).
+- Evidence check: 2 searches. Added a §1 row on written vs. silent retrieval; the prompt now asks learners to write first. No θ change, no stored data, no new dependency (the rehype route would have needed `@astrojs/markdown-remark`; see DECISIONS).
+- Checks: lint, typecheck, 164 tests, validate:content (0 errors, 22 pre-existing warnings), build, e2e all green.
+- Next: L2 mastery map with level-ups and the "hide game elements" setting (next Sunday).
+- Stop reason: one element per run (L1 done).
+- Counts: roles 14 · competencies 130 · units 728 · items 1420 · resources 872
+
 ## 2026-12-05 (quality agent, Sat evening) — row 3 done: gdpr-data-protection-compliance
 
 - Fact-check against the GDPR as adopted (legislation.gov.uk copy; EUR-Lex pages give agents navigation only) and BDSG § 38. #136/#57 done for this competency: the units now state Art. 6 bases, Art. 12(3) one month + two, Art. 28, Art. 30(5), Art. 33 72 hours, Art. 34, Art. 35/36, Art. 37–39, § 38 BDSG and the Art. 83 fine tiers.

@@ -15,7 +15,7 @@ function validBundle(): ContentBundle {
     file: `src/content/units/${lang}/sec-${level}.mdx`,
     lang,
     name: `sec-${level}`,
-    body: words(350),
+    body: `${words(350)}\n\n## ${lang === 'en' ? 'Key takeaways' : 'Das Wichtigste in Kürze'}\n\n- One point.\n- Another point.\n- A third point.\n`,
     data: {
       id: `sec-${level}`,
       competency: 'sec',
@@ -212,6 +212,23 @@ describe('content validator', () => {
     const b = validBundle();
     b.units[0]!.body = words(100);
     expect(messages(b)).toMatch(/100 words/);
+  });
+
+  it('requires exactly one key-takeaways section with a list in the unit language', () => {
+    const b = validBundle();
+    const en = b.units.find((u) => u.lang === 'en')!;
+    const de = b.units.find((u) => u.lang === 'de')!;
+    en.body = words(350);
+    expect(messages(b)).toMatch(/exactly one key-takeaways section .*found 0/);
+    en.body = `${words(350)}\n\n## Key takeaways\n\n- a\n- b\n\n## Key takeaways\n\n- c\n- d\n`;
+    expect(messages(b)).toMatch(/found 2/);
+    en.body = `${words(350)}\n\n## Key takeaways\n\nJust a paragraph.\n`;
+    expect(messages(b)).toMatch(/at least 2 points \(found 0\)/);
+    en.body = `${words(350)}\n\n## Key takeaways\n\n- a\n- b\n`;
+    de.body = `${words(350)}\n\n## Key takeaways\n\n- a\n- b\n`;
+    expect(messages(b)).toMatch(/"Key takeaways" is not a de heading/);
+    de.body = `${words(350)}\n\n## Kernpunkte\n\n- a\n- b\n`;
+    expect(messages(b)).not.toMatch(/key-takeaways/);
   });
 
   it('warns about stale license verification and errors on future dates', () => {
