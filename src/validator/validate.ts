@@ -15,6 +15,7 @@ import {
 } from '../content/schemas';
 import { LEVELS, difficultyMatchesLevel, levelRank, type Level } from '../engine/levels';
 import type { ContentBundle, Issue, RawFile } from './bundle';
+import { TAKEAWAY_HEADINGS, findTakeawaySections } from '../lib/recall';
 
 export const ROLE_COMPETENCIES_MIN = 8;
 export const ROLE_COMPETENCIES_MAX = 12;
@@ -251,6 +252,15 @@ export function validateContent(bundle: ContentBundle, opts: ValidateOptions): I
     const words = countWords(u.body);
     if (words < UNIT_WORDS_MIN || words > UNIT_WORDS_MAX)
       err(file, `unit body has ${words} words (expected ${UNIT_WORDS_MIN}–${UNIT_WORDS_MAX})`);
+    // L1 recall-before-reveal needs exactly one key-takeaways section with a bullet list (docs/LEARNING-DESIGN.md).
+    const takeaways = findTakeawaySections(u.body);
+    const headings = TAKEAWAY_HEADINGS[u.lang] as readonly string[];
+    if (takeaways.length !== 1)
+      err(file, `unit needs exactly one key-takeaways section ("## ${headings[0]}"), found ${takeaways.length}`);
+    for (const s of takeaways) {
+      if (!headings.includes(s.heading)) err(file, `key-takeaways heading "${s.heading}" is not a ${u.lang} heading (${headings.join(', ')})`);
+      if (s.bullets < 2) err(file, `key-takeaways section needs a bullet list with at least 2 points (found ${s.bullets})`);
+    }
   }
   for (const [a, b] of [['en', 'de'], ['de', 'en']] as const) {
     for (const [key, u] of unitsByLang[a]) {

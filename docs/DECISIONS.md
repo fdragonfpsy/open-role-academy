@@ -2,6 +2,21 @@
 
 Format: date — decision — reason — alternatives considered.
 
+## 2026-12-06 — L1 recall before reveal: page script, nothing stored, "write it down" prompt
+- **Decision:**
+  - The key-takeaways section of every unit is collapsed behind a recall prompt by a small page script (`src/lib/recall-ui.ts`). It finds the takeaways H2 by its text (`src/lib/recall.ts`, one English and seven German headings as authored) and wraps it in `<section data-recall>` in the browser. Without JavaScript the section renders as authored.
+  - Nothing is stored: the notes field and the self-score ("You had X of Y points") live only on the page and are never passed to the engine. So there is no new learner data and no export/import or Supabase change.
+  - The prompt asks learners to write the points down, with thinking them through as the fallback.
+  - The validator now requires exactly one takeaways section per unit, with a heading in the unit's language and at least 2 bullets.
+- **Reason:**
+  - Astro 7 renders Markdown/MDX with Sätteri by default. A rehype plugin would need the extra `@astrojs/markdown-remark` dependency and would switch all 728 units to another Markdown pipeline. The page script needs no dependency and does not change rendering.
+  - The playbook says the notes are "not stored by default", and a self-score that is not used anywhere has no value on the dashboard yet. Storing nothing keeps the privacy policy accurate.
+  - Evidence check: for simple material, silent and written retrieval help about equally. For complex material such as definitions, written retrieval helped more (Rivers, Northern & Tauber 2025, two experiments). Takeaways are full statements, so "write" comes first.
+- **Alternatives:**
+  - A rehype plugin with `@astrojs/markdown-remark` (new dependency, pipeline change).
+  - Normalising the seven German headings (a content edit across 207 units; not needed).
+  - Saving the self-score for the dashboard (no use for it yet; L2/L4 can revisit).
+
 ## 2026-12-05 — Design foundation D1: tokens only, one self-hosted font, level track as signature
 - **Decision:**
   - Colours live as semantic tokens in Tailwind 4 `@theme` (`src/styles/global.css`); the default Tailwind palette is removed (`--color-*: initial`), so a raw `bg-slate-*` or `text-blue-*` no longer renders. All components were migrated mechanically to the tokens.

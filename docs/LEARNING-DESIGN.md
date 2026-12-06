@@ -11,6 +11,7 @@ Each row has the evidence strength as this project rates it: **strong** means se
 | Principle | What the evidence says | Strength | Source |
 |---|---|---|---|
 | Retrieval practice (testing effect) | Practice tests helped learning more than restudying and more than every other comparison condition (118 articles, 272 effect sizes). Dunlosky et al. rate practice testing as "high utility"; rereading and highlighting score low. Low-stakes quizzing tends to *reduce* test anxiety (g = −0.54). | strong | Adesope, Trevisan & Sundararajan 2017, *Rev. Educ. Res.* 87(3) [doi](https://doi.org/10.3102/0034654316689306); Dunlosky et al. 2013, *PSPI* 14(1) [doi](https://doi.org/10.1177/1529100612453266); test-anxiety meta-analysis, *Educ. Psychol. Rev.* 2023 [link](https://link.springer.com/article/10.1007/s10648-023-09801-w) |
+| Written vs. silent retrieval | For simple material (word pairs, lists), thinking the answer silently helps about as much as writing it, with at most a small edge for overt answers (Sundqvist et al. 2017, four experiments). For complex material, written retrieval gave better final performance, and its edge was larger for key-term definitions than for terms; silent retrieval took less time (Rivers, Northern & Tauber 2025, two experiments). Prompts for statement-level content should ask learners to write first. | moderate (few experiments, lab materials) | Sundqvist, Mäntylä & Jönsson 2017, *Front. Psychol.* 8:1018 [PMC5478738](https://pmc.ncbi.nlm.nih.gov/articles/PMC5478738/); Rivers, Northern & Tauber 2025, *Educ. Psychol. Rev.* 37:61 [doi](https://doi.org/10.1007/s10648-025-10040-4) (author list and volume read from a summary; human to confirm) |
 | Spacing | Dunlosky rates distributed practice "high utility". Spaced vs. massed retrieval practice: g = 0.74 (Latimier et al. 2021, as summarised in the review linked here). | strong | Dunlosky et al. 2013; review with summary [PMC10950551](https://pmc.ncbi.nlm.nih.gov/articles/PMC10950551) |
 | Generative and constructive activity (ICAP) | Interactive > Constructive > Active > Passive. Reading alone is passive, highlighting is active, explaining in your own words is constructive. Replications are mixed: one experiment found passive best when cognitive load was high, and teachers struggle to design truly interactive tasks. | moderate | Chi & Wylie 2014, *Educ. Psychol.* 49(4) [pdf](https://csi.asu.edu/wp-content/uploads/2018/01/ChiWylie2014ICAP.pdf); Chi et al. 2018 [pdf](https://education.asu.edu/sites/default/files/lcl/chi_et_al-2018-cognitive_science.pdf) |
 | Self-explanation prompts | Prompting learners to explain why: g = 0.55 (64 reports, 69 effect sizes), stable across settings. | strong (one large meta-analysis, consistent with Dunlosky's "moderate utility") | Bisra et al. 2018, *Educ. Psychol. Rev.* 30 [doi](https://doi.org/10.1007/s10648-018-9434-x) |
@@ -75,7 +76,7 @@ Status: `open` · `in-progress` · `done (date, PR)`. The agent may swap two nei
 
 | # | Element | Learning process | Needs new content? | Status |
 |---|---|---|---|---|
-| L1 | Recall before reveal: key takeaways | retrieval (free recall), generation | no | in-progress (2026-12-06) |
+| L1 | Recall before reveal: key takeaways | retrieval (free recall), generation | no | done (2026-12-06, PR #PRNUM) |
 | L2 | Mastery map with level-ups + "hide game elements" setting | competence feedback, progress (gamification) | no | open |
 | L3 | Pre-question at the start of a unit | pretesting, curiosity | no (uses items) | open |
 | L4 | Confidence rating with hypercorrection feedback | metacognition, feedback | no | open |
@@ -91,12 +92,13 @@ Status: `open` · `in-progress` · `done (date, PR)`. The agent may swap two nei
 ### L1 — Recall before reveal: key takeaways
 - **Why:** retrieval practice and generation (§1, strong). It turns the end of every unit from passive into constructive.
 - **What:**
-  - The "Key takeaways" / "Das Wichtigste in Kürze" section starts collapsed, with the prompt "Before you look: what are the 3 most important points? Think or type them."
+  - The "Key takeaways" / "Das Wichtigste in Kürze" section starts collapsed, with the prompt "Before you look: which N points matter most in this unit? Write them down, or at least think them through." (N is the number of takeaways, 3–7. "Write" comes first since 2026-12-06: see the written-vs-silent row in §1.)
   - An optional textarea (local only, not stored by default).
   - A "Show takeaways" button.
   - After the reveal: "Which points did you have?" A checkbox per takeaway gives a self-score that is shown to the learner and not used by the engine.
   - A "Skip" link opens the section at once.
 - **How for all units:** a remark/rehype plugin or a wrapper finds the H2 whose text matches the takeaways heading in either language. The validator gets a check that every unit has exactly one such section. No content edits.
+- **Built (2026-12-06):** a page script (`src/lib/recall-ui.ts`, logic in `src/lib/recall.ts`) wraps the section in the browser, because Astro 7's default Markdown processor does not run rehype plugins (docs/DECISIONS.md). Nothing is stored. The validator requires exactly one takeaways section per unit with a heading in the unit's language and at least 2 bullets. e2e: `tests-e2e/recall.e2e.mjs`.
 - **Accept:**
   - Works on all 728 units; without JS the section shows normally (progressive enhancement).
   - Keyboard e2e: reach the prompt, reveal, check items, continue to the mastery check.
@@ -222,3 +224,21 @@ The agent does not build any of these. It may propose them in an `owner` issue.
 ## 5. Log
 
 Newest first. One entry per run: date, element, PR, evidence check result, what was deferred.
+
+### 2026-12-06 — L1 Recall before reveal (PR #PRNUM)
+- **Built:** on every unit page (728 units, all roles and the core track), the key-takeaways list starts hidden behind a prompt that names the number of points. Learners get an optional notes field, "Show takeaways" and "Skip and show". After the reveal, a checkbox per point gives a self-score ("You had X of Y points"), with the notes still visible for comparison. en/de with du-form. Nothing is stored, and θ is unchanged. Without JS the section renders as authored.
+- **§2 self-review:**
+  - Process: retrieval (free recall) and generation. ICAP moves from passive reading to constructive when the learner writes, or active when they only think and tick.
+  - Extra time: about 1–2 minutes per unit, and it is skippable in one step.
+  - Access: full keyboard path; focus moves to the self-check (or to the list after skipping); the score is an `aria-live` region; labelled notes field; targets of at least 24 px (buttons 44 px, checkbox rows 26 px).
+  - No colour-only cues, no time limit, no motion (checked under reduced motion).
+  - No dark pattern: no points, no streak, no storage, no game element. So the "hide game elements" setting is not needed yet; it comes with L2.
+- **Evidence check (2 of 5 searches):**
+  - Retrieval practice is still supported. A 2025 review chapter (Karpicke, *Learning and Memory: A Comprehensive Reference*, 3rd ed.) reports that initial free recall tends to give larger gains than recognition.
+  - A 2025 meta-analysis on mathematics learning (Murray, Horner & Göbel, *Educ. Psychol. Rev.* 37) found a non-robust testing effect for maths (g = 0.18, 7 studies, CI crosses zero). Maths problem-solving is not this element's content, so no change.
+  - Spec change: the prompt now says "write" first, because written retrieval beat silent retrieval for complex material (new §1 row). The original Smith, Roediger & Karpicke 2013 PDF was not opened in this run; it is cited only second-hand in the new row's sources.
+- **Deferred:**
+  - Storing the self-score, for example for a dashboard line: revisit with L2 or L4 if useful.
+  - The seven German takeaway headings stay as authored. The validator accepts exactly these seven.
+- **For the design agent:** the panel uses existing tokens (surface, line, brand). The styling of the self-check list may need a pass.
+
