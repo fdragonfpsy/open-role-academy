@@ -76,7 +76,7 @@ Status: `open` · `in-progress` · `done (date, PR)`. The agent may swap two nei
 
 | # | Element | Learning process | Needs new content? | Status |
 |---|---|---|---|---|
-| L1 | Recall before reveal: key takeaways | retrieval (free recall), generation | no | done (2026-12-06, PR #PRNUM) |
+| L1 | Recall before reveal: key takeaways | retrieval (free recall), generation | no | done (2026-12-06, PR #153) |
 | L2 | Mastery map with level-ups + "hide game elements" setting | competence feedback, progress (gamification) | no | open |
 | L3 | Pre-question at the start of a unit | pretesting, curiosity | no (uses items) | open |
 | L4 | Confidence rating with hypercorrection feedback | metacognition, feedback | no | open |
@@ -225,7 +225,7 @@ The agent does not build any of these. It may propose them in an `owner` issue.
 
 Newest first. One entry per run: date, element, PR, evidence check result, what was deferred.
 
-### 2026-12-06 — L1 Recall before reveal (PR #PRNUM)
+### 2026-12-06 — L1 Recall before reveal (PR #153)
 - **Built:** on every unit page (728 units, all roles and the core track), the key-takeaways list starts hidden behind a prompt that names the number of points. Learners get an optional notes field, "Show takeaways" and "Skip and show". After the reveal, a checkbox per point gives a self-score ("You had X of Y points"), with the notes still visible for comparison. en/de with du-form. Nothing is stored, and θ is unchanged. Without JS the section renders as authored.
 - **§2 self-review:**
   - Process: retrieval (free recall) and generation. ICAP moves from passive reading to constructive when the learner writes, or active when they only think and tick.
