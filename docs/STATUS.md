@@ -1,5 +1,13 @@
 # Status
 
+## 2026-12-07 (quality agent, Mon evening) — row 6 done: employment-law-basics
+
+- Fact-check against the German statutes on gesetze-im-internet.de and EU pages; pending reforms are labelled as not yet law. #136/#57 done for this competency.
+- Research base: 15 new non-Wikipedia resources, including 1 English video (Court of Justice, link only). No suitable German video; no paper listed (see knowledge note).
+- Items: 12 rewritten, 0 validator warnings for this competency (6 older warnings remain in other competencies).
+- Counts: roles 14 · competencies 130 · units 728 · items 1426 · resources 903
+- Stop reason: 3 competencies done, the cap per run (CLAUDE.md §14). Next: ledger row 7.
+
 ## 2026-12-07 (quality agent, Mon evening) — row 5 done: anti-corruption-whistleblower-protection
 
 - GitHub Actions recovered at 21:13 Berlin and PR #157 (row 4) merged at 21:25, so the run continued.
