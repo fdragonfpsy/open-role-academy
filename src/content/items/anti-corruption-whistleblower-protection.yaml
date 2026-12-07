@@ -2,145 +2,217 @@ competency: anti-corruption-whistleblower-protection
 items:
 - id: acw-f-bribery
   level: foundation
-  difficulty: 920
+  difficulty: 900
   type: single
   stem:
-    en: Which situation is a typical bribery red flag?
-    de: Welche Situation ist ein typisches Warnsignal für Bestechung?
+    en: A bidder sends a buyer an expensive watch one week before the award decision. How should the buyer read this?
+    de: Ein Bieter schickt einem Einkäufer eine Woche vor der Vergabe eine teure Uhr. Wie sollte der Einkäufer das einordnen?
   options:
-  - en: A valuable gift from a bidder shortly before the tender decision
-    de: Ein wertvolles Geschenk eines Bietenden kurz vor der Vergabeentscheidung
+  - en: 'As a bribery warning sign: decline, record it and tell compliance'
+    de: 'Als Warnzeichen für Bestechung: ablehnen, festhalten, Compliance informieren'
     correct: true
-  - en: A company pen with a logo handed out at a public fair
-    de: Ein Firmenkugelschreiber mit Logo auf einer öffentlichen Messe
+  - en: As ordinary courtesy, if the bidder also offers the lowest price
+    de: Als übliche Höflichkeit, wenn derselbe Bieter auch den niedrigsten Preis nennt
     correct: false
-  - en: A standard volume discount that is written into the signed framework contract
-    de: Ein üblicher Mengenrabatt, der im unterzeichneten Rahmenvertrag festgelegt ist
+  - en: As harmless, provided the watch is kept at home and not at work
+    de: Als harmlos, sofern die Uhr zu Hause und nicht im Büro getragen wird
     correct: false
-  - en: A correct invoice, paid on time to the supplier's usual account as agreed
-    de: Eine korrekte Rechnung, wie vereinbart pünktlich auf das übliche Konto des Lieferanten bezahlt
+  - en: As acceptable after the award, if it is returned with a thank-you
+    de: Als annehmbar nach der Vergabe, wenn sie mit Dank zurückgeschickt wird
     correct: false
   explanation:
-    en: High value and close timing to a decision suggest an attempt at influence; the policy and the compliance contact should be consulted.
-    de: Hoher Wert und zeitliche Nähe zu einer Entscheidung deuten auf einen Einflussversuch hin; Richtlinie und Compliance-Ansprechperson sind einzubeziehen.
-  source: https://en.wikipedia.org/wiki/Bribery
+    en: High value and closeness to a decision point to an attempt at influence. A good price, private use or later timing do not change that; § 299 StGB covers benefits meant to win unfair preference.
+    de: Hoher Wert und Nähe zur Entscheidung deuten auf Einflussnahme. Ein guter Preis, private Nutzung oder ein späterer Zeitpunkt ändern daran nichts; § 299 StGB erfasst Vorteile für eine unlautere Bevorzugung.
+  source: https://www.gesetze-im-internet.de/stgb/__299.html
 - id: acw-f-conflict
   level: foundation
-  difficulty: 1040
+  difficulty: 980
   type: single
   stem:
-    en: You find that your sibling owns a supplier that you are about to select. What do you do?
-    de: Du stellst fest, dass dein Geschwister einen Lieferanten besitzt, den du gleich auswählen sollst. Was tust du?
+    en: Your sibling owns a company that bids for a contract you help to award. What do you do?
+    de: Deinem Geschwisterteil gehört eine Firma, die sich um einen Auftrag bewirbt, über den du mitentscheidest. Was tust du?
   options:
-  - en: Decide as usual, because you will treat every supplier fairly
-    de: Wie üblich entscheiden, weil du jeden Lieferanten fair behandeln wirst
+  - en: Take part as usual, since you intend to judge each bid fairly
+    de: Wie üblich mitwirken, weil du jedes Angebot fair bewerten willst
     correct: false
-  - en: Disclose it and step back from the decision until it is clarified
-    de: Es offenlegen und von der Entscheidung zurücktreten, bis es geklärt ist
+  - en: Disclose the link and step back until it has been clarified
+    de: Die Verbindung offenlegen und dich bis zur Klärung heraushalten
     correct: true
-  - en: Say nothing, so that the supplier is not disadvantaged by your family link
-    de: Nichts sagen, damit der Lieferant nicht durch die Verwandtschaft benachteiligt wird
+  - en: Keep quiet, so the sibling's firm is not treated worse
+    de: Schweigen, damit die Firma deines Geschwisters nicht schlechter dasteht
     correct: false
-  - en: Select the supplier but lower the price to avoid suspicion
-    de: Den Lieferanten wählen, aber den Preis senken, um Verdacht zu vermeiden
+  - en: Score the bid lower than the others to show you are neutral
+    de: Das Angebot schlechter bewerten als andere, um Neutralität zu zeigen
     correct: false
   explanation:
-    en: A conflict of interest exists when a private interest could influence professional duties. Disclosure and stepping back protect everyone.
-    de: Ein Interessenkonflikt liegt vor, wenn ein privates Interesse berufliche Pflichten beeinflussen könnte. Offenlegung und Zurücktreten schützen alle.
+    en: A conflict of interest exists when a private interest could influence a professional duty, whatever your intentions. Disclosure lets others decide how to handle it; marking the bid down would be unfair in the other direction.
+    de: Ein Interessenkonflikt besteht, wenn ein privates Interesse eine berufliche Pflicht beeinflussen könnte, unabhängig von deiner Absicht. Die Offenlegung lässt andere über den Umgang entscheiden; eine Abwertung wäre in der Gegenrichtung unfair.
   source: https://en.wikipedia.org/wiki/Conflict_of_interest
+- id: acw-f-official
+  level: foundation
+  difficulty: 1050
+  type: single
+  stem:
+    en: A firm wants to give a building official concert tickets as thanks for a permit that had to be granted anyway. What applies in Germany?
+    de: Eine Firma will einer Beamtin im Bauamt Konzertkarten als Dank für eine Genehmigung schenken, die ohnehin erteilt werden musste. Was gilt in Deutschland?
+  options:
+  - en: It is fine, because the official did not break any duty
+    de: Das geht in Ordnung, weil die Beamtin keine Pflicht verletzt hat
+    correct: false
+  - en: It can be an offence to offer a benefit for doing the job
+    de: Schon ein Vorteil für die Dienstausübung kann strafbar sein
+    correct: true
+  - en: It is fine if the gift is made after the permit has been issued
+    de: Es geht in Ordnung, wenn das Geschenk nach der Genehmigung kommt
+    correct: false
+  - en: It is an offence for the official but not for the firm
+    de: Strafbar macht sich die Beamtin, die Firma aber nicht
+    correct: false
+  explanation:
+    en: § 333 StGB covers offering, promising or granting a benefit to an official for performing duties, unless the competent authority approved it. No breach of duty is needed, and the giver is the one this section targets.
+    de: § 333 StGB erfasst das Anbieten, Versprechen oder Gewähren eines Vorteils an Amtsträger für die Dienstausübung, sofern die zuständige Behörde es nicht genehmigt hat. Eine Pflichtverletzung ist nicht nötig, und die Vorschrift richtet sich gerade an die gebende Seite.
+  source: https://www.gesetze-im-internet.de/stgb/__333.html
+- id: acw-p-size
+  level: practitioner
+  difficulty: 1180
+  type: single
+  stem:
+    en: A German firm with about 70 employees outside the financial sector has a suggestion box but no reporting office. What follows?
+    de: Eine deutsche Firma außerhalb des Finanzsektors mit rund 70 Beschäftigten hat einen Briefkasten für Vorschläge, aber keine Meldestelle. Was folgt?
+  options:
+  - en: Nothing yet, since the duty begins at 250 employees
+    de: Vorerst nichts, weil die Pflicht ab 250 Beschäftigten beginnt
+    correct: false
+  - en: It needs an internal reporting office under the HinSchG
+    de: Sie braucht eine interne Meldestelle nach dem HinSchG
+    correct: true
+  - en: Staff must use the external office, so none is needed
+    de: Beschäftigte nutzen die externe Stelle, eine eigene ist entbehrlich
+    correct: false
+  - en: The suggestion box counts as an office if it is emptied
+    de: Der Briefkasten gilt als Meldestelle, wenn er geleert wird
+    correct: false
+  explanation:
+    en: § 12 HinSchG requires an internal office once an employer usually has 50 or more employees. The external office is an alternative for reporters, not a substitute for the employer's duty, and an unstructured box does not meet the procedure in § 17.
+    de: § 12 HinSchG verlangt eine interne Meldestelle, sobald in der Regel mindestens 50 Personen beschäftigt sind. Die externe Stelle ist eine Wahlmöglichkeit für Meldende, kein Ersatz für die Pflicht, und ein ungeregelter Briefkasten erfüllt das Verfahren nach § 17 nicht.
+  source: https://www.gesetze-im-internet.de/hinschg/__12.html
 - id: acw-p-channel
   level: practitioner
-  difficulty: 1220
+  difficulty: 1250
   type: single
   stem:
-    en: Which feature is essential for an internal reporting channel?
-    de: Welches Merkmal ist für einen internen Meldekanal wesentlich?
+    en: An internal office receives a report on 1 March and confirms receipt on 4 March. Which plan meets § 17 HinSchG?
+    de: Eine interne Meldestelle erhält am 1. März eine Meldung und bestätigt den Eingang am 4. März. Welcher Plan erfüllt § 17 HinSchG?
   options:
-  - en: Publishing the reporter's name to the whole team, for the sake of transparency in the matter
-    de: Den Namen der meldenden Person zur Transparenz in der Sache dem gesamten Team bekanntgeben
-    correct: false
-  - en: Closing every report without review to save time and cost
-    de: Jede Meldung ohne Prüfung schließen, um Zeit und Kosten zu sparen
-    correct: false
-  - en: Confidentiality, proper follow-up and a ban on retaliation
-    de: Vertraulichkeit, ordnungsgemäße Folgemaßnahmen und ein Verbot von Repressalien
+  - en: Give feedback on follow-up by 4 June at the latest
+    de: Bis spätestens 4. Juni Rückmeldung zu Folgemaßnahmen geben
     correct: true
-  - en: Allowing only the direct manager of the reporter to receive it
-    de: Nur die direkte Führungskraft der meldenden Person darf sie entgegennehmen
+  - en: Give feedback once the investigation is fully closed
+    de: Rückmeldung geben, sobald die Untersuchung ganz abgeschlossen ist
+    correct: false
+  - en: Give feedback within a year, as inquiries take time
+    de: Rückmeldung innerhalb eines Jahres geben, weil Prüfungen dauern
+    correct: false
+  - en: Skip feedback, since the receipt was already confirmed
+    de: Auf Rückmeldung verzichten, weil der Eingang schon bestätigt wurde
     correct: false
   explanation:
-    en: The European Commission page describes effective confidential channels, proper follow-up and protection from retaliation as core requirements of the directive.
-    de: Die Seite der Europäischen Kommission beschreibt wirksame vertrauliche Kanäle, ordnungsgemäße Folgemaßnahmen und Schutz vor Repressalien als Kernanforderungen der Richtlinie.
-  source: https://commission.europa.eu/aid-development-cooperation-fundamental-rights/your-rights-eu/whistleblowers-protection_en
+    en: Feedback is due within three months of the acknowledgement, here by 4 June. It reports planned and taken measures and reasons, as far as inquiries and others' rights allow; it does not wait for the case to end.
+    de: Die Rückmeldung ist innerhalb von drei Monaten nach der Eingangsbestätigung fällig, hier bis 4. Juni. Sie nennt geplante und ergriffene Maßnahmen samt Gründen, soweit Ermittlungen und Rechte anderer es zulassen; sie wartet nicht auf das Ende des Falls.
+  source: https://www.gesetze-im-internet.de/hinschg/__17.html
 - id: acw-p-third
   level: practitioner
-  difficulty: 1340
+  difficulty: 1330
   type: single
   stem:
-    en: An agent asks to be paid to a bank account in a third country, with vague services. What is the best response?
-    de: Ein Agent bittet darum, auf ein Konto in einem Drittland bezahlt zu werden, bei vagen Leistungen. Was ist die beste Reaktion?
+    en: A sales agent asks for his commission to go to a company in a third country and describes his work vaguely. What is the best response?
+    de: Ein Handelsvertreter möchte seine Provision an eine Firma in einem Drittland zahlen lassen und beschreibt seine Arbeit vage. Was ist die beste Reaktion?
   options:
-  - en: Pay quickly since agents are used to such arrangements
-    de: Schnell zahlen, da Agenten solche Regelungen gewohnt sind
+  - en: Pay as asked, since the contract names a commission rate
+    de: Wie gewünscht zahlen, weil der Vertrag einen Provisionssatz nennt
     correct: false
-  - en: Split the payment into several small parts, so that it is not noticed by anyone
-    de: Die Zahlung in mehrere kleine Teile aufteilen, damit sie von niemandem bemerkt wird
-    correct: false
-  - en: Pay in cash at the next visit to keep the bank out of it
-    de: Beim nächsten Besuch bar zahlen, damit die Bank nicht beteiligt ist
-    correct: false
-  - en: Treat it as a red flag, ask for an explanation and involve compliance
-    de: Es als Warnsignal behandeln, um eine Erklärung bitten und Compliance einbinden
+  - en: Hold payment, ask for evidence of services and involve compliance
+    de: Zahlung zurückhalten, Leistungsnachweise verlangen und Compliance einbeziehen
     correct: true
+  - en: Split the sum into smaller transfers to the account he names
+    de: Den Betrag in kleinere Überweisungen auf das genannte Konto aufteilen
+    correct: false
+  - en: Pay this time and add a clause on accounts at the next renewal
+    de: Diesmal zahlen und bei der nächsten Verlängerung eine Kontoklausel ergänzen
+    correct: false
   explanation:
-    en: Unusual payment routes and unclear services are classic third-party red flags; payments must match documented services.
-    de: Ungewöhnliche Zahlungswege und unklare Leistungen sind klassische Warnsignale bei Dritten; Zahlungen müssen dokumentierten Leistungen entsprechen.
+    en: An unrelated payee and unclear services are classic third-party warning signs. A rate in the contract does not show that services were delivered, splitting hides the flow, and paying first loses the chance to prevent harm.
+    de: Ein fremder Zahlungsempfänger und unklare Leistungen sind klassische Warnzeichen. Ein Satz im Vertrag belegt keine Leistung, das Aufteilen verschleiert den Geldfluss, und wer erst zahlt, verliert die Chance, Schaden zu verhindern.
   source: https://en.wikipedia.org/wiki/Bribery
-- id: acw-a-trust
+- id: acw-a-retaliation
   level: advanced
   difficulty: 1500
   type: single
   stem:
-    en: A channel receives very few reports and a survey shows staff fear retaliation. What should the lead do?
-    de: Ein Kanal erhält sehr wenige Meldungen, und eine Umfrage zeigt Angst vor Repressalien. Was sollte die verantwortliche Person tun?
+    en: Two months after reporting fraud, an employee loses her project lead role and says this is because of the report. What must the employer be ready to do?
+    de: Zwei Monate nach einer Betrugsmeldung verliert eine Mitarbeiterin ihre Projektleitung und sieht darin die Folge der Meldung. Worauf muss sich der Arbeitgeber einstellen?
   options:
-  - en: 'Address trust: independence, confidentiality, manager training and feedback'
-    de: 'Das Vertrauen angehen: Unabhängigkeit, Vertraulichkeit, Führungsschulung und Rückmeldung'
+  - en: Wait until she proves that the report caused the role change
+    de: Abwarten, bis sie selbst beweist, dass die Meldung der Auslöser war
+    correct: false
+  - en: Prove sufficient other grounds or that there was no link
+    de: Hinreichende andere Gründe oder fehlenden Zusammenhang beweisen
     correct: true
-  - en: Conclude that there is no misconduct since few reports arrive
-    de: Schließen, dass es kein Fehlverhalten gibt, weil wenige Meldungen kommen
+  - en: Rely on the fact that a role change is not a dismissal
+    de: Darauf verweisen, dass ein Rollenwechsel keine Kündigung ist
     correct: false
-  - en: Advertise the hotline number on posters, without changing anything else about the process
-    de: Die Hotline-Nummer auf Plakaten bewerben, ohne am Verfahren etwas anderes zu ändern
-    correct: false
-  - en: Ask managers to find out who is unhappy and then talk to those people about their concerns directly
-    de: Führungskräfte bitten herauszufinden, wer unzufrieden ist, und dann direkt mit diesen Personen über deren Bedenken sprechen
+  - en: Show that the fraud report turned out to be unfounded
+    de: Zeigen, dass sich die Betrugsmeldung als unbegründet erwies
     correct: false
   explanation:
-    en: Few reports are not proof of integrity. Trust depends on confidentiality, impartiality, follow-up and visible protection from retaliation.
-    de: Wenige Meldungen beweisen keine Integrität. Vertrauen hängt von Vertraulichkeit, Unparteilichkeit, Folgemaßnahmen und sichtbarem Schutz vor Repressalien ab.
-  source: https://commission.europa.eu/aid-development-cooperation-fundamental-rights/your-rights-eu/whistleblowers-protection_en
+    en: § 36(2) HinSchG presumes retaliation when a protected reporter suffers a work-related disadvantage and claims the link; the other side must disprove it. Disadvantages short of dismissal count, and protection does not depend on the report being confirmed.
+    de: § 36 Abs. 2 HinSchG vermutet eine Repressalie, wenn eine geschützte Person beruflich benachteiligt wird und den Zusammenhang geltend macht; die Gegenseite muss ihn widerlegen. Auch Nachteile unterhalb der Kündigung zählen, und der Schutz hängt nicht davon ab, dass sich die Meldung bestätigt.
+  source: https://www.gesetze-im-internet.de/hinschg/__36.html
+- id: acw-a-trust
+  level: advanced
+  difficulty: 1560
+  type: single
+  stem:
+    en: A channel receives hardly any reports and a survey shows fear of being identified. Which plan is most promising?
+    de: Ein Meldeweg erhält kaum Meldungen, und eine Befragung zeigt Angst, erkannt zu werden. Welcher Plan ist am aussichtsreichsten?
+  options:
+  - en: Improve identity protection, independence and feedback, then re-survey
+    de: Identitätsschutz, Unabhängigkeit und Rückmeldung verbessern, dann neu befragen
+    correct: true
+  - en: Report to the board that the low number shows a sound culture
+    de: Dem Vorstand berichten, die niedrige Zahl zeige eine gesunde Kultur
+    correct: false
+  - en: Set a target number of reports for each department head to reach
+    de: Jeder Abteilungsleitung eine Zielzahl an Meldungen vorgeben
+    correct: false
+  - en: Add more posters with the hotline number and keep the process unchanged
+    de: Zusätzliche Poster mit der Hotline-Nummer aufhängen, den Ablauf unverändert lassen
+    correct: false
+  explanation:
+    en: The survey names the barrier, so the plan should remove it and check the effect. Few reports are no proof of integrity, targets distort what gets reported, and publicity alone leaves the fear in place.
+    de: Die Befragung benennt die Hürde, also sollte der Plan sie abbauen und die Wirkung prüfen. Wenige Meldungen beweisen keine Integrität, Zielzahlen verzerren das Meldeverhalten, und Werbung allein lässt die Angst bestehen.
+  source: https://sbc.org.pl/Content/583604/PDF/07.pdf
 - id: acw-a-balance
   level: advanced
   difficulty: 1620
   type: single
   stem:
-    en: Which statement about handling a report best balances the interests involved?
-    de: Welche Aussage zur Bearbeitung einer Meldung wägt die beteiligten Interessen am besten ab?
+    en: A report names a manager. The manager demands to know who reported before responding to the allegations. What should the investigator do?
+    de: Eine Meldung nennt eine Führungskraft. Diese verlangt zu wissen, wer gemeldet hat, bevor sie sich zu den Vorwürfen äußert. Was sollte die untersuchende Person tun?
   options:
-  - en: The accused person is presumed guilty until the investigation has been fully closed
-    de: Die beschuldigte Person gilt als schuldig, bis die Untersuchung vollständig abgeschlossen ist
+  - en: Name the reporter, because a fair hearing requires the source
+    de: Die meldende Person nennen, weil ein faires Gehör die Quelle offenlegen muss
     correct: false
-  - en: Protect the reporter's identity and still give the accused a fair hearing
-    de: Die Identität der meldenden Person schützen und die beschuldigte Person trotzdem fair anhören
+  - en: Put the facts to the manager while keeping the identity protected
+    de: Der Führungskraft die Fakten vorhalten und die Identität geschützt halten
     correct: true
-  - en: The reporter must be named to everyone involved for fairness
-    de: Die meldende Person muss zur Fairness allen Beteiligten genannt werden
+  - en: Decide the case without hearing the manager, to protect the source
+    de: Ohne Anhörung entscheiden, um die Quelle zu schützen
     correct: false
-  - en: Data protection rules do not apply to internal report files
-    de: Datenschutzregeln gelten nicht für interne Meldungsakten
+  - en: Close the case, since the manager will not answer without a name
+    de: Den Fall schließen, weil ohne Namen keine Antwort kommt
     correct: false
   explanation:
-    en: Reporter protection does not mean presumption of guilt; the accused has rights, and data protection rules also apply to case files.
-    de: Schutz der meldenden Person bedeutet keine Vorverurteilung; Beschuldigte haben Rechte, und für Fallakten gilt auch das Datenschutzrecht.
-  source: https://de.wikipedia.org/wiki/Hinweisgeberschutzgesetz
+    en: § 8 HinSchG protects the reporter's identity as a rule, while fairness requires that the accused can respond to the facts. Deciding unheard or closing the case would give up one of the two interests that have to be balanced.
+    de: § 8 HinSchG schützt die Identität grundsätzlich, und Fairness verlangt, dass sich die beschuldigte Person zu den Tatsachen äußern kann. Ohne Anhörung zu entscheiden oder den Fall zu schließen, würde eines der beiden abzuwägenden Interessen aufgeben.
+  source: https://www.gesetze-im-internet.de/hinschg/__8.html
