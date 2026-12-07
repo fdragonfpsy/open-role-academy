@@ -1,5 +1,10 @@
 # Status
 
+## 2026-12-07 (quality agent, Mon evening) — waiting on GitHub Actions
+
+- 21:14 Berlin: PR #157 (row 4) is not merged because GitHub Actions has not started a check since two `startup_failure` runs at 20:23–20:25 Berlin. A push at 20:29 created no run. Local checks pass.
+- Stop reason: the run does not start the next competency before #157 is merged. Rows 5 and 6 stay `open`. A newer entry above this one replaces it if CI recovered.
+
 ## 2026-12-07 (quality agent, Mon evening) — row 4 done: compliance-management-governance
 
 - Fact-check against AktG § 91, OWiG §§ 30 and 130, the Corporate Governance Code 2022 and the IIA's 2026 Three Lines Model statement; BGH 1 StR 265/16 via two law-firm summaries. #136/#57 done for this competency. The old "three lines of defence" framing is updated.
