@@ -1,5 +1,13 @@
 # Status
 
+## 2026-12-07 (quality agent, Mon evening) — row 5 done: anti-corruption-whistleblower-protection
+
+- GitHub Actions recovered at 21:13 Berlin and PR #157 (row 4) merged at 21:25, so the run continued.
+- Fact-check against §§ 299 and 333 StGB and the HinSchG; Directive (EU) 2026/1021 via secondary sources. #136/#57 done for this competency.
+- Research base: 9 new non-Wikipedia resources, including 1 open-access review (CC BY-NC, 2022, link only). No suitable video.
+- Items: 9 (6 rewritten, 3 new), 0 validator warnings for this competency.
+- Counts: roles 14 · competencies 130 · units 728 · items 1426 · resources 888
+
 ## 2026-12-07 (quality agent, Mon evening) — waiting on GitHub Actions
 
 - 21:14 Berlin: PR #157 (row 4) is not merged because GitHub Actions has not started a check since two `startup_failure` runs at 20:23–20:25 Berlin. A push at 20:29 created no run. Local checks pass.
