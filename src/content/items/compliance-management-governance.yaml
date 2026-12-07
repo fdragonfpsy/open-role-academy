@@ -2,145 +2,217 @@ competency: compliance-management-governance
 items:
 - id: cmg-f-meaning
   level: foundation
-  difficulty: 900
+  difficulty: 880
   type: single
   stem:
-    en: What does compliance mean for an organisation?
-    de: Was bedeutet Compliance für eine Organisation?
+    en: A team follows every statute but ignores the company's own gift policy. How does that look from a compliance view?
+    de: Ein Team hält jedes Gesetz ein, ignoriert aber die eigene Geschenkerichtlinie des Unternehmens. Wie ist das aus Compliance-Sicht zu sehen?
   options:
-  - en: Acting in line with laws and with its own rules and commitments
-    de: Im Einklang mit Gesetzen und den eigenen Regeln und Selbstverpflichtungen handeln
+  - en: It is compliant, because internal policies are mere recommendations
+    de: Es ist regelkonform, weil interne Richtlinien bloße Empfehlungen sind
+    correct: false
+  - en: It is a compliance problem, because internal rules count as well
+    de: Es ist ein Compliance-Problem, weil auch interne Regeln zählen
     correct: true
-  - en: Avoiding any contact with authorities so that nothing can be checked
-    de: Jeden Kontakt mit Behörden vermeiden, damit nichts geprüft werden kann
+  - en: It is a matter for HR alone, because gifts are a staff topic
+    de: Es ist allein Sache der Personalabteilung, weil Geschenke ein Personalthema sind
     correct: false
-  - en: Maximising profit whatever the rules say, as long as nobody notices
-    de: Den Gewinn maximieren, was auch immer die Regeln sagen, solange es niemand bemerkt
-    correct: false
-  - en: Writing a long policy manual once and then storing it
-    de: Ein langes Richtlinienhandbuch einmal schreiben und dann ablegen
+  - en: It matters once an authority has opened proceedings about it
+    de: Es zählt erst, wenn eine Behörde dazu ein Verfahren eröffnet hat
     correct: false
   explanation:
-    en: Compliance covers legal requirements and also internal policies and voluntary commitments.
-    de: Compliance umfasst rechtliche Vorgaben sowie interne Richtlinien und freiwillige Selbstverpflichtungen.
-  source: https://en.wikipedia.org/wiki/Regulatory_compliance
+    en: Compliance covers laws and also internal policies and voluntary commitments. A breach of a policy does not need an authority or a statute to be a compliance case, and HR may help but does not own the question alone.
+    de: Compliance umfasst Gesetze und auch interne Richtlinien und Selbstverpflichtungen. Ein Richtlinienverstoß braucht weder eine Behörde noch ein Gesetz, um ein Compliance-Fall zu sein; die Personalabteilung kann helfen, besitzt die Frage aber nicht allein.
+  source: https://www.bundesanzeiger.de/pub/publication/5BB23xZmFfjVdBZsrcB/content/5BB23xZmFfjVdBZsrcB/BAnz%20AT%2027.06.2022%20B1.pdf
 - id: cmg-f-elements
   level: foundation
-  difficulty: 1000
+  difficulty: 960
   type: single
   stem:
-    en: Which set lists typical building blocks of a compliance management system?
-    de: Welche Aufzählung nennt typische Bausteine eines Compliance-Management-Systems?
+    en: A firm has a code of conduct and annual training. It does not check behaviour and has no way to raise concerns. What is missing?
+    de: Eine Firma hat einen Verhaltenskodex und jährliche Schulungen. Sie prüft das Verhalten nicht und bietet keinen Weg, Bedenken zu melden. Was fehlt?
   options:
-  - en: Budget planning, product design, pricing, advertising and recruiting, without any rule-related element
-    de: Budgetplanung, Produktdesign, Preisgestaltung, Werbung und Personalsuche ohne regelbezogenes Element
+  - en: A longer code of conduct that lists more possible situations
+    de: Ein längerer Verhaltenskodex, der mehr mögliche Situationen aufzählt
     correct: false
-  - en: Risk assessment, policies, training, monitoring, reporting channels and improvement
-    de: Risikobewertung, Richtlinien, Schulung, Überwachung, Meldekanäle und Verbesserung
+  - en: A second training date for the staff who work in head office
+    de: Ein zweiter Schulungstermin für die Beschäftigten in der Zentrale
+    correct: false
+  - en: Monitoring and a safe reporting channel, so problems surface
+    de: Überwachung und ein sicherer Meldekanal, damit Probleme sichtbar werden
     correct: true
-  - en: A single code of conduct that is never updated or checked after its publication
-    de: Ein einziger Verhaltenskodex, der nach seiner Veröffentlichung nie aktualisiert oder geprüft wird
-    correct: false
-  - en: Annual audits by the supervisory authority without any internal measures
-    de: Jährliche Prüfungen durch die Aufsichtsbehörde ganz ohne interne Maßnahmen
+  - en: An external certificate that states the code was published
+    de: Ein externes Zertifikat, das die Veröffentlichung des Kodex bestätigt
     correct: false
   explanation:
-    en: A CMS combines assessing risks, setting rules, teaching them, checking them, allowing concerns to be raised and learning from experience.
-    de: Ein CMS verbindet Risiken bewerten, Regeln setzen, sie vermitteln, sie prüfen, Bedenken ermöglichen und aus Erfahrung lernen.
+    en: Rules and training tell people what is expected. Monitoring shows whether it happens, and a reporting channel lets people point out problems. More text, more sessions or a certificate do not close that gap.
+    de: Regeln und Schulung sagen, was erwartet wird. Überwachung zeigt, ob es geschieht, und ein Meldekanal erlaubt, Probleme zu benennen. Mehr Text, mehr Termine oder ein Zertifikat schließen diese Lücke nicht.
   source: https://en.wikipedia.org/wiki/Regulatory_compliance
+- id: cmg-f-supervision
+  level: foundation
+  difficulty: 1040
+  type: single
+  stem:
+    en: An owner never checks how a depot manager handles legal duties. A preventable breach occurs. What does § 130 OWiG (Germany) say?
+    de: Ein Inhaber prüft nie, wie eine Lagerleitung rechtliche Pflichten erfüllt. Es kommt zu einem vermeidbaren Verstoß. Was sagt § 130 OWiG (Deutschland)?
+  options:
+  - en: The owner is in the clear, since the manager did the act
+    de: Der Inhaber ist außen vor, weil die Lagerleitung gehandelt hat
+    correct: false
+  - en: The missing supervision can itself be a regulatory offence
+    de: Die fehlende Aufsicht kann selbst eine Ordnungswidrigkeit sein
+    correct: true
+  - en: The owner is liable for any breach, however well supervised
+    de: Der Inhaber haftet für jeden Verstoß, wie gut die Aufsicht auch war
+    correct: false
+  - en: The matter is internal, so public law does not apply to it
+    de: Die Sache ist intern, deshalb gilt dafür kein öffentliches Recht
+    correct: false
+  explanation:
+    en: § 130 OWiG targets intentional or negligent failure to supervise, if a breach follows that proper supervision would have prevented or made much harder. It is not automatic liability, and delegating the work does not remove the supervisory duty.
+    de: § 130 OWiG erfasst vorsätzlich oder fahrlässig unterlassene Aufsicht, wenn ein Verstoß folgt, den gehörige Aufsicht verhindert oder wesentlich erschwert hätte. Das ist keine automatische Haftung, und Delegation beseitigt die Aufsichtspflicht nicht.
+  source: https://www.gesetze-im-internet.de/owig_1968/__130.html
 - id: cmg-p-prioritise
   level: practitioner
   difficulty: 1200
   type: single
   stem:
-    en: How should limited compliance effort be prioritised?
-    de: Wie sollte begrenzter Compliance-Aufwand priorisiert werden?
+    en: You have budget for one deep control review. Which risk should get it?
+    de: Du hast Budget für eine vertiefte Kontrollprüfung. Welches Risiko sollte sie bekommen?
   options:
-  - en: Evenly across all topics, so that none gets more training
-    de: Gleichmäßig über alle Themen, damit keines mehr Schulung bekommt
+  - en: The topic with the longest policy, since it has the most clauses
+    de: Das Thema mit der längsten Richtlinie, weil sie die meisten Klauseln hat
     correct: false
-  - en: By the topics that are easiest to write policies about
-    de: Nach den Themen, zu denen sich am einfachsten Richtlinien schreiben lassen
+  - en: A severe but very unlikely event that is already insured and tested
+    de: Ein schweres, aber sehr unwahrscheinliches Ereignis, das versichert und getestet ist
     correct: false
-  - en: By likelihood and severity of each risk for the business
-    de: Nach Wahrscheinlichkeit und Schwere jedes Risikos für das Geschäft
+  - en: Frequent agent payments in a new market, with weak checks so far
+    de: Häufige Zahlungen an Vermittler in einem neuen Markt, bisher kaum geprüft
     correct: true
-  - en: By the topics that the department already knows best
-    de: Nach den Themen, die die Abteilung bereits am besten kennt
+  - en: The topic the compliance team knows best and can review fastest
+    de: Das Thema, das das Compliance-Team am besten kennt und am schnellsten prüft
     correct: false
   explanation:
-    en: A risk assessment focuses effort on the combinations of high likelihood and high impact and records why.
-    de: Eine Risikobewertung lenkt den Aufwand auf hohe Wahrscheinlichkeit bei hoher Auswirkung und hält das Warum fest.
-  source: https://en.wikipedia.org/wiki/Three_lines_of_defence
-- id: cmg-p-three-lines
+    en: Effort follows likelihood and impact, and how well the risk is already controlled. Frequent, weakly checked payments in an unfamiliar market combine both. Policy length or team familiarity say little about risk.
+    de: Der Aufwand folgt Wahrscheinlichkeit und Auswirkung und dem Stand der vorhandenen Kontrollen. Häufige, kaum geprüfte Zahlungen in einem neuen Markt verbinden beides. Richtlinienlänge oder Vertrautheit sagen wenig über das Risiko.
+  source: https://www.bundesanzeiger.de/pub/publication/5BB23xZmFfjVdBZsrcB/content/5BB23xZmFfjVdBZsrcB/BAnz%20AT%2027.06.2022%20B1.pdf
+- id: cmg-p-aktg
   level: practitioner
-  difficulty: 1320
+  difficulty: 1260
   type: single
   stem:
-    en: In the three lines model, where does a compliance function mainly sit?
-    de: Wo ist eine Compliance-Funktion im Drei-Linien-Modell überwiegend angesiedelt?
+    en: A listed German AG has a risk early-warning system but no assessed internal control system. What does § 91 AktG require?
+    de: Eine börsennotierte deutsche AG hat ein Früherkennungssystem für Risiken, aber kein bewertetes internes Kontrollsystem. Was verlangt § 91 AktG?
   options:
-  - en: In the first line, where it runs the operational controls alone
-    de: In der ersten Linie, wo sie die operativen Kontrollen allein betreibt
+  - en: Nothing further, as the early-warning system satisfies the section
+    de: Nichts weiter, weil das Früherkennungssystem die Vorschrift erfüllt
     correct: false
-  - en: In the third line, where it audits the board independently
-    de: In der dritten Linie, wo sie die Leitung unabhängig prüft
-    correct: false
-  - en: Outside the model, because it has no link to risk management
-    de: Außerhalb des Modells, weil es keine Verbindung zum Risikomanagement gibt
-    correct: false
-  - en: In the second line, advising and monitoring the business
-    de: In der zweiten Linie, wo sie das Geschäft berät und überwacht
+  - en: An appropriate and effective control and risk management system
+    de: Ein angemessenes und wirksames Kontroll- und Risikomanagementsystem
     correct: true
+  - en: A control system if the supervisory board asks for one in writing
+    de: Ein Kontrollsystem, falls der Aufsichtsrat es schriftlich verlangt
+    correct: false
+  - en: An external audit of the early-warning system in place of controls
+    de: Eine externe Prüfung des Früherkennungssystems anstelle von Kontrollen
+    correct: false
   explanation:
-    en: The first line owns risks and controls, the second line (risk management, compliance) oversees, and the third line (internal audit) gives independent assurance.
-    de: Die erste Linie verantwortet Risiken und Kontrollen, die zweite (Risikomanagement, Compliance) überwacht, die dritte (Interne Revision) prüft unabhängig.
-  source: https://en.wikipedia.org/wiki/Three_lines_of_defence
+    en: § 91(2) covers early recognition of developments that endanger the company. For listed companies, § 91(3) adds an internal control system and a risk management system that are appropriate and effective. It does not depend on a request.
+    de: § 91 Abs. 2 betrifft die Früherkennung bestandsgefährdender Entwicklungen. Für börsennotierte Gesellschaften verlangt Abs. 3 zusätzlich ein angemessenes und wirksames internes Kontroll- und Risikomanagementsystem. Das hängt nicht von einer Aufforderung ab.
+  source: https://www.gesetze-im-internet.de/aktg/__91.html
+- id: cmg-p-three-lines
+  level: practitioner
+  difficulty: 1330
+  type: single
+  stem:
+    en: Purchasing asks compliance to approve every supplier gift itself. What fits the Three Lines Model best?
+    de: Der Einkauf bittet Compliance, jedes Lieferantengeschenk selbst freizugeben. Was passt am besten zum Drei-Linien-Modell?
+  options:
+  - en: Compliance takes over approval, because gifts are a rule topic
+    de: Compliance übernimmt die Freigabe, weil Geschenke ein Regelthema sind
+    correct: false
+  - en: Internal audit approves the gifts, since it is independent
+    de: Die Interne Revision gibt Geschenke frei, weil sie unabhängig ist
+    correct: false
+  - en: Purchasing approves; compliance sets rules and monitors them
+    de: Der Einkauf gibt frei; Compliance setzt Regeln und überwacht sie
+    correct: true
+  - en: The board approves each case so that no line carries the risk
+    de: Die Geschäftsleitung gibt jeden Fall frei, damit keine Linie das Risiko trägt
+    correct: false
+  explanation:
+    en: The first line owns and operates controls; the second line advises, challenges and monitors. If compliance or audit approve the cases, they later review their own decisions. Sending each case to the board removes ownership where the work happens.
+    de: Die erste Linie verantwortet und betreibt Kontrollen; die zweite berät, hinterfragt und überwacht. Geben Compliance oder Revision die Fälle frei, prüfen sie später ihre eigenen Entscheidungen. Jede Freigabe durch die Leitung nimmt die Verantwortung dort weg, wo gearbeitet wird.
+  source: https://www.theiia.org/globalassets/site/resources/statements-of-position/tlm_assurance_advice_support_effective_gov_en.pdf
 - id: cmg-a-effective
   level: advanced
   difficulty: 1500
   type: single
   stem:
-    en: Training completion is 98 percent, yet monitoring finds repeated breaches. What is the best next step?
-    de: Der Schulungsabschluss liegt bei 98 Prozent, die Überwachung zeigt aber wiederholte Verstöße. Was ist der beste nächste Schritt?
+    en: Training completion is 98 percent, yet monitoring finds repeated unregistered gifts. What is the best next step?
+    de: Der Schulungsabschluss liegt bei 98 Prozent, doch die Überwachung findet wiederholt nicht registrierte Geschenke. Was ist der beste nächste Schritt?
   options:
-  - en: Look for causes such as training quality, access to rules and incentives
-    de: Ursachen suchen, etwa Schulungsqualität, Zugang zu Regeln und Anreize
+  - en: 'Analyse causes: comprehension, ease of registering and incentives'
+    de: 'Ursachen analysieren: Verständnis, Aufwand beim Registrieren und Anreize'
     correct: true
-  - en: Report the system as effective because the completion rate is high
-    de: Das System als wirksam melden, weil die Abschlussquote hoch ist
+  - en: Report the programme as effective, given the high completion rate
+    de: Das Programm als wirksam melden, angesichts der hohen Abschlussquote
     correct: false
-  - en: Repeat the same training twice a year without changing anything about it
-    de: Dieselbe Schulung zweimal im Jahr wiederholen, ohne daran etwas zu ändern
+  - en: Repeat the same course twice a year and track completion again
+    de: Denselben Kurs zweimal im Jahr wiederholen und erneut Abschlüsse zählen
     correct: false
-  - en: Stop monitoring because it only produces uncomfortable findings
-    de: Die Überwachung einstellen, weil sie nur unbequeme Feststellungen liefert
+  - en: Raise the sanctions in the policy and leave the process as it is
+    de: Die Sanktionen in der Richtlinie verschärfen und den Ablauf so lassen
     correct: false
   explanation:
-    en: Effectiveness is shown by behaviour and evidence, not by completion statistics alone. Root causes may lie in training design, usability of rules or incentives.
-    de: Wirksamkeit zeigt sich an Verhalten und Belegen, nicht nur an Abschlussstatistiken. Ursachen können in Schulungsdesign, Nutzbarkeit der Regeln oder Anreizen liegen.
-  source: https://en.wikipedia.org/wiki/Corporate_governance
-- id: cmg-a-independence
+    en: Completion measures attendance, not behaviour. A root-cause analysis asks whether people understood the rule, can follow it with the tools they have and are pushed the other way by targets. Repetition or harsher text without that knowledge may miss the cause.
+    de: Die Abschlussquote misst Teilnahme, nicht Verhalten. Eine Ursachenanalyse fragt, ob die Regel verstanden wurde, mit den vorhandenen Werkzeugen befolgt werden kann und ob Ziele dagegen arbeiten. Wiederholung oder schärfere Texte ohne dieses Wissen können die Ursache verfehlen.
+  source: https://www.justice.gov/criminal-fraud/page/file/937501/download
+- id: cmg-a-fine
   level: advanced
-  difficulty: 1600
+  difficulty: 1560
   type: single
   stem:
-    en: A compliance function also runs operational controls of the business. What follows for assurance?
-    de: Eine Compliance-Funktion betreibt auch operative Kontrollen des Geschäfts. Was folgt daraus für die Prüfsicherheit?
+    en: After a bribery case, a board asks whether its compliance system will protect the company from a fine in Germany. Which answer is sound?
+    de: Nach einem Bestechungsfall fragt der Vorstand, ob das Compliance-System das Unternehmen vor einer Geldbuße in Deutschland schützt. Welche Antwort ist tragfähig?
   options:
-  - en: Nothing, since the second line may review its own work
-    de: Nichts, denn die zweite Linie darf ihre eigene Arbeit prüfen
+  - en: 'Yes: a documented system removes liability under § 30 OWiG'
+    de: 'Ja: Ein dokumentiertes System beseitigt die Haftung nach § 30 OWiG'
     correct: false
-  - en: Independent review by the third line becomes more important
-    de: Die unabhängige Prüfung durch die dritte Linie wird wichtiger
+  - en: 'No: courts disregard compliance systems when they set fines'
+    de: 'Nein: Gerichte lassen Compliance-Systeme bei der Bußhöhe außer Acht'
+    correct: false
+  - en: 'Not for sure: its efficiency and later fixes can lower the fine'
+    de: 'Nicht sicher: Seine Wirksamkeit und Nachbesserungen können die Buße senken'
     correct: true
-  - en: Internal audit should be dissolved to avoid duplicated work
-    de: Die Interne Revision sollte aufgelöst werden, um Doppelarbeit zu vermeiden
-    correct: false
-  - en: The governing body no longer needs reports on compliance
-    de: Das Leitungsorgan braucht keine Berichte zur Compliance mehr
+  - en: Yes, if staff completion records for the training are complete
+    de: Ja, sofern die Teilnahmenachweise der Schulung vollständig sind
     correct: false
   explanation:
-    en: When the second line takes on operational tasks, it would otherwise review its own work, so independent assurance gains weight.
-    de: Übernimmt die zweite Linie operative Aufgaben, würde sie sonst ihre eigene Arbeit prüfen; die unabhängige Prüfung gewinnt daher an Gewicht.
-  source: https://en.wikipedia.org/wiki/Three_lines_of_defence
+    en: The BGH (1 StR 265/16) treats an efficient compliance management system, and possibly improvements made in response to the proceedings, as relevant to the amount of the fine. It did not make a system a defence, and paper records alone do not show efficiency.
+    de: Der BGH (1 StR 265/16) hält ein effizientes Compliance-Management und gegebenenfalls Verbesserungen als Folge des Verfahrens für die Bußhöhe für bedeutsam. Ein Freibrief ist das nicht, und Nachweise auf Papier belegen noch keine Wirksamkeit.
+  source: https://www.gleisslutz.com/de/know-how/bgh-beruecksichtigt-effizienz-des-compliance-management-systems-bei-der-bussgeldbemessung
+- id: cmg-a-independence
+  level: advanced
+  difficulty: 1620
+  type: single
+  stem:
+    en: Compliance designs a payment control, runs it and also reports on its effectiveness. What should the governing body require?
+    de: Compliance gestaltet eine Zahlungskontrolle, führt sie aus und berichtet auch über ihre Wirksamkeit. Was sollte das Leitungsorgan verlangen?
+  options:
+  - en: A fuller self-assessment by compliance, with more indicators
+    de: Eine ausführlichere Selbstbewertung durch Compliance mit mehr Kennzahlen
+    correct: false
+  - en: Documented roles and an independent review of that control
+    de: Dokumentierte Rollen und eine unabhängige Prüfung dieser Kontrolle
+    correct: true
+  - en: A rule that internal audit takes over running the control
+    de: Eine Regel, nach der die Interne Revision die Kontrolle ausführt
+    correct: false
+  - en: Sign-off by the compliance head as proof of effectiveness
+    de: Eine Freigabe durch die Compliance-Leitung als Wirksamkeitsnachweis
+    correct: false
+  explanation:
+    en: One function judging its own work is a self-review threat. Documented responsibilities and an independent review address it, and the governing body should know about it. More self-assessment keeps the same reviewer, and moving operation to internal audit would only shift the problem to the third line.
+    de: Wer die eigene Arbeit beurteilt, ist durch Selbstprüfung befangen. Dokumentierte Zuständigkeiten und eine unabhängige Prüfung begegnen dem, und das Leitungsorgan sollte davon wissen. Mehr Selbstbewertung behält dieselbe prüfende Stelle, und die Ausführung durch die Revision verschiebt das Problem lediglich in die dritte Linie.
+  source: https://www.theiia.org/globalassets/site/resources/statements-of-position/tlm_assurance_advice_support_effective_gov_en.pdf

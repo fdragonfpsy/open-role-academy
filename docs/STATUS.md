@@ -1,5 +1,18 @@
 # Status
 
+## 2026-12-07 (quality agent, Mon evening) — waiting on GitHub Actions
+
+- 21:14 Berlin: PR #157 (row 4) is not merged because GitHub Actions has not started a check since two `startup_failure` runs at 20:23–20:25 Berlin. A push at 20:29 created no run. Local checks pass.
+- Stop reason: the run does not start the next competency before #157 is merged. Rows 5 and 6 stay `open`. A newer entry above this one replaces it if CI recovered.
+
+## 2026-12-07 (quality agent, Mon evening) — row 4 done: compliance-management-governance
+
+- Fact-check against AktG § 91, OWiG §§ 30 and 130, the Corporate Governance Code 2022 and the IIA's 2026 Three Lines Model statement; BGH 1 StR 265/16 via two law-firm summaries. #136/#57 done for this competency. The old "three lines of defence" framing is updated.
+- Watch: a revised Governance Code (published 10 Nov 2026) is expected to apply from early 2027; the units say so, and the knowledge note sets the refresh to 2027-02-01.
+- Research base: 7 new non-Wikipedia resources, including 1 open-access study (CC BY, 2025). No suitable video.
+- Items: 9 (6 rewritten, 3 new), 0 validator warnings for this competency.
+- Counts: roles 14 · competencies 130 · units 728 · items 1423 · resources 879
+
 ## 2026-12-07 (owner session, Mon) — check-up: no failing checks; item cue warnings 22 → 8
 
 - Check-up: lint, typecheck, 164 tests, validate:content, build and e2e green locally; CI, Cloudflare and all scheduled runs since 4 Dec succeeded; live site without console errors; `npm audit` 0 vulnerabilities.
