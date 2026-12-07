@@ -11,13 +11,13 @@ items:
   - en: "Changes are merged often, each merge is built and tested"
     de: "Änderungen werden oft zusammengeführt und automatisch geprüft"
     correct: true
-  - en: "One person merges all changes by hand once at the end of a project"
-    de: "Eine Person führt alle Änderungen einmal am Projektende von Hand zusammen"
+  - en: "One person merges the changes by hand once at the end of a project"
+    de: "Eine Person führt die Änderungen einmal am Projektende von Hand zusammen"
     correct: false
-  - en: "Every developer keeps a private copy of the code for several months"
-    de: "Jede Entwicklerin hält mehrere Monate eine private Kopie des Codes"
+  - en: "The developers keep a private copy of the code for several months"
+    de: "Die Entwickelnden halten mehrere Monate eine private Kopie des Codes"
     correct: false
-  - en: "Tests are run only by customers after the software was released"
+  - en: "Tests are first run by customers after the software was released"
     de: "Tests werden erst von Kundschaft nach der Auslieferung durchgeführt"
     correct: false
   explanation:
@@ -86,14 +86,14 @@ items:
   - en: "With deployment, passing changes ship automatically"
     de: "Bei Deployment gehen bestandene Änderungen automatisch in die Produktion"
     correct: true
-  - en: "With deployment, no automated tests are run in the pipeline"
-    de: "Bei Deployment werden in der Pipeline keine automatisierten Tests ausgeführt"
+  - en: "With deployment, automated tests are left out of the pipeline"
+    de: "Bei Deployment sind automatisierte Tests in der Pipeline nicht vorgesehen"
     correct: false
-  - en: "With delivery, the software is never released to any users"
-    de: "Bei Delivery wird die Software nie an irgendwelche Nutzenden ausgeliefert"
+  - en: "With delivery, the software is shipped on physical media to customers"
+    de: "Bei Delivery wird die Software auf physischen Datenträgern an Kundschaft versendet"
     correct: false
-  - en: "With delivery, only the documentation is built and published"
-    de: "Bei Delivery wird nur die Dokumentation gebaut und veröffentlicht"
+  - en: "With delivery, the documentation is built and published instead of the software"
+    de: "Bei Delivery wird statt der Software die Dokumentation gebaut und veröffentlicht"
     correct: false
   explanation:
     en: "Continuous delivery keeps every change releasable and a person decides when to release; continuous deployment releases each passing change automatically."
@@ -134,16 +134,16 @@ items:
   - en: "Deploy code now and release the function later"
     de: "Code auszuliefern und die Funktion später freizuschalten"
     correct: true
-  - en: "Skip the code review for every change behind a toggle"
-    de: "Das Code-Review für jede Änderung hinter einem Toggle zu überspringen"
+  - en: "Skip the code review for changes behind a toggle"
+    de: "Das Code-Review für Änderungen hinter einem Toggle zu überspringen"
     correct: false
-  - en: "Keep toggles in the code forever without any cleanup"
-    de: "Toggles ohne jedes Aufräumen für immer im Code zu behalten"
+  - en: "Roll back a database schema change by switching the toggle off"
+    de: "Eine Änderung am Datenbankschema durch Ausschalten des Toggles zurückzunehmen"
     correct: false
-  - en: "Test a function only once because toggles cannot fail"
-    de: "Eine Funktion nur einmal zu testen, weil Toggles nicht fehlschlagen können"
+  - en: "Skip testing the switched-off path, since users cannot reach it"
+    de: "Den ausgeschalteten Codepfad nicht zu testen, weil Nutzende ihn nicht erreichen"
     correct: false
   explanation:
-    en: "A toggle separates deployment from release, so unfinished work can be merged early and a faulty function can be switched off fast. Toggles add code paths that need tests and cleanup."
-    de: "Ein Toggle trennt Auslieferung von Freischaltung, sodass unfertige Arbeit früh gemergt und eine fehlerhafte Funktion schnell abgeschaltet werden kann. Toggles erzeugen Codepfade, die Tests und Aufräumen brauchen."
+    en: "A toggle separates deployment from release, so unfinished work can be merged early and a faulty function can be switched off fast. Toggles add code paths that need tests and cleanup. Switching a toggle off hides a function; it does not undo data or schema changes that were already made."
+    de: "Ein Toggle trennt Auslieferung von Freischaltung, sodass unfertige Arbeit früh gemergt und eine fehlerhafte Funktion schnell abgeschaltet werden kann. Toggles erzeugen Codepfade, die Tests und Aufräumen brauchen. Das Ausschalten eines Toggles blendet eine Funktion aus; bereits durchgeführte Daten- oder Schemaänderungen macht es nicht rückgängig."
   source: https://en.wikipedia.org/wiki/Feature_toggle

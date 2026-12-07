@@ -104,16 +104,16 @@ items:
     en: A stakeholder asks for an additional report. What should you do first?
     de: Ein Stakeholder bittet um einen zusätzlichen Bericht. Was solltest du zuerst tun?
   options:
-  - en: Start building it, since it is only one report
-    de: Mit dem Bau beginnen, da es nur ein Bericht ist
+  - en: Start building it right away, because it looks small
+    de: Sofort mit dem Bau beginnen, weil es klein wirkt
     correct: false
   - en: Record it as a change request with reason, benefit and wanted date
     de: Es als Änderungsanforderung mit Grund, Nutzen und Wunschtermin erfassen
     correct: true
-  - en: Decline it, because changes are not allowed after approval
-    de: "Es ablehnen, weil nach der Freigabe grundsätzlich keine Änderungen mehr erlaubt sind"
+  - en: Decline it, because the scope was already approved and should stay as it is
+    de: "Es ablehnen, weil der Umfang schon freigegeben wurde und so bleiben soll"
     correct: false
-  - en: Ask the team to find time for it without telling anyone
+  - en: Ask the team to quietly find time for it
     de: Das Team bitten, still Zeit dafür zu finden
     correct: false
   explanation:
@@ -128,11 +128,11 @@ items:
     en: How should the approval effort differ between a low-risk and a high-risk change?
     de: Wie sollte sich der Freigabeaufwand zwischen einer Änderung mit niedrigem und hohem Risiko unterscheiden?
   options:
-  - en: Every change goes to the same board for approval
-    de: Jede Änderung geht zur Freigabe an dasselbe Gremium
+  - en: Changes go to the same board for approval, so the process stays simple
+    de: Änderungen gehen zur Freigabe an dasselbe Gremium, damit der Ablauf einfach bleibt
     correct: false
-  - en: Low-risk changes need no record at all, while high-risk ones need only a short note
-    de: "Bei niedrigem Risiko braucht es gar keinen Vermerk, bei hohem nur eine Kurznotiz der anfragenden Person"
+  - en: Low-risk changes can go ahead unrecorded, while high-risk ones get a short note from the requester
+    de: "Änderungen mit niedrigem Risiko laufen ohne Vermerk, bei hohem Risiko genügt eine Kurznotiz der anfragenden Person"
     correct: false
   - en: The requester decides, regardless of risk
     de: Die anfragende Person entscheidet, unabhängig vom Risiko
@@ -141,8 +141,8 @@ items:
     de: 'Niedrig: Freigabe der Leitung, kurze Notizen; hoch: Freigabe des Managements, Stakeholder informiert'
     correct: true
   explanation:
-    en: Routing by risk keeps small changes quick and gives large ones more care, such as management approval and stakeholder notification.
-    de: Die Einstufung nach Risiko hält kleine Änderungen schnell und gibt großen mehr Sorgfalt, etwa Freigabe durch das Management und Information der Stakeholder.
+    en: Routing by risk keeps small changes quick and gives large ones more care, such as management approval and stakeholder notification. One route for every change, or skipping records, does not fit the risk.
+    de: Die Einstufung nach Risiko hält kleine Änderungen schnell und gibt großen mehr Sorgfalt, etwa Freigabe durch das Management und Information der Stakeholder. Ein einheitlicher Weg für alle Änderungen oder fehlende Vermerke passen nicht zum Risiko.
   source: https://en.wikipedia.org/wiki/Change_control
 - id: qcm-p-assess
   level: practitioner
@@ -179,14 +179,14 @@ items:
   - en: Implement it quickly as a goodwill gesture
     de: Sie als Entgegenkommen schnell umsetzen
     correct: false
-  - en: Ignore it, because only the lead is allowed to speak with the customer
-    de: "Sie ignorieren, weil nur die Leitung mit der Kundschaft sprechen darf und das Team keine Zusagen machen soll"
+  - en: Ignore it, because customer contact is a matter for the lead and the team should not make promises
+    de: "Sie ignorieren, weil Kundenkontakt Sache der Leitung ist und das Team keine Zusagen machen soll"
     correct: false
   - en: Bring it into the change process to be assessed and agreed jointly
     de: Sie in den Änderungsprozess holen, damit sie bewertet und gemeinsam vereinbart wird
     correct: true
-  - en: Note it in the developer's own task list only
-    de: Sie nur in der eigenen Aufgabenliste der entwickelnden Person notieren
+  - en: Note it in the developer's own task list for later
+    de: Sie für später in der eigenen Aufgabenliste der entwickelnden Person notieren
     correct: false
   explanation:
     en: In a contractual relationship, changes are released jointly and become part of the contract. Side agreements bypass the process.
@@ -225,10 +225,10 @@ items:
     de: Ein Stakeholder reicht viele kleine Änderungen ein. Jede ist risikoarm und wird von der Leitung freigegeben, zusammen verschieben sie den Termin. Was ist die beste Reaktion?
   options:
   - en: Keep approving them, since each one passes the rule
-    de: Weiter freigeben, da jede einzelne die Regel erfüllt
+    de: Weiter freigeben, da die Änderungen die Regel einzeln erfüllen
     correct: false
-  - en: Reject all further changes from this stakeholder
-    de: Alle weiteren Änderungen dieses Stakeholders ablehnen
+  - en: Reject further changes from this stakeholder until the project ends
+    de: Weitere Änderungen dieses Stakeholders bis Projektende ablehnen
     correct: false
   - en: Hide the delay by quietly moving the baseline date, so that the status reports stay green
     de: Die Verzögerung verbergen, indem das Basisdatum still verschoben wird, damit die Statusberichte grün bleiben
@@ -278,13 +278,13 @@ items:
   - en: Keep reviews for the riskiest deliverables and cut them elsewhere
     de: Reviews für die riskantesten Ergebnisse behalten und anderswo streichen
     correct: true
-  - en: Refuse any change to the plan and extend the schedule
-    de: Jede Planänderung ablehnen und den Terminplan verlängern
+  - en: Keep the plan as it is and extend the schedule
+    de: Den Plan unverändert lassen und den Terminplan verlängern
     correct: false
-  - en: Drop the final inspection instead and keep all reviews
-    de: Stattdessen die Endprüfung streichen und alle Reviews behalten
+  - en: Drop reviews and final inspection and rely on the team's experience
+    de: Reviews und Endprüfung streichen und sich auf die Erfahrung des Teams verlassen
     correct: false
   explanation:
-    en: Inspection at the end only detects defects late, when dependent work exists. Targeting prevention where risk is highest is a defensible compromise; the quality literature stresses building quality in, not only inspecting at the end.
-    de: Eine Endprüfung erkennt Mängel nur spät, wenn abhängige Arbeit schon besteht. Vorbeugung dort zu bündeln, wo das Risiko am höchsten ist, ist ein vertretbarer Kompromiss; die Qualitätsliteratur betont, Qualität einzubauen statt nur am Ende zu prüfen.
+    en: Inspection at the end only detects defects late, when dependent work exists. Targeting prevention where risk is highest is a defensible compromise; the quality literature stresses building quality in, not only inspecting at the end. Dropping both checks, or freezing the plan, does not manage the risk.
+    de: Eine Endprüfung erkennt Mängel nur spät, wenn abhängige Arbeit schon besteht. Vorbeugung dort zu bündeln, wo das Risiko am höchsten ist, ist ein vertretbarer Kompromiss; die Qualitätsliteratur betont, Qualität einzubauen statt nur am Ende zu prüfen. Beide Prüfungen zu streichen oder den Plan einzufrieren steuert das Risiko nicht.
   source: https://openstax.org/books/introduction-business/pages/10-6-looking-for-a-better-way-improving-production-and-operations

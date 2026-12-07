@@ -36,11 +36,11 @@ items:
       - en: "It produces likely continuations of text, based on patterns learned from large amounts of training text."
         de: "Es erzeugt wahrscheinliche Fortsetzungen von Text auf Basis von Mustern, die es aus großen Mengen Trainingstext gelernt hat."
         correct: true
-      - en: "It looks up every answer in a verified database of facts and only returns statements that editors have fact-checked."
-        de: "Es schlägt jede Antwort in einer geprüften Faktendatenbank nach und gibt nur Aussagen zurück, die Redaktionen faktengeprüft haben."
+      - en: "It looks up answers in a verified database of facts and returns statements that editors have fact-checked."
+        de: "Es schlägt Antworten in einer geprüften Faktendatenbank nach und gibt Aussagen zurück, die Redaktionen faktengeprüft haben."
         correct: false
-      - en: "A human expert writes each answer in real time."
-        de: "Eine Fachperson schreibt jede Antwort in Echtzeit."
+      - en: "A human expert writes the answers in real time."
+        de: "Eine Fachperson schreibt die Antworten in Echtzeit."
         correct: false
       - en: "It copies the first search result word for word."
         de: "Es kopiert das erste Suchergebnis wortwörtlich."
@@ -60,14 +60,14 @@ items:
       - en: "Check that the study exists and says what the answer claims"
         de: "Prüfen, ob die Studie existiert und das aussagt, was die Antwort behauptet"
         correct: true
-      - en: "Nothing — a confident tone shows that the answer is correct"
-        de: "Nichts – ein selbstsicherer Ton zeigt, dass die Antwort stimmt"
+      - en: "A confident tone shows that the answer is correct, so no check is needed"
+        de: "Ein selbstsicherer Ton zeigt, dass die Antwort stimmt, eine Prüfung ist überflüssig"
         correct: false
       - en: "Ask the chatbot whether it is sure, and trust its reply if it confirms the answer again"
         de: "Den Chatbot fragen, ob er sicher ist, und seiner Antwort vertrauen, wenn er sie noch einmal bestätigt"
         correct: false
-      - en: "Only use the answer if it is longer than one paragraph"
-        de: "Die Antwort nur verwenden, wenn sie länger als ein Absatz ist"
+      - en: "Use the answer if it is longer than one paragraph, since detail signals research"
+        de: "Die Antwort verwenden, wenn sie länger als ein Absatz ist, weil Ausführlichkeit für Recherche spricht"
         correct: false
     explanation:
       en: AI tools can "hallucinate" — produce false or invented content, including sources, presented as fact. Asking the same tool again is not an independent check; verify with the original source.
@@ -84,14 +84,14 @@ items:
       - en: "Do not paste the personal data; remove it or summarise yourself, and follow the company's AI policy"
         de: "Die personenbezogenen Daten nicht einfügen; sie entfernen oder selbst zusammenfassen und die KI-Richtlinie des Unternehmens befolgen"
         correct: true
-      - en: "Paste it — the chatbot deletes everything after the conversation anyway, so no personal data can be stored or reused"
-        de: "Einfügen – der Chatbot löscht ohnehin alles nach dem Gespräch, deshalb kann nichts Personenbezogenes gespeichert oder weiterverwendet werden"
+      - en: "Paste it — the chatbot deletes the input after the conversation anyway, so personal data is not stored or reused"
+        de: "Einfügen – der Chatbot löscht die Eingaben ohnehin nach dem Gespräch, deshalb werden personenbezogene Daten weder gespeichert noch weiterverwendet"
         correct: false
-      - en: "Paste it, but only from your private device"
-        de: "Einfügen, aber nur vom privaten Gerät aus"
+      - en: "Paste it, but from your private device instead of the work laptop"
+        de: "Einfügen, aber vom privaten Gerät statt vom Arbeitslaptop"
         correct: false
-      - en: "Paste it and ask the chatbot to keep it confidential"
-        de: "Einfügen und den Chatbot bitten, alles vertraulich zu behandeln"
+      - en: "Paste it and ask the chatbot to keep the data confidential"
+        de: "Einfügen und den Chatbot bitten, die Daten vertraulich zu behandeln"
         correct: false
     explanation:
       en: Data you enter may be transmitted to and stored by the provider. Without an approved tool and a legal basis, personal and confidential data must not be entered. Ask which tools are approved.
@@ -137,10 +137,10 @@ items:
         de: "Das Werkzeug ist für viele Bewerbungen zu langsam."
         correct: false
       - en: "AI tools cannot read PDF files."
-        de: "KI-Werkzeuge können keine PDF-Dateien lesen."
+        de: "KI-Werkzeuge können PDF-Dateien nicht lesen."
         correct: false
-      - en: "There is no risk because a computer applies the same rules to everyone and is therefore always neutral and objective."
-        de: "Es gibt kein Risiko, weil ein Computer für alle dieselben Regeln anwendet und deshalb immer neutral und objektiv ist."
+      - en: "There is no risk because a computer applies the same rules to applications and is therefore neutral and objective."
+        de: "Es gibt kein Risiko, weil ein Computer bei Bewerbungen dieselben Regeln anwendet und deshalb neutral und objektiv ist."
         correct: false
     explanation:
       en: AI systems learn from data that can contain historical bias. In decisions about people this can lead to unfair outcomes, so human oversight, testing and the company's rules (and data protection law) matter.
@@ -181,14 +181,14 @@ items:
       - en: "Store one shared file in an agreed location with access rights and use the version history"
         de: "Eine gemeinsame Datei an einem vereinbarten Ort mit Zugriffsrechten ablegen und den Versionsverlauf nutzen"
         correct: true
-      - en: "Add the date and the word \"final\" to every file name"
-        de: "Jedem Dateinamen das Datum und das Wort „final“ hinzufügen"
+      - en: "Add the date and the word \"final\" to the file name"
+        de: "Dem Dateinamen das Datum und das Wort „final“ hinzufügen"
         correct: false
-      - en: "Each person keeps their own copy on their desktop and sends the changed file to the others by e-mail when ready"
-        de: "Jede Person behält ihre eigene Kopie auf dem Desktop und schickt die geänderte Datei per E-Mail an die anderen, wenn sie fertig ist"
+      - en: "Team members keep their own copy on their desktop and send the changed file to the others by e-mail when ready"
+        de: "Die Teammitglieder behalten ihre eigene Kopie auf dem Desktop und schicken die geänderte Datei per E-Mail an die anderen, wenn sie fertig ist"
         correct: false
-      - en: "Print the file after every change"
-        de: "Die Datei nach jeder Änderung ausdrucken"
+      - en: "Print the file after changes"
+        de: "Die Datei nach Änderungen ausdrucken"
         correct: false
     explanation:
       en: A single source of truth with version history avoids conflicting copies, makes changes traceable and lets you control who can access the data.
