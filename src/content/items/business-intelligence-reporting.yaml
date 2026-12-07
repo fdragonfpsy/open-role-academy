@@ -11,14 +11,14 @@ items:
   - en: To turn organisational data into reports and dashboards that support decisions
     de: Daten der Organisation in Berichte und Dashboards zu verwandeln, die Entscheidungen unterstützen
     correct: true
-  - en: To replace every operational system with one new central application that staff use
-    de: Jedes operative System durch eine neue zentrale Anwendung zu ersetzen, die alle Mitarbeitenden nutzen
+  - en: To replace the operational systems with a single new central application for daily work
+    de: Die operativen Systeme durch eine einzige neue zentrale Anwendung für die tägliche Arbeit zu ersetzen
     correct: false
-  - en: To store backups of all company files so that they can be restored after a failure
-    de: Sicherungskopien aller Unternehmensdateien zu speichern, damit sie nach einem Ausfall wiederhergestellt werden können
+  - en: To store backups of company files so that they can be restored after a failure
+    de: Sicherungskopien von Unternehmensdateien zu speichern, damit sie nach einem Ausfall wiederhergestellt werden können
     correct: false
-  - en: To give every employee write access to the data so that each team can fix it itself
-    de: Allen Mitarbeitenden Schreibzugriff auf die Daten zu geben, damit jedes Team sie selbst korrigieren kann
+  - en: To give employees write access to the data so that teams can fix it themselves
+    de: Mitarbeitenden Schreibzugriff auf die Daten zu geben, damit Teams sie selbst korrigieren können
     correct: false
   explanation:
     en: BI is about reporting and analysis for decisions. It does not replace operational systems, it is not a backup tool, and wide write access would harm consistency rather than create a shared view.
@@ -140,11 +140,11 @@ items:
   - en: The BI tool rounds figures differently depending on how many columns are visible
     de: Das BI-Werkzeug rundet Zahlen unterschiedlich, je nachdem, wie viele Spalten und Filter sichtbar sind
     correct: false
-  - en: The report is working as designed, because every dimension adds its own share to the total
-    de: Der Bericht funktioniert wie vorgesehen, weil jede Dimension ihren eigenen Anteil zur Summe beiträgt
+  - en: The report is working as designed, because an extra dimension adds its own share to the total
+    de: Der Bericht funktioniert wie vorgesehen, weil eine zusätzliche Dimension ihren eigenen Anteil zur Summe beiträgt
     correct: false
-  - en: The data warehouse must be rebuilt from scratch, since totals can never depend on layout
-    de: Das Data Warehouse muss komplett neu gebaut werden, da Summen nie vom Layout abhängen dürfen
+  - en: The data warehouse must be rebuilt from scratch, since the report layout has changed the stored data
+    de: Das Data Warehouse muss komplett neu gebaut werden, da das Layout die gespeicherten Daten verändert hat
     correct: false
   explanation:
     en: A total should not depend on which dimensions are shown. If it does, a join multiplies rows or a filter drops them, and the grain needs checking. Rounding, design intent and a rebuild are not the usual cause.
@@ -161,14 +161,14 @@ items:
   - en: Give the two KPIs distinct names, document both definitions and link them from each report
     de: Beiden KPIs verschiedene Namen geben, beide Definitionen dokumentieren und aus jedem Bericht verlinken
     correct: true
-  - en: Force Sales to use invoice dates as well, because the finance figure is always the right one
-    de: Den Vertrieb ebenfalls zu Rechnungsdaten verpflichten, weil die Finanzzahl immer die richtige ist
+  - en: Force Sales to use invoice dates as well, because the finance figure is the official one
+    de: Den Vertrieb ebenfalls zu Rechnungsdaten verpflichten, weil die Finanzzahl die offizielle ist
     correct: false
-  - en: Show only the Sales number on the dashboard, since it is the one that managers see first
-    de: Nur die Vertriebszahl im Dashboard zeigen, weil sie die ist, die Führungskräfte zuerst sehen
+  - en: Show the Sales number on the dashboard and leave out the Finance number, since managers look at it first
+    de: Die Vertriebszahl im Dashboard zeigen und die Finanzzahl weglassen, weil Führungskräfte sie zuerst ansehen
     correct: false
-  - en: Keep both reports unchanged and tell readers to expect a small difference every month
-    de: Beide Berichte unverändert lassen und Lesenden sagen, dass jeden Monat eine kleine Abweichung zu erwarten ist
+  - en: Keep both reports unchanged and tell readers to expect a small difference each month
+    de: Beide Berichte unverändert lassen und Lesenden sagen, dass monatlich eine kleine Abweichung zu erwarten ist
     correct: false
   explanation:
     en: Both definitions answer legitimate questions, so the problem is the shared name. Distinct names plus documentation remove the confusion. Forcing one view, hiding one number or leaving it unexplained keeps the ambiguity.
@@ -236,10 +236,10 @@ items:
   - en: Show the last successful refresh time and alert the owner when a load fails or is late
     de: Letzten erfolgreichen Ladezeitpunkt anzeigen und Verantwortliche bei Fehlern oder Verspätung alarmieren
     correct: true
-  - en: Ask every report reader to check the numbers by hand each morning before they use them
-    de: Alle Lesenden bitten, die Zahlen jeden Morgen von Hand mit dem Quellsystem zu prüfen, bevor sie sie verwenden
+  - en: Ask report readers to compare the numbers by hand with the source system each morning before they use them
+    de: Die Lesenden bitten, die Zahlen morgens von Hand mit dem Quellsystem zu vergleichen, bevor sie sie verwenden
     correct: false
-  - en: Refresh the dashboard every hour, because a more frequent load makes failures less likely
+  - en: Refresh the dashboard hourly, because a more frequent load makes failures less likely
     de: Das Dashboard stündlich aktualisieren, da ein häufigerer Ladevorgang Ausfälle unwahrscheinlicher macht
     correct: false
   - en: Hide the refresh time, since an old date on the page could make readers distrust the report
@@ -287,16 +287,16 @@ items:
   - en: A shared, certified data model with documented metrics that people build their reports on
     de: Ein gemeinsames, zertifiziertes Datenmodell mit dokumentierten Kennzahlen als Grundlage aller Berichte
     correct: true
-  - en: A rule that only the BI team may open the BI tool, with everyone else sent a PDF
-    de: Eine Regel, dass nur das BI-Team das BI-Werkzeug öffnen darf und alle anderen ein PDF erhalten
+  - en: A rule that the BI team builds the reports and the rest of the staff receive a PDF
+    de: Eine Regel, dass das BI-Team die Berichte baut und die übrigen Beschäftigten ein PDF erhalten
     correct: false
-  - en: No control at all, since people will correct each other whenever numbers disagree
-    de: Gar keine Kontrolle, da sich die Leute gegenseitig korrigieren werden, wenn Zahlen abweichen
+  - en: Leaving consistency to the users, since people will correct each other when numbers disagree
+    de: Die Einheitlichkeit den Nutzenden überlassen, da sich die Leute gegenseitig korrigieren werden, wenn Zahlen abweichen
     correct: false
   - en: A requirement that each team builds its own copy of the data to avoid shared dependencies
     de: Eine Vorgabe, dass jedes Team eine eigene Kopie der Daten aufbaut, um gemeinsame Abhängigkeiten zu vermeiden
     correct: false
   explanation:
-    en: A shared, governed model gives everyone the same metric definitions while still allowing self-service. Locking the tool down defeats the purpose, and no control or private data copies lead to conflicting numbers.
-    de: Ein gemeinsames, gesteuertes Modell gibt allen dieselben Kennzahldefinitionen und erlaubt trotzdem Self-Service. Das Werkzeug zu sperren verfehlt den Zweck, und fehlende Kontrolle oder private Datenkopien führen zu widersprüchlichen Zahlen.
+    en: A shared, governed model gives everyone the same metric definitions while still allowing self-service. Locking the tool down defeats the purpose, and leaving it to users or private data copies lead to conflicting numbers.
+    de: Ein gemeinsames, gesteuertes Modell gibt allen dieselben Kennzahldefinitionen und erlaubt trotzdem Self-Service. Das Werkzeug zu sperren verfehlt den Zweck, und die Überlassung an die Nutzenden oder private Datenkopien führen zu widersprüchlichen Zahlen.
   source: https://en.wikipedia.org/wiki/Business_intelligence

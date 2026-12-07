@@ -8,8 +8,8 @@ items:
     en: "What should you do first when planning a team meeting?"
     de: "Was solltest du bei der Planung eines Teammeetings zuerst tun?"
   options:
-  - en: "Invite the whole department so that nobody feels left out of the later discussion"
-    de: "Die ganze Abteilung einladen, damit sich niemand von der Diskussion ausgeschlossen fühlt"
+  - en: "Invite the whole department to get broad support in the later discussion"
+    de: "Die ganze Abteilung einladen, um die spätere Diskussion breit abzustützen"
     correct: false
   - en: "Book the longest available slot to leave plenty of room for open topics"
     de: "Den längsten freien Termin buchen, um viel Raum für offene Themen zu lassen"
@@ -18,7 +18,7 @@ items:
     de: "Den Zweck aufschreiben, etwa was entschieden oder gelernt sein soll"
     correct: true
   - en: "Ask each person to bring a list of their own topics for the meeting"
-    de: "Alle bitten, eine Liste eigener Themen für das Meeting mitzubringen"
+    de: "Die Teilnehmenden bitten, eine Liste eigener Themen für das Meeting mitzubringen"
     correct: false
   explanation:
     en: "A clear purpose tells you who to invite, how long it needs and whether a meeting is needed at all."
@@ -32,11 +32,11 @@ items:
     en: "Which agenda item is best prepared for a meeting?"
     de: "Welcher Tagesordnungspunkt ist für ein Meeting am besten vorbereitet?"
   options:
-  - en: "Budget: all questions about spending in the coming months"
-    de: "Budget: alle Fragen zu den Ausgaben der kommenden Monate"
+  - en: "Budget: questions about spending in the coming months"
+    de: "Budget: Fragen zu den Ausgaben der kommenden Monate"
     correct: false
   - en: "Open points: anything else the team wants to bring up today"
-    de: "Offene Punkte: alles, was das Team heute noch einbringen möchte"
+    de: "Offene Punkte: was das Team heute sonst noch einbringen möchte"
     correct: false
   - en: "Tool choice: decide between tools A and B (owner: Ana, 15 min)"
     de: "Werkzeugwahl: zwischen A und B entscheiden (Ana, 15 Min.)"
@@ -104,11 +104,11 @@ items:
     en: "How does consensus (or consent) differ from unanimity?"
     de: "Wodurch unterscheiden sich Konsens (oder Konsent) von Einstimmigkeit?"
   options:
-  - en: "Everyone must actively support every detail of the decision"
-    de: "Alle müssen jedes Detail der Entscheidung aktiv unterstützen"
+  - en: "Participants must actively support the decision in its details"
+    de: "Die Beteiligten müssen die Entscheidung in den Details aktiv unterstützen"
     correct: false
-  - en: "Only the team lead may raise an objection to the proposal"
-    de: "Nur die Führungskraft darf einen Einwand gegen den Vorschlag erheben"
+  - en: "The majority decides, and objections are recorded in the minutes"
+    de: "Die Mehrheit entscheidet, und Einwände werden im Protokoll festgehalten"
     correct: false
   - en: "Votes are counted and the largest group wins the final decision"
     de: "Stimmen werden gezählt und die größte Gruppe gewinnt die Entscheidung"
@@ -117,8 +117,8 @@ items:
     de: "Einige können teilweise anderer Meinung sein und den Vorschlag dennoch mittragen"
     correct: true
   explanation:
-    en: "Consensus means the group reaches broad acceptance even if some do not fully agree with every aspect. Unanimity requires everyone's support."
-    de: "Konsens heißt breite Akzeptanz, auch wenn nicht alle jedem Aspekt voll zustimmen. Einstimmigkeit verlangt die Unterstützung aller."
+    en: "Consensus means the group reaches broad acceptance even if some do not fully agree with every aspect. Unanimity requires everyone's support. A majority vote with recorded objections is neither."
+    de: "Konsens heißt breite Akzeptanz, auch wenn nicht alle jedem Aspekt voll zustimmen. Einstimmigkeit verlangt die Unterstützung aller. Eine Mehrheitsabstimmung mit protokollierten Einwänden ist keins von beiden."
   source: https://en.wikipedia.org/wiki/Consensus_decision-making
 - id: mdm-p-groupthink
   level: practitioner
@@ -134,11 +134,11 @@ items:
   - en: "Ask someone to take the devil's advocate role and challenge the plan"
     de: "Jemanden bitten, die Rolle des Advocatus Diaboli zu übernehmen und den Plan zu hinterfragen"
     correct: true
-  - en: "Let the most senior person state their view first so all can follow"
-    de: "Die dienstälteste Person zuerst ihre Sicht nennen lassen, damit alle folgen können"
+  - en: "Let the most senior person state their view first so the others can follow"
+    de: "Die dienstälteste Person zuerst ihre Sicht nennen lassen, damit sich die anderen anschließen können"
     correct: false
   - en: "Repeat the proposal until the last doubter finally stops asking questions"
-    de: "Den Vorschlag wiederholen, bis die letzte skeptische Person keine Fragen mehr stellt"
+    de: "Den Vorschlag wiederholen, bis die letzte skeptische Person nicht mehr nachfragt"
     correct: false
   explanation:
     en: "A devil's advocate deliberately points out flaws, which makes it easier for others to voice concerns. A senior view first tends to increase conformity."

@@ -1,5 +1,14 @@
 # Status
 
+## 2026-12-07 (owner session, Mon) — check-up: no failing checks; item cue warnings 22 → 8
+
+- Check-up: lint, typecheck, 164 tests, validate:content, build and e2e green locally; CI, Cloudflare and all scheduled runs since 4 Dec succeeded; live site without console errors; `npm audit` 0 vulnerabilities.
+- Fixed: absolute-word answer cues in 11 non-legal item files (business-intelligence-reporting, ci-cd-devops-basics, data-quality-cleaning, delegation-accountability, digital-ai-literacy, goal-setting-team-planning, leadership-fundamentals-role-transition, meetings-decision-making, motivation-engagement-wellbeing, quality-change-management, team-building-psychological-safety). Only distractors and explanations changed, en and de; correct options, stems, ids, difficulty and sources unchanged; no new facts. Three distractors that could be argued correct or were absurd were replaced (`mdm-p-consent`, `qcm-a-tradeoff`, `da-f-resp`).
+- Weekly-review nit fixed: `lf-p-subsumption` now cites a ZJS article on subsumption instead of the hierarchy-of-norms page.
+- Left for the quality agent on purpose: the remaining 8 warnings are in legal and tax files (employment-law-basics, ai-regulation-digital-law, consumer-rights-basics, sales-ethics-compliance, tax-basics). They need the fact-checked §14 rewrite, and rewording legal distractors without sources risks new errors (weekly review 2026-12-05).
+- Quality agent: when you reach the 11 competencies above, treat the item cue work as done; still check the items against the sources.
+- Counts: roles 14 · competencies 130 · units 728 · items 1420 · resources 872
+
 ## 2026-12-06 (builder, Sun evening) — maintenance: dependency update
 
 - No open `qa` issues for the builder (#136 and #57 are in the quality agent's per-competency work). Phases Q, L, D belong to other agents; Phase 5 is paused. Stale branch `claude/admiring-mayer-dn6uyq` (Nov 11, superseded by merged #13/#14) was left on the remote because the delete did not take effect.

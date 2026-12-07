@@ -86,14 +86,14 @@ items:
   - en: Some readers take it as 3 April and others as 4 March, so the format must be agreed
     de: Manche lesen es als 3. April, andere als 4. März, daher muss das Format vereinbart werden
     correct: true
-  - en: Dates written with slashes or dots cannot be stored by any common spreadsheet or database
-    de: Datumsangaben mit Schrägstrichen oder Punkten kann keine gängige Tabellenkalkulation oder Datenbank speichern
+  - en: Dates written with slashes or dots cannot be stored as dates by spreadsheets and databases
+    de: Datumsangaben mit Schrägstrichen oder Punkten können Tabellenkalkulationen und Datenbanken nicht als Datum speichern
     correct: false
   - en: Dates in the year 2026 are not accepted by systems that were built before the year 2020
     de: Datumsangaben im Jahr 2026 werden von Systemen nicht akzeptiert, die vor dem Jahr 2020 gebaut wurden
     correct: false
-  - en: A date must always be stored as plain text, since any real date type makes the data unreliable
-    de: Ein Datum muss immer als einfacher Text gespeichert werden, da jeder echte Datumstyp die Daten unzuverlässig macht
+  - en: A date should be stored as plain text, since a real date type makes the data unreliable
+    de: Ein Datum sollte als einfacher Text gespeichert werden, da ein echter Datumstyp die Daten unzuverlässig macht
     correct: false
   explanation:
     en: Day-first and month-first conventions differ between countries and systems, so a date like this can be misread. Agree one unambiguous format, such as 2026-04-03. Spreadsheets and databases do store dates, and proper date types are the reliable choice.
@@ -134,14 +134,14 @@ items:
   - en: Identical duplicates can be removed; non-identical ones need their values consolidated first
     de: Identische Duplikate lassen sich entfernen; nichtidentische brauchen vorher zusammengeführte Werte
     correct: true
-  - en: All duplicates can safely be removed by keeping only the first row that was entered, always
-    de: Alle Duplikate lassen sich bedenkenlos entfernen, indem man immer nur die zuerst erfasste Zeile behält
+  - en: Duplicates can safely be removed by keeping the first row that was entered and dropping the rest
+    de: Duplikate lassen sich bedenkenlos entfernen, indem man die zuerst erfasste Zeile behält und den Rest streicht
     correct: false
-  - en: Rows that differ in a spelling are not duplicates, since only exact copies count as duplicates
-    de: Zeilen, die sich in einer Schreibweise unterscheiden, sind keine Duplikate, denn nur exakte Kopien zählen
+  - en: Rows that differ in a spelling are not duplicates, since duplicates are exact copies of a row
+    de: Zeilen, die sich in einer Schreibweise unterscheiden, sind keine Duplikate, denn Duplikate sind exakte Kopien einer Zeile
     correct: false
-  - en: Duplicates matter only in very large tables, whereas small tables are not affected by them at all
-    de: Duplikate spielen nur in sehr großen Tabellen eine Rolle, kleine Tabellen sind davon gar nicht betroffen
+  - en: Duplicates matter mainly in very large tables, whereas small tables are hardly affected by them
+    de: Duplikate spielen vor allem in sehr großen Tabellen eine Rolle, kleine Tabellen sind kaum davon betroffen
     correct: false
   explanation:
     en: Exact copies carry no extra information and can go. Rows that describe the same object with differing values, such as two spellings or phone numbers, must be consolidated first. Duplicates distort counts and sums in tables of any size.
@@ -158,11 +158,11 @@ items:
   - en: Check the source, correct it if it is an error, otherwise keep it and report it separately
     de: Die Quelle prüfen, bei einem Fehler korrigieren, sonst behalten und getrennt ausweisen
     correct: true
-  - en: Delete every value that a statistical rule flags, because outliers are always errors in data
-    de: Jeden Wert löschen, den eine statistische Regel markiert, denn Ausreißer sind in Daten immer Fehler
+  - en: Delete the values that a statistical rule flags, because outliers are errors in the data
+    de: Die Werte löschen, die eine statistische Regel markiert, denn Ausreißer sind Fehler in den Daten
     correct: false
-  - en: Keep it unchanged and unmentioned, since all data in the system is true by definition at all times
-    de: Unverändert und unerwähnt lassen, denn alle Daten im System sind per Definition jederzeit wahr
+  - en: Keep it unchanged and unmentioned, since data in the system is true by definition
+    de: Unverändert und unerwähnt lassen, denn Daten im System sind per Definition wahr
     correct: false
   - en: Replace it with the average of the other 39 orders without telling the readers of the report
     de: Es durch den Durchschnitt der anderen 39 Bestellungen ersetzen, ohne die Lesenden des Berichts zu informieren
@@ -233,14 +233,14 @@ items:
   - en: Run the analysis with the unknown rows spread proportionally and with them left out, then compare
     de: Die Analyse mit anteilig verteilten und mit weggelassenen unbekannten Zeilen durchführen und vergleichen
     correct: true
-  - en: Fill all gaps with the most frequent region, which is the simplest option and needs no comparison
-    de: Alle Lücken mit der häufigsten Region füllen, was die einfachste Option ist und gar keinen Vergleich braucht
+  - en: Fill the gaps with the most frequent region, which is the simplest option and needs no comparison
+    de: Die Lücken mit der häufigsten Region füllen, was die einfachste Option ist und ohne Vergleich auskommt
     correct: false
-  - en: Delete the 6 percent of rows without a mention, because the remaining 94 percent is always enough
-    de: Die 6 Prozent Zeilen ohne Erwähnung löschen, weil die übrigen 94 Prozent in jedem Fall ausreichen
+  - en: Delete the 6 percent of rows without a region, because the remaining 94 percent is enough
+    de: Die 6 Prozent Zeilen ohne Region löschen, weil die übrigen 94 Prozent ausreichen
     correct: false
-  - en: Do nothing, because a share of missing values below ten percent never has any effect at all
-    de: Nichts tun, denn ein Anteil fehlender Werte unter zehn Prozent hat nie irgendeine Wirkung auf Ergebnisse
+  - en: Ignore the gaps, because a share of missing values below ten percent has a negligible effect
+    de: Die Lücken ignorieren, denn ein Anteil fehlender Werte unter zehn Prozent wirkt sich kaum auf Ergebnisse aus
     correct: false
   explanation:
     en: A sensitivity check runs the analysis under plausible alternatives and shows whether the conclusion holds. Filling with the most common value favours one region, silent deletion hides the gap, and no fixed percentage is automatically harmless.
@@ -285,13 +285,13 @@ items:
     de: Mit den Datenverantwortlichen vereinbaren, das Feld zum Pflichtfeld zu machen, und bis dahin „unbekannt“ offen ausweisen
     correct: true
   - en: Keep fixing the gaps by hand each month, since fixing them at the source would take far too long
-    de: Die Lücken weiter jeden Monat von Hand beheben, denn eine Behebung an der Quelle würde viel zu lange dauern
+    de: Die Lücken weiter monatlich von Hand beheben, denn eine Behebung an der Quelle würde viel zu lange dauern
     correct: false
   - en: Ask each analyst to guess the most likely region and to record the guess in the working file
-    de: Jede Analystin und jeden Analysten bitten, die wahrscheinlichste Region zu raten und das in der Arbeitsdatei zu notieren
+    de: Die Analysierenden bitten, die wahrscheinlichste Region zu raten und das in der Arbeitsdatei zu notieren
     correct: false
-  - en: Remove the region from all reports so that the missing values cannot cause any complaints
-    de: Die Region aus allen Berichten entfernen, damit die fehlenden Werte keine Beschwerden auslösen können
+  - en: Remove the region from the reports so that the missing values cannot cause any complaints
+    de: Die Region aus den Berichten entfernen, damit die fehlenden Werte keine Beschwerden auslösen können
     correct: false
   explanation:
     en: Repeated downstream fixes point to an upstream cause. Fix it at the source with the owner and keep the gap visible meanwhile. Manual patching costs time every month, guessing introduces errors and removing the region hides the problem.
