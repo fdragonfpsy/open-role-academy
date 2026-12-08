@@ -1,5 +1,12 @@
 # Status
 
+## 2026-12-08 (quality agent, Tue evening) — row 8 done: regulatory-monitoring-legal-research
+
+- Fact-check against EUR-Lex, gesetze-im-internet.de, the Bundestag and European Parliament pages. New and important: the Commission's April 2026 changes mean consultation periods can be shorter than 12 weeks. #136/#57 done for this competency.
+- Research base: 10 new non-Wikipedia resources, including 1 open-access study (CC BY-NC, 2025) and 1 English video (link only). No verified German video.
+- Items: 9 (6 rewritten, 3 new), 0 validator warnings for this competency (6 older warnings remain in other competencies).
+- Counts: roles 14 · competencies 130 · units 728 · items 1432 · resources 924
+
 ## 2026-12-08 (quality agent, Tue evening) — row 7 done: intellectual-property-copyright-basics
 
 - Fact-check against UrhG, ArbnErfG, GeschGehG, MarkenG § 4 and the DPMA overview of protection rights; employee software and inventions are now covered. #136/#57 done for this competency.

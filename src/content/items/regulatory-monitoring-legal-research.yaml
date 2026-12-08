@@ -5,142 +5,214 @@ items:
   difficulty: 900
   type: single
   stem:
-    en: Which of the following is a primary legal source?
-    de: Welche der folgenden Quellen ist eine primäre Rechtsquelle?
+    en: You need to know what an EU regulation requires. Which of these is the primary source?
+    de: Du willst wissen, was eine EU-Verordnung verlangt. Was davon ist die Primärquelle?
   options:
-  - en: A textbook that explains a regulation
-    de: Ein Lehrbuch, das eine Verordnung erklärt
+  - en: A law firm briefing that explains the regulation
+    de: Ein Kanzlei-Newsletter, der die Verordnung erklärt
     correct: false
-  - en: The text of an EU regulation itself
-    de: Der Text einer EU-Verordnung selbst
+  - en: The text of the regulation in the Official Journal
+    de: Der Verordnungstext im Amtsblatt
     correct: true
-  - en: A blog post summarising a court ruling
-    de: Ein Blogbeitrag, der ein Gerichtsurteil zusammenfasst
+  - en: An agency leaflet that summarises the main duties
+    de: Ein Behördenmerkblatt, das die Pflichten zusammenfasst
     correct: false
-  - en: An encyclopedia entry on the topic
-    de: Ein Nachschlagewerk-Eintrag zum Thema
+  - en: A textbook chapter with examples on the regulation
+    de: Ein Lehrbuchkapitel mit Beispielen zur Verordnung
     correct: false
   explanation:
-    en: Primary sources are the legal texts and decisions themselves; textbooks, blogs and encyclopedias are secondary sources that explain them.
-    de: Primärquellen sind die Rechtstexte und Entscheidungen selbst; Lehrbücher, Blogs und Nachschlagewerke sind Sekundärquellen, die sie erklären.
-  source: https://en.wikipedia.org/wiki/Legal_research
+    en: The act itself is the primary source. Briefings, leaflets and textbooks are useful for orientation, but they select and interpret, and can be out of date.
+    de: Der Rechtsakt selbst ist die Primärquelle. Newsletter, Merkblätter und Lehrbücher helfen bei der Orientierung, wählen aber aus, deuten und können veraltet sein.
+  source: https://eur-lex.europa.eu/EN/legal-content/summary/publication-of-the-official-journal.html
 - id: rmlr-f-official
   level: foundation
   difficulty: 1000
   type: single
   stem:
-    en: Where should you look for the authoritative wording of an EU act?
-    de: Wo suchst du den maßgeblichen Wortlaut eines EU-Rechtsakts?
+    en: A dispute turns on the exact wording of a German federal law as amended. Which text is the binding official one?
+    de: In einem Streit kommt es auf den genauen Wortlaut eines geänderten Bundesgesetzes an. Welcher Text ist verbindlich amtlich?
   options:
-  - en: In the first search result of a general web search engine
-    de: Im ersten Treffer einer allgemeinen Websuchmaschine
+  - en: The consolidated page on gesetze-im-internet.de
+    de: Die konsolidierte Seite auf gesetze-im-internet.de
     correct: false
-  - en: In a colleague's memory of what the text probably says
-    de: In der Erinnerung eines Kollegen daran, was im Text wohl steht
+  - en: The newest edition of a printed law collection
+    de: Die neueste Auflage einer gedruckten Gesetzessammlung
     correct: false
-  - en: In the Official Journal of the EU, via EUR-Lex
-    de: Im Amtsblatt der EU über EUR-Lex
+  - en: The electronic Federal Law Gazette on recht.bund.de
+    de: Das elektronische Bundesgesetzblatt auf recht.bund.de
     correct: true
-  - en: In a forum thread where users discuss the act informally
-    de: In einem Forenthread, in dem Nutzende den Rechtsakt locker besprechen
+  - en: The summary on the website of the competent ministry
+    de: Die Zusammenfassung auf der Website des Ministeriums
     correct: false
   explanation:
-    en: The Official Journal is the official publication channel for EU legal acts, and EUR-Lex gives access to it.
-    de: Das Amtsblatt ist der amtliche Veröffentlichungsweg für EU-Rechtsakte, und EUR-Lex bietet Zugang dazu.
-  source: https://eur-lex.europa.eu/oj/direct-access.html
+    en: Since 1 January 2023 the electronic Federal Law Gazette is the only binding official version. Consolidated portals and printed collections are reading aids; gesetze-im-internet.de says so itself. A summary is a secondary source.
+    de: Seit dem 1. Januar 2023 ist das elektronische Bundesgesetzblatt die einzige verbindliche amtliche Fassung. Konsolidierte Portale und Sammlungen sind Lesehilfen, wie gesetze-im-internet.de selbst sagt. Eine Zusammenfassung ist eine Sekundärquelle.
+  source: https://www.gesetze-im-internet.de/
+- id: rmlr-f-consolidated
+  level: foundation
+  difficulty: 1040
+  type: single
+  stem:
+    en: What does EUR-Lex say about the legal status of its consolidated texts?
+    de: Was sagt EUR-Lex zum rechtlichen Status seiner konsolidierten Texte?
+  options:
+  - en: They replace the amending acts once they are online
+    de: Sie ersetzen die Änderungsakte, sobald sie online sind
+    correct: false
+  - en: They are binding in the language they were drafted in
+    de: Sie sind in der Sprache ihrer Ausarbeitung verbindlich
+    correct: false
+  - en: They have the same force as the Official Journal text
+    de: Sie haben dieselbe Kraft wie der Text im Amtsblatt
+    correct: false
+  - en: They have no legal effect and serve as documentation
+    de: Sie haben keine Rechtswirkung und dienen der Dokumentation
+    correct: true
+  explanation:
+    en: Consolidation merges amendments for readability. The legal effect stays with the acts published in the Official Journal, in each official language, not with the merged reading version.
+    de: Die Konsolidierung führt Änderungen lesbar zusammen. Die Rechtswirkung liegt bei den im Amtsblatt veröffentlichten Rechtsakten in den Amtssprachen, nicht bei der zusammengeführten Lesefassung.
+  source: https://www.eur-lex.europa.eu/collection/eu-law/consleg.html
 - id: rmlr-p-currency
   level: practitioner
   difficulty: 1200
   type: single
   stem:
-    en: You found a legal text online. Which question matters most before relying on it?
-    de: Du hast online einen Rechtstext gefunden. Welche Frage ist vor dem Verlass darauf am wichtigsten?
+    en: An amending act was published last week and takes effect in six months. The section on gesetze-im-internet.de still shows the old wording. What is the best reading?
+    de: Ein Änderungsgesetz wurde letzte Woche verkündet und gilt in sechs Monaten. Der Paragraf auf gesetze-im-internet.de zeigt noch den alten Wortlaut. Wie liest du das richtig?
   options:
-  - en: Whether the page uses a modern and attractive design
-    de: Ob die Seite ein modernes und ansprechendes Design nutzt
-    correct: false
-  - en: Whether many people have linked to it from their own sites
-    de: Ob viele Menschen von ihren eigenen Seiten darauf verlinkt haben
-    correct: false
-  - en: Which version it is and whether it is current
-    de: Welche Fassung es ist und ob sie für unseren Fall gilt
+  - en: 'The page is expected: it changes when the amendment takes effect'
+    de: 'Das ist so vorgesehen: Die Seite ändert sich erst mit Wirksamwerden'
     correct: true
-  - en: Whether the page is available in several languages at once
-    de: Ob die Seite gleichzeitig in mehreren Sprachen verfügbar ist
+  - en: The page is wrong, so the new wording should be applied already
+    de: Die Seite ist falsch, der neue Wortlaut ist schon anzuwenden
+    correct: false
+  - en: The amendment failed, since the portal would otherwise show it
+    de: Die Änderung ist gescheitert, sonst stünde sie im Portal
+    correct: false
+  - en: Both versions apply, and the company may pick one until then
+    de: Beide Fassungen gelten, bis dahin kann man wählen
     correct: false
   explanation:
-    en: Law changes, so you must know which version you read and whether it is amended, replaced or applicable to your situation.
-    de: Recht ändert sich, daher musst du wissen, welche Fassung du liest und ob sie geändert, ersetzt oder auf deine Lage anwendbar ist.
-  source: https://en.wikipedia.org/wiki/Legal_research
+    en: The portal changes displayed wording when a later amendment takes effect. Until then the old wording applies; the published amending act tells you what is coming and when.
+    de: Das Portal ändert den angezeigten Wortlaut erst, wenn eine spätere Änderung wirksam wird. Bis dahin gilt der alte Wortlaut; das verkündete Änderungsgesetz zeigt, was wann kommt.
+  source: https://www.gesetze-im-internet.de/hinweise.html
+- id: rmlr-p-force
+  level: practitioner
+  difficulty: 1260
+  type: single
+  stem:
+    en: An EU regulation is published on 1 March and names no date for entry into force. A later article says its duties apply from the following year. What is correct?
+    de: Eine EU-Verordnung wird am 1. März veröffentlicht und nennt kein Datum für das Inkrafttreten. Ein Artikel bestimmt, dass die Pflichten ab dem Folgejahr gelten. Was stimmt?
+  options:
+  - en: It enters into force on publication, and the duties apply at once
+    de: Sie tritt mit Veröffentlichung in Kraft, die Pflichten gelten sofort
+    correct: false
+  - en: It enters into force on the 20th day; the duties apply later
+    de: Sie tritt am 20. Tag danach in Kraft; die Pflichten gelten später
+    correct: true
+  - en: It enters into force next year, when the duties first apply
+    de: Sie tritt erst im Folgejahr mit den Pflichten in Kraft
+    correct: false
+  - en: It enters into force when each Member State has transposed it
+    de: Sie tritt in Kraft, sobald jeder Mitgliedstaat sie umgesetzt hat
+    correct: false
+  explanation:
+    en: Without a stated date, Article 297 TFEU sets the twentieth day following publication. Application can be later than entry into force. Transposition is the mechanism of directives, not of regulations.
+    de: Ohne Datumsangabe gilt nach Art. 297 AEUV der zwanzigste Tag nach der Veröffentlichung. Die Anwendung kann später liegen als das Inkrafttreten. Umsetzung ist der Mechanismus der Richtlinie, nicht der Verordnung.
+  source: https://www.legislation.gov.uk/eut/teec/article/297?view=plain
 - id: rmlr-p-stage
   level: practitioner
   difficulty: 1300
   type: single
   stem:
-    en: 'A monitoring entry says: "EU proposal on topic X". What does this tell you about the legal status?'
-    de: 'Ein Monitoring-Eintrag lautet: „EU-Vorschlag zu Thema X“. Was sagt das über den Rechtsstatus?'
+    en: You must warn the team early about a changing deadline in an EU file. Which setup is most suitable?
+    de: Du sollst das Team früh vor Änderungen in einem EU-Verfahren warnen. Welche Einrichtung passt am besten?
   options:
-  - en: The rule is already binding on our company in full
-    de: Die Regel ist für unser Unternehmen bereits vollständig verbindlich
+  - en: A yearly review of the consolidated text of the current act
+    de: Eine jährliche Durchsicht der konsolidierten Fassung
     correct: false
-  - en: The rule has been adopted and only awaits its application
-    de: Die Regel ist angenommen und wartet nur noch auf ihre Anwendung
+  - en: A monthly look at a status overview, with no other source
+    de: Ein monatlicher Blick auf eine Statusübersicht als einzige Quelle
     correct: false
-  - en: The rule has been cancelled, so the topic can be ignored
-    de: Die Regel wurde aufgehoben, daher kann das Thema ignoriert werden
-    correct: false
-  - en: 'It is only a proposal: not law yet, and it may change'
-    de: 'Es ist nur ein Vorschlag: noch kein Recht, und er kann sich ändern'
+  - en: Notifications on the procedure file, with a named owner
+    de: Benachrichtigungen zur Verfahrensakte und eine zuständige Person
     correct: true
+  - en: A search for press articles whenever someone raises the topic
+    de: Eine Pressesuche, sobald jemand das Thema anspricht
+    correct: false
   explanation:
-    en: Proposal, adoption and application are separate stages; a proposal is not yet law, but it is worth tracking.
-    de: Vorschlag, Annahme und Anwendung sind getrennte Stufen; ein Vorschlag ist noch kein Recht, aber beobachtenswert.
-  source: https://commission.europa.eu/law/law-making-process_en
+    en: The procedure file in the Legislative Observatory is updated through the procedure and offers notifications; an owner turns alerts into action. The consolidated text shows adopted law, a monthly overview can lag, and ad hoc press searches are not a routine.
+    de: Die Verfahrensakte im Legislative Observatory wird während des Verfahrens aktualisiert und bietet Benachrichtigungen; eine zuständige Person macht daraus Handeln. Die konsolidierte Fassung zeigt beschlossenes Recht, eine Monatsübersicht kann hinterherhinken, Pressesuche nach Bedarf ist keine Routine.
+  source: https://oeil.europarl.europa.eu/oeil/en/find-out-more
 - id: rmlr-a-horizon
   level: advanced
   difficulty: 1500
   type: single
   stem:
-    en: What best describes horizon scanning in a legal department?
-    de: Was beschreibt Horizon Scanning in einer Rechtsabteilung am besten?
+    en: A Commission call for evidence could affect your main product, but adoption is years away. What is the best next step?
+    de: Eine Aufforderung zur Stellungnahme der Kommission könnte euer Hauptprodukt treffen, eine Annahme liegt Jahre entfernt. Was ist der beste nächste Schritt?
   options:
-  - en: Predicting exactly which rules will be adopted and when they apply
-    de: Genau vorhersagen, welche Regeln angenommen werden und wann sie gelten
+  - en: Change the product now so that any later rule is already met
+    de: Das Produkt jetzt ändern, damit jede spätere Regel erfüllt ist
     correct: false
-  - en: Finding early signals of regulatory change and ranking them
-    de: Frühe Signale regulatorischer Änderung finden und nach Relevanz ordnen
+  - en: Park the topic until the act appears in the Official Journal
+    de: Das Thema parken, bis der Rechtsakt im Amtsblatt steht
+    correct: false
+  - en: Forward the document to all staff and ask them to react
+    de: Das Dokument an alle weiterleiten und um Reaktionen bitten
+    correct: false
+  - en: Rate impact and lead time, decide on input, set an owner
+    de: Auswirkung und Vorlauf bewerten, Beitrag entscheiden, Zuständigkeit setzen
     correct: true
-  - en: Reading each new law once it has entered into application
-    de: Jedes neue Gesetz lesen, nachdem es bereits in Anwendung gegangen ist
+  explanation:
+    en: Early signals are for ranking and preparing, including the chance to comment. Changing products on an open idea risks waste, waiting for adoption loses that chance, and a mass forward creates no decision or owner.
+    de: Frühe Signale dienen dem Einordnen und Vorbereiten, auch der Chance zur Stellungnahme. Produktänderungen auf eine offene Idee hin drohen zu verpuffen, Abwarten verspielt die Chance, und Weiterleiten an alle schafft weder Entscheidung noch Zuständigkeit.
+  source: https://commission.europa.eu/law/law-making-process/planning-and-proposing-law_en
+- id: rmlr-a-window
+  level: advanced
+  difficulty: 1560
+  type: single
+  stem:
+    en: 'In late 2026 you plan a response to an EU public consultation questionnaire. A colleague says: "We always have 12 weeks." How should you plan?'
+    de: 'Ende 2026 plant ihr eine Antwort auf einen Konsultationsfragebogen der EU. Ein Kollege sagt: „Wir haben immer zwölf Wochen.“ Wie planst du?'
+  options:
+  - en: Rely on 12 weeks, as the standard cannot be changed
+    de: Mit zwölf Wochen rechnen, der Standard ist unveränderlich
     correct: false
-  - en: Archiving regulation that has been replaced by newer texts
-    de: Regulierung archivieren, die durch neuere Texte ersetzt wurde
+  - en: 'Check the closing date: the period can now be shorter'
+    de: 'Das Enddatum prüfen: Die Frist kann jetzt kürzer sein'
+    correct: true
+  - en: Plan for 8 weeks, which replaced the 12-week standard
+    de: Mit acht Wochen rechnen, die den Zwölf-Wochen-Standard ersetzt haben
+    correct: false
+  - en: Plan for 18 weeks, because holidays are now added
+    de: Mit 18 Wochen rechnen, weil Ferien jetzt hinzukommen
     correct: false
   explanation:
-    en: Horizon scanning is the early detection and assessment of emerging developments; it ranks topics and does not predict outcomes.
-    de: Horizon Scanning ist die frühe Erkennung und Bewertung neuer Entwicklungen; es ordnet Themen und sagt keine Ergebnisse voraus.
-  source: https://en.wikipedia.org/wiki/Horizon_scanning
+    en: COM(2026) 380 keeps 12 weeks as the standard for questionnaires but allows a reduction of up to six weeks where other consultations run on the same initiative. Eight weeks is the toolbox period for feedback on adopted proposals, not a replacement. The portal date is what counts.
+    de: COM(2026) 380 behält zwölf Wochen als Standard für Fragebogen-Konsultationen, erlaubt aber eine Verkürzung um bis zu sechs Wochen, wenn zur selben Initiative weitere Konsultationen laufen. Acht Wochen gelten laut Toolbox für Rückmeldungen zu angenommenen Vorschlägen und ersetzen nichts. Maßgeblich ist das Datum im Portal.
+  source: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A52026DC0380
 - id: rmlr-a-log
   level: advanced
   difficulty: 1600
   type: single
   stem:
-    en: Which practice makes a regulatory assessment reviewable by others?
-    de: Welche Praxis macht eine regulatorische Bewertung für andere prüfbar?
+    en: An AI research tool answers with a clear conclusion and two real court citations. The memo is due today. Which check is essential before you rely on it?
+    de: Ein KI-Recherchewerkzeug liefert ein klares Ergebnis mit zwei echten Gerichtsentscheidungen. Der Vermerk ist heute fällig. Welche Prüfung ist unverzichtbar?
   options:
-  - en: Keeping the conclusion in your head and sharing it orally only
-    de: Das Ergebnis im Kopf behalten und nur mündlich weitergeben
+  - en: Confirm that both case references exist in a database
+    de: Bestätigen, dass beide Aktenzeichen in einer Datenbank existieren
     correct: false
-  - en: Deleting earlier notes as soon as a final decision has been made
-    de: Frühere Notizen löschen, sobald eine endgültige Entscheidung gefallen ist
+  - en: Ask the same tool whether its own answer is correct
+    de: Dasselbe Werkzeug fragen, ob seine Antwort stimmt
     correct: false
-  - en: Recording sources, dates, stage, owner; facts apart from opinion
-    de: Quellen, Datum, Stufe, Verantwortliche festhalten und Fakten von Meinung trennen
+  - en: Read both decisions and check they support the point
+    de: Beide Entscheidungen lesen und prüfen, ob sie die Aussage tragen
     correct: true
-  - en: Copying a summary from an encyclopedia into the decision paper
-    de: Eine Zusammenfassung aus einem Nachschlagewerk in das Entscheidungspapier kopieren
+  - en: Run the question twice and compare the two wordings
+    de: Die Frage zweimal stellen und die Formulierungen vergleichen
     correct: false
   explanation:
-    en: A log with sources, dates, stage, owner and a clear split between official facts and your assessment lets reviewers retrace the reasoning.
-    de: Ein Log mit Quellen, Datum, Stufe, Verantwortlichen und klarer Trennung von amtlichen Fakten und eigener Bewertung lässt Prüfende die Begründung nachvollziehen.
-  source: https://commission.europa.eu/law/law-making-process/planning-and-proposing-law/better-regulation_en
+    en: A citation can exist and still not support the claim; a 2025 study of US legal research tools counted such false support as hallucination. Existence checks, self-confirmation and repeated runs do not show what the decisions say. If time is too short, say what is unverified.
+    de: Eine Fundstelle kann existieren und die Aussage trotzdem nicht tragen; eine Studie von 2025 zu US-Recherchewerkzeugen zählte solche falschen Belege als Halluzination. Existenzprüfung, Selbstbestätigung und Wiederholung zeigen nicht, was in den Entscheidungen steht. Reicht die Zeit nicht, benenne, was ungeprüft ist.
+  source: https://nlp.stanford.edu/~manning/papers/Magesh-Hallucination%E2%80%90Free-2025.pdf
