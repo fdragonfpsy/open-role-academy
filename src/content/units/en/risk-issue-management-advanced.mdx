@@ -2,81 +2,73 @@
 id: risk-issue-management-advanced
 competency: risk-issue-management
 level: advanced
-title: "Risk judgement: combined effects, thresholds and escalation"
+title: 'Risk judgement: combined effects, thresholds and escalation'
 objectives:
-  - "Assess the combined effect of several risks, not only each one."
-  - "Set thresholds for escalation and for releasing contingency."
-  - "Decide under uncertainty and avoid escalation of commitment."
-  - "Handle an issue with an owner, a deadline and an escalation rule."
+- Assess how risks interact, not only each one alone.
+- Set escalation and contingency rules that match the agreed risk appetite.
+- Counter escalation of commitment with criteria fixed in advance.
+- Weigh how much risk process a project needs, given what the evidence shows.
 minutes: 30
 resources:
-  - wikipedia-de-risikomanagement
-  - wikipedia-risk-register
-  - openstax-pom-barriers-decision-making
-  - wikipedia-de-risikoanalyse
+- govuk-orange-book-risk
+- testorelli-2024-value-project-risk-management
+- nist-sp-800-30r1
+- openstax-pom-barriers-decision-making
+- pascarella-2021-risk-analysis-review
+- wikipedia-de-risikoanalyse
 status: ai-draft
 sources:
-  - title: "Risikomanagement"
-    author: Wikipedia contributors
-    url: https://de.wikipedia.org/wiki/Risikomanagement
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/deed.de
-    usage: cited
-  - title: "Risk register"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Risk_register
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
-    usage: cited
-  - title: "Principles of Management, 2.4: Barriers to Effective Decision-Making"
-    author: OpenStax
-    url: https://openstax.org/books/principles-management/pages/2-4-barriers-to-effective-decision-making
-    license: CC-BY-NC-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-nc-sa/4.0/
-    usage: cited
+- title: 'The Orange Book: management of risk, principles and concepts (updated November 2026)'
+  author: HM Government
+  url: https://www.gov.uk/government/publications/orange-book/the-orange-book-management-of-risk-principles-and-concepts
+  license: OGL-UK-3.0
+  licenseUrl: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
+  usage: cited
+- title: 'Value creation with project risk management: a holistic framework (2024)'
+  author: Testorelli, Tiso, Verbano
+  url: https://www.research.unipd.it/retrieve/7c267551-1296-4c27-ad7c-522eea788245/sustainability-16-00753-v2.pdf
+  license: CC-BY-4.0
+  licenseUrl: https://creativecommons.org/licenses/by/4.0/
+  usage: cited
+- title: Principles of Management, 2.4 Barriers to effective decision making
+  author: OpenStax
+  url: https://openstax.org/books/principles-management/pages/2-4-barriers-to-effective-decision-making
+  license: CC-BY-NC-SA-4.0
+  licenseUrl: https://creativecommons.org/licenses/by-nc-sa/4.0/
+  usage: cited
 ---
 
 ## Why this matters
 
-At advanced level the hard part is judgement where scores and registers run out: several risks that interact, thresholds that decide who acts, decisions made with incomplete information, and issues that nobody drives. These are the situations in which a project is won or lost.
+The hard part begins where the register ends: risks that interact, thresholds that decide who acts, and decisions that nobody wants to reverse.
 
 ## Combined effects
 
-Combinations of several individual risks are often what becomes threatening, which is why company-wide risk management asks for the individual risks to be aggregated into an overall picture. On a project, risks that share a cause (one supplier, one scarce expert, one shared test system) tend to occur together. Our own check: group the register by cause, ask "what if these three happen at once?" and compare the combined exposure with the contingency and the escalation thresholds.
+The UK government's risk guidance asks for dependencies between risks and possible combinations of events ("domino" risks) to be identified, and for a view of the whole risk profile. On a project, risks that share a cause (one supplier, one scarce expert, one test system) tend to occur together. Our own check: group the register by cause, ask what happens if they strike at once, and compare that with the reserve and the thresholds.
 
-## Appetite and thresholds (our own)
+## Appetite and escalation
 
-Agree these rules with the sponsor at the start, not in a crisis:
-
-- How much cost or delay the project may absorb before it must escalate.
-- A score or money value above which a risk goes to the sponsor.
-- Who may release contingency, and up to which amount.
-- Which checkpoints are go or no-go decisions, with their criteria.
+**Risk appetite** is the nature and extent of risk an organisation is willing to take. Turn it into rules before trouble starts: criteria and triggers for escalation, who may release contingency up to which amount, and which checkpoints are go or no-go decisions. Agreed criteria make escalation expected behaviour, not an admission of failure.
 
 ## Deciding under uncertainty
 
-Managers decide with incomplete information. People cannot grasp every alternative, time is short, and the outcome of an option is unknown until it is chosen. Escalation of commitment adds to this: after investing, we tend to stay with a poor decision. Two of our own rules help. Decide when further waiting costs more than the extra information is worth. Fix the stop or switch criteria in advance, so that the decision is made against a written rule and not against the pull of what has already been invested.
+For complex questions, people cannot grasp all alternatives (bounded rationality). **Escalation of commitment** is the tendency to stay with a poor decision even as results worsen. Our own remedies: write stop or switch criteria in advance, ask someone without a stake to review against them, and treat money already spent as spent.
 
-## Handling an issue (our own)
+## Issues
 
-When a risk occurs, work through these steps:
+Give each issue one owner, a date for a proposed solution and a rule for escalation. After closing it, update the register: the fix may create new risks.
 
-- Move it to the issue log with date and effect.
-- Name one owner and a deadline for a solution proposal.
-- Escalate automatically if the deadline passes or the effect exceeds a threshold.
-- After closing it, update the register: related risks, and new risks created by the fix.
+## How much process is enough?
 
-## Culture
-
-The aim of risk management is a culture of handling risk, not a document. One published criticism describes a company whose register listed a reputation risk and yet no action followed. The register was fine; the response was missing.
+A 2024 systematic review of 116 articles (published 2004 to 2020) reports evidence that a formal project risk management process raises the chance of success, that involving customers, users and suppliers goes along with success, and also that disproportionate formalisation can be counterproductive. The effects depend on context, and the review gives no pooled effect size. So scale the process to the project and check that it changes decisions.
 
 ## Worked example
 
-Illustration only; invented project. A data centre move depends on one integrator. The register has three entries: integrator capacity shortage (score 9), loss of the integrator's key person (8) and late delivery (6). Each is below the agreed escalation threshold of 12. Grouped by cause, the exposure is estimated at 45 000 EUR of delay cost against a contingency of 20 000 EUR. The project lead escalates the group. The response is a second integrator on standby. The sponsor agrees a checkpoint criterion in advance: if the integrator has not delivered milestone M2 by 15 June, the project switches to the second one.
+Illustration only; invented project. A data centre move depends on one integrator. Three register entries (capacity shortage, loss of a key person, late delivery) each score below the escalation threshold of 12. All share one cause. The team estimates the joint delay cost at 45,000 euros against a reserve of 20,000 euros and escalates them as a group. The sponsor approves a second integrator on standby and a criterion: if milestone M2 is not delivered by 15 June, the project switches.
 
 ## Key takeaways
 
-- Group risks by shared cause and judge their combined exposure.
-- Set escalation and contingency thresholds with the sponsor before trouble starts.
-- Fix go or no-go criteria in advance to resist escalation of commitment.
-- Every issue gets one owner, a deadline and an escalation rule; fixes can create new risks.
+- Look for shared causes and domino effects.
+- Translate risk appetite into triggers and decision rights.
+- Fix stop or switch criteria before you are invested.
+- More process is not automatically better; fit it to the project.

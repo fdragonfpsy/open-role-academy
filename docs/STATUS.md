@@ -1,5 +1,13 @@
 # Status
 
+## 2026-12-08 (quality agent, Tue evening) — row 9 done: risk-issue-management
+
+- Fact-check and rewrite of 6 units against the UK government's Orange Book and OpenStax; unconfirmed Wikipedia-based claims removed.
+- Research base: 6 new non-Wikipedia resources, including 2 open-access reviews (2024 systematic review, 2021 narrative review) and 1 German video (link only). No suitable English video.
+- Items: 12 rewritten, 0 validator warnings for this competency (6 older warnings remain in other competencies).
+- Counts: roles 14 · competencies 130 · units 728 · items 1432 · resources 930
+- Stop reason: 3 competencies done, the cap per run (CLAUDE.md §14). Next: ledger row 10, `internal-controls-audit`.
+
 ## 2026-12-08 (quality agent, Tue evening) — row 8 done: regulatory-monitoring-legal-research
 
 - Fact-check against EUR-Lex, gesetze-im-internet.de, the Bundestag and European Parliament pages. New and important: the Commission's April 2026 changes mean consultation periods can be shorter than 12 weeks. #136/#57 done for this competency.

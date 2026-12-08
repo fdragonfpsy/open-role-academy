@@ -2,72 +2,85 @@
 id: risk-issue-management-practitioner
 competency: risk-issue-management
 level: practitioner
-title: "Assessing and prioritising risks"
+title: Assessing and prioritising risks
 objectives:
-  - "Rate probability and impact on agreed scales."
-  - "Place risks on a risk matrix and rank them."
-  - "Spot the limits of a score and adjust for them."
-  - "Run a short risk review in the regular project meeting."
-minutes: 20
+- Rate probability and impact on agreed, written scales.
+- Use a risk matrix to rank risks and name its limits.
+- Compare equal scores by looking at what lies behind them.
+- Run a short risk review in the regular project meeting.
+minutes: 25
 resources:
-  - wikipedia-de-risikomatrix
-  - wikipedia-risk-register
-  - wikipedia-de-risikoanalyse
-  - wikipedia-de-risikomanagement
+- pascarella-2021-risk-analysis-review
+- govuk-orange-book-risk
+- ec-pm2-overview-2025
+- wikipedia-de-risikomatrix
+- wikipedia-risk-register
 status: ai-draft
 sources:
-  - title: "Risikomatrix"
-    author: Wikipedia contributors
-    url: https://de.wikipedia.org/wiki/Risikomatrix
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/deed.de
-    usage: cited
-  - title: "Risk register"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Risk_register
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
-    usage: cited
-  - title: "Risikoanalyse"
-    author: Wikipedia contributors
-    url: https://de.wikipedia.org/wiki/Risikoanalyse
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/deed.de
-    usage: cited
+- title: 'The Orange Book: management of risk, principles and concepts (updated November 2026)'
+  author: HM Government
+  url: https://www.gov.uk/government/publications/orange-book/the-orange-book-management-of-risk-principles-and-concepts
+  license: OGL-UK-3.0
+  licenseUrl: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
+  usage: cited
+- title: 'Risk analysis in healthcare organizations: methodological framework and critical variables (2021)'
+  author: Pascarella et al.
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC8275831
+  license: CC-BY-NC-3.0
+  licenseUrl: https://creativecommons.org/licenses/by-nc/3.0/
+  usage: cited
+- title: Risikomatrix
+  author: Wikipedia contributors
+  url: https://de.wikipedia.org/wiki/Risikomatrix
+  license: CC-BY-SA-4.0
+  licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/deed.de
+  usage: cited
+- title: Risk register
+  author: Wikipedia contributors
+  url: https://en.wikipedia.org/wiki/Risk_register
+  license: CC-BY-SA-4.0
+  licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
+  usage: cited
 ---
 
 ## Why this matters
 
-A register of fifty unranked risks is a list of worries. Prioritising shows where the next hour of effort pays off most, and it gives the sponsor a short list to act on.
+Fifty unranked risks are a list of worries. Prioritising shows where the next hour of effort helps most and gives the sponsor a short list to act on.
 
 ## Rating probability and impact
 
-A risk matrix sets the probability of occurrence against the extent of damage in two dimensions. It is a standard tool for estimating, evaluating and ranking risks, and the position of a risk shows how urgent a response is. Rows and columns can be labelled with an index (1, 2, 3) or with descriptions, and cells are often coloured like a traffic light. Our own example scale uses 1 to 5 for both axes with written anchors, for instance impact 1 = less than one day of delay and impact 5 = launch date missed, probability 1 = very unlikely and 5 = very likely. Agree the anchors in your team; the words matter more than the numbers.
+A risk matrix places probability against the size of the damage, often with traffic-light colours. Define each step in words before anyone rates. Our own example uses 1 to 5 on both axes: impact 1 means less than a day of delay, impact 5 means the launch date is missed. Rate the impact for the most credible worst case, not for the mildest outcome you can imagine.
 
-## Scores and their limits
+## What a score cannot do
 
-Multiplying probability by impact gives an expected-loss style score. The factors can offset each other and lead to a false judgement: a rare but severe risk and a frequent but trivial one can share the same score. Some practitioners therefore weight impact more strongly, for example by multiplying and then adding the impact score again. Our own rule: any risk with the maximum impact is discussed, whatever its score.
+Matrices are popular because they work with little data and no special training. The same simplicity brings limits, described in a review from healthcare risk analysis:
 
-## Seeing the risks
+- Ratings are subjective and can differ a lot between people.
+- The numbers are ranks, not measurements. Multiplying them can put risks in the wrong order, for example when the probability steps cover ranges of very different width.
+- Judgement is bent by what is easy to recall and by the first number mentioned.
 
-People perceive the same risk differently or not at all, and selective perception hides some risks. Collect risks in a group with different roles, and combine data such as history and checklists with expert opinion. A register can also lead to ritual decisions and an illusion of control. Used with common sense, it stimulates debate across functions.
+A score of 5 can mean "rare and severe" or "frequent and trivial". Our own rule: every risk with maximum impact is discussed, whatever its score. Where money or safety is at stake, estimate ranges (for example days of delay) alongside the score.
+
+## Collecting risks well
+
+Ask people with different roles, including users and suppliers where you can. Combine experience from earlier projects with checklists. Let people note their ratings separately before discussing, so the loudest voice does not set the number.
 
 ## Risk review (our own)
 
-In every regular project meeting, spend ten minutes on the following:
+In the regular meeting, take ten minutes:
 
-- Re-score the top five risks.
-- Check the triggers: has any of them occurred?
-- Close or add risks, and make sure each open risk has an owner and a next action.
+- Re-rate the top five risks and say what changed.
+- Check the triggers.
+- Close, add and re-assign; each open risk needs an owner and a next action.
 - Move risks that occurred to the issue list.
 
 ## Worked example
 
-Illustration only; invented project. A team introduces a new HR system and rates four risks on 1 to 5 scales. R1 "Because the lead developer may leave, work may stall": probability 3, impact 4, score 12. R2 "Because legacy data is messy, the migration may contain errors": probability 4, impact 3, score 12. R3 "Because the vendor may deliver the licence late, setup starts late": probability 2, impact 3, score 6. R4 "Because data protection sign-off is missing, go-live may be blocked": probability 1, impact 5, score 5. R1 and R2 tie at 12. R4 has the lowest score but the maximum impact, so the team discusses it anyway and decides to request the sign-off early. For R2 the response is a trial migration with a sample of records.
+Illustration only; invented project. A team introduces an HR system. R1 (lead developer may leave): probability 3, impact 4, score 12. R2 (legacy data errors in migration): 4 and 3, score 12. R3 (licence arrives late): 2 and 3, score 6. R4 (data protection sign-off missing blocks go-live): 1 and 5, score 5. R4 ranks last by score but has maximum impact, so it is discussed and the sign-off is requested early. R1 and R2 tie, yet differ: for R2 a trial migration can test the estimate within a week; for R1 the team plans knowledge sharing.
 
 ## Key takeaways
 
-- Rate probability and impact on written scales that the team has agreed.
-- A score ranks risks but can hide rare, severe ones; discuss every maximum-impact risk.
-- Collect risks with several roles and some data, because perception is selective.
-- Review the top risks in every regular meeting; an unreviewed register is only a ritual.
+- Write the scale steps down before rating.
+- A matrix supports a discussion; it does not measure risk.
+- Look behind equal or low scores, especially at maximum impact.
+- Review the top risks regularly and act on triggers.

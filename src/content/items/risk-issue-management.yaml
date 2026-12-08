@@ -8,22 +8,22 @@ items:
     en: Which statement describes an issue rather than a risk?
     de: Welche Aussage beschreibt ein Issue und kein Risiko?
   options:
-  - en: The test server might crash during the final test week and block our release
-    de: Der Testserver könnte in der letzten Testwoche ausfallen und unseren Release blockieren
+  - en: The test server might crash in the final test week and block our release
+    de: Der Testserver könnte in der letzten Testwoche ausfallen und den Release blockieren
     correct: false
   - en: The supplier may deliver the licence late
-    de: Der Lieferant könnte die Lizenz verspätet liefern
+    de: Der Lieferant könnte die Lizenz zu spät liefern
     correct: false
-  - en: We assume that the migrated data will be clean
-    de: Wir nehmen an, dass die migrierten Daten sauber sind
+  - en: We expect the migrated data to be clean, although nobody has checked it
+    de: Wir rechnen mit sauberen migrierten Daten, obwohl sie noch niemand geprüft hat
     correct: false
   - en: The test server crashed this morning and testing cannot start
-    de: Der Testserver ist heute Morgen ausgefallen, und der Test kann nicht beginnen
+    de: Der Testserver ist heute früh ausgefallen, der Test kann nicht starten
     correct: true
   explanation:
-    en: An issue has already happened and needs action now. The other statements describe possible future events or an unchecked assumption.
-    de: Ein Issue ist bereits eingetreten und verlangt jetzt Handeln. Die übrigen Aussagen beschreiben mögliche künftige Ereignisse oder eine ungeprüfte Annahme.
-  source: https://en.wikipedia.org/wiki/Risk_register
+    en: An issue has already happened and needs action now. The server that might crash and the late licence are still uncertain, so they are risks. The unchecked data quality is an assumption, which can be a source of risk.
+    de: Ein Issue ist bereits eingetreten und verlangt jetzt Handeln. Der mögliche Serverausfall und die späte Lizenz sind noch ungewiss, also Risiken. Die ungeprüfte Datenqualität ist eine Annahme, aus der ein Risiko entstehen kann.
+  source: https://www.gov.uk/government/publications/orange-book/the-orange-book-management-of-risk-principles-and-concepts
 - id: rim-f-terms
   level: foundation
   difficulty: 950
@@ -32,22 +32,25 @@ items:
     en: Which statements about risks, issues, assumptions and dependencies are correct? Select all that apply.
     de: Welche Aussagen über Risiken, Issues, Annahmen und Abhängigkeiten sind richtig? Wähle alle zutreffenden aus.
   options:
-  - en: An assumption is taken as true in the plan without proof
+  - en: An assumption is treated as true in the plan without proof
     de: Eine Annahme gilt im Plan als wahr, ohne dass es einen Beleg gibt
     correct: true
   - en: A dependency is something the project needs from someone else
     de: Eine Abhängigkeit ist etwas, das das Projekt von anderen braucht
     correct: true
-  - en: A risk is an event that has already happened
-    de: Ein Risiko ist ein Ereignis, das bereits eingetreten ist
+  - en: A risk is an event that has already affected the project
+    de: Ein Risiko ist ein Ereignis, das das Projekt bereits getroffen hat
     correct: false
-  - en: A risk can become an issue when its event occurs
+  - en: A risk can turn into an issue when its event occurs
     de: Ein Risiko kann zum Issue werden, wenn sein Ereignis eintritt
     correct: true
+  - en: An issue is a concern that may or may not come true later
+    de: Ein Issue ist eine Sorge, die später eintreten kann oder auch nicht
+    correct: false
   explanation:
-    en: A risk concerns the future; once the event occurs it becomes an issue. Assumptions and dependencies are common sources of risk.
-    de: Ein Risiko betrifft die Zukunft; tritt das Ereignis ein, wird es zum Issue. Annahmen und Abhängigkeiten sind häufige Risikoquellen.
-  source: https://de.wikipedia.org/wiki/Risikomanagement
+    en: A risk is about something uncertain; an issue has happened. The two false statements swap these meanings. Assumptions and dependencies are worth listing because both can turn out differently than planned.
+    de: Beim Risiko geht es um etwas Ungewisses, ein Issue ist eingetreten. Die beiden falschen Aussagen vertauschen diese Bedeutungen. Annahmen und Abhängigkeiten gehören notiert, weil beide anders ausgehen können als geplant.
+  source: https://www.gov.uk/government/publications/orange-book/the-orange-book-management-of-risk-principles-and-concepts
 - id: rim-f-format
   level: foundation
   difficulty: 1000
@@ -56,235 +59,241 @@ items:
     en: Which risk entry is best written for a register?
     de: Welcher Risikoeintrag ist für ein Register am besten formuliert?
   options:
-  - en: Problems with the budget and the schedule in the second half of the year
-    de: Probleme mit Budget und Terminplan in der zweiten Jahreshälfte
+  - en: There may be budget and schedule problems later in the year
+    de: Später im Jahr kann es Probleme mit Budget und Terminen geben
     correct: false
-  - en: Because only one trainer is available, the training may start late and delay go-live
-    de: Weil nur eine Trainerin verfügbar ist, kann die Schulung spät beginnen und den Go-live verzögern
+  - en: Because there is one trainer, training may start late and delay go-live
+    de: Weil es nur eine Trainerin gibt, kann die Schulung spät starten und den Go-live verzögern
     correct: true
-  - en: The supplier is unreliable and nothing can be done about it
-    de: "Der Lieferant ist unzuverlässig, und man kann nichts dagegen tun, weil er seine Termine schon früher nicht hielt"
+  - en: Our go-live on 1 June may be missed, which would be bad for the project and the sponsor
+    de: Unser Go-live am 1. Juni könnte verfehlt werden, was schlecht für Projekt und Auftraggebende wäre
     correct: false
-  - en: Possible delays caused by many different circumstances
-    de: Mögliche Verzögerungen durch viele unterschiedliche Umstände
+  - en: The supplier is unreliable and the team is worried
+    de: Der Lieferant ist unzuverlässig, das Team ist besorgt
     correct: false
   explanation:
-    en: A well-written risk names cause, event and effect, so it can be rated, owned and answered. Vague entries cannot.
-    de: Ein gut formuliertes Risiko nennt Ursache, Ereignis und Auswirkung und lässt sich so bewerten, zuordnen und beantworten. Vage Einträge nicht.
-  source: https://en.wikipedia.org/wiki/Risk_register
+    en: A useful entry names cause, event and consequence. "Budget and schedule problems" names no event or cause. A missed go-live only turns the objective into a negative. The supplier entry gives a background worry but not what may happen or what it would affect.
+    de: Ein brauchbarer Eintrag nennt Ursache, Ereignis und Folge. „Probleme mit Budget und Terminplan“ nennt weder Ereignis noch Ursache. Der verfehlte Go-live ist nur das verneinte Ziel. Der Lieferanteneintrag beschreibt eine Sorge, aber nicht, was passieren kann und was es träfe.
+  source: https://www.gov.uk/government/publications/orange-book/the-orange-book-management-of-risk-principles-and-concepts
 - id: rim-f-response
   level: foundation
   difficulty: 1050
   type: single
   stem:
-    en: A team buys insurance against cancellation costs of an event. Which kind of risk response is this?
-    de: Ein Team schließt eine Versicherung gegen Stornokosten einer Veranstaltung ab. Welche Art der Risikoreaktion ist das?
+    en: A team buys insurance against the cancellation costs of an event. Which kind of risk response is this?
+    de: Ein Team versichert sich gegen die Stornokosten einer Veranstaltung. Welche Art der Risikoreaktion ist das?
   options:
-  - en: 'Avoid: change the plan so the risk cannot occur'
-    de: 'Vermeiden: den Plan so ändern, dass das Risiko nicht eintreten kann'
+  - en: 'Avoid: you change the plan so that you are no longer exposed'
+    de: 'Vermeiden: Du änderst den Plan, sodass du nicht mehr betroffen sein kannst'
     correct: false
-  - en: 'Transfer: shift the consequence to another party'
-    de: 'Übertragen: die Folge auf eine andere Partei verlagern'
+  - en: 'Share: part of the consequence moves to another party'
+    de: 'Teilen: Ein Teil der Folge geht auf eine andere Partei über'
     correct: true
-  - en: 'Accept: do nothing now and keep a reserve'
-    de: 'Akzeptieren: jetzt nichts tun und eine Reserve vorhalten'
+  - en: 'Accept: you keep the risk by informed choice'
+    de: 'Akzeptieren: Du behältst das Risiko bewusst'
     correct: false
-  - en: 'Reduce: lower the probability or the impact of the event'
-    de: 'Vermindern: Wahrscheinlichkeit oder Auswirkung senken'
+  - en: 'Reduce: you lower the likelihood or the consequence of the event'
+    de: 'Mindern: Du senkst die Wahrscheinlichkeit oder die Folge des Ereignisses'
     correct: false
   explanation:
-    en: Insurance shifts the financial consequence to another party. It does not stop the cancellation, so it is not avoidance, and the team is not simply accepting the loss.
-    de: Eine Versicherung verlagert die finanzielle Folge auf eine andere Partei. Sie verhindert die Absage nicht, ist also keine Vermeidung, und das Team nimmt den Verlust nicht einfach hin.
-  source: https://de.wikipedia.org/wiki/Risikomanagement
+    en: Insurance moves part of the financial consequence to the insurer. The event can still be cancelled, so the team has not avoided the risk or made cancellation less likely. Paying for cover is also more than accepting the loss.
+    de: 'Eine Versicherung verlagert einen Teil der finanziellen Folge auf den Versicherer. Die Veranstaltung kann weiterhin ausfallen: Das Risiko ist weder vermieden noch ist die Absage unwahrscheinlicher. Wer für Deckung zahlt, nimmt den Verlust auch nicht einfach hin.'
+  source: https://www.gov.uk/government/publications/orange-book/the-orange-book-management-of-risk-principles-and-concepts
 - id: rim-p-score
   level: practitioner
   difficulty: 1150
   type: single
   stem:
-    en: A risk has probability 3 and impact 4 on 1 to 5 scales. What is its score, and how is it used?
-    de: Ein Risiko hat Wahrscheinlichkeit 3 und Auswirkung 4 auf Skalen von 1 bis 5. Wie hoch ist sein Wert, und wofür dient er?
+    en: On 1 to 5 scales, risk X scores 12 (3 times 4) and risk Y scores 6 (2 times 3). What can you conclude?
+    de: Auf Skalen von 1 bis 5 hat Risiko X den Wert 12 (3 mal 4) und Risiko Y den Wert 6 (2 mal 3). Was kannst du daraus schließen?
   options:
-  - en: 7, the sum of both values, used for ranking
-    de: 7, die Summe beider Werte, zum Ordnen
+  - en: X is likely to cost twice as much as Y, so it should get twice the reserve
+    de: X kostet voraussichtlich doppelt so viel wie Y und sollte die doppelte Reserve bekommen
     correct: false
-  - en: 4, the larger of the two values, used for ranking
-    de: "4, der größere der beiden Werte, nur zum Ordnen der Risiken"
+  - en: X is twice as likely to happen as Y is
+    de: X tritt doppelt so wahrscheinlich ein wie Y
     correct: false
-  - en: 12, used to rank risks against each other
-    de: 12, dient dazu, Risiken untereinander zu ordnen
+  - en: X ranks above Y, but the gap does not measure how much worse it is
+    de: X steht vor Y, doch der Abstand misst nicht, wie viel schlimmer es ist
     correct: true
-  - en: 12, the exact expected loss in euros
-    de: 12, der genaue erwartete Verlust in Euro
+  - en: Y can be closed, because risks in the lower part of the matrix need no owner
+    de: Y kann geschlossen werden, weil Risiken im unteren Matrixbereich niemanden brauchen
     correct: false
   explanation:
-    en: The score is probability times impact. On ordinal scales it ranks risks; it is not a loss in euros.
-    de: Der Wert ist Wahrscheinlichkeit mal Auswirkung. Auf Ordinalskalen ordnet er Risiken; er ist kein Verlust in Euro.
-  source: https://de.wikipedia.org/wiki/Risikomatrix
+    en: 'The steps on these scales are ranks. Their product helps to order risks, but it is neither a cost nor a probability, so "twice as much" or "twice as likely" does not follow. A lower rank also does not remove a risk: it still needs an owner or a decision to accept it.'
+    de: 'Die Stufen dieser Skalen sind Ränge. Ihr Produkt hilft beim Ordnen, ist aber weder Kosten noch Wahrscheinlichkeit; „doppelt so teuer“ oder „doppelt so wahrscheinlich“ folgt also nicht. Ein niedriger Rang erledigt ein Risiko nicht: Es braucht weiterhin eine zuständige Person oder eine Akzeptanzentscheidung.'
+  source: https://pmc.ncbi.nlm.nih.gov/articles/PMC8275831
 - id: rim-p-limit
   level: practitioner
   difficulty: 1200
   type: single
   stem:
-    en: Risk A has probability 1 and impact 5 (score 5). Risk B has probability 5 and impact 1 (score 5). What is the sound conclusion?
-    de: Risiko A hat Wahrscheinlichkeit 1 und Auswirkung 5 (Wert 5). Risiko B hat Wahrscheinlichkeit 5 und Auswirkung 1 (Wert 5). Was ist der tragfähige Schluss?
+    en: Risk A has probability 1 and impact 5. Risk B has probability 5 and impact 1. Both score 5. How should you handle this?
+    de: Risiko A hat Wahrscheinlichkeit 1 und Auswirkung 5, Risiko B Wahrscheinlichkeit 5 und Auswirkung 1. Beide haben den Wert 5. Wie gehst du damit um?
   options:
-  - en: They are equal, so there is no reason to treat the two risks differently
-    de: Sie sind gleich, also gibt es keinen Grund, die beiden Risiken unterschiedlich zu behandeln
+  - en: Treat both alike, as their scores match
+    de: Beide gleich behandeln, da die Werte gleich sind
     correct: false
-  - en: Equal scores can hide different risks; discuss risk A separately
-    de: Gleiche Werte können verschiedene Risiken verbergen; bespreche Risiko A gesondert
+  - en: Look at A separately, because its worst case is severe even if rare
+    de: A gesondert ansehen, weil sein schlimmster Fall schwer wiegt, auch wenn er selten ist
     correct: true
-  - en: Risk B matters more because it is likely
-    de: Risiko B ist wichtiger, weil es wahrscheinlich ist
+  - en: Put B first, because a likely risk should outrank a rare one when scores are tied
+    de: B voranstellen, weil bei Gleichstand das wahrscheinliche Risiko vor dem seltenen kommt
     correct: false
-  - en: Ignore both because scores below 6 never matter
-    de: Beide ignorieren, weil Werte unter 6 nie zählen
+  - en: Drop both, as a score of 5 is low
+    de: Beide streichen, da der Wert 5 niedrig ist
     correct: false
   explanation:
-    en: Probability and impact can offset each other and lead to a wrong judgement. A rare but severe risk deserves a look even with a low score.
-    de: Wahrscheinlichkeit und Auswirkung können sich gegenseitig aufheben und zu einem falschen Urteil führen. Ein seltenes, aber schweres Risiko verdient trotz niedrigem Wert einen Blick.
-  source: https://de.wikipedia.org/wiki/Risikomatrix
+    en: The same score can stand for "rare and severe" or "frequent and trivial". Treating them alike or dropping both hides the severe case. Preferring B by likelihood alone ignores that its damage is small; B may well need only a simple routine fix.
+    de: Derselbe Wert kann „selten und schwer“ oder „häufig und unbedeutend“ heißen. Gleichbehandlung oder Streichen verdeckt den schweren Fall. B allein wegen der Häufigkeit vorzuziehen übersieht den geringen Schaden; oft reicht dort eine einfache Routinemaßnahme.
+  source: https://pmc.ncbi.nlm.nih.gov/articles/PMC8275831
 - id: rim-p-perception
   level: practitioner
   difficulty: 1250
   type: multi
   stem:
-    en: How can a team reduce selective perception when collecting risks? Select all that apply.
-    de: Wie kann ein Team beim Sammeln von Risiken die selektive Wahrnehmung verringern? Wähle alle zutreffenden aus.
+    en: In risk meetings the project lead names a score first and the others agree. Which changes address this? Select all that apply.
+    de: In den Risikorunden nennt die Projektleitung zuerst einen Wert, und die anderen stimmen zu. Welche Änderungen helfen dagegen? Wähle alle zutreffenden aus.
   options:
-  - en: Ask people with different roles to contribute risks
-    de: Menschen mit unterschiedlichen Rollen bitten, Risiken beizutragen
+  - en: Let each person note a rating separately before the group discusses it
+    de: Alle notieren ihre Bewertung getrennt, bevor die Gruppe darüber spricht
     correct: true
-  - en: Use history and checklists as well as expert opinion
-    de: Erfahrungswerte und Checklisten ebenso nutzen wie Expertenmeinungen
+  - en: Invite users or suppliers who see other parts of the work
+    de: Nutzende oder Lieferanten einbeziehen, die andere Teile der Arbeit sehen
     correct: true
-  - en: Let the project lead list the risks alone to stay consistent
-    de: Die Projektleitung die Risiken allein auflisten lassen, um konsistent zu bleiben
+  - en: Compare the list with problems from earlier, similar projects
+    de: Die Liste mit Problemen aus früheren, ähnlichen Projekten abgleichen
+    correct: true
+  - en: Have the lead rate alone so that the ratings follow one standard
+    de: Die Projektleitung allein bewerten lassen, damit ein einheitlicher Maßstab gilt
     correct: false
-  - en: Include only risks that someone can prove with statistics
-    de: Nur Risiken aufnehmen, die jemand mit Statistiken belegen kann
+  - en: Keep the risks that someone can back with statistics and remove the rest
+    de: Risiken behalten, die jemand mit Statistiken belegen kann, und den Rest streichen
     correct: false
   explanation:
-    en: Different people notice different risks, and data plus expert views complement each other. Demanding proof for every entry would hide many real risks.
-    de: Verschiedene Menschen bemerken verschiedene Risiken, und Daten ergänzen Expertenurteile. Für jeden Eintrag einen Beleg zu verlangen, würde viele echte Risiken verbergen.
-  source: https://de.wikipedia.org/wiki/Risikoanalyse
+    en: The first number mentioned and what is easy to recall can bend judgement. Separate ratings, other viewpoints and past experience counter this. Rating alone keeps one person's blind spots, and demanding statistics removes new risks that have no data yet.
+    de: Die erstgenannte Zahl und leicht Erinnerbares können das Urteil verzerren. Getrennte Bewertungen, andere Blickwinkel und frühere Erfahrungen wirken dagegen. Allein zu bewerten behält die blinden Flecken einer Person, und Statistik zu verlangen streicht neue Risiken ohne Daten.
+  source: https://pmc.ncbi.nlm.nih.gov/articles/PMC8275831
 - id: rim-p-review
   level: practitioner
   difficulty: 1300
   type: single
   stem:
-    en: Which routine keeps a risk register useful and prevents it from becoming a ritual?
-    de: Welche Routine hält ein Risikoregister nützlich und verhindert, dass es zum Ritual wird?
+    en: A register has 40 entries, unchanged for two months, and a trigger date passed last week unnoticed. Which routine addresses this best?
+    de: Ein Register hat 40 Einträge, seit zwei Monaten unverändert, und ein Auslösetermin ist letzte Woche unbemerkt verstrichen. Welche Routine hilft am besten?
   options:
-  - en: Update it once at project start and then file it
-    de: Es einmal zu Projektbeginn aktualisieren und dann ablegen
+  - en: Review the 40 entries in a quarterly workshop
+    de: Die 40 Einträge je Quartal im Workshop prüfen
     correct: false
-  - en: Add every new worry and never close any entry
-    de: Jede neue Sorge aufnehmen und nie einen Eintrag schließen
+  - en: Ask the owners to update their entries in the file, without discussing them in the meeting
+    de: Die Zuständigen ihre Einträge in der Datei pflegen lassen, ohne sie im Treffen zu besprechen
     correct: false
-  - en: Let each risk owner update it silently, without discussion
-    de: Jede verantwortliche Person ihre Risiken still aktualisieren lassen, ohne Diskussion
-    correct: false
-  - en: In each regular meeting re-score the top risks, check triggers and move occurred risks to the issue list
-    de: In jedem regelmäßigen Treffen die wichtigsten Risiken neu bewerten, Auslöser prüfen und eingetretene Risiken in die Issue-Liste übernehmen
+  - en: In each team meeting, re-rate the top risks and check the triggers
+    de: In jedem Teamtreffen die Top-Risiken neu bewerten und Auslöser prüfen
     correct: true
+  - en: Start an empty register for each new project phase
+    de: Je Projektphase ein neues, leeres Register beginnen
+    correct: false
   explanation:
-    en: A register helps when it is discussed and kept current. Registers that are filed or only updated silently lead to ritual decisions and an illusion of control.
-    de: Ein Register hilft, wenn es besprochen und aktuell gehalten wird. Abgelegte oder nur still gepflegte Register führen zu ritualisierten Entscheidungen und einer Kontrollillusion.
-  source: https://en.wikipedia.org/wiki/Risk_register
+    en: Risk work is a cycle, so a short, regular look at the most important risks and their triggers fits it. A quarterly workshop would miss triggers for weeks, silent updates lose the discussion that leads to action, and starting over throws away risks that are still open.
+    de: Risikoarbeit ist ein Kreislauf; dazu passt ein kurzer, regelmäßiger Blick auf die wichtigsten Risiken und ihre Auslöser. Ein Quartalsworkshop übersähe Auslöser wochenlang, stilles Pflegen verliert die Diskussion, die zum Handeln führt, und ein Neustart wirft offene Risiken weg.
+  source: https://www.gov.uk/government/publications/orange-book/the-orange-book-management-of-risk-principles-and-concepts
 - id: rim-a-aggregate
   level: advanced
   difficulty: 1450
   type: single
   stem:
-    en: Three risks each score 8, below the escalation threshold of 12, but all three stem from reliance on the same supplier. What should you do?
-    de: Drei Risiken haben jeweils den Wert 8, unter der Eskalationsschwelle von 12, gehen aber alle auf die Abhängigkeit vom selben Lieferanten zurück. Was solltest du tun?
+    en: Three risks each score 8, below the escalation threshold of 12. All depend on one supplier and would each cost about 15,000 euros. The reserve is 20,000 euros. What should you do?
+    de: Drei Risiken haben je den Wert 8, unter der Eskalationsschwelle 12. Alle hängen an einem Lieferanten und würden je etwa 15.000 Euro kosten. Die Reserve beträgt 20.000 Euro. Was tust du?
   options:
-  - en: Keep them separate, because each is below the threshold
-    de: Sie getrennt lassen, weil jedes unter der Schwelle liegt
+  - en: Keep watching each one until it reaches a score of 12
+    de: Jedes weiter beobachten, bis es den Wert 12 erreicht
     correct: false
-  - en: Raise each score to 12 to be on the safe side
-    de: Jeden Wert vorsichtshalber auf 12 anheben
+  - en: Add the three scores, enter 24 as a new risk and escalate it because it exceeds 12
+    de: Die drei Werte addieren, 24 als neues Risiko eintragen und eskalieren, weil 12 überschritten ist
     correct: false
-  - en: Delete two of them, because counting the same underlying cause twice overstates the risk
-    de: "Zwei davon löschen, weil das doppelte Zählen derselben Ursache das Risiko überzeichnet und die Schwelle zu schnell erreicht wird"
-    correct: false
-  - en: Group them by cause, estimate the combined exposure and compare it with thresholds
-    de: Sie nach Ursache gruppieren, die gemeinsame Betroffenheit schätzen und mit den Schwellen vergleichen
+  - en: Escalate them as one group and show the joint cost against the reserve
+    de: Sie als Gruppe eskalieren und die gemeinsamen Kosten der Reserve gegenüberstellen
     correct: true
+  - en: Keep one entry and close the other two as duplicates
+    de: Einen Eintrag behalten, zwei als Duplikate schließen
+    correct: false
   explanation:
-    en: Combinations of individual risks often become threatening. Aggregating them gives a truer picture than judging each below its threshold.
-    de: Kombinationen von Einzelrisiken werden oft bedrohlich. Ihre Zusammenführung gibt ein wahreres Bild, als jedes einzeln unter seiner Schwelle zu beurteilen.
-  source: https://de.wikipedia.org/wiki/Risikomanagement
+    en: 'A shared cause means the three may strike together: about 45,000 euros against 20,000 euros. Watching them singly misses this. Adding rank scores gives a number with no meaning on a 1 to 5 times 1 to 5 scale. The entries are different events with one cause, so closing two loses information.'
+    de: 'Wegen der gemeinsamen Ursache können alle drei zugleich eintreten: rund 45.000 Euro gegen 20.000 Euro. Einzelbeobachtung übersieht das. Rangwerte zu addieren ergibt auf einer Skala 1 bis 5 mal 1 bis 5 eine Zahl ohne Bedeutung. Es sind verschiedene Ereignisse mit einer Ursache; zwei zu schließen verliert Information.'
+  source: https://www.gov.uk/government/publications/orange-book/the-orange-book-management-of-risk-principles-and-concepts
 - id: rim-a-threshold
   level: advanced
   difficulty: 1500
   type: multi
   stem:
-    en: Which rules should be agreed with the sponsor before trouble starts? Select all that apply.
-    de: Welche Regeln sollten mit den Auftraggebenden vereinbart werden, bevor es kritisch wird? Wähle alle zutreffenden aus.
+    en: You agree risk rules with the sponsor before the project starts. Which draft rules will give a clear signal and a clear decision maker later? Select all that apply.
+    de: Du vereinbarst vor Projektstart Risikoregeln mit den Auftraggebenden. Welche Entwürfe liefern später ein klares Signal und eine klare Entscheidungsinstanz? Wähle alle zutreffenden aus.
   options:
-  - en: The score or money value above which a risk is escalated
-    de: Der Wert oder Geldbetrag, ab dem ein Risiko eskaliert wird
+  - en: A risk whose estimated cost exceeds the remaining reserve goes to the sponsor
+    de: Übersteigt der geschätzte Schaden die Restreserve, geht das Risiko an die Auftraggebenden
     correct: true
-  - en: Who may release contingency and up to which amount
-    de: Wer Reserve freigeben darf und bis zu welchem Betrag
+  - en: The lead may release up to 5,000 euros of reserve; above that the sponsor decides
+    de: Die Projektleitung darf bis 5.000 Euro Reserve freigeben, darüber entscheiden die Auftraggebenden
     correct: true
-  - en: The delay that turns a checkpoint into a go or no-go decision
-    de: Der Verzug, der einen Kontrollpunkt zur Go- oder No-go-Entscheidung macht
+  - en: If milestone M2 is more than three weeks late, the steering group decides on continuing
+    de: Ist Meilenstein M2 mehr als drei Wochen verspätet, entscheidet der Lenkungskreis über die Fortsetzung
     correct: true
-  - en: The exact date on which each risk will occur
-    de: Das genaue Datum, an dem jedes Risiko eintreten wird
+  - en: The lead decides case by case after a problem occurs which matters go further up
+    de: Die Projektleitung entscheidet nach Eintritt eines Problems im Einzelfall, was nach oben geht
+    correct: false
+  - en: Risks are escalated once the team feels that they have become serious enough
+    de: Risiken werden eskaliert, sobald das Team findet, dass sie ernst genug geworden sind
     correct: false
   explanation:
-    en: Thresholds, release rights and checkpoint criteria make later decisions faster and fairer. A risk's exact date of occurrence cannot be known in advance.
-    de: Schwellen, Freigaberechte und Kontrollpunkt-Kriterien machen spätere Entscheidungen schneller und fairer. Den genauen Eintrittstag eines Risikos kann man vorab nicht kennen.
-  source: https://de.wikipedia.org/wiki/Risikomanagement
+    en: The first three name a measurable trigger or amount and who decides. Deciding case by case after the event, or waiting for a shared feeling, leaves both open, so escalation is likely to come late and to feel like an admission of failure.
+    de: Die ersten drei nennen einen messbaren Auslöser oder Betrag und wer entscheidet. Im Einzelfall nach Eintritt zu entscheiden oder auf ein gemeinsames Gefühl zu warten lässt beides offen; die Eskalation kommt dann leicht spät und wirkt wie ein Eingeständnis des Scheiterns.
+  source: https://www.gov.uk/government/publications/orange-book/the-orange-book-management-of-risk-principles-and-concepts
 - id: rim-a-commit
   level: advanced
   difficulty: 1550
   type: single
   stem:
-    en: A key supplier has missed two milestones and the team wants to "give them another month" because so much has been invested. What best counters escalation of commitment?
-    de: Ein wichtiger Lieferant hat zwei Meilensteine verpasst, und das Team will ihm „noch einen Monat geben“, weil schon so viel investiert wurde. Was wirkt der Eskalation des Commitments am besten entgegen?
+    en: 'You have paid a supplier 120,000 euros and two milestones were missed. A team member says: "We have invested too much to switch." What is the best next step?'
+    de: 'Ein Lieferant hat 120.000 Euro erhalten, zwei Meilensteine sind verpasst. Jemand im Team sagt: „Wir haben zu viel investiert, um zu wechseln.“ Was ist der beste nächste Schritt?'
   options:
-  - en: Let the person who chose the supplier decide alone
-    de: Die Person entscheiden lassen, die den Lieferanten ausgewählt hat
+  - en: Stay with the supplier, because switching now would mean that the 120,000 euros were spent for nothing
+    de: Beim Lieferanten bleiben, weil bei einem Wechsel die 120.000 Euro umsonst ausgegeben worden wären
     correct: false
-  - en: Wait for a third missed milestone to confirm a pattern
-    de: Auf einen dritten verpassten Meilenstein warten, der ein Muster bestätigt
+  - en: Switch this week, because two missed milestones show that the third one will be missed as well
+    de: Noch diese Woche wechseln, weil zwei verpasste Meilensteine zeigen, dass auch der dritte ausfällt
     correct: false
-  - en: Agree go or no-go criteria and a switch date in advance
-    de: Go- oder No-go-Kriterien und ein Wechseldatum vorab vereinbaren
+  - en: Compare future cost and risk of both paths and set a dated switch criterion
+    de: Künftige Kosten und Risiken beider Wege vergleichen und ein Wechselkriterium mit Datum setzen
     correct: true
-  - en: Switch supplier only if the sponsor asks for it
-    de: Den Lieferanten nur wechseln, wenn die Auftraggebenden es verlangen
+  - en: Let the manager who chose the supplier decide what to do
+    de: Die Führungskraft entscheiden lassen, die ihn ausgewählt hat
     correct: false
   explanation:
-    en: Staying with a poor decision feels easier than admitting a mistake. A written rule fixed beforehand makes the decision less dependent on what has been invested.
-    de: An einer schlechten Entscheidung festzuhalten wirkt leichter, als einen Fehler einzuräumen. Eine vorab festgelegte schriftliche Regel macht die Entscheidung weniger abhängig vom bereits Investierten.
+    en: Money already paid is gone on both paths, so it should not decide. Staying for that reason is escalation of commitment. Switching at once skips the comparison, including what switching costs. The person who chose the supplier has the strongest reason to defend the choice.
+    de: Bereits gezahltes Geld ist auf beiden Wegen weg und sollte nicht entscheiden. Deshalb zu bleiben ist eskalierendes Commitment. Sofort zu wechseln überspringt den Vergleich, auch der Wechselkosten. Wer den Lieferanten ausgewählt hat, hat den stärksten Anlass, die Wahl zu verteidigen.
   source: https://openstax.org/books/principles-management/pages/2-4-barriers-to-effective-decision-making
 - id: rim-a-issue
   level: advanced
   difficulty: 1600
   type: single
   stem:
-    en: An issue is logged but no solution is moving. Which handling is the most defensible?
-    de: Ein Issue ist erfasst, aber keine Lösung kommt voran. Welches Vorgehen ist am besten vertretbar?
+    en: A data interface has failed for three weeks. It is on the weekly agenda, and three people each assume someone else is on it. What is the most effective handling?
+    de: Eine Datenschnittstelle ist seit drei Wochen ausgefallen. Sie steht wöchentlich auf der Agenda, und drei Personen nehmen jeweils an, jemand anderes kümmere sich. Was wirkt am besten?
   options:
-  - en: Keep it on the agenda every week until it fixes itself
-    de: "Es jede Woche auf der Tagesordnung lassen, bis es sich von selbst löst, ohne eine Frist oder Verantwortliche zu benennen"
+  - en: Keep it on the agenda and ask the three people to look into it again before the next meeting
+    de: Auf der Agenda lassen und die drei bitten, sich bis zum nächsten Treffen erneut damit zu befassen
     correct: false
-  - en: Assign the whole team so that everybody feels responsible
-    de: Dem ganzen Team zuweisen, damit sich alle verantwortlich fühlen
+  - en: Log it as a risk until the cause is clear
+    de: Als Risiko führen, bis die Ursache klar ist
     correct: false
-  - en: Reclassify it as a risk to lower its priority
-    de: Es als Risiko umklassifizieren, um seine Priorität zu senken
-    correct: false
-  - en: Name one owner, set a deadline for a solution proposal and escalate when it passes
-    de: Eine verantwortliche Person benennen, eine Frist für einen Lösungsvorschlag setzen und bei Fristablauf eskalieren
+  - en: Name one owner, date a solution proposal and agree when to escalate
+    de: Eine Person benennen, Vorschlagstermin setzen, Eskalation festlegen
     correct: true
+  - en: Hand it to the sponsor today and pause the work on it until a decision has come back
+    de: Heute an die Auftraggebenden übergeben und die Arbeit daran bis zu deren Entscheidung ruhen lassen
+    correct: false
   explanation:
-    en: An issue has already happened, so it needs one owner, a time limit and a defined escalation. Shared ownership and reclassifying hide the problem.
-    de: Ein Issue ist bereits eingetreten und braucht eine verantwortliche Person, eine Frist und eine festgelegte Eskalation. Geteilte Verantwortung und Umklassifizieren verbergen das Problem.
-  source: https://en.wikipedia.org/wiki/Risk_register
+    en: The failure has happened, so it is an issue and needs one accountable person, a date and a rule for what happens if the date passes. Asking all three again repeats what failed. It is no longer uncertain, so it does not belong back in the risk register. Handing it up and pausing stops work that the team can do now.
+    de: 'Der Ausfall ist eingetreten, also ein Issue: Es braucht eine zuständige Person, einen Termin und eine Regel für den Fall, dass er verstreicht. Alle drei erneut zu bitten wiederholt, was nicht funktioniert hat. Ungewiss ist nichts mehr, also gehört es nicht zurück ins Risikoregister. Abgeben und Pausieren stoppt Arbeit, die das Team jetzt leisten kann.'
+  source: https://www.gov.uk/government/publications/orange-book/the-orange-book-management-of-risk-principles-and-concepts
