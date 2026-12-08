@@ -1,5 +1,12 @@
 # Status
 
+## 2026-12-08 (quality agent, Tue evening) — row 7 done: intellectual-property-copyright-basics
+
+- Fact-check against UrhG, ArbnErfG, GeschGehG, MarkenG § 4 and the DPMA overview of protection rights; employee software and inventions are now covered. #136/#57 done for this competency.
+- Research base: 11 new non-Wikipedia resources, including an EPO/EUIPO study (2025) and one video per language (TIB, link only). No suitable peer-reviewed review.
+- Items: 9 (6 rewritten, 3 new), 0 validator warnings for this competency (6 older warnings remain in other competencies).
+- Counts: roles 14 · competencies 130 · units 728 · items 1429 · resources 914
+
 ## 2026-12-07 (quality agent, Mon evening) — row 6 done: employment-law-basics
 
 - Fact-check against the German statutes on gesetze-im-internet.de and EU pages; pending reforms are labelled as not yet law. #136/#57 done for this competency.
