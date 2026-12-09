@@ -5,142 +5,190 @@ items:
   difficulty: 900
   type: single
   stem:
-    en: What should every matter or contract file have so that related documents stay together?
-    de: Was sollte jede Vorgangs- oder Vertragsakte haben, damit zusammengehörige Dokumente beieinander bleiben?
+    en: A colleague takes over a supplier contract file while you are on leave. Which set-up lets her understand the matter without calling you?
+    de: Eine Kollegin übernimmt während deines Urlaubs eine Lieferantenvertragsakte. Welcher Aufbau lässt sie den Vorgang verstehen, ohne dich anzurufen?
   options:
-  - en: A different folder on each person's laptop
-    de: Einen eigenen Ordner auf dem Laptop jeder Person
-    correct: false
-  - en: A random title chosen by whoever saves it last
-    de: Einen zufälligen Titel, den die zuletzt speichernde Person wählt
-    correct: false
-  - en: No name, to keep it confidential
-    de: Keinen Namen, damit es vertraulich bleibt
-    correct: false
-  - en: A unique reference
-    de: Eine eindeutige Referenz
+  - en: One reference on everything, the signed version, key dates and a short history, in the agreed system
+    de: Ein Aktenzeichen auf allem, die unterschriebene Fassung, Schlüsseldaten und kurzer Verlauf im vereinbarten System
     correct: true
+  - en: The signed contract in the shared drive and the negotiation e-mails in your personal mailbox, forwarded on request
+    de: Der unterschriebene Vertrag im Gruppenlaufwerk und die Verhandlungs-E-Mails in deinem Postfach, auf Anfrage weitergeleitet
+    correct: false
+  - en: All drafts and the final version in one folder, each named with the date it was last opened
+    de: Alle Entwürfe und die Endfassung in einem Ordner, jeweils benannt nach dem Datum des letzten Öffnens
+    correct: false
+  - en: A detailed handover e-mail to her describing the matter, with the contract attached
+    de: Eine ausführliche Übergabe-E-Mail an sie mit Beschreibung des Vorgangs und dem Vertrag im Anhang
+    correct: false
   explanation:
-    en: A unique reference ties drafts, approvals, the signed version and key dates to the same matter.
-    de: Eine eindeutige Referenz verbindet Entwürfe, Freigaben, die unterzeichnete Fassung und wichtige Termine mit demselben Vorgang.
-  source: https://en.wikipedia.org/wiki/Contract_management
+    en: A complete file in the agreed system lets anyone follow the matter. Documents in a personal mailbox are out of reach, "last opened" dates say nothing about status, and a handover e-mail helps once but leaves the file itself incomplete.
+    de: Eine vollständige Akte im vereinbarten System lässt alle den Vorgang nachvollziehen. Dokumente im persönlichen Postfach sind unerreichbar, das Datum des letzten Öffnens sagt nichts über den Status, und eine Übergabe-E-Mail hilft einmal, lässt die Akte selbst aber unvollständig.
+  source: https://en.wikipedia.org/wiki/Records_management
 - id: lod-f-signed
+  level: foundation
+  difficulty: 950
+  type: single
+  stem:
+    en: After signing, the business team spots a typo in the contract's delivery address. What do you do with the signed PDF?
+    de: Nach der Unterschrift bemerkt das Fachteam einen Tippfehler in der Lieferadresse des Vertrags. Was tust du mit dem unterschriebenen PDF?
+  options:
+  - en: Leave it unchanged and record the correction in a separate, signed amendment or confirmation
+    de: Es unverändert lassen und die Korrektur in einem eigenen, unterschriebenen Nachtrag oder einer Bestätigung festhalten
+    correct: true
+  - en: Correct the address in the PDF, since a typo does not change what the parties agreed
+    de: Die Adresse im PDF korrigieren, da ein Tippfehler nichts am Vereinbarten ändert
+    correct: false
+  - en: Replace it with a corrected draft and mark the draft as the final version
+    de: Es durch einen korrigierten Entwurf ersetzen und den Entwurf als Endfassung kennzeichnen
+    correct: false
+  - en: Add a handwritten note to the printout and scan it over the signed file
+    de: Eine handschriftliche Notiz auf den Ausdruck setzen und ihn über die unterschriebene Datei scannen
+    correct: false
+  explanation:
+    en: The signed version is the record of what both parties signed and is never edited or overwritten. Changes are documented separately and agreed between the parties. Editing or replacing the file destroys the evidence.
+    de: Die unterschriebene Fassung belegt, was beide Parteien unterschrieben haben, und wird nie bearbeitet oder überschrieben. Änderungen werden getrennt dokumentiert und zwischen den Parteien vereinbart. Wer die Datei ändert oder ersetzt, zerstört den Nachweis.
+  source: https://en.wikipedia.org/wiki/Version_control
+- id: lod-f-retention
   level: foundation
   difficulty: 1000
   type: single
   stem:
-    en: What should you do with a signed version of a contract?
-    de: Was solltest du mit der unterzeichneten Fassung eines Vertrags tun?
+    en: Germany. A manufacturer received a supplier invoice in 2024. Under § 257 HGB, how long must it be kept, and from when is the period counted?
+    de: Deutschland. Ein Industrieunternehmen hat 2024 eine Lieferantenrechnung erhalten. Wie lange ist sie nach § 257 HGB aufzubewahren, und ab wann zählt die Frist?
   options:
-  - en: Edit it directly whenever a small typo is found afterwards
-    de: Direkt bearbeiten, sobald nachträglich ein kleiner Tippfehler auffällt
-    correct: false
-  - en: Keep it unchanged; record later changes separately
-    de: Unverändert lassen; spätere Änderungen getrennt festhalten
+  - en: 8 years, counted from the end of 2024
+    de: 8 Jahre, gerechnet ab Ende 2024
     correct: true
-  - en: Delete the drafts and the signed copy after about one week
-    de: Entwürfe und unterzeichnete Kopie nach etwa einer Woche löschen
+  - en: 10 years, counted from the end of 2024
+    de: 10 Jahre, gerechnet ab Ende 2024
     correct: false
-  - en: Send it to all staff members for a quick informal review
-    de: Allen Beschäftigten zur kurzen informellen Durchsicht schicken
+  - en: 6 years, counted from the invoice date
+    de: 6 Jahre, gerechnet ab Rechnungsdatum
+    correct: false
+  - en: 8 years, counted from the invoice date
+    de: 8 Jahre, gerechnet ab Rechnungsdatum
     correct: false
   explanation:
-    en: The signed version documents what was agreed; changes belong in separate, labelled documents.
-    de: Die unterzeichnete Fassung dokumentiert, was vereinbart wurde; Änderungen gehören in getrennte, gekennzeichnete Dokumente.
-  source: https://en.wikipedia.org/wiki/Document_management_system
-- id: lod-f-retention
+    en: An invoice is an accounting voucher, kept for 8 years since the 2025 change (10 years applies to books and financial statements, 6 to business letters). Periods start at the end of the calendar year, not on the document date.
+    de: Eine Rechnung ist ein Buchungsbeleg und seit der Änderung 2025 acht Jahre aufzubewahren (10 Jahre gelten für Bücher und Abschlüsse, 6 für Handelsbriefe). Fristen beginnen mit dem Ende des Kalenderjahres, nicht mit dem Datum der Unterlage.
+  source: https://www.gesetze-im-internet.de/hgb/__257.html
+- id: lod-f-storage
   level: foundation
   difficulty: 1050
   type: single
   stem:
-    en: How long must a given type of legal document be kept?
-    de: Wie lange muss eine bestimmte Art von Rechtsdokument aufbewahrt werden?
+    en: A colleague wants to keep all old contract files with employee data "forever, just in case". What is the problem under the GDPR?
+    de: Ein Kollege will alle alten Vertragsakten mit Beschäftigtendaten „für immer, zur Sicherheit“ aufbewahren. Was ist das Problem nach der DSGVO?
   options:
-  - en: Five years for every document, as one universal rule of thumb
-    de: Fünf Jahre für jedes Dokument als eine allgemeine Faustregel
-    correct: false
-  - en: Forever, regardless of what the document contains or who it concerns
-    de: Für immer, unabhängig davon, was das Dokument enthält oder wen es betrifft
-    correct: false
-  - en: Until the next office move or the next software replacement
-    de: Bis zum nächsten Büroumzug oder zum nächsten Softwarewechsel
-    correct: false
-  - en: It depends on type and rules, so check the approved schedule
-    de: Es hängt von Art und Regeln ab, also den freigegebenen Plan prüfen
+  - en: Personal data may be kept as long as its purpose requires; after that it should be deleted
+    de: Personenbezogene Daten dürfen so lange gespeichert werden, wie ihr Zweck es erfordert; danach sind sie zu löschen
     correct: true
+  - en: The GDPR requires deleting personal data after one year, unless the employee agrees to longer storage
+    de: Die DSGVO verlangt, personenbezogene Daten nach einem Jahr zu löschen, sofern die beschäftigte Person nicht länger zustimmt
+    correct: false
+  - en: There is no problem, because keeping documents longer than required is the safer choice in a dispute
+    de: Es gibt kein Problem, denn längeres Aufbewahren als vorgeschrieben ist bei Streitigkeiten die sicherere Wahl
+    correct: false
+  - en: The GDPR forbids storing employee data in contract files, so the files must be anonymised now
+    de: Die DSGVO verbietet Beschäftigtendaten in Vertragsakten, daher müssen die Akten jetzt anonymisiert werden
+    correct: false
   explanation:
-    en: Retention periods differ by document type and rule; take them from the approved retention schedule and ask the records or legal contact.
-    de: Aufbewahrungsfristen unterscheiden sich nach Dokumentenart und Regel; entnimm sie dem freigegebenen Plan und frage Schriftgutverwaltung oder Legal.
-  source: https://de.wikipedia.org/wiki/Aufbewahrungsfrist
+    en: Storage limitation (GDPR Article 5) means data is kept only as long as needed. Retention duties set a minimum; after that, deletion is the rule unless another reason, such as a pending dispute, applies. There is no fixed one-year rule and no ban on such data in files.
+    de: Speicherbegrenzung (Artikel 5 DSGVO) heißt, Daten nur so lange zu speichern, wie es nötig ist. Aufbewahrungspflichten setzen ein Minimum; danach ist Löschen die Regel, sofern kein anderer Grund wie ein laufender Streit besteht. Es gibt keine feste Ein-Jahres-Regel und kein Verbot solcher Daten in Akten.
+  source: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679
 - id: lod-p-audit
+  level: practitioner
+  difficulty: 1150
+  type: single
+  stem:
+    en: In the e-invoice archive a booked invoice shows a wrong cost centre. How should it be corrected so that the record meets the GoBD?
+    de: Im E-Rechnungsarchiv zeigt eine gebuchte Rechnung eine falsche Kostenstelle. Wie wird korrigiert, damit die Aufzeichnung den GoBD entspricht?
+  options:
+  - en: Reverse the booking and book it again correctly, keeping the original invoice file unchanged
+    de: Die Buchung stornieren und richtig neu buchen, die ursprüngliche Rechnungsdatei bleibt unverändert
+    correct: true
+  - en: Overwrite the cost centre in the booking and note the change in a comment field
+    de: Die Kostenstelle in der Buchung überschreiben und die Änderung in einem Kommentarfeld vermerken
+    correct: false
+  - en: Convert the invoice to PDF, correct the cost centre in the PDF and archive that corrected version
+    de: Die Rechnung in PDF umwandeln, die Kostenstelle im PDF korrigieren und diese korrigierte Fassung archivieren
+    correct: false
+  - en: Delete the booking and enter a new one with the right cost centre on the same date
+    de: Die Buchung löschen und mit richtiger Kostenstelle zum gleichen Datum neu erfassen
+    correct: false
+  explanation:
+    en: Under the GoBD records must stay traceable and unalterable; corrections are made by reversal and new entry, not by overwriting or deleting. Received electronic documents are kept in their original format, so editing a converted copy does not count.
+    de: Nach den GoBD müssen Aufzeichnungen nachvollziehbar und unveränderbar bleiben; korrigiert wird durch Storno und Neubuchung, nicht durch Überschreiben oder Löschen. Empfangene elektronische Unterlagen werden im Originalformat aufbewahrt, eine bearbeitete Kopie zählt also nicht.
+  source: https://www.ihk-muenchen.de/ratgeber/steuern/steuerliche-sonderthemen/finanzverwaltung/grundsaetze-elektronische-buchfuehrung-gobd/
+- id: lod-p-template
   level: practitioner
   difficulty: 1200
   type: single
   stem:
-    en: What does an audit trail record?
-    de: Was hält ein Audit Trail fest?
+    en: Three slightly different versions of the NDA template circulate in the company. What is the best fix?
+    de: Im Unternehmen kursieren drei leicht unterschiedliche Fassungen der NDA-Vorlage. Was ist die beste Lösung?
   options:
-  - en: Who did what and when, so events can be reconstructed
-    de: Wer wann was getan hat, damit Abläufe rekonstruiert werden können
+  - en: Name one owner, publish one versioned template with a change note and withdraw the others
+    de: Eine verantwortliche Person benennen, eine versionierte Vorlage mit Änderungsvermerk veröffentlichen und die anderen zurückziehen
     correct: true
-  - en: Only the final signed result, without any of the earlier steps
-    de: Nur das endgültige unterzeichnete Ergebnis, ohne die früheren Schritte
+  - en: Keep all three and let each department choose the version that suits it best
+    de: Alle drei behalten und jede Abteilung die passendste Fassung wählen lassen
     correct: false
-  - en: The private opinions of the reviewers about each other's work
-    de: Die privaten Meinungen der Prüfenden über die Arbeit der anderen
+  - en: Merge the three into one long template that contains every clause from each version
+    de: Die drei zu einer langen Vorlage zusammenführen, die jede Klausel aller Fassungen enthält
     correct: false
-  - en: The purchase price and licence cost of the software in use
-    de: Den Kaufpreis und die Lizenzkosten der genutzten Software
+  - en: Ask each user to compare the versions and mark their changes before every use
+    de: Alle Nutzenden bitten, vor jeder Verwendung die Fassungen zu vergleichen und Änderungen zu markieren
     correct: false
   explanation:
-    en: An audit trail shows who performed which action and when, which lets later reviewers retrace events.
-    de: Ein Audit Trail zeigt, wer welche Handlung wann ausgeführt hat, und lässt spätere Prüfende Ereignisse nachvollziehen.
-  source: https://en.wikipedia.org/wiki/Audit_trail
+    en: Template governance needs one owner, one current version with a change record, and retired old versions. Parallel versions cause inconsistent contracts; merging every clause creates contradictions; comparing before each use moves the work to every user and still leaves no single source of truth.
+    de: Vorlagen-Governance braucht eine verantwortliche Person, eine aktuelle Fassung mit Änderungsvermerk und zurückgezogene Altfassungen. Parallele Fassungen führen zu uneinheitlichen Verträgen; alle Klauseln zu mischen schafft Widersprüche; Vergleichen vor jeder Nutzung verlagert die Arbeit auf alle und lässt trotzdem keine maßgebliche Quelle.
+  source: https://en.wikipedia.org/wiki/Version_control
 - id: lod-p-hold
-  level: practitioner
-  difficulty: 1300
-  type: single
-  stem:
-    en: A dispute is foreseeable and a scheduled deletion of related documents is due. What is the sound step?
-    de: Ein Streit ist absehbar, und die planmäßige Löschung zugehöriger Dokumente steht an. Was ist der richtige Schritt?
-  options:
-  - en: Escalate to counsel to decide whether deletion must pause
-    de: Rechtsberatung entscheiden lassen, ob die Löschung auszusetzen ist
-    correct: true
-  - en: Delete on schedule, because the schedule always takes priority
-    de: Planmäßig löschen, denn der Plan hat immer Vorrang
-    correct: false
-  - en: Move the documents to private e-mail accounts for safekeeping
-    de: Die Dokumente zur Aufbewahrung in private E-Mail-Konten verschieben
-    correct: false
-  - en: Ask each author whether they remember what the documents said
-    de: Jede Autorin fragen, ob sie sich erinnert, was in den Dokumenten stand
-    correct: false
-  explanation:
-    en: Deletion may need to be paused when proceedings are foreseeable; this is a legal question, so it goes to counsel immediately.
-    de: Die Löschung muss womöglich ausgesetzt werden, wenn Verfahren absehbar sind; das ist eine Rechtsfrage und geht sofort an die Rechtsberatung.
-  source: https://de.wikipedia.org/wiki/Aufbewahrungsfrist
-- id: lod-p-template
   level: practitioner
   difficulty: 1250
   type: single
   stem:
-    en: Which measure belongs to basic template governance?
-    de: Welche Maßnahme gehört zur Grundsteuerung von Vorlagen?
+    en: The retention period for a project's files ends this month, and deletion is scheduled. Last week the customer threatened to sue over the project. What do you do?
+    de: Die Aufbewahrungsfrist für die Akten eines Projekts endet diesen Monat, die Löschung ist geplant. Letzte Woche hat der Kunde mit einer Klage zum Projekt gedroht. Was tust du?
   options:
-  - en: Let everyone change their own copy quietly whenever they like
-    de: Jede Person ihre eigene Kopie jederzeit still nach Belieben ändern lassen
-    correct: false
-  - en: Name an owner, record changes, retire outdated versions
-    de: Verantwortliche benennen, Änderungen festhalten, Altes aussondern
+  - en: Pause the deletion of the related files and escalate to legal counsel at once
+    de: Die Löschung der zugehörigen Akten aussetzen und sofort die Rechtsabteilung einschalten
     correct: true
-  - en: Keep old templates in use indefinitely, even if they are wrong
-    de: Alte Vorlagen unbegrenzt weiter nutzen, auch wenn sie fehlerhaft sind
+  - en: Delete as scheduled, because the retention period has ended and the GDPR requires deletion
+    de: Wie geplant löschen, weil die Frist abgelaufen ist und die DSGVO das Löschen verlangt
     correct: false
-  - en: Hide the list of templates from the team to avoid confusion
-    de: Die Liste der Vorlagen vor dem Team verbergen, um Verwirrung zu vermeiden
+  - en: Delete the personal data first and keep the rest until the customer files the claim
+    de: Zuerst die personenbezogenen Daten löschen und den Rest aufbewahren, bis der Kunde Klage erhebt
+    correct: false
+  - en: Postpone the deletion by one year in the schedule without telling anyone why
+    de: Die Löschung im Plan um ein Jahr verschieben, ohne jemandem den Grund zu nennen
     correct: false
   explanation:
-    en: A named owner, a change record and retirement of outdated versions keep templates reliable.
-    de: Eine benannte Verantwortliche, ein Änderungsnachweis und das Aussondern veralteter Fassungen halten Vorlagen verlässlich.
-  source: https://en.wikipedia.org/wiki/Version_control
+    en: A foreseeable dispute is a reason to keep related documents; the GDPR allows keeping data needed to establish, exercise or defend legal claims (Article 17(3)). Deleting now could destroy evidence. An undocumented postponement leaves no record of why or how long, so counsel decides and the hold is logged.
+    de: Ein absehbarer Streit ist ein Grund, zugehörige Unterlagen aufzubewahren; die DSGVO erlaubt, Daten zur Geltendmachung, Ausübung oder Verteidigung von Rechtsansprüchen zu behalten (Artikel 17 Absatz 3). Jetzt zu löschen könnte Beweise vernichten. Eine undokumentierte Verschiebung hinterlässt keinen Nachweis über Grund und Dauer, daher entscheidet die Rechtsabteilung und die Sperre wird protokolliert.
+  source: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679
+- id: lod-p-erasure
+  level: practitioner
+  difficulty: 1300
+  type: single
+  stem:
+    en: Germany. In 2026 a former supplier's contact person asks you to erase all his personal data. Your files hold his signature on a 2022 contract (kept as a business letter) and his e-mails from a 2019 tender that was closed without a contract. What is the right answer?
+    de: Deutschland. 2026 verlangt die Kontaktperson eines früheren Lieferanten, alle ihre personenbezogenen Daten zu löschen. Deine Akten enthalten ihre Unterschrift auf einem Vertrag von 2022 (als Handelsbrief aufbewahrt) und ihre E-Mails aus einer 2019 ohne Vertrag abgeschlossenen Ausschreibung. Was ist die richtige Antwort?
+  options:
+  - en: Keep the 2022 contract until its retention period ends, delete the 2019 e-mails if no other reason applies, and explain both
+    de: Den Vertrag von 2022 bis zum Fristende behalten, die E-Mails von 2019 löschen, wenn kein anderer Grund besteht, und beides erklären
+    correct: true
+  - en: Erase everything, because the right to erasure takes priority over commercial retention rules
+    de: Alles löschen, weil das Recht auf Löschung handelsrechtlichen Aufbewahrungsregeln vorgeht
+    correct: false
+  - en: Keep everything, because business documents are exempt from the right to erasure
+    de: Alles behalten, weil Geschäftsunterlagen vom Recht auf Löschung ausgenommen sind
+    correct: false
+  - en: Black out his name in the signed contract and delete the e-mails
+    de: Seinen Namen im unterschriebenen Vertrag schwärzen und die E-Mails löschen
+    correct: false
+  explanation:
+    en: The right to erasure does not apply where a legal obligation such as § 257 HGB requires keeping the document (Article 17(3) GDPR); a business letter from 2022 is kept to the end of 2028. Data without a remaining purpose or duty, like the 2019 tender e-mails, should be deleted. Altering the signed contract would destroy the record.
+    de: Das Recht auf Löschung gilt nicht, soweit eine rechtliche Pflicht wie § 257 HGB die Aufbewahrung verlangt (Artikel 17 Absatz 3 DSGVO); ein Handelsbrief von 2022 wird bis Ende 2028 aufbewahrt. Daten ohne verbleibenden Zweck oder Pflicht, wie die E-Mails der Ausschreibung von 2019, sollen gelöscht werden. Den unterschriebenen Vertrag zu verändern, würde den Nachweis zerstören.
+  source: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679
