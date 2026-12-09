@@ -5,53 +5,47 @@ level: practitioner
 title: 'AI governance in practice (EU): inventory, classification and documentation'
 objectives:
 - Build a simple inventory of AI uses in an organisation.
-- Classify a use against the four risk levels using official sources.
-- Document the assessment and know when to escalate.
+- Classify a use against the risk levels and determine the organisation's role, using official sources.
+- Document the assessment, plan for the current timeline and know when to escalate.
 minutes: 25
 resources:
 - eu-digital-strategy-ai-regulatory-framework
-- ec-ai-act-de
-- wikipedia-artificial-intelligence-act
-- wikipedia-de-ki-verordnung
+- eurlex-ai-act-consolidated-2026
+- eurlex-ai-omnibus-2026-1744
+- ec-ai-act-service-desk-faq
+- batool-2025-ai-governance-slr
 - eurlex-gdpr-regulation-2016-679
-- eurlex-de-dsgvo-verordnung-2016-679
 - ec-digital-services-act
 - bsi-kuenstliche-intelligenz
 status: ai-draft
 sources:
-- title: AI Act (regulatory framework for AI)
+- title: AI Act (regulatory framework for AI), last updated 27 November 2026
   author: European Commission
   url: https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai
   license: free-access
   licenseUrl: https://commission.europa.eu/legal-notice_en
   usage: cited
-- title: KI-Verordnung (Rechtsrahmen für KI)
-  author: Europäische Kommission
-  url: https://digital-strategy.ec.europa.eu/de/policies/regulatory-framework-ai
-  license: free-access
-  licenseUrl: https://commission.europa.eu/legal-notice_de
-  usage: cited
-- title: Artificial Intelligence Act
-  author: Wikipedia contributors
-  url: https://en.wikipedia.org/wiki/Artificial_Intelligence_Act
-  license: CC-BY-SA-4.0
-  licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
-  usage: cited
-- title: KI-Verordnung
-  author: Wikipedia contributors
-  url: https://de.wikipedia.org/wiki/KI-Verordnung
-  license: CC-BY-SA-4.0
-  licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/deed.de
-  usage: cited
-- title: Regulation (EU) 2016/679 (General Data Protection Regulation)
-  author: EUR-Lex (European Union)
-  url: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679
+- title: Regulation (EU) 2024/1689 (AI Act), consolidated text of 27 July 2026
+  author: European Union
+  url: https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng/pdf
   license: free-access
   licenseUrl: https://eur-lex.europa.eu/content/legal-notice/legal-notice.html
   usage: cited
-- title: Verordnung (EU) 2016/679 (Datenschutz-Grundverordnung)
-  author: EUR-Lex (European Union)
-  url: https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX:32016R0679
+- title: "AI Act Service Desk: frequently asked questions"
+  author: European Commission (AI Office)
+  url: https://ai-act-service-desk.ec.europa.eu/en/faq?page=1
+  license: free-access
+  licenseUrl: https://commission.europa.eu/legal-notice_en
+  usage: cited
+- title: "AI governance: a systematic literature review (2025)"
+  author: Batool, Zowghi, Bano
+  url: https://link.springer.com/article/10.1007/s43681-024-00653-w
+  license: free-access
+  licenseUrl: https://link.springer.com/article/10.1007/s43681-024-00653-w
+  usage: cited
+- title: Regulation (EU) 2016/679 (GDPR)
+  author: European Union
+  url: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679
   license: free-access
   licenseUrl: https://eur-lex.europa.eu/content/legal-notice/legal-notice.html
   usage: cited
@@ -61,48 +55,50 @@ sources:
   license: free-access
   licenseUrl: https://commission.europa.eu/legal-notice_en
   usage: cited
-- title: Künstliche Intelligenz – wir bringen Ihnen die Technologie näher
-  author: Bundesamt für Sicherheit in der Informationstechnik (BSI)
-  url: https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/Informationen-und-Empfehlungen/Technologien_sicher_gestalten/Kuenstliche-Intelligenz/kuenstliche-intelligenz_node.html
-  license: free-access
-  licenseUrl: https://www.bsi.bund.de/DE/Service/Impressum/impressum_node.html
-  usage: cited
 ---
 
 ## Why this matters
 
-Compliance work on AI is mostly structured fact-finding: what is used, for what, with which data, and who decides. The risk-based approach on the Commission's AI Act page only helps if the organisation knows its own uses. This unit is education, not legal advice. It describes concepts for Germany and the EU only, with no section numbers, deadlines or amounts; check the current official texts and involve legal counsel for individual cases.
+AI compliance work is mostly structured fact-finding: what is used, for what, with which data, and who decides. The risk levels of the AI Act only help if the organisation knows its own uses. Research points the same way: a 2025 systematic review of 28 studies on AI governance (Batool, Zowghi and Bano) found plenty of principles and frameworks but few studies with real-world implementation details. Practical inventory and documentation work is where governance becomes real. This unit is education, not legal advice.
 
 ## Step 1: Inventory
 
-Create a register of AI uses: tool or system, purpose, owner, whether it was built in-house or bought, data it processes, who is affected (customers, staff, applicants) and whether a human reviews its results. Include tools that staff adopted on their own, because these are often missed.
+Create a register of AI uses: tool or system, purpose, owner, built in-house or bought, data it processes, who is affected (customers, staff, applicants) and whether a person reviews its results. Include tools that staff adopted on their own; they are often missed.
 
-## Step 2: Classify
+## Step 2: Determine your role
 
-Compare each use with the four levels the Commission describes: unacceptable risk, high risk, transparency risk, and minimal or no risk. The page lists categories of high-risk use and examples for minimal risk; read them directly, and note the date and the page you used. If the use is near a boundary, do not decide alone: record the question and escalate to legal counsel. Also check which role your organisation has toward the system, for example developer or deployer, because duties differ by role, as the Commission page frames the rules for both groups.
+The AI Act defines a **provider** as the body that develops an AI system or has it developed and places it on the market or puts it into service under its own name, and a **deployer** as a body using an AI system under its authority (Article 3). Most companies are deployers of bought tools. Duties differ by role: providers of high-risk systems must ensure compliance before the system is placed on the market; deployers must, for example, disclose AI-generated or manipulated content from systems that create it. Modifying or rebranding a system can change your role, so escalate such cases.
 
-## Step 3: Connect to other law
+## Step 3: Classify
 
-- **Personal data:** if the system processes personal data, the GDPR applies; involve the data protection function (see the GDPR competency). The GDPR is available from EUR-Lex in English and German.
-- **Online services:** if you operate or use platform services, check the Digital Services Act information from the Commission.
-- **Security and operation:** the German BSI offers material on AI for general orientation on security aspects.
+Compare each use with the Commission's four levels and its lists: the nine prohibited practices, the high-risk areas (for example recruitment, credit scoring, access to public services), transparency cases (chatbots, deep fakes) and minimal risk. Read the official page directly and note its date. Near a boundary, do not decide alone: record the question and escalate.
 
-## Step 4: Document
+## Step 4: Plan against the current timeline
 
-For each use record: classification, reasoning, sources with dates, open questions, controls (for example user information, human review, logging), owner and next review date. Revisit when the tool, its purpose or the rules change.
+As of December 2026: bans and AI literacy apply since 2 February 2025, rules for general-purpose AI models since 2 August 2025, and transparency rules since August 2026. The AI Omnibus (Regulation (EU) 2026/1744, in force since 27 July 2026) postponed high-risk duties to **2 December 2027** for uses such as recruitment and to **2 August 2028** for AI in regulated products. The Commission expects full roll-out by 2 August 2028. A high-risk use found today therefore needs a plan, not a shrug: the deadline moved, the duties did not disappear.
+
+## Step 5: Connect to other law
+
+- **Personal data:** if the system processes personal data, the GDPR applies; involve the data protection function.
+- **Online services:** if you run a platform or marketplace, check the Digital Services Act.
+- **Security:** the German BSI offers orientation on security aspects of AI.
+
+## Step 6: Document
+
+For each use record: role, classification, reasoning, sources with dates, open questions, controls (user information, human review, logging, staff training for AI literacy), owner and next review date. Revisit when the tool, its purpose or the rules change.
 
 ## Boundaries of your role
 
-You prepare the facts and a first assessment. Binding legal conclusions, especially on borderline or high-risk cases, belong to qualified counsel. Do not copy summaries from encyclopedias into official decisions; use them for orientation and go to the official text.
+You prepare the facts and a first assessment. Binding legal conclusions, especially on borderline or high-risk cases, belong to qualified counsel.
 
 ## Worked example
 
-Illustration only; invented company. An invented insurer finds three AI uses: a spam filter, a chat assistant for customers and a tool that ranks job applications. The register lists each with owner and data. The spam filter looks like minimal risk; the chat assistant needs a clear notice that customers talk to AI; the ranking tool touches people's opportunities, so the analyst flags it for legal review before any further use and records that she did not decide the classification herself.
+Illustration only; invented company. An invented insurer finds three AI uses: a spam filter, a customer chat assistant and a bought tool that ranks job applications. The register lists owner, data and role (deployer for all three). The spam filter is minimal risk. The chat assistant needs a clear notice that customers talk to AI, which already applies. The ranking tool falls in the recruitment area, which is high risk; its duties apply from 2 December 2027. The analyst flags it for legal review, asks the vendor for its compliance plan and schedules a review well before that date.
 
 ## Key takeaways
 
 - Build and maintain an inventory; classification needs facts first.
-- Use the four Commission risk levels as the frame and cite the official page.
-- Link AI uses to GDPR and, where relevant, platform rules.
-- Document reasoning and escalate borderline or high-risk cases.
-- This unit is education, not legal advice. It describes concepts for Germany and the EU only, with no section numbers, deadlines or amounts; check the current official texts and involve legal counsel for individual cases.
+- Determine whether you are provider or deployer; duties differ.
+- Classify against the official lists and note page and date.
+- High-risk duties apply from 2 December 2027 (Annex III uses) and 2 August 2028 (products); plan for them now.
+- Link AI uses to GDPR and platform rules, document reasoning and escalate borderline cases.

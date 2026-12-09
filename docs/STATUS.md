@@ -1,5 +1,12 @@
 # Status
 
+## 2026-12-09 (quality agent, Wed evening) — row 11 done: ai-regulation-digital-law
+
+- Fact-check against the Commission's AI Act page (updated 27 November 2026), the consolidated AI Act and the Bundesnetzagentur: units now state the post-Omnibus timeline (high-risk duties from 2 December 2027 / 2 August 2028), the nine bans, transparency since August 2026, AI literacy and provider/deployer roles. #136/#57 done for this competency.
+- Research base: 6 new non-Wikipedia resources, including 1 systematic review (Batool et al. 2025). No current video in either language (one pre-Omnibus English video rejected).
+- Items: 8 (6 rewritten, 2 new), 0 validator warnings for this competency; total warnings down from 6 to 4.
+- Counts: roles 14 · competencies 130 · units 728 · items 1434 · resources 942
+
 ## 2026-12-09 (quality agent, Wed evening, 22:07 fallback firing) — row 10 done: internal-controls-audit
 
 - The 20:07 firing left no branch or PR, so the fallback firing ran (retry guard clear).
