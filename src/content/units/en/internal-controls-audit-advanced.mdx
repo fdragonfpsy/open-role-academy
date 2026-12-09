@@ -11,22 +11,35 @@ objectives:
   - "Explain access and change controls in finance systems and name fraud-risk warning signs."
 minutes: 35
 resources:
-  - wikipedia-internal-control
+  - iia-global-internal-audit-standards-2024
+  - kpmg-coso-2013-summary
+  - henk-2020-internal-control-review
+  - gesetze-hgb-257
   - wikipedia-internal-audit
-  - wikipedia-audit-trail
   - wikipedia-role-based-access-control
-  - wikipedia-access-control
 status: ai-draft
 sources:
+  - title: "Global Internal Audit Standards (2024)"
+    author: The Institute of Internal Auditors
+    url: https://www.theiia.org/globalassets/site/standards/globalinternalauditstandards_2024january9_printable.pdf
+    license: free-access
+    licenseUrl: https://www.theiia.org/globalassets/site/standards/globalinternalauditstandards_2024january9_printable.pdf
+    usage: cited
+  - title: "The COSO 2013 framework: summary of components and principles"
+    author: KPMG Canada
+    url: https://assets.kpmg.com/content/dam/kpmg/ca/pdf/2017/04/ca-part-1-appendix-a-the-coso-2013-framework-summary.pdf
+    license: free-access
+    licenseUrl: https://assets.kpmg.com/content/dam/kpmg/ca/pdf/2017/04/ca-part-1-appendix-a-the-coso-2013-framework-summary.pdf
+    usage: cited
+  - title: "Internal control through the lens of institutional work: a systematic literature review (2020)"
+    author: Oliver Henk
+    url: https://link.springer.com/article/10.1007/s00187-020-00301-4
+    license: free-access
+    licenseUrl: https://link.springer.com/article/10.1007/s00187-020-00301-4
+    usage: cited
   - title: "Internal control"
     author: Wikipedia contributors
     url: https://en.wikipedia.org/wiki/Internal_control
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
-    usage: cited
-  - title: "Internal audit"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Internal_audit
     license: CC-BY-SA-4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
     usage: cited
@@ -42,58 +55,55 @@ sources:
     license: CC-BY-SA-4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
     usage: cited
-  - title: "Access control"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Access_control
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
-    usage: cited
 ---
 
 ## Why this matters
 
-Advanced practitioners lead topics: they decide which controls a process needs, check that controls really work and respond when an audit finds a gap. The Internal control article is a good map for this.
+At this level you decide which controls a process needs, check that they work and respond to audit findings. Two reference points help: the **COSO 2013** framework for how internal control is built, and the IIA's **Global Internal Audit Standards** (published January 2024) for how internal auditors evaluate it.
 
 ## Control design and testing
 
-Start from the **objective**. The article gives an example: the objective "payments are made only for authorised products and services received" is supported by the procedure "the payable system compares the purchase order, receiving record and vendor invoice prior to authorising payment". It also describes control *precision*: a control that directly mitigates a risk is more precise than one with only an indirect effect, and several controls with different precision may together cover one risk. Auditors, it says, assess whether controls are properly **designed**, **implemented** and **working effectively**. Design asks "would this control catch the problem?"; operation asks "was it actually performed, every time?". Remember the limits: internal control gives reasonable, not absolute, assurance, and management may be able to override controls.
+COSO 2013 describes internal control with **five components** (control environment, risk assessment, control activities, information and communication, monitoring activities) and **17 principles**. Start from the **objective** and the risk to it. For the objective "we pay only for goods and services that were ordered and received", a fitting control is a three-way match of purchase order, goods receipt and invoice before payment.
+
+Testing has two questions. **Design**: would this control catch the problem if it worked as described? **Operating effectiveness**: was it actually performed, consistently, during the period? A well-designed control that nobody performs fails the second test. Internal control gives reasonable, not absolute, assurance; collusion and management override can defeat it.
+
+Look beyond the paperwork. A systematic review of 135 studies from 2000 to 2019 (Henk 2020) found that most research sees internal control as a tool for reliable financial reporting, mostly driven by regulation such as the US Sarbanes-Oxley Act. It noted a lack of research on how managers and employees actually work with controls, and argued that controls should add value rather than be a mere act of compliance.
 
 ## Internal and external audit
 
-Per the Internal audit article, internal auditing is an independent, objective assurance and consulting activity that helps evaluate and improve risk management, control and governance. Internal auditors are not responsible for executing company activities; they advise management and the board, and the function typically reports to the audit committee. According to the Internal control article, the external auditor tests the controls involved in financial reporting and is required to give an opinion on them for the organisations the article describes (public companies). Know who is asking before you answer: scope, independence and consequences differ.
+The IIA Standards define internal auditing as an independent, objective assurance and advisory service that helps an organisation reach its objectives by evaluating and improving governance, risk management and control. The chief audit executive reports to the board and to senior management; the direct line to the board protects independence. Internal auditors do not run the processes they audit. **External auditors** audit the financial statements on behalf of the owners and the public; in the US, auditors of listed companies also give an opinion on internal control over financial reporting.
 
 ## Findings and remediation
 
-The Internal audit article describes findings with five elements, the "5 C's": condition (what was found), criteria (the standard not met), cause, consequence and corrective action (what management agrees to do and by when). It adds that follow-up on reported findings happens at appropriate intervals. As the process owner you contribute a realistic action plan with an owner and date, fix the cause and not only the symptom, and keep proof that the fix works.
+A **finding** is the gap between the evaluation **criteria** and the **condition** found. The IIA Standards (14.3) list what a well-documented finding contains: criteria, condition, **root cause** (when possible), **effect** (the risk or exposure) and its significance and priority. Recommendations or management action plans follow (14.4). As process owner, you deliver a realistic action plan with an owner and a date, fix the root cause and not only the symptom, and keep proof that the fix works.
 
 ## Evidence quality
 
-Audit evidence is stronger when it is complete, traceable and hard to change after the fact. The Audit trail article states that an audit trail provides documentary evidence of the sequence of activities, and that normal users should not be able to stop or change the trail. A screenshot without date and source, or a spreadsheet anyone could edit, is weaker evidence than a system log or a signed, dated approval.
+The IIA Standards (14.1) require information that is **relevant** (fits the objective and scope), **reliable** (factual and current) and **sufficient** (enough to support the conclusion). In practice, evidence is stronger when it is complete, traceable to its source and hard to change afterwards. A system audit trail that normal users cannot stop or edit is stronger than an undated screenshot or a spreadsheet anyone can edit.
 
 ## IT and access controls in finance systems
 
-The Internal control article lists IT general controls: security (restricting access to authorised personnel, for example by passwords and review of access logs) and change management (separating production and test, testing changes before acceptance). Role-based access control assigns permissions to roles, and users get roles; this supports segregation of duties because conflicting roles can be kept apart. Regularly review who holds which access.
+IT general controls underpin all automated controls. **Access controls** restrict who can do what (unique user IDs, review of access rights, logs). **Change controls** separate development, test and production and require tested, approved changes. With role-based access control, permissions belong to roles and users get roles, so conflicting roles (for example "create vendor" and "release payment") can be kept apart and checked automatically. Review access regularly, especially after role changes and departures.
 
 ## Fraud-risk awareness
 
-Internal control plays an important role in detecting and preventing fraud. Warning signs are process-based rather than personal: one person controlling a whole process, controls that are regularly skipped, missing documents, or management overriding controls. Raise concerns through the channel your organisation provides.
+COSO Principle 8 requires the organisation to consider the potential for fraud when it assesses risks. Warning signs are process-based rather than personal: one person controlling a whole process, controls that are regularly skipped, missing documents, payments just below approval limits, or management overriding controls. Raise concerns through the reporting channel your organisation provides.
 
 ## Worked example
 
 Illustration only; all details are invented. An audit finds that two accountants can both create vendors and release payments.
 
+- Criteria: company policy requires separate roles for vendor maintenance and payment release.
 - Condition: 2 of 6 users hold both roles.
-- Criteria: company policy requires separate roles.
-- Cause: roles were granted for holiday cover and never removed.
-- Consequence: a vendor could be created and paid by one person.
-- Corrective action: remove one role, add a quarterly access review, owner: finance systems lead.
+- Root cause: roles were granted for holiday cover and never removed; there is no access review.
+- Effect: one person could create a fictitious vendor and pay it; priority high.
+- Action plan: remove one role from each user now; introduce a quarterly access review; add an automated conflict check; owner: finance systems lead, due in 6 weeks.
 
-Evidence for closure: the dated access report after the change and the first review record.
+Evidence for closure: the dated access report after the change and the first signed review record.
 
 ## Key takeaways
 
-- Design controls from the objective; test both design and operation.
-- Internal audit advises and assures independently; external audit gives its opinion on reporting.
-- A good finding names condition, criteria, cause, consequence and corrective action.
-- Prefer evidence that is complete, dated, traceable and tamper-resistant.
-- Access and change controls in finance systems support segregation of duties; review them regularly.
+- Design controls from the objective and risk; test both design and operating effectiveness.
+- Internal audit gives independent assurance and advice and reports to the board; external audit gives its opinion on the financial statements.
+- A finding states criteria, condition, root cause and effect, then an action plan with owner and date.
+- Evidence must be relevant, reliable and sufficient; prefer tamper-resistant system records.

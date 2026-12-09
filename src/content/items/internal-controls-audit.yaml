@@ -5,80 +5,80 @@ items:
     difficulty: 900
     type: single
     stem:
-      en: "Which situation best shows a lack of segregation of duties?"
-      de: "Welche Situation zeigt am besten eine fehlende Funktionstrennung?"
+      en: "In a small company, which set-up shows a lack of segregation of duties?"
+      de: "Welcher Ablauf in einem kleinen Unternehmen zeigt eine fehlende Funktionstrennung?"
     options:
-      - en: "The same person enters a supplier invoice, releases the payment and books the bank statement"
-        de: "Dieselbe Person erfasst eine Lieferantenrechnung, gibt die Zahlung frei und bucht den Kontoauszug"
+      - en: "Sam enters supplier invoices, releases the payments and reconciles the bank account"
+        de: "Sam erfasst Lieferantenrechnungen, gibt die Zahlungen frei und stimmt das Bankkonto ab"
         correct: true
-      - en: "One person enters the invoice, a second person approves the payment, and a third person reconciles the bank"
-        de: "Eine Person erfasst die Rechnung, eine zweite genehmigt die Zahlung und eine dritte stimmt das Bankkonto ab"
+      - en: "Sam enters invoices, Alex releases payments, and the manager reviews the bank statement each month"
+        de: "Sam erfasst Rechnungen, Alex gibt Zahlungen frei und die Führungskraft sieht jeden Monat den Kontoauszug durch"
         correct: false
-      - en: "A manager reviews a monthly report"
-        de: "Eine Führungskraft prüft einen Monatsbericht"
+      - en: "Alex releases payments and a second colleague checks a sample of them each week"
+        de: "Alex gibt Zahlungen frei und eine zweite Kollegin prüft jede Woche eine Stichprobe davon"
         correct: false
-      - en: "A voucher is attached to every posting"
-        de: "Zu jeder Buchung ist ein Beleg angehängt"
+      - en: "The system lets Sam enter invoices but blocks Sam from releasing payments"
+        de: "Das System lässt Sam Rechnungen erfassen, sperrt aber Zahlungsfreigaben durch Sam"
         correct: false
     explanation:
-      en: "Segregation of duties means more than one person is needed to complete a task, so that authorisation, custody, record keeping and reconciliation are not all in one hand."
-      de: "Funktionstrennung heißt, dass mehr als eine Person für eine Aufgabe nötig ist, damit Genehmigung, Verwahrung, Aufzeichnung und Abstimmung nicht in einer Hand liegen."
+      en: "Segregation of duties keeps authorisation, record keeping and reconciliation apart. When Sam does all three, an error or a theft can be made and hidden by one person. The other set-ups split the steps or add an independent review."
+      de: "Funktionstrennung hält Genehmigung, Aufzeichnung und Abstimmung auseinander. Macht Sam alles drei, kann eine Person einen Fehler oder Diebstahl begehen und verbergen. Die anderen Abläufe trennen die Schritte oder ergänzen eine unabhängige Durchsicht."
     source: https://en.wikipedia.org/wiki/Separation_of_duties
   - id: ica-f-four-eyes
     level: foundation
     difficulty: 950
     type: single
     stem:
-      en: "What is the purpose of the four-eyes principle?"
-      de: "Wozu dient das Vier-Augen-Prinzip?"
+      en: "Your team uses the four-eyes principle for payments. Your manager asks you to approve a payment a colleague prepared, but the invoice is not attached. What do you do?"
+      de: "Dein Team nutzt bei Zahlungen das Vier-Augen-Prinzip. Deine Führungskraft bittet dich, eine von einer Kollegin vorbereitete Zahlung freizugeben, aber die Rechnung ist nicht angehängt. Was tust du?"
     options:
-      - en: "A second, independent person checks to reduce the risk of errors and misuse"
-        de: "Eine zweite, unabhängige Person prüft, um das Risiko von Fehlern und Missbrauch zu senken"
+      - en: "Ask for the invoice and approve after checking it against the payment"
+        de: "Die Rechnung anfordern und erst nach dem Abgleich mit der Zahlung freigeben"
         correct: true
-      - en: "It makes sure every document is read twice by the same person who prepared it, to catch typos"
-        de: "Es stellt sicher, dass jedes Dokument von der erstellenden Person selbst zweimal gelesen wird, um Tippfehler zu finden"
+      - en: "Approve, since the colleague who prepared it is experienced and reliable"
+        de: "Freigeben, da die vorbereitende Kollegin erfahren und zuverlässig ist"
         correct: false
-      - en: "It means two people may share one password"
-        de: "Es bedeutet, dass zwei Personen sich ein Passwort teilen dürfen"
+      - en: "Approve now and note that the invoice should be filed later"
+        de: "Jetzt freigeben und vermerken, dass die Rechnung später abgelegt werden soll"
         correct: false
-      - en: "It replaces the need for any documentation"
-        de: "Es ersetzt jede Dokumentation"
+      - en: "Let the colleague approve it herself so the payment is not delayed"
+        de: "Die Kollegin selbst freigeben lassen, damit sich die Zahlung nicht verzögert"
         correct: false
     explanation:
-      en: "The four-eyes principle is a preventive control: certain actions need the agreeing decisions of at least two people, which lowers the risk of errors and misuse."
-      de: "Das Vier-Augen-Prinzip ist eine präventive Kontrolle: Bestimmte Vorgänge brauchen die gleichlautenden Entscheidungen von mindestens zwei Personen, was das Risiko von Fehlern und Missbrauch senkt."
+      en: "The second person must really check before the payment takes effect. Trusting the preparer or filing later turns the approval into a signature without a check, and self-approval removes the second pair of eyes."
+      de: "Die zweite Person muss wirklich prüfen, bevor die Zahlung wirksam wird. Vertrauen in die Vorbereitende oder späteres Ablegen machen die Freigabe zu einer Unterschrift ohne Prüfung, und die Selbstfreigabe entfernt das zweite Augenpaar."
     source: https://de.wikipedia.org/wiki/Vier-Augen-Prinzip
   - id: ica-f-voucher
     level: foundation
     difficulty: 1000
     type: single
     stem:
-      en: "Why should you attach the supporting voucher to a posting and note who did what and when?"
-      de: "Warum solltest du den Beleg an eine Buchung hängen und festhalten, wer was wann getan hat?"
+      en: "A year from now, an auditor asks why a supplier was paid 4,800 in March. What helps most to answer without relying on anyone's memory?"
+      de: "In einem Jahr fragen Prüfende, warum ein Lieferant im März 4.800 erhalten hat. Was hilft am meisten, ohne sich auf das Gedächtnis von jemandem zu verlassen?"
     options:
-      - en: "So that a knowledgeable third party can follow the transaction later"
-        de: "Damit eine sachkundige dritte Person den Vorgang später nachvollziehen kann"
+      - en: "The posting with the invoice attached and a record of who entered and who approved it"
+        de: "Die Buchung mit angehängter Rechnung und einem Vermerk, wer erfasst und wer freigegeben hat"
         correct: true
-      - en: "Because it makes the posting amount higher"
-        de: "Weil dadurch der Buchungsbetrag steigt"
+      - en: "The monthly total of supplier payments in the management report"
+        de: "Die Monatssumme der Lieferantenzahlungen im Managementbericht"
         correct: false
-      - en: "Only to fill the archive"
-        de: "Nur um das Archiv zu füllen"
+      - en: "An email from the supplier confirming that the money arrived"
+        de: "Eine E-Mail des Lieferanten, dass das Geld angekommen ist"
         correct: false
-      - en: "Because vouchers are only needed once an error or an audit query has occurred and must be found"
-        de: "Weil Belege erst bei einem Fehler oder einer Prüfungsanfrage gebraucht werden und dann auffindbar sein müssen"
+      - en: "A note in the accountant's personal notebook about the call with the supplier"
+        de: "Eine Notiz im persönlichen Notizbuch der Buchhalterin über das Telefonat mit dem Lieferanten"
         correct: false
     explanation:
-      en: "Documentation and an audit trail give documentary evidence of the sequence of activities, so others can reconstruct and check what happened."
-      de: "Dokumentation und Nachvollziehbarkeit liefern dokumentarische Belege über den Ablauf, sodass andere nachvollziehen und prüfen können, was geschehen ist."
+      en: "An audit trail links the summary figure to the original voucher and shows who did what and when. A monthly total, a receipt confirmation or a private note do not show why the payment was due or who approved it."
+      de: "Ein Prüfpfad verbindet die Summe mit dem ursprünglichen Beleg und zeigt, wer wann was getan hat. Eine Monatssumme, eine Eingangsbestätigung oder eine private Notiz zeigen nicht, warum die Zahlung fällig war oder wer sie freigegeben hat."
     source: https://en.wikipedia.org/wiki/Audit_trail
   - id: ica-f-purpose
     level: foundation
     difficulty: 1050
     type: multi
     stem:
-      en: "Which objectives does internal control support? Select all that apply."
-      de: "Welche Ziele unterstützt interne Kontrolle? Wähle alle zutreffenden aus."
+      en: "Which objectives does internal control support according to the COSO framework? Select all that apply."
+      de: "Welche Ziele unterstützt interne Kontrolle nach dem COSO-Rahmenwerk? Wähle alle zutreffenden aus."
     options:
       - en: "Effective and efficient operations"
         de: "Wirksame und wirtschaftliche Abläufe"
@@ -89,202 +89,202 @@ items:
       - en: "Compliance with laws, regulations and policies"
         de: "Einhaltung von Gesetzen, Vorschriften und Richtlinien"
         correct: true
-      - en: "A guarantee that no error will ever occur"
-        de: "Die Garantie, dass nie ein Fehler auftritt"
+      - en: "Absolute assurance that no error or fraud occurs"
+        de: "Absolute Sicherheit, dass kein Fehler und kein Betrug auftritt"
         correct: false
     explanation:
-      en: "Internal control gives reasonable, not absolute, assurance about operations, reporting and compliance."
-      de: "Interne Kontrolle bietet angemessene, keine absolute Sicherheit zu Abläufen, Berichterstattung und Regeleinhaltung."
-    source: https://en.wikipedia.org/wiki/Internal_control
+      en: "COSO groups the objectives into operations, reporting and compliance. Internal control gives reasonable, not absolute, assurance, because controls cost effort and can be bypassed, for example by collusion."
+      de: "COSO fasst die Ziele in Betrieb, Berichterstattung und Regeleinhaltung zusammen. Interne Kontrolle gibt hinreichende, keine absolute Sicherheit, weil Kontrollen Aufwand kosten und umgangen werden können, etwa durch Absprachen."
+    source: https://assets.kpmg.com/content/dam/kpmg/ca/pdf/2017/04/ca-part-1-appendix-a-the-coso-2013-framework-summary.pdf
   - id: ica-p-preventive
     level: practitioner
-    difficulty: 1200
+    difficulty: 1150
     type: single
     stem:
-      en: "Which control is a preventive control?"
-      de: "Welche Kontrolle ist eine präventive Kontrolle?"
+      en: "Duplicate supplier payments happened twice last year. Which control would stop the next duplicate before money leaves the account?"
+      de: "Im letzten Jahr gab es zweimal Doppelzahlungen an Lieferanten. Welche Kontrolle würde die nächste Doppelzahlung stoppen, bevor Geld das Konto verlässt?"
     options:
-      - en: "The system blocks a payment release above the user's approval limit"
-        de: "Das System sperrt eine Zahlungsfreigabe über der Freigabegrenze der Person"
+      - en: "The system rejects an invoice whose supplier, number and amount match one already posted"
+        de: "Das System lehnt eine Rechnung ab, deren Lieferant, Nummer und Betrag einer gebuchten entsprechen"
         correct: true
-      - en: "A weekly review that finds duplicate payments and reverses them before the supplier has cashed them"
-        de: "Eine wöchentliche Durchsicht findet Doppelzahlungen und holt sie zurück, bevor der Lieferant sie verbucht hat"
+      - en: "A weekly review of payments with the same supplier and amount, with recovery of any duplicate"
+        de: "Eine wöchentliche Durchsicht von Zahlungen mit gleichem Lieferanten und Betrag, mit Rückforderung von Doppelungen"
         correct: false
-      - en: "An auditor reports on last year's errors"
-        de: "Eine Prüfung berichtet über Fehler des Vorjahres"
+      - en: "The monthly bank reconciliation, which flags unexplained differences to the ledger"
+        de: "Die monatliche Bankabstimmung, die ungeklärte Differenzen zum Hauptbuch aufzeigt"
         correct: false
-      - en: "A reconciliation uncovers a difference after month end"
-        de: "Eine Abstimmung deckt nach Monatsende eine Differenz auf"
+      - en: "The annual audit, which samples payments and reports duplicates to management"
+        de: "Die jährliche Prüfung, die Zahlungen stichprobenartig prüft und Doppelungen an die Leitung meldet"
         correct: false
     explanation:
-      en: "Preventive controls stop errors before they happen. The other options find problems after the fact, which makes them detective controls."
-      de: "Präventive Kontrollen verhindern Fehler, bevor sie entstehen. Die anderen Optionen finden Probleme im Nachhinein und sind damit detektive Kontrollen."
+      en: "A preventive control acts before the error takes effect; the duplicate check at entry does that automatically. The weekly review, the reconciliation and the audit are detective: useful, but they find the duplicate after it was paid."
+      de: "Eine präventive Kontrolle greift, bevor der Fehler wirkt; die Dublettenprüfung bei der Erfassung tut das automatisch. Wöchentliche Durchsicht, Abstimmung und Prüfung sind detektiv: nützlich, aber sie finden die Doppelzahlung erst, nachdem gezahlt wurde."
     source: https://de.wikipedia.org/wiki/Internes_Kontrollsystem
   - id: ica-p-matrix
     level: practitioner
-    difficulty: 1250
+    difficulty: 1200
     type: multi
     stem:
-      en: "Which information typically belongs in a row of a simple control matrix? Select all that apply."
-      de: "Welche Angaben gehören typischerweise in eine Zeile einer einfachen Kontrollmatrix? Wähle alle zutreffenden aus."
+      en: "You add the control 'weekly review of duplicate payments' to the control matrix. Which entries does an auditor need to test it? Select all that apply."
+      de: "Du trägst die Kontrolle „wöchentliche Durchsicht auf Doppelzahlungen“ in die Kontrollmatrix ein. Welche Angaben brauchen Prüfende, um sie zu testen? Wähle alle zutreffenden aus."
     options:
       - en: "The risk the control addresses"
         de: "Das Risiko, dem die Kontrolle begegnet"
         correct: true
-      - en: "Who performs the control and how often"
-        de: "Wer die Kontrolle durchführt und wie oft"
+      - en: "Who performs it and how often"
+        de: "Wer sie durchführt und wie oft"
         correct: true
-      - en: "Where the evidence is kept"
-        de: "Wo der Nachweis abgelegt wird"
+      - en: "Where the evidence of each review is kept"
+        de: "Wo der Nachweis jeder Durchsicht abgelegt wird"
         correct: true
-      - en: "The private phone number of the auditor"
-        de: "Die private Telefonnummer der Prüfenden"
+      - en: "The number of duplicates the review is expected to find each week"
+        de: "Die Zahl der Doppelungen, die die Durchsicht pro Woche finden soll"
         correct: false
     explanation:
-      en: "A control matrix links risk, control, owner, frequency and evidence so that controls can be run and tested consistently."
-      de: "Eine Kontrollmatrix verbindet Risiko, Kontrolle, Verantwortliche, Häufigkeit und Nachweis, damit Kontrollen einheitlich durchgeführt und geprüft werden können."
+      en: "To test a control, an auditor needs to know which risk it covers, who runs it, how often, and where to find proof that it ran. A target number of findings is not part of the control; a good review may find nothing for weeks."
+      de: "Um eine Kontrolle zu testen, müssen Prüfende wissen, welches Risiko sie abdeckt, wer sie wie oft durchführt und wo der Nachweis liegt, dass sie lief. Eine Sollzahl an Funden gehört nicht zur Kontrolle; eine gute Durchsicht kann wochenlang nichts finden."
     source: https://de.wikipedia.org/wiki/Internes_Kontrollsystem
   - id: ica-p-retention
     level: practitioner
     difficulty: 1300
     type: single
     stem:
-      en: "How should you determine how long a type of business record must be kept?"
-      de: "Wie solltest du bestimmen, wie lange eine Art von Geschäftsunterlagen aufzubewahren ist?"
+      en: "Germany: a manufacturing company received a supplier invoice dated 15 March 2025. No tax assessment is open for that year. From when may it be destroyed under § 257 HGB and § 147 AO?"
+      de: "Deutschland: Ein Industrieunternehmen hat eine Lieferantenrechnung vom 15. März 2025 erhalten. Für das Jahr ist keine Steuerfestsetzung offen. Ab wann darf sie nach § 257 HGB und § 147 AO vernichtet werden?"
     options:
-      - en: "Check the current rules of your country and your organisation's retention policy"
-        de: "Die aktuellen Vorschriften deines Landes und die Aufbewahrungsrichtlinie deiner Organisation prüfen"
+      - en: "From 1 January 2034"
+        de: "Ab dem 1. Januar 2034"
         correct: true
-      - en: "Use whatever period a colleague remembers"
-        de: "Den Zeitraum nehmen, an den sich jemand im Team erinnert"
+      - en: "From 16 March 2033"
+        de: "Ab dem 16. März 2033"
         correct: false
-      - en: "Keep everything for one year and then delete it, to limit storage costs and data protection risk"
-        de: "Alles ein Jahr aufbewahren und dann löschen, um Speicherkosten und Datenschutzrisiken zu begrenzen"
+      - en: "From 1 January 2036"
+        de: "Ab dem 1. Januar 2036"
         correct: false
-      - en: "Retention periods are the same in every country"
-        de: "Aufbewahrungsfristen sind in jedem Land gleich"
+      - en: "From 1 January 2032"
+        de: "Ab dem 1. Januar 2032"
         correct: false
     explanation:
-      en: "Retention periods come from binding rules, such as commercial and tax law, and from company policy. They differ by country and record type, so verify them."
-      de: "Aufbewahrungsfristen ergeben sich aus verbindlichen Regeln, etwa Handels- und Steuerrecht, und aus Unternehmensrichtlinien. Sie unterscheiden sich nach Land und Unterlagenart, deshalb prüfe sie."
-    source: https://de.wikipedia.org/wiki/Aufbewahrungsfrist
+      en: "An invoice is an accounting voucher: 8 years since 2025. The period starts at the end of the calendar year 2025 and ends at the end of 2033. 16 March 2033 counts from the invoice date, 2036 uses the old 10-year rule, and 2032 uses 6 years, which applies to business letters."
+      de: "Eine Rechnung ist ein Buchungsbeleg: seit 2025 acht Jahre. Die Frist beginnt mit dem Ende des Kalenderjahres 2025 und endet Ende 2033. Der 16. März 2033 rechnet ab Rechnungsdatum, 2036 nutzt die alte 10-Jahres-Regel und 2032 die 6 Jahre, die für Handelsbriefe gelten."
+    source: https://www.gesetze-im-internet.de/hgb/__257.html
   - id: ica-p-audit-request
     level: practitioner
     difficulty: 1350
     type: single
     stem:
-      en: "While preparing documents for an audit request you notice a supporting approval is missing. What is the best action?"
-      de: "Beim Zusammenstellen von Unterlagen für eine Prüfungsanfrage bemerkst du, dass eine Freigabe fehlt. Was ist die beste Reaktion?"
+      en: "While preparing documents for an audit request, you notice that the approval for one payment is missing. What is the best action?"
+      de: "Beim Zusammenstellen von Unterlagen für eine Prüfungsanfrage bemerkst du, dass die Freigabe für eine Zahlung fehlt. Was ist die beste Reaktion?"
     options:
-      - en: "Tell your manager, report the gap openly to the auditor and do not recreate the record"
-        de: "Deine Führungskraft informieren, die Lücke offen gegenüber den Prüfenden benennen und den Beleg nicht nachträglich erstellen"
+      - en: "Inform your manager, tell the auditor about the gap and leave the record as it is"
+        de: "Deine Führungskraft informieren, die Prüfenden auf die Lücke hinweisen und den Vorgang so lassen"
         correct: true
-      - en: "Ask the approver to sign a back-dated approval now so the file is complete and the audit runs smoothly"
-        de: "Die genehmigende Person bitten, jetzt eine rückdatierte Freigabe zu unterschreiben, damit die Akte vollständig ist und die Prüfung reibungslos läuft"
+      - en: "Ask the approver to sign now with today's date and add a note explaining the delay"
+        de: "Die freigebende Person bitten, jetzt mit heutigem Datum zu unterschreiben, und die Verspätung vermerken"
         correct: false
-      - en: "Remove the item from the hand-over without telling anyone"
-        de: "Den Vorgang kommentarlos aus der Übergabe nehmen"
+      - en: "Hand over the other documents first and look for the approval while the audit continues"
+        de: "Zuerst die übrigen Unterlagen übergeben und die Freigabe suchen, während die Prüfung läuft"
         correct: false
-      - en: "Hand over everything in the archive, whether requested or not"
-        de: "Alles aus dem Archiv übergeben, ob angefordert oder nicht"
+      - en: "Replace the payment with a similar one from the same month that has a complete approval"
+        de: "Die Zahlung durch eine ähnliche aus demselben Monat mit vollständiger Freigabe ersetzen"
         correct: false
     explanation:
-      en: "Records must not be altered or recreated afterwards. Openly reporting the gap keeps the audit trail honest and lets the organisation decide on follow-up."
-      de: "Unterlagen dürfen nicht nachträglich verändert oder erstellt werden. Eine offene Meldung der Lücke hält die Nachvollziehbarkeit ehrlich und lässt die Organisation über das weitere Vorgehen entscheiden."
+      en: "The gap is a finding about the control; hiding or repairing it afterwards makes things worse. A signature added now does not prove the payment was approved before it was made, waiting hides the gap, and swapping the sample misleads the auditor."
+      de: "Die Lücke ist eine Feststellung zur Kontrolle; sie zu verbergen oder nachträglich zu reparieren, macht es schlimmer. Eine jetzt ergänzte Unterschrift beweist nicht, dass vor der Zahlung freigegeben wurde, Abwarten verdeckt die Lücke und ein Austausch der Stichprobe täuscht die Prüfenden."
     source: https://en.wikipedia.org/wiki/Audit_trail
   - id: ica-a-design-op
+    level: advanced
+    difficulty: 1450
+    type: single
+    stem:
+      en: "Testing the quarterly access review, you find a well-written procedure, but for two of four quarters there is no signed review record. What do you conclude?"
+      de: "Beim Test der vierteljährlichen Berechtigungsprüfung findest du eine gut geschriebene Verfahrensanweisung, aber für zwei von vier Quartalen kein abgezeichnetes Prüfprotokoll. Was schließt du daraus?"
+    options:
+      - en: "The design may be adequate, but operating effectiveness is not shown for the year"
+        de: "Die Ausgestaltung mag angemessen sein, die Wirksamkeit im Betrieb ist für das Jahr aber nicht belegt"
+        correct: true
+      - en: "The design is deficient, because a procedure that is skipped cannot be well designed"
+        de: "Die Ausgestaltung ist mangelhaft, denn eine übersprungene Anweisung kann nicht gut gestaltet sein"
+        correct: false
+      - en: "The control is effective, as two documented reviews show that it works when performed"
+        de: "Die Kontrolle ist wirksam, da zwei dokumentierte Prüfungen zeigen, dass sie bei Durchführung funktioniert"
+        correct: false
+      - en: "No conclusion is possible until the reviewer explains orally why records are missing"
+        de: "Ohne mündliche Erklärung der prüfenden Person zu den fehlenden Protokollen ist keine Aussage möglich"
+        correct: false
+    explanation:
+      en: "Design asks whether the control would catch the problem; operation asks whether it was performed consistently in the period. Missing records for half the year mean operation is not evidenced. An explanation can add context but does not replace the missing evidence."
+      de: "Die Ausgestaltung fragt, ob die Kontrolle das Problem erkennen würde; die Wirksamkeit, ob sie im Zeitraum durchgehend durchgeführt wurde. Fehlen für ein halbes Jahr die Protokolle, ist die Durchführung nicht belegt. Eine Erklärung ergänzt Zusammenhang, ersetzt aber keinen fehlenden Nachweis."
+    source: https://en.wikipedia.org/wiki/Internal_control
+  - id: ica-a-internal-audit
     level: advanced
     difficulty: 1500
     type: single
     stem:
-      en: "A control is well designed on paper, but nobody performed it in the last three months. Which aspect is deficient?"
-      de: "Eine Kontrolle ist auf dem Papier gut gestaltet, wurde aber in den letzten drei Monaten von niemandem durchgeführt. Welcher Aspekt ist mangelhaft?"
+      en: "The CFO proposes that internal audit should take over the monthly payment approvals, because auditors 'know the controls best'. How do you assess this under the IIA Standards?"
+      de: "Der CFO schlägt vor, dass die Interne Revision die monatlichen Zahlungsfreigaben übernimmt, weil Prüfende „die Kontrollen am besten kennen“. Wie bewertest du das nach den IIA-Standards?"
     options:
-      - en: "Operating effectiveness: the control was not actually performed"
-        de: "Wirksamkeit im Betrieb: die Kontrolle wurde nicht tatsächlich durchgeführt"
+      - en: "Not advisable: auditors would later assess work they did themselves, which harms their objectivity"
+        de: "Nicht ratsam: Die Revision würde später eigene Arbeit bewerten, was ihre Objektivität beeinträchtigt"
         correct: true
-      - en: "Design: the control is documented but its steps could never catch the problem it targets"
-        de: "Ausgestaltung: die Kontrolle ist dokumentiert, ihre Schritte könnten das Zielproblem aber nie erkennen"
+      - en: "Advisable, as long as the chief audit executive reports the arrangement to senior management"
+        de: "Ratsam, solange die Leitung der Revision die Regelung der Geschäftsleitung meldet"
         correct: false
-      - en: "Nothing, because a documented control always works"
-        de: "Nichts, denn eine dokumentierte Kontrolle wirkt immer"
+      - en: "Advisable, because assurance is stronger when auditors perform the control themselves"
+        de: "Ratsam, weil die Prüfungssicherheit steigt, wenn Prüfende die Kontrolle selbst ausführen"
         correct: false
-      - en: "Segregation of duties only"
-        de: "Ausschließlich die Funktionstrennung"
+      - en: "Acceptable for a transition year, if external auditors review the approvals instead"
+        de: "Für ein Übergangsjahr vertretbar, wenn stattdessen die Abschlussprüfung die Freigaben prüft"
         correct: false
     explanation:
-      en: "Auditors assess whether controls are properly designed, implemented and working effectively. Here the design may be fine, but the control is not operating."
-      de: "Prüfende beurteilen, ob Kontrollen angemessen ausgestaltet, umgesetzt und wirksam sind. Hier mag die Ausgestaltung stimmen, aber die Kontrolle läuft nicht."
-    source: https://en.wikipedia.org/wiki/Internal_control
-  - id: ica-a-internal-audit
-    level: advanced
-    difficulty: 1550
-    type: single
-    stem:
-      en: "Which statement about internal audit is correct?"
-      de: "Welche Aussage zur Internen Revision ist richtig?"
-    options:
-      - en: "An independent, objective assurance and consulting activity that does not run the audited activities"
-        de: "Sie ist eine unabhängige, objektive Prüfungs- und Beratungsaktivität und führt die geprüften Tätigkeiten nicht selbst aus"
-        correct: true
-      - en: "It is responsible for running and improving the daily processes it audits, so that it can fix findings itself"
-        de: "Sie ist für Durchführung und Verbesserung der täglichen Prozesse verantwortlich, die sie prüft, damit sie Feststellungen selbst beheben kann"
-        correct: false
-      - en: "It replaces the need for management to maintain controls"
-        de: "Sie ersetzt die Pflicht des Managements, Kontrollen zu unterhalten"
-        correct: false
-      - en: "It only exists to approve payments"
-        de: "Sie dient nur dazu, Zahlungen freizugeben"
-        correct: false
-    explanation:
-      en: "Internal auditors advise management and the board and evaluate control, risk management and governance; running the activities stays with management."
-      de: "Interne Revisor*innen beraten Leitung und Aufsichtsgremium und bewerten Kontrolle, Risikomanagement und Unternehmensführung; die Durchführung bleibt bei der Leitung."
-    source: https://en.wikipedia.org/wiki/Internal_audit
+      en: "Internal audit gives independent, objective assurance and advice; running the controls stays with management. If auditors approve payments, they would be evaluating their own work. Reporting the arrangement does not restore objectivity, and external auditors do not take over internal audit's role."
+      de: "Die Interne Revision gibt unabhängige, objektive Prüfung und Beratung; die Kontrollen auszuführen bleibt Aufgabe der Leitung. Geben Prüfende Zahlungen frei, bewerten sie später ihre eigene Arbeit. Eine Meldung stellt die Objektivität nicht wieder her, und die Abschlussprüfung übernimmt nicht die Rolle der Revision."
+    source: https://www.theiia.org/globalassets/site/standards/globalinternalauditstandards_2024january9_printable.pdf
   - id: ica-a-finding
     level: advanced
     difficulty: 1600
     type: multi
     stem:
-      en: "Which elements make up an audit finding in the common '5 C's' structure? Select all that apply."
-      de: "Welche Elemente bilden eine Prüfungsfeststellung in der gängigen „5-C“-Struktur? Wähle alle zutreffenden aus."
+      en: "You draft a finding: '2 of 6 users can both create vendors and release payments.' Which further elements does the IIA Standards' guidance expect in a well-documented finding? Select all that apply."
+      de: "Du entwirfst eine Feststellung: „2 von 6 Nutzenden können Lieferanten anlegen und Zahlungen freigeben.“ Welche weiteren Elemente erwarten die IIA-Standards in einer gut dokumentierten Feststellung? Wähle alle zutreffenden aus."
     options:
-      - en: "Condition: what was found"
-        de: "Condition: was festgestellt wurde"
+      - en: "The criteria: the policy requiring separate roles"
+        de: "Das Soll: die Richtlinie, die getrennte Rollen verlangt"
         correct: true
-      - en: "Criteria: the standard that was not met"
-        de: "Criteria: der Maßstab, der nicht erfüllt wurde"
+      - en: "The root cause, for example roles left over from holiday cover"
+        de: "Die Grundursache, etwa nach einer Urlaubsvertretung verbliebene Rollen"
         correct: true
-      - en: "Corrective action agreed by management"
-        de: "Corrective action: die vom Management zugesagte Maßnahme"
+      - en: "The effect: a fictitious vendor could be created and paid"
+        de: "Die Auswirkung: Ein Scheinlieferant könnte angelegt und bezahlt werden"
         correct: true
-      - en: "The auditor's personal opinion of the staff involved"
-        de: "Die persönliche Meinung der Prüfenden über die beteiligten Mitarbeitenden"
+      - en: "The names of the two users, so that management can take action against them"
+        de: "Die Namen der beiden Nutzenden, damit die Leitung gegen sie vorgehen kann"
         correct: false
     explanation:
-      en: "A finding names condition, criteria, cause, consequence and corrective action. Personal opinions about staff are not part of that structure."
-      de: "Eine Feststellung nennt Condition, Criteria, Cause, Consequence und Corrective action. Persönliche Meinungen über Mitarbeitende gehören nicht zu dieser Struktur."
-    source: https://en.wikipedia.org/wiki/Internal_audit
+      en: "The statement given is the condition. Standard 14.3 adds criteria, root cause (when possible), effect and significance; action plans follow. Findings are about processes; naming people for sanctions is not an element and shifts attention away from the root cause."
+      de: "Die gegebene Aussage ist das Ist. Standard 14.3 ergänzt Soll, Grundursache (wenn möglich), Auswirkung und Bedeutung; Maßnahmenpläne folgen. Feststellungen betreffen Prozesse; Namen für Sanktionen sind kein Element und lenken von der Grundursache ab."
+    source: https://www.theiia.org/globalassets/site/standards/globalinternalauditstandards_2024january9_printable.pdf
   - id: ica-a-evidence-access
     level: advanced
     difficulty: 1650
     type: single
     stem:
-      en: "Which evidence is generally strongest for proving who released a payment?"
-      de: "Welcher Nachweis ist im Allgemeinen am stärksten, um zu belegen, wer eine Zahlung freigegeben hat?"
+      en: "You must prove to the auditor that only authorised users released payments last quarter. Which evidence is strongest?"
+      de: "Du musst den Prüfenden belegen, dass im letzten Quartal nur berechtigte Personen Zahlungen freigegeben haben. Welcher Nachweis ist am stärksten?"
     options:
-      - en: "A system audit trail that normal users cannot change"
-        de: "Ein Systemprotokoll (Audit Trail), das normale Nutzende nicht ändern können"
+      - en: "A system log of releases, which users cannot edit, matched to the approved user-rights list"
+        de: "Ein Systemprotokoll der Freigaben, das Nutzende nicht ändern können, abgeglichen mit der genehmigten Berechtigungsliste"
         correct: true
-      - en: "An undated screenshot sent by email"
-        de: "Ein undatierter Screenshot per E-Mail"
+      - en: "A current screenshot of the role settings, showing that only authorised users hold the release role"
+        de: "Ein aktueller Screenshot der Rolleneinstellungen, der zeigt, dass nur Berechtigte die Freigaberolle haben"
         correct: false
-      - en: "A spreadsheet that anyone can edit"
-        de: "Eine Tabelle, die jede Person bearbeiten kann"
+      - en: "A spreadsheet export of releases that the team lead reviewed and annotated each month"
+        de: "Ein Tabellenexport der Freigaben, den die Teamleitung jeden Monat durchgesehen und kommentiert hat"
         correct: false
-      - en: "A colleague's recollection a year later"
-        de: "Die Erinnerung einer Kollegin oder eines Kollegen ein Jahr später"
+      - en: "Signed statements from each payment approver confirming they acted within their authority"
+        de: "Unterschriebene Erklärungen aller Freigebenden, dass sie im Rahmen ihrer Befugnis gehandelt haben"
         correct: false
     explanation:
-      en: "An audit trail gives documentary evidence of activities and should not be stoppable or changeable by normal users, which makes it hard to tamper with."
-      de: "Ein Audit Trail liefert dokumentarische Belege über Aktivitäten und sollte von normalen Nutzenden weder gestoppt noch geändert werden können, daher ist er schwer zu manipulieren."
-    source: https://en.wikipedia.org/wiki/Audit_trail
+      en: "Evidence should be relevant, reliable and sufficient. A tamper-resistant log covering the whole quarter, matched to the approved rights, meets all three. A current screenshot shows today, not last quarter; an editable spreadsheet is less reliable; self-declarations are the weakest."
+      de: "Nachweise sollen relevant, verlässlich und ausreichend sein. Ein manipulationssicheres Protokoll über das ganze Quartal, abgeglichen mit den genehmigten Rechten, erfüllt alle drei. Ein aktueller Screenshot zeigt heute, nicht das letzte Quartal; eine bearbeitbare Tabelle ist weniger verlässlich; Selbsterklärungen sind am schwächsten."
+    source: https://www.theiia.org/globalassets/site/standards/globalinternalauditstandards_2024january9_printable.pdf
