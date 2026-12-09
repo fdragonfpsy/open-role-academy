@@ -4,49 +4,50 @@ competency: internal-controls-audit
 level: advanced
 title: "Kontrollen gestalten und testen: Rollen der Prüfung, Feststellungen und Maßnahmen, Nachweisqualität, IT-Zugriffskontrollen und Betrugsrisiken"
 objectives:
-  - "Erklären, wie eine Kontrolle an einem Ziel ausgerichtet und auf Ausgestaltung und Wirksamkeit getestet wird."
-  - "Die Rollen von interner und externer Prüfung unterscheiden."
-  - "Die Bestandteile einer Prüfungsfeststellung und eines Maßnahmenplans beschreiben."
+  - "Erklären, wie eine Kontrolle von einem Ziel aus gestaltet wird und wie Ausgestaltung und Wirksamkeit getestet werden."
+  - "Die Rollen von Interner Revision und Abschlussprüfung unterscheiden."
+  - "Die Elemente einer Prüfungsfeststellung und eines Maßnahmenplans beschreiben."
   - "Die Qualität von Prüfungsnachweisen beurteilen."
   - "Zugriffs- und Änderungskontrollen in Finanzsystemen erklären und Warnsignale für Betrugsrisiken nennen."
 minutes: 35
 resources:
-  - wikipedia-de-internes-kontrollsystem
+  - iia-global-internal-audit-standards-2024
+  - kpmg-coso-2013-summary
+  - henk-2020-internal-control-review
+  - gesetze-hgb-257
   - wikipedia-de-interne-revision
-  - wikipedia-internal-audit
-  - wikipedia-audit-trail
   - wikipedia-de-rollenbasierte-zugriffskontrolle
 status: ai-draft
 sources:
+  - title: "Global Internal Audit Standards (2024)"
+    author: The Institute of Internal Auditors
+    url: https://www.theiia.org/globalassets/site/standards/globalinternalauditstandards_2024january9_printable.pdf
+    license: free-access
+    licenseUrl: https://www.theiia.org/globalassets/site/standards/globalinternalauditstandards_2024january9_printable.pdf
+    usage: cited
+  - title: "The COSO 2013 framework: summary of components and principles"
+    author: KPMG Canada
+    url: https://assets.kpmg.com/content/dam/kpmg/ca/pdf/2017/04/ca-part-1-appendix-a-the-coso-2013-framework-summary.pdf
+    license: free-access
+    licenseUrl: https://assets.kpmg.com/content/dam/kpmg/ca/pdf/2017/04/ca-part-1-appendix-a-the-coso-2013-framework-summary.pdf
+    usage: cited
+  - title: "Internal control through the lens of institutional work: a systematic literature review (2020)"
+    author: Oliver Henk
+    url: https://link.springer.com/article/10.1007/s00187-020-00301-4
+    license: free-access
+    licenseUrl: https://link.springer.com/article/10.1007/s00187-020-00301-4
+    usage: cited
+  - title: "Handelsgesetzbuch (HGB), § 257 Aufbewahrung von Unterlagen, Aufbewahrungsfristen"
+    author: Bundesministerium der Justiz
+    url: https://www.gesetze-im-internet.de/hgb/__257.html
+    license: free-access
+    licenseUrl: https://www.gesetze-im-internet.de/hgb/__257.html
+    usage: cited
   - title: "Internes Kontrollsystem"
     author: Wikipedia contributors
     url: https://de.wikipedia.org/wiki/Internes_Kontrollsystem
     license: CC-BY-SA-4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/deed.de
-    usage: cited
-  - title: "Interne Revision"
-    author: Wikipedia contributors
-    url: https://de.wikipedia.org/wiki/Interne_Revision
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/deed.de
-    usage: cited
-  - title: "Rollenbasierte Zugriffskontrolle"
-    author: Wikipedia contributors
-    url: https://de.wikipedia.org/wiki/Rollenbasierte_Zugriffskontrolle
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/deed.de
-    usage: cited
-  - title: "Internal control"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Internal_control
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
-    usage: cited
-  - title: "Internal audit"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Internal_audit
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
     usage: cited
   - title: "Audit trail"
     author: Wikipedia contributors
@@ -54,52 +55,61 @@ sources:
     license: CC-BY-SA-4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
     usage: cited
+  - title: "Rollenbasierte Zugriffskontrolle"
+    author: Wikipedia contributors
+    url: https://de.wikipedia.org/wiki/Rollenbasierte_Zugriffskontrolle
+    license: CC-BY-SA-4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/deed.de
+    usage: cited
 ---
 
 ## Warum das wichtig ist
 
-Wer auf Experten-Niveau arbeitet, entscheidet mit, welche Kontrollen ein Prozess braucht, prüft, ob sie wirklich funktionieren, und reagiert, wenn eine Prüfung Lücken findet.
+Auf diesem Niveau entscheidest du, welche Kontrollen ein Prozess braucht, prüfst, ob sie wirken, und reagierst auf Prüfungsfeststellungen. Zwei Bezugspunkte helfen: das Rahmenwerk **COSO 2013** dafür, wie interne Kontrolle aufgebaut ist, und die **Global Internal Audit Standards** des IIA (veröffentlicht im Januar 2024) dafür, wie die Interne Revision sie bewertet.
 
 ## Kontrollen gestalten und testen
 
-Beginne mit dem **Ziel**. Der englische Artikel „Internal control" nennt als Beispiel das Ziel „Zahlungen erfolgen nur für autorisierte und erhaltene Waren und Leistungen" und als passende Maßnahme: Das System gleicht Bestellung, Wareneingang und Lieferantenrechnung ab, bevor es die Zahlung freigibt. Er beschreibt außerdem die *Präzision* einer Kontrolle: Eine Kontrolle, die ein Risiko direkt mindert, ist präziser als eine mit nur indirekter Wirkung; mehrere Kontrollen unterschiedlicher Präzision können gemeinsam ein Risiko abdecken. Prüfende beurteilen laut Artikel, ob Kontrollen angemessen **ausgestaltet**, **umgesetzt** und **wirksam** sind. Die Ausgestaltung fragt: „Würde diese Kontrolle das Problem erkennen?" Die Wirksamkeit fragt: „Wurde sie tatsächlich jedes Mal durchgeführt?" Bedenke die Grenzen: Kontrollen bieten angemessene, keine absolute Sicherheit, und das Management kann Kontrollen unter Umständen übersteuern.
+COSO 2013 beschreibt interne Kontrolle mit **fünf Komponenten** (Kontrollumfeld, Risikobeurteilung, Kontrollaktivitäten, Information und Kommunikation, Überwachung) und **17 Grundsätzen**. Beginne beim **Ziel** und dem Risiko dafür. Zum Ziel „wir bezahlen nur bestellte und gelieferte Waren und Leistungen“ passt ein Dreifachabgleich von Bestellung, Wareneingang und Rechnung vor der Zahlung.
 
-## Interne und externe Prüfung
+Beim Testen gibt es zwei Fragen. **Ausgestaltung**: Würde die Kontrolle das Problem erkennen, wenn sie wie beschrieben liefe? **Wirksamkeit im Betrieb**: Wurde sie im Zeitraum tatsächlich und durchgehend durchgeführt? Eine gut gestaltete Kontrolle, die niemand durchführt, fällt beim zweiten Test durch. Interne Kontrolle gibt hinreichende, keine absolute Sicherheit; Absprachen mehrerer Personen und das Übergehen von Kontrollen durch die Leitung können sie aushebeln.
 
-Die Interne Revision ist laut Wikipedia eine vom Tagesgeschäft unabhängige, objektive Prüfungs- und Beratungsaktivität. Sie hilft, Risikomanagement, Kontrollumfeld und Unternehmensführung zu bewerten und zu verbessern. Der englische Artikel ergänzt: Interne Revisor*innen sind nicht für die Ausführung der Geschäftstätigkeit verantwortlich, sondern beraten Leitung und Aufsichtsgremium. Der deutsche Artikel grenzt Prüfung von Kontrolle ab: Prüfende stehen im Unterschied zur Kontrolle „außerhalb" der beurteilten Organisation, genannt werden Wirtschaftsprüfer*innen, Steuerprüfer*innen und interne Revisor*innen. Wisse also, wer fragt: Auftrag, Unabhängigkeit und Folgen unterscheiden sich.
+Schau über das Papier hinaus. Eine systematische Übersichtsarbeit zu 135 Studien aus den Jahren 2000 bis 2019 (Henk 2020) fand, dass die meisten Studien interne Kontrolle als Werkzeug für verlässliche Finanzberichte sehen, vor allem getrieben von Regulierung wie dem US-amerikanischen Sarbanes-Oxley Act. Sie stellte fest, dass kaum erforscht ist, wie Führungskräfte und Mitarbeitende tatsächlich mit Kontrollen arbeiten, und argumentierte, dass Kontrollen Mehrwert schaffen sollten statt bloße Pflichterfüllung zu sein.
+
+## Interne Revision und Abschlussprüfung
+
+Die IIA-Standards definieren Interne Revision als unabhängige, objektive Prüfungs- und Beratungsleistung, die einer Organisation hilft, ihre Ziele zu erreichen, indem sie Führung und Überwachung, Risikomanagement und Kontrollen bewertet und verbessert. Die Leitung der Internen Revision berichtet an das Aufsichtsgremium und an die Geschäftsleitung; die direkte Linie zum Aufsichtsgremium schützt die Unabhängigkeit. Die Interne Revision führt die Prozesse, die sie prüft, nicht selbst durch. **Abschlussprüfer*innen** prüfen den Jahresabschluss für Eigentümer*innen und Öffentlichkeit; in den USA geben die Prüfer*innen börsennotierter Unternehmen zusätzlich ein Urteil über die interne Kontrolle der Finanzberichterstattung ab.
 
 ## Feststellungen und Maßnahmen
 
-Der englische Artikel „Internal audit" beschreibt Feststellungen mit fünf Elementen, den „5 C's": Condition (was wurde festgestellt), Criteria (welcher Maßstab wurde verfehlt), Cause (Ursache), Consequence (Folge) und Corrective action (was das Management zusagt und bis wann). Außerdem wird die Nachverfolgung berichteter Feststellungen in angemessenen Abständen genannt; der deutsche Revisionsablauf endet mit einer Nachschau. Als Prozessverantwortliche*r lieferst du einen realistischen Maßnahmenplan mit Verantwortlichen und Termin, behebst die Ursache statt nur das Symptom und bewahrst den Nachweis auf, dass die Maßnahme wirkt.
+Eine **Feststellung** ist die Lücke zwischen dem **Soll** (Bewertungskriterien, engl. criteria) und dem **Ist** (dem vorgefundenen Zustand, engl. condition). Die IIA-Standards (14.3) nennen, was eine gut dokumentierte Feststellung enthält: Soll, Ist, **Grundursache** (wenn möglich), **Auswirkung** (das Risiko oder die mögliche Belastung) sowie Bedeutung und Priorität. Danach folgen Empfehlungen oder Maßnahmenpläne der Leitung (14.4). Als Prozessverantwortliche*r lieferst du einen realistischen Maßnahmenplan mit verantwortlicher Person und Termin, behebst die Grundursache und nicht nur das Symptom und bewahrst den Nachweis auf, dass die Korrektur wirkt.
 
-## Nachweisqualität
+## Qualität von Nachweisen
 
-Nachweise sind stärker, wenn sie vollständig, nachvollziehbar und nachträglich schwer änderbar sind. Der Artikel „Audit trail" nennt als Audit trail eine chronologische Aufzeichnung, die dokumentarische Belege über den Ablauf von Aktivitäten liefert; normale Nutzende sollten sie weder stoppen noch ändern können. Ein Screenshot ohne Datum und Quelle oder eine von allen bearbeitbare Tabelle ist ein schwächerer Nachweis als ein Systemprotokoll oder eine datierte, unterschriebene Freigabe.
+Die IIA-Standards (14.1) verlangen Informationen, die **relevant** (passend zu Ziel und Umfang), **verlässlich** (sachlich richtig und aktuell) und **ausreichend** (genug, um die Schlussfolgerung zu tragen) sind. In der Praxis ist ein Nachweis stärker, wenn er vollständig ist, sich auf seine Quelle zurückführen lässt und sich nachträglich schwer ändern lässt. Ein Systemprotokoll, das normale Nutzende weder stoppen noch bearbeiten können, ist stärker als ein undatierter Screenshot oder eine Tabelle, die alle bearbeiten können.
 
 ## IT- und Zugriffskontrollen in Finanzsystemen
 
-Der Artikel „Internal control" nennt IT-Generalkontrollen: Sicherheit (Zugriff nur für berechtigte Personen, etwa durch Passwörter und Prüfung von Zugriffsprotokollen) und Änderungsmanagement (Trennung von Produktiv- und Testumgebung, Test von Änderungen vor der Übernahme). Bei der rollenbasierten Zugriffskontrolle werden Rechte an Rollen gebunden und Nutzenden Rollen zugeordnet. Das unterstützt die Funktionstrennung, weil sich unvereinbare Rollen trennen lassen. Prüfe regelmäßig, wer welche Zugriffe hat.
+IT-Generalkontrollen sind die Grundlage aller automatisierten Kontrollen. **Zugriffskontrollen** beschränken, wer was tun darf (eindeutige Benutzerkennungen, Überprüfung von Berechtigungen, Protokolle). **Änderungskontrollen** trennen Entwicklung, Test und Produktion und verlangen getestete, genehmigte Änderungen. Bei rollenbasierter Zugriffskontrolle gehören Berechtigungen zu Rollen und Nutzende erhalten Rollen. So lassen sich unvereinbare Rollen (etwa „Lieferant anlegen“ und „Zahlung freigeben“) getrennt halten und automatisch prüfen. Überprüfe Zugriffe regelmäßig, besonders nach Rollenwechseln und Austritten.
 
-## Betrugsrisiken im Blick
+## Betrugsrisiken erkennen
 
-Interne Kontrolle spielt laut Artikel eine wichtige Rolle beim Aufdecken und Verhindern von Betrug. Warnsignale sind eher prozessbezogen als persönlich: eine Person steuert einen ganzen Prozess, Kontrollen werden regelmäßig übersprungen, Belege fehlen oder das Management übersteuert Kontrollen. Melde Bedenken über den Weg, den deine Organisation vorsieht.
+COSO-Grundsatz 8 verlangt, dass die Organisation bei der Risikobeurteilung die Möglichkeit von Betrug berücksichtigt. Warnsignale liegen im Prozess, nicht in der Person: eine Person, die einen ganzen Prozess allein kontrolliert, regelmäßig übersprungene Kontrollen, fehlende Unterlagen, Zahlungen knapp unter Freigabegrenzen oder Kontrollen, die die Leitung übergeht. Melde Bedenken über den Meldeweg, den deine Organisation vorsieht.
 
-## Beispiel zum Durchrechnen
+## Durchgerechnetes Beispiel
 
-Nur zur Veranschaulichung; alle Angaben sind erfunden. Eine Prüfung stellt fest, dass zwei Buchhaltende sowohl Lieferanten anlegen als auch Zahlungen freigeben können.
+Nur zur Veranschaulichung; alle Details sind erfunden. Eine Prüfung stellt fest, dass zwei Buchhalter*innen sowohl Lieferanten anlegen als auch Zahlungen freigeben können.
 
-- Condition: 2 von 6 Nutzenden haben beide Rollen.
-- Criteria: Die Firmenrichtlinie verlangt getrennte Rollen.
-- Cause: Rollen wurden für die Urlaubsvertretung vergeben und nie entzogen.
-- Consequence: Ein Lieferant könnte von einer Person angelegt und bezahlt werden.
-- Corrective action: Eine Rolle entziehen, vierteljährliche Zugriffsprüfung einführen, Verantwortliche: Leitung Finanzsysteme.
+- Soll: Die Unternehmensrichtlinie verlangt getrennte Rollen für Lieferantenstamm und Zahlungsfreigabe.
+- Ist: 2 von 6 Nutzenden haben beide Rollen.
+- Grundursache: Rollen wurden für eine Urlaubsvertretung vergeben und nie entzogen; es gibt keine Berechtigungsprüfung.
+- Auswirkung: Eine Person könnte einen Scheinlieferanten anlegen und bezahlen; Priorität hoch.
+- Maßnahmenplan: sofort je eine Rolle entziehen; vierteljährliche Berechtigungsprüfung einführen; automatische Konfliktprüfung ergänzen; verantwortlich: Leitung Finanzsysteme, fällig in 6 Wochen.
 
-Nachweis zum Abschluss: der datierte Berechtigungsbericht nach der Änderung und der erste Prüfvermerk.
+Nachweis für den Abschluss: der datierte Berechtigungsbericht nach der Änderung und das erste abgezeichnete Prüfprotokoll.
 
 ## Das Wichtigste in Kürze
 
-- Gestalte Kontrollen vom Ziel aus; teste Ausgestaltung und Wirksamkeit.
-- Interne Revision berät und prüft unabhängig; die externe Prüfung steht außerhalb der Organisation.
-- Eine gute Feststellung nennt Condition, Criteria, Cause, Consequence und Corrective action.
-- Bevorzuge Nachweise, die vollständig, datiert, nachvollziehbar und schwer änderbar sind.
-- Zugriffs- und Änderungskontrollen in Finanzsystemen stützen die Funktionstrennung; prüfe sie regelmäßig.
+- Gestalte Kontrollen vom Ziel und Risiko aus; teste Ausgestaltung und Wirksamkeit im Betrieb.
+- Die Interne Revision prüft und berät unabhängig und berichtet an das Aufsichtsgremium; die Abschlussprüfung urteilt über den Jahresabschluss.
+- Eine Feststellung nennt Soll, Ist, Grundursache und Auswirkung, dann einen Maßnahmenplan mit verantwortlicher Person und Termin.
+- Nachweise müssen relevant, verlässlich und ausreichend sein; bevorzuge manipulationssichere Systemaufzeichnungen.

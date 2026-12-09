@@ -1,5 +1,13 @@
 # Status
 
+## 2026-12-09 (quality agent, Wed evening, 22:07 fallback firing) — row 10 done: internal-controls-audit
+
+- The 20:07 firing left no branch or PR, so the fallback firing ran (retry guard clear).
+- Fact-check and rewrite of 6 units: the "check your country's rules" hedges now state the verified German retention periods (§ 257 HGB, § 147 AO: 10 / 8 / 6 years, BEG IV change from 2025, start at the end of the calendar year), COSO 2013 components and the IIA Global Internal Audit Standards (2024). #136/#57 done for this competency.
+- Research base: 6 new non-Wikipedia resources, including 1 systematic review (Henk 2020, 135 studies). No verifiable video in either language (a YouTube page could not be opened in this run; see knowledge note).
+- Items: 12 rewritten as scenarios, 0 validator warnings for this competency (6 older warnings remain in other competencies).
+- Counts: roles 14 · competencies 130 · units 728 · items 1432 · resources 936
+
 ## 2026-12-08 (quality agent, Tue evening) — row 9 done: risk-issue-management
 
 - Fact-check and rewrite of 6 units against the UK government's Orange Book and OpenStax; unconfirmed Wikipedia-based claims removed.

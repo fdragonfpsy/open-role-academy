@@ -7,37 +7,51 @@ objectives:
   - "Distinguish preventive from detective controls and manual from automated ones."
   - "Describe a process in a simple control matrix."
   - "Explain how approval limits work as a control."
-  - "Outline a retention concept and say where the binding rules come from."
+  - "Work out when a retention period ends, using the German rules as an example."
   - "Prepare documents for an audit request in an organised way."
 minutes: 30
 resources:
+  - gesetze-hgb-257
+  - gesetze-ao-147
+  - ihk-karlsruhe-beg-iv
+  - kpmg-coso-2013-summary
   - wikipedia-internal-control
-  - wikipedia-segregation-of-duties
-  - wikipedia-audit-trail
   - wikipedia-de-aufbewahrungsfrist
 status: ai-draft
 sources:
+  - title: "Handelsgesetzbuch (HGB), § 257 Aufbewahrung von Unterlagen, Aufbewahrungsfristen"
+    author: Bundesministerium der Justiz
+    url: https://www.gesetze-im-internet.de/hgb/__257.html
+    license: free-access
+    licenseUrl: https://www.gesetze-im-internet.de/hgb/__257.html
+    usage: cited
+  - title: "Abgabenordnung (AO), § 147"
+    author: Bundesministerium der Justiz
+    url: https://www.gesetze-im-internet.de/ao_1977/__147.html
+    license: free-access
+    licenseUrl: https://www.gesetze-im-internet.de/ao_1977/__147.html
+    usage: cited
+  - title: "4. Bürokratieentlastungsgesetz: Neuerungen im Steuerrecht"
+    author: IHK Karlsruhe
+    url: https://www.ihk.de/karlsruhe/fachthemen/steuerrecht/aktuelles/neuer-inhalt4-buerokratieentlastungsgesetz-6347138
+    license: free-access
+    licenseUrl: https://www.ihk.de/karlsruhe/fachthemen/steuerrecht/aktuelles/neuer-inhalt4-buerokratieentlastungsgesetz-6347138
+    usage: cited
+  - title: "The COSO 2013 framework: summary of components and principles"
+    author: KPMG Canada
+    url: https://assets.kpmg.com/content/dam/kpmg/ca/pdf/2017/04/ca-part-1-appendix-a-the-coso-2013-framework-summary.pdf
+    license: free-access
+    licenseUrl: https://assets.kpmg.com/content/dam/kpmg/ca/pdf/2017/04/ca-part-1-appendix-a-the-coso-2013-framework-summary.pdf
+    usage: cited
+  - title: "Internes Kontrollsystem (German Wikipedia)"
+    author: Wikipedia contributors
+    url: https://de.wikipedia.org/wiki/Internes_Kontrollsystem
+    license: CC-BY-SA-4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
+    usage: cited
   - title: "Internal control"
     author: Wikipedia contributors
     url: https://en.wikipedia.org/wiki/Internal_control
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
-    usage: cited
-  - title: "Separation of duties"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Separation_of_duties
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
-    usage: cited
-  - title: "Audit trail"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Audit_trail
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
-    usage: cited
-  - title: "Aufbewahrungsfrist (German Wikipedia)"
-    author: Wikipedia contributors
-    url: https://de.wikipedia.org/wiki/Aufbewahrungsfrist
     license: CC-BY-SA-4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
     usage: cited
@@ -45,27 +59,35 @@ sources:
 
 ## Why this matters
 
-At practitioner level you work independently, so you are the person who performs a control, notices it failing, or explains it to an auditor. This unit gives you the vocabulary and a few working tools.
+You work independently now: you perform controls, notice when they fail and explain them to auditors. Retention rules are explained with **Germany** as the example.
 
 ## Preventive and detective controls
 
-The German article on the internal control system (Internes Kontrollsystem) distinguishes controls by purpose. **Preventive** controls aim to stop errors and omissions before they happen and are used especially in high-risk processes. **Detective** controls aim to uncover and correct errors after the fact; its example is checking the depreciation method during the annual close. Controls can also be **manual** or **automated** (performed by a system without manual intervention). The Internal control article lists related examples: reconciliations, review and approval authorisations, and IT application controls such as edit checks on data entry or accounting for transactions in numerical sequences. A good process usually combines both kinds.
+**Preventive** controls stop errors before they happen, for example a system that refuses an invoice without a purchase order number. **Detective** controls find errors afterwards so they can be corrected, for example a monthly bank reconciliation or a check of the depreciation method during the annual close. Controls are also **manual** (a person checks) or **automated** (the system enforces a rule without anyone stepping in). Examples are reconciliations, approvals, input checks that reject impossible values and numbered documents that reveal gaps. A good process combines preventive and detective controls, because no preventive control catches everything.
+
+In COSO 2013 these everyday checks belong to the component **control activities**, one of five components next to the control environment, risk assessment, information and communication, and monitoring activities.
 
 ## Process documentation and the control matrix
 
-Controls are easier to run and to test when they are written down. A simple **control matrix** is a table with one row per control. Typical columns (a common working format, not a legal requirement): the risk, the control, who performs it, how often, whether it is manual or automated, and where the evidence is kept. The German IKS article notes that controls recur in cycles (daily, weekly, monthly, yearly), that checklists help, and that the result is recorded in a report which auditors later sample.
+Controls are easier to run and to test when they are written down. A simple **control matrix** has one row per control. Typical columns (a common working format, not a legal requirement) are: the risk, the control, who performs it, how often, manual or automated, and where the evidence is kept. Checklists help, and each result is filed so that an auditor can later take a sample.
 
 ## Approval limits
 
-An approval limit states who may approve what, often depending on the amount. It applies the idea of authorisation of transactions listed in the Internal control article: review of a transaction by an appropriate person. Limits are set by your organisation, not by this course; always use the current authorisation rules and never split a payment to stay under a limit.
+An approval limit states who may approve what, usually depending on the amount. It puts the principle "transactions are authorised by an appropriate person" into practice. Your organisation sets the limits. Use the current authorisation rules, and do not split one purchase into several payments to stay under a limit: that defeats the control and is itself a red flag for auditors.
 
-## A retention concept
+## A retention concept (Germany as example)
 
-Records must be kept orderly for a defined period. The German article on retention periods explains that completed business transactions can matter again, for example when limitation or warranty periods are still running, and that commercial and tax law are the best known sources of retention rules, in addition to sector-specific ones. A retention concept therefore lists record types, the applicable rule, the owner and the storage place. **Take the periods from your country's current rules and your organisation's policy; do not copy numbers from a course.**
+Records must be kept in order for a defined period. In Germany, both commercial law (§ 257 HGB) and tax law (§ 147 AO) set periods by document type:
+
+- **10 years:** books, inventories, opening balance sheets, annual financial statements and management reports.
+- **8 years:** accounting vouchers (Buchungsbelege) such as invoices and receipts. This was 10 years until the Fourth Bureaucracy Relief Act shortened it from 1 January 2025 for all vouchers whose period had not yet run out. Banks, financial-services institutions, insurers and investment firms still keep vouchers for 10 years under § 257 HGB.
+- **6 years:** received business letters and copies of sent business letters.
+
+The period **starts at the end of the calendar year** in which the document was created or the last entry was made. Under tax law it does **not end** while the documents still matter for a tax assessment that is not yet time-barred (§ 147(3) AO), so check with tax colleagues before destroying anything. Data protection can require deletion once no retention duty applies, so a retention concept lists each record type, the rule and period, the owner, the storage place and the deletion date.
 
 ## Preparing for an audit request
 
-When an auditor asks for documents: clarify the exact request and period, find the supporting vouchers and system records (the audit trail), check they are complete, log what you hand over and when, and give only what was asked. Say so openly if something is missing; do not recreate or alter records afterwards.
+When an auditor asks for documents: clarify the exact request and period, find the vouchers and system records (the audit trail), check they are complete, log what you hand over and when, and give what was asked for. Say openly if something is missing. Do not recreate, back-date or alter records afterwards; that turns a control gap into a far more serious problem.
 
 ## Worked example
 
@@ -77,12 +99,14 @@ Illustration only; the process and the limits are invented company policy. A fic
 | Payment above own limit | System blocks release above the user's limit | Preventive, automated | System | Each payment | Block log |
 | Duplicate payment goes unnoticed | Weekly review of payments with same supplier and amount | Detective, manual | Accountant | Weekly | Signed checklist |
 
+Retention: an invoice dated 15 March 2025 is an accounting voucher. Its period starts at the end of 2025 and runs eight years, so it may be destroyed from 1 January 2034, provided no open tax assessment still needs it.
+
 An auditor asks for evidence of the weekly review for last quarter. You export the signed checklists, note two weeks with no signature, report that openly and agree the next step with your manager.
 
 ## Key takeaways
 
 - Preventive controls stop problems; detective controls find them. Use both.
 - A control matrix records risk, control, owner, frequency and evidence.
-- Approval limits are set by your organisation; never work around them.
-- A retention concept names record types, the applicable rule, owner and storage; check your country's rules.
-- For audit requests: clarify, collect, check, log, hand over, and never alter records.
+- Approval limits are set by your organisation; splitting payments to avoid them defeats the control.
+- In Germany: 10 years for books and financial statements, 8 for accounting vouchers, 6 for business letters, counted from the end of the calendar year.
+- For audit requests: clarify, collect, check, log, hand over, and report gaps instead of altering records.
