@@ -5,142 +5,190 @@ items:
   difficulty: 900
   type: single
   stem:
-    en: What does a risk-based approach to AI regulation mean?
-    de: Was bedeutet ein risikobasierter Ansatz der KI-Regulierung?
+    en: A colleague asks what "risk-based" means in the EU AI Act. Which answer is accurate?
+    de: Eine Kollegin fragt, was „risikobasiert“ in der KI-Verordnung der EU bedeutet. Welche Antwort trifft zu?
   options:
-  - en: Every AI system is treated in exactly the same way, whatever its use
-    de: Jedes KI-System wird unabhängig von der Anwendung genau gleich behandelt
-    correct: false
-  - en: Only AI that was developed inside the EU is regulated at all
-    de: Nur KI, die innerhalb der EU entwickelt wurde, wird überhaupt reguliert
-    correct: false
-  - en: Risk is ignored and only the price of the system decides
-    de: Das Risiko wird ignoriert, und allein der Preis des Systems entscheidet
-    correct: false
-  - en: Stricter rules apply to uses with a higher risk to safety and rights
-    de: Für riskantere Anwendungen gelten strengere Regeln
+  - en: The rules get stricter the more a use of AI can harm health, safety or fundamental rights
+    de: Die Regeln werden strenger, je mehr eine KI-Anwendung Gesundheit, Sicherheit oder Grundrechte gefährden kann
     correct: true
+  - en: The rules get stricter the more powerful the AI model is, regardless of what it is used for
+    de: Die Regeln werden strenger, je leistungsfähiger das KI-Modell ist, unabhängig vom Einsatzzweck
+    correct: false
+  - en: Each company assesses its own risk appetite and sets the level of rules that fits it
+    de: Jedes Unternehmen bewertet seine eigene Risikobereitschaft und legt das passende Regelniveau fest
+    correct: false
+  - en: The rules depend on the company's size, with large companies in the strictest group
+    de: Die Regeln hängen von der Unternehmensgröße ab, große Unternehmen fallen in die strengste Gruppe
+    correct: false
   explanation:
-    en: 'The Commission describes the AI Act as risk-based: the higher the risk of a use, the stricter the rules.'
-    de: 'Die Kommission beschreibt die KI-Verordnung als risikobasiert: Je höher das Risiko einer Anwendung, desto strenger die Regeln.'
+    en: The level of rules follows the risk of the use, not the size of the company or the power of the model; the same tool can be minimal risk in one use and high risk in another. Companies do not set their own level.
+    de: Das Regelniveau folgt dem Risiko der Anwendung, nicht der Unternehmensgröße oder der Leistungsfähigkeit des Modells; dasselbe Werkzeug kann in einem Einsatz minimal und in einem anderen hochriskant sein. Unternehmen legen ihr Niveau nicht selbst fest.
   source: https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai
 - id: ai-f-levels
+  level: foundation
+  difficulty: 950
+  type: single
+  stem:
+    en: Which use belongs to the high-risk level of the EU AI Act?
+    de: Welche Anwendung gehört zur Hochrisiko-Stufe der KI-Verordnung der EU?
+  options:
+  - en: Software that sorts CVs to pre-select applicants for interviews
+    de: Software, die Lebensläufe sortiert, um Bewerbende für Gespräche vorauszuwählen
+    correct: true
+  - en: A customer-service chatbot that answers questions about opening hours
+    de: Ein Kundenservice-Chatbot, der Fragen zu Öffnungszeiten beantwortet
+    correct: false
+  - en: A spam filter that moves suspicious emails into a separate folder
+    de: Ein Spamfilter, der verdächtige E-Mails in einen eigenen Ordner verschiebt
+    correct: false
+  - en: A system that scores citizens' social behaviour to grant or deny public services
+    de: Ein System, das das Sozialverhalten von Bürger*innen bewertet, um öffentliche Leistungen zu gewähren oder zu verweigern
+    correct: false
+  explanation:
+    en: CV sorting for recruitment is a high-risk example. The chatbot is a transparency case, the spam filter is minimal risk, and social scoring is not high risk but banned as an unacceptable risk.
+    de: Lebenslauf-Sortierung bei der Personalauswahl ist ein Hochrisiko-Beispiel. Der Chatbot ist ein Transparenzfall, der Spamfilter minimales Risiko, und Social Scoring ist nicht hochriskant, sondern als inakzeptables Risiko verboten.
+  source: https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai
+- id: ai-f-gdpr
   level: foundation
   difficulty: 1000
   type: single
   stem:
-    en: Which list matches the four risk levels described by the European Commission?
-    de: Welche Aufzählung entspricht den vier Risikostufen, die die Europäische Kommission beschreibt?
+    en: A bought AI chatbot answers customer questions and stores their names and contract numbers. The vendor says it complies with the AI Act. What follows?
+    de: Ein gekaufter KI-Chatbot beantwortet Kundenfragen und speichert Namen und Vertragsnummern. Der Hersteller sagt, er erfülle die KI-Verordnung. Was folgt daraus?
   options:
-  - en: Low, medium, high and extreme, depending on company size
-    de: Niedrig, mittel, hoch und extrem, je nach Unternehmensgröße
-    correct: false
-  - en: Unacceptable, high, transparency, and minimal or no risk
-    de: Unannehmbar, hoch, Transparenz, minimal oder kein Risiko
+  - en: The GDPR applies as well, because personal data is processed; data protection must be checked
+    de: Die DSGVO gilt zusätzlich, weil personenbezogene Daten verarbeitet werden; der Datenschutz muss geprüft werden
     correct: true
-  - en: Red, yellow, green and blue, chosen freely by each company
-    de: Rot, gelb, grün und blau, frei von jedem Unternehmen gewählt
+  - en: AI Act compliance covers data protection, so no separate GDPR check is needed
+    de: Die Erfüllung der KI-Verordnung deckt den Datenschutz ab, eine eigene DSGVO-Prüfung ist nicht nötig
     correct: false
-  - en: Public, private, internal and secret, by document type
-    de: Öffentlich, privat, intern und geheim, nach Dokumentenart
+  - en: The GDPR duties lie with the vendor, since the company uses the tool as a deployer
+    de: Die DSGVO-Pflichten liegen beim Hersteller, weil das Unternehmen das Werkzeug als Betreiber nutzt
+    correct: false
+  - en: The GDPR applies from 2 December 2027, when the postponed AI rules take effect
+    de: Die DSGVO gilt ab dem 2. Dezember 2027, wenn die verschobenen KI-Regeln wirksam werden
     correct: false
   explanation:
-    en: The Commission names unacceptable risk, high risk, transparency risk and minimal or no risk.
-    de: Die Kommission nennt unannehmbares Risiko, hohes Risiko, Transparenzrisiko sowie minimales oder kein Risiko.
-  source: https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai
-- id: ai-f-gdpr
+    en: AI rules do not replace data protection law. The company that uses the chatbot for its customers processes their data and must check the GDPR itself. The postponement concerns high-risk AI duties, not the GDPR, which already applies.
+    de: KI-Regeln ersetzen das Datenschutzrecht nicht. Das Unternehmen, das den Chatbot für seine Kundschaft nutzt, verarbeitet deren Daten und muss die DSGVO selbst prüfen. Die Verschiebung betrifft Hochrisiko-Pflichten für KI, nicht die DSGVO, die bereits gilt.
+  source: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679
+- id: ai-f-transparency
   level: foundation
   difficulty: 1050
   type: single
   stem:
-    en: An AI chatbot processes customers' personal data. Which statement is correct?
-    de: Ein KI-Chatbot verarbeitet personenbezogene Daten von Kundschaft. Welche Aussage stimmt?
+    en: Your company launches a chatbot on its website in December 2026. What must it do under the AI Act's transparency rules?
+    de: Dein Unternehmen startet im Dezember 2026 einen Chatbot auf seiner Website. Was muss es nach den Transparenzregeln der KI-Verordnung tun?
   options:
-  - en: Only AI rules apply; data protection rules are switched off
-    de: Nur KI-Regeln gelten; Datenschutzregeln sind ausgeschaltet
-    correct: false
-  - en: Because it is AI, no personal data rules can be relevant
-    de: Weil es KI ist, können keine Datenschutzregeln relevant sein
-    correct: false
-  - en: The chatbot vendor alone carries every duty
-    de: Allein der Chatbot-Anbieter trägt alle Pflichten
-    correct: false
-  - en: Data protection law such as the GDPR can apply as well
-    de: Datenschutzrecht wie die DSGVO kann ebenfalls gelten
+  - en: Make clear to users that they are interacting with an AI system
+    de: Den Nutzenden klar machen, dass sie mit einem KI-System interagieren
     correct: true
+  - en: Wait until 2 December 2027, when the transparency rules start to apply
+    de: Bis zum 2. Dezember 2027 warten, wenn die Transparenzregeln zu gelten beginnen
+    correct: false
+  - en: Run a conformity assessment, as required for every chatbot before launch
+    de: Eine Konformitätsbewertung durchführen, wie sie vor dem Start jedes Chatbots verlangt wird
+    correct: false
+  - en: Register the chatbot with the national authority before any customer uses it
+    de: Den Chatbot bei der nationalen Behörde registrieren, bevor Kundschaft ihn nutzt
+    correct: false
   explanation:
-    en: 'AI rules do not replace other law: where personal data is processed, the GDPR can apply alongside.'
-    de: 'KI-Regeln ersetzen anderes Recht nicht: Werden personenbezogene Daten verarbeitet, kann die DSGVO daneben gelten.'
-  source: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679
+    en: Chatbots are a transparency case, and these rules apply since August 2026. December 2027 is the postponed date for high-risk uses. Conformity assessment is a high-risk duty, not a rule for every chatbot.
+    de: Chatbots sind ein Transparenzfall, und diese Regeln gelten seit August 2026. Dezember 2027 ist der verschobene Termin für Hochrisiko-Anwendungen. Die Konformitätsbewertung ist eine Hochrisiko-Pflicht, keine Regel für jeden Chatbot.
+  source: https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai
 - id: ai-p-inventory
+  level: practitioner
+  difficulty: 1150
+  type: single
+  stem:
+    en: You start an AI inventory. Department heads list five approved tools. What should you do before classifying them?
+    de: Du beginnst ein KI-Inventar. Die Abteilungsleitungen nennen fünf genehmigte Werkzeuge. Was solltest du vor der Einstufung tun?
+  options:
+  - en: Also ask staff which AI tools they use on their own, since these are often missing
+    de: Auch die Beschäftigten fragen, welche KI-Werkzeuge sie selbst nutzen, da diese oft fehlen
+    correct: true
+  - en: Classify the five tools now and add others if an incident reveals them
+    de: Die fünf Werkzeuge jetzt einstufen und weitere ergänzen, falls ein Vorfall sie zeigt
+    correct: false
+  - en: Ask each vendor for its risk level and copy it into the register as the classification
+    de: Jeden Hersteller nach seiner Risikostufe fragen und sie als Einstufung ins Verzeichnis übernehmen
+    correct: false
+  - en: Limit the inventory to tools built in-house, as bought tools are the vendor's responsibility
+    de: Das Inventar auf selbst entwickelte Werkzeuge beschränken, da gekaufte in der Verantwortung des Herstellers liegen
+    correct: false
+  explanation:
+    en: Classification needs complete facts. Tools adopted by staff are often missed. The risk level depends on your use, not only on the vendor's view, and as a deployer you have duties for bought tools too.
+    de: Die Einstufung braucht vollständige Fakten. Von Beschäftigten eingeführte Werkzeuge werden oft übersehen. Die Risikostufe hängt von deiner Anwendung ab, nicht nur von der Sicht des Herstellers, und als Betreiber hast du auch für gekaufte Werkzeuge Pflichten.
+  source: https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai
+- id: ai-p-role
   level: practitioner
   difficulty: 1200
   type: single
   stem:
-    en: Why start AI compliance work with an inventory of AI uses?
-    de: Warum beginnt man die KI-Compliance-Arbeit mit einem Inventar der KI-Anwendungen?
+    en: Your company buys an AI tool that ranks job applications and uses it in its own recruiting, unchanged. What is its role under the AI Act?
+    de: Dein Unternehmen kauft ein KI-Werkzeug, das Bewerbungen reiht, und nutzt es unverändert in der eigenen Personalauswahl. Welche Rolle hat es nach der KI-Verordnung?
   options:
-  - en: An inventory removes the need for any legal review of AI uses
-    de: Ein Inventar macht jede rechtliche Prüfung von KI-Anwendungen überflüssig
-    correct: false
-  - en: Only tools bought from outside vendors ever need to be listed
-    de: Nur von externen Anbietern gekaufte Werkzeuge müssen je aufgelistet werden
-    correct: false
-  - en: Classification and controls need facts about each use
-    de: Einstufung und Kontrollen brauchen Fakten zu jeder Anwendung
+  - en: Deployer, because it uses the system under its own authority
+    de: Betreiber, weil es das System in eigener Verantwortung verwendet
     correct: true
-  - en: The register is shown to customers as part of marketing material
-    de: Das Register wird Kunden als Teil des Werbematerials gezeigt
+  - en: Provider, because it puts the system into service for its own recruiting
+    de: Anbieter, weil es das System für die eigene Personalauswahl in Betrieb nimmt
+    correct: false
+  - en: Importer, because the tool was bought from a vendor outside the company
+    de: Einführer, weil das Werkzeug von einem Hersteller außerhalb des Unternehmens gekauft wurde
+    correct: false
+  - en: No role, because the AI Act regulates the vendor and not the company that uses the tool
+    de: Keine Rolle, weil die KI-Verordnung den Hersteller regelt und nicht das nutzende Unternehmen
     correct: false
   explanation:
-    en: Without knowing which tools exist, for what purpose and with which data, you cannot classify or control the risk.
-    de: Ohne zu wissen, welche Werkzeuge es gibt, wofür und mit welchen Daten, kann man das Risiko weder einstufen noch kontrollieren.
-  source: https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai
-- id: ai-p-borderline
-  level: practitioner
-  difficulty: 1300
-  type: single
-  stem:
-    en: You are unsure whether an AI use is high risk. What is the sound step?
-    de: Du bist unsicher, ob eine KI-Anwendung hochriskant ist. Welcher Schritt ist richtig?
-  options:
-  - en: Decide quickly by the cheapest option so that nothing is delayed
-    de: Schnell nach der günstigsten Option entscheiden, damit nichts verzögert wird
-    correct: false
-  - en: Rely on an encyclopedia summary as the final answer to the question
-    de: Sich auf eine Zusammenfassung im Nachschlagewerk als endgültige Antwort verlassen
-    correct: false
-  - en: Check the official page, record the question, escalate
-    de: Amtliche Seite prüfen, Frage festhalten, an die Rechtsberatung eskalieren
-    correct: true
-  - en: Stop using every AI tool in the company until further notice
-    de: Alle KI-Werkzeuge im Unternehmen bis auf Weiteres abschalten
-    correct: false
-  explanation:
-    en: Borderline cases need a documented question and review by qualified counsel; official sources, not summaries, are the basis.
-    de: Grenzfälle brauchen eine dokumentierte Frage und die Prüfung durch qualifizierte Rechtsberatung; Grundlage sind amtliche Quellen, nicht Zusammenfassungen.
-  source: https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai
+    en: A deployer uses an AI system under its authority. The provider develops the system or has it developed and offers it under its own name. An importer places a non-EU provider's system on the EU market. Deployers have their own duties.
+    de: Betreiber verwenden ein KI-System in eigener Verantwortung. Anbieter entwickeln das System oder lassen es entwickeln und bieten es unter eigenem Namen an. Einführer bringen das System eines Anbieters von außerhalb der EU auf den EU-Markt. Betreiber haben eigene Pflichten.
+  source: https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng/pdf
 - id: ai-p-dsa
   level: practitioner
   difficulty: 1250
   type: single
   stem:
-    en: According to the Commission, which services does the Digital Services Act address?
-    de: Welche Dienste betrifft das Gesetz über digitale Dienste laut Kommission?
+    en: Your company runs an online marketplace where other businesses sell products and uses AI to rank the offers. Which EU rules should your assessment cover?
+    de: Dein Unternehmen betreibt einen Online-Marktplatz, auf dem andere Unternehmen verkaufen, und reiht die Angebote mit KI. Welche EU-Regeln sollte deine Prüfung abdecken?
   options:
-  - en: Online services such as marketplaces and social media networks
-    de: Online-Dienste wie Marktplätze, soziale Netzwerke und App-Stores
+  - en: The AI Act for the ranking system and the Digital Services Act for the marketplace, plus the GDPR for personal data
+    de: Die KI-Verordnung für das Reihungssystem und das Gesetz über digitale Dienste für den Marktplatz, dazu die DSGVO für personenbezogene Daten
     correct: true
-  - en: Only printed newspapers, magazines and traditional radio programmes
-    de: Nur gedruckte Zeitungen, Zeitschriften und klassische Radioprogramme
+  - en: The AI Act alone, because it replaces older platform rules for services that use AI
+    de: Nur die KI-Verordnung, weil sie ältere Plattformregeln für Dienste mit KI ersetzt
     correct: false
-  - en: Only internal company spreadsheets that are shared by e-mail
-    de: Nur interne Unternehmenstabellen, die per E-Mail geteilt werden
+  - en: The Digital Services Act alone, because ranking offers on a marketplace is outside the AI Act
+    de: Nur das Gesetz über digitale Dienste, weil die Reihung von Angeboten außerhalb der KI-Verordnung liegt
     correct: false
-  - en: Only AI systems that fall into the unacceptable risk level
-    de: Nur KI-Systeme, die in die Stufe des unannehmbaren Risikos fallen
+  - en: The GDPR alone, as long as the ranking uses personal data of customers or sellers
+    de: Nur die DSGVO, solange die Reihung personenbezogene Daten von Kundschaft oder Verkaufenden nutzt
     correct: false
   explanation:
-    en: The Commission lists marketplaces, social media networks, app stores and online travel and accommodation platforms; it is separate from the AI Act.
-    de: Die Kommission nennt Marktplätze, soziale Netzwerke, App-Stores sowie Reise- und Unterkunftsplattformen; es ist vom KI-Gesetz getrennt.
+    en: The rules apply side by side. A marketplace is an online platform under the Digital Services Act, the ranking system is an AI system under the AI Act, and personal data brings in the GDPR. None of them replaces the others.
+    de: Die Regeln gelten nebeneinander. Ein Marktplatz ist eine Online-Plattform nach dem Gesetz über digitale Dienste, das Reihungssystem ist ein KI-System nach der KI-Verordnung, und personenbezogene Daten bringen die DSGVO ins Spiel. Keine ersetzt die anderen.
   source: https://digital-strategy.ec.europa.eu/en/policies/digital-services-act
+- id: ai-p-borderline
+  level: practitioner
+  difficulty: 1300
+  type: single
+  stem:
+    en: In December 2026 your inventory shows a bought tool that ranks job applicants. A manager says nothing is needed, since the high-risk rules were postponed. What is the sound response?
+    de: Im Dezember 2026 zeigt dein Inventar ein gekauftes Werkzeug, das Bewerbende reiht. Eine Führungskraft meint, es sei nichts nötig, weil die Hochrisiko-Regeln verschoben wurden. Was ist die angemessene Reaktion?
+  options:
+  - en: Record it as likely high risk, escalate to counsel and plan for the duties applying from 2 December 2027
+    de: Es als wahrscheinlich hochriskant erfassen, an die Rechtsabteilung geben und für die ab 2. Dezember 2027 geltenden Pflichten planen
+    correct: true
+  - en: Agree and remove it from the register until the high-risk rules apply
+    de: Zustimmen und es aus dem Verzeichnis nehmen, bis die Hochrisiko-Regeln gelten
+    correct: false
+  - en: Stop using the tool at once, because high-risk systems are banned until 2028
+    de: Das Werkzeug sofort stoppen, weil Hochrisiko-Systeme bis 2028 verboten sind
+    correct: false
+  - en: Classify it as minimal risk until the vendor confirms otherwise in writing
+    de: Es als minimales Risiko einstufen, bis der Hersteller schriftlich etwas anderes bestätigt
+    correct: false
+  explanation:
+    en: Recruitment ranking is a high-risk area. The AI Omnibus moved the date to 2 December 2027 but kept the duties, so the use stays in the register with a plan. High-risk systems are not banned, and the vendor's view does not replace your own documented assessment. GDPR and AI literacy duties apply already.
+    de: Reihung bei der Personalauswahl ist ein Hochrisiko-Bereich. Der KI-Omnibus hat den Termin auf den 2. Dezember 2027 verschoben, die Pflichten aber behalten; die Anwendung bleibt also mit Plan im Verzeichnis. Hochrisiko-Systeme sind nicht verboten, und die Sicht des Herstellers ersetzt nicht deine eigene dokumentierte Bewertung. DSGVO und KI-Kompetenz gelten bereits.
+  source: https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai

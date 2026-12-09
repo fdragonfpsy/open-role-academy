@@ -5,48 +5,40 @@ level: foundation
 title: 'KI-Regulierung und Digitalrecht im Überblick (EU): der risikobasierte Ansatz'
 objectives:
 - In einem Satz erklären, was ein risikobasierter Ansatz der KI-Regulierung bedeutet.
-- Die vier Risikostufen nennen, die die Europäische Kommission für KI-Systeme beschreibt.
+- Die vier Risikostufen der KI-Verordnung nennen und je ein Beispiel geben.
 - Erkennen, dass neben KI-Regeln auch DSGVO und Plattformregeln gelten können.
 minutes: 20
 resources:
-- eu-digital-strategy-ai-regulatory-framework
 - ec-ai-act-de
-- wikipedia-artificial-intelligence-act
-- wikipedia-de-ki-verordnung
-- ec-digital-services-act
+- bnetza-ki-risikostufen
 - ec-digital-services-act-de
-- eurlex-gdpr-regulation-2016-679
+- eurlex-de-dsgvo-verordnung-2016-679
+- wikipedia-de-ki-verordnung
 status: ai-draft
 sources:
-- title: AI Act (regulatory framework for AI)
-  author: European Commission
-  url: https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai
-  license: free-access
-  licenseUrl: https://commission.europa.eu/legal-notice_en
-  usage: cited
 - title: KI-Verordnung (Rechtsrahmen für KI)
   author: Europäische Kommission
   url: https://digital-strategy.ec.europa.eu/de/policies/regulatory-framework-ai
   license: free-access
   licenseUrl: https://commission.europa.eu/legal-notice_de
   usage: cited
-- title: Artificial Intelligence Act
-  author: Wikipedia contributors
-  url: https://en.wikipedia.org/wiki/Artificial_Intelligence_Act
-  license: CC-BY-SA-4.0
-  licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
-  usage: cited
-- title: KI-Verordnung
-  author: Wikipedia contributors
-  url: https://de.wikipedia.org/wiki/KI-Verordnung
-  license: CC-BY-SA-4.0
-  licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/deed.de
-  usage: cited
-- title: The Digital Services Act
+- title: AI Act (regulatory framework for AI), last updated 27 November 2026
   author: European Commission
-  url: https://digital-strategy.ec.europa.eu/en/policies/digital-services-act
+  url: https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai
   license: free-access
   licenseUrl: https://commission.europa.eu/legal-notice_en
+  usage: cited
+- title: "KI-Verordnung: Risikostufen"
+  author: Bundesnetzagentur
+  url: https://bundesnetzagentur.de/DE/Fachthemen/Digitales/KI/2_Risiko/start_risiko.html
+  license: free-access
+  licenseUrl: https://bundesnetzagentur.de/DE/Fachthemen/Digitales/KI/2_Risiko/start_risiko.html
+  usage: cited
+- title: Regulation (EU) 2024/1689 (AI Act), consolidated text of 27 July 2026
+  author: European Union
+  url: https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng/pdf
+  license: free-access
+  licenseUrl: https://eur-lex.europa.eu/content/legal-notice/legal-notice.html
   usage: cited
 - title: Das Gesetz über digitale Dienste
   author: Europäische Kommission
@@ -54,9 +46,9 @@ sources:
   license: free-access
   licenseUrl: https://commission.europa.eu/legal-notice_de
   usage: cited
-- title: Regulation (EU) 2016/679 (General Data Protection Regulation)
-  author: EUR-Lex (European Union)
-  url: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679
+- title: Verordnung (EU) 2016/679 (DSGVO)
+  author: Europäische Union
+  url: https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX:32016R0679
   license: free-access
   licenseUrl: https://eur-lex.europa.eu/content/legal-notice/legal-notice.html
   usage: cited
@@ -64,35 +56,41 @@ sources:
 
 ## Warum das wichtig ist
 
-KI-Werkzeuge gehören heute zum Arbeitsalltag: Chatbots, Übersetzung, Bewerbungsvorauswahl, Spamfilter. Legal- und Compliance-Mitarbeitende werden gefragt, ob die Nutzung erlaubt ist und was geprüft werden muss. Diese Einheit dient der Bildung und ist keine Rechtsberatung. Sie beschreibt Konzepte nur für Deutschland und die EU, ohne Paragrafen, Fristen oder Beträge; prüfe die aktuellen amtlichen Texte und ziehe für Einzelfälle Rechtsberatung hinzu.
+KI-Werkzeuge gehören zum Arbeitsalltag: Chatbots, Übersetzung, Sichtung von Lebensläufen, Spamfilter. Rechts- und Compliance-Teams werden gefragt, ob ihr Einsatz erlaubt ist und was zu prüfen ist. Diese Einheit gibt dir die Landkarte der EU-Regeln mit Stand Dezember 2026. Sie dient dem Lernen und ist keine Rechtsberatung: Einzelfälle gehören zur Rechtsabteilung.
 
-## Der risikobasierte Gedanke
+## Die KI-Verordnung in einem Satz
 
-Die Seite der Europäischen Kommission zur KI-Verordnung beschreibt sie als risikobasierte Regeln für Entwickelnde und Betreibende von KI für bestimmte Anwendungen. Die Idee ist einfach: Je höher das Risiko einer KI-Anwendung für Gesundheit, Sicherheit oder Grundrechte, desto strenger die Regeln. Die Kommissionsseite nennt vier Stufen:
+Die **KI-Verordnung** (AI Act), Verordnung (EU) 2024/1689, legt risikobasierte Regeln für diejenigen fest, die KI-Systeme entwickeln (**Anbieter**), und für diejenigen, die sie in eigener Verantwortung beruflich nutzen (**Betreiber**). Je höher das Risiko einer Anwendung für Gesundheit, Sicherheit oder Grundrechte, desto strenger die Regeln. Sie ist am 1. August 2024 in Kraft getreten und gilt schrittweise.
 
-- **Unannehmbares Risiko:** Anwendungen, die als klare Bedrohung gelten und verboten sind.
-- **Hohes Risiko:** Anwendungen, die ernste Risiken für Gesundheit, Sicherheit oder Grundrechte bergen können und strengen Pflichten unterliegen.
-- **Transparenzrisiko:** Fälle, in denen Menschen informiert werden müssen, dass sie es mit KI zu tun haben, etwa bei einem Chatbot.
-- **Minimales oder kein Risiko:** keine besonderen Regeln; die Seite nennt KI-gestützte Videospiele und Spamfilter als Beispiele und sagt, die meisten genutzten KI-Systeme fielen hierunter.
+## Die vier Risikostufen
 
-Die Seite behandelt außerdem KI-Modelle mit allgemeinem Verwendungszweck gesondert. Termine, Pflichten und Details ändern sich mit Anwendung und Klarstellung; lies daher immer die aktuelle amtliche Seite, statt dich auf das Gedächtnis oder diese Einheit zu verlassen.
+Europäische Kommission und Bundesnetzagentur beschreiben vier Stufen:
+
+- **Inakzeptables Risiko – verboten.** Die Verordnung verbietet neun Praktiken, zum Beispiel Social Scoring und Emotionserkennung am Arbeitsplatz oder in der Bildung. Die ersten acht Verbote gelten seit dem 2. Februar 2025, das neunte – gegen KI, die ohne Einwilligung sexuelle Bilder realer Personen oder Darstellungen sexuellen Kindesmissbrauchs erzeugt – seit dem 2. Dezember 2026.
+- **Hohes Risiko – strenge Pflichten.** Beispiele sind Software, die Lebensläufe für Einstellungen sortiert, Bonitätsbewertungen, die über Kredite entscheiden, und die automatisierte Prüfung von Visumsanträgen. Anbieter müssen sicherstellen, dass solche Systeme die Anforderungen erfüllen, bevor sie auf den Markt kommen oder eingesetzt werden.
+- **Begrenztes Risiko (Transparenzrisiko) – Menschen müssen es erfahren.** Zum Beispiel müssen Menschen wissen, dass sie mit einem Chatbot sprechen, und Deepfakes müssen gekennzeichnet sein. Diese Regeln gelten seit August 2026.
+- **Minimales oder kein Risiko – keine besonderen Regeln.** Beispiele sind Spamfilter und KI in Videospielen. Die meisten eingesetzten KI-Systeme fallen hierunter.
+
+## Der Zeitplan hat sich 2026 geändert
+
+Im Juli 2026 hat die EU den **KI-Omnibus** beschlossen, Verordnung (EU) 2026/1744, in Kraft seit dem 27. Juli 2026. Er hat die Hochrisiko-Regeln verschoben: Für Hochrisiko-Anwendungen wie Personalauswahl oder Bonitätsbewertung gelten sie ab dem **2. Dezember 2027**, für KI in regulierten Produkten (etwa Maschinen oder Medizinprodukte) ab dem **2. August 2028**. Nicht verschoben wurden die Verbote, die KI-Kompetenz (seit Februar 2025), die Regeln für KI-Modelle mit allgemeinem Verwendungszweck (seit August 2025) und die Transparenzregeln (seit August 2026). Solche Daten ändern sich; notiere deshalb Datum und Seite, wenn du dich darauf stützt.
+
+## KI-Kompetenz gilt schon
+
+Anbieter und Betreiber müssen Maßnahmen ergreifen, um die KI-Kompetenz ihres Personals zu fördern (Artikel 4). Praktisch heißt das: Wer bei der Arbeit KI-Werkzeuge nutzt, soll verstehen, was das Werkzeug tut, wo es versagt und welche Regeln gelten.
 
 ## Weitere Digitalregeln
 
-KI wird nicht isoliert reguliert. Die DSGVO gilt, wenn personenbezogene Daten verarbeitet werden, auch durch KI-Werkzeuge; siehe die DSGVO-Kompetenz in dieser Rolle. Das Gesetz über digitale Dienste (DSA) regelt laut Kommissionsseite Online-Dienste wie Marktplätze, soziale Netzwerke, App-Stores und Reiseplattformen; die Seite sagt auch, dass das Gesetz über digitale Märkte es für große „Gatekeeper“-Plattformen ergänzt. Welche Regeln gelten, hängt davon ab, wer du bist (etwa Entwickelnde, Betreibende oder Plattform) und was du tust.
+KI wird nicht isoliert geregelt. Die **DSGVO** gilt immer, wenn personenbezogene Daten verarbeitet werden, auch durch KI-Werkzeuge; siehe die DSGVO-Kompetenz dieser Rolle. Das **Gesetz über digitale Dienste** (Digital Services Act) regelt Online-Vermittler und Plattformen wie Marktplätze, soziale Netzwerke und App-Stores. Welche Regeln gelten, hängt von deiner Rolle (Anbieter, Betreiber, Plattform) und davon ab, was das System tut.
 
-## Was Einsteigende tun können
+## Durchgerechnetes Beispiel
 
-Sammle die Werkzeuge, die dein Team nutzt, frage, was jedes mit Daten macht, prüfe auf der amtlichen Seite die Risikostufe der Anwendung und gib Unklares oder Hochriskantes an die Rechtsabteilung weiter.
+Nur zur Veranschaulichung; erfundenes Unternehmen. Ein Personalteam möchte einen Chatbot, der Fragen der Belegschaft zum Urlaub beantwortet. Eine Compliance-Kollegin fragt: Was tut er? Verarbeitet er personenbezogene Daten? Erfahren die Nutzenden, dass sie mit KI sprechen? Sie kommt zu dem Schluss, dass der Chatbot ein Transparenzfall ist (Nutzende müssen informiert werden), dass eine Datenschutzprüfung nötig ist und dass es nicht um die hochriskante Personalauswahl geht, weil er keine Menschen auswählt oder reiht. Sie schreibt die offenen Punkte für die Rechtsabteilung auf, statt ein abschließendes Urteil zu fällen.
 
-## Praxisbeispiel
+## Das Wichtigste in Kürze
 
-Nur zur Veranschaulichung; erfundenes Unternehmen. Ein erfundenes HR-Team möchte einen Chatbot testen, der Fragen der Belegschaft zu Urlaub beantwortet. Eine Compliance-Kollegin fragt: Was tut er? Verarbeitet er personenbezogene Daten? Wird den Nutzenden gesagt, dass es ein KI-System ist? Sie stellt fest, dass der Einsatz nach einem Transparenzfall aussieht, vermerkt, dass Datenschutzfragen eine Prüfung brauchen, und schreibt die offenen Punkte für die Rechtsberatung auf, statt ein endgültiges Urteil abzugeben.
-
-## Kernaussagen
-
-- Die EU-KI-Verordnung ist risikobasiert: strengere Regeln für riskantere Anwendungen.
-- Die Kommission nennt vier Stufen: unannehmbares, hohes, Transparenz- und minimales oder kein Risiko.
-- DSGVO und Plattformregeln wie der DSA können neben KI-Regeln gelten.
-- Amtliche Seiten ändern sich; prüfe vor dem Verlass auf Zusammenfassungen.
-- Diese Einheit dient der Bildung und ist keine Rechtsberatung. Sie beschreibt Konzepte nur für Deutschland und die EU, ohne Paragrafen, Fristen oder Beträge; prüfe die aktuellen amtlichen Texte und ziehe für Einzelfälle Rechtsberatung hinzu.
+- Die KI-Verordnung ist risikobasiert: strengere Regeln für riskantere Anwendungen; Anbieter entwickeln, Betreiber nutzen.
+- Vier Stufen: inakzeptabel (verboten), hoch (strenge Pflichten), begrenzt (Menschen informieren), minimal (keine besonderen Regeln).
+- Der KI-Omnibus hat die Hochrisiko-Termine auf den 2. Dezember 2027 und den 2. August 2028 verschoben; Verbote, KI-Kompetenz und Transparenz gelten bereits.
+- DSGVO und Gesetz über digitale Dienste können neben der KI-Verordnung gelten.
+- Notiere Datum und Quelle jeder Regel, auf die du dich stützt, und gib Einzelfälle an die Rechtsabteilung.
