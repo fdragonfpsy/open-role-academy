@@ -1,5 +1,13 @@
 # Status
 
+## 2026-12-09 (quality agent, Wed evening) — row 12 done: legal-operations-documentation
+
+- Fact-check and rewrite of 4 units: retention periods (§ 257 HGB, § 147 AO), GDPR storage limitation and the Art. 17(3) exceptions, GoBD principles for unalterable records. #136/#57 done for this competency.
+- Research base: 2 new resources (IHK München GoBD summary, Bizi et al. 2025 systematic review) plus the § 257 HGB, § 147 AO and GDPR resources linked to this competency. No video this slice.
+- Items: 8 (6 rewritten, 2 new), 0 validator warnings for this competency (4 older warnings remain in other competencies).
+- Counts: roles 14 · competencies 130 · units 728 · items 1436 · resources 944
+- Stop reason: 3 competencies done, the cap per run (CLAUDE.md §14). Next: ledger row 13, `information-security-basics`.
+
 ## 2026-12-09 (quality agent, Wed evening) — row 11 done: ai-regulation-digital-law
 
 - Fact-check against the Commission's AI Act page (updated 27 November 2026), the consolidated AI Act and the Bundesnetzagentur: units now state the post-Omnibus timeline (high-risk duties from 2 December 2027 / 2 August 2028), the nine bans, transparency since August 2026, AI literacy and provider/deployer roles. #136/#57 done for this competency.
