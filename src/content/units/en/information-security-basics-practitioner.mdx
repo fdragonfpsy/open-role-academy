@@ -6,62 +6,77 @@ title: "Information security in daily work: access, social engineering and incid
 objectives:
   - Apply the least-privilege and need-to-know principles when requesting or granting access.
   - Recognise social-engineering patterns such as fake payment requests and verify them out of band.
-  - Respond correctly to a suspected security incident and protect availability with separated backups.
+  - Choose a second factor that resists real-time phishing and respond correctly to a suspected incident.
 minutes: 25
 resources:
-  - wikipedia-information-security
+  - bsi-social-engineering
+  - bsi-2fa-bewertung
+  - bsi-aendere-passwort-tag-2026
   - bsi-phishing-password-theft
   - bsi-it-grundschutz
+  - wikipedia-information-security
   - openlearn-intro-cyber-security
 status: ai-draft
 sources:
+  - title: Social engineering
+    author: Federal Office for Information Security (BSI)
+    url: https://www.bsi.bund.de/EN/Themen/Unternehmen-und-Organisationen/Informationen-und-Empfehlungen/Empfehlungen-nach-Angriffszielen/Faktor-Mensch/Social-Engineering/social-engineering.html
+    usage: cited
+  - title: Wie sicher und einfach sind Verfahren der Zwei-Faktor-Authentisierung?
+    author: Bundesamt für Sicherheit in der Informationstechnik (BSI)
+    url: https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/Informationen-und-Empfehlungen/Cyber-Sicherheitsempfehlungen/Accountschutz/Zwei-Faktor-Authentisierung/Bewertung-2FA-Verfahren/bewertung-2fa-verfahren_node.html
+    usage: cited
+  - title: Password theft via phishing e-mails
+    author: Federal Office for Information Security (BSI)
+    url: https://www.bsi.bund.de/EN/Themen/Verbraucherinnen-und-Verbraucher/Cyber-Sicherheitslage/Methoden-der-Cyber-Kriminalitaet/Spam-Phishing-Co/Passwortdiebstahl-durch-Phishing/passwortdiebstahl-durch-phishing_node.html
+    usage: cited
+  - title: NIS-2-Pflichten
+    author: Bundesamt für Sicherheit in der Informationstechnik (BSI)
+    url: https://www.bsi.bund.de/DE/Themen/Regulierte-Wirtschaft/NIS-2-regulierte-Unternehmen/NIS-2-Pflichten/nis-2-pflichten_node.html
+    usage: cited
   - title: Information security
     author: Wikipedia contributors
     url: https://en.wikipedia.org/wiki/Information_security
     license: CC-BY-SA-4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
     usage: cited
-  - title: Phishing
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Phishing
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
-    usage: cited
-  - title: Password theft via phishing e-mails
-    author: Federal Office for Information Security (BSI)
-    url: https://www.bsi.bund.de/EN/Themen/Verbraucherinnen-und-Verbraucher/Cyber-Sicherheitslage/Methoden-der-Cyber-Kriminalitaet/Spam-Phishing-Co/Passwortdiebstahl-durch-Phishing/passwortdiebstahl-durch-phishing_node.html
-    usage: cited
 ---
 
 ## From personal habits to team practice
 
-At practitioner level you do not only protect your own accounts — you also influence how your team handles access, data and unusual requests. Three topics matter most: who may access what, how attackers manipulate people, and what to do when something has already gone wrong.
+At practitioner level you do not only protect your own accounts. You also influence how your team handles access, data and unusual requests. Three topics matter most: who may access what, how attackers manipulate people, and what to do when something has already gone wrong.
 
 ## Least privilege and need-to-know
 
 **Least privilege** means every person and every system gets only the rights needed for the task, and only for as long as needed. **Need-to-know** applies the same idea to information: you see what you need for your work, not everything that would be interesting. Both principles limit the damage when an account is compromised or a mistake happens.
 
-In practice this means: request specific roles instead of "the same rights as my colleague", remove access when people change teams, and never share logins. Shared accounts also destroy **accountability**, because actions can no longer be traced to a person.
+In practice this means: request specific roles instead of "the same rights as my colleague", remove access when people change teams, and never share logins. Shared accounts also destroy **accountability**, because actions can no longer be traced to a person. Access control is also one of the measures that the German NIS-2 rules list for regulated companies, together with personnel security and asset management.
 
 ## Social engineering beyond simple phishing
 
-Social engineering exploits trust, helpfulness, authority and time pressure. A common pattern in companies is the fake request from a manager or supplier: "Please transfer the payment today to our new account, and keep it confidential." The message may come from a look-alike address or even from a real but compromised mailbox.
+The BSI describes social engineering as exploiting human traits such as helpfulness, trust, fear and respect for authority, and it names phishing and **CEO fraud** as typical forms. A common pattern in companies is the fake request from a manager or supplier: "Please transfer the payment today to our new account, and keep it confidential." The message may come from a look-alike address or even from a real but compromised mailbox.
 
-The defence is a **process**, not a feeling: verify unusual requests through a **separate, known channel**, for example by calling the phone number you already have — not the one in the e-mail. Changes to bank details and urgent payments should always need such a check.
+The defence is a **process**, not a feeling. Verify unusual requests through a **separate, known channel**, for example by calling a phone number you already have, not the one in the e-mail. Changes to bank details and urgent payments should always trigger such a check, whoever appears to ask. The BSI's main recommendation for organisations is awareness: people who know the patterns are harder to manipulate.
+
+## Which second factor? Not all 2FA is equal
+
+Two-factor authentication is much better than a password alone, and you should use it wherever it is offered. But the BSI's comparison of methods shows an important difference. Codes sent by e-mail or SMS and one-time codes from authenticator apps do **not** protect against **real-time phishing**: an attacker's fake login page can pass your code to the real service within seconds. **Passkeys** (synced or bound to a device, for example a hardware security key) resist this common attack. The BSI also advises checking the **recovery method** when you set 2FA up, for example saving backup codes, because a weak recovery path undermines a strong login.
+
+For your team this means: prefer passkeys or hardware keys for accounts that matter most (e-mail, admin accounts, payment systems), and treat app or SMS codes as the fallback.
 
 ## When something has happened
 
-If you clicked a link, entered a password on a suspicious page or sent data to the wrong recipient: **report it immediately** through the defined channel. Speed matters, because IT can lock accounts, check logs and warn others. Do not forward the suspicious e-mail to colleagues, and do not try to clean up on your own.
+If you clicked a link, entered a password on a suspicious page or sent data to the wrong recipient: **report it immediately** through the defined channel. Speed matters, because IT can lock accounts, check logs and warn others. Do not forward the suspicious e-mail to colleagues, and do not try to clean up on your own. Reporting must feel safe: if people expect punishment, they report late or not at all.
 
-**Availability** also needs preparation. Ransomware can encrypt everything a compromised account can write to — including copies on the same drive and sync folders. Only **separated backups** that are regularly tested by actually restoring data help.
+**Availability** also needs preparation. Ransomware can encrypt everything a compromised account can write to, including copies on the same drive and sync folders. A **separated backup** that is regularly tested by actually restoring data is the practical answer; this is common good practice, and backup management and recovery also appear among the business-continuity measures the BSI lists for regulated companies.
 
 ## Worked example
 
-Jonas in purchasing receives an e-mail from a known supplier: new bank details, please use them from today. He checks the request by calling the supplier's number from the existing contract. The supplier knows nothing about it — their mailbox was compromised. Jonas reports the case; the payment is stopped and other teams are warned.
+Jonas in purchasing receives an e-mail from a known supplier: new bank details, please use them from today. He checks the request by calling the supplier's number from the existing contract. The supplier knows nothing about it, because their mailbox was compromised. Jonas reports the case; the payment is stopped and other teams are warned.
 
 ## Key takeaways
 
 - Ask for the minimum access you need and give back what you no longer use.
-- Verify unusual requests out of band — especially payments and bank details.
-- Report incidents at once; speed limits damage.
-- Backups only count if they are separated and tested.
+- Verify unusual requests out of band, especially payments and bank details.
+- Prefer passkeys or hardware keys over SMS and app codes for important accounts; set up recovery carefully.
+- Report incidents at once. Backups only count if they are separated and tested.

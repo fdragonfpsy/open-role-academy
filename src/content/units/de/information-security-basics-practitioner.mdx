@@ -5,63 +5,78 @@ level: practitioner
 title: "Informationssicherheit im Arbeitsalltag: Zugriffe, Social Engineering und Vorfälle"
 objectives:
   - Das Minimalprinzip und das Need-to-know-Prinzip beim Beantragen und Vergeben von Zugriffen anwenden.
-  - Social-Engineering-Muster wie gefälschte Zahlungsanweisungen erkennen und über einen zweiten Kanal prüfen.
-  - Richtig auf einen vermuteten Sicherheitsvorfall reagieren und die Verfügbarkeit mit getrennten Sicherungen schützen.
+  - Social-Engineering-Muster wie gefälschte Zahlungsaufforderungen erkennen und über einen zweiten Kanal prüfen.
+  - Einen zweiten Faktor wählen, der Echtzeit-Phishing widersteht, und bei einem Verdacht richtig reagieren.
 minutes: 25
 resources:
-  - wikipedia-de-informationssicherheit
+  - bsi-social-engineering
+  - bsi-2fa-bewertung
+  - bsi-aendere-passwort-tag-2026
   - bsi-phishing-password-theft
   - bsi-it-grundschutz
+  - wikipedia-de-informationssicherheit
   - openlearn-intro-cyber-security
 status: ai-draft
 sources:
+  - title: Social engineering
+    author: Bundesamt für Sicherheit in der Informationstechnik (BSI)
+    url: https://www.bsi.bund.de/EN/Themen/Unternehmen-und-Organisationen/Informationen-und-Empfehlungen/Empfehlungen-nach-Angriffszielen/Faktor-Mensch/Social-Engineering/social-engineering.html
+    usage: cited
+  - title: Wie sicher und einfach sind Verfahren der Zwei-Faktor-Authentisierung?
+    author: Bundesamt für Sicherheit in der Informationstechnik (BSI)
+    url: https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/Informationen-und-Empfehlungen/Cyber-Sicherheitsempfehlungen/Accountschutz/Zwei-Faktor-Authentisierung/Bewertung-2FA-Verfahren/bewertung-2fa-verfahren_node.html
+    usage: cited
+  - title: Passwortdiebstahl durch Phishing
+    author: Bundesamt für Sicherheit in der Informationstechnik (BSI)
+    url: https://www.bsi.bund.de/EN/Themen/Verbraucherinnen-und-Verbraucher/Cyber-Sicherheitslage/Methoden-der-Cyber-Kriminalitaet/Spam-Phishing-Co/Passwortdiebstahl-durch-Phishing/passwortdiebstahl-durch-phishing_node.html
+    usage: cited
+  - title: NIS-2-Pflichten
+    author: Bundesamt für Sicherheit in der Informationstechnik (BSI)
+    url: https://www.bsi.bund.de/DE/Themen/Regulierte-Wirtschaft/NIS-2-regulierte-Unternehmen/NIS-2-Pflichten/nis-2-pflichten_node.html
+    usage: cited
   - title: Informationssicherheit
     author: Wikipedia-Autorinnen und -Autoren
     url: https://de.wikipedia.org/wiki/Informationssicherheit
     license: CC-BY-SA-4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/deed.de
     usage: cited
-  - title: Phishing
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Phishing
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
-    usage: cited
-  - title: Password theft via phishing e-mails
-    author: Federal Office for Information Security (BSI)
-    url: https://www.bsi.bund.de/EN/Themen/Verbraucherinnen-und-Verbraucher/Cyber-Sicherheitslage/Methoden-der-Cyber-Kriminalitaet/Spam-Phishing-Co/Passwortdiebstahl-durch-Phishing/passwortdiebstahl-durch-phishing_node.html
-    usage: cited
 ---
 
 ## Von persönlichen Gewohnheiten zur Teampraxis
 
-Auf diesem Niveau schützt du nicht nur deine eigenen Konten – du beeinflusst auch, wie dein Team mit Zugriffen, Daten und ungewöhnlichen Anfragen umgeht. Drei Themen sind besonders wichtig: wer worauf zugreifen darf, wie Angreifende Menschen manipulieren und was zu tun ist, wenn bereits etwas passiert ist.
+Auf Fortgeschrittenen-Niveau schützt du nicht nur deine eigenen Konten. Du beeinflusst auch, wie dein Team mit Zugriffen, Daten und ungewöhnlichen Anfragen umgeht. Drei Themen sind am wichtigsten: wer worauf zugreifen darf, wie Angreifende Menschen manipulieren und was zu tun ist, wenn schon etwas passiert ist.
 
 ## Minimalprinzip und Need-to-know
 
-Das **Minimalprinzip** (Least Privilege) bedeutet: Jede Person und jedes System erhält nur die Rechte, die für die Aufgabe nötig sind, und nur so lange wie nötig. **Need-to-know** überträgt diese Idee auf Informationen: Du siehst, was du für deine Arbeit brauchst, nicht alles, was interessant wäre. Beide Prinzipien begrenzen den Schaden, wenn ein Konto kompromittiert wird oder ein Fehler passiert.
+Das **Minimalprinzip** (Least Privilege) bedeutet: Jede Person und jedes System bekommt nur die Rechte, die für die Aufgabe nötig sind, und nur so lange, wie sie nötig sind. **Need-to-know** überträgt denselben Gedanken auf Informationen: Du siehst, was du für deine Arbeit brauchst, nicht alles, was interessant wäre. Beide Prinzipien begrenzen den Schaden, wenn ein Konto kompromittiert wird oder ein Fehler passiert.
 
-Praktisch heißt das: Beantrage konkrete Rollen statt „dieselben Rechte wie meine Kollegin“, entziehe Zugriffe, wenn Personen das Team wechseln, und teile niemals Anmeldedaten. Geteilte Konten zerstören außerdem die **Nachvollziehbarkeit**, weil Aktionen keiner Person mehr zugeordnet werden können.
+In der Praxis heißt das: Beantrage konkrete Rollen statt „dieselben Rechte wie meine Kollegin“, entziehe Zugriffe, wenn Menschen das Team wechseln, und teile nie Anmeldungen. Geteilte Konten zerstören außerdem die **Nachvollziehbarkeit**, weil Aktionen keiner Person mehr zugeordnet werden können. Auch die deutschen NIS-2-Regeln nennen für regulierte Unternehmen Zugriffskontrolle als Maßnahme, zusammen mit Personalsicherheit und Verwaltung der Werte (Asset-Management).
 
-## Social Engineering jenseits von einfachem Phishing
+## Social Engineering jenseits einfachen Phishings
 
-Social Engineering nutzt Vertrauen, Hilfsbereitschaft, Autorität und Zeitdruck aus. Ein verbreitetes Muster in Unternehmen ist die gefälschte Anweisung von Führungskraft oder Lieferant: „Bitte überweise die Zahlung heute auf unser neues Konto und behandle das vertraulich.“ Die Nachricht kann von einer täuschend ähnlichen Adresse oder sogar aus einem echten, aber kompromittierten Postfach stammen.
+Das BSI beschreibt Social Engineering als Ausnutzen menschlicher Eigenschaften wie Hilfsbereitschaft, Vertrauen, Angst und Respekt vor Autorität und nennt Phishing und **CEO-Fraud** als typische Formen. Ein verbreitetes Muster in Unternehmen ist die gefälschte Anweisung einer Führungskraft oder eines Lieferanten: „Bitte überweise die Zahlung heute auf unser neues Konto und behandle es vertraulich.“ Die Nachricht kann von einer täuschend ähnlichen Adresse kommen oder sogar aus einem echten, aber übernommenen Postfach.
 
-Die Abwehr ist ein **Prozess**, kein Bauchgefühl: Prüfe ungewöhnliche Anfragen über einen **separaten, bekannten Kanal**, etwa per Anruf unter der Nummer, die du bereits hast – nicht unter der aus der E-Mail. Änderungen von Bankverbindungen und eilige Zahlungen sollten immer eine solche Prüfung erfordern.
+Die Abwehr ist ein **Prozess**, kein Bauchgefühl. Prüfe ungewöhnliche Anfragen über einen **separaten, bekannten Kanal**, zum Beispiel per Anruf unter einer Nummer, die du schon hast, nicht der aus der E-Mail. Änderungen von Bankdaten und eilige Zahlungen sollten immer eine solche Prüfung auslösen, egal wer scheinbar fragt. Die wichtigste Empfehlung des BSI für Organisationen ist Sensibilisierung: Wer die Muster kennt, ist schwerer zu manipulieren.
+
+## Welcher zweite Faktor? Nicht jede 2FA ist gleich
+
+Zwei-Faktor-Authentisierung ist deutlich besser als ein Passwort allein, und du solltest sie überall nutzen, wo sie angeboten wird. Der Vergleich der Verfahren durch das BSI zeigt aber einen wichtigen Unterschied: Per E-Mail oder SMS verschickte Codes und Einmalcodes aus Authenticator-Apps schützen **nicht** vor **Echtzeit-Phishing**, denn die gefälschte Anmeldeseite der Angreifenden kann deinen Code innerhalb von Sekunden an den echten Dienst weitergeben. **Passkeys** (synchronisiert oder an ein Gerät gebunden, etwa als Hardware-Sicherheitsschlüssel) widerstehen diesem verbreiteten Angriff. Das BSI rät außerdem, schon bei der Einrichtung die **Wiederherstellung** zu prüfen, etwa Backup-Codes zu sichern, denn ein schwacher Wiederherstellungsweg untergräbt eine starke Anmeldung.
+
+Für dein Team heißt das: Bevorzuge Passkeys oder Hardware-Schlüssel für besonders wichtige Konten (E-Mail, Admin-Konten, Zahlungssysteme) und betrachte App- oder SMS-Codes als Rückfalloption.
 
 ## Wenn etwas passiert ist
 
-Wenn du auf einen Link geklickt, ein Passwort auf einer verdächtigen Seite eingegeben oder Daten an die falsche Person geschickt hast: **Melde es sofort** über den festgelegten Meldeweg. Tempo zählt, denn die IT kann Konten sperren, Protokolle prüfen und andere warnen. Leite die verdächtige E-Mail nicht an Kolleginnen und Kollegen weiter und versuche nicht, das Problem allein zu beheben.
+Wenn du auf einen Link geklickt, auf einer verdächtigen Seite ein Passwort eingegeben oder Daten an die falsche Adresse geschickt hast: **Melde es sofort** über den vorgesehenen Weg. Tempo zählt, denn die IT kann Konten sperren, Protokolle prüfen und andere warnen. Leite die verdächtige E-Mail nicht an Kolleginnen und Kollegen weiter und versuche nicht, selbst aufzuräumen. Melden muss sich sicher anfühlen: Wer Strafe erwartet, meldet spät oder gar nicht.
 
-Auch **Verfügbarkeit** braucht Vorbereitung. Ransomware kann alles verschlüsseln, worauf ein kompromittiertes Konto schreiben darf – auch Kopien auf demselben Laufwerk und Sync-Ordner. Nur **getrennte Sicherungen**, die regelmäßig durch echte Wiederherstellung getestet werden, helfen.
+Auch die **Verfügbarkeit** braucht Vorbereitung. Ransomware kann alles verschlüsseln, worauf ein übernommenes Konto schreiben darf, auch Kopien auf demselben Laufwerk und Sync-Ordner. Die praktische Antwort ist eine **getrennte Sicherung**, die regelmäßig durch echte Wiederherstellung getestet wird; das ist gängige gute Praxis, und Datensicherung und Wiederherstellung stehen auch unter den Maßnahmen für das Kontinuitätsmanagement, die das BSI für regulierte Unternehmen auflistet.
 
-## Beispiel aus der Praxis
+## Arbeitsbeispiel
 
-Jonas im Einkauf erhält eine E-Mail von einem bekannten Lieferanten: neue Bankverbindung, bitte ab heute verwenden. Er prüft die Anfrage per Anruf unter der Nummer aus dem bestehenden Vertrag. Der Lieferant weiß von nichts – sein Postfach wurde kompromittiert. Jonas meldet den Fall, die Zahlung wird gestoppt, und andere Teams werden gewarnt.
+Jonas im Einkauf erhält eine E-Mail eines bekannten Lieferanten: neue Bankverbindung, bitte ab heute verwenden. Er prüft die Anfrage, indem er die Nummer des Lieferanten aus dem bestehenden Vertrag anruft. Der Lieferant weiß von nichts, denn sein Postfach wurde übernommen. Jonas meldet den Fall; die Zahlung wird gestoppt und andere Teams werden gewarnt.
 
 ## Das Wichtigste in Kürze
 
-- Beantrage die minimal nötigen Zugriffe und gib nicht mehr benötigte zurück.
-- Prüfe ungewöhnliche Anfragen über einen zweiten Kanal – besonders Zahlungen und Bankverbindungen.
-- Melde Vorfälle sofort; Tempo begrenzt den Schaden.
-- Sicherungen zählen nur, wenn sie getrennt aufbewahrt und getestet sind.
+- Beantrage nur den Zugriff, den du brauchst, und gib zurück, was du nicht mehr nutzt.
+- Prüfe ungewöhnliche Anfragen über einen zweiten Kanal, besonders Zahlungen und Bankdaten.
+- Bevorzuge für wichtige Konten Passkeys oder Hardware-Schlüssel statt SMS- und App-Codes; richte die Wiederherstellung sorgfältig ein.
+- Melde Vorfälle sofort. Sicherungen zählen nur, wenn sie getrennt und getestet sind.

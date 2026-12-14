@@ -2,27 +2,43 @@
 id: information-security-basics-advanced
 competency: information-security-basics
 level: advanced
-title: "Leading on information security: risk, management systems and incident learning"
+title: "Leading on information security: risk, management systems, evidence and incident learning"
 objectives:
-  - Assess information security risks by likelihood and impact and choose proportionate controls.
-  - Explain the purpose of an information security management system (ISMS) such as ISO/IEC 27001 or BSI IT-Grundschutz.
-  - Design layered controls (defence in depth) and lead a blameless lessons-learned review after an incident.
-minutes: 30
+  - Assess information security risks by likelihood and impact and choose and document a proportionate treatment.
+  - Explain the purpose of an information security management system (ISMS) such as ISO/IEC 27001 or BSI IT-Grundschutz, and the reporting duties of NIS-2-regulated companies in Germany.
+  - Design layered controls, judge the evidence on awareness training and lead a blameless lessons-learned review.
+minutes: 35
 resources:
   - bsi-it-grundschutz
+  - bsi-nis2-pflichten
+  - ncsc-phishing-defending-organisation
+  - bsi-2fa-bewertung
+  - prummer-2024-cybersecurity-training-slr
+  - ho-2025-phishing-training-in-practice
   - wikipedia-information-security
-  - wikipedia-de-informationssicherheit
 status: ai-draft
 sources:
   - title: IT-Grundschutz (Baseline protection in information security)
     author: Federal Office for Information Security (BSI)
     url: https://www.bsi.bund.de/EN/Themen/Unternehmen-und-Organisationen/Standards-und-Zertifizierung/IT-Grundschutz/it-grundschutz_node.html
     usage: cited
-  - title: Information security
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Information_security
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
+  - title: NIS-2-Pflichten
+    author: Bundesamt für Sicherheit in der Informationstechnik (BSI)
+    url: https://www.bsi.bund.de/DE/Themen/Regulierte-Wirtschaft/NIS-2-regulierte-Unternehmen/NIS-2-Pflichten/nis-2-pflichten_node.html
+    usage: cited
+  - title: "Phishing attacks: defending your organisation"
+    author: National Cyber Security Centre (NCSC, UK)
+    url: https://www.ncsc.gov.uk/guidance/phishing
+    usage: cited
+  - title: A systematic review of current cybersecurity training methods
+    author: Julia Prümmer, Tommy van Steen, Bibi van den Berg
+    url: https://scholarlypublications.universiteitleiden.nl/access/item%3A3970603/view
+    license: CC-BY-4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0/
+    usage: cited
+  - title: Understanding the Efficacy of Phishing Training in Practice
+    author: Grant Ho et al., UC San Diego
+    url: https://sysnet.ucsd.edu/~voelker/pubs/phishtrain-oakland25.pdf
     usage: cited
   - title: Computer security incident management
     author: Wikipedia contributors
@@ -34,33 +50,40 @@ sources:
 
 ## Security as a management task
 
-At advanced level you lead topics, teams or processes. Information security then becomes a question of **decisions under uncertainty**: which risks matter most, which controls are proportionate, and how the organisation learns from incidents. You do not need to be a security specialist, but you need to work with them in a structured way.
+At advanced level you lead topics, teams or processes. Security then becomes **decisions under uncertainty**: which risks matter most, which controls are proportionate, what the evidence says, and how the organisation learns from incidents. You need to work with security specialists in a structured way.
 
 ## Thinking in risks
 
-A risk combines two things: the **likelihood** that a threat exploits a vulnerability, and the **impact** if it happens. Impact is more than hardware cost — it includes data loss, downtime, legal consequences and loss of trust. A simple risk matrix (for example low/medium/high for both dimensions) is often enough to prioritise.
+A risk combines two things: the **likelihood** that a threat exploits a vulnerability, and the **impact** if it happens. Impact includes data loss, downtime, legal consequences and loss of trust. A low/medium/high matrix often suffices.
 
-For each relevant risk there are four basic options: **reduce** it with controls, **avoid** it by not doing the risky activity, **transfer** part of it (for example via contracts or insurance), or **accept** it consciously. Accepting a risk is legitimate, as long as the right person decides it knowingly and the decision is documented.
+For each relevant risk there are four basic options: **reduce** it with controls, **avoid** it by not doing the risky activity, **transfer** part of it (for example via contracts or insurance), or **accept** it consciously. Accepting a risk is legitimate, as long as the right person decides it knowingly and the decision is documented. Often the best answer combines options: reduce what you can, then accept and record the rest.
 
-## Management systems: ISO/IEC 27001 and IT-Grundschutz
+## Management systems and regulation
 
-An **information security management system (ISMS)** turns security into a managed, repeatable process: clear responsibilities, risk assessment, selected controls, regular review and continuous improvement. Widely used frameworks are the international standard **ISO/IEC 27001** and the **IT-Grundschutz** methodology of the German Federal Office for Information Security (BSI). According to the BSI, IT-Grundschutz covers technical, organisational, infrastructural and personnel aspects and is compatible with ISO/IEC 27001. No ISMS can guarantee that incidents never happen — its value lies in handling security systematically.
+An **information security management system (ISMS)** turns security into a managed, repeatable process: clear responsibilities, risk assessment, selected controls, regular review and continuous improvement. Widely used frameworks are the international standard **ISO/IEC 27001** and the **IT-Grundschutz** methodology of the BSI, which according to the BSI covers technical, organisational, infrastructural and personnel aspects and is compatible with ISO/IEC 27001. No ISMS can guarantee that incidents never happen.
+
+**Germany only:** since the NIS-2 implementation law came into force in December 2025, the BSI expects around 29,500 "particularly important" and "important" entities to register, implement and document risk-management measures, and report significant incidents. The BSI places responsibility with management. Its list of measures includes risk analysis, incident handling, business continuity with backup management, supply-chain security, basic training, access control and multi-factor authentication. Significant incidents are reported through the BSI portal in three steps: an **early warning within 24 hours** of becoming aware, a **notification within 72 hours** and a **final report after 30 days**. Whether your company is in scope depends on sector and size, so check with compliance; a separate GDPR notification may also be due if personal data is affected.
 
 ## Defence in depth
 
-No single control is perfect. **Defence in depth** layers independent controls so that one failure does not immediately lead to compromise. Against account takeover, for example, you might combine phishing-resistant multi-factor authentication, e-mail filtering, an easy reporting button for staff, monitoring of unusual logins and a rehearsed response process. Think in three functions: **prevent, detect, respond**.
+No single control is perfect. **Defence in depth** layers independent controls so that one failure does not immediately lead to compromise. The UK's NCSC, for instance, describes four layers against phishing: keep attackers away from users, help users spot and report, limit the damage, and respond quickly. Against account takeover you might combine passkeys or hardware keys (the BSI rates SMS, e-mail and app codes as vulnerable to real-time phishing), e-mail filtering, an easy reporting route, login monitoring and a rehearsed response process: **prevent, detect, respond**.
+
+## What does the evidence say about awareness training?
+
+A 2024 systematic review of 142 studies found that most reported positive effects, but also that many studies were small (median 96 participants), tested students rather than employees, mostly measured knowledge or intentions rather than behaviour, and that only 13 were randomised; long-term effects were rarely checked. A 2025 trial at one US health organisation, with about 19,800 employees over eight months, found no meaningful link between annual training and failing phishing tests and only a small reduction (roughly 1.7 to 2 percentage points) from training shown right after a failed simulation. It measured clicks only. None of this shows that training is pointless, but it supports a plan: keep it short and close to the moment of a mistake, never rely on it alone, measure behaviour (including reports) and do not punish failed simulations, which discourages reporting.
 
 ## Learning from incidents
 
-Incident handling is commonly described in phases from preparation through identification, containment, eradication and recovery to **lessons learned**. The last phase is the one most often skipped. A **blameless review** asks what happened, why the controls did not stop it, and what will change. Blaming the person who clicked discourages future reporting — and early reporting is one of your best detection controls.
+Incident handling is commonly described in phases from preparation to recovery and **lessons learned**, the phase most often skipped. A **blameless review** asks what happened, why the controls did not stop it, and what will change. Blaming the person who clicked discourages future reporting, and early reporting is one of your best detection controls.
 
 ## Worked example
 
-After a phishing incident, team lead Sara runs a review. The finding: the compromised account had far more rights than needed, and the report came late because staff feared consequences. Actions: access review, phishing-resistant MFA for admin accounts, a one-click report button and a clear message that reporting is always welcome.
+After a phishing incident, team lead Sara runs a review. The finding: the compromised account had far more rights than needed, and the report came late because staff feared consequences. Actions: an access review, passkeys for admin accounts, a one-click report button and a clear message that reporting is always welcome. She also asks compliance whether a NIS-2 report is due.
 
 ## Key takeaways
 
-- Prioritise by likelihood × impact; decide consciously how to treat each risk.
-- An ISMS makes security a continuous management process.
-- Layer controls: prevent, detect, respond.
+- Prioritise by likelihood and impact; decide consciously how to treat each risk and record the residual risk and its owner.
+- An ISMS makes security a continuous management process; it does not guarantee zero incidents.
+- In Germany, NIS-2-regulated entities report significant incidents in three steps: 24 hours, 72 hours, 30 days.
+- Layer controls (prevent, detect, respond) and treat training as one layer, judged by behaviour.
 - Close every incident with a blameless lessons-learned review.

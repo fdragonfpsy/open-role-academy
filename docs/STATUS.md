@@ -1,5 +1,12 @@
 # Status
 
+## 2026-12-14 (quality agent, Mon evening) — row 13 done: information-security-basics
+
+- Fact-check and rewrite of 6 units (3 levels × en/de): password guidance now follows the BSI (5–6 word passphrases, length examples, no blanket routine changes since the January 2026 press release); 2FA statement made precise (SMS, e-mail and app codes do not stop real-time phishing, passkeys do); social engineering and CEO fraud tied to the BSI page; advanced unit adds NIS-2 duties in Germany (24 h / 72 h / 30 days, BSI pages) and an evidence section on awareness training. #57 narration removed.
+- Research base: 7 new resources (BSI ×4, NCSC, UCSD health-system phishing study, BSI explainer video) plus Prümmer et al. 2024 (systematic review, CC BY 4.0). Rozema & Davis 2025 preprint only in the knowledge note. Not usable this run: NIST SP 1300 full text, BSI ransomware catalogue PDF, two YouTube videos (see `docs/knowledge/information-security-basics.md`).
+- Items: 15 (12 reworked, 3 new; advanced items are scenarios), 0 validator warnings for this competency (4 older warnings remain in other competencies).
+- Counts: roles 14 · competencies 130 · units 728 · items 1439 · resources 952
+
 ## 2026-12-09 (quality agent, Wed evening) — row 12 done: legal-operations-documentation
 
 - Fact-check and rewrite of 4 units: retention periods (§ 257 HGB, § 147 AO), GDPR storage limitation and the Art. 17(3) exceptions, GoBD principles for unalterable records. #136/#57 done for this competency.
