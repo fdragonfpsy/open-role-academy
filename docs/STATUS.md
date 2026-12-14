@@ -1,5 +1,12 @@
 # Status
 
+## 2026-12-14 (quality agent, Mon evening) — row 14 done: digital-ai-literacy
+
+- Fact-check and rewrite of 6 units: DigComp 3.0 facts (published 27 November 2025; 5 areas, 21 competences, 4 levels, AI in all competences), Article 4 AI Act (AI literacy duty, no certificate, risk-based; amended by the 2026 AI Omnibus, hedged), data-protection wording, hallucination definition, and a human-oversight section built on automation-bias evidence. Wikipedia narration removed (#57).
+- Research base: 7 new resources (Commission AI literacy FAQ, DigComp 3.0 page, DSK press release, Elements of AI, three papers: Biagini 2025 CC BY, Romeo & Conti 2026, Huang et al. survey). No video (YouTube pages not reachable in this run).
+- Items: 15 (8 reworked, 3 new, 4 kept), 0 validator warnings for this competency.
+- Counts: roles 14 · competencies 130 · units 728 · items 1442 · resources 959
+
 ## 2026-12-14 (quality agent, Mon evening) — row 13 done: information-security-basics
 
 - Fact-check and rewrite of 6 units (3 levels × en/de): password guidance now follows the BSI (5–6 word passphrases, length examples, no blanket routine changes since the January 2026 press release); 2FA statement made precise (SMS, e-mail and app codes do not stop real-time phishing, passkeys do); social engineering and CEO fraud tied to the BSI page; advanced unit adds NIS-2 duties in Germany (24 h / 72 h / 30 days, BSI pages) and an evidence section on awareness training. #57 narration removed.

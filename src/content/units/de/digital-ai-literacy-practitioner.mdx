@@ -5,77 +5,85 @@ level: practitioner
 title: "Digitale Werkzeuge und KI wirksam nutzen: Prompten, Prüfen und Organisieren"
 objectives:
   - Prompts mit Kontext, Aufgabe, Zielgruppe und Format schreiben, um brauchbare Entwürfe zu erhalten.
-  - KI-Ergebnisse systematisch prüfen und KI-Nutzung transparent machen, wo es verlangt ist.
+  - KI-Ergebnisse systematisch prüfen und wissen, wann KI-Nutzung offengelegt oder eingeschränkt werden muss.
   - Risiken durch Verzerrungen erkennen und gemeinsame Dateien so organisieren, dass es eine verlässliche Version gibt.
 minutes: 25
 resources:
+  - dsk-pm-ki-datenschutz-2024
+  - bsi-kuenstliche-intelligenz
+  - ec-ai-literacy-questions-answers
+  - jrc-digcomp-3-0-overview
+  - elements-of-ai
   - wikipedia-de-grosses-sprachmodell
   - wikipedia-de-halluzination-ki
-  - jrc-digcomp-framework
 status: ai-draft
 sources:
-  - title: Large language model
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Large_language_model
+  - title: AI Literacy – Questions & Answers
+    author: Europäische Kommission, AI Office
+    url: https://digital-strategy.ec.europa.eu/en/faqs/ai-literacy-questions-answers
+    usage: cited
+  - title: Pressemitteilung der DSK zur Orientierungshilfe „Künstliche Intelligenz und Datenschutz“
+    author: Datenschutzkonferenz (DSK)
+    url: https://datenschutzkonferenz-online.de/media/pm/2024_05_06_DSK_PM_OH_KI_und_Datenschutz.pdf
+    usage: cited
+  - title: "Exploring automation bias in human–AI collaboration: a review and implications for explainable AI"
+    author: Romeo, Conti
+    url: https://link.springer.com/article/10.1007/s00146-025-02422-7
+    usage: cited
+  - title: "DigComp 3.0 — European Digital Competence Framework"
+    author: Europäische Kommission, Gemeinsame Forschungsstelle (JRC)
+    url: https://joint-research-centre.ec.europa.eu/scientific-activities/key-competences-lifelong-learning/digital-competence-framework-digcomp/digcomp-30_en
+    usage: cited
+  - title: Großes Sprachmodell
+    author: Wikipedia-Autorinnen und -Autoren
+    url: https://de.wikipedia.org/wiki/Großes_Sprachmodell
     license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/deed.de
     usage: cited
-  - title: Hallucination (artificial intelligence)
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Hallucination_(artificial_intelligence)
+  - title: Halluzination (Künstliche Intelligenz)
+    author: Wikipedia-Autorinnen und -Autoren
+    url: https://de.wikipedia.org/wiki/Halluzination_(Künstliche_Intelligenz)
     license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
-    usage: cited
-  - title: Information literacy
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Information_literacy
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
-    usage: cited
-  - title: "Künstliche Intelligenz – wir bringen Ihnen die Technologie näher"
-    author: Bundesamt für Sicherheit in der Informationstechnik (BSI)
-    url: https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/Informationen-und-Empfehlungen/Technologien_sicher_gestalten/Kuenstliche-Intelligenz/kuenstliche-intelligenz_node.html
-    usage: cited
-  - title: DigComp — The Digital Competence Framework
-    author: European Commission, Joint Research Centre
-    url: https://joint-research-centre.ec.europa.eu/digcomp/digcomp-framework_en
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/deed.de
     usage: cited
 ---
 
-## Vom Nutzen zum guten Nutzen
+## Vom Nutzen der Werkzeuge zum guten Nutzen
 
-Auf diesem Niveau arbeitest du täglich mit digitalen Werkzeugen, und andere fragen dich um Hilfe. Der Unterschied zwischen „nutzen“ und „gut nutzen“ liegt in drei Gewohnheiten: Werkzeugen gute Eingaben geben, ihre Ergebnisse prüfen und Informationen so organisieren, dass sich das ganze Team darauf verlassen kann.
+Auf Fortgeschrittenen-Niveau nutzt du digitale Werkzeuge täglich, und andere fragen dich um Hilfe. Der Unterschied zwischen „nutzen“ und „gut nutzen“ liegt in drei Gewohnheiten: Werkzeugen gute Eingaben geben, ihre Ergebnisse prüfen und Informationen so ordnen, dass sich das ganze Team darauf verlassen kann.
 
 ## Gute Prompts
 
 KI-Assistenten können nur mit dem arbeiten, was du ihnen gibst. Ein brauchbarer Prompt enthält meist:
 
-- **Kontext** – worum es geht und was der Assistent wissen muss;
-- **Aufgabe** – was genau er tun soll (entwerfen, zusammenfassen, umstrukturieren, übersetzen);
-- **Zielgruppe und Ton** – wer es lesen wird;
-- **Format** – Länge, Struktur, Stichpunkte, Sprache.
+- **Kontext**: Wie ist die Situation, und was muss der Assistent wissen?
+- **Aufgabe**: Was genau soll er tun (entwerfen, zusammenfassen, umstrukturieren, übersetzen)?
+- **Zielgruppe und Ton**: Wer liest das Ergebnis?
+- **Format**: Länge, Struktur, Aufzählung, Sprache.
 
-Liefere die Fakten selbst, statt zu erwarten, dass das Werkzeug sie „weiß“. Behandle das Ergebnis dann als **ersten Entwurf**, nicht als fertiges Produkt.
+Liefere die Fakten selbst, statt das Werkzeug sie „wissen“ zu lassen. Behandle das Ergebnis dann als **ersten Entwurf**, nicht als fertiges Produkt. Bevor du Material in einen Prompt kopierst, prüfe, ob dein Unternehmen das Werkzeug für diese Art von Daten erlaubt. In Deutschland haben die Datenschutzaufsichtsbehörden eine Checkliste für Organisationen veröffentlicht, die KI-Anwendungen wie Chatbots auswählen, einführen und nutzen; sie behandelt Zweck, Transparenz, Rechte der Betroffenen und die Richtigkeit der Ergebnisse.
 
 ## Ergebnisse prüfen
 
-Zusammenfassungen können Wichtiges weglassen, Gewichtungen verschieben oder Details erfinden. Eine einfache Routine hilft: wichtige Zahlen, Namen und Daten mit der Quelle abgleichen, prüfen, ob etwas Wichtiges fehlt, und das Ergebnis einmal so lesen, wie es deine Leserinnen und Leser tun würden. Wenn dein Team oder Unternehmen es verlangt, gib an, dass KI genutzt wurde. Du bleibst verantwortlich für das, was du verschickst.
+Zusammenfassungen können wichtige Punkte weglassen, Gewichtungen verschieben oder Details erfinden. Eine einfache Routine hilft: Vergleiche wichtige Zahlen, Namen und Daten mit der Quelle, prüfe, ob etwas Wesentliches fehlt, und lies das Ergebnis einmal so, wie deine Leserschaft es läse. Plane das Prüfen als echte Arbeit ein. Ein systematisches Review von 2026 mit 35 Studien zum Automation Bias (der Neigung, maschinelle Ratschläge ohne ausreichende Prüfung zu übernehmen) fand, dass Menschen KI-Fehler seltener gedankenlos hinnehmen, wenn sie mehr Aufwand in die Prüfung stecken, und dass Erklärungen der KI allein Entscheidungen nicht verlässlich verbesserten. Verlass dich also nicht auf eine überzeugende Erklärung, sondern prüfe die Quelle.
 
-## Verzerrungen und Fairness
+## Verzerrungen, Fairness und Offenlegung
 
-LLMs lernen aus großen Mengen vorhandener Texte, die Stereotype und historische Verzerrungen enthalten können. Das ist besonders wichtig, wenn KI Entscheidungen über Menschen berührt – etwa bei Personalauswahl, Krediten oder Leistungsbeurteilung. Solche Einsätze brauchen klare Regeln, menschliche Aufsicht und die Einhaltung des Datenschutzrechts; sprich das Thema früh an.
+LLMs lernen aus großen Mengen vorhandener Texte, die Stereotype und historische Verzerrungen enthalten können. Das wiegt am schwersten, wenn KI Entscheidungen über Menschen berührt, etwa bei Bewerbungen oder Leistungsthemen. Solche Einsätze brauchen klare Regeln, menschliche Aufsicht und die Einhaltung des Datenschutzrechts; sprich das Thema früh an.
+
+Kenne die Regeln deines Arbeitgebers zur Offenlegung. Die EU-KI-Verordnung enthält außerdem Transparenzpflichten für bestimmte KI-generierte Inhalte (anwendbar seit August 2026); für alltägliche interne Entwürfe entscheiden Unternehmensregeln und berufliche Ehrlichkeit. Und denk an Artikel 4 der KI-Verordnung: Organisationen, die KI einsetzen, müssen Maßnahmen ergreifen, um die KI-Kompetenz ihrer Beschäftigten zu fördern, zugeschnitten auf Wissen und Kontext. Laut FAQ der Kommission ist kein Zertifikat nötig.
 
 ## Eine verlässliche Version
 
-Dateien wie „budget_final_v3_NEU.xlsx“ in E-Mail-Verläufen erzeugen widersprüchliche Kopien. Besser: eine gemeinsame Datei an einem vereinbarten Ort, mit Zugriffsrechten und **Versionsverlauf**. So bleiben Änderungen nachvollziehbar und die Daten geschützt.
+Dateien wie „budget_final_v3_NEU.xlsx“ in E-Mail-Verläufen erzeugen widersprüchliche Kopien. Besser: eine gemeinsame Datei an einem vereinbarten Ort, mit Zugriffsrechten und **Versionsverlauf**. So sind Änderungen nachvollziehbar und Daten geschützt.
 
-## Beispiel aus der Praxis
+## Arbeitsbeispiel
 
-Tom bereitet ein Update für den Lenkungsausschuss vor. Er gibt dem Assistenten die Fakten (Verzug, neuer Termin, nötige Entscheidung), die Zielgruppe und eine Grenze von 150 Wörtern. Der Entwurf ist gut, nennt aber an einer Stelle das falsche Datum – Tom korrigiert es, vermerkt, dass der Entwurf KI-gestützt entstand, und legt den finalen Text im gemeinsamen Projektordner ab.
+Tom bereitet eine Information für den Lenkungskreis vor. Er gibt dem Assistenten die Fakten (Verzug, neuer Termin, nötige Entscheidung), die Zielgruppe und ein Limit von 150 Wörtern. Der Entwurf ist gut, nennt aber an einer Stelle das falsche Datum. Tom korrigiert es, vermerkt wie im Team vereinbart, dass der Entwurf KI-unterstützt war, und legt den Endtext im gemeinsamen Projektordner ab.
 
 ## Das Wichtigste in Kürze
 
 - Kontext, Aufgabe, Zielgruppe, Format: die vier Teile eines brauchbaren Prompts.
-- Prüfe Fakten und Vollständigkeit immer gegen die Quelle.
-- Sei vorsichtig mit KI bei Entscheidungen über Menschen.
-- Eine gemeinsame Datei mit Versionsverlauf ist besser als zehn Anhänge.
+- Prüfe Fakten und Vollständigkeit immer gegen die Quelle und plane Zeit dafür ein.
+- Sei vorsichtig mit KI bei Entscheidungen über Menschen und halte dich an die Offenlegungsregeln deines Unternehmens.
+- Eine gemeinsame Datei mit Versionsverlauf schlägt zehn Anhänge.

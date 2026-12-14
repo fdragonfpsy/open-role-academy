@@ -5,15 +5,35 @@ level: practitioner
 title: "Working effectively with digital tools and AI: prompting, verifying and organising"
 objectives:
   - Write prompts with context, task, audience and format to get useful drafts.
-  - Verify AI output systematically and be transparent about AI use where required.
+  - Verify AI output systematically and know when AI use must be disclosed or restricted.
   - Recognise bias risks and organise shared files so there is one reliable version.
 minutes: 25
 resources:
+  - ec-ai-literacy-questions-answers
+  - dsk-pm-ki-datenschutz-2024
+  - jrc-digcomp-3-0-overview
+  - bsi-kuenstliche-intelligenz
+  - elements-of-ai
   - wikipedia-large-language-model
   - wikipedia-ai-hallucination
-  - jrc-digcomp-framework
 status: ai-draft
 sources:
+  - title: AI Literacy – Questions & Answers
+    author: European Commission, AI Office
+    url: https://digital-strategy.ec.europa.eu/en/faqs/ai-literacy-questions-answers
+    usage: cited
+  - title: Pressemitteilung der DSK zur Orientierungshilfe „Künstliche Intelligenz und Datenschutz“
+    author: Datenschutzkonferenz (DSK)
+    url: https://datenschutzkonferenz-online.de/media/pm/2024_05_06_DSK_PM_OH_KI_und_Datenschutz.pdf
+    usage: cited
+  - title: "Exploring automation bias in human–AI collaboration: a review and implications for explainable AI"
+    author: Romeo, Conti
+    url: https://link.springer.com/article/10.1007/s00146-025-02422-7
+    usage: cited
+  - title: "DigComp 3.0 — European Digital Competence Framework"
+    author: European Commission, Joint Research Centre
+    url: https://joint-research-centre.ec.europa.eu/scientific-activities/key-competences-lifelong-learning/digital-competence-framework-digcomp/digcomp-30_en
+    usage: cited
   - title: Large language model
     author: Wikipedia contributors
     url: https://en.wikipedia.org/wiki/Large_language_model
@@ -26,20 +46,6 @@ sources:
     license: CC-BY-SA-4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
     usage: cited
-  - title: Information literacy
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Information_literacy
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
-    usage: cited
-  - title: "Künstliche Intelligenz – wir bringen Ihnen die Technologie näher"
-    author: Bundesamt für Sicherheit in der Informationstechnik (BSI)
-    url: https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/Informationen-und-Empfehlungen/Technologien_sicher_gestalten/Kuenstliche-Intelligenz/kuenstliche-intelligenz_node.html
-    usage: cited
-  - title: DigComp — The Digital Competence Framework
-    author: European Commission, Joint Research Centre
-    url: https://joint-research-centre.ec.europa.eu/digcomp/digcomp-framework_en
-    usage: cited
 ---
 
 ## From using tools to using them well
@@ -50,20 +56,22 @@ At practitioner level you use digital tools daily and others ask you for help. T
 
 AI assistants can only work with what you give them. A useful prompt usually contains:
 
-- **context** — what the situation is and what the assistant needs to know;
-- **task** — what exactly it should do (draft, summarise, restructure, translate);
-- **audience and tone** — who will read it;
-- **format** — length, structure, bullet points, language.
+- **context**: what the situation is and what the assistant needs to know;
+- **task**: what exactly it should do (draft, summarise, restructure, translate);
+- **audience and tone**: who will read it;
+- **format**: length, structure, bullet points, language.
 
-Provide the facts yourself instead of asking the tool to "know" them. Then treat the result as a **first draft**, not a finished product.
+Provide the facts yourself instead of asking the tool to "know" them. Then treat the result as a **first draft**, not a finished product. Before you paste material into a prompt, check that your company allows that tool for that kind of data; in Germany, data protection authorities have published a checklist for organisations that choose, introduce and use AI applications such as chatbots, covering the purpose, transparency, the rights of the people concerned and the accuracy of results.
 
 ## Verifying output
 
-Summaries can drop important points, shift emphasis or invent details. A simple routine helps: compare key numbers, names and dates with the source; check whether anything important is missing; and read the result once as your reader would. If your team or company requires it, state that AI was used. You stay responsible for what you send.
+Summaries can drop important points, shift emphasis or invent details. A simple routine helps: compare key numbers, names and dates with the source; check whether anything important is missing; and read the result once as your reader would. Plan this checking as real work. A 2026 systematic review of 35 studies on automation bias (the tendency to accept machine advice without enough scrutiny) found that people complacently accept AI errors less often when they put more effort into verification, and that explanations from the AI alone did not reliably improve decisions. So do not trust a convincing explanation; check the source.
 
-## Bias and fairness
+## Bias, fairness and disclosure
 
-LLMs learn from large amounts of existing text, which can contain stereotypes and historical bias. This matters most when AI touches decisions about people — for example in recruiting, credit or performance topics. Such uses need clear rules, human oversight and compliance with data protection law; raise the topic early.
+LLMs learn from large amounts of existing text, which can contain stereotypes and historical bias. This matters most when AI touches decisions about people, for example in recruiting or performance topics. Such uses need clear rules, human oversight and compliance with data protection law; raise the topic early.
+
+Know your employer's rules on disclosure. The EU AI Act also contains transparency duties for certain AI-generated content (applicable since August 2026); for everyday internal drafts, company policy and professional honesty decide. And remember Article 4 of the AI Act: organisations that use AI must take measures to support their staff's AI literacy, tailored to people's knowledge and the context. No certificate is required, according to the Commission's FAQ.
 
 ## One reliable version
 
@@ -71,11 +79,11 @@ Files like "budget_final_v3_NEW.xlsx" in e-mail threads create conflicting copie
 
 ## Worked example
 
-Tom prepares a steering-committee update. He gives the assistant the facts (delay, new date, decision needed), the audience and a 150-word limit. The draft is good but states the wrong date in one place — Tom corrects it, adds a note that the draft was AI-assisted, and stores the final text in the project's shared folder.
+Tom prepares a steering-committee update. He gives the assistant the facts (delay, new date, decision needed), the audience and a 150-word limit. The draft is good but states the wrong date in one place. Tom corrects it, adds a note that the draft was AI-assisted, as his team has agreed, and stores the final text in the project's shared folder.
 
 ## Key takeaways
 
 - Context, task, audience, format: the four parts of a useful prompt.
-- Always check facts and completeness against the source.
-- Be careful with AI in decisions about people.
+- Always check facts and completeness against the source, and plan time for it.
+- Be careful with AI in decisions about people, and follow your company's disclosure rules.
 - One shared file with version history beats ten attachments.

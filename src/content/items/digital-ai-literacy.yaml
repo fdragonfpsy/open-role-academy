@@ -1,293 +1,362 @@
 competency: digital-ai-literacy
 items:
-  # ---------- foundation (950 ± 100) ----------
-  - id: dal-f-source-check
-    level: foundation
-    difficulty: 880
-    type: multi
-    stem:
-      en: You find a website with a surprising statistic you want to use in a presentation. Which checks help you judge whether it is trustworthy?
-      de: Du findest auf einer Website eine überraschende Statistik, die du in einer Präsentation verwenden möchtest. Welche Prüfungen helfen dir einzuschätzen, ob sie vertrauenswürdig ist?
-    options:
-      - en: "Who published it and what is their interest?"
-        de: "Wer hat sie veröffentlicht und welches Interesse steckt dahinter?"
-        correct: true
-      - en: "How recent is the information and is the original source named?"
-        de: "Wie aktuell ist die Information und wird die Originalquelle genannt?"
-        correct: true
-      - en: "Do other independent sources report the same?"
-        de: "Berichten andere unabhängige Quellen dasselbe?"
-        correct: true
-      - en: "Does the website have a modern, professional design?"
-        de: "Hat die Website ein modernes, professionelles Design?"
-        correct: false
-    explanation:
-      en: Publisher and purpose, date and original source, and confirmation by independent sources are core checks of information literacy. A professional design says nothing about accuracy.
-      de: Herausgeber und Zweck, Datum und Originalquelle sowie die Bestätigung durch unabhängige Quellen sind Kernprüfungen der Informationskompetenz. Ein professionelles Design sagt nichts über die Richtigkeit aus.
-    source: https://en.wikipedia.org/wiki/Information_literacy
-  - id: dal-f-llm-basics
-    level: foundation
-    difficulty: 930
-    type: single
-    stem:
-      en: How does a large language model (LLM) such as a typical AI chatbot generate its answers?
-      de: Wie erzeugt ein großes Sprachmodell (LLM), etwa ein typischer KI-Chatbot, seine Antworten?
-    options:
-      - en: "It produces likely continuations of text, based on patterns learned from large amounts of training text."
-        de: "Es erzeugt wahrscheinliche Fortsetzungen von Text auf Basis von Mustern, die es aus großen Mengen Trainingstext gelernt hat."
-        correct: true
-      - en: "It looks up answers in a verified database of facts and returns statements that editors have fact-checked."
-        de: "Es schlägt Antworten in einer geprüften Faktendatenbank nach und gibt Aussagen zurück, die Redaktionen faktengeprüft haben."
-        correct: false
-      - en: "A human expert writes the answers in real time."
-        de: "Eine Fachperson schreibt die Antworten in Echtzeit."
-        correct: false
-      - en: "It copies the first search result word for word."
-        de: "Es kopiert das erste Suchergebnis wortwörtlich."
-        correct: false
-    explanation:
-      en: LLMs are trained on large text collections and generate text by predicting what is likely to come next. That makes them fluent — but fluency is not the same as being correct.
-      de: LLMs werden mit großen Textsammlungen trainiert und erzeugen Text, indem sie vorhersagen, was wahrscheinlich als Nächstes kommt. Das macht sie sprachlich gewandt – aber Gewandtheit ist nicht dasselbe wie Richtigkeit.
-    source: https://en.wikipedia.org/wiki/Large_language_model
-  - id: dal-f-hallucination
-    level: foundation
-    difficulty: 990
-    type: single
-    stem:
-      en: An AI chatbot gives you a confident answer that includes a reference to a study. What should you do before using it?
-      de: Ein KI-Chatbot gibt dir eine selbstsichere Antwort mit Verweis auf eine Studie. Was solltest du tun, bevor du sie verwendest?
-    options:
-      - en: "Check that the study exists and says what the answer claims"
-        de: "Prüfen, ob die Studie existiert und das aussagt, was die Antwort behauptet"
-        correct: true
-      - en: "A confident tone shows that the answer is correct, so no check is needed"
-        de: "Ein selbstsicherer Ton zeigt, dass die Antwort stimmt, eine Prüfung ist überflüssig"
-        correct: false
-      - en: "Ask the chatbot whether it is sure, and trust its reply if it confirms the answer again"
-        de: "Den Chatbot fragen, ob er sicher ist, und seiner Antwort vertrauen, wenn er sie noch einmal bestätigt"
-        correct: false
-      - en: "Use the answer if it is longer than one paragraph, since detail signals research"
-        de: "Die Antwort verwenden, wenn sie länger als ein Absatz ist, weil Ausführlichkeit für Recherche spricht"
-        correct: false
-    explanation:
-      en: AI tools can "hallucinate" — produce false or invented content, including sources, presented as fact. Asking the same tool again is not an independent check; verify with the original source.
-      de: KI-Werkzeuge können „halluzinieren“ – falsche oder erfundene Inhalte, auch Quellen, als Tatsache darstellen. Dasselbe Werkzeug erneut zu fragen ist keine unabhängige Prüfung; prüfe die Originalquelle.
-    source: https://en.wikipedia.org/wiki/Hallucination_(artificial_intelligence)
-  - id: dal-f-confidential-data
-    level: foundation
-    difficulty: 1040
-    type: single
-    stem:
-      en: You want an AI chatbot to summarise a customer complaint that contains the customer's name, address and contract number. Your company has not approved any AI tool for personal data. What is the right approach?
-      de: Du möchtest eine Kundenbeschwerde von einem KI-Chatbot zusammenfassen lassen. Sie enthält Name, Adresse und Vertragsnummer. Dein Unternehmen hat kein KI-Werkzeug für personenbezogene Daten freigegeben. Was ist richtig?
-    options:
-      - en: "Do not paste the personal data; remove it or summarise yourself, and follow the company's AI policy"
-        de: "Die personenbezogenen Daten nicht einfügen; sie entfernen oder selbst zusammenfassen und die KI-Richtlinie des Unternehmens befolgen"
-        correct: true
-      - en: "Paste it — the chatbot deletes the input after the conversation anyway, so personal data is not stored or reused"
-        de: "Einfügen – der Chatbot löscht die Eingaben ohnehin nach dem Gespräch, deshalb werden personenbezogene Daten weder gespeichert noch weiterverwendet"
-        correct: false
-      - en: "Paste it, but from your private device instead of the work laptop"
-        de: "Einfügen, aber vom privaten Gerät statt vom Arbeitslaptop"
-        correct: false
-      - en: "Paste it and ask the chatbot to keep the data confidential"
-        de: "Einfügen und den Chatbot bitten, die Daten vertraulich zu behandeln"
-        correct: false
-    explanation:
-      en: Data you enter may be transmitted to and stored by the provider. Without an approved tool and a legal basis, personal and confidential data must not be entered. Ask which tools are approved.
-      de: Eingegebene Daten können an den Anbieter übertragen und dort gespeichert werden. Ohne freigegebenes Werkzeug und Rechtsgrundlage dürfen personenbezogene und vertrauliche Daten nicht eingegeben werden. Frag nach, welche Werkzeuge freigegeben sind.
-    source: https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/Informationen-und-Empfehlungen/Technologien_sicher_gestalten/Kuenstliche-Intelligenz/kuenstliche-intelligenz_node.html
-  # ---------- practitioner (1250 ± 100) ----------
-  - id: dal-p-prompt-quality
-    level: practitioner
-    difficulty: 1170
-    type: single
-    stem:
-      en: Which prompt is most likely to give a useful first draft of a project update e-mail?
-      de: Welcher Prompt liefert am wahrscheinlichsten einen brauchbaren ersten Entwurf für eine Projekt-Update-Mail?
-    options:
-      - en: "\"Write a short update e-mail to the steering committee: project X is two weeks late because of supplier delays; new date 15 May; we need a decision on the budget. Friendly, factual, max. 150 words, three bullet points.\""
-        de: "„Schreib eine kurze Update-Mail an den Lenkungsausschuss: Projekt X ist wegen Lieferverzögerungen zwei Wochen im Verzug; neuer Termin 15. Mai; wir brauchen eine Budgetentscheidung. Freundlich, sachlich, max. 150 Wörter, drei Stichpunkte.“"
-        correct: true
-      - en: "\"Write an e-mail.\""
-        de: "„Schreib eine E-Mail.“"
-        correct: false
-      - en: "\"Project update, important!!!\""
-        de: "„Projekt-Update, wichtig!!!“"
-        correct: false
-      - en: "\"Write the best e-mail ever written.\""
-        de: "„Schreib die beste E-Mail, die je geschrieben wurde.“"
-        correct: false
-    explanation:
-      en: Good prompts give context, the task, the audience and the desired format. The model can only use the facts you provide — so you still check dates and figures in the draft.
-      de: Gute Prompts nennen Kontext, Aufgabe, Zielgruppe und gewünschtes Format. Das Modell kann nur mit den Fakten arbeiten, die du lieferst – Daten und Zahlen im Entwurf prüfst du trotzdem.
-    source: https://en.wikipedia.org/wiki/Large_language_model
-  - id: dal-p-bias
-    level: practitioner
-    difficulty: 1220
-    type: single
-    stem:
-      en: A colleague wants to use an AI tool to pre-sort job applications. Which risk should be raised first?
-      de: Eine Kollegin möchte ein KI-Werkzeug nutzen, um Bewerbungen vorzusortieren. Welches Risiko sollte zuerst angesprochen werden?
-    options:
-      - en: "The tool may reproduce biases from its training data and treat groups of applicants unfairly."
-        de: "Das Werkzeug kann Verzerrungen aus seinen Trainingsdaten übernehmen und Gruppen von Bewerbenden unfair behandeln."
-        correct: true
-      - en: "The tool will be too slow for many applications."
-        de: "Das Werkzeug ist für viele Bewerbungen zu langsam."
-        correct: false
-      - en: "AI tools cannot read PDF files."
-        de: "KI-Werkzeuge können PDF-Dateien nicht lesen."
-        correct: false
-      - en: "There is no risk because a computer applies the same rules to applications and is therefore neutral and objective."
-        de: "Es gibt kein Risiko, weil ein Computer bei Bewerbungen dieselben Regeln anwendet und deshalb neutral und objektiv ist."
-        correct: false
-    explanation:
-      en: AI systems learn from data that can contain historical bias. In decisions about people this can lead to unfair outcomes, so human oversight, testing and the company's rules (and data protection law) matter.
-      de: KI-Systeme lernen aus Daten, die historische Verzerrungen enthalten können. Bei Entscheidungen über Menschen kann das zu unfairen Ergebnissen führen – deshalb sind menschliche Aufsicht, Tests und die Regeln des Unternehmens (und das Datenschutzrecht) wichtig.
-    source: https://en.wikipedia.org/wiki/Large_language_model
-  - id: dal-p-verify-workflow
-    level: practitioner
-    difficulty: 1290
-    type: multi
-    stem:
-      en: You use an AI assistant to summarise a 30-page report for your manager. Which steps make the summary reliable?
-      de: Du lässt einen 30-seitigen Bericht von einem KI-Assistenten für deine Führungskraft zusammenfassen. Welche Schritte machen die Zusammenfassung verlässlich?
-    options:
-      - en: "Compare key numbers and statements with the original report"
-        de: "Wichtige Zahlen und Aussagen mit dem Originalbericht abgleichen"
-        correct: true
-      - en: "Check whether important sections are missing or over-emphasised"
-        de: "Prüfen, ob wichtige Abschnitte fehlen oder überbetont werden"
-        correct: true
-      - en: "State that the summary was created with AI support, if your team's rules require it"
-        de: "Angeben, dass die Zusammenfassung mit KI-Unterstützung erstellt wurde, wenn die Regeln deines Teams das vorsehen"
-        correct: true
-      - en: "Send it unchanged, because summaries cannot contain errors"
-        de: "Sie unverändert verschicken, weil Zusammenfassungen keine Fehler enthalten können"
-        correct: false
-    explanation:
-      en: Summaries can drop, distort or invent details. You remain responsible for what you send — check against the source and be transparent about AI use where required.
-      de: Zusammenfassungen können Details weglassen, verzerren oder erfinden. Du bleibst für das verantwortlich, was du verschickst – prüfe gegen die Quelle und sei transparent bei der KI-Nutzung, wo es verlangt ist.
-    source: https://en.wikipedia.org/wiki/Hallucination_(artificial_intelligence)
-  - id: dal-p-file-versions
-    level: practitioner
-    difficulty: 1330
-    type: single
-    stem:
-      en: Your team keeps e-mailing attachments like "budget_final_v3_NEW.xlsx" back and forth. What is the better practice?
-      de: Dein Team schickt sich ständig Anhänge wie „budget_final_v3_NEU.xlsx“ hin und her. Was ist die bessere Praxis?
-    options:
-      - en: "Store one shared file in an agreed location with access rights and use the version history"
-        de: "Eine gemeinsame Datei an einem vereinbarten Ort mit Zugriffsrechten ablegen und den Versionsverlauf nutzen"
-        correct: true
-      - en: "Add the date and the word \"final\" to the file name"
-        de: "Dem Dateinamen das Datum und das Wort „final“ hinzufügen"
-        correct: false
-      - en: "Team members keep their own copy on their desktop and send the changed file to the others by e-mail when ready"
-        de: "Die Teammitglieder behalten ihre eigene Kopie auf dem Desktop und schicken die geänderte Datei per E-Mail an die anderen, wenn sie fertig ist"
-        correct: false
-      - en: "Print the file after changes"
-        de: "Die Datei nach Änderungen ausdrucken"
-        correct: false
-    explanation:
-      en: A single source of truth with version history avoids conflicting copies, makes changes traceable and lets you control who can access the data.
-      de: Eine einzige maßgebliche Datei mit Versionsverlauf vermeidet widersprüchliche Kopien, macht Änderungen nachvollziehbar und lässt dich steuern, wer Zugriff auf die Daten hat.
-    source: https://en.wikipedia.org/wiki/Information_literacy
-  # ---------- advanced (1550 ± 100) ----------
-  - id: dal-a-use-case-assessment
-    level: advanced
-    difficulty: 1480
-    type: multi
-    stem:
-      en: You lead a team that wants to introduce an AI tool for drafting customer replies. Which questions belong in the assessment before rollout?
-      de: Du leitest ein Team, das ein KI-Werkzeug zum Entwerfen von Kundenantworten einführen will. Welche Fragen gehören vor der Einführung in die Bewertung?
-    options:
-      - en: "Which data will be processed, where, and is that allowed under data protection rules?"
-        de: "Welche Daten werden wo verarbeitet, und ist das nach den Datenschutzregeln zulässig?"
-        correct: true
-      - en: "How will quality be checked, and who reviews replies before they are sent?"
-        de: "Wie wird die Qualität geprüft, und wer kontrolliert Antworten vor dem Versand?"
-        correct: true
-      - en: "What happens when the tool is wrong — how are errors detected and corrected?"
-        de: "Was passiert, wenn das Werkzeug falschliegt – wie werden Fehler erkannt und korrigiert?"
-        correct: true
-      - en: "How can we avoid telling customers or staff anything about the tool?"
-        de: "Wie vermeiden wir, Kundschaft oder Beschäftigten irgendetwas über das Werkzeug zu sagen?"
-        correct: false
-    explanation:
-      en: A responsible rollout covers data protection, quality assurance with human oversight and error handling. Hiding AI use undermines trust and may conflict with transparency obligations.
-      de: Eine verantwortungsvolle Einführung umfasst Datenschutz, Qualitätssicherung mit menschlicher Aufsicht und Fehlerbehandlung. KI-Nutzung zu verschleiern untergräbt Vertrauen und kann Transparenzpflichten widersprechen.
-    source: https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/Informationen-und-Empfehlungen/Technologien_sicher_gestalten/Kuenstliche-Intelligenz/kuenstliche-intelligenz_node.html
-  - id: dal-a-digcomp
-    level: advanced
-    difficulty: 1530
-    type: single
-    stem:
-      en: You want to assess and develop the digital skills of your team with a public, vendor-neutral framework. Which option fits best?
-      de: Du möchtest die digitalen Kompetenzen deines Teams mit einem öffentlichen, herstellerneutralen Rahmenwerk einschätzen und entwickeln. Welche Option passt am besten?
-    options:
-      - en: "The EU's DigComp framework with its competence areas and proficiency levels"
-        de: "Das DigComp-Rahmenwerk der EU mit seinen Kompetenzbereichen und Kompetenzstufen"
-        correct: true
-      - en: "The feature list of the office software the team currently uses, as published by the vendor in its documentation"
-        de: "Die Funktionsliste der Office-Software, die das Team derzeit nutzt, wie sie der Hersteller in seiner Dokumentation veröffentlicht"
-        correct: false
-      - en: "The number of apps installed on each laptop"
-        de: "Die Anzahl der auf jedem Laptop installierten Apps"
-        correct: false
-      - en: "A ranking of who types fastest"
-        de: "Eine Rangliste, wer am schnellsten tippt"
-        correct: false
-    explanation:
-      en: DigComp, published by the European Commission's Joint Research Centre, describes digital competence in five areas and several proficiency levels. It is widely used for self-assessment and training design.
-      de: DigComp, herausgegeben von der Gemeinsamen Forschungsstelle (JRC) der Europäischen Kommission, beschreibt digitale Kompetenz in fünf Bereichen und mehreren Kompetenzstufen. Es wird häufig für Selbsteinschätzungen und die Gestaltung von Weiterbildung genutzt.
-    source: https://joint-research-centre.ec.europa.eu/digcomp/digcomp-framework_en
-  - id: dal-a-human-oversight
-    level: advanced
-    difficulty: 1590
-    type: single
-    stem:
-      en: An AI system proposes which customer complaints are "low priority". What is the most robust way to keep humans in control?
-      de: Ein KI-System schlägt vor, welche Kundenbeschwerden „niedrige Priorität“ haben. Wie behalten Menschen am zuverlässigsten die Kontrolle?
-    options:
-      - en: "Define when humans review decisions, sample and audit outcomes regularly, and make overriding easy and documented"
-        de: "Festlegen, wann Menschen Entscheidungen prüfen, Ergebnisse regelmäßig stichprobenartig kontrollieren und Übersteuern einfach und dokumentiert ermöglichen"
-        correct: true
-      - en: "Let a person click \"approve\" on every suggestion without time to read it"
-        de: "Eine Person bei jedem Vorschlag auf „freigeben“ klicken lassen, ohne Zeit zum Lesen"
-        correct: false
-      - en: "Switch off logging to save storage"
-        de: "Die Protokollierung abschalten, um Speicher zu sparen"
-        correct: false
-      - en: "Trust the system once it has worked well for a week"
-        de: "Dem System vertrauen, sobald es eine Woche gut funktioniert hat"
-        correct: false
-    explanation:
-      en: Effective oversight needs clear review rules, monitoring of outcomes over time and a real ability to override. "Rubber-stamping" without time to review is oversight in name only, and logs are needed to detect problems.
-      de: Wirksame Aufsicht braucht klare Prüfregeln, die Beobachtung der Ergebnisse über die Zeit und eine echte Möglichkeit zum Übersteuern. Abnicken ohne Zeit zur Prüfung ist Aufsicht nur dem Namen nach, und Protokolle werden gebraucht, um Probleme zu erkennen.
-    source: https://en.wikipedia.org/wiki/Hallucination_(artificial_intelligence)
-  - id: dal-a-policy
-    level: advanced
-    difficulty: 1640
-    type: single
-    stem:
-      en: Which element is most important in a team guideline for using generative AI?
-      de: Welches Element ist in einer Team-Richtlinie für generative KI am wichtigsten?
-    options:
-      - en: "Clear rules on approved tools, which data may be entered, when results must be checked and who is responsible"
-        de: "Klare Regeln zu freigegebenen Werkzeugen, welche Daten eingegeben werden dürfen, wann Ergebnisse geprüft werden müssen und wer verantwortlich ist"
-        correct: true
-      - en: "A list of the most impressive things AI can do, so that employees know what to try first and feel motivated"
-        de: "Eine Liste der beeindruckendsten Dinge, die KI kann, damit Beschäftigte wissen, was sie zuerst ausprobieren, und motiviert sind"
-        correct: false
-      - en: "A ban on talking about AI at work"
-        de: "Ein Verbot, bei der Arbeit über KI zu sprechen"
-        correct: false
-      - en: "The personal favourite tool of the team lead"
-        de: "Das persönliche Lieblingswerkzeug der Teamleitung"
-        correct: false
-    explanation:
-      en: A practical guideline answers "which tools, which data, which checks, who is accountable". It should be updated as tools and rules change.
-      de: Eine praxistaugliche Richtlinie beantwortet „welche Werkzeuge, welche Daten, welche Prüfungen, wer ist verantwortlich“. Sie sollte aktualisiert werden, wenn sich Werkzeuge und Regeln ändern.
-    source: https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/Informationen-und-Empfehlungen/Technologien_sicher_gestalten/Kuenstliche-Intelligenz/kuenstliche-intelligenz_node.html
+- id: dal-f-source-check
+  level: foundation
+  difficulty: 880
+  type: multi
+  stem:
+    en: You find a website with a surprising statistic you want to use in a presentation. Which checks help you judge whether it is trustworthy?
+    de: Du findest auf einer Website eine überraschende Statistik, die du in einer Präsentation verwenden möchtest. Welche Prüfungen helfen dir einzuschätzen, ob sie vertrauenswürdig ist?
+  options:
+  - en: Who published it and what is their interest?
+    de: Wer hat sie veröffentlicht und welches Interesse steckt dahinter?
+    correct: true
+  - en: How recent is the information and is the original source named?
+    de: Wie aktuell ist die Information und wird die Originalquelle genannt?
+    correct: true
+  - en: Do other independent sources report the same?
+    de: Berichten andere unabhängige Quellen dasselbe?
+    correct: true
+  - en: Does the website have a modern, professional design?
+    de: Hat die Website ein modernes, professionelles Design?
+    correct: false
+  explanation:
+    en: Publisher and purpose, date and original source, and confirmation by independent sources are core checks of information literacy. A professional design says nothing about accuracy.
+    de: Herausgeber und Zweck, Datum und Originalquelle sowie die Bestätigung durch unabhängige Quellen sind Kernprüfungen der Informationskompetenz. Ein professionelles Design sagt nichts über die Richtigkeit aus.
+  source: https://en.wikipedia.org/wiki/Information_literacy
+- id: dal-f-llm-basics
+  level: foundation
+  difficulty: 930
+  type: single
+  stem:
+    en: How does a large language model (LLM) such as a typical AI chatbot generate its answers?
+    de: Wie erzeugt ein großes Sprachmodell (LLM), etwa ein typischer KI-Chatbot, seine Antworten?
+  options:
+  - en: It produces likely continuations of text, based on patterns learned from large amounts of text.
+    de: Es erzeugt wahrscheinliche Textfortsetzungen auf Basis von Mustern aus großen Textmengen.
+    correct: true
+  - en: It looks up answers in a verified database of facts and returns statements that editors have fact-checked.
+    de: Es schlägt Antworten in einer geprüften Faktendatenbank nach und gibt Aussagen zurück, die Redaktionen faktengeprüft haben.
+    correct: false
+  - en: A human expert in a service centre writes the answers in real time while you wait for the reply.
+    de: Eine Fachperson in einem Servicecenter schreibt die Antworten in Echtzeit, während du auf die Antwort wartest.
+    correct: false
+  - en: It copies the first search result word for word, adding a short introduction to make it fit.
+    de: Es kopiert das erste Suchergebnis wortwörtlich und ergänzt eine kurze Einleitung, damit es passt.
+    correct: false
+  explanation:
+    en: LLMs are trained on large text collections and generate text by predicting what is likely to come next. That makes them fluent — but fluency is not the same as being correct.
+    de: LLMs werden mit großen Textsammlungen trainiert und erzeugen Text, indem sie vorhersagen, was wahrscheinlich als Nächstes kommt. Das macht sie sprachlich gewandt – aber Gewandtheit ist nicht dasselbe wie Richtigkeit.
+  source: https://en.wikipedia.org/wiki/Large_language_model
+- id: dal-f-hallucination
+  level: foundation
+  difficulty: 990
+  type: single
+  stem:
+    en: An AI chatbot gives you a confident answer that includes a reference to a study. What should you do before using it?
+    de: Ein KI-Chatbot gibt dir eine selbstsichere Antwort mit Verweis auf eine Studie. Was solltest du tun, bevor du sie verwendest?
+  options:
+  - en: Check that the study exists and says what the answer claims
+    de: Prüfen, ob die Studie existiert und das aussagt, was die Antwort behauptet
+    correct: true
+  - en: A confident tone shows that the answer is correct, so no check is needed
+    de: Ein selbstsicherer Ton zeigt, dass die Antwort stimmt, eine Prüfung ist überflüssig
+    correct: false
+  - en: Ask the chatbot whether it is sure, and trust its reply if it confirms the answer again
+    de: Den Chatbot fragen, ob er sicher ist, und seiner Antwort vertrauen, wenn er sie noch einmal bestätigt
+    correct: false
+  - en: Use the answer if it is longer than one paragraph, since detail signals research
+    de: Die Antwort verwenden, wenn sie länger als ein Absatz ist, weil Ausführlichkeit für Recherche spricht
+    correct: false
+  explanation:
+    en: Research surveys describe hallucination as output that sounds plausible but is factually wrong, including invented sources. Asking the same tool again is not an independent check; verify with the original source.
+    de: Forschungsüberblicke beschreiben Halluzination als Ausgabe, die plausibel klingt, aber sachlich falsch ist, auch mit erfundenen Quellen. Dasselbe Werkzeug erneut zu fragen ist keine unabhängige Prüfung; prüfe die Originalquelle.
+  source: https://arxiv.org/abs/2311.05232v2
+- id: dal-f-confidential-data
+  level: foundation
+  difficulty: 1040
+  type: single
+  stem:
+    en: You want an AI chatbot to summarise a customer complaint that contains the customer's name, address and contract number. Your company has not approved any AI tool for personal data. What is the right approach?
+    de: Du möchtest eine Kundenbeschwerde von einem KI-Chatbot zusammenfassen lassen. Sie enthält Name, Adresse und Vertragsnummer. Dein Unternehmen hat kein KI-Werkzeug für personenbezogene Daten freigegeben. Was ist richtig?
+  options:
+  - en: Do not paste the personal data; remove it or summarise yourself and follow the AI policy
+    de: Die personenbezogenen Daten nicht einfügen; sie entfernen oder selbst zusammenfassen und die KI-Regeln befolgen
+    correct: true
+  - en: Paste it, because the chatbot deletes the input after the conversation, so nothing is stored or reused
+    de: Einfügen, weil der Chatbot die Eingaben nach dem Gespräch löscht und deshalb nichts gespeichert oder weiterverwendet wird
+    correct: false
+  - en: Paste it, but from your private device instead of the work laptop, so the company is not involved
+    de: Einfügen, aber vom privaten Gerät statt vom Arbeitslaptop, damit das Unternehmen nicht beteiligt ist
+    correct: false
+  - en: Paste it and ask the chatbot in the same message to keep the data strictly confidential
+    de: Einfügen und den Chatbot in derselben Nachricht bitten, die Daten streng vertraulich zu behandeln
+    correct: false
+  explanation:
+    en: Data you enter may be processed by the provider outside your company's control, and your employer is responsible for how personal data is processed. Asking the chatbot to keep it confidential changes nothing, and a private device makes it worse. Ask which tools are approved.
+    de: Eingegebene Daten können beim Anbieter außerhalb der Kontrolle deines Unternehmens verarbeitet werden, und dein Arbeitgeber ist dafür verantwortlich, wie personenbezogene Daten verarbeitet werden. Die Bitte an den Chatbot um Vertraulichkeit ändert nichts, und ein privates Gerät macht es schlimmer. Frag nach, welche Werkzeuge freigegeben sind.
+  source: https://datenschutzkonferenz-online.de/media/pm/2024_05_06_DSK_PM_OH_KI_und_Datenschutz.pdf
+- id: dal-f-ai-literacy-duty
+  level: foundation
+  difficulty: 1040
+  type: single
+  stem:
+    en: Your company has rolled out an AI chatbot to all staff, but nobody has explained its limits. In the EU, what does Article 4 of the AI Act expect from the company?
+    de: Dein Unternehmen hat allen Beschäftigten einen KI-Chatbot bereitgestellt, aber niemand hat seine Grenzen erklärt. Was erwartet Artikel 4 der EU-KI-Verordnung vom Unternehmen?
+  options:
+  - en: Take measures that support the AI literacy of the people who use the tool, fitted to their knowledge and the context
+    de: Maßnahmen ergreifen, die die KI-Kompetenz der Nutzenden fördern, passend zu ihrem Wissen und zum Kontext
+    correct: true
+  - en: Give every employee an AI certificate before they may use any tool, issued after a standard exam
+    de: Jeder oder jedem Beschäftigten ein KI-Zertifikat nach einer Standardprüfung ausstellen, bevor ein Werkzeug genutzt werden darf
+    correct: false
+  - en: Nothing, because the duty applies to the chatbot's provider, which has to explain its own product
+    de: Nichts, denn die Pflicht trifft den Anbieter des Chatbots, der sein eigenes Produkt erklären muss
+    correct: false
+  - en: Publish the chatbot's source code so that staff can understand how it works
+    de: Den Quellcode des Chatbots veröffentlichen, damit Beschäftigte verstehen, wie er funktioniert
+    correct: false
+  explanation:
+    en: Article 4 applies to providers and deployers of AI systems. According to the Commission's FAQ no certificate is required; the measures should reflect people's technical knowledge, experience and the context of use. The article was amended by the 2026 AI Omnibus, so check the current text.
+    de: Artikel 4 gilt für Anbieter und Betreiber von KI-Systemen. Laut FAQ der Kommission ist kein Zertifikat nötig; die Maßnahmen sollen technisches Wissen, Erfahrung und Nutzungskontext berücksichtigen. Der Artikel wurde durch den KI-Omnibus 2026 geändert, prüfe also den aktuellen Text.
+  source: https://digital-strategy.ec.europa.eu/en/faqs/ai-literacy-questions-answers
+- id: dal-p-prompt-quality
+  level: practitioner
+  difficulty: 1170
+  type: single
+  stem:
+    en: Which prompt is most likely to give a useful first draft of a project update e-mail?
+    de: Welcher Prompt liefert am wahrscheinlichsten einen brauchbaren ersten Entwurf für eine Projekt-Update-Mail?
+  options:
+  - en: '"Write a short update e-mail to the steering committee: project X is two weeks late because of supplier delays; new date 15 May; we need a budget decision. Friendly, factual, max. 150 words."'
+    de: '„Schreib eine kurze Update-Mail an den Lenkungsausschuss: Projekt X ist wegen Lieferverzögerungen zwei Wochen im Verzug; neuer Termin 15. Mai; wir brauchen eine Budgetentscheidung. Freundlich, sachlich, max. 150 Wörter.“'
+    correct: true
+  - en: '"Write an e-mail to the steering committee about the project update and make it sound professional, convincing and clear."'
+    de: „Schreib eine E-Mail an den Lenkungsausschuss zum Projekt-Update und lass sie professionell, überzeugend und klar klingen.“
+    correct: false
+  - en: '"Project update for the steering committee, important, please write something good about the delay and the decision."'
+    de: „Projekt-Update für den Lenkungsausschuss, wichtig, bitte schreib etwas Gutes zur Verzögerung und zur Entscheidung.“
+    correct: false
+  - en: '"Write the best e-mail ever written about our project, as a senior consultant would write it."'
+    de: „Schreib die beste E-Mail, die je über unser Projekt geschrieben wurde, so wie es eine erfahrene Beraterin täte.“
+    correct: false
+  explanation:
+    en: Good prompts give context, the task, the audience and the desired format. The model can only use the facts you provide — so you still check dates and figures in the draft.
+    de: Gute Prompts nennen Kontext, Aufgabe, Zielgruppe und gewünschtes Format. Das Modell kann nur mit den Fakten arbeiten, die du lieferst – Daten und Zahlen im Entwurf prüfst du trotzdem.
+  source: https://en.wikipedia.org/wiki/Large_language_model
+- id: dal-p-bias
+  level: practitioner
+  difficulty: 1220
+  type: single
+  stem:
+    en: A colleague wants to use an AI tool to pre-sort job applications. Which risk should be raised first?
+    de: Eine Kollegin möchte ein KI-Werkzeug nutzen, um Bewerbungen vorzusortieren. Welches Risiko sollte zuerst angesprochen werden?
+  options:
+  - en: The tool may reproduce biases from its training data and treat groups of applicants unfairly.
+    de: Das Werkzeug kann Verzerrungen aus seinen Trainingsdaten übernehmen und Gruppen von Bewerbenden unfair behandeln.
+    correct: true
+  - en: The tool will be too slow when several hundred applications arrive within a short period of time.
+    de: Das Werkzeug ist zu langsam, wenn innerhalb kurzer Zeit mehrere hundert Bewerbungen eingehen.
+    correct: false
+  - en: AI tools cannot read documents in PDF format, which is how most applications are submitted.
+    de: KI-Werkzeuge können keine Dokumente im PDF-Format lesen, in dem die meisten Bewerbungen eingehen.
+    correct: false
+  - en: There is no risk, since a computer applies identical rules to every application and is neutral.
+    de: Es gibt kein Risiko, da ein Computer auf jede Bewerbung identische Regeln anwendet und neutral ist.
+    correct: false
+  explanation:
+    en: AI systems learn from data that can contain historical bias. In decisions about people this can lead to unfair outcomes, so human oversight, testing and the company's rules (and data protection law) matter.
+    de: KI-Systeme lernen aus Daten, die historische Verzerrungen enthalten können. Bei Entscheidungen über Menschen kann das zu unfairen Ergebnissen führen – deshalb sind menschliche Aufsicht, Tests und die Regeln des Unternehmens (und das Datenschutzrecht) wichtig.
+  source: https://en.wikipedia.org/wiki/Large_language_model
+- id: dal-p-chatbot-customer-mail
+  level: practitioner
+  difficulty: 1270
+  type: single
+  stem:
+    en: A colleague wants to paste customer e-mails into a free public chatbot to summarise them faster. What should you suggest first?
+    de: Ein Kollege möchte Kunden-E-Mails in einen kostenlosen öffentlichen Chatbot einfügen, um sie schneller zusammenzufassen. Was solltest du zuerst vorschlagen?
+  options:
+  - en: Check whether the company has approved a tool for this kind of data, and use that tool or none
+    de: Klären, ob das Unternehmen ein Werkzeug für diese Art von Daten freigegeben hat, und dieses nutzen oder keines
+    correct: true
+  - en: Go ahead, because the summary is for internal use and internal use is outside data protection rules
+    de: Weitermachen, denn die Zusammenfassung ist für den internen Gebrauch, und interne Nutzung fällt nicht unter den Datenschutz
+    correct: false
+  - en: Go ahead after replacing the customer's first name with an initial, which is enough to make the text anonymous
+    de: Weitermachen, nachdem der Vorname der Kundschaft durch einen Initial ersetzt wurde, was den Text ausreichend anonymisiert
+    correct: false
+  - en: Go ahead, but ask the chatbot to forget the content once the summary is done
+    de: Weitermachen, aber den Chatbot bitten, den Inhalt nach der Zusammenfassung zu vergessen
+    correct: false
+  explanation:
+    en: In Germany the data protection authorities expect controllers to choose, introduce and use AI applications deliberately, with attention to purpose, transparency, data subject rights and accuracy. Whether personal data may go into a tool is decided by the company, not by the individual; removing a first name rarely anonymises a customer e-mail.
+    de: In Deutschland erwarten die Datenschutzaufsichtsbehörden, dass Verantwortliche KI-Anwendungen bewusst auswählen, einführen und nutzen, mit Blick auf Zweck, Transparenz, Betroffenenrechte und Richtigkeit. Ob personenbezogene Daten in ein Werkzeug dürfen, entscheidet das Unternehmen, nicht die einzelne Person; ein ersetzter Vorname anonymisiert eine Kunden-E-Mail kaum.
+  source: https://datenschutzkonferenz-online.de/media/pm/2024_05_06_DSK_PM_OH_KI_und_Datenschutz.pdf
+- id: dal-p-verify-workflow
+  level: practitioner
+  difficulty: 1290
+  type: multi
+  stem:
+    en: You use an AI assistant to summarise a 30-page report for your manager. Which steps make the summary reliable?
+    de: Du lässt einen 30-seitigen Bericht von einem KI-Assistenten für deine Führungskraft zusammenfassen. Welche Schritte machen die Zusammenfassung verlässlich?
+  options:
+  - en: Compare key numbers and statements with the original report
+    de: Wichtige Zahlen und Aussagen mit dem Originalbericht abgleichen
+    correct: true
+  - en: Check whether important sections are missing or over-emphasised
+    de: Prüfen, ob wichtige Abschnitte fehlen oder überbetont werden
+    correct: true
+  - en: State that the summary was created with AI support, if your team's rules require it
+    de: Angeben, dass die Zusammenfassung mit KI-Unterstützung erstellt wurde, wenn die Regeln deines Teams das vorsehen
+    correct: true
+  - en: Send it unchanged, because summaries cannot contain errors
+    de: Sie unverändert verschicken, weil Zusammenfassungen keine Fehler enthalten können
+    correct: false
+  explanation:
+    en: Summaries can drop, distort or invent details. You remain responsible for what you send — check against the source and be transparent about AI use where required.
+    de: Zusammenfassungen können Details weglassen, verzerren oder erfinden. Du bleibst für das verantwortlich, was du verschickst – prüfe gegen die Quelle und sei transparent bei der KI-Nutzung, wo es verlangt ist.
+  source: https://en.wikipedia.org/wiki/Hallucination_(artificial_intelligence)
+- id: dal-p-file-versions
+  level: practitioner
+  difficulty: 1330
+  type: single
+  stem:
+    en: Your team keeps e-mailing attachments like "budget_final_v3_NEW.xlsx" back and forth. What is the better practice?
+    de: Dein Team schickt sich ständig Anhänge wie „budget_final_v3_NEU.xlsx“ hin und her. Was ist die bessere Praxis?
+  options:
+  - en: Store one shared file in an agreed location with access rights and use the version history
+    de: Eine gemeinsame Datei an einem vereinbarten Ort mit Zugriffsrechten ablegen und den Versionsverlauf nutzen
+    correct: true
+  - en: Add the date and the word "final" to the file name
+    de: Dem Dateinamen das Datum und das Wort „final“ hinzufügen
+    correct: false
+  - en: Team members keep their own copy on their desktop and send the changed file to the others by e-mail when ready
+    de: Die Teammitglieder behalten ihre eigene Kopie auf dem Desktop und schicken die geänderte Datei per E-Mail an die anderen, wenn sie fertig ist
+    correct: false
+  - en: Print the file after changes
+    de: Die Datei nach Änderungen ausdrucken
+    correct: false
+  explanation:
+    en: A single source of truth with version history avoids conflicting copies, makes changes traceable and lets you control who can access the data.
+    de: Eine einzige maßgebliche Datei mit Versionsverlauf vermeidet widersprüchliche Kopien, macht Änderungen nachvollziehbar und lässt dich steuern, wer Zugriff auf die Daten hat.
+  source: https://en.wikipedia.org/wiki/Information_literacy
+- id: dal-a-use-case-assessment
+  level: advanced
+  difficulty: 1480
+  type: multi
+  stem:
+    en: You lead a team that wants to introduce an AI tool for drafting customer replies. Which questions belong in the assessment before rollout?
+    de: Du leitest ein Team, das ein KI-Werkzeug zum Entwerfen von Kundenantworten einführen will. Welche Fragen gehören vor der Einführung in die Bewertung?
+  options:
+  - en: Which data will be processed, where, and is that allowed under data protection rules?
+    de: Welche Daten werden wo verarbeitet, und ist das nach den Datenschutzregeln zulässig?
+    correct: true
+  - en: How will quality be checked, and who reviews replies before they are sent?
+    de: Wie wird die Qualität geprüft, und wer kontrolliert Antworten vor dem Versand?
+    correct: true
+  - en: What happens when the tool is wrong — how are errors detected and corrected?
+    de: Was passiert, wenn das Werkzeug falschliegt – wie werden Fehler erkannt und korrigiert?
+    correct: true
+  - en: How can we avoid telling customers or staff anything about the tool?
+    de: Wie vermeiden wir, Kundschaft oder Beschäftigten irgendetwas über das Werkzeug zu sagen?
+    correct: false
+  explanation:
+    en: A responsible rollout covers data protection, quality assurance with human oversight and error handling. Hiding AI use undermines trust and may conflict with transparency obligations.
+    de: Eine verantwortungsvolle Einführung umfasst Datenschutz, Qualitätssicherung mit menschlicher Aufsicht und Fehlerbehandlung. KI-Nutzung zu verschleiern untergräbt Vertrauen und kann Transparenzpflichten widersprechen.
+  source: https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/Informationen-und-Empfehlungen/Technologien_sicher_gestalten/Kuenstliche-Intelligenz/kuenstliche-intelligenz_node.html
+- id: dal-a-digcomp
+  level: advanced
+  difficulty: 1500
+  type: single
+  stem:
+    en: You plan the digital skills development of your team with the EU framework DigComp 3.0. Which statement about the framework is accurate?
+    de: Du planst die Entwicklung der digitalen Kompetenzen deines Teams mit dem EU-Rahmen DigComp 3.0. Welche Aussage über den Rahmen ist zutreffend?
+  options:
+  - en: It has five competence areas and 21 competences with four proficiency levels, and AI is built into all competences
+    de: Er hat fünf Kompetenzbereiche und 21 Kompetenzen mit vier Kompetenzstufen, und KI ist in alle Kompetenzen integriert
+    correct: true
+  - en: It is a vendor certification with a fixed exam and a pass mark for each software product used by the team
+    de: Er ist eine Herstellerzertifizierung mit fester Prüfung und Bestehensgrenze für jedes vom Team genutzte Softwareprodukt
+    correct: false
+  - en: It covers AI in a separate sixth area, so general digital competences can be assessed without any AI content
+    de: Er behandelt KI in einem eigenen sechsten Bereich, sodass allgemeine digitale Kompetenzen ganz ohne KI-Inhalte bewertet werden können
+    correct: false
+  - en: It is a technical standard for IT specialists on how to build and test AI systems for companies in the EU
+    de: Er ist ein technischer Standard für IT-Fachleute dazu, wie KI-Systeme für Unternehmen in der EU gebaut und getestet werden
+    correct: false
+  explanation:
+    en: DigComp 3.0 (JRC, November 2025) describes digital competence in five areas with 21 competences and four proficiency levels (Basic to Highly advanced) and integrates AI knowledge, skills and attitudes across all competences. It is a vendor-neutral reference for self-assessment and training plans, not a certification or technical standard.
+    de: DigComp 3.0 (JRC, November 2025) beschreibt digitale Kompetenz in fünf Bereichen mit 21 Kompetenzen und vier Kompetenzstufen (Basic bis Highly advanced) und integriert KI-Wissen, -Fertigkeiten und -Einstellungen in alle Kompetenzen. Er ist ein herstellerneutraler Bezugsrahmen für Selbsteinschätzung und Schulungspläne, keine Zertifizierung und kein technischer Standard.
+  source: https://joint-research-centre.ec.europa.eu/scientific-activities/key-competences-lifelong-learning/digital-competence-framework-digcomp/digcomp-30_en
+- id: dal-a-human-oversight
+  level: advanced
+  difficulty: 1590
+  type: single
+  stem:
+    en: Your team reviews AI-proposed priorities for customer complaints. After a month the reviewers approve 99% of suggestions within seconds, and an audit finds several wrong ones that were approved. Which change is best supported by research on automation bias?
+    de: Dein Team prüft von der KI vorgeschlagene Prioritäten für Kundenbeschwerden. Nach einem Monat geben die Prüfenden 99 % der Vorschläge binnen Sekunden frei, und ein Audit findet mehrere falsche, die freigegeben wurden. Welche Änderung wird durch die Forschung zu Automation Bias am besten gestützt?
+  options:
+  - en: 'Make review a real task: time and evidence to check, independent judgement before the AI answer where practical, sampling and logs'
+    de: 'Die Prüfung zu einer echten Aufgabe machen: Zeit und Belege zum Prüfen, wo praktikabel eigenes Urteil vor der KI-Antwort, Stichproben und Protokolle'
+    correct: true
+  - en: Add a longer AI explanation to every suggestion, since explanations reliably help reviewers spot errors
+    de: Jedem Vorschlag eine längere KI-Erklärung beifügen, da Erklärungen den Prüfenden verlässlich helfen, Fehler zu erkennen
+    correct: false
+  - en: Remind reviewers in a message that they are personally accountable, because accountability messages fix the habit
+    de: Die Prüfenden per Nachricht daran erinnern, dass sie persönlich verantwortlich sind, weil Hinweise zur Verantwortung die Gewohnheit beheben
+    correct: false
+  - en: Accept the 99% as proof that the system is reliable and reduce reviews to save the team's time
+    de: Die 99 % als Beleg für die Verlässlichkeit des Systems werten und die Prüfungen reduzieren, um Zeit des Teams zu sparen
+    correct: false
+  explanation:
+    en: A 2026 systematic review of 35 studies found that more verification effort reduces complacency toward AI errors, while explanations do not reliably improve accuracy and accountability messages did not significantly change verification effort. A near-100% approval rate in seconds is a warning sign of rubber-stamping, not proof of quality.
+    de: Ein systematisches Review von 2026 mit 35 Studien fand, dass mehr Prüfaufwand die Bequemlichkeit gegenüber KI-Fehlern verringert, Erklärungen die Genauigkeit aber nicht verlässlich verbessern und Hinweise auf Verantwortlichkeit den Prüfaufwand nicht signifikant veränderten. Eine fast hundertprozentige Freigabe in Sekunden ist ein Warnzeichen für Abnicken, kein Qualitätsbeleg.
+  source: https://link.springer.com/article/10.1007/s00146-025-02422-7
+- id: dal-a-art4-response
+  level: advanced
+  difficulty: 1620
+  type: single
+  stem:
+    en: 'A manager says: "Article 4 of the AI Act means every employee needs an AI certificate before using any AI tool." You work in an EU company that uses AI tools. What is the best response?'
+    de: 'Eine Führungskraft sagt: „Artikel 4 der KI-Verordnung bedeutet, dass jede oder jeder Beschäftigte ein KI-Zertifikat braucht, bevor ein KI-Werkzeug genutzt wird.“ Du arbeitest in einem EU-Unternehmen, das KI-Werkzeuge einsetzt. Was ist die beste Antwort?'
+  options:
+  - en: No certificate is required; plan risk-based measures that fit roles, prior knowledge and the tools used, and document them
+    de: Ein Zertifikat ist nicht nötig; risikobasierte Maßnahmen planen, die zu Rollen, Vorwissen und genutzten Werkzeugen passen, und sie dokumentieren
+    correct: true
+  - en: Agree, since the article sets one exam that all staff must pass by the date from which national authorities supervise it
+    de: Zustimmen, denn der Artikel verlangt eine einheitliche Prüfung, die alle Beschäftigten bis zum Beginn der behördlichen Aufsicht bestehen müssen
+    correct: false
+  - en: Do nothing for now, since the article only applies to companies that build AI systems and sell them to others
+    de: Vorerst nichts tun, denn der Artikel betrifft nur Unternehmen, die KI-Systeme bauen und an andere verkaufen
+    correct: false
+  - en: Limit training to the IT team, because AI literacy is a technical topic and other staff only use the tools
+    de: Schulungen auf das IT-Team beschränken, denn KI-Kompetenz ist ein technisches Thema und die übrigen Beschäftigten nutzen die Werkzeuge nur
+    correct: false
+  explanation:
+    en: Per the Commission's FAQ, Article 4 applies to providers and deployers, covers staff and others using AI on their behalf, requires no certificate and expects a risk-based approach adapted to knowledge, experience and context; supervision by national authorities starts in August 2026. The article was amended by the 2026 AI Omnibus, so check the current wording.
+    de: Laut FAQ der Kommission gilt Artikel 4 für Anbieter und Betreiber, erfasst Beschäftigte und andere, die in ihrem Auftrag KI nutzen, verlangt kein Zertifikat und erwartet einen risikobasierten, an Wissen, Erfahrung und Kontext angepassten Ansatz; die Aufsicht der nationalen Behörden beginnt im August 2026. Der Artikel wurde durch den KI-Omnibus 2026 geändert, prüfe also den aktuellen Wortlaut.
+  source: https://digital-strategy.ec.europa.eu/en/faqs/ai-literacy-questions-answers
+- id: dal-a-policy
+  level: advanced
+  difficulty: 1640
+  type: single
+  stem:
+    en: Which element is most important in a team guideline for using generative AI?
+    de: Welches Element ist in einer Team-Richtlinie für generative KI am wichtigsten?
+  options:
+  - en: Clear rules on approved tools, which data may be entered, when results must be checked and who is responsible
+    de: Klare Regeln zu freigegebenen Werkzeugen, zu erlaubten Daten, zu Prüfpflichten und zur Verantwortung
+    correct: true
+  - en: A list of the most impressive things AI can do, so that staff know what to try first and feel motivated to use it
+    de: Eine Liste der beeindruckendsten Dinge, die KI kann, damit Beschäftigte wissen, was sie zuerst ausprobieren, und motiviert sind
+    correct: false
+  - en: A rule that staff must not talk about AI at work, so that no sensitive information leaks through conversations
+    de: Eine Regel, dass Beschäftigte bei der Arbeit nicht über KI sprechen dürfen, damit keine sensiblen Informationen über Gespräche abfließen
+    correct: false
+  - en: The personal favourite tool of the team lead, which all team members must adopt from the next sprint
+    de: Das persönliche Lieblingswerkzeug der Teamleitung, das alle Teammitglieder ab dem nächsten Sprint übernehmen müssen
+    correct: false
+  explanation:
+    en: A practical guideline answers "which tools, which data, which checks, who is accountable". It should be updated as tools and rules change.
+    de: Eine praxistaugliche Richtlinie beantwortet „welche Werkzeuge, welche Daten, welche Prüfungen, wer ist verantwortlich“. Sie sollte aktualisiert werden, wenn sich Werkzeuge und Regeln ändern.
+  source: https://www.bsi.bund.de/DE/Themen/Unternehmen-und-Organisationen/Informationen-und-Empfehlungen/Kuenstliche-Intelligenz/KI.html
