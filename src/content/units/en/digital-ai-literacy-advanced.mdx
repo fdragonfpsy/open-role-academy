@@ -5,40 +5,50 @@ level: advanced
 title: "Leading digital and AI adoption: assessing use cases, governance and team skills"
 objectives:
   - Assess an AI use case for value, data, quality and risk before rollout.
-  - Set up practical team rules and effective human oversight for AI-supported work.
-  - Use a public framework such as DigComp to plan the digital skills of a team.
+  - Set up practical team rules and human oversight that works against automation bias.
+  - Plan team skills with DigComp 3.0 and meet the EU duty to support AI literacy.
 minutes: 30
 resources:
-  - jrc-digcomp-framework
+  - jrc-digcomp-3-0-overview
+  - ec-ai-literacy-questions-answers
+  - romeo-conti-2026-automation-bias-review
+  - biagini-2025-ai-literacy-slr
+  - huang-hallucination-survey
+  - bsi-kuenstliche-intelligenz
   - wikipedia-large-language-model
-  - wikipedia-ai-hallucination
 status: ai-draft
 sources:
+  - title: "DigComp 3.0 — European Digital Competence Framework"
+    author: European Commission, Joint Research Centre
+    url: https://joint-research-centre.ec.europa.eu/scientific-activities/key-competences-lifelong-learning/digital-competence-framework-digcomp/digcomp-30_en
+    usage: cited
+  - title: AI Literacy – Questions & Answers
+    author: European Commission, AI Office
+    url: https://digital-strategy.ec.europa.eu/en/faqs/ai-literacy-questions-answers
+    usage: cited
+  - title: "Exploring automation bias in human–AI collaboration: a review and implications for explainable AI"
+    author: Romeo, Conti
+    url: https://link.springer.com/article/10.1007/s00146-025-02422-7
+    usage: cited
+  - title: "Towards an AI-Literate Future: A Systematic Literature Review Exploring Education, Ethics, and Applications"
+    author: G. Biagini
+    url: https://link.springer.com/10.1007/s40593-025-00466-w
+    license: CC-BY-4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0/
+    usage: cited
+  - title: "A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions"
+    author: Lei Huang et al.
+    url: https://arxiv.org/abs/2311.05232v2
+    usage: cited
+  - title: Künstliche Intelligenz
+    author: Bundesamt für Sicherheit in der Informationstechnik (BSI)
+    url: https://www.bsi.bund.de/DE/Themen/Unternehmen-und-Organisationen/Informationen-und-Empfehlungen/Kuenstliche-Intelligenz/KI.html
+    usage: cited
   - title: Large language model
     author: Wikipedia contributors
     url: https://en.wikipedia.org/wiki/Large_language_model
     license: CC-BY-SA-4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
-    usage: cited
-  - title: Hallucination (artificial intelligence)
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Hallucination_(artificial_intelligence)
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
-    usage: cited
-  - title: Information literacy
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Information_literacy
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
-    usage: cited
-  - title: "Künstliche Intelligenz – wir bringen Ihnen die Technologie näher"
-    author: Bundesamt für Sicherheit in der Informationstechnik (BSI)
-    url: https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/Informationen-und-Empfehlungen/Technologien_sicher_gestalten/Kuenstliche-Intelligenz/kuenstliche-intelligenz_node.html
-    usage: cited
-  - title: DigComp — The Digital Competence Framework
-    author: European Commission, Joint Research Centre
-    url: https://joint-research-centre.ec.europa.eu/digcomp/digcomp-framework_en
     usage: cited
 ---
 
@@ -52,29 +62,31 @@ Before introducing an AI tool, work through a short assessment:
 
 - **Value:** Which task gets better or faster? How will you measure it?
 - **Data:** Which data will be processed, by whom and where? Is this allowed under data protection rules and company policy?
-- **Quality:** How will output be checked? What error rate is acceptable for this task?
-- **Failure:** What happens when the tool is wrong — how are errors detected, corrected and learned from?
+- **Quality:** How will output be checked? What error rate is acceptable for this task? Remember that hallucination (plausible but factually wrong output) is a known property of LLMs, which research surveys describe with taxonomies and mitigation methods but not as solved.
+- **Failure:** What happens when the tool is wrong? How are errors detected, corrected and learned from?
 - **People:** Who is affected, and are they informed?
 
-Tasks where errors are cheap and easy to spot (first drafts, internal summaries) are good starting points. Decisions about people or legally binding statements need much stricter controls.
+Tasks where errors are cheap and easy to spot (first drafts, internal summaries) are good starting points. Decisions about people or legally binding statements need much stricter controls, and some uses fall under the high-risk rules of the EU AI Act.
 
 ## Governance that works in practice
 
 A useful team guideline answers four questions: **which tools** are approved, **which data** may be entered, **when results must be checked**, and **who is accountable**. Keep it short, explain the reasons and review it when tools or rules change.
 
-**Human oversight** must be real. If a person has to approve every AI suggestion without time to read it, oversight exists only on paper. Define when humans review, sample outcomes regularly, keep logs, and make overriding the system easy and documented.
+**Human oversight** must be real. A 2026 systematic review of 35 studies on automation bias found that people are drawn to accept AI advice even when it is wrong, that more verification effort reduces this complacency, and that explanations alone do not reliably help. So design oversight around the reviewer: give time to check, make the evidence easy to see, ask for an independent judgement before showing the AI's answer where practical, sample outcomes regularly, keep logs and make overriding easy and documented. If a person must approve every AI suggestion without time to read it, oversight exists only on paper.
 
 ## Building team skills
 
-The European Commission's **DigComp** framework, published by its Joint Research Centre, describes digital competence in five competence areas with 21 competences and several proficiency levels. It is vendor-neutral and well suited for self-assessments, development conversations and training plans — including the responsible use of AI.
+**DigComp 3.0**, published by the European Commission's Joint Research Centre in November 2025, describes digital competence in five areas (information search, evaluation and management; communication and collaboration; content creation; safety, wellbeing and responsible use; problem identification and solving). It has 21 competences and four proficiency levels (Basic, Intermediate, Advanced, Highly advanced) defined by task complexity, cognitive demand and autonomy, and it integrates AI knowledge, skills and attitudes across all 21 competences. It is vendor-neutral and well suited for self-assessments, development conversations and training plans.
+
+For organisations in the EU there is also a legal reason to plan this. Article 4 of the AI Act requires providers and deployers of AI systems to take measures to support the AI literacy of their staff and others who use AI on their behalf, taking into account their knowledge, experience and the context. The Commission's FAQ states that no certificate or fixed minimum level is required, that a risk-based approach is expected and that national authorities supervise from August 2026. The article was amended by the 2026 AI Omnibus, so check the current text. A 2025 systematic review of 87 studies adds a design hint: AI literacy covers more than tool skills, including ethics and societal effects, but there is no agreed way to assess it, so define for your team what "literate" means and test it with real tasks.
 
 ## Worked example
 
-Mira, head of a service team, wants AI-drafted customer replies. She runs a four-week pilot with internal test cases, defines that every reply is reviewed before sending, removes personal data from prompts using an approved tool, and tracks quality. After the pilot she writes a one-page guideline and plans DigComp-based training for the team.
+Mira, head of a service team, wants AI-drafted customer replies. She runs a four-week pilot with internal test cases, defines that every reply is reviewed before sending (with the reviewer reading the customer's message first), removes personal data from prompts using an approved tool, and tracks quality. After the pilot she writes a one-page guideline and plans DigComp-based training for the team, documenting what was done to support their AI literacy.
 
 ## Key takeaways
 
 - Assess value, data, quality, failure and people before rollout.
 - Guidelines: tools, data, checks, accountability.
-- Oversight needs time, monitoring and a real ability to override.
-- Use public frameworks like DigComp to develop team skills.
+- Oversight needs time, evidence, monitoring and a real ability to override; automation bias is well documented.
+- Use DigComp 3.0 for team skills and document your measures to support AI literacy (EU, Article 4 AI Act).
