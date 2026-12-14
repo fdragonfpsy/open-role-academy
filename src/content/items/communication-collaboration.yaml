@@ -1,293 +1,362 @@
 competency: communication-collaboration
 items:
-  # ---------- foundation (950 ± 100) ----------
-  - id: cc-f-active-listening
-    level: foundation
-    difficulty: 880
-    type: single
-    stem:
-      en: A colleague explains a problem with a delivery. Which response shows active listening best?
-      de: Ein Kollege erklärt ein Problem mit einer Lieferung. Welche Reaktion zeigt aktives Zuhören am besten?
-    options:
-      - en: "\"So if I understand you correctly, the parts arrived but the paperwork is missing — is that right?\""
-        de: "„Wenn ich dich richtig verstehe, sind die Teile da, aber die Papiere fehlen – stimmt das?“"
-        correct: true
-      - en: "\"That happens all the time with this kind of delivery, so don't worry about it too much — we will sort it out later.\""
-        de: "„Das passiert bei solchen Lieferungen ständig, mach dir deshalb nicht zu viele Sorgen – das klären wir später.“"
-        correct: false
-      - en: "\"I had a much worse problem last week …\""
-        de: "„Ich hatte letzte Woche ein viel schlimmeres Problem …“"
-        correct: false
-      - en: "Answering e-mails while the colleague is talking"
-        de: "E-Mails beantworten, während der Kollege spricht"
-        correct: false
-    explanation:
-      en: Paraphrasing what you heard and checking it is a core technique of active listening. It shows attention and clears up misunderstandings early.
-      de: Das Gehörte mit eigenen Worten wiederzugeben und nachzufragen ist eine Kerntechnik des aktiven Zuhörens. Es zeigt Aufmerksamkeit und klärt Missverständnisse früh.
-    source: https://en.wikipedia.org/wiki/Active_listening
-  - id: cc-f-clear-email
-    level: foundation
-    difficulty: 930
-    type: multi
-    stem:
-      en: You need a decision from your manager by Friday. What makes your e-mail clear?
-      de: Du brauchst bis Freitag eine Entscheidung deiner Führungskraft. Was macht deine E-Mail klar?
-    options:
-      - en: "A subject line that names the topic and the request"
-        de: "Eine Betreffzeile, die Thema und Anliegen nennt"
-        correct: true
-      - en: "The concrete question and the deadline near the beginning"
-        de: "Die konkrete Frage und die Frist gleich am Anfang"
-        correct: true
-      - en: "The most important background in a few short sentences"
-        de: "Der wichtigste Hintergrund in wenigen kurzen Sätzen"
-        correct: true
-      - en: "The full history of the project before the question"
-        de: "Die komplette Projektgeschichte vor der eigentlichen Frage"
-        correct: false
-    explanation:
-      en: Busy readers decide quickly what to do with a message. Put the request and deadline first, add only the background they need, and make the subject line meaningful.
-      de: Viel beschäftigte Menschen entscheiden schnell, was sie mit einer Nachricht tun. Stell Anliegen und Frist an den Anfang, ergänze nur den nötigen Hintergrund und formuliere einen aussagekräftigen Betreff.
-    source: https://openstax.org/books/organizational-behavior/pages/11-introduction
-  - id: cc-f-channel-choice
-    level: foundation
-    difficulty: 980
-    type: single
-    stem:
-      en: A customer system is down right now and you need the on-call colleague immediately. Which channel is most suitable?
-      de: Ein Kundensystem ist gerade ausgefallen und du brauchst sofort die Kollegin in Rufbereitschaft. Welcher Kanal ist am besten geeignet?
-    options:
-      - en: "A phone call (followed by a short written note in the ticket)"
-        de: "Ein Anruf (danach eine kurze schriftliche Notiz im Ticket)"
-        correct: true
-      - en: "A long, detailed e-mail to the whole team, so that everyone has the information in writing"
-        de: "Eine lange, ausführliche E-Mail an das ganze Team, damit alle die Information schriftlich haben"
-        correct: false
-      - en: "A comment in a shared document"
-        de: "Ein Kommentar in einem gemeinsamen Dokument"
-        correct: false
-      - en: "A post in the monthly newsletter"
-        de: "Ein Beitrag im monatlichen Newsletter"
-        correct: false
-    explanation:
-      en: Urgent matters need a synchronous channel. Documenting the outcome in writing afterwards keeps everyone informed and makes the case traceable.
-      de: Dringendes braucht einen direkten, synchronen Kanal. Das Ergebnis danach schriftlich festzuhalten hält alle informiert und macht den Fall nachvollziehbar.
-    source: https://openstax.org/books/organizational-behavior/pages/11-introduction
-  - id: cc-f-feedback-specific
-    level: foundation
-    difficulty: 1030
-    type: single
-    stem:
-      en: Which piece of feedback is most helpful?
-      de: Welches Feedback ist am hilfreichsten?
-    options:
-      - en: "\"In today's meeting you presented the figures without the comparison to last year, so the team could not judge the trend. Could you add it next time?\""
-        de: "„Im heutigen Meeting hast du die Zahlen ohne Vorjahresvergleich gezeigt, deshalb konnte das Team den Trend nicht einschätzen. Kannst du ihn nächstes Mal ergänzen?“"
-        correct: true
-      - en: "\"Your presentations are always a bit chaotic and the team often cannot follow your line of argument, so please structure them better.\""
-        de: "„Deine Präsentationen sind immer etwas chaotisch und das Team kann deiner Argumentation oft nicht folgen, bitte strukturiere sie künftig besser, damit so etwas nicht noch einmal vorkommt und das Team nicht weiter Zeit verliert.“"
-        correct: false
-      - en: "\"Great job!\""
-        de: "„Super gemacht!“"
-        correct: false
-      - en: "\"You are not a numbers person.\""
-        de: "„Du bist halt kein Zahlenmensch.“"
-        correct: false
-    explanation:
-      en: Helpful feedback describes a concrete observation, its effect and a clear request — about behaviour, not about the person. Vague praise or labels give no direction.
-      de: Hilfreiches Feedback beschreibt eine konkrete Beobachtung, ihre Wirkung und eine klare Bitte – zum Verhalten, nicht zur Person. Pauschales Lob oder Etiketten geben keine Richtung.
-    source: https://en.wikipedia.org/wiki/Feedback
-  # ---------- practitioner (1250 ± 100) ----------
-  - id: cc-p-meeting-outcomes
-    level: practitioner
-    difficulty: 1170
-    type: multi
-    stem:
-      en: You organise a one-hour project meeting. What makes it effective?
-      de: Du organisierst ein einstündiges Projektmeeting. Was macht es wirksam?
-    options:
-      - en: "A goal and agenda shared in advance"
-        de: "Ein vorab geteiltes Ziel und eine Agenda"
-        correct: true
-      - en: "Only the people needed for the decisions are invited"
-        de: "Nur die Personen sind eingeladen, die für die Entscheidungen gebraucht werden"
-        correct: true
-      - en: "Decisions and action items with owners and dates are written down and shared"
-        de: "Entscheidungen und Aufgaben mit Verantwortlichen und Terminen werden festgehalten und geteilt"
-        correct: true
-      - en: "Everyone in the department is invited just in case"
-        de: "Vorsichtshalber wird die ganze Abteilung eingeladen"
-        correct: false
-    explanation:
-      en: Meetings are worth their cost when they have a clear purpose, the right people and documented results. Inviting everyone "just in case" wastes time and blurs responsibility.
-      de: Meetings lohnen sich, wenn sie einen klaren Zweck, die richtigen Teilnehmenden und dokumentierte Ergebnisse haben. Alle „vorsichtshalber“ einzuladen kostet Zeit und verwischt Verantwortung.
-    source: https://openstax.org/books/organizational-behavior/pages/9-introduction
-  - id: cc-p-async
-    level: practitioner
-    difficulty: 1230
-    type: single
-    stem:
-      en: Your team works in different locations and time zones and needs to agree on a document. What works best?
-      de: Dein Team arbeitet an verschiedenen Orten und in verschiedenen Zeitzonen und muss sich auf ein Dokument einigen. Was funktioniert am besten?
-    options:
-      - en: "One shared document with comments, a clear deadline for input and a named person who decides"
-        de: "Ein gemeinsames Dokument mit Kommentaren, einer klaren Frist für Rückmeldungen und einer benannten Person, die entscheidet"
-        correct: true
-      - en: "Everyone sends their edited copy by e-mail to the whole team"
-        de: "Alle schicken ihre bearbeitete Kopie per E-Mail an das ganze Team"
-        correct: false
-      - en: "Wait until everyone can join a call at the same time, however long it takes, so that nobody is left out of the discussion"
-        de: "Warten, bis alle gleichzeitig an einem Call teilnehmen können, egal wie lange es dauert, damit niemand von der Diskussion ausgeschlossen wird"
-        correct: false
-      - en: "The person who replies first decides alone without telling the others"
-        de: "Wer zuerst antwortet, entscheidet allein, ohne die anderen zu informieren"
-        correct: false
-    explanation:
-      en: Asynchronous collaboration works with one shared artefact, transparent comments, deadlines and clear decision rights. Parallel copies create conflicting versions.
-      de: Asynchrone Zusammenarbeit funktioniert mit einem gemeinsamen Arbeitsstand, transparenten Kommentaren, Fristen und klaren Entscheidungsrechten. Parallele Kopien erzeugen widersprüchliche Versionen.
-    source: https://en.wikipedia.org/wiki/Asynchronous_communication
-  - id: cc-p-disagreement
-    level: practitioner
-    difficulty: 1280
-    type: single
-    stem:
-      en: In a meeting, a colleague strongly disagrees with your proposal. What is the most constructive reaction?
-      de: In einem Meeting widerspricht eine Kollegin deinem Vorschlag heftig. Was ist die konstruktivste Reaktion?
-    options:
-      - en: "Ask what concerns are behind the objection, summarise them and look for criteria both can agree on"
-        de: "Nachfragen, welche Bedenken hinter dem Einwand stehen, sie zusammenfassen und nach Kriterien suchen, denen beide zustimmen können"
-        correct: true
-      - en: "Repeat your proposal louder until she gives up"
-        de: "Den eigenen Vorschlag lauter wiederholen, bis sie aufgibt"
-        correct: false
-      - en: "Drop your proposal immediately to avoid conflict, because a smooth relationship matters more than the result"
-        de: "Den Vorschlag sofort fallen lassen, um Konflikte zu vermeiden, weil eine reibungslose Beziehung wichtiger ist als das Ergebnis"
-        correct: false
-      - en: "Complain about her to the team afterwards"
-        de: "Sich danach beim Team über sie beschweren"
-        correct: false
-    explanation:
-      en: Disagreement about the task can improve decisions if it is handled with curiosity. Understanding the underlying concerns and agreeing on criteria turns a clash of positions into joint problem-solving.
-      de: Meinungsverschiedenheiten in der Sache können Entscheidungen verbessern, wenn man ihnen mit Neugier begegnet. Wer die Bedenken dahinter versteht und gemeinsame Kriterien vereinbart, macht aus einem Positionskampf gemeinsames Problemlösen.
-    source: https://en.wikipedia.org/wiki/Active_listening
-  - id: cc-p-receiving-feedback
-    level: practitioner
-    difficulty: 1330
-    type: single
-    stem:
-      en: You receive critical feedback on a report you are proud of. What is the most useful first step?
-      de: Du erhältst kritisches Feedback zu einem Bericht, auf den du stolz bist. Was ist der sinnvollste erste Schritt?
-    options:
-      - en: "Listen, ask clarifying questions and thank the person before deciding what to change"
-        de: "Zuhören, klärende Fragen stellen und dich bedanken, bevor du entscheidest, was du änderst"
-        correct: true
-      - en: "Explain immediately and in detail why the feedback is wrong and which facts the other person has overlooked"
-        de: "Sofort und ausführlich erklären, warum das Feedback falsch ist und welche Fakten die andere Person übersehen hat"
-        correct: false
-      - en: "Agree with everything to end the conversation quickly"
-        de: "Allem zustimmen, um das Gespräch schnell zu beenden"
-        correct: false
-      - en: "Ignore it, because you know the topic best"
-        de: "Es ignorieren, weil du das Thema am besten kennst"
-        correct: false
-    explanation:
-      en: Receiving feedback well means understanding it first; you can still decide afterwards which points to act on. Defending yourself immediately makes people less willing to give feedback next time.
-      de: Gut mit Feedback umzugehen heißt, es zuerst zu verstehen; was du davon umsetzt, kannst du danach entscheiden. Wer sich sofort verteidigt, macht andere weniger bereit, beim nächsten Mal Feedback zu geben.
-    source: https://en.wikipedia.org/wiki/Feedback
-  # ---------- advanced (1550 ± 100) ----------
-  - id: cc-a-psych-safety
-    level: advanced
-    difficulty: 1480
-    type: single
-    stem:
-      en: What does "psychological safety" in a team mean?
-      de: Was bedeutet „psychologische Sicherheit“ in einem Team?
-    options:
-      - en: "Members believe they will not be punished or humiliated for speaking up with ideas, questions, concerns or mistakes"
-        de: "Die Mitglieder sind überzeugt, dass sie nicht bestraft oder bloßgestellt werden, wenn sie Ideen, Fragen, Bedenken oder Fehler ansprechen"
-        correct: true
-      - en: "Nobody ever disagrees with anyone, because open disagreement is seen as a sign of disloyalty"
-        de: "Niemand widerspricht jemals jemandem, weil offener Widerspruch als Zeichen von Illoyalität gilt, und Entscheidungen der Leitung werden grundsätzlich ohne Rückfragen und ohne jede Diskussion im Team umgesetzt"
-        correct: false
-      - en: "Performance problems are never addressed"
-        de: "Leistungsprobleme werden nie angesprochen"
-        correct: false
-      - en: "Every team member has a permanent contract"
-        de: "Alle Teammitglieder haben einen unbefristeten Vertrag"
-        correct: false
-    explanation:
-      en: The concept, associated with researcher Amy Edmondson, is about speaking up without fear. It does not mean avoiding conflict or lowering standards — open disagreement is often a sign of it.
-      de: Das Konzept, das mit der Forscherin Amy Edmondson verbunden ist, beschreibt, ohne Angst sprechen zu können. Es bedeutet nicht, Konflikte zu vermeiden oder Ansprüche zu senken – offener Widerspruch ist oft sogar ein Zeichen dafür.
-    source: https://en.wikipedia.org/wiki/Psychological_safety
-  - id: cc-a-build-safety
-    level: advanced
-    difficulty: 1530
-    type: multi
-    stem:
-      en: As a team lead, which behaviours help to build psychological safety?
-      de: Welche Verhaltensweisen helfen dir als Teamleitung, psychologische Sicherheit aufzubauen?
-    options:
-      - en: "Openly acknowledging your own mistakes and open questions"
-        de: "Eigene Fehler und offene Fragen offen ansprechen"
-        correct: true
-      - en: "Actively inviting quieter team members to contribute"
-        de: "Zurückhaltendere Teammitglieder aktiv zu Beiträgen einladen"
-        correct: true
-      - en: "Reacting to bad news with questions about causes rather than blame"
-        de: "Auf schlechte Nachrichten mit Fragen nach Ursachen statt mit Schuldzuweisungen reagieren"
-        correct: true
-      - en: "Publicly criticising people who report problems late"
-        de: "Personen öffentlich kritisieren, die Probleme spät melden"
-        correct: false
-    explanation:
-      en: Leaders shape what is safe to say. Modelling fallibility, inviting input and responding to problems with curiosity encourage speaking up; public blame teaches people to stay silent.
-      de: Führungskräfte prägen, was man gefahrlos sagen kann. Eigene Fehlbarkeit zeigen, Beiträge einladen und auf Probleme mit Neugier reagieren ermutigt zum Sprechen; öffentliche Schuldzuweisungen lehren Schweigen.
-    source: https://en.wikipedia.org/wiki/Psychological_safety
-  - id: cc-a-hybrid-meetings
-    level: advanced
-    difficulty: 1590
-    type: single
-    stem:
-      en: In your hybrid meetings, remote participants rarely speak. Which measure addresses this most directly?
-      de: In deinen hybriden Meetings melden sich Teilnehmende aus der Ferne kaum zu Wort. Welche Maßnahme setzt am direktesten an?
-    options:
-      - en: "Structure turns (e.g. remote participants first), use a shared chat/document for input and give everyone equal audio and video quality"
-        de: "Wortbeiträge strukturieren (z. B. Remote-Teilnehmende zuerst), einen gemeinsamen Chat oder ein Dokument für Beiträge nutzen und allen gleiche Ton- und Bildqualität geben"
-        correct: true
-      - en: "Ask remote participants to turn their cameras off to save bandwidth"
-        de: "Remote-Teilnehmende bitten, die Kamera auszuschalten, um Bandbreite zu sparen, und Fragen aus dem Raum zuerst und ausführlich beantworten, weil sie dort leichter zu hören sind"
-        correct: false
-      - en: "Make decisions in the room after the call ends"
-        de: "Entscheidungen nach dem Ende des Calls im Raum treffen"
-        correct: false
-      - en: "Stop inviting remote colleagues"
-        de: "Remote-Kolleginnen und -Kollegen nicht mehr einladen"
-        correct: false
-    explanation:
-      en: Hybrid settings favour people in the room. Deliberate facilitation — turn-taking, parallel written input and equal technical conditions — gives everyone a fair voice. Decisions made after the call exclude people.
-      de: Hybride Formate bevorzugen Anwesende im Raum. Bewusste Moderation – Reihenfolge der Wortbeiträge, parallele schriftliche Beiträge und gleiche technische Bedingungen – gibt allen eine faire Stimme. Entscheidungen nach dem Call schließen Menschen aus.
-    source: https://openstax.org/books/organizational-behavior/pages/9-introduction
-  - id: cc-a-cross-functional
-    level: advanced
-    difficulty: 1640
-    type: single
-    stem:
-      en: Two departments keep blaming each other for delays in a shared process. What is the best first step for you as the person coordinating both?
-      de: Zwei Abteilungen geben sich gegenseitig die Schuld an Verzögerungen in einem gemeinsamen Prozess. Was ist dein bester erster Schritt als Person, die beide koordiniert?
-    options:
-      - en: "Bring both sides together to map the process, agree on facts and define shared goals and hand-over rules"
-        de: "Beide Seiten zusammenbringen, den Prozess gemeinsam darstellen, sich auf Fakten einigen und gemeinsame Ziele sowie Übergaberegeln festlegen"
-        correct: true
-      - en: "Decide which department is right and announce it by e-mail"
-        de: "Entscheiden, welche Abteilung recht hat, und es per E-Mail verkünden"
-        correct: false
-      - en: "Wait until the conflict resolves itself, since involving management would only make it worse"
-        de: "Warten, bis sich der Konflikt von selbst löst, da ein Einbeziehen der Führung ihn nur verschlimmern würde"
-        correct: false
-      - en: "Talk to each department separately and tell each that the other is at fault"
-        de: "Mit jeder Abteilung einzeln sprechen und jeder sagen, die andere sei schuld"
-        correct: false
-    explanation:
-      en: Intergroup conflict often comes from different goals and unclear interfaces. A shared view of the process, agreed facts and common goals shift the discussion from blame to improvement.
-      de: Konflikte zwischen Gruppen entstehen oft aus unterschiedlichen Zielen und unklaren Schnittstellen. Ein gemeinsames Bild des Prozesses, abgestimmte Fakten und gemeinsame Ziele verlagern die Diskussion von Schuld zu Verbesserung.
-    source: https://openstax.org/books/organizational-behavior/pages/9-introduction
+- id: cc-f-active-listening
+  level: foundation
+  difficulty: 880
+  type: single
+  stem:
+    en: A colleague explains a problem with a delivery. Which response shows active listening best?
+    de: Eine Kollegin schildert ein Problem mit einer Lieferung. Welche Reaktion zeigt aktives Zuhören am besten?
+  options:
+  - en: '"So the parts arrived, but the paperwork is missing — is that right?"'
+    de: „Die Teile sind also angekommen, aber die Papiere fehlen – stimmt das?“
+    correct: true
+  - en: '"I had the same problem last year, and what I did back then was to call the supplier right away."'
+    de: „Dasselbe Problem hatte ich letztes Jahr, und ich habe damals sofort den Lieferanten angerufen.“
+    correct: false
+  - en: '"Just send the supplier a complaint and put the head of logistics in copy to speed things up."'
+    de: „Schick dem Lieferanten einfach eine Beschwerde und setz die Logistikleitung in Kopie, das beschleunigt es.“
+    correct: false
+  - en: Nodding while you read your e-mails, so that she sees you are following the story.
+    de: Nicken, während du deine E-Mails liest, damit sie sieht, dass du der Schilderung folgst.
+    correct: false
+  explanation:
+    en: Paraphrasing what you heard and checking it is a core technique of active listening. It shows attention and clears up misunderstandings early. Offering your own story or a quick fix before the other person has finished, or splitting your attention, does the opposite.
+    de: Das Gehörte mit eigenen Worten wiederzugeben und abzusichern, ist eine Kerntechnik des aktiven Zuhörens. Es zeigt Aufmerksamkeit und räumt Missverständnisse früh aus. Die eigene Geschichte oder eine schnelle Lösung anzubieten, bevor die andere Person fertig ist, oder die Aufmerksamkeit zu teilen, bewirkt das Gegenteil.
+  source: https://en.wikipedia.org/wiki/Active_listening
+- id: cc-f-clear-email
+  level: foundation
+  difficulty: 920
+  type: single
+  stem:
+    en: You need a decision from your manager by Friday. What makes your e-mail clear?
+    de: Du brauchst bis Freitag eine Entscheidung deiner Führungskraft. Was macht deine E-Mail klar?
+  options:
+  - en: A subject naming the topic and request, and the request with the deadline in the first lines
+    de: Ein Betreff mit Thema und Anliegen sowie das Anliegen mit der Frist in den ersten Zeilen
+    correct: true
+  - en: The full history of the project first, so that the reader has all the context before the question comes
+    de: Zuerst die ganze Projektgeschichte, damit die Leserin oder der Leser den gesamten Kontext hat, bevor die Frage kommt
+    correct: false
+  - en: A subject line such as "Question" and the request at the end of a long, detailed text for completeness
+    de: Ein Betreff wie „Frage“ und das Anliegen am Ende eines langen, ausführlichen Textes der Vollständigkeit halber
+    correct: false
+  - en: A very short message without a deadline, because a deadline could sound pushy to a manager
+    de: Eine sehr kurze Nachricht ohne Frist, weil eine Frist gegenüber einer Führungskraft fordernd klingen könnte
+    correct: false
+  explanation:
+    en: Busy readers decide quickly what to do with a message. Put the request and deadline first, add only the background they need, and make the subject line meaningful. A missing deadline leaves the reader guessing when to act.
+    de: Vielbeschäftigte Lesende entscheiden schnell, was sie mit einer Nachricht tun. Stelle Anliegen und Frist an den Anfang, ergänze nur nötigen Hintergrund und wähle einen aussagekräftigen Betreff. Fehlt die Frist, muss die Leserin oder der Leser raten, wann zu handeln ist.
+  source: https://openstax.org/books/organizational-behavior/pages/11-introduction
+- id: cc-f-channel-choice
+  level: foundation
+  difficulty: 960
+  type: single
+  stem:
+    en: A customer system is down right now and you need the on-call colleague immediately. Which channel is most suitable?
+    de: Ein Kundensystem ist gerade ausgefallen, und du brauchst sofort die Bereitschaftskollegin. Welcher Kanal ist am besten geeignet?
+  options:
+  - en: Call the on-call number, then write down what was agreed
+    de: Die Bereitschaftsnummer anrufen und danach festhalten, was vereinbart wurde
+    correct: true
+  - en: Send an e-mail marked as high importance and wait for the reply, since it leaves a written trace
+    de: Eine E-Mail mit hoher Wichtigkeit senden und auf die Antwort warten, weil sie eine schriftliche Spur hinterlässt
+    correct: false
+  - en: Post in the general team channel so that the whole team sees the problem and somebody reacts
+    de: Im allgemeinen Teamkanal posten, damit das ganze Team das Problem sieht und jemand reagiert
+    correct: false
+  - en: Open a ticket without further contact, because the ticket system will assign it by priority
+    de: Ein Ticket ohne weiteren Kontakt anlegen, weil das Ticketsystem es nach Priorität zuweist
+    correct: false
+  explanation:
+    en: Urgent matters need a synchronous channel such as a call. Documenting the outcome in writing afterwards keeps everyone informed and makes the case traceable. Asynchronous channels leave it open when somebody reads the message.
+    de: Dringende Anliegen brauchen einen synchronen Kanal wie einen Anruf. Das Ergebnis danach schriftlich festzuhalten, informiert alle und macht den Fall nachvollziehbar. Asynchrone Kanäle lassen offen, wann jemand die Nachricht liest.
+  source: https://openstax.org/books/organizational-behavior/pages/11-introduction
+- id: cc-f-feedback-specific
+  level: foundation
+  difficulty: 1000
+  type: single
+  stem:
+    en: Which piece of feedback is most helpful?
+    de: Welche Rückmeldung ist am hilfreichsten?
+  options:
+  - en: '"In today''s meeting the figures had no comparison with last year, so we could not judge the trend. Please add it next time."'
+    de: „In der Besprechung fehlte bei den Zahlen der Vorjahresvergleich, daher konnten wir den Trend nicht beurteilen. Bitte ergänze ihn beim nächsten Mal.“
+    correct: true
+  - en: '"Great job, thanks for your work on the presentation, everybody was happy with it and with you."'
+    de: „Super gemacht, danke für deine Arbeit an der Präsentation, alle waren mit ihr und mit dir zufrieden.“
+    correct: false
+  - en: '"You are a bit chaotic when you prepare presentations, and you should try to be more professional."'
+    de: „Du bist bei der Vorbereitung von Präsentationen etwas chaotisch und solltest versuchen, professioneller zu sein.“
+    correct: false
+  - en: '"The presentation could have been better, so please do better, and I will check it again next month."'
+    de: „Die Präsentation hätte besser sein können, also mach es bitte besser, ich schaue nächsten Monat wieder drauf.“
+    correct: false
+  explanation:
+    en: Helpful feedback describes a concrete observation, its effect and a clear request, about behaviour rather than the person. Praise without content, labels and general demands to do better give no direction.
+    de: Hilfreiche Rückmeldung beschreibt eine konkrete Beobachtung, ihre Wirkung und eine klare Bitte, bezogen auf Verhalten statt auf die Person. Lob ohne Inhalt, Etiketten und allgemeine Aufforderungen, es besser zu machen, geben keine Richtung.
+  source: https://en.wikipedia.org/wiki/Feedback
+- id: cc-f-feedback-evidence
+  level: foundation
+  difficulty: 1040
+  type: single
+  stem:
+    en: 'A manager says feedback is easy: "Just say ''well done'' or ''not good enough'' — people know what to do." What does a meta-analysis of 435 studies on feedback suggest?'
+    de: 'Eine Führungskraft sagt, Feedback sei einfach: „Einfach ‚gut gemacht‘ oder ‚nicht gut genug‘ sagen – die Leute wissen dann, was zu tun ist.“ Was legt eine Metaanalyse von 435 Studien zu Feedback nahe?'
+  options:
+  - en: Feedback is not one uniform treatment; how much information it contains substantially influences its impact
+    de: Feedback ist keine einheitliche Maßnahme; wie viel Information es enthält, beeinflusst seine Wirkung erheblich
+    correct: true
+  - en: Short evaluations work as well as detailed ones, because the amount of information plays no role for the effect
+    de: Kurze Bewertungen wirken genauso gut wie ausführliche, weil die Informationsmenge für die Wirkung keine Rolle spielt
+    correct: false
+  - en: Feedback has the same effect on motivation and on learning, so one standard message fits every purpose
+    de: Feedback wirkt auf Motivation und Lernen gleich, sodass eine Standardbotschaft für jeden Zweck passt
+    correct: false
+  - en: Feedback only helps when it comes from managers, because other sources are not taken seriously
+    de: Feedback hilft nur, wenn es von Führungskräften kommt, weil andere Quellen nicht ernst genommen werden
+    correct: false
+  explanation:
+    en: 'The 2020 meta-analysis (435 studies, mostly from education) found a medium average effect (d = 0.48) with large differences: feedback cannot be treated as one thing, and information content substantially influenced the effect. Effects were also larger for cognitive and motor outcomes than for motivational and behavioural ones. It is research from education, so apply it to the workplace with care.'
+    de: 'Die Metaanalyse von 2020 (435 Studien, überwiegend aus der Bildung) fand eine mittlere durchschnittliche Wirkung (d = 0,48) mit großen Unterschieden: Feedback ist nicht eine einheitliche Maßnahme, und der Informationsgehalt beeinflusste die Wirkung erheblich. Bei kognitiven und motorischen Ergebnissen waren die Effekte größer als bei motivationalen und Verhaltensergebnissen. Die Forschung stammt aus der Bildung, übertrage sie also mit Vorsicht auf den Arbeitsplatz.'
+  source: https://pmc.ncbi.nlm.nih.gov/articles/PMC6987456/
+- id: cc-p-meeting-outcomes
+  level: practitioner
+  difficulty: 1180
+  type: single
+  stem:
+    en: You organise a one-hour project meeting. What makes it effective?
+    de: Du organisierst eine einstündige Projektbesprechung. Was macht sie wirksam?
+  options:
+  - en: A clear goal and agenda sent in advance, the people needed, and decisions with owners and dates shared the same day
+    de: Ein klares Ziel samt vorab verschickter Agenda, die nötigen Personen und Entscheidungen mit Verantwortlichen und Terminen, noch am selben Tag verschickt
+    correct: true
+  - en: Inviting the whole department just in case, so that nobody feels left out and everyone hears the news first-hand
+    de: Die ganze Abteilung vorsorglich einladen, damit sich niemand ausgeschlossen fühlt und alle die Neuigkeiten aus erster Hand hören
+    correct: false
+  - en: An open agenda that lets the discussion develop naturally, with notes written down later if anyone asks
+    de: Eine offene Agenda, bei der sich die Diskussion natürlich entwickelt, mit Notizen, die später geschrieben werden, falls jemand fragt
+    correct: false
+  - en: Presenting the status of every workstream in turn, so that everybody knows where the others stand today
+    de: Den Stand jedes Arbeitspakets der Reihe nach vortragen, damit alle wissen, wo die anderen heute stehen
+    correct: false
+  explanation:
+    en: Meetings are worth their cost when they have a clear purpose, the right people and documented results. Inviting everyone dilutes responsibility, and status rounds can often be replaced by a written update. This is common good practice rather than the result of a single study.
+    de: Besprechungen lohnen sich, wenn sie einen klaren Zweck, die richtigen Personen und dokumentierte Ergebnisse haben. Alle einzuladen verwässert Verantwortung, und Statusrunden lassen sich oft durch ein schriftliches Update ersetzen. Das ist gängige gute Praxis, nicht das Ergebnis einer einzelnen Studie.
+  source: https://openstax.org/books/organizational-behavior/pages/9-introduction
+- id: cc-p-written-outcome
+  level: practitioner
+  difficulty: 1230
+  type: single
+  stem:
+    en: A meeting ends with a verbal agreement that Ravi will update the supplier list "soon". Two weeks later nothing has happened. What would have prevented this most directly?
+    de: Eine Besprechung endet mit der mündlichen Abmachung, dass Ravi „bald“ die Lieferantenliste aktualisiert. Zwei Wochen später ist nichts geschehen. Was hätte das am direktesten verhindert?
+  options:
+  - en: A written outcome the same day naming the owner, the task and a date, shared with all participants
+    de: Ein schriftliches Ergebnis noch am selben Tag mit Verantwortlichem, Aufgabe und Termin, an alle Teilnehmenden verschickt
+    correct: true
+  - en: A longer meeting, so that the topic could be discussed in more depth before everybody left the room
+    de: Eine längere Besprechung, damit das Thema vertiefter diskutiert werden kann, bevor alle den Raum verlassen
+    correct: false
+  - en: A reminder from the manager to the whole team that agreements are binding and need to be kept
+    de: Eine Erinnerung der Führungskraft an das ganze Team, dass Abmachungen verbindlich sind und eingehalten werden müssen
+    correct: false
+  - en: A recording of the meeting, which anyone can listen to if they want to check what was agreed
+    de: Eine Aufzeichnung der Besprechung, die sich jede und jeder anhören kann, um die Abmachung nachzuprüfen
+    correct: false
+  explanation:
+    en: Vague wording ("soon") and no written record leave owner, task and date open. A short written outcome with names and dates makes agreements visible and checkable. A recording or a general reminder does not assign anything.
+    de: Vage Formulierungen („bald“) und fehlende schriftliche Festhaltung lassen Verantwortliche, Aufgabe und Termin offen. Ein kurzes schriftliches Ergebnis mit Namen und Terminen macht Abmachungen sichtbar und prüfbar. Eine Aufzeichnung oder eine allgemeine Erinnerung weist nichts zu.
+  source: https://openstax.org/books/organizational-behavior/pages/9-introduction
+- id: cc-p-async
+  level: practitioner
+  difficulty: 1270
+  type: single
+  stem:
+    en: Your team works in different locations and time zones and needs to agree on a document. What works best?
+    de: Dein Team arbeitet an verschiedenen Orten und in verschiedenen Zeitzonen und muss sich auf ein Dokument einigen. Was funktioniert am besten?
+  options:
+  - en: One shared document with comments, a deadline for input and a named decision-maker
+    de: Ein gemeinsames Dokument mit Kommentaren, einer Frist für Rückmeldungen und einer benannten entscheidenden Person
+    correct: true
+  - en: A weekly one-hour call for all twelve people at a time that suits the head office, where changes are discussed live
+    de: Ein wöchentlicher einstündiger Anruf mit allen zwölf Personen zu einer Zeit, die der Zentrale passt, in dem Änderungen live besprochen werden
+    correct: false
+  - en: Each person edits their own copy and sends it to everyone by e-mail, and the last version received counts
+    de: Jede Person bearbeitet ihre eigene Kopie und schickt sie per E-Mail an alle, und die zuletzt eingegangene Version gilt
+    correct: false
+  - en: A long reply-all thread in which everyone adds a view until a conclusion becomes visible by itself
+    de: Ein langer Antwort-an-alle-Verlauf, in dem alle ihre Sicht ergänzen, bis sich eine Schlussfolgerung von selbst zeigt
+    correct: false
+  explanation:
+    en: Asynchronous collaboration works with one shared artefact, transparent comments, deadlines and clear decision rights. Parallel copies create conflicting versions, and open reply-all threads rarely end in a decision.
+    de: Asynchrone Zusammenarbeit funktioniert mit einem gemeinsamen Arbeitsstand, transparenten Kommentaren, Fristen und klaren Entscheidungsrechten. Parallele Kopien erzeugen widersprüchliche Versionen, und offene Antwort-an-alle-Verläufe enden selten in einer Entscheidung.
+  source: https://en.wikipedia.org/wiki/Asynchronous_communication
+- id: cc-p-disagreement
+  level: practitioner
+  difficulty: 1310
+  type: single
+  stem:
+    en: In a meeting, a colleague strongly disagrees with your proposal. What is the most constructive reaction?
+    de: In einer Besprechung widerspricht ein Kollege deinem Vorschlag heftig. Was ist die konstruktivste Reaktion?
+  options:
+  - en: Ask what concerns are behind the objection, summarise them and look for criteria both sides accept
+    de: Nachfragen, welche Bedenken hinter dem Einwand stehen, sie zusammenfassen und nach Kriterien suchen, die beide Seiten akzeptieren
+    correct: true
+  - en: Repeat your arguments more clearly and with more data until the colleague has understood the proposal
+    de: Deine Argumente klarer und mit mehr Daten wiederholen, bis der Kollege den Vorschlag verstanden hat
+    correct: false
+  - en: Withdraw the proposal at once to keep the peace, and take up the topic again later in a smaller group
+    de: Den Vorschlag sofort zurückziehen, um Frieden zu halten, und das Thema später in kleinerer Runde wieder aufgreifen
+    correct: false
+  - en: Ask the manager to decide on the spot, so that the discussion does not take up more of everybody's time
+    de: Die Führungskraft bitten, sofort zu entscheiden, damit die Diskussion nicht noch mehr Zeit aller kostet
+    correct: false
+  explanation:
+    en: Disagreement about the task can improve decisions if it is handled with curiosity. Understanding the underlying concerns and agreeing on criteria (cost, risk, time) turns a clash of positions into joint problem solving. Pushing harder or giving in at once both skip that step.
+    de: Meinungsverschiedenheiten in der Sache können Entscheidungen verbessern, wenn man neugierig damit umgeht. Die dahinterliegenden Bedenken zu verstehen und sich auf Kriterien (Kosten, Risiko, Zeit) zu einigen, macht aus einem Positionskampf gemeinsame Problemlösung. Fester zu drücken oder sofort nachzugeben überspringt diesen Schritt.
+  source: https://en.wikipedia.org/wiki/Active_listening
+- id: cc-p-receiving-feedback
+  level: practitioner
+  difficulty: 1350
+  type: single
+  stem:
+    en: You receive critical feedback on a report you are proud of. What is the most useful first step?
+    de: Du erhältst kritische Rückmeldung zu einem Bericht, auf den du stolz bist. Was ist der nützlichste erste Schritt?
+  options:
+  - en: Listen, ask clarifying questions and thank the person; decide afterwards what you will change
+    de: Zuhören, Rückfragen stellen und danken; erst danach entscheiden, was du änderst
+    correct: true
+  - en: Explain at once why the report is written the way it is, so that the reviewer sees the full picture
+    de: Sofort erklären, warum der Bericht so geschrieben ist, damit die Rückmeldende das ganze Bild sieht
+    correct: false
+  - en: Accept every point without discussion and rewrite the report, to show that you take the feedback seriously
+    de: Jeden Punkt ohne Diskussion annehmen und den Bericht umschreiben, um zu zeigen, dass du die Rückmeldung ernst nimmst
+    correct: false
+  - en: Ask a colleague to confirm that the report is fine, so you can judge whether the criticism is justified
+    de: Eine Kollegin um Bestätigung bitten, dass der Bericht in Ordnung ist, um die Kritik auf Berechtigung einzuschätzen
+    correct: false
+  explanation:
+    en: Receiving feedback well means understanding it first; you can still decide afterwards which points to act on. Defending yourself immediately makes people less willing to give feedback next time, and accepting everything uncritically gives up your own judgement.
+    de: Gut mit Rückmeldung umzugehen heißt, sie zuerst zu verstehen; danach kannst du entscheiden, welche Punkte du aufgreifst. Sich sofort zu verteidigen macht Menschen weniger bereit, dir künftig Feedback zu geben, und alles unkritisch zu übernehmen gibt das eigene Urteil auf.
+  source: https://en.wikipedia.org/wiki/Feedback
+- id: cc-a-psych-safety
+  level: advanced
+  difficulty: 1480
+  type: single
+  stem:
+    en: 'A team lead says: "Our team is psychologically safe. In three years nobody has ever disagreed with me in a meeting." What is the best assessment?'
+    de: 'Eine Teamleiterin sagt: „Unser Team ist psychologisch sicher. In drei Jahren hat mir in Besprechungen nie jemand widersprochen.“ Was ist die beste Einschätzung?'
+  options:
+  - en: 'Silence may signal the opposite: safety shows in speaking up with ideas, concerns and mistakes without fear of punishment'
+    de: 'Schweigen kann das Gegenteil bedeuten: Sicherheit zeigt sich darin, Ideen, Bedenken und Fehler ohne Angst vor Strafe anzusprechen'
+    correct: true
+  - en: She is right, because psychological safety means a harmonious atmosphere in which conflicts do not occur
+    de: Sie hat recht, denn psychologische Sicherheit bedeutet eine harmonische Atmosphäre, in der Konflikte nicht auftreten
+    correct: false
+  - en: She is right, since a team without objections is one that has high standards and agrees on the way forward
+    de: Sie hat recht, denn ein Team ohne Einwände hat hohe Standards und ist sich über den Weg einig
+    correct: false
+  - en: Psychological safety cannot be assessed, because feelings of team members are private and not observable
+    de: Psychologische Sicherheit lässt sich nicht beurteilen, weil die Gefühle der Teammitglieder privat und nicht beobachtbar sind
+    correct: false
+  explanation:
+    en: 'Psychological safety, a concept associated with Amy Edmondson, is about speaking up without fear: concept analyses describe a non-punitive environment in which people take interpersonal risks, and consequences such as speaking up and reporting errors. It does not mean harmony or low standards. Three years without any disagreement is a reason to ask why, for example through anonymous input or by watching how bad news is received.'
+    de: 'Psychologische Sicherheit, ein mit Amy Edmondson verbundenes Konzept, bedeutet, ohne Angst das Wort zu ergreifen: Konzeptanalysen beschreiben ein nicht strafendes Umfeld, in dem Menschen zwischenmenschliche Risiken eingehen, mit Folgen wie Ansprechen von Problemen und Melden von Fehlern. Es bedeutet weder Harmonie noch niedrige Standards. Drei Jahre ohne Widerspruch sind ein Anlass nachzufragen, etwa durch anonyme Rückmeldungen oder indem man beobachtet, wie schlechte Nachrichten aufgenommen werden.'
+  source: https://pmc.ncbi.nlm.nih.gov/articles/PMC8685887/
+- id: cc-a-build-safety
+  level: advanced
+  difficulty: 1530
+  type: multi
+  stem:
+    en: As a team lead, which behaviours help to build psychological safety?
+    de: Welche Verhaltensweisen helfen dir als Teamleitung, psychologische Sicherheit aufzubauen?
+  options:
+  - en: Naming your own mistakes and open questions
+    de: Eigene Fehler und offene Fragen benennen
+    correct: true
+  - en: Inviting input actively, especially from quieter or newer team members
+    de: Aktiv um Beiträge bitten, besonders von ruhigeren oder neueren Teammitgliedern
+    correct: true
+  - en: Responding to bad news with curiosity and thanking the person who raised it
+    de: Auf schlechte Nachrichten mit Neugier reagieren und der Person danken, die sie angesprochen hat
+    correct: true
+  - en: Publicly naming who caused a problem, so that others learn from the example
+    de: Öffentlich benennen, wer ein Problem verursacht hat, damit andere am Beispiel lernen
+    correct: false
+  explanation:
+    en: Leaders shape what is safe to say. Modelling fallibility, inviting input and responding to problems with curiosity encourage speaking up; public blame teaches people to stay silent and delays the news you most need.
+    de: Führungskräfte prägen, was man sicher sagen kann. Fehlbarkeit vorzuleben, Beiträge einzuladen und auf Probleme mit Neugier zu reagieren, ermutigt zum Ansprechen; öffentliche Schuldzuweisung lehrt Schweigen und verzögert genau die Nachrichten, die du am dringendsten brauchst.
+  source: https://pmc.ncbi.nlm.nih.gov/articles/PMC8685887/
+- id: cc-a-bad-news
+  level: advanced
+  difficulty: 1570
+  type: single
+  stem:
+    en: A junior colleague tells you in a one-to-one that a release has a defect she found three days ago but hesitated to report. How do you respond so that she, and others, will report early next time?
+    de: Eine junge Kollegin erzählt dir im Vieraugengespräch, dass ein Release einen Fehler hat, den sie vor drei Tagen fand, aber zögerte zu melden. Wie reagierst du, damit sie und andere künftig früh melden?
+  options:
+  - en: Thank her, ask what happened and what the team needs now, and later look at why reporting felt risky
+    de: Ihr danken, fragen, was passiert ist und was das Team jetzt braucht, und später betrachten, warum das Melden riskant wirkte
+    correct: true
+  - en: Point out that she should have reported three days earlier, and ask her to inform the team about the delay herself
+    de: Darauf hinweisen, dass sie drei Tage früher hätte melden sollen, und sie bitten, das Team selbst über die Verzögerung zu informieren
+    correct: false
+  - en: Fix the defect quietly without discussing it, so that nobody is embarrassed and the matter stays between you
+    de: Den Fehler stillschweigend beheben, ohne darüber zu sprechen, damit niemand bloßgestellt wird und es unter euch bleibt
+    correct: false
+  - en: Announce in the next team meeting who found the defect and who waited, as a reminder of the reporting rule
+    de: In der nächsten Teambesprechung bekanntgeben, wer den Fehler fand und wer wartete, als Erinnerung an die Meldepflicht
+    correct: false
+  explanation:
+    en: How a leader reacts to bad news teaches the team whether speaking up is safe. Thanking, asking with curiosity and looking at the system (why was reporting risky?) keeps information flowing. Blame, silence or public exposure each teach people to wait longer next time.
+    de: Wie eine Führungskraft auf schlechte Nachrichten reagiert, lehrt das Team, ob Ansprechen sicher ist. Danken, neugierig fragen und das System betrachten (warum wirkte Melden riskant?) hält Informationen im Fluss. Schuldzuweisung, Schweigen oder öffentliches Bloßstellen lehren jeweils, künftig länger zu warten.
+  source: https://pmc.ncbi.nlm.nih.gov/articles/PMC8685887/
+- id: cc-a-hybrid-meetings
+  level: advanced
+  difficulty: 1610
+  type: single
+  stem:
+    en: In your hybrid meetings, remote participants rarely speak. Which measure addresses this most directly?
+    de: In euren Hybrid-Besprechungen melden sich Remote-Teilnehmende selten zu Wort. Welche Maßnahme setzt am direktesten an?
+  options:
+  - en: 'Deliberate facilitation: remote people first, parallel written input and equal audio and video, with decisions only in the meeting'
+    de: 'Bewusste Moderation: Remote-Teilnehmende zuerst, parallele schriftliche Beiträge und gleiche Ton- und Bildqualität, Entscheidungen nur in der Besprechung'
+    correct: true
+  - en: Asking remote participants to speak up more often, since they know that they can use the chat or raise a hand
+    de: Remote-Teilnehmende bitten, sich öfter zu melden, da sie wissen, dass sie den Chat nutzen oder die Hand heben können
+    correct: false
+  - en: Moving all meetings to the office so that everybody is in the same room and the problem disappears
+    de: Alle Besprechungen ins Büro verlegen, damit alle im selben Raum sind und das Problem verschwindet
+    correct: false
+  - en: Making decisions after the meeting in the office, where the people on site can quickly agree with each other
+    de: Entscheidungen nach der Besprechung im Büro treffen, wo sich die Anwesenden vor Ort schnell untereinander abstimmen können
+    correct: false
+  explanation:
+    en: Hybrid settings tend to favour people in the room, and a systematic review of hybrid-meeting research describes remote participants as less visible and subgroups forming by location. Facilitation that structures turns, collects input in parallel and gives equal technical conditions gives everyone a fair voice. Decisions made afterwards in the hallway exclude remote colleagues.
+    de: Hybride Settings begünstigen eher die Personen im Raum, und ein systematisches Review der Forschung zu hybriden Besprechungen beschreibt Remote-Teilnehmende als weniger sichtbar und Untergruppen, die sich nach Standort bilden. Moderation, die Redereihenfolgen strukturiert, Beiträge parallel sammelt und gleiche technische Bedingungen schafft, gibt allen eine faire Stimme. Entscheidungen, die danach im Flur fallen, schließen Remote-Kolleginnen und -Kollegen aus.
+  source: https://arxiv.org/pdf/2111.06172
+- id: cc-a-cross-functional
+  level: advanced
+  difficulty: 1650
+  type: single
+  stem:
+    en: Two departments keep blaming each other for delays in a shared process. What is the best first step for you as the person coordinating both?
+    de: Zwei Abteilungen geben sich gegenseitig die Schuld an Verzögerungen in einem gemeinsamen Prozess. Was ist als koordinierende Person der beste erste Schritt?
+  options:
+  - en: Bring both sides together to map the shared process, agree on facts, and define common goals and hand-over rules
+    de: Beide Seiten zusammenbringen, den gemeinsamen Prozess abbilden, Fakten klären sowie gemeinsame Ziele und Übergaberegeln festlegen
+    correct: true
+  - en: Find out which department is responsible for the largest share of the delays and ask its head to improve
+    de: Herausfinden, welche Abteilung den größten Anteil der Verzögerungen verursacht, und deren Leitung um Verbesserung bitten
+    correct: false
+  - en: Ask both departments to send written statements and decide on the basis of whose account is more convincing
+    de: Beide Abteilungen um schriftliche Stellungnahmen bitten und danach entscheiden, wessen Darstellung überzeugender ist
+    correct: false
+  - en: Escalate to the senior management immediately so that a higher authority can settle the question
+    de: Sofort an die Geschäftsleitung eskalieren, damit eine höhere Instanz die Frage klärt
+    correct: false
+  explanation:
+    en: Friction between departments often comes from different goals and unclear interfaces, not from bad intentions. A shared view of the process, agreed facts and common goals shift the discussion from blame to improvement. Agree an escalation path in advance for what remains unresolved, but do not start there.
+    de: Reibung zwischen Abteilungen entsteht oft durch unterschiedliche Ziele und unklare Schnittstellen, nicht durch böse Absicht. Eine gemeinsame Sicht auf den Prozess, geklärte Fakten und gemeinsame Ziele verschieben die Diskussion von Schuld zu Verbesserung. Vereinbare vorab einen Eskalationsweg für das Ungelöste, fang aber nicht dort an.
+  source: https://openstax.org/books/organizational-behavior/pages/9-introduction

@@ -1,5 +1,13 @@
 # Status
 
+## 2026-12-14 (quality agent, Mon evening) — row 15 done: communication-collaboration
+
+- Units (6): removed the Wikipedia "Feedback" article (cybernetics, wrong topic) as a source; added evidence for feedback (meta-analysis of 435 studies), psychological safety (concept analysis of 88 studies) and hybrid meetings (systematic review, hedged); meeting and feedback formats labelled as common practice. #57 narration removed.
+- Research base: 3 new resources (Wisniewski et al. 2020 CC BY; Ito et al. 2022 link-only; Neumayr et al. 2021 preprint). No video. Unverified candidates (perceived-listening meta-analysis, Frazier et al. 2017, CIPD summary) are in the knowledge note.
+- Items: 15 (11 reworked, 4 new; advanced items are scenarios), 0 validator warnings for this competency.
+- Counts: roles 14 · competencies 130 · units 728 · items 1445 · resources 962
+- Stop reason (run): 3 competencies done, the cap per run (CLAUDE.md §14). Next: ledger row 16, `working-with-data`.
+
 ## 2026-12-14 (quality agent, Mon evening) — row 14 done: digital-ai-literacy
 
 - Fact-check and rewrite of 6 units: DigComp 3.0 facts (published 27 November 2025; 5 areas, 21 competences, 4 levels, AI in all competences), Article 4 AI Act (AI literacy duty, no certificate, risk-based; amended by the 2026 AI Omnibus, hedged), data-protection wording, hallucination definition, and a human-oversight section built on automation-bias evidence. Wikipedia narration removed (#57).
