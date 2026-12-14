@@ -6,12 +6,16 @@ title: "Information security basics: protecting information and accounts"
 objectives:
   - Explain the three security goals confidentiality, integrity and availability with workplace examples.
   - Recognise typical warning signs of phishing e-mails.
-  - Create strong, unique passwords and know why two-factor authentication helps.
+  - Choose strong, unique passwords and explain why two-factor authentication helps.
 minutes: 20
 resources:
+  - bsi-erklaervideo-phishing
+  - bsi-social-engineering
+  - bsi-sichere-passwoerter
+  - bsi-aendere-passwort-tag-2026
+  - bsi-phishing-password-theft
   - wikipedia-information-security
   - wikipedia-phishing
-  - bsi-phishing-password-theft
   - openlearn-intro-cyber-security
 status: ai-draft
 sources:
@@ -29,44 +33,60 @@ sources:
     author: Bundesamt für Sicherheit in der Informationstechnik (BSI)
     url: https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/Informationen-und-Empfehlungen/Cyber-Sicherheitsempfehlungen/Accountschutz/Sichere-Passwoerter-erstellen/sichere-passwoerter-erstellen_node.html
     usage: cited
+  - title: "Wirksamer Schutz von Benutzerkonten: Der Ändere-dein-Passwort-Tag braucht ein Update"
+    author: Bundesamt für Sicherheit in der Informationstechnik (BSI)
+    url: https://www.bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2026/260130_Aendere-dein-Passwort-Tag.html
+    usage: cited
+  - title: Social engineering
+    author: Federal Office for Information Security (BSI)
+    url: https://www.bsi.bund.de/EN/Themen/Unternehmen-und-Organisationen/Informationen-und-Empfehlungen/Empfehlungen-nach-Angriffszielen/Faktor-Mensch/Social-Engineering/social-engineering.html
+    usage: cited
 ---
 
 ## Why this matters in every role
 
-Almost every job today runs on e-mail, shared drives and cloud accounts. That makes every employee part of the company's defence — not only the IT department. Most attacks do not start with clever hacking but with a person who clicks a link, reuses a password or sends a file to the wrong address. The good news: a few habits prevent a large share of these problems.
+Almost every job today runs on e-mail, shared drives and cloud accounts. That makes every employee part of the company's defence, not only the IT department. The BSI, Germany's Federal Office for Information Security, describes social engineering as attackers misleading people into handing over data, bypassing security measures or installing malware, and it points out that attackers exploit traits such as helpfulness, trust, fear and respect for authority. In other words, many attacks target the person, not the technology. A few habits prevent a large share of these problems.
 
 ## The three security goals
 
 Information security is usually described with three goals, often called the **CIA triad**:
 
-- **Confidentiality** — only authorised people can see information. Example: a salary list must not be visible to the whole department.
-- **Integrity** — information is correct and complete and cannot be changed unnoticed. Example: bank details on an invoice must not be silently replaced.
-- **Availability** — information and systems work when you need them. Example: the customer database is reachable during business hours.
+- **Confidentiality**: only authorised people can see information. Example: a salary list must not be visible to the whole department.
+- **Integrity**: information is correct and complete and cannot be changed unnoticed. Example: bank details on an invoice must not be silently replaced.
+- **Availability**: information and systems work when you need them. Example: the customer database is reachable during business hours.
 
-When something goes wrong, ask yourself which of the three goals is affected. That helps you describe the problem clearly when you report it.
+When something goes wrong, ask which of the three goals is affected. That helps you describe the problem clearly when you report it.
 
 ## Recognising phishing
 
-Phishing messages pretend to come from a trusted sender, such as a bank, a parcel service or your own IT department. Typical warning signs are:
+Phishing messages pretend to come from a trusted sender, such as a bank, a parcel service or your own IT department, in order to get your login data. Typical warning signs are:
 
 - **pressure and threats** ("your account will be closed within 24 hours");
 - **requests to enter passwords or payment data** via a link or attachment;
 - **surprising messages** you did not expect, even if logo and colours look real;
-- **links whose real target differs** from the text shown — hover over the link before clicking.
+- **links whose real target differs** from the text shown. Hover over the link before clicking.
 
-Logos and design prove nothing: attackers copy them easily.
+Logos and design prove nothing: attackers copy them easily. If you are unsure, do not use the link in the message; open the service yourself through its normal address or app.
 
-## Strong passwords and two-factor authentication
+## Strong passwords, a password manager and 2FA
 
-Use a **different password for every account**, so a breach at one service does not open the others. Long passwords are hard to guess; a passphrase of several random words is easy to remember. A **password manager** stores unique passwords for you, so you only need one strong master password. Wherever possible, switch on **two-factor authentication (2FA)**: a second proof, such as a code from an app or a hardware key, means a stolen password alone is not enough.
+The BSI's advice for passwords can be summarised in five points:
+
+1. **One password per account.** If a service is breached, the stolen password is tried on other services next.
+2. **Make it long.** The BSI gives examples: at least 25 characters if the password is made of ordinary characters, or at least 8 characters mixing four character types. A passphrase of **five to six random words** is easy to remember and strong.
+3. **Avoid the predictable.** Names, birthdays, keyboard patterns and simple variants such as adding a digit or "!" to an easy word are weak.
+4. **Use a password manager** so you only need to remember one strong master password.
+5. **Switch on two-factor authentication (2FA)** wherever it is offered. A second proof, such as a code from an app or a hardware key, means a stolen password alone is not enough. **Passkeys**, which log you in without typing a password, are a modern alternative that the BSI recommends where available.
+
+One point is often misunderstood: in January 2026 the BSI stated that a routine, blanket password change is no longer a modern protective measure, because it pushes people towards weaker, predictable passwords. Follow your employer's rules, but do change a password at once if you suspect it has leaked.
 
 ## Worked example
 
-Amira from accounting receives an e-mail "from IT": her mailbox is full and she must log in via a link today. The sender address looks odd and the link points to an unknown domain. Amira does not click. She reports the e-mail through the company's reporting channel. IT confirms it is phishing and warns everyone.
+Amira from accounting receives an e-mail "from IT": her mailbox is full and she must log in via a link today. The message creates time pressure and asks for her password. The link points to an unknown domain. Amira does not click. She reports the e-mail through the company's reporting channel. IT confirms it is phishing and warns everyone.
 
 ## Key takeaways
 
 - Think in confidentiality, integrity and availability.
 - Pressure plus a request for credentials means: stop and check.
-- One account, one password — ideally from a password manager — plus 2FA.
-- Report suspicious messages early — a false alarm costs little, a missed attack a lot.
+- One account, one long password (ideally from a password manager), plus 2FA or a passkey.
+- Report suspicious messages early. A false alarm costs little, a missed attack can cost a lot.

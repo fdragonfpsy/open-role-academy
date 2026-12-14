@@ -2,21 +2,43 @@
 id: information-security-basics-advanced
 competency: information-security-basics
 level: advanced
-title: "Informationssicherheit verantworten: Risiken, Managementsysteme und Lernen aus Vorfällen"
+title: "Informationssicherheit verantworten: Risiken, Managementsysteme, Evidenz und Lernen aus Vorfällen"
 objectives:
-  - Informationssicherheitsrisiken nach Eintrittswahrscheinlichkeit und Auswirkung bewerten und angemessene Maßnahmen wählen.
-  - Den Zweck eines Informationssicherheits-Managementsystems (ISMS) wie ISO/IEC 27001 oder BSI IT-Grundschutz erklären.
-  - Gestaffelte Schutzmaßnahmen (Defence in Depth) planen und nach einem Vorfall eine schuldfreie Nachbetrachtung leiten.
-minutes: 30
+  - Informationssicherheitsrisiken nach Eintrittswahrscheinlichkeit und Auswirkung bewerten sowie eine angemessene Behandlung wählen und dokumentieren.
+  - Den Zweck eines Informationssicherheits-Managementsystems (ISMS) wie ISO/IEC 27001 oder BSI IT-Grundschutz und die Meldepflichten NIS-2-regulierter Unternehmen in Deutschland erklären.
+  - Gestaffelte Schutzmaßnahmen planen, die Evidenz zu Awareness-Schulungen einordnen und eine schuldfreie Nachbetrachtung leiten.
+minutes: 35
 resources:
   - bsi-it-grundschutz
+  - bsi-nis2-pflichten
+  - ncsc-phishing-defending-organisation
+  - bsi-2fa-bewertung
+  - prummer-2024-cybersecurity-training-slr
+  - ho-2025-phishing-training-in-practice
   - wikipedia-de-informationssicherheit
-  - wikipedia-information-security
 status: ai-draft
 sources:
   - title: IT-Grundschutz (Baseline protection in information security)
     author: Bundesamt für Sicherheit in der Informationstechnik (BSI)
     url: https://www.bsi.bund.de/EN/Themen/Unternehmen-und-Organisationen/Standards-und-Zertifizierung/IT-Grundschutz/it-grundschutz_node.html
+    usage: cited
+  - title: NIS-2-Pflichten
+    author: Bundesamt für Sicherheit in der Informationstechnik (BSI)
+    url: https://www.bsi.bund.de/DE/Themen/Regulierte-Wirtschaft/NIS-2-regulierte-Unternehmen/NIS-2-Pflichten/nis-2-pflichten_node.html
+    usage: cited
+  - title: "Phishing attacks: defending your organisation"
+    author: National Cyber Security Centre (NCSC, UK)
+    url: https://www.ncsc.gov.uk/guidance/phishing
+    usage: cited
+  - title: A systematic review of current cybersecurity training methods
+    author: Julia Prümmer, Tommy van Steen, Bibi van den Berg
+    url: https://scholarlypublications.universiteitleiden.nl/access/item%3A3970603/view
+    license: CC-BY-4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0/
+    usage: cited
+  - title: Understanding the Efficacy of Phishing Training in Practice
+    author: Grant Ho et al., UC San Diego
+    url: https://sysnet.ucsd.edu/~voelker/pubs/phishtrain-oakland25.pdf
     usage: cited
   - title: Informationssicherheit
     author: Wikipedia-Autorinnen und -Autoren
@@ -24,43 +46,44 @@ sources:
     license: CC-BY-SA-4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/deed.de
     usage: cited
-  - title: Computer security incident management
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Computer_security_incident_management
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
-    usage: cited
 ---
 
 ## Sicherheit als Führungsaufgabe
 
-Auf Experten-Niveau verantwortest du Themen, Teams oder Prozesse. Informationssicherheit wird dann zu einer Frage von **Entscheidungen unter Unsicherheit**: Welche Risiken sind am wichtigsten, welche Maßnahmen sind angemessen, und wie lernt die Organisation aus Vorfällen? Du musst keine Sicherheitsspezialistin und kein Sicherheitsspezialist sein, aber strukturiert mit ihnen zusammenarbeiten.
+Auf Experten-Niveau führst du Themen, Teams oder Prozesse. Informationssicherheit wird dann zu einer Frage von **Entscheidungen unter Unsicherheit**: Welche Risiken sind am wichtigsten, welche Maßnahmen sind angemessen, was sagt die Evidenz zu Maßnahmen und wie lernt die Organisation aus Vorfällen? Du musst strukturiert mit Sicherheitsfachleuten zusammenarbeiten.
 
 ## In Risiken denken
 
-Ein Risiko verbindet zwei Dinge: die **Wahrscheinlichkeit**, dass eine Bedrohung eine Schwachstelle ausnutzt, und die **Auswirkung**, wenn es passiert. Die Auswirkung umfasst mehr als Hardwarekosten – etwa Datenverlust, Ausfallzeiten, rechtliche Folgen und Vertrauensverlust. Eine einfache Risikomatrix (zum Beispiel niedrig/mittel/hoch für beide Dimensionen) reicht oft für die Priorisierung.
+Ein Risiko verbindet zwei Dinge: die **Eintrittswahrscheinlichkeit**, dass eine Bedrohung eine Schwachstelle ausnutzt, und die **Auswirkung**, falls es passiert. Die Auswirkung umfasst Datenverlust, Ausfallzeiten, rechtliche Folgen und Vertrauensverlust. Eine einfache Matrix niedrig/mittel/hoch reicht oft zum Priorisieren.
 
-Für jedes relevante Risiko gibt es vier Grundoptionen: es mit Maßnahmen **verringern**, es **vermeiden**, indem man die riskante Tätigkeit unterlässt, einen Teil davon **übertragen** (etwa über Verträge oder Versicherungen) oder es bewusst **akzeptieren**. Ein Risiko zu akzeptieren ist legitim, solange die zuständige Person das wissentlich entscheidet und die Entscheidung dokumentiert ist.
+Für jedes relevante Risiko gibt es vier Grundoptionen: **verringern** durch Maßnahmen, **vermeiden**, indem man die riskante Tätigkeit lässt, einen Teil **übertragen** (zum Beispiel durch Verträge oder Versicherung) oder bewusst **akzeptieren**. Ein Risiko zu akzeptieren ist legitim, solange die richtige Person es wissentlich entscheidet und die Entscheidung dokumentiert ist. Oft ist eine Kombination die beste Antwort: verringern, was möglich ist, den Rest akzeptieren und festhalten und eine verantwortliche Person benennen.
 
-## Managementsysteme: ISO/IEC 27001 und IT-Grundschutz
+## Managementsysteme und Regulierung
 
-Ein **Informationssicherheits-Managementsystem (ISMS)** macht Sicherheit zu einem gesteuerten, wiederholbaren Prozess: klare Verantwortlichkeiten, Risikobewertung, ausgewählte Maßnahmen, regelmäßige Überprüfung und kontinuierliche Verbesserung. Verbreitete Rahmenwerke sind die internationale Norm **ISO/IEC 27001** und die **IT-Grundschutz**-Methodik des Bundesamts für Sicherheit in der Informationstechnik (BSI). Laut BSI berücksichtigt IT-Grundschutz technische, organisatorische, infrastrukturelle und personelle Aspekte und ist mit ISO/IEC 27001 kompatibel. Kein ISMS kann garantieren, dass nie etwas passiert – sein Wert liegt im systematischen Umgang mit Sicherheit.
+Ein **Informationssicherheits-Managementsystem (ISMS)** macht Sicherheit zu einem gesteuerten, wiederholbaren Prozess: klare Verantwortlichkeiten, Risikobewertung, ausgewählte Maßnahmen, regelmäßige Überprüfung und ständige Verbesserung. Weit verbreitete Rahmenwerke sind der internationale Standard **ISO/IEC 27001** und die **IT-Grundschutz**-Methodik des BSI, die laut BSI technische, organisatorische, infrastrukturelle und personelle Aspekte abdeckt und mit ISO/IEC 27001 kompatibel ist. Kein ISMS kann garantieren, dass nie etwas passiert; sein Wert liegt im systematischen Umgang mit Sicherheit.
+
+**Nur Deutschland:** Seit das NIS-2-Umsetzungsgesetz im Dezember 2025 in Kraft getreten ist, erwartet das BSI von rund 29.500 „besonders wichtigen“ und „wichtigen“ Einrichtungen, dass sie sich registrieren, Risikomanagementmaßnahmen umsetzen und dokumentieren und erhebliche Sicherheitsvorfälle melden. Nach der Darstellung des BSI liegen Umsetzung und Überwachung bei der Geschäftsleitung. Zu den aufgeführten Maßnahmen zählen Risikoanalyse, Vorfallbewältigung, Kontinuitätsmanagement mit Backup-Management, Sicherheit der Lieferkette, grundlegende Schulungen, Zugriffskontrolle und Multi-Faktor-Authentisierung. Erhebliche Vorfälle werden über das BSI-Portal in drei Schritten gemeldet: eine **frühe Erstmeldung innerhalb von 24 Stunden** nach Kenntnis, eine **Meldung innerhalb von 72 Stunden** und ein **Abschlussbericht nach 30 Tagen**. Ob dein Unternehmen betroffen ist, hängt von Sektor und Größe ab; kläre das mit der Compliance. Bei personenbezogenen Daten kann zusätzlich eine DSGVO-Meldung fällig sein.
 
 ## Gestaffelte Verteidigung (Defence in Depth)
 
-Keine einzelne Maßnahme ist perfekt. **Defence in Depth** kombiniert unabhängige Schutzschichten, damit ein Versagen nicht sofort zur Kompromittierung führt. Gegen Kontoübernahmen kannst du zum Beispiel phishing-resistente Mehr-Faktor-Authentisierung, E-Mail-Filter, einen einfachen Melde-Button für Beschäftigte, die Überwachung ungewöhnlicher Anmeldungen und einen geübten Reaktionsprozess kombinieren. Denk in drei Funktionen: **verhindern, erkennen, reagieren**.
+Keine einzelne Maßnahme ist perfekt. **Defence in Depth** schichtet unabhängige Maßnahmen, damit ein Ausfall nicht sofort zur Kompromittierung führt. Das britische NCSC beschreibt zum Beispiel vier Schichten gegen Phishing: Angreifende von den Nutzenden fernhalten, Nutzenden beim Erkennen und Melden helfen, den Schaden begrenzen und schnell reagieren. Gegen Kontoübernahmen kannst du Passkeys oder Hardware-Schlüssel (das BSI stuft SMS-, E-Mail- und App-Codes als anfällig für Echtzeit-Phishing ein), E-Mail-Filter, einen einfachen Meldeweg, Anmeldeüberwachung und einen geübten Reaktionsprozess kombinieren: **verhindern, erkennen, reagieren**.
+
+## Was sagt die Evidenz zu Awareness-Schulungen?
+
+Ein systematisches Review von 2024 mit 142 Studien fand, dass die meisten positive Effekte berichteten. Es stellte aber auch fest, dass viele Studien klein waren (Median 96 Teilnehmende), Studierende statt Beschäftigte untersuchten, meist Wissen oder Absichten statt Verhalten maßen und nur 13 randomisiert waren; Langzeiteffekte wurden selten geprüft. Eine Studie von 2025 in einer US-Gesundheitsorganisation mit etwa 19.800 Beschäftigten über acht Monate fand keinen erkennbaren Zusammenhang zwischen jährlicher Schulung und durchgefallenen Phishing-Tests und nur eine kleine Verringerung (ungefähr 1,7 bis 2 Prozentpunkte) durch Schulung direkt nach einer misslungenen Simulation. Gemessen wurden nur Klicks. Nichts davon zeigt, dass Schulung sinnlos wäre, aber es stützt einen Plan: kurz halten und nah am Moment eines Fehlers ansetzen, sich nie allein darauf verlassen, Verhalten messen (auch Meldungen) und misslungene Simulationen nicht bestrafen, weil das das Melden entmutigt.
 
 ## Aus Vorfällen lernen
 
-Die Behandlung von Sicherheitsvorfällen wird häufig in Phasen beschrieben – von der Vorbereitung über Erkennung, Eindämmung, Beseitigung und Wiederherstellung bis zu **Lessons Learned**. Die letzte Phase wird am häufigsten übersprungen. Eine **schuldfreie Nachbetrachtung** fragt, was passiert ist, warum die Maßnahmen es nicht verhindert haben und was sich ändert. Wer der Person, die geklickt hat, die Schuld gibt, verhindert künftige Meldungen – und frühe Meldungen gehören zu deinen besten Erkennungsmaßnahmen.
+Die Bearbeitung von Vorfällen wird üblicherweise in Phasen von der Vorbereitung bis zur Wiederherstellung und zu **Lessons Learned** beschrieben; Letztere wird am häufigsten übersprungen. Eine **schuldfreie Nachbetrachtung** fragt: Was ist passiert, warum haben die Maßnahmen es nicht verhindert, und was ändert sich? Wer der Person die Schuld gibt, die geklickt hat, entmutigt künftige Meldungen, und frühe Meldungen gehören zu deinen besten Erkennungsmaßnahmen.
 
-## Beispiel aus der Praxis
+## Arbeitsbeispiel
 
-Nach einem Phishing-Vorfall leitet Teamleiterin Sara eine Nachbetrachtung. Ergebnis: Das kompromittierte Konto hatte weit mehr Rechte als nötig, und die Meldung kam spät, weil Beschäftigte Konsequenzen fürchteten. Maßnahmen: Überprüfung der Zugriffsrechte, phishing-resistente MFA für Administrationskonten, ein Ein-Klick-Melde-Button und die klare Botschaft, dass Meldungen immer willkommen sind.
+Nach einem Phishing-Vorfall leitet Teamleiterin Sara eine Nachbetrachtung. Das Ergebnis: Das übernommene Konto hatte weit mehr Rechte als nötig, und die Meldung kam spät, weil Beschäftigte Konsequenzen fürchteten. Maßnahmen: eine Rechteprüfung, Passkeys für Admin-Konten, ein Melde-Button mit einem Klick und die klare Botschaft, dass Melden immer willkommen ist. Sie fragt außerdem die Compliance, ob eine NIS-2-Meldung fällig ist.
 
 ## Das Wichtigste in Kürze
 
-- Priorisiere nach Wahrscheinlichkeit × Auswirkung und entscheide bewusst, wie mit jedem Risiko umgegangen wird.
-- Ein ISMS macht Sicherheit zu einem kontinuierlichen Managementprozess.
-- Staffle Maßnahmen: verhindern, erkennen, reagieren.
+- Priorisiere nach Wahrscheinlichkeit und Auswirkung; entscheide bewusst, wie jedes Risiko behandelt wird, und halte Restrisiko und Verantwortliche fest.
+- Ein ISMS macht Sicherheit zu einem fortlaufenden Managementprozess; es garantiert keine Vorfallsfreiheit.
+- In Deutschland melden NIS-2-regulierte Einrichtungen erhebliche Vorfälle in drei Schritten: 24 Stunden, 72 Stunden, 30 Tage.
+- Staffele Maßnahmen (verhindern, erkennen, reagieren) und behandle Schulung als eine Schicht, die am Verhalten gemessen wird.
 - Schließe jeden Vorfall mit einer schuldfreien Nachbetrachtung ab.
