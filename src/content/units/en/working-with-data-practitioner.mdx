@@ -5,48 +5,56 @@ level: practitioner
 title: "Analysing data in practice: pivot tables, data cleaning, charts and percentages"
 objectives:
   - Summarise large lists by categories with pivot tables.
-  - Clean inconsistent, incomplete and duplicate data before analysing it.
-  - Choose suitable charts and calculate percentage changes correctly.
+  - Clean inconsistent, incomplete and duplicate data before analysing it, and check your own formulas.
+  - Choose suitable charts and calculate percentage changes and percentage-point changes correctly.
 minutes: 25
 resources:
+  - broman-woo-2018-data-organization-spreadsheets
+  - ziemann-2016-gene-name-errors
+  - eurostat-glossary-percentage-change
+  - wickham-2014-tidy-data
   - wikipedia-pivot-table
   - wikipedia-data-cleansing
   - openstax-intro-stats-descriptive
 status: ai-draft
 sources:
+  - title: "Data Organization in Spreadsheets"
+    author: Karl W. Broman, Kara H. Woo
+    url: https://kbroman.org/Paper_DataOrg/
+    license: CC-BY-3.0
+    licenseUrl: https://creativecommons.org/licenses/by/3.0/
+    usage: cited
+  - title: "Tidy Data"
+    author: Hadley Wickham
+    url: https://www.jstatsoft.org/article/view/v059i10
+    license: CC-BY-3.0
+    licenseUrl: https://creativecommons.org/licenses/by/3.0/
+    usage: cited
+  - title: "Gene name errors are widespread in the scientific literature"
+    author: Mark Ziemann, Yotam Eren, Assam El-Osta
+    url: https://link.springer.com/10.1186/s13059-016-1044-7
+    license: CC-BY-4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0/
+    usage: cited
+  - title: "Glossary: Percentage change"
+    author: Eurostat
+    url: https://ec.europa.eu/eurostat/statistics-explained/index.php/Glossary:Percentage_change
+    usage: cited
   - title: "Introductory Statistics 2e, Chapter 2: Descriptive Statistics"
     author: Barbara Illowsky, Susan Dean et al. (OpenStax)
     url: https://openstax.org/books/introductory-statistics-2e/pages/2-introduction
     license: CC-BY-NC-SA-4.0
     licenseUrl: https://creativecommons.org/licenses/by-nc-sa/4.0/
     usage: cited
-  - title: Tabellenkalkulation
-    author: Wikipedia-Autorinnen und -Autoren
-    url: https://de.wikipedia.org/wiki/Tabellenkalkulation
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/deed.de
-    usage: cited
-  - title: Pivot table
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Pivot_table
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
-    usage: cited
-  - title: Data cleansing
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Data_cleansing
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
-    usage: cited
 ---
 
 ## From lists to answers
 
-At practitioner level you do not only keep lists — you answer questions with them: revenue by region, tickets by category, costs by month. Three skills make this fast and reliable: summarising with pivot tables, cleaning data first, and presenting results clearly.
+At practitioner level you do not only keep lists — you answer questions with them: revenue by region, tickets by category, costs by month. Four skills make this fast and reliable: summarising with pivot tables, cleaning data first, checking your own work and presenting results clearly.
 
 ## Pivot tables
 
-A pivot table summarises a list by categories in seconds: for example **regions as rows, months as columns, revenue summed as values**. You can switch between sum, count and average, filter, and update the table when the data changes. Pivot tables need a clean list as input — another reason for one record per row and consistent values.
+A pivot table summarises a list by categories in seconds: for example **regions as rows, months as columns, revenue summed as values**. You can switch between sum, count and average, filter, and update the table when the data changes. Pivot tables need a clean list as input. Wickham (2014) describes the same idea as "tidy data": each variable is a column, each observation is a row, and each type of observational unit has its own table. A layout with one column per month ("Jan", "Feb", "Mar" …) is the typical untidy case; a pivot table or chart then needs one column for the month and one for the value.
 
 ## Clean before you count
 
@@ -56,29 +64,35 @@ If "Köln", "Koeln" and "Cologne " (with a trailing space) appear as three citie
 - **trim** extra spaces;
 - **handle duplicates** — check whether two records are really the same;
 - **deal with missing values** consciously instead of ignoring them;
+- **look at type conversions** — software can silently turn codes, IDs or names into dates or numbers (see the gene-name example in the foundation unit; Ziemann et al., 2016);
 - **document** what you changed, so others can follow.
 
-Do not delete records just because they are inconvenient — that distorts the result.
+Do not delete records just because they are inconvenient — that distorts the result. Keep the raw data in its own sheet or file and do the cleaning in a copy or by documented steps.
+
+## Check your own formulas
+
+Spreadsheet errors are common. A 2000 review of audits of real-world spreadsheets reported errors in a large share of them, in the most recent audits it covered in most of them (Panko, 2000; the review is old and reports its numbers inconsistently in places, so read the point, not the percentage). Practical consequences: have someone else look at important sheets, test formulas with a few numbers you can calculate by hand, and do not trust a result only because it "looks reasonable". Panko's review also notes that people tend to be overconfident about their own spreadsheets.
 
 ## Charts that fit the question
 
 - **Development over time** → line chart.
-- **Comparison of categories** → bar chart, sorted by value.
+- **Comparison of categories** → bar chart, sorted by value, axis starting at zero.
 - **Parts of a whole** with few parts → stacked bar or, sparingly, a pie chart.
 
 Avoid 3D effects and pie charts with many slices; they make values hard to compare.
 
 ## Percentages
 
-Percentage change = (new − old) / old. From 80,000 to 100,000 euros is +25 %, not +20 %. Also distinguish **percent** from **percentage points**: a rate rising from 10 % to 12 % is an increase of 2 percentage points, or 20 %.
+Percentage change = (later value ÷ earlier value − 1) × 100 — the definition used by Eurostat's glossary. From 80,000 to 100,000 euros is (100,000 ÷ 80,000 − 1) × 100 = +25 %, not +20 %. Also distinguish **percent** from **percentage points**: a rate rising from 10 % to 12 % is an increase of 2 percentage points, or 20 % in relative terms. Say which one you mean.
 
 ## Worked example
 
-Nina needs revenue per region for a quarterly meeting. Her first pivot table shows nine regions instead of five because of different spellings. She standardises the region names, removes two duplicate orders, refreshes the pivot table and shows the development as a line chart per region. She notes the cleaning steps below the chart.
+Nina needs revenue per region for a quarterly meeting. Her first pivot table shows nine regions instead of five because of different spellings. She standardises the region names, removes two duplicate orders, refreshes the pivot table and shows the development as a line chart per region. She notes the cleaning steps below the chart and asks a colleague to check two totals against the source system.
 
 ## Key takeaways
 
-- Pivot tables: categories as rows/columns, measures as values.
-- Clean data first: spellings, spaces, duplicates, missing values.
+- Pivot tables: categories as rows/columns, measures as values; the source must be a tidy list.
+- Clean data first: spellings, spaces, duplicates, missing values, silent type changes.
+- Check your own work: second pair of eyes, hand-calculated tests.
 - Line for time, bar for comparison; no 3D.
-- Percentage change divides by the old value.
+- Percentage change divides by the old value; percent and percentage points are different.

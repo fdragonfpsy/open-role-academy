@@ -9,21 +9,35 @@ objectives:
   - Zwischen Mittelwert und Median wählen, um einen typischen Wert zu beschreiben.
 minutes: 20
 resources:
+  - statistik-berlin-brandenburg-median-mittel
+  - broman-woo-2018-data-organization-spreadsheets
   - wikipedia-de-tabellenkalkulation
   - wikipedia-de-deskriptive-statistik
 status: ai-draft
 sources:
+  - title: "Data Organization in Spreadsheets"
+    author: Karl W. Broman, Kara H. Woo
+    url: https://kbroman.org/Paper_DataOrg/
+    license: CC-BY-3.0
+    licenseUrl: https://creativecommons.org/licenses/by/3.0/
+    usage: cited
+  - title: "Gene name errors are widespread in the scientific literature"
+    author: Mark Ziemann, Yotam Eren, Assam El-Osta
+    url: https://link.springer.com/10.1186/s13059-016-1044-7
+    license: CC-BY-4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0/
+    usage: cited
+  - title: "Median oder arithmetisches Mittel?"
+    author: Amt für Statistik Berlin-Brandenburg
+    url: https://www.statistik-berlin-brandenburg.de/news/2025/median-arithmetisches-mittel-erklaert
+    license: CC-BY-3.0-DE
+    licenseUrl: https://creativecommons.org/licenses/by/3.0/de/
+    usage: cited
   - title: "Introductory Statistics 2e, Chapter 2: Descriptive Statistics"
     author: Barbara Illowsky, Susan Dean et al. (OpenStax)
     url: https://openstax.org/books/introductory-statistics-2e/pages/2-introduction
     license: CC-BY-NC-SA-4.0
     licenseUrl: https://creativecommons.org/licenses/by-nc-sa/4.0/
-    usage: cited
-  - title: Tabellenkalkulation
-    author: Wikipedia-Autorinnen und -Autoren
-    url: https://de.wikipedia.org/wiki/Tabellenkalkulation
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/deed.de
     usage: cited
 ---
 
@@ -33,33 +47,36 @@ Fast jede Rolle führt Listen: Bestellungen, Tickets, Kontakte, Stunden, Kosten.
 
 ## Eine saubere Liste
 
-Tabellenprogramme funktionieren am besten mit einer einfachen Struktur:
+Tabellenprogramme funktionieren am besten mit einer einfachen Struktur. Die Hinweise folgen praktischen Empfehlungen von zwei Statistikfachleuten (Broman und Woo, 2018) und sind in der Datenarbeit üblich:
 
 - **eine Zeile pro Datensatz** (eine Bestellung, ein Ticket, eine Person);
-- **eine Spalte pro Merkmal** (Datum, Kunde, Produkt, Betrag);
-- **eine Kopfzeile** mit klaren Spaltennamen;
-- **keine verbundenen Zellen, keine Leerzeilen, keine Zwischensummen** innerhalb der Liste;
-- **eine Art von Wert pro Spalte** – Datumsangaben als Datum, Zahlen als Zahlen.
+- **eine Spalte pro Merkmal** (Datum, Kunde, Produkt, Betrag) mit **einer Kopfzeile** und klaren Spaltennamen;
+- **eine Sache pro Zelle** – nicht „Köln, 3 Stück“ in einer Zelle;
+- **keine verbundenen Zellen, keine Leerzeilen, keine Zwischensummen** innerhalb der Liste, und keine leeren Zellen, wo ein Wert fehlt – vereinbare dafür eine einheitliche Markierung wie `NA`;
+- **eine Art von Wert pro Spalte** – Datumsangaben als Datum, Zahlen als Zahlen; schreibe Datumsangaben in einer festen Reihenfolge wie `2026-03-15`;
+- **Farbe oder Hervorhebung nie als einzigen Speicherort für eine Information** – Filter und Formeln können Farben nicht zuverlässig „sehen“;
+- **Rohdaten und Berechnungen trennen**, damit die Originalwerte unverändert bleiben.
 
-Farben und Kommentare helfen beim Lesen, aber nutze sie nie als einzigen Ort für eine Information: Filter und Formeln können Farben nicht zuverlässig „sehen“.
+Tabellenprogramme können außerdem verändern, was du eingibst. In einer großen Prüfung von Zusatzdateien aus 18 Genetik-Fachzeitschriften (2005–2015) hatte die Software Gennamen wie `SEPT2` in Datumsangaben wie „2-Sep“ umgewandelt; etwa jeder fünfte Artikel mit Genlisten (704 von 3.597, 19,6 %) enthielt solche Fehler (Ziemann et al., 2016). Daraus folgt: Prüfe nach dem Einfügen oder Importieren, was tatsächlich angekommen ist, und stelle Spalten, die Text bleiben müssen (Kennungen, Codes, Namen), vor dem Befüllen auf das Textformat.
 
 ## Formeln, Filter und Sortieren
 
 Formeln rechnen mit anderen Zellen, zum Beispiel `=A3*B1`. Wenn du eine Formel kopierst, wandern **relative Bezüge** (`A3`) mit. Soll jede Zeile dieselbe Zelle nutzen, etwa einen Steuersatz in B1, mach den Bezug mit Dollarzeichen **absolut**: `=A3*$B$1`. Solche Werte in einer Zelle zu halten bedeutet außerdem, dass du sie nur an einer Stelle änderst.
 
-**Sortieren** ändert die Reihenfolge der Zeilen. **Filtern** zeigt vorübergehend nur die Zeilen, die eine Bedingung erfüllen – zum Beispiel nur März –, ohne etwas zu löschen. Lösche keine Zeilen, um dich zu „fokussieren“: Gelöschte Daten fehlen bei der nächsten Auswertung.
+**Sortieren** ändert die Reihenfolge der Zeilen – markiere vorher die ganze Liste, sonst laufen Spalten auseinander. **Filtern** zeigt vorübergehend nur die Zeilen, die eine Bedingung erfüllen – zum Beispiel nur März –, ohne etwas zu löschen. Lösche keine Zeilen, um dich zu „fokussieren“: Gelöschte Daten fehlen bei der nächsten Auswertung.
 
 ## Typische Werte: Mittelwert und Median
 
-Der **Mittelwert** (Durchschnitt) addiert alle Werte und teilt durch ihre Anzahl. Der **Median** ist der mittlere Wert, wenn die Werte sortiert sind. Bei einem Extremwert – einem Ausreißer – können beide stark abweichen: Bei Rechnungen über 100, 110, 120, 130 und 5.000 Euro liegt der Mittelwert bei 1.092 Euro, der Median bei 120 Euro. Der Median beschreibt die typische Rechnung besser; der Ausreißer verdient einen eigenen Blick.
+Der **Mittelwert** (Durchschnitt) addiert alle Werte und teilt durch ihre Anzahl. Der **Median** ist der mittlere Wert, wenn die Werte sortiert sind. Der Median wird von extrem hohen oder niedrigen Werten nicht beeinflusst, der Mittelwert schon – ein Statistikamt zeigt das am Beispiel einer Küchenbrigade, in der das hohe Gehalt der Küchenchefin oder des Küchenchefs den Mittelwert nach oben zieht, während der Median ein typisches Teammitglied weiterhin gut beschreibt (Amt für Statistik Berlin-Brandenburg, 2025). Bei Rechnungen über 100, 110, 120, 130 und 5.000 Euro liegt der Mittelwert bei 5.460 ÷ 5 = 1.092 Euro, der Median bei 120 Euro. Der Median beschreibt die typische Rechnung besser; der Ausreißer verdient einen eigenen Blick. Bei einer geraden Anzahl von Werten ist der Median der Durchschnitt der beiden mittleren Werte.
 
 ## Beispiel aus der Praxis
 
-Marco erfasst Support-Tickets in einer Tabelle, in der jede Woche ein eigener Block mit farbigen Prioritäten ist. Hochpriorisierte Tickets pro Monat zu zählen dauert eine Stunde. Er baut die Daten in eine Liste um (Datum, Kategorie, Priorität als Text, Minuten) und nutzt jetzt einen Filter und eine einfache Zählformel – die Monatszahl dauert zwei Minuten.
+Marco erfasst Support-Tickets in einer Tabelle, in der jede Woche ein eigener Block mit farbigen Prioritäten ist. Hochpriorisierte Tickets pro Monat zu zählen dauert eine Stunde. Er baut die Daten in eine Liste um (Datum als `2026-03-15`, Kategorie, Priorität als Text, Minuten) und nutzt jetzt einen Filter und eine einfache Zählformel – die Monatszahl dauert zwei Minuten.
 
 ## Das Wichtigste in Kürze
 
-- Ein Datensatz pro Zeile, ein Merkmal pro Spalte, eine Kopfzeile.
+- Ein Datensatz pro Zeile, ein Merkmal pro Spalte, eine Kopfzeile, eine Sache pro Zelle.
+- Farbe dient dem Lesen, nicht dem Speichern von Informationen.
 - Formeln kopieren: relative Bezüge wandern, absolute ($) bleiben.
-- Filtern statt löschen.
+- Filtern statt löschen; nach dem Import prüfen, was die Software aus den Daten gemacht hat.
 - Bei Ausreißern beschreibt der Median den typischen Wert besser als der Mittelwert.

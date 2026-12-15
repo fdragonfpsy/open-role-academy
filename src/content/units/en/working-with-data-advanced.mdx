@@ -9,46 +9,44 @@ objectives:
   - Secure data quality at the source and judge whether a sample is representative.
 minutes: 30
 resources:
+  - statcan-video-correlation-causality
+  - tib-video-bauer-korrelation-kausalitaet
+  - panko-2000-spreadsheet-errors
+  - wickham-2014-tidy-data
+  - openstax-intro-stats-descriptive
   - wikipedia-correlation-causation
   - wikipedia-misleading-graph
-  - openstax-intro-stats-descriptive
 status: ai-draft
 sources:
+  - title: "Statistics 101: Correlation and causality (video)"
+    author: Statistics Canada
+    url: https://www.statcan.gc.ca/en/wtc/data-literacy/catalogue/892000062021002
+    usage: cited
+  - title: "Korrelation vs. Kausalität (Video)"
+    author: Thomas Bauer, Ruhr-Universität Bochum
+    url: https://av.tib.eu/media/65607
+    license: CC-BY-SA-4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
+    usage: cited
+  - title: "Truncating bar graphs persistently misleads viewers (abstract)"
+    author: Brenda W. Yang, Camila Vargas Restrepo, Matthew L. Stanley, Elizabeth J. Marsh
+    url: https://scholars.duke.edu/publication/1474486
+    usage: cited
+  - title: "Spreadsheet Errors: What We Know. What We Think We Can Do"
+    author: Raymond R. Panko
+    url: https://arxiv.org/pdf/0802.3457
+    usage: cited
+  - title: "Tidy Data"
+    author: Hadley Wickham
+    url: https://www.jstatsoft.org/article/view/v059i10
+    license: CC-BY-3.0
+    licenseUrl: https://creativecommons.org/licenses/by/3.0/
+    usage: cited
   - title: "Introductory Statistics 2e, Chapter 2: Descriptive Statistics"
     author: Barbara Illowsky, Susan Dean et al. (OpenStax)
     url: https://openstax.org/books/introductory-statistics-2e/pages/2-introduction
     license: CC-BY-NC-SA-4.0
     licenseUrl: https://creativecommons.org/licenses/by-nc-sa/4.0/
-    usage: cited
-  - title: Tabellenkalkulation
-    author: Wikipedia-Autorinnen und -Autoren
-    url: https://de.wikipedia.org/wiki/Tabellenkalkulation
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/deed.de
-    usage: cited
-  - title: Pivot table
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Pivot_table
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
-    usage: cited
-  - title: Data cleansing
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Data_cleansing
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
-    usage: cited
-  - title: Misleading graph
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Misleading_graph
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
-    usage: cited
-  - title: Correlation does not imply causation
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Correlation_does_not_imply_causation
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
     usage: cited
 ---
 
@@ -58,7 +56,7 @@ At advanced level you use data to make or prepare decisions, and others rely on 
 
 ## Correlation is not causation
 
-If teams using a new tool have higher customer satisfaction, the tool *might* be the reason — or experienced teams adopt new tools earlier *and* satisfy customers better. A third factor can drive both; the direction can also be reversed. Before you claim an effect, ask:
+If teams using a new tool have higher customer satisfaction, the tool *might* be the reason — or experienced teams adopt new tools earlier *and* satisfy customers better. A third factor can drive both; the direction can also be reversed. Statistics Canada's introductory video names four things to check before you call a relationship causal: the two variables vary together, there is a plausible mechanism, the cause comes before the effect, and no third variable explains both. A university lecture on the topic discusses omitted variables, reverse causality and randomised experiments, and the practical limits of such experiments (Bauer, Ruhr-Universität Bochum). Before you claim an effect, ask:
 
 - Could another factor explain both observations?
 - Could the cause run the other way?
@@ -70,7 +68,7 @@ Communicate associations as associations: "teams with the tool have higher score
 
 Charts can mislead without containing a single wrong number. Typical traps:
 
-- **Truncated axes in bar charts:** values 96 and 98 on an axis starting at 95 look like a threefold difference. Start bar axes at zero.
+- **Truncated axes in bar charts:** values 96 and 98 on an axis starting at 95 give bars of 1 and 3 units — a threefold difference for a 2 % gap. An experimental paper with five studies found that truncating the y-axis makes differences look larger for most viewers, and that the effect persisted even after viewers had been taught about it (Yang et al., 2021; only the abstract was read). Start bar axes at zero.
 - **Cherry-picked time windows** that hide the longer trend.
 - **3D effects and area symbols** that distort proportions.
 - **Missing context** — no unit, no comparison, no source.
@@ -79,17 +77,19 @@ Charts can mislead without containing a single wrong number. Typical traps:
 
 Errors are cheapest to prevent where data is entered. Define each field and its owner, use input rules such as drop-down lists and range checks, and add automated plausibility checks before a report is published. Cleaning the same errors every month is a sign that the process, not the spreadsheet, needs fixing.
 
+Spreadsheets deserve the same care as code. A 2000 review of spreadsheet research (Panko) found that errors turn up in many real spreadsheets, that people are overconfident about their own, and that inspection by a group catches more than inspection by one person (in laboratory experiments with small sample tasks, so treat the numbers as indicative). For a model that many people rely on, plan for a second reviewer, written assumptions and tests with known numbers. Moving the logic into a database or script helps when the spreadsheet outgrows the task, and a tidy structure (Wickham, 2014) makes both easier.
+
 ## Samples and representativeness
 
 A survey answered by 40 of 2,000 customers — mostly those who had just complained — says something about these customers, not about all. Small and **self-selected samples** are biased. State such limitations openly and, if the decision matters, collect better data.
 
 ## Worked example
 
-A dashboard suggests that remote workers produce fewer errors. Before the management meeting, Lukas checks: remote work was mainly approved for experienced staff. He presents the association with this caveat and proposes a three-month comparison of similar teams.
+A dashboard suggests that remote workers produce fewer errors. Before the management meeting, Lukas checks: remote work was mainly approved for experienced staff. He presents the association with this caveat and proposes a three-month comparison of similar teams. He also notices that the bar chart in the dashboard starts at 90 instead of zero and corrects the axis before the slides go out.
 
 ## Key takeaways
 
-- Association ≠ cause; look for third factors and fair comparisons.
-- Honest charts: zero-based bars, full context, no 3D.
-- Fix data quality where data is entered.
+- Association ≠ cause; check co-variation, plausibility, time order and third variables, and plan a fair comparison.
+- Honest charts: zero-based bars, full context, no 3D — truncation misleads even warned viewers.
+- Fix data quality where data is entered; review important spreadsheets like code.
 - Name sample limitations openly.
