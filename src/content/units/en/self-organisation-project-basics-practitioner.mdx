@@ -2,53 +2,55 @@
 id: self-organisation-project-basics-practitioner
 competency: self-organisation-project-basics
 level: practitioner
-title: "Running small projects: roles, visual boards and handling changes"
+title: "Small projects: goals, scope, roles, visible work and change"
 objectives:
-  - Distinguish projects from routine work and set up a small project with goal, scope and milestones.
-  - Clarify roles with a RACI matrix and manage work visually with a Kanban board.
+  - Tell projects from routine work and set up a small project on one page.
+  - Clarify roles with a RACI-style matrix and make work visible with a Kanban board.
   - Handle change requests by making trade-offs between scope, time and cost visible.
 minutes: 25
 resources:
+  - ec-pm2-essentials-open
+  - ec-pm2-overview-2025
+  - dos-santos-2018-kanban-benefits-challenges
+  - stangl-riedl-2023-interruption-taxonomy
   - wikipedia-project-management
-  - wikipedia-kanban-development
+  - wikipedia-de-projektmanagement
   - wikipedia-raci
+  - wikipedia-de-raci-matrix
+  - wikipedia-kanban-development
+  - wikipedia-de-kanban-entwicklung
+  - wikibooks-project-management
 status: ai-draft
 sources:
-  - title: "Project management"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Project_management
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
+  - title: "PM² Project Management Methodology: overview (2025 edition)"
+    author: European Commission
+    url: https://ec.europa.eu/assets/pm2/pm2-pm-overview.html
     usage: cited
-  - title: "Kanban (development)"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Kanban_(development)
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
+  - title: "PM² Essentials"
+    author: European Commission (ISA²)
+    url: https://ec.europa.eu/isa2/sites/isa/files/pm2_essentials_open.pdf
     usage: cited
-  - title: "Responsibility assignment matrix"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Responsibility_assignment_matrix
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
+  - title: "The effect of goal setting on group performance: A meta-analysis (abstract)"
+    author: Aukje Kleingeld, Heleen van Mierlo, Lidia Arends
+    url: https://repub.eur.nl/pub/71355
     usage: cited
-  - title: "SMART criteria"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/SMART_criteria
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
+  - title: "On the benefits and challenges of using kanban in software engineering: a structured synthesis study"
+    author: Paulo Sérgio Medeiros dos Santos et al.
+    url: https://rd.springer.com/content/pdf/10.1186/s40411-018-0057-1.pdf
+    license: CC-BY-4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0/
     usage: cited
 ---
 
 ## When work becomes a project
 
-A **project** is a temporary undertaking with a defined goal, a start and an end — usually something new, involving several people. Introducing a new ticket system is a project; answering tickets every day is routine work. Projects need a bit more structure, because nobody does them every day.
+The European Commission's PM² methodology defines a **project** as a temporary endeavour managed through a temporary organisation. In short: a goal, a start and an end, usually something new that involves several people. Introducing a new ticket system is a project; answering tickets every day is routine work. Projects need a bit more structure, because nobody does them every day. PM² organises a project in four phases — **initiating, planning, executing and closing** — with monitoring and control running throughout; small projects use the same logic in a lighter form.
 
 ## A lean project set-up
 
 For small projects, one page is often enough:
 
-- **Goal** (SMART) and why it matters;
+- **Goal** (SMART) and why it matters — a clear goal is the cheapest thing you can give a team: in the meta-analysis on group goals, specific and difficult goals were associated with a large advantage over non-specific ones (Kleingeld et al., 2011; abstract only);
 - **Scope** — what is included and, just as important, what is not;
 - **Milestones** with dates;
 - **Roles** — who does what, who decides;
@@ -58,15 +60,15 @@ Share it with everyone involved and update it when things change.
 
 ## Clear roles with RACI
 
-Many project problems are role problems: everyone thought someone else would do it. A **RACI matrix** lists tasks and assigns **R**esponsible (does the work), **A**ccountable (answerable for the result, signs off), **C**onsulted (gives input) and **I**nformed (kept up to date). Many approaches recommend exactly one "A" per task.
+Many project problems are role problems: everyone thought someone else would do it. A **RACI matrix** lists tasks and assigns **R**esponsible (does the work), **A**ccountable (answerable for the result, signs off), **C**onsulted (gives input) and **I**nformed (kept up to date). There are variants: PM² training material, for example, uses a RASCI table that adds a **S**upport role. Many approaches recommend exactly one "A" per task, so that sign-off is never unclear.
 
 ## Making work visible with Kanban
 
-A **Kanban board** shows tasks as cards in columns such as *To do — In progress — Done*. Its two core practices are to **visualise work** and to **limit work in progress (WIP)**. If four people have fifteen tasks "in progress", little gets finished. A WIP limit — for example, at most two tasks per person — reduces multitasking and makes bottlenecks visible.
+A **Kanban board** shows tasks as cards in columns such as *To do — In progress — Done*. Its two core practices are to **visualise work** and to **limit work in progress (WIP)**. If four people have fifteen tasks "in progress", little gets finished. A WIP limit — for example, at most two tasks per person — reduces multitasking and makes bottlenecks visible. A structured synthesis of 20 studies, mostly from software development (dos Santos et al., 2018), found work visibility, control of tasks, flow of work and time-to-market among the best-supported benefits; its authors also say that many reported benefits and challenges still lack strong evidence, so treat Kanban as a useful practice, not a guarantee. Multitasking has a cost of its own: interruptions and task switches make it harder to return to a task (Stangl and Riedl, 2023).
 
 ## Handling changes
 
-Scope, time and cost are linked: more scope needs more time or money, or something else has to go (or quality suffers). When someone asks for an extra feature, do not quietly absorb it. Make the **trade-off visible** and let the accountable person decide.
+Scope, time and cost are linked: more scope needs more time or money, or something else has to go (or quality suffers). When someone asks for an extra feature, do not quietly absorb it. Make the **trade-off visible** and let the accountable person decide. This is a widely used project-management rule of thumb rather than a research finding.
 
 ## Worked example
 
@@ -74,7 +76,7 @@ Ahmed leads the move to a new ticket system. His one-page plan lists goal, scope
 
 ## Key takeaways
 
-- Project = temporary, goal, start and end.
+- Project = temporary, goal, start and end; phases from initiating to closing.
 - One-page plan: goal, scope, milestones, roles, risks.
 - RACI clarifies who does, who decides, who is asked, who is told.
-- Visualise work, limit WIP, make change trade-offs explicit.
+- Visualise work, limit WIP — useful, but not a guarantee; make change trade-offs explicit.

@@ -9,28 +9,40 @@ objectives:
   - Choose between plan-driven and iterative approaches and close projects with lessons learned.
 minutes: 30
 resources:
+  - ec-pm2-overview-2025
+  - dong-2024-agile-project-management-review
+  - testorelli-2024-value-project-risk-management
+  - dos-santos-2018-kanban-benefits-challenges
   - wikipedia-project-management
   - wikipedia-de-projektmanagement
   - wikipedia-kanban-development
 status: ai-draft
 sources:
-  - title: "Project management"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Project_management
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
+  - title: "PM² Project Management Methodology: overview (2025 edition)"
+    author: European Commission
+    url: https://ec.europa.eu/assets/pm2/pm2-pm-overview.html
     usage: cited
-  - title: "Work breakdown structure"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Work_breakdown_structure
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
+  - title: "PM² Essentials"
+    author: European Commission (ISA²)
+    url: https://ec.europa.eu/isa2/sites/isa/files/pm2_essentials_open.pdf
     usage: cited
-  - title: "Projektmanagement"
-    author: Wikipedia-Autorinnen und -Autoren
-    url: https://de.wikipedia.org/wiki/Projektmanagement
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/deed.de
+  - title: "What is Agile Project Management? Developing a New Definition Following a Systematic Literature Review"
+    author: Hao Dong, Nicholas Dacre, David Baxter, Serkan Ceylan
+    url: https://journals.sagepub.com/doi/10.1177/87569728241254095
+    license: CC-BY-NC-4.0
+    licenseUrl: https://creativecommons.org/licenses/by-nc/4.0/
+    usage: cited
+  - title: "Value creation with project risk management: a holistic framework"
+    author: Testorelli, Tiso, Verbano
+    url: https://www.research.unipd.it/retrieve/7c267551-1296-4c27-ad7c-522eea788245/sustainability-16-00753-v2.pdf
+    license: CC-BY-4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0/
+    usage: cited
+  - title: "On the benefits and challenges of using kanban in software engineering: a structured synthesis study"
+    author: Paulo Sérgio Medeiros dos Santos et al.
+    url: https://rd.springer.com/content/pdf/10.1186/s40411-018-0057-1.pdf
+    license: CC-BY-4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0/
     usage: cited
 ---
 
@@ -44,7 +56,7 @@ A **work breakdown structure (WBS)** decomposes the total scope hierarchically i
 
 ## Manage risks, not only tasks
 
-A **risk** is something that *might* happen and would affect the project; an **issue** has already happened. Keep a **risk register** with, for each risk: a description, likelihood, impact, planned measures and an owner. Review it regularly — for example in every steering meeting — because risks change as the project moves on.
+A **risk** is something that *might* happen and would affect the project; an **issue** has already happened. Keep a **risk register** — PM² calls it a risk log — with, for each risk: a description, likelihood, impact, planned measures and an owner. It is updated regularly, for example in every steering meeting, because risks change as the project moves on. A systematic review of 116 articles on project risk management (Testorelli et al., 2024) is a good overview of how risk management is linked to project value, but it reports no pooled effect sizes.
 
 ## Engage stakeholders
 
@@ -55,11 +67,11 @@ Stakeholders are everyone who affects or is affected by the project. Identify th
 - **Plan-driven** approaches work well when requirements are stable and well known, for example when they are fixed by regulation.
 - **Iterative, agile** approaches deliver in small steps and learn from feedback; they pay off when requirements are uncertain.
 
-Many projects combine both: a fixed frame (budget, deadline, milestones) with iterative delivery inside it.
+Be careful with strong claims about which approach "succeeds more often". A 2024 systematic review of 80 papers (Dong et al.) concentrated on defining agile project management; it does not compare success rates, and it notes that research on the effects of hybrid models — a fixed frame with iterative delivery inside — is limited. Likewise, the Kanban evidence is mainly from software and mostly observational (dos Santos et al., 2018). Choose by the uncertainty of the requirements and by what your organisation can support, and check after a few weeks whether it works.
 
 ## Closing and learning
 
-A project is not finished at go-live. A short, structured **lessons-learned** session asks what worked, what did not and what will change — and documents it where future projects will find it. Blaming individuals discourages honesty; adding blanket buffers without analysis hides the real causes.
+A project is not finished at go-live. PM² places the capture of **lessons learned** and recommendations in the closing phase and in the project-end report. A short, structured session asks what worked, what did not and what will change — and documents it where future projects will find it. Blaming individuals discourages honesty; adding blanket buffers without analysis hides the real causes.
 
 ## Worked example
 
@@ -70,4 +82,4 @@ Clara leads an office move for 200 people. Her WBS has five work packages, each 
 - WBS: scope broken into work packages — the basis for planning.
 - Risks before they become issues: register, owners, regular review.
 - Involve stakeholders early and deliberately.
-- Fit the approach to the uncertainty; close with lessons learned.
+- Fit the approach to the uncertainty and be modest about evidence; close with lessons learned.
