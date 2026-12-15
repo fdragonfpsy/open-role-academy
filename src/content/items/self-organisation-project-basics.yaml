@@ -1,290 +1,347 @@
 competency: self-organisation-project-basics
 items:
-  - id: sop-f-eisenhower
-    level: foundation
-    difficulty: 880
-    type: single
-    stem:
-      en: "Using the Eisenhower method, what should you do with a task that is important but not urgent (e.g. preparing next quarter's training plan)?"
-      de: "Was solltest du nach dem Eisenhower-Prinzip mit einer Aufgabe tun, die wichtig, aber nicht dringend ist (z. B. den Schulungsplan fürs nächste Quartal vorbereiten)?"
-    options:
-      - en: "Plan a fixed time for it in your calendar"
-        de: "Einen festen Termin dafür im Kalender einplanen"
-        correct: true
-      - en: "Do it immediately and drop everything else"
-        de: "Sofort erledigen und alles andere liegen lassen"
-        correct: false
-      - en: "Delete it from your list"
-        de: "Von der Liste streichen"
-        correct: false
-      - en: "Wait until it becomes urgent, because only urgent tasks deserve your attention"
-        de: "Warten, bis sie dringend wird, weil nur dringende Aufgaben deine Aufmerksamkeit verdienen"
-        correct: false
-    explanation:
-      en: "Important but not urgent tasks are scheduled. If you wait until they become urgent, you work under avoidable pressure; urgent and important tasks are the ones you do immediately."
-      de: "Wichtige, aber nicht dringende Aufgaben werden eingeplant. Wer wartet, bis sie dringend werden, arbeitet unter vermeidbarem Druck; sofort erledigt werden die Aufgaben, die dringend und wichtig sind."
-    source: https://en.wikipedia.org/wiki/Time_management
-  - id: sop-f-smart
-    level: foundation
-    difficulty: 930
-    type: single
-    stem:
-      en: "Which goal is formulated according to the SMART criteria?"
-      de: "Welches Ziel ist nach den SMART-Kriterien formuliert?"
-    options:
-      - en: "Reduce the average reply time to customer e-mails from 2 days to 1 day by 30 June"
-        de: "Die durchschnittliche Antwortzeit auf Kunden-E-Mails bis zum 30. Juni von 2 Tagen auf 1 Tag senken"
-        correct: true
-      - en: "Be faster with e-mails"
-        de: "Schneller bei E-Mails werden"
-        correct: false
-      - en: "Answer every e-mail perfectly and immediately from now on, whatever else is on your plate that day"
-        de: "Ab sofort jede E-Mail perfekt und sofort beantworten, egal was an dem Tag sonst noch ansteht"
-        correct: false
-      - en: "Improve customer service at some point"
-        de: "Irgendwann den Kundenservice verbessern"
-        correct: false
-    explanation:
-      en: "SMART goals are specific, measurable, achievable, relevant and time-bound. The first option names a measure, a starting point, a target value and a deadline."
-      de: "SMART-Ziele sind spezifisch, messbar, erreichbar, relevant und terminiert. Die erste Option nennt eine Kennzahl, einen Ausgangswert, einen Zielwert und eine Frist."
-    source: https://en.wikipedia.org/wiki/SMART_criteria
-  - id: sop-f-interruptions
-    level: foundation
-    difficulty: 990
-    type: multi
-    stem:
-      en: "You are constantly interrupted while writing a report that needs concentration. Which measures help?"
-      de: "Du wirst beim Schreiben eines Berichts, der Konzentration braucht, ständig unterbrochen. Welche Maßnahmen helfen?"
-    options:
-      - en: "Block a focus time in your calendar and tell your team"
-        de: "Eine Fokuszeit im Kalender blocken und dem Team Bescheid geben"
-        correct: true
-      - en: "Turn off e-mail and chat notifications for that time"
-        de: "Benachrichtigungen von E-Mail und Chat für diese Zeit ausschalten"
-        correct: true
-      - en: "Collect small requests and answer them in a fixed time slot"
-        de: "Kleine Anfragen sammeln und in einem festen Zeitfenster beantworten"
-        correct: true
-      - en: "Answer every message within one minute so nothing piles up"
-        de: "Jede Nachricht innerhalb einer Minute beantworten, damit sich nichts staut"
-        correct: false
-    explanation:
-      en: "Each interruption costs time to refocus. Protected focus times, fewer notifications and batching small tasks make demanding work possible. Instant replies keep you permanently interrupted."
-      de: "Jede Unterbrechung kostet Zeit, um wieder in die Aufgabe zu finden. Geschützte Fokuszeiten, weniger Benachrichtigungen und gebündelte Kleinaufgaben machen anspruchsvolle Arbeit möglich. Sofortiges Antworten hält dich dauerhaft im Unterbrechungsmodus."
-    source: https://en.wikipedia.org/wiki/Time_management
-  - id: sop-f-task-list
-    level: foundation
-    difficulty: 1040
-    type: single
-    stem:
-      en: "Your manager asks you to \"take care of the supplier issue\". What is the best first step?"
-      de: "Deine Führungskraft bittet dich, „sich um das Lieferantenthema zu kümmern“. Was ist der beste erste Schritt?"
-    options:
-      - en: "Clarify the expected result and deadline, then note it as a concrete task"
-        de: "Erwartetes Ergebnis und Frist klären und es dann als konkrete Aufgabe notieren"
-        correct: true
-      - en: "Start working on whatever seems most interesting or urgent to you and assume the rest will be clarified later"
-        de: "Mit dem anfangen, was dir am interessantesten oder dringendsten erscheint, und davon ausgehen, dass sich der Rest später klärt"
-        correct: false
-      - en: "Wait until the manager asks again"
-        de: "Warten, bis die Führungskraft noch einmal fragt"
-        correct: false
-      - en: "Forward the request to a colleague without comment"
-        de: "Die Bitte kommentarlos an eine Kollegin weiterleiten"
-        correct: false
-    explanation:
-      en: "Vague requests lead to wasted effort. Clarify what \"done\" means and by when, then record the task in one trusted place (task list or tool) so it does not get lost."
-      de: "Vage Aufträge führen zu verschwendeter Mühe. Kläre, was „erledigt“ bedeutet und bis wann, und halte die Aufgabe an einem verlässlichen Ort fest (Aufgabenliste oder Tool), damit sie nicht verloren geht."
-    source: https://en.wikipedia.org/wiki/Time_management
-  - id: sop-p-project-vs-task
-    level: practitioner
-    difficulty: 1170
-    type: single
-    stem:
-      en: "Which of these is a project rather than a routine task?"
-      de: "Was davon ist ein Projekt und keine Routineaufgabe?"
-    options:
-      - en: "Introducing a new ticket system for the service team by the end of the year"
-        de: "Bis Jahresende ein neues Ticketsystem für das Serviceteam einführen"
-        correct: true
-      - en: "Answering customer e-mails every day, as quickly and as thoroughly as the customers expect"
-        de: "Täglich Kunden-E-Mails beantworten, so schnell und so gründlich, wie die Kundschaft es erwartet"
-        correct: false
-      - en: "Booking the monthly invoices"
-        de: "Die monatlichen Rechnungen buchen"
-        correct: false
-      - en: "The weekly team meeting"
-        de: "Das wöchentliche Teammeeting"
-        correct: false
-    explanation:
-      en: "A project is a temporary undertaking with a defined goal, start and end, usually unique and involving several people. Recurring activities are operations, not projects."
-      de: "Ein Projekt ist ein zeitlich begrenztes Vorhaben mit definiertem Ziel, Anfang und Ende, meist einmalig und mit mehreren Beteiligten. Wiederkehrende Tätigkeiten sind Tagesgeschäft, keine Projekte."
-    source: https://en.wikipedia.org/wiki/Project_management
-  - id: sop-p-raci
-    level: practitioner
-    difficulty: 1220
-    type: single
-    stem:
-      en: "In a RACI matrix, what does the \"A\" (Accountable) role mean?"
-      de: "Was bedeutet in einer RACI-Matrix die Rolle „A“ (Accountable)?"
-    options:
-      - en: "The person ultimately answerable for the result, who signs off the work"
-        de: "Die Person, die letztlich für das Ergebnis geradesteht und die Arbeit abnimmt"
-        correct: true
-      - en: "Everyone who should receive status updates, so that they stay informed and can step in when something goes wrong"
-        de: "Alle, die Statusinformationen erhalten sollen, damit sie informiert bleiben und eingreifen können, wenn etwas schiefgeht"
-        correct: false
-      - en: "Experts who are asked for their opinion"
-        de: "Fachleute, deren Meinung eingeholt wird"
-        correct: false
-      - en: "The accounting department"
-        de: "Die Buchhaltung"
-        correct: false
-    explanation:
-      en: "RACI stands for Responsible (does the work), Accountable (answerable, signs off), Consulted (gives input) and Informed (kept up to date). Many approaches recommend exactly one accountable person per task."
-      de: "RACI steht für Responsible (führt aus), Accountable (steht gerade, nimmt ab), Consulted (wird beteiligt) und Informed (wird informiert). Viele Ansätze empfehlen genau eine verantwortliche Person (A) pro Aufgabe."
-    source: https://en.wikipedia.org/wiki/Responsibility_assignment_matrix
-  - id: sop-p-kanban-wip
-    level: practitioner
-    difficulty: 1280
-    type: single
-    stem:
-      en: "Your team's Kanban board shows 15 tasks \"in progress\" for 4 people, and little gets finished. What does the Kanban method suggest?"
-      de: "Auf dem Kanban-Board deines Teams stehen 15 Aufgaben „in Arbeit“ bei 4 Personen, und wenig wird fertig. Was empfiehlt die Kanban-Methode?"
-    options:
-      - en: "Limit work in progress and finish tasks before starting new ones"
-        de: "Die Menge paralleler Arbeit begrenzen und Aufgaben abschließen, bevor neue begonnen werden"
-        correct: true
-      - en: "Add more columns to the board"
-        de: "Mehr Spalten auf dem Board ergänzen"
-        correct: false
-      - en: "Start even more tasks in parallel so that at least something finishes by the end of the week"
-        de: "Noch mehr Aufgaben parallel beginnen, damit bis Ende der Woche wenigstens irgendetwas fertig wird"
-        correct: false
-      - en: "Hide the board so the team is not stressed"
-        de: "Das Board ausblenden, damit das Team nicht gestresst ist"
-        correct: false
-    explanation:
-      en: "Visualising work and limiting work in progress (WIP) are the core practices of Kanban. WIP limits reduce multitasking and make bottlenecks visible."
-      de: "Arbeit sichtbar machen und die Menge paralleler Arbeit (WIP) begrenzen sind die Kernpraktiken von Kanban. WIP-Limits verringern Multitasking und machen Engpässe sichtbar."
-    source: https://en.wikipedia.org/wiki/Kanban_(development)
-  - id: sop-p-scope-change
-    level: practitioner
-    difficulty: 1330
-    type: single
-    stem:
-      en: "Halfway through your project, a stakeholder asks for an additional feature. Budget and deadline stay the same. What is the professional response?"
-      de: "Mitten im Projekt wünscht sich eine Stakeholderin eine zusätzliche Funktion. Budget und Termin bleiben gleich. Was ist die professionelle Reaktion?"
-    options:
-      - en: "Make the trade-off visible (scope, time, cost, quality) and let the responsible person decide"
-        de: "Den Zielkonflikt (Umfang, Zeit, Kosten, Qualität) sichtbar machen und die zuständige Person entscheiden lassen"
-        correct: true
-      - en: "Quietly add the feature and work overtime"
-        de: "Die Funktion stillschweigend ergänzen und Überstunden machen"
-        correct: false
-      - en: "Refuse any change on principle"
-        de: "Jede Änderung grundsätzlich ablehnen"
-        correct: false
-      - en: "Add the feature and reduce testing without telling anyone"
-        de: "Die Funktion ergänzen und ohne Absprache weniger testen"
-        correct: false
-    explanation:
-      en: "Scope, time and cost are linked: more scope needs more time or money, or another item has to go. Transparent change control lets the right person make that trade-off consciously."
-      de: "Umfang, Zeit und Kosten hängen zusammen: Mehr Umfang braucht mehr Zeit oder Geld, oder etwas anderes muss entfallen. Eine transparente Änderungssteuerung lässt die zuständige Person diesen Zielkonflikt bewusst entscheiden."
-    source: https://en.wikipedia.org/wiki/Project_management
-  - id: sop-a-risk-register
-    level: advanced
-    difficulty: 1480
-    type: multi
-    stem:
-      en: "You lead a project with a fixed go-live date. Which elements belong in a useful risk register?"
-      de: "Du leitest ein Projekt mit festem Go-live-Termin. Welche Elemente gehören in ein nützliches Risikoregister?"
-    options:
-      - en: "A description of each risk with its likelihood and impact"
-        de: "Eine Beschreibung jedes Risikos mit Eintrittswahrscheinlichkeit und Auswirkung"
-        correct: true
-      - en: "Planned measures and an owner for each risk"
-        de: "Geplante Maßnahmen und eine verantwortliche Person je Risiko"
-        correct: true
-      - en: "Regular review dates to update the assessment"
-        de: "Regelmäßige Termine, um die Bewertung zu aktualisieren"
-        correct: true
-      - en: "Only risks that have already occurred"
-        de: "Nur Risiken, die bereits eingetreten sind"
-        correct: false
-    explanation:
-      en: "A risk register makes uncertainty manageable: assess, assign an owner, plan responses and review regularly. Events that have already happened are issues, not risks."
-      de: "Ein Risikoregister macht Unsicherheit steuerbar: bewerten, Verantwortliche festlegen, Maßnahmen planen und regelmäßig überprüfen. Bereits eingetretene Ereignisse sind Probleme (Issues), keine Risiken."
-    source: https://en.wikipedia.org/wiki/Project_management
-  - id: sop-a-agile-vs-plan
-    level: advanced
-    difficulty: 1530
-    type: single
-    stem:
-      en: "When is an iterative, agile approach usually more suitable than a detailed up-front plan?"
-      de: "Wann ist ein iteratives, agiles Vorgehen meist besser geeignet als ein detaillierter Plan im Voraus?"
-    options:
-      - en: "When requirements are uncertain and early feedback from users can change the solution"
-        de: "Wenn die Anforderungen unsicher sind und frühes Feedback von Nutzenden die Lösung verändern kann"
-        correct: true
-      - en: "When requirements are fixed by law and cannot change, and the full scope and sequence are known in advance"
-        de: "Wenn Anforderungen gesetzlich festgelegt sind und sich nicht ändern können und Umfang und Reihenfolge von Anfang an feststehen"
-        correct: false
-      - en: "When nobody has time to talk to users"
-        de: "Wenn niemand Zeit hat, mit Nutzenden zu sprechen"
-        correct: false
-      - en: "Whenever a project has a budget"
-        de: "Immer, wenn ein Projekt ein Budget hat"
-        correct: false
-    explanation:
-      en: "Iterative approaches deliver in small steps and learn from feedback, which pays off when much is unknown. With stable, well-known requirements, a plan-driven approach can be efficient. Many projects combine both."
-      de: "Iterative Vorgehensweisen liefern in kleinen Schritten und lernen aus Feedback – das lohnt sich, wenn vieles unbekannt ist. Bei stabilen, gut bekannten Anforderungen kann ein planbasiertes Vorgehen effizient sein. Viele Projekte kombinieren beides."
-    source: https://en.wikipedia.org/wiki/Project_management
-  - id: sop-a-wbs
-    level: advanced
-    difficulty: 1590
-    type: single
-    stem:
-      en: "What is the main purpose of a work breakdown structure (WBS)?"
-      de: "Was ist der Hauptzweck eines Projektstrukturplans (PSP, englisch Work Breakdown Structure)?"
-    options:
-      - en: "To break the total scope into smaller, manageable deliverables and work packages"
-        de: "Den gesamten Projektumfang in kleinere, steuerbare Ergebnisse und Arbeitspakete zu zerlegen"
-        correct: true
-      - en: "To show the organisation chart of the company"
-        de: "Das Organigramm des Unternehmens darzustellen"
-        correct: false
-      - en: "To record the working hours of each team member so that payroll and overtime can be calculated accurately"
-        de: "Die Arbeitszeiten jedes Teammitglieds zu erfassen, damit Gehalt und Überstunden genau berechnet werden können"
-        correct: false
-      - en: "To replace the project budget"
-        de: "Das Projektbudget zu ersetzen"
-        correct: false
-    explanation:
-      en: "A WBS decomposes the scope hierarchically. Work packages can then be estimated, assigned and scheduled — the basis for time and cost planning."
-      de: "Ein Projektstrukturplan zerlegt den Umfang hierarchisch. Arbeitspakete lassen sich dann schätzen, zuweisen und terminieren – die Grundlage für Zeit- und Kostenplanung."
-    source: https://en.wikipedia.org/wiki/Work_breakdown_structure
-  - id: sop-a-lessons-learned
-    level: advanced
-    difficulty: 1640
-    type: single
-    stem:
-      en: "Your project finished three weeks late. How do you make sure the organisation learns from it?"
-      de: "Dein Projekt wurde drei Wochen zu spät fertig. Wie stellst du sicher, dass die Organisation daraus lernt?"
-    options:
-      - en: "Run a lessons-learned session with the team, document causes and concrete changes, and share them with future projects"
-        de: "Mit dem Team eine Lessons-Learned-Runde durchführen, Ursachen und konkrete Änderungen dokumentieren und für künftige Projekte bereitstellen"
-        correct: true
-      - en: "Find the person responsible for the delay and name them in the final report, so that everyone knows who caused it"
-        de: "Die für den Verzug verantwortliche Person finden und im Abschlussbericht nennen, damit alle wissen, wer ihn verursacht hat"
-        correct: false
-      - en: "Close the project quickly and move on"
-        de: "Das Projekt schnell abschließen und weitermachen"
-        correct: false
-      - en: "Add three weeks of buffer to every future project, without analysis"
-        de: "Künftig jedem Projekt ohne Analyse drei Wochen Puffer hinzufügen"
-        correct: false
-    explanation:
-      en: "A structured project closure captures what worked and what did not, with concrete improvements. Blaming individuals discourages honesty; blanket buffers without analysis hide the real causes."
-      de: "Ein strukturierter Projektabschluss hält fest, was funktioniert hat und was nicht – mit konkreten Verbesserungen. Schuldzuweisungen verhindern Ehrlichkeit; pauschale Puffer ohne Analyse verdecken die eigentlichen Ursachen."
-    source: https://en.wikipedia.org/wiki/Project_management
+- id: sop-f-eisenhower
+  level: foundation
+  difficulty: 880
+  type: single
+  stem:
+    en: Using the Eisenhower method, what should you do with a task that is important but not urgent, such as preparing next quarter's training plan?
+    de: Was solltest du nach dem Eisenhower-Prinzip mit einer Aufgabe tun, die wichtig, aber nicht dringend ist, etwa den Schulungsplan für das nächste Quartal vorzubereiten?
+  options:
+  - en: Plan a fixed time for it in your calendar
+    de: Einen festen Termin dafür im Kalender einplanen
+    correct: true
+  - en: Do it right away and postpone everything else
+    de: Sofort erledigen und alles andere verschieben
+    correct: false
+  - en: Delegate it to a colleague, since it is not urgent
+    de: An eine Kollegin oder einen Kollegen abgeben, weil es nicht dringend ist
+    correct: false
+  - en: Wait until it becomes urgent, so you know it really matters
+    de: Warten, bis es dringend wird, damit klar ist, dass es wirklich zählt
+    correct: false
+  explanation:
+    en: Important but not urgent work is easy to postpone because nothing forces you to act today, so it needs a fixed slot. Doing it at once displaces other important work, delegating fits urgent-but-not-important tasks, and waiting turns it into tomorrow's emergency.
+    de: Wichtige, aber nicht dringende Arbeit lässt sich leicht aufschieben, weil nichts dazu zwingt, heute zu handeln – deshalb braucht sie einen festen Termin. Sofort zu erledigen verdrängt andere wichtige Arbeit, Delegieren passt zu dringenden, aber unwichtigen Aufgaben, und Abwarten macht daraus den Notfall von morgen.
+  source: https://studieren.univie.ac.at/studieren-und-lernen/unterstuetzung-im-studium/resource-pool-fuer-studierende/zeitmanagement-und-selbstorganisation/zeitmanagement
+- id: sop-f-smart
+  level: foundation
+  difficulty: 930
+  type: single
+  stem:
+    en: Which goal is formulated according to the SMART criteria?
+    de: Welches Ziel ist nach den SMART-Kriterien formuliert?
+  options:
+  - en: Reduce the average reply time to customer e-mails from 2 days to 1 day by 30 June
+    de: Die durchschnittliche Antwortzeit auf Kunden-E-Mails bis zum 30. Juni von 2 Tagen auf 1 Tag senken
+    correct: true
+  - en: Be faster and more reliable with customer e-mails in the coming months
+    de: In den kommenden Monaten bei Kunden-E-Mails schneller und zuverlässiger werden
+    correct: false
+  - en: Answer all customer e-mails within one hour, every day, starting tomorrow, whatever else is going on
+    de: Ab morgen alle Kunden-E-Mails jeden Tag innerhalb einer Stunde beantworten, egal was sonst anliegt
+    correct: false
+  - en: Improve customer service in general, with a review at the end of the year
+    de: Den Kundenservice allgemein verbessern, mit einer Überprüfung zum Jahresende
+    correct: false
+  explanation:
+    en: 'A SMART goal is specific, measurable, achievable, relevant and time-bound: it names the measure (reply time), the target (1 day) and the date. The other options are wishes without a measure, or an absolute target that ignores what is achievable. Research on group goals found that specific, difficult goals went with better performance than vague ones, as long as the goal stays achievable.'
+    de: 'Ein SMARTes Ziel ist spezifisch, messbar, erreichbar, relevant und terminiert: Es nennt die Messgröße (Antwortzeit), den Zielwert (1 Tag) und das Datum. Die anderen Optionen sind Wünsche ohne Messgröße oder ein Absolutziel, das das Erreichbare ignoriert. Forschung zu Gruppenzielen fand, dass spezifische, schwierige Ziele mit besserer Leistung einhergingen als vage – solange das Ziel erreichbar bleibt.'
+  source: https://repub.eur.nl/pub/71355
+- id: sop-f-interruptions
+  level: foundation
+  difficulty: 990
+  type: multi
+  stem:
+    en: You are constantly interrupted while writing a report that needs concentration. Which measures help?
+    de: Du wirst beim Schreiben eines Berichts, der Konzentration braucht, ständig unterbrochen. Welche Maßnahmen helfen?
+  options:
+  - en: Block a focus time in your calendar and tell your team
+    de: Fokuszeit im Kalender blockieren und dem Team Bescheid sagen
+    correct: true
+  - en: Turn off e-mail and chat notifications for that time
+    de: E-Mail- und Chat-Benachrichtigungen für diese Zeit ausschalten
+    correct: true
+  - en: Collect small requests and answer them in a fixed time slot
+    de: Kleine Anfragen sammeln und in einem festen Zeitfenster beantworten
+    correct: true
+  - en: Reply to every message within a minute so that nothing piles up
+    de: Jede Nachricht innerhalb einer Minute beantworten, damit sich nichts anstaut
+    correct: false
+  - en: Keep all channels open, but read them with the sound off
+    de: Alle Kanäle offen lassen, aber nur mit ausgeschaltetem Ton mitlesen
+    correct: false
+  explanation:
+    en: Protecting a block of time, silencing notifications and batching small requests reduce interruptions. Replying within a minute and watching every channel keep you permanently interruptible. Reviews of interruption research (many interruptions come from e-mail, chat and alerts) show that estimates of the time lost vary widely, so the aim is fewer interruptions, not a precise number.
+    de: Eine geschützte Zeitspanne, stumm geschaltete Benachrichtigungen und gebündelte Kleinanfragen verringern Unterbrechungen. Wer jede Nachricht binnen einer Minute beantwortet oder alle Kanäle mitliest, bleibt dauerhaft unterbrechbar. Überblicke zur Unterbrechungsforschung (viele Unterbrechungen kommen aus E-Mail, Chat und Benachrichtigungen) zeigen, dass die Schätzungen des Zeitverlusts stark schwanken; das Ziel sind also weniger Unterbrechungen, keine genaue Zahl.
+  source: https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2023.1043426/full
+- id: sop-f-task-list
+  level: foundation
+  difficulty: 1040
+  type: single
+  stem:
+    en: Your manager asks you to "take care of the supplier issue". What is the best first step?
+    de: Deine Führungskraft bittet dich, „das Lieferantenproblem zu klären“. Was ist der beste erste Schritt?
+  options:
+  - en: Clarify the expected result and the deadline, then note it as a concrete task
+    de: Erwartetes Ergebnis und Termin klären und die Aufgabe dann konkret notieren
+    correct: true
+  - en: Start with the part that seems most urgent to you and clarify the rest along the way
+    de: Mit dem Teil beginnen, der dir am dringendsten erscheint, und den Rest unterwegs klären
+    correct: false
+  - en: Wait for the manager to bring it up again, which shows how important it is
+    de: Warten, bis die Führungskraft es erneut anspricht, das zeigt, wie wichtig es ist
+    correct: false
+  - en: Pass it on to a colleague who knows the supplier better
+    de: An eine Kollegin oder einen Kollegen weitergeben, die oder der den Lieferanten besser kennt
+    correct: false
+  explanation:
+    en: A vague request becomes workable once you know the expected result and the deadline, written as a concrete task such as "send the supplier the corrected order by Wednesday". Guessing, waiting or passing it on leaves the unclear request in place.
+    de: Eine vage Bitte wird bearbeitbar, sobald du erwartetes Ergebnis und Termin kennst und sie konkret notierst, etwa „dem Lieferanten die korrigierte Bestellung bis Mittwoch schicken“. Raten, Warten oder Weitergeben lässt die unklare Bitte bestehen.
+  source: https://studieren.univie.ac.at/studieren-und-lernen/unterstuetzung-im-studium/resource-pool-fuer-studierende/zeitmanagement-und-selbstorganisation/zeitmanagement
+- id: sop-f-buffer-planning
+  level: foundation
+  difficulty: 1000
+  type: single
+  stem:
+    en: Your day is planned minute by minute, and the first unplanned call pushes everything back. Which change to your planning helps most?
+    de: Dein Tag ist minutengenau geplant, und der erste ungeplante Anruf wirft alles zurück. Welche Änderung deiner Planung hilft am meisten?
+  options:
+  - en: Estimate the effort of each task and add buffer time for the unexpected
+    de: Den Aufwand jeder Aufgabe schätzen und Pufferzeit für Unvorhergesehenes einplanen
+    correct: true
+  - en: Plan even more tasks per day so that some of them will fit
+    de: Noch mehr Aufgaben pro Tag einplanen, damit wenigstens einige hineinpassen
+    correct: false
+  - en: Remove all calendar blocks and react to requests as they come
+    de: Alle Kalenderblöcke entfernen und auf Anfragen reagieren, wie sie kommen
+    correct: false
+  - en: Shorten the estimates so that each task looks smaller
+    de: Die Schätzungen kürzen, damit jede Aufgabe kleiner aussieht
+    correct: false
+  explanation:
+    en: Realistic planning estimates effort, adds buffer for the unexpected and blocks longer undisturbed periods for demanding work. Overfilling the day or giving up structure makes the plan fail more often, and shorter estimates only hide the problem.
+    de: Realistisches Planen schätzt den Aufwand, plant Puffer für Unvorhergesehenes ein und blockiert längere ungestörte Zeiträume für anspruchsvolle Arbeit. Einen überfüllten Tag oder fehlende Struktur lässt Pläne öfter scheitern, und kürzere Schätzungen verdecken das Problem nur.
+  source: https://studieren.univie.ac.at/studieren-und-lernen/unterstuetzung-im-studium/resource-pool-fuer-studierende/zeitmanagement-und-selbstorganisation/zeitmanagement
+- id: sop-p-project-vs-task
+  level: practitioner
+  difficulty: 1170
+  type: single
+  stem:
+    en: Which of these is a project rather than a routine task?
+    de: Was von Folgendem ist ein Projekt und keine Routineaufgabe?
+  options:
+  - en: Introducing a new ticket system for the service team by the end of the year
+    de: Bis zum Jahresende ein neues Ticketsystem für das Serviceteam einführen
+    correct: true
+  - en: Answering the customer tickets that arrive every day
+    de: Die täglich eingehenden Kundentickets beantworten
+    correct: false
+  - en: Booking the monthly invoices on the same schedule as every month
+    de: Die Monatsrechnungen wie in jedem Monat nach demselben Ablauf buchen
+    correct: false
+  - en: Holding the weekly team meeting
+    de: Das wöchentliche Teammeeting abhalten
+    correct: false
+  explanation:
+    en: A project is a temporary endeavour with a goal, a start and an end, usually something new (PM² defines it as a temporary endeavour managed through a temporary organisation). The other options are recurring routine work.
+    de: Ein Projekt ist ein befristetes Vorhaben mit Ziel, Anfang und Ende, meist etwas Neues (PM² definiert es als befristetes Vorhaben, das durch eine befristete Organisation gesteuert wird). Die anderen Optionen sind wiederkehrende Routinearbeit.
+  source: https://ec.europa.eu/assets/pm2/pm2-pm-overview.html
+- id: sop-p-raci
+  level: practitioner
+  difficulty: 1220
+  type: single
+  stem:
+    en: In a RACI matrix, what does the "A" (Accountable) role mean?
+    de: Was bedeutet die Rolle „A“ (Accountable) in einer RACI-Matrix?
+  options:
+  - en: The person ultimately answerable for the result, who signs off the work
+    de: Die Person, die für das Ergebnis geradesteht und die Arbeit abnimmt
+    correct: true
+  - en: Everyone who should be kept up to date on progress
+    de: Alle, die über den Fortschritt auf dem Laufenden gehalten werden sollen
+    correct: false
+  - en: The experts whose opinion is asked before a decision
+    de: Die Fachleute, deren Meinung vor einer Entscheidung eingeholt wird
+    correct: false
+  - en: The people who do most of the hands-on work on the task
+    de: Die Personen, die den Großteil der praktischen Arbeit an der Aufgabe leisten
+    correct: false
+  explanation:
+    en: Accountable means answerable for the result and signing it off; many approaches recommend exactly one A per task. Responsible does the work, Consulted gives input and Informed is kept up to date. Some variants, such as the RASCI table in PM² training material, add a Support role.
+    de: Accountable bedeutet, für das Ergebnis geradezustehen und es abzunehmen; viele Ansätze empfehlen genau ein A pro Aufgabe. Responsible führt aus, Consulted gibt Input und Informed wird auf dem Laufenden gehalten. Manche Varianten, etwa die RASCI-Tabelle im PM²-Schulungsmaterial, ergänzen eine Support-Rolle.
+  source: https://ec.europa.eu/isa2/sites/isa/files/pm2_essentials_open.pdf
+- id: sop-p-kanban-wip
+  level: practitioner
+  difficulty: 1280
+  type: single
+  stem:
+    en: Your team's Kanban board shows 15 tasks "in progress" for 4 people, and little gets finished. What does the Kanban method suggest?
+    de: Das Kanban-Board deines Teams zeigt 15 Aufgaben „in Arbeit“ für 4 Personen, und wenig wird fertig. Was empfiehlt die Kanban-Methode?
+  options:
+  - en: Limit work in progress and finish tasks before starting new ones
+    de: Die laufende Arbeit begrenzen und Aufgaben abschließen, bevor neue beginnen
+    correct: true
+  - en: Add more columns so that each task can be tracked in finer steps
+    de: Mehr Spalten ergänzen, damit jede Aufgabe in feineren Schritten verfolgt wird
+    correct: false
+  - en: Start further tasks in parallel so that something is always moving
+    de: Weitere Aufgaben parallel beginnen, damit sich immer etwas bewegt
+    correct: false
+  - en: Move the board out of sight so that the team feels less pressure
+    de: Das Board aus dem Blickfeld nehmen, damit das Team weniger Druck spürt
+    correct: false
+  explanation:
+    en: Kanban rests on visualising work and limiting work in progress; a WIP limit such as two tasks per person reduces multitasking and exposes bottlenecks. A synthesis of 20 mostly software studies found work visibility and flow of work among the best-supported benefits, but also noted that many benefits still lack strong evidence.
+    de: Kanban beruht auf dem Sichtbarmachen von Arbeit und dem Begrenzen der laufenden Arbeit; ein WIP-Limit wie zwei Aufgaben pro Person verringert Multitasking und macht Engpässe sichtbar. Eine Synthese von 20 überwiegend aus der Softwareentwicklung stammenden Studien fand Sichtbarkeit und Arbeitsfluss unter den am besten belegten Vorteilen, merkte aber an, dass für viele Vorteile belastbare Belege noch fehlen.
+  source: https://rd.springer.com/content/pdf/10.1186/s40411-018-0057-1.pdf
+- id: sop-p-scope-change
+  level: practitioner
+  difficulty: 1330
+  type: single
+  stem:
+    en: Halfway through your project, a stakeholder asks for an additional feature. Budget and deadline stay the same. What is the professional response?
+    de: Mitten im Projekt wünscht eine Stakeholderin ein zusätzliches Feature. Budget und Termin bleiben gleich. Was ist die professionelle Reaktion?
+  options:
+  - en: Make the trade-off between scope, time, cost and quality visible and let the accountable person decide
+    de: Den Zielkonflikt zwischen Umfang, Zeit, Kosten und Qualität offenlegen; die verantwortliche Person entscheidet
+    correct: true
+  - en: Add the feature quietly and make up the time with overtime from the team over the next weeks
+    de: Das Feature stillschweigend aufnehmen und die Zeit in den nächsten Wochen mit Überstunden des Teams ausgleichen
+    correct: false
+  - en: Decline the request, because changes after the start are never acceptable in a project with a fixed budget
+    de: Die Bitte ablehnen, weil Änderungen nach dem Start in einem Projekt mit festem Budget nie akzeptabel sind
+    correct: false
+  - en: Add the feature and shorten testing, to be reviewed at the end
+    de: Das Feature aufnehmen und das Testen verkürzen, um es am Ende zu prüfen
+    correct: false
+  explanation:
+    en: Scope, time and cost are linked, so a change has a price somewhere. Absorbing it silently hides the cost, refusing every change ignores legitimate needs, and cutting testing moves the cost to quality. Showing the options lets the accountable person choose; this is a common project-management practice, not a research result.
+    de: Umfang, Zeit und Kosten hängen zusammen, eine Änderung hat also irgendwo ihren Preis. Sie stillschweigend aufzufangen verbirgt die Kosten, jede Änderung abzulehnen ignoriert berechtigte Bedürfnisse, und weniger Testen verschiebt die Kosten in die Qualität. Wer die Optionen zeigt, lässt die verantwortliche Person wählen; das ist übliche Praxis im Projektmanagement, kein Forschungsergebnis.
+  source: https://ec.europa.eu/isa2/sites/isa/files/pm2_essentials_open.pdf
+- id: sop-p-onepager
+  level: practitioner
+  difficulty: 1250
+  type: multi
+  stem:
+    en: You set up a small project on one page. Which elements belong on it?
+    de: Du setzt ein kleines Projekt auf einer Seite auf. Welche Elemente gehören darauf?
+  options:
+  - en: A SMART goal and the reason it matters
+    de: Ein SMARTes Ziel und warum es wichtig ist
+    correct: true
+  - en: The scope, including what is not part of the project
+    de: Der Umfang, einschließlich dessen, was nicht zum Projekt gehört
+    correct: true
+  - en: Milestones with dates and the roles of who does and who decides
+    de: 'Meilensteine mit Terminen sowie die Rollen: wer macht und wer entscheidet'
+    correct: true
+  - en: Risks that are already visible
+    de: Risiken, die schon erkennbar sind
+    correct: true
+  - en: A detailed daily schedule for every team member for the whole project
+    de: Ein detaillierter Tagesplan für jedes Teammitglied für das gesamte Projekt
+    correct: false
+  explanation:
+    en: A lean plan names goal, scope (and exclusions), milestones, roles and visible risks, and is updated when things change. A detailed daily schedule for the whole project is false precision at the start and out of date within weeks.
+    de: Ein schlanker Plan nennt Ziel, Umfang (und Ausschlüsse), Meilensteine, Rollen und sichtbare Risiken und wird aktualisiert, wenn sich etwas ändert. Ein detaillierter Tagesplan für das ganze Projekt ist zu Beginn Scheingenauigkeit und nach wenigen Wochen überholt.
+  source: https://ec.europa.eu/isa2/sites/isa/files/pm2_essentials_open.pdf
+- id: sop-a-risk-register
+  level: advanced
+  difficulty: 1480
+  type: multi
+  stem:
+    en: You lead a project with a fixed go-live date. Which elements belong in a useful risk register?
+    de: Du leitest ein Projekt mit festem Go-live-Termin. Welche Elemente gehören in ein nützliches Risikoregister?
+  options:
+  - en: A description of each risk with its likelihood and impact
+    de: Eine Beschreibung jedes Risikos mit Eintrittswahrscheinlichkeit und Auswirkung
+    correct: true
+  - en: Planned measures and an owner for each risk
+    de: Geplante Maßnahmen und eine verantwortliche Person für jedes Risiko
+    correct: true
+  - en: Review dates at which the assessment is updated
+    de: Prüftermine, an denen die Bewertung aktualisiert wird
+    correct: true
+  - en: Only the risks that have already occurred, listed with dates
+    de: Nur die Risiken, die bereits eingetreten sind, mit Datum
+    correct: false
+  - en: Only risks the team is certain about, so the list stays short
+    de: Nur Risiken, bei denen sich das Team sicher ist, damit die Liste kurz bleibt
+    correct: false
+  explanation:
+    en: A risk is something that might happen; one that has happened is an issue. A useful register holds description, likelihood, impact, measures and an owner and is reviewed regularly, because risks change. Listing only occurred or certain risks removes its purpose, which is to act before something happens.
+    de: 'Ein Risiko ist etwas, das passieren könnte; was eingetreten ist, ist ein Problem (Issue). Ein nützliches Register enthält Beschreibung, Wahrscheinlichkeit, Auswirkung, Maßnahmen und eine verantwortliche Person und wird regelmäßig geprüft, weil sich Risiken ändern. Nur eingetretene oder sichere Risiken zu führen nimmt ihm den Zweck: zu handeln, bevor etwas passiert.'
+  source: https://ec.europa.eu/assets/pm2/pm2-pm-overview.html
+- id: sop-a-agile-vs-plan
+  level: advanced
+  difficulty: 1530
+  type: single
+  stem:
+    en: 'A colleague says: "Studies prove that agile projects always succeed more often than plan-driven ones, so we should switch the whole portfolio." Which reply is most appropriate?'
+    de: 'Ein Kollege sagt: „Studien beweisen, dass agile Projekte immer häufiger erfolgreich sind als plangetriebene, also stellen wir das ganze Portfolio um.“ Welche Antwort ist am passendsten?'
+  options:
+  - en: Choose per project by how uncertain the requirements are; the evidence on success rates is limited
+    de: Pro Projekt nach der Unsicherheit der Anforderungen entscheiden; Belege zu Erfolgsquoten sind begrenzt
+    correct: true
+  - en: Agree, since iterative delivery is faster for every kind of project and also reduces cost
+    de: Zustimmen, weil iteratives Liefern bei jeder Art von Projekt schneller ist und außerdem Kosten senkt
+    correct: false
+  - en: Disagree, since regulated projects show that plan-driven approaches are always better than agile ones
+    de: Widersprechen, weil regulierte Projekte zeigen, dass plangetriebene Ansätze immer besser sind als agile
+    correct: false
+  - en: Postpone the decision until a study on our own portfolio proves one approach right
+    de: Die Entscheidung vertagen, bis eine Studie zu unserem Portfolio einen Ansatz beweist
+    correct: false
+  explanation:
+    en: Agile approaches pay off when requirements are uncertain and feedback can change the solution; plan-driven ones suit stable, well-known requirements. A 2024 systematic review of 80 papers on agile project management did not compare success rates and noted limited research on hybrid models, so "always" claims go beyond the evidence in both directions.
+    de: Agile Ansätze zahlen sich aus, wenn Anforderungen unsicher sind und Rückmeldungen die Lösung verändern können; plangetriebene passen zu stabilen, bekannten Anforderungen. Ein systematischer Überblick von 2024 über 80 Arbeiten zu agilem Projektmanagement verglich keine Erfolgsquoten und hielt fest, dass die Forschung zu Hybridmodellen begrenzt ist; „immer“-Aussagen gehen also in beide Richtungen über die Belege hinaus.
+  source: https://journals.sagepub.com/doi/10.1177/87569728241254095
+- id: sop-a-wbs
+  level: advanced
+  difficulty: 1590
+  type: single
+  stem:
+    en: Your project scope is described in a ten-page document, and nobody can say who owns which part or how long it will take. What is the most useful next step?
+    de: Der Projektumfang ist in einem zehnseitigen Dokument beschrieben, und niemand kann sagen, wer welchen Teil verantwortet oder wie lange er dauert. Was ist der nützlichste nächste Schritt?
+  options:
+  - en: Break the scope into deliverables and work packages, each with an owner and an estimate
+    de: Den Umfang in Ergebnisse und Arbeitspakete gliedern, jeweils mit Verantwortlichen
+    correct: true
+  - en: Draw the company's organisation chart and mark all the members of the project team on it
+    de: Das Organigramm des Unternehmens zeichnen und alle Mitglieder des Projektteams darin markieren
+    correct: false
+  - en: Replace the document with a budget table that lists the total cost per month
+    de: Das Dokument durch eine Budgettabelle mit den Gesamtkosten pro Monat ersetzen
+    correct: false
+  - en: Ask each team member to track their own working hours during the whole first month
+    de: Alle Teammitglieder bitten, im gesamten ersten Monat ihre eigene Arbeitszeit zu erfassen
+    correct: false
+  explanation:
+    en: A work breakdown structure decomposes the total scope hierarchically into deliverables and work packages, each of which can be estimated, assigned and scheduled; it is the basis for time and cost planning. An organisation chart, a budget table or time tracking does not show what has to be delivered.
+    de: Ein Projektstrukturplan gliedert den Gesamtumfang hierarchisch in Ergebnisse und Arbeitspakete, die jeweils geschätzt, zugewiesen und terminiert werden können; er ist die Grundlage für Zeit- und Kostenplanung. Organigramm, Budgettabelle oder Zeiterfassung zeigen nicht, was zu liefern ist.
+  source: https://ec.europa.eu/isa2/sites/isa/files/pm2_essentials_open.pdf
+- id: sop-a-lessons-learned
+  level: advanced
+  difficulty: 1640
+  type: single
+  stem:
+    en: Your project finished three weeks late. How do you make sure the organisation learns from it?
+    de: Dein Projekt wurde drei Wochen zu spät fertig. Wie stellst du sicher, dass die Organisation daraus lernt?
+  options:
+  - en: Run a lessons-learned session, document causes and changes, and share them with future projects
+    de: Eine Lessons-Learned-Runde durchführen, Ursachen und Änderungen dokumentieren und teilen
+    correct: true
+  - en: Name the person who caused the delay in the final report, so that it is not repeated
+    de: Die Person, die die Verzögerung verursacht hat, im Abschlussbericht nennen, damit es sich nicht wiederholt
+    correct: false
+  - en: Close the project quickly and keep the focus on the next one, since the delay is now in the past
+    de: Das Projekt zügig abschließen und den Fokus auf das nächste legen, da die Verzögerung nun Vergangenheit ist
+    correct: false
+  - en: Add a standard buffer of three weeks to every future project plan
+    de: Jedem künftigen Projektplan pauschal einen Standardpuffer von drei Wochen hinzufügen, ohne die Ursachen zu analysieren
+    correct: false
+  explanation:
+    en: PM² puts capturing lessons learned and recommendations in the closing phase and the project-end report. A structured session asks what worked, what did not and what will change, and records it where future projects will find it. Naming individuals discourages honesty, and blanket buffers hide the real causes.
+    de: PM² verortet das Festhalten von Lessons Learned und Empfehlungen in der Abschlussphase und im Projektabschlussbericht. Eine strukturierte Runde fragt, was funktioniert hat, was nicht und was sich ändern wird, und hält es dort fest, wo künftige Projekte es finden. Einzelne zu nennen schwächt die Ehrlichkeit, und pauschale Puffer verdecken die wahren Ursachen.
+  source: https://ec.europa.eu/assets/pm2/pm2-pm-overview.html

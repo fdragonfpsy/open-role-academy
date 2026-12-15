@@ -1,5 +1,13 @@
 # Status
 
+## 2026-12-15 (quality agent, Tue evening) — row 17 done: self-organisation-project-basics
+
+- Fact-check and rewrite of 6 units (3 levels × en/de): Wikipedia-only sourcing replaced. Project definition, phases, risk log and lessons learned now follow the Commission's PM² material; prioritising and planning follow a University of Vienna guide; goal setting is tied to a meta-analysis of group goals (abstract only, hedged); interruption estimates are described as varying (no single number); Kanban and agile claims are hedged with a 2018 synthesis (20 studies, thin evidence) and a 2024 systematic review (80 papers; no success-rate comparison). Rules of thumb (scope/time/cost trade-off, one "A" per task) are labelled as practice, not research.
+- Research base: 5 new resources (3 papers: dos Santos CC BY 4.0, Dong CC BY-NC, Stangl & Riedl; PM² Essentials; Uni Wien guide) and 2 existing ones linked. No video found suitable in two searches. Details in `docs/knowledge/self-organisation-project-basics.md`.
+- Items: 15 (12 reworked, 3 new: buffer planning, one-page plan, evidence-aware agile-vs-plan scenario), 0 validator warnings for this competency.
+- Counts: roles 14 · competencies 130 · units 728 · items 1452 · resources 975
+- Next: ledger row 18, `business-finance-fundamentals`.
+
 ## 2026-12-15 (quality agent, Tue evening) — row 16 done: working-with-data
 
 - Fact-check and rewrite of 6 units (3 levels × en/de): the old units rested on OpenStax and Wikipedia only. Added sourced statements on spreadsheet layout (Broman & Woo 2018), silent type conversion by spreadsheet software (Ziemann et al. 2016, CC BY 4.0: 704 of 3,597 papers with gene lists, 19.6 %, 18 journals 2005–2015), tidy data (Wickham 2014), median vs. mean (Amt für Statistik Berlin-Brandenburg, CC BY 3.0 DE), percentage change (Eurostat formula) with percentage points, correlation vs. causation (Statistics Canada criteria), truncated axes (Yang et al. 2021, abstract only, hedged) and spreadsheet review (Panko 2000, hedged: old and inconsistent numbers). Arithmetic checked by hand. DigComp 3.0 area 1.3 "Managing information" confirmed against the JRC page, so the competency's frameworkRefs label stays.
