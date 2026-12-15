@@ -5,80 +5,94 @@ level: practitioner
 title: "Daten in der Praxis auswerten: Pivot-Tabellen, Datenbereinigung, Diagramme und Prozente"
 objectives:
   - Große Listen mit Pivot-Tabellen nach Kategorien zusammenfassen.
-  - Uneinheitliche, unvollständige und doppelte Daten vor der Auswertung bereinigen.
-  - Passende Diagramme wählen und prozentuale Veränderungen richtig berechnen.
+  - Uneinheitliche, unvollständige und doppelte Daten vor der Auswertung bereinigen und die eigenen Formeln prüfen.
+  - Passende Diagramme wählen sowie prozentuale Veränderungen und Veränderungen in Prozentpunkten richtig berechnen.
 minutes: 25
 resources:
+  - broman-woo-2018-data-organization-spreadsheets
+  - ziemann-2016-gene-name-errors
+  - eurostat-glossary-percentage-change
+  - wickham-2014-tidy-data
   - wikipedia-de-pivot-tabelle
-  - wikipedia-de-deskriptive-statistik
   - wikipedia-data-cleansing
+  - openstax-intro-stats-descriptive
 status: ai-draft
 sources:
+  - title: "Data Organization in Spreadsheets"
+    author: Karl W. Broman, Kara H. Woo
+    url: https://kbroman.org/Paper_DataOrg/
+    license: CC-BY-3.0
+    licenseUrl: https://creativecommons.org/licenses/by/3.0/
+    usage: cited
+  - title: "Tidy Data"
+    author: Hadley Wickham
+    url: https://www.jstatsoft.org/article/view/v059i10
+    license: CC-BY-3.0
+    licenseUrl: https://creativecommons.org/licenses/by/3.0/
+    usage: cited
+  - title: "Gene name errors are widespread in the scientific literature"
+    author: Mark Ziemann, Yotam Eren, Assam El-Osta
+    url: https://link.springer.com/10.1186/s13059-016-1044-7
+    license: CC-BY-4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0/
+    usage: cited
+  - title: "Glossary: Percentage change"
+    author: Eurostat
+    url: https://ec.europa.eu/eurostat/statistics-explained/index.php/Glossary:Percentage_change
+    usage: cited
   - title: "Introductory Statistics 2e, Chapter 2: Descriptive Statistics"
     author: Barbara Illowsky, Susan Dean et al. (OpenStax)
     url: https://openstax.org/books/introductory-statistics-2e/pages/2-introduction
     license: CC-BY-NC-SA-4.0
     licenseUrl: https://creativecommons.org/licenses/by-nc-sa/4.0/
     usage: cited
-  - title: Tabellenkalkulation
-    author: Wikipedia-Autorinnen und -Autoren
-    url: https://de.wikipedia.org/wiki/Tabellenkalkulation
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/deed.de
-    usage: cited
-  - title: Pivot table
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Pivot_table
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
-    usage: cited
-  - title: Data cleansing
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Data_cleansing
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
-    usage: cited
 ---
 
 ## Von Listen zu Antworten
 
-Auf diesem Niveau führst du nicht nur Listen – du beantwortest mit ihnen Fragen: Umsatz pro Region, Tickets pro Kategorie, Kosten pro Monat. Drei Fähigkeiten machen das schnell und verlässlich: mit Pivot-Tabellen zusammenfassen, Daten vorher bereinigen und Ergebnisse klar darstellen.
+Auf Fortgeschrittenen-Niveau führst du Listen nicht nur, du beantwortest Fragen damit: Umsatz pro Region, Tickets pro Kategorie, Kosten pro Monat. Vier Fähigkeiten machen das schnell und verlässlich: mit Pivot-Tabellen zusammenfassen, Daten zuerst bereinigen, die eigene Arbeit prüfen und Ergebnisse verständlich darstellen.
 
 ## Pivot-Tabellen
 
-Eine Pivot-Tabelle fasst eine Liste in Sekunden nach Kategorien zusammen: zum Beispiel **Regionen als Zeilen, Monate als Spalten, Umsatz als summierte Werte**. Du kannst zwischen Summe, Anzahl und Mittelwert wechseln, filtern und die Tabelle aktualisieren, wenn sich die Daten ändern. Pivot-Tabellen brauchen eine saubere Liste als Grundlage – ein weiterer Grund für einen Datensatz pro Zeile und einheitliche Werte.
+Eine Pivot-Tabelle fasst eine Liste in Sekunden nach Kategorien zusammen: zum Beispiel **Regionen als Zeilen, Monate als Spalten, Umsatz summiert als Werte**. Du kannst zwischen Summe, Anzahl und Durchschnitt wechseln, filtern und die Tabelle aktualisieren, wenn sich die Daten ändern. Pivot-Tabellen brauchen eine saubere Liste als Grundlage. Wickham (2014) beschreibt dieselbe Idee als „tidy data“: Jede Variable ist eine Spalte, jede Beobachtung eine Zeile, und jede Art von Beobachtungseinheit hat eine eigene Tabelle. Ein Aufbau mit einer Spalte pro Monat („Jan“, „Feb“, „Mär“ …) ist der typische unaufgeräumte Fall; für Pivot-Tabelle oder Diagramm brauchst du eine Spalte für den Monat und eine für den Wert.
 
 ## Erst bereinigen, dann zählen
 
-Wenn „Köln“, „Koeln“ und „Cologne “ (mit Leerzeichen am Ende) als drei Städte erscheinen, ist jede Auswertung falsch. Datenbereinigung heißt, solche Probleme zu erkennen und zu korrigieren:
+Wenn „Köln“, „Koeln“ und „Cologne “ (mit Leerzeichen am Ende) als drei Städte erscheinen, stimmt jede Auswertung nicht. Datenbereinigung bedeutet, solche Probleme zu erkennen und zu korrigieren:
 
-- Schreibweisen, Einheiten und Formate **vereinheitlichen**;
-- überflüssige Leerzeichen **entfernen**;
-- **Dubletten prüfen** – sind zwei Datensätze wirklich derselbe Fall?
-- **fehlende Werte** bewusst behandeln, statt sie zu übergehen;
-- **dokumentieren**, was du geändert hast, damit andere es nachvollziehen können.
+- **vereinheitliche** Schreibweisen, Einheiten und Formate;
+- **entferne** überflüssige Leerzeichen;
+- **behandle Dubletten** – prüfe, ob zwei Datensätze wirklich dasselbe meinen;
+- **geh bewusst mit fehlenden Werten um**, statt sie zu übersehen;
+- **achte auf Typumwandlungen** – Software kann Codes, Kennungen oder Namen stillschweigend in Datumsangaben oder Zahlen verwandeln (siehe das Gennamen-Beispiel in der Grundlagen-Einheit; Ziemann et al., 2016);
+- **dokumentiere**, was du geändert hast, damit andere es nachvollziehen können.
 
-Lösche keine Datensätze, nur weil sie unbequem sind – das verfälscht das Ergebnis.
+Lösche Datensätze nicht einfach, weil sie unbequem sind – das verfälscht das Ergebnis. Behalte die Rohdaten in einem eigenen Blatt oder einer eigenen Datei und bereinige in einer Kopie oder in dokumentierten Schritten.
+
+## Die eigenen Formeln prüfen
+
+Fehler in Tabellen sind häufig. Ein Überblick aus dem Jahr 2000 über Prüfungen real genutzter Tabellen berichtete von Fehlern in einem großen Teil davon, in den jüngsten erfassten Prüfungen in den meisten (Panko, 2000; der Überblick ist alt und nennt seine Zahlen an einigen Stellen uneinheitlich, nimm also die Aussage mit, nicht den Prozentwert). Praktische Folgen: Lass wichtige Tabellen von einer zweiten Person ansehen, teste Formeln mit wenigen Zahlen, die du von Hand nachrechnen kannst, und vertraue einem Ergebnis nicht nur, weil es „plausibel aussieht“. Der Überblick hält außerdem fest, dass Menschen ihre eigenen Tabellen eher überschätzen.
 
 ## Diagramme, die zur Frage passen
 
 - **Entwicklung über die Zeit** → Liniendiagramm.
-- **Vergleich von Kategorien** → Balkendiagramm, nach Wert sortiert.
-- **Anteile an einem Ganzen** mit wenigen Teilen → gestapelter Balken oder, sparsam, ein Kreisdiagramm.
+- **Vergleich von Kategorien** → Balkendiagramm, nach Wert sortiert, Achse bei null beginnend.
+- **Anteile an einem Ganzen** bei wenigen Teilen → gestapelter Balken oder, sparsam, ein Kreisdiagramm.
 
-Vermeide 3D-Effekte und Kreisdiagramme mit vielen Segmenten; sie erschweren den Vergleich.
+Vermeide 3D-Effekte und Kreisdiagramme mit vielen Segmenten; sie machen Werte schwer vergleichbar.
 
-## Prozente
+## Prozentrechnung
 
-Prozentuale Veränderung = (neu − alt) / alt. Von 80.000 auf 100.000 Euro sind +25 %, nicht +20 %. Unterscheide außerdem **Prozent** und **Prozentpunkte**: Steigt eine Quote von 10 % auf 12 %, ist das ein Plus von 2 Prozentpunkten oder 20 %.
+Prozentuale Veränderung = (späterer Wert ÷ früherer Wert − 1) × 100 – so definiert es das Glossar von Eurostat. Von 80.000 auf 100.000 Euro sind (100.000 ÷ 80.000 − 1) × 100 = +25 %, nicht +20 %. Unterscheide außerdem **Prozent** von **Prozentpunkten**: Steigt eine Quote von 10 % auf 12 %, sind das 2 Prozentpunkte oder relativ 20 %. Sag dazu, welches von beiden du meinst.
 
 ## Beispiel aus der Praxis
 
-Nina braucht den Umsatz pro Region für ein Quartalsmeeting. Ihre erste Pivot-Tabelle zeigt wegen unterschiedlicher Schreibweisen neun statt fünf Regionen. Sie vereinheitlicht die Regionsnamen, entfernt zwei doppelte Bestellungen, aktualisiert die Pivot-Tabelle und zeigt die Entwicklung als Liniendiagramm pro Region. Die Bereinigungsschritte notiert sie unter dem Diagramm.
+Nina braucht den Umsatz pro Region für ein Quartalsmeeting. Ihre erste Pivot-Tabelle zeigt neun statt fünf Regionen, weil die Schreibweisen abweichen. Sie vereinheitlicht die Regionsnamen, entfernt zwei doppelte Aufträge, aktualisiert die Pivot-Tabelle und zeigt die Entwicklung als Liniendiagramm je Region. Die Bereinigungsschritte vermerkt sie unter dem Diagramm und bittet eine Kollegin, zwei Summen mit dem Quellsystem abzugleichen.
 
 ## Das Wichtigste in Kürze
 
-- Pivot-Tabellen: Kategorien als Zeilen/Spalten, Kennzahlen als Werte.
-- Erst bereinigen: Schreibweisen, Leerzeichen, Dubletten, fehlende Werte.
-- Linie für Zeitverläufe, Balken für Vergleiche; kein 3D.
-- Prozentuale Veränderung teilt durch den alten Wert.
+- Pivot-Tabellen: Kategorien als Zeilen/Spalten, Kennzahlen als Werte; die Quelle muss eine aufgeräumte Liste sein.
+- Zuerst bereinigen: Schreibweisen, Leerzeichen, Dubletten, fehlende Werte, stille Typänderungen.
+- Eigene Arbeit prüfen: zweites Augenpaar, von Hand nachgerechnete Tests.
+- Linie für die Zeit, Balken für den Vergleich; kein 3D.
+- Prozentuale Veränderung teilt durch den alten Wert; Prozent und Prozentpunkte sind verschieden.

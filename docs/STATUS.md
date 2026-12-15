@@ -1,5 +1,14 @@
 # Status
 
+## 2026-12-15 (quality agent, Tue evening) — row 16 done: working-with-data
+
+- Fact-check and rewrite of 6 units (3 levels × en/de): the old units rested on OpenStax and Wikipedia only. Added sourced statements on spreadsheet layout (Broman & Woo 2018), silent type conversion by spreadsheet software (Ziemann et al. 2016, CC BY 4.0: 704 of 3,597 papers with gene lists, 19.6 %, 18 journals 2005–2015), tidy data (Wickham 2014), median vs. mean (Amt für Statistik Berlin-Brandenburg, CC BY 3.0 DE), percentage change (Eurostat formula) with percentage points, correlation vs. causation (Statistics Canada criteria), truncated axes (Yang et al. 2021, abstract only, hedged) and spreadsheet review (Panko 2000, hedged: old and inconsistent numbers). Arithmetic checked by hand. DigComp 3.0 area 1.3 "Managing information" confirmed against the JRC page, so the competency's frameworkRefs label stays.
+- Research base: 8 new resources (3 papers CC BY, Panko article free-access, Eurostat glossary, statistics-office page, Statistics Canada video (en), TIB lecture video (de, CC BY-SA 4.0)). Videos are link-only. Candidates not used (TED-Ed, second TIB video, Correll et al. 2020, Rho et al. 2024) are in `docs/knowledge/working-with-data.md`; no systematic review on the topic was found open-access in two searches.
+- Items: 16 (11 reworked, 5 new: import conversion, percentage points, tidy layout, causal design, spreadsheet review; advanced items are scenarios or calculations), 0 validator warnings for this competency.
+- Human review row added (risk low). Open `qa` issues #136 and #57 concern other competencies' wording; not touched in this slice.
+- Counts: roles 14 · competencies 130 · units 728 · items 1450 · resources 970
+- Next: ledger row 17, `self-organisation-project-basics`.
+
 ## 2026-12-14 (quality agent, Mon evening) — row 15 done: communication-collaboration
 
 - Units (6): removed the Wikipedia "Feedback" article (cybernetics, wrong topic) as a source; added evidence for feedback (meta-analysis of 435 studies), psychological safety (concept analysis of 88 studies) and hybrid meetings (systematic review, hedged); meeting and feedback formats labelled as common practice. #57 narration removed.

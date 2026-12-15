@@ -1,293 +1,416 @@
 competency: working-with-data
 items:
-  # ---------- foundation (950 ± 100) ----------
-  - id: wwd-f-table-structure
-    level: foundation
-    difficulty: 870
-    type: single
-    stem:
-      en: You collect customer orders in a spreadsheet so that you can analyse them later. Which layout works best?
-      de: Du sammelst Kundenbestellungen in einer Tabelle, um sie später auszuwerten. Welcher Aufbau eignet sich am besten?
-    options:
-      - en: "One row per order, one column per attribute (date, customer, product, amount), one header row, no merged cells"
-        de: "Eine Zeile pro Bestellung, eine Spalte pro Merkmal (Datum, Kunde, Produkt, Betrag), eine Kopfzeile, keine verbundenen Zellen"
-        correct: true
-      - en: "One sheet per customer with colour codes instead of columns"
-        de: "Ein Tabellenblatt pro Kunde mit Farbcodes statt Spalten"
-        correct: false
-      - en: "Several orders in one cell, separated by commas"
-        de: "Mehrere Bestellungen in einer Zelle, durch Kommas getrennt"
-        correct: false
-      - en: "Subtotals and blank rows between every group of orders"
-        de: "Zwischensummen und Leerzeilen zwischen jeder Gruppe von Bestellungen, damit die Tabelle auf einen Blick lesbar bleibt und Gruppen klar getrennt sind"
-        correct: false
-    explanation:
-      en: A simple list — one record per row, one attribute per column, one header — can be sorted, filtered and analysed (e.g. with pivot tables). Colours, merged cells and blank rows break that.
-      de: Eine einfache Liste – ein Datensatz pro Zeile, ein Merkmal pro Spalte, eine Kopfzeile – lässt sich sortieren, filtern und auswerten (z. B. mit Pivot-Tabellen). Farben, verbundene Zellen und Leerzeilen verhindern das.
-    source: https://de.wikipedia.org/wiki/Tabellenkalkulation
-  - id: wwd-f-absolute-reference
-    level: foundation
-    difficulty: 930
-    type: single
-    stem:
-      en: In a spreadsheet, cell B1 contains a VAT rate. You want to copy the formula =A3*B1 down a column so that every row uses B1. How should you write the reference to B1?
-      de: In einer Tabelle steht in Zelle B1 ein Steuersatz. Du willst die Formel =A3*B1 nach unten kopieren, sodass jede Zeile B1 verwendet. Wie schreibst du den Bezug auf B1?
-    options:
-      - en: "As an absolute reference, e.g. $B$1"
-        de: "Als absoluten Bezug, z. B. $B$1"
-        correct: true
-      - en: "As B1 — it never changes when copied"
-        de: "Als B1 – er ändert sich beim Kopieren nie"
-        correct: false
-      - en: "As B2, because the formula starts in row 3"
-        de: "Als B2, weil die Formel in Zeile 3 beginnt"
-        correct: false
-      - en: "Type the rate as a number into every row instead"
-        de: "Stattdessen den Satz in jeder Zeile als Zahl eintippen"
-        correct: false
-    explanation:
-      en: Relative references shift when a formula is copied; the dollar signs fix row and column. Keeping the rate in one cell also means you change it in one place only.
-      de: Relative Bezüge verschieben sich beim Kopieren einer Formel; die Dollarzeichen fixieren Zeile und Spalte. Den Satz in einer Zelle zu halten bedeutet außerdem, dass du ihn nur an einer Stelle ändern musst.
-    source: https://de.wikipedia.org/wiki/Tabellenkalkulation
-  - id: wwd-f-median
-    level: foundation
-    difficulty: 990
-    type: single
-    stem:
-      en: Five invoices are 100, 110, 120, 130 and 5,000 euros. Which value describes a "typical" invoice best?
-      de: Fünf Rechnungen betragen 100, 110, 120, 130 und 5.000 Euro. Welcher Wert beschreibt eine „typische“ Rechnung am besten?
-    options:
-      - en: "The median (120 euros)"
-        de: "Der Median (120 Euro)"
-        correct: true
-      - en: "The mean (1,092 euros)"
-        de: "Der Mittelwert (1.092 Euro)"
-        correct: false
-      - en: "The maximum (5,000 euros)"
-        de: "Das Maximum (5.000 Euro)"
-        correct: false
-      - en: "The sum (5,460 euros)"
-        de: "Die Summe (5.460 Euro)"
-        correct: false
-    explanation:
-      en: The median is the middle value and is not pulled up by one extreme value (outlier). The mean of 1,092 euros is higher than four of the five invoices.
-      de: Der Median ist der mittlere Wert und wird von einem Extremwert (Ausreißer) nicht nach oben gezogen. Der Mittelwert von 1.092 Euro liegt über vier der fünf Rechnungen.
-    source: https://openstax.org/books/introductory-statistics-2e/pages/2-introduction
-  - id: wwd-f-sort-filter
-    level: foundation
-    difficulty: 1040
-    type: single
-    stem:
-      en: You want to see only the orders from March, without deleting any data. What do you use?
-      de: Du möchtest nur die Bestellungen aus dem März sehen, ohne Daten zu löschen. Was verwendest du?
-    options:
-      - en: "A filter on the date column"
-        de: "Einen Filter auf die Datumsspalte"
-        correct: true
-      - en: "Delete all rows that are not from March"
-        de: "Alle Zeilen löschen, die nicht aus dem März sind"
-        correct: false
-      - en: "Sort by customer name"
-        de: "Nach Kundennamen sortieren"
-        correct: false
-      - en: "Hide the date column"
-        de: "Die Datumsspalte ausblenden"
-        correct: false
-    explanation:
-      en: A filter temporarily shows only matching rows and keeps all data. Sorting changes the order but still shows everything; deleting data loses it.
-      de: Ein Filter zeigt vorübergehend nur passende Zeilen und behält alle Daten. Sortieren ändert die Reihenfolge, zeigt aber weiterhin alles; Löschen vernichtet Daten.
-    source: https://de.wikipedia.org/wiki/Tabellenkalkulation
-  # ---------- practitioner (1250 ± 100) ----------
-  - id: wwd-p-pivot
-    level: practitioner
-    difficulty: 1170
-    type: single
-    stem:
-      en: You have 5,000 rows of sales data and need total revenue per region and month. What is the most efficient tool?
-      de: Du hast 5.000 Zeilen Verkaufsdaten und brauchst den Gesamtumsatz pro Region und Monat. Welches Werkzeug ist am effizientesten?
-    options:
-      - en: "A pivot table with region and month as rows/columns and revenue summed as values"
-        de: "Eine Pivot-Tabelle mit Region und Monat als Zeilen/Spalten und dem Umsatz als summierten Werten"
-        correct: true
-      - en: "Adding up the values by hand with a calculator"
-        de: "Die Werte von Hand mit dem Taschenrechner addieren und die Summen anschließend jeweils in eine neue Zeile der Tabelle eintippen"
-        correct: false
-      - en: "Copying each region into a new file"
-        de: "Jede Region in eine neue Datei kopieren"
-        correct: false
-      - en: "Colouring the rows of each region differently"
-        de: "Die Zeilen jeder Region unterschiedlich einfärben"
-        correct: false
-    explanation:
-      en: Pivot tables summarise large lists by categories in seconds and can be updated when the data changes — provided the data is a clean list.
-      de: Pivot-Tabellen fassen große Listen in Sekunden nach Kategorien zusammen und lassen sich aktualisieren, wenn sich die Daten ändern – vorausgesetzt, die Daten liegen als saubere Liste vor.
-    source: https://en.wikipedia.org/wiki/Pivot_table
-  - id: wwd-p-cleaning
-    level: practitioner
-    difficulty: 1220
-    type: multi
-    stem:
-      en: Your customer list shows "Köln", "Koeln" and "Cologne " as separate cities in a summary. Which steps are part of cleaning the data?
-      de: In deiner Kundenliste erscheinen „Köln“, „Koeln“ und „Cologne “ in einer Auswertung als getrennte Städte. Welche Schritte gehören zur Datenbereinigung?
-    options:
-      - en: "Standardise spellings to one agreed value"
-        de: "Schreibweisen auf einen vereinbarten Wert vereinheitlichen"
-        correct: true
-      - en: "Remove extra spaces at the beginning and end of entries"
-        de: "Überflüssige Leerzeichen am Anfang und Ende von Einträgen entfernen"
-        correct: true
-      - en: "Check for and handle duplicate customer records"
-        de: "Doppelte Kundendatensätze prüfen und bereinigen"
-        correct: true
-      - en: "Delete all customers from cities with several spellings"
-        de: "Alle Kundinnen und Kunden aus Städten mit mehreren Schreibweisen löschen"
-        correct: false
-    explanation:
-      en: Data cleansing detects and corrects inconsistent, incomplete or duplicate records. Deleting affected records would distort the analysis.
-      de: Datenbereinigung erkennt und korrigiert uneinheitliche, unvollständige oder doppelte Datensätze. Betroffene Datensätze zu löschen würde die Auswertung verfälschen.
-    source: https://en.wikipedia.org/wiki/Data_cleansing
-  - id: wwd-p-chart-choice
-    level: practitioner
-    difficulty: 1280
-    type: single
-    stem:
-      en: You want to show how monthly support tickets developed over the last two years. Which chart is most suitable?
-      de: Du möchtest zeigen, wie sich die monatlichen Support-Tickets in den letzten zwei Jahren entwickelt haben. Welches Diagramm ist am besten geeignet?
-    options:
-      - en: "A line chart with months on the horizontal axis"
-        de: "Ein Liniendiagramm mit den Monaten auf der waagerechten Achse"
-        correct: true
-      - en: "A pie chart with 24 slices"
-        de: "Ein Kreisdiagramm mit 24 Segmenten"
-        correct: false
-      - en: "A 3D cone chart"
-        de: "Ein 3D-Kegeldiagramm"
-        correct: false
-      - en: "A table with the numbers in random order"
-        de: "Eine Tabelle mit den Zahlen in zufälliger Reihenfolge"
-        correct: false
-    explanation:
-      en: Line charts show developments over time. Pie charts with many slices are hard to compare, and 3D effects distort how values are perceived.
-      de: Liniendiagramme zeigen Entwicklungen über die Zeit. Kreisdiagramme mit vielen Segmenten sind schwer vergleichbar, und 3D-Effekte verzerren die Wahrnehmung der Werte.
-    source: https://openstax.org/books/introductory-statistics-2e/pages/2-introduction
-  - id: wwd-p-percent-change
-    level: practitioner
-    difficulty: 1330
-    type: single
-    stem:
-      en: Revenue grew from 80,000 to 100,000 euros. What is the percentage change?
-      de: Der Umsatz ist von 80.000 auf 100.000 Euro gestiegen. Wie hoch ist die prozentuale Veränderung?
-    options:
-      - en: "+25 %"
-        de: "+25 %"
-        correct: true
-      - en: "+20 %"
-        de: "+20 %"
-        correct: false
-      - en: "+80 %"
-        de: "+80 %"
-        correct: false
-      - en: "+2,000 %"
-        de: "+2.000 %"
-        correct: false
-    explanation:
-      en: Percentage change = (new − old) / old = 20,000 / 80,000 = 0.25 = +25 %. Dividing by the new value (20 %) is a common mistake.
-      de: Prozentuale Veränderung = (neu − alt) / alt = 20.000 / 80.000 = 0,25 = +25 %. Durch den neuen Wert zu teilen (20 %) ist ein häufiger Fehler.
-    source: https://openstax.org/books/introductory-statistics-2e/pages/2-introduction
-  # ---------- advanced (1550 ± 100) ----------
-  - id: wwd-a-correlation
-    level: advanced
-    difficulty: 1480
-    type: single
-    stem:
-      en: Teams that use the new tool have higher customer satisfaction. What can you conclude from this observation alone?
-      de: Teams, die das neue Werkzeug nutzen, haben eine höhere Kundenzufriedenheit. Was kannst du allein aus dieser Beobachtung schließen?
-    options:
-      - en: "There is an association, but not that the tool causes the higher satisfaction — other factors may explain both"
-        de: "Es gibt einen Zusammenhang, aber nicht, dass das Werkzeug die höhere Zufriedenheit verursacht – andere Faktoren können beides erklären"
-        correct: true
-      - en: "The tool causes higher satisfaction"
-        de: "Das Werkzeug verursacht die höhere Zufriedenheit"
-        correct: false
-      - en: "Higher satisfaction causes teams to use the tool"
-        de: "Höhere Zufriedenheit führt dazu, dass Teams das Werkzeug nutzen, weil zufriedene Teams neue Werkzeuge schneller einführen und dadurch häufiger damit arbeiten"
-        correct: false
-      - en: "The data is useless and should be ignored"
-        de: "Die Daten sind nutzlos und sollten ignoriert werden"
-        correct: false
-    explanation:
-      en: Correlation does not imply causation. For example, more experienced teams might adopt new tools earlier and also satisfy customers better. Testing causality needs a suitable design, e.g. a controlled comparison.
-      de: Korrelation bedeutet nicht Kausalität. Zum Beispiel könnten erfahrenere Teams neue Werkzeuge früher einführen und gleichzeitig Kundschaft besser zufriedenstellen. Um Kausalität zu prüfen, braucht es ein geeignetes Vorgehen, z. B. einen kontrollierten Vergleich.
-    source: https://en.wikipedia.org/wiki/Correlation_does_not_imply_causation
-  - id: wwd-a-misleading-axis
-    level: advanced
-    difficulty: 1530
-    type: single
-    stem:
-      en: A bar chart shows two values, 96 and 98, with the vertical axis starting at 95. What is the problem?
-      de: Ein Balkendiagramm zeigt zwei Werte, 96 und 98, die senkrechte Achse beginnt bei 95. Was ist das Problem?
-    options:
-      - en: "The truncated axis makes a small difference look about three times as large"
-        de: "Die abgeschnittene Achse lässt einen kleinen Unterschied etwa dreimal so groß erscheinen"
-        correct: true
-      - en: "There is no problem — axes should always start just below the smallest value"
-        de: "Es gibt kein Problem – Achsen sollten immer knapp unter dem kleinsten Wert beginnen"
-        correct: false
-      - en: "Bar charts may only show one value"
-        de: "Balkendiagramme dürfen nur einen Wert zeigen"
-        correct: false
-      - en: "The values should be shown as a pie chart"
-        de: "Die Werte sollten als Kreisdiagramm gezeigt werden"
-        correct: false
-    explanation:
-      en: Bar lengths are read as proportional to the values. Starting at 95 makes the bars 1 and 3 units long, so a 2 % difference looks like a threefold one. Start bar axes at zero or use another chart type.
-      de: Balkenlängen werden als proportional zu den Werten gelesen. Beginnt die Achse bei 95, sind die Balken 1 und 3 Einheiten lang – ein Unterschied von rund 2 % wirkt wie ein dreifacher. Bei Balken die Achse bei null beginnen lassen oder eine andere Darstellung wählen.
-    source: https://en.wikipedia.org/wiki/Misleading_graph
-  - id: wwd-a-data-quality-controls
-    level: advanced
-    difficulty: 1590
-    type: multi
-    stem:
-      en: A monthly report regularly contains errors because several people enter data into a shared spreadsheet. Which measures address the cause?
-      de: Ein Monatsbericht enthält regelmäßig Fehler, weil mehrere Personen Daten in eine gemeinsame Tabelle eintragen. Welche Maßnahmen setzen an der Ursache an?
-    options:
-      - en: "Input rules such as drop-down lists and validation of formats and ranges"
-        de: "Eingaberegeln wie Auswahllisten und Prüfung von Formaten und Wertebereichen"
-        correct: true
-      - en: "A documented definition of each field and who is responsible for it"
-        de: "Eine dokumentierte Definition jedes Feldes und wer dafür verantwortlich ist"
-        correct: true
-      - en: "Automated plausibility checks before the report is published"
-        de: "Automatische Plausibilitätsprüfungen, bevor der Bericht veröffentlicht wird"
-        correct: true
-      - en: "Asking the report reader to spot the errors"
-        de: "Die Lesenden des Berichts bitten, die Fehler zu finden"
-        correct: false
-    explanation:
-      en: Data quality is cheapest to ensure at the point of entry. Clear definitions, ownership, validation and automated checks prevent errors instead of finding them late.
-      de: Datenqualität lässt sich am günstigsten bei der Eingabe sichern. Klare Definitionen, Verantwortlichkeiten, Eingabeprüfungen und automatische Kontrollen verhindern Fehler, statt sie spät zu finden.
-    source: https://en.wikipedia.org/wiki/Data_cleansing
-  - id: wwd-a-sample
-    level: advanced
-    difficulty: 1640
-    type: single
-    stem:
-      en: A satisfaction survey was answered by 40 of 2,000 customers, mostly those who had recently complained. How should you use the result?
-      de: Eine Zufriedenheitsumfrage wurde von 40 der 2.000 Kundinnen und Kunden beantwortet, überwiegend von solchen, die sich kürzlich beschwert hatten. Wie solltest du das Ergebnis nutzen?
-    options:
-      - en: "Treat it as an indication for these customers, not as representative of all, and state the limitation"
-        de: "Als Hinweis für diese Kundengruppe behandeln, nicht als repräsentativ für alle, und die Einschränkung offen nennen"
-        correct: true
-      - en: "Report it as the satisfaction of all customers"
-        de: "Es als Zufriedenheit aller Kundinnen und Kunden berichten"
-        correct: false
-      - en: "Multiply the results by 50 to scale them up"
-        de: "Die Ergebnisse mit 50 multiplizieren, um sie hochzurechnen"
-        correct: false
-      - en: "Delete the negative answers to balance the sample"
-        de: "Die negativen Antworten löschen, um die Stichprobe auszugleichen"
-        correct: false
-    explanation:
-      en: A small, self-selected sample is biased — it does not represent all customers. Make the limitation transparent and, if needed, collect better data.
-      de: Eine kleine, selbst ausgewählte Stichprobe ist verzerrt – sie steht nicht für alle Kundinnen und Kunden. Mach die Einschränkung transparent und erhebe bei Bedarf bessere Daten.
-    source: https://openstax.org/books/introductory-statistics-2e/pages/2-introduction
+- id: wwd-f-table-structure
+  level: foundation
+  difficulty: 870
+  type: single
+  stem:
+    en: You collect customer orders in a spreadsheet so that you can analyse them later. Which layout works best?
+    de: Du sammelst Kundenbestellungen in einer Tabelle, um sie später auszuwerten. Welcher Aufbau eignet sich am besten?
+  options:
+  - en: One row per order; columns for date, customer, product and amount; one header row
+    de: Eine Zeile pro Bestellung; Spalten für Datum, Kunde, Produkt und Betrag; eine Kopfzeile
+    correct: true
+  - en: One sheet per customer, with the order status shown by cell colour
+    de: Ein Tabellenblatt pro Kunde, der Bestellstatus wird durch die Zellfarbe gezeigt
+    correct: false
+  - en: One row per customer, with all of that customer's orders typed into a single cell
+    de: Eine Zeile pro Kunde, alle Bestellungen dieses Kunden stehen in einer einzigen Zelle
+    correct: false
+  - en: One block per week, each with its own subtotal row and a blank row before the next block
+    de: Ein Block pro Woche, jeweils mit eigener Zwischensummenzeile und einer Leerzeile vor dem nächsten Block
+    correct: false
+  explanation:
+    en: A list with one record per row, one attribute per column and one header can be sorted, filtered and summarised with a pivot table. Colour as the only carrier of information, several values in one cell, and subtotals or blank rows inside the data all break filters, formulas and pivot tables.
+    de: Eine Liste mit einem Datensatz pro Zeile, einem Merkmal pro Spalte und einer Kopfzeile lässt sich sortieren, filtern und mit einer Pivot-Tabelle zusammenfassen. Farbe als einziger Informationsträger, mehrere Werte in einer Zelle sowie Zwischensummen oder Leerzeilen in den Daten stören Filter, Formeln und Pivot-Tabellen.
+  source: https://kbroman.org/Paper_DataOrg/
+- id: wwd-f-absolute-reference
+  level: foundation
+  difficulty: 930
+  type: single
+  stem:
+    en: Cell B1 contains a VAT rate. You copy the formula =A3*B1 down a column, and from row 4 on the results are wrong. What is the most likely fix?
+    de: In Zelle B1 steht ein Steuersatz. Du kopierst die Formel =A3*B1 in der Spalte nach unten, und ab Zeile 4 stimmen die Ergebnisse nicht. Was ist die wahrscheinlichste Lösung?
+  options:
+  - en: Write the reference with dollar signs, =A3*$B$1, and copy it again
+    de: Den Bezug mit Dollarzeichen schreiben, =A3*$B$1, und erneut kopieren
+    correct: true
+  - en: Move the VAT rate into the cell in each row next to the amount
+    de: Den Steuersatz in jeder Zeile in die Zelle neben dem Betrag schreiben
+    correct: false
+  - en: Change the formula in row 4 to =A4*B2 and so on, row by row
+    de: Die Formel in Zeile 4 auf =A4*B2 ändern und so weiter, Zeile für Zeile
+    correct: false
+  - en: Sort the column so that the wrong results come first and fix them by hand
+    de: Die Spalte so sortieren, dass die falschen Ergebnisse oben stehen, und sie von Hand korrigieren
+    correct: false
+  explanation:
+    en: When you copy a formula, relative references such as B1 shift down with it (B2, B3 …). The dollar signs fix row and column, so every row uses the same rate, which you change in one place only. Typing the rate into every row or editing each formula by hand works once but invites errors later.
+    de: Beim Kopieren einer Formel wandern relative Bezüge wie B1 mit (B2, B3 …). Die Dollarzeichen fixieren Zeile und Spalte, sodass jede Zeile denselben Satz nutzt, den du nur an einer Stelle änderst. Den Satz in jede Zeile zu schreiben oder jede Formel von Hand zu ändern funktioniert einmal, lädt aber später zu Fehlern ein.
+  source: https://de.wikipedia.org/wiki/Tabellenkalkulation
+- id: wwd-f-median
+  level: foundation
+  difficulty: 990
+  type: single
+  stem:
+    en: Five invoices are 100, 110, 120, 130 and 5,000 euros. Your manager asks for the value that best describes a typical invoice. What do you report?
+    de: Fünf Rechnungen betragen 100, 110, 120, 130 und 5.000 Euro. Deine Führungskraft fragt nach dem Wert, der eine typische Rechnung am besten beschreibt. Was meldest du?
+  options:
+  - en: The median, 120 euros, and a separate note on the 5,000-euro invoice
+    de: Den Median, 120 Euro, und einen gesonderten Hinweis auf die Rechnung über 5.000 Euro
+    correct: true
+  - en: The mean, 1,092 euros, because it uses every value
+    de: Den Mittelwert, 1.092 Euro, weil er jeden Wert berücksichtigt
+    correct: false
+  - en: The mean of the four small invoices only, 115 euros, with the large one deleted from the file
+    de: Nur den Mittelwert der vier kleinen Rechnungen, 115 Euro, und die große Rechnung aus der Datei löschen
+    correct: false
+  - en: The total, 5,460 euros, divided by two because of the outlier
+    de: Die Summe, 5.460 Euro, geteilt durch zwei wegen des Ausreißers
+    correct: false
+  explanation:
+    en: The median is the middle value of the sorted list and is not pulled up by an extreme value; the mean (5,460 ÷ 5 = 1,092) is higher than four of the five invoices. The outlier should be looked at separately, not deleted or averaged away.
+    de: Der Median ist der mittlere Wert der sortierten Liste und wird von einem Extremwert nicht nach oben gezogen; der Mittelwert (5.460 ÷ 5 = 1.092) liegt über vier der fünf Rechnungen. Der Ausreißer gehört einzeln betrachtet, nicht gelöscht oder weggemittelt.
+  source: https://www.statistik-berlin-brandenburg.de/news/2025/median-arithmetisches-mittel-erklaert
+- id: wwd-f-sort-filter
+  level: foundation
+  difficulty: 1040
+  type: single
+  stem:
+    en: You want to see only the March orders and still need the other months for next week's analysis. What do you do?
+    de: Du willst nur die Bestellungen aus dem März sehen und brauchst die anderen Monate für die Auswertung nächste Woche noch. Was tust du?
+  options:
+  - en: Apply a filter to the date column
+    de: Einen Filter auf die Datumsspalte setzen
+    correct: true
+  - en: Sort the list by date and delete everything after March
+    de: Die Liste nach Datum sortieren und alles nach dem März löschen
+    correct: false
+  - en: Sort the list by customer so that the March orders are probably together
+    de: Die Liste nach Kunde sortieren, damit die Märzbestellungen vermutlich beieinanderstehen
+    correct: false
+  - en: Hide the date column so the view is less crowded
+    de: Die Datumsspalte ausblenden, damit die Ansicht übersichtlicher wird
+    correct: false
+  explanation:
+    en: A filter temporarily shows only matching rows and keeps all the data. Sorting only changes the order, hiding a column removes information from view rather than selecting rows, and deleted rows are gone for the next analysis.
+    de: Ein Filter zeigt vorübergehend nur passende Zeilen und behält alle Daten. Sortieren ändert nur die Reihenfolge, das Ausblenden einer Spalte nimmt Informationen aus der Ansicht, statt Zeilen auszuwählen, und gelöschte Zeilen fehlen bei der nächsten Auswertung.
+  source: https://de.wikipedia.org/wiki/Tabellenkalkulation
+- id: wwd-f-import-conversion
+  level: foundation
+  difficulty: 1000
+  type: single
+  stem:
+    en: You paste a list of article numbers into a spreadsheet. One number, 2310009E13, now shows as 2.31E+13, and another shows as a date. What should you do?
+    de: Du fügst eine Liste mit Artikelnummern in eine Tabelle ein. Eine Nummer, 2310009E13, erscheint jetzt als 2,31E+13, eine andere als Datum. Was solltest du tun?
+  options:
+  - en: Set the column to text format before pasting, then check the values against the source
+    de: Die Spalte vor dem Einfügen auf Textformat stellen und die Werte mit der Quelle abgleichen
+    correct: true
+  - en: Widen the column until the full number is displayed
+    de: Die Spalte verbreitern, bis die ganze Zahl angezeigt wird
+    correct: false
+  - en: Keep the values as they are, since the program stores the codes correctly behind the scenes
+    de: Die Werte so lassen, weil das Programm die Codes im Hintergrund korrekt speichert
+    correct: false
+  - en: Round the values to whole numbers to make them uniform
+    de: Die Werte auf ganze Zahlen runden, damit sie einheitlich sind
+    correct: false
+  explanation:
+    en: Spreadsheet software can silently turn codes into dates or numbers; a published check of supplementary files from 18 genetics journals found gene names damaged this way in about one in five papers with gene lists (Ziemann et al., 2016). An identifier must stay text, so the format must be set before the data is filled in, and the result checked against the source. Widening or rounding does not restore the original code.
+    de: Tabellenprogramme können Codes stillschweigend in Datumsangaben oder Zahlen verwandeln; eine veröffentlichte Prüfung von Zusatzdateien aus 18 Genetik-Zeitschriften fand Gennamen auf diese Weise in etwa jedem fünften Artikel mit Genlisten beschädigt (Ziemann et al., 2016). Eine Kennung muss Text bleiben, daher muss das Format vor dem Befüllen gesetzt und das Ergebnis mit der Quelle verglichen werden. Verbreitern oder Runden stellt den ursprünglichen Code nicht wieder her.
+  source: https://link.springer.com/10.1186/s13059-016-1044-7
+- id: wwd-p-pivot
+  level: practitioner
+  difficulty: 1170
+  type: single
+  stem:
+    en: You have 5,000 rows of sales data and need total revenue per region and month, and the data will be updated next month. What is the most efficient approach?
+    de: Du hast 5.000 Zeilen Verkaufsdaten und brauchst den Gesamtumsatz pro Region und Monat; die Daten werden nächsten Monat aktualisiert. Was ist der effizienteste Weg?
+  options:
+  - en: A pivot table with region and month as rows and columns and revenue summed as values
+    de: Eine Pivot-Tabelle mit Region und Monat als Zeilen und Spalten und dem Umsatz als Summe
+    correct: true
+  - en: Typing a separate sum formula for each region and month into a new table by hand
+    de: Für jede Region und jeden Monat von Hand eine eigene Summenformel in eine neue Tabelle schreiben
+    correct: false
+  - en: Filtering by region, reading the status bar total and noting it down by hand
+    de: Nach Region filtern, die Summe in der Statusleiste ablesen und von Hand notieren
+    correct: false
+  - en: Splitting the data into one sheet per region and adding the sheets up
+    de: Die Daten auf ein Blatt pro Region aufteilen und die Blätter addieren
+    correct: false
+  explanation:
+    en: A pivot table summarises a clean list by categories in seconds and can be refreshed when the data changes. The other approaches work for a one-off but have to be rebuilt by hand each month and make copying errors more likely.
+    de: Eine Pivot-Tabelle fasst eine saubere Liste in Sekunden nach Kategorien zusammen und lässt sich bei neuen Daten aktualisieren. Die anderen Wege funktionieren einmalig, müssen aber jeden Monat von Hand neu aufgebaut werden und erhöhen das Risiko von Übertragungsfehlern.
+  source: https://en.wikipedia.org/wiki/Pivot_table
+- id: wwd-p-cleaning
+  level: practitioner
+  difficulty: 1220
+  type: multi
+  stem:
+    en: Your customer list shows "Köln", "Koeln" and "Cologne " as separate cities in a summary. Which steps are part of cleaning the data?
+    de: In deiner Kundenliste erscheinen „Köln“, „Koeln“ und „Cologne “ in einer Auswertung als getrennte Städte. Welche Schritte gehören zur Datenbereinigung?
+  options:
+  - en: Standardise the spellings to one agreed value
+    de: Die Schreibweisen auf einen vereinbarten Wert vereinheitlichen
+    correct: true
+  - en: Trim the extra space at the end of entries
+    de: Das überflüssige Leerzeichen am Ende von Einträgen entfernen
+    correct: true
+  - en: Check whether duplicate customer records exist and handle them
+    de: Prüfen, ob doppelte Kundendatensätze existieren, und sie behandeln
+    correct: true
+  - en: Remove all customers whose city appears under more than one spelling
+    de: Alle Kundinnen und Kunden entfernen, deren Stadt in mehreren Schreibweisen vorkommt
+    correct: false
+  - en: Overwrite the raw data and skip a note on what was changed, so the file stays small
+    de: Die Rohdaten überschreiben und keine Notiz zu den Änderungen anlegen, damit die Datei klein bleibt
+    correct: false
+  explanation:
+    en: Cleaning detects and corrects inconsistent, incomplete and duplicate records and documents the changes. Deleting the affected customers would distort the analysis, and without the raw data and a record of the changes nobody can retrace the result.
+    de: Bereinigung erkennt und korrigiert uneinheitliche, unvollständige und doppelte Datensätze und dokumentiert die Änderungen. Die betroffene Kundschaft zu löschen würde die Auswertung verfälschen, und ohne Rohdaten und Änderungsnotiz kann niemand das Ergebnis nachvollziehen.
+  source: https://en.wikipedia.org/wiki/Data_cleansing
+- id: wwd-p-chart-choice
+  level: practitioner
+  difficulty: 1280
+  type: single
+  stem:
+    en: You want to show how monthly support tickets developed over the last two years. Which chart is most suitable?
+    de: Du möchtest zeigen, wie sich die monatlichen Support-Tickets in den letzten zwei Jahren entwickelt haben. Welches Diagramm ist am besten geeignet?
+  options:
+  - en: A line chart with the months on the horizontal axis
+    de: Ein Liniendiagramm mit den Monaten auf der waagerechten Achse
+    correct: true
+  - en: A pie chart with one slice per month
+    de: Ein Kreisdiagramm mit einem Segment pro Monat
+    correct: false
+  - en: A 3D column chart with a tilted view to fit all months
+    de: Ein 3D-Säulendiagramm mit gekippter Ansicht, damit alle Monate passen
+    correct: false
+  - en: A stacked bar for the whole period, split by month
+    de: Ein gestapelter Balken für den ganzen Zeitraum, nach Monaten aufgeteilt
+    correct: false
+  explanation:
+    en: A line chart shows a development over time. A pie chart shows parts of a whole and is hard to read with 24 slices, 3D tilt distorts how values are perceived, and one stacked bar hides the order and trend of the months.
+    de: Ein Liniendiagramm zeigt eine Entwicklung über die Zeit. Ein Kreisdiagramm zeigt Anteile an einem Ganzen und ist mit 24 Segmenten schwer lesbar, 3D-Kippung verzerrt die Wahrnehmung der Werte, und ein einzelner gestapelter Balken verbirgt Reihenfolge und Trend der Monate.
+  source: https://openstax.org/books/introductory-statistics-2e/pages/2-introduction
+- id: wwd-p-percent-change
+  level: practitioner
+  difficulty: 1330
+  type: single
+  stem:
+    en: Revenue grew from 80,000 to 100,000 euros. What is the percentage change?
+    de: Der Umsatz ist von 80.000 auf 100.000 Euro gestiegen. Wie hoch ist die prozentuale Veränderung?
+  options:
+  - en: +25 %
+    de: +25 %
+    correct: true
+  - en: +20 %
+    de: +20 %
+    correct: false
+  - en: +125 %
+    de: +125 %
+    correct: false
+  - en: +0.25 %
+    de: +0,25 %
+    correct: false
+  explanation:
+    en: Percentage change = (later value ÷ earlier value − 1) × 100 = (100,000 ÷ 80,000 − 1) × 100 = +25 %. Dividing the 20,000 difference by the new value gives 20 %, a common mistake; 125 % is the new value as a share of the old one, and 0.25 % forgets to multiply by 100.
+    de: Prozentuale Veränderung = (späterer Wert ÷ früherer Wert − 1) × 100 = (100.000 ÷ 80.000 − 1) × 100 = +25 %. Teilt man die Differenz von 20.000 durch den neuen Wert, erhält man 20 % – ein häufiger Fehler; 125 % ist der neue Wert als Anteil des alten, und 0,25 % vergisst die Multiplikation mit 100.
+  source: https://ec.europa.eu/eurostat/statistics-explained/index.php/Glossary:Percentage_change
+- id: wwd-p-percentage-points
+  level: practitioner
+  difficulty: 1300
+  type: single
+  stem:
+    en: A shop's conversion rate rose from 4 % to 5 %. Which statement for a management report is accurate and unambiguous?
+    de: Die Konversionsrate eines Shops ist von 4 % auf 5 % gestiegen. Welche Aussage für einen Managementbericht ist richtig und eindeutig?
+  options:
+  - en: The rate rose by 1 percentage point, which is a relative increase of 25 %
+    de: Die Rate ist um 1 Prozentpunkt gestiegen, relativ sind das 25 %
+    correct: true
+  - en: The rate rose by 1 %, which is a relative increase of 1 %
+    de: Die Rate ist um 1 % gestiegen, relativ sind das 1 %
+    correct: false
+  - en: The rate rose by 5 percentage points, which is a relative increase of 20 %
+    de: Die Rate ist um 5 Prozentpunkte gestiegen, relativ sind das 20 %
+    correct: false
+  - en: The rate rose by 20 percentage points, which is a relative increase of 1 percentage point
+    de: Die Rate ist um 20 Prozentpunkte gestiegen, relativ ist das 1 Prozentpunkt
+    correct: false
+  explanation:
+    en: 'The difference between two percentages is stated in percentage points: 5 − 4 = 1. The relative change divides by the old value: (5 ÷ 4 − 1) × 100 = 25 %. Writing "up 1 %" would mean something very different, so say which one you mean.'
+    de: 'Der Unterschied zwischen zwei Prozentwerten wird in Prozentpunkten angegeben: 5 − 4 = 1. Die relative Veränderung teilt durch den alten Wert: (5 ÷ 4 − 1) × 100 = 25 %. „Um 1 % gestiegen“ würde etwas ganz anderes bedeuten, also nenne, welches von beiden du meinst.'
+  source: https://ec.europa.eu/eurostat/statistics-explained/index.php/Glossary:Percentage_change
+- id: wwd-p-tidy-layout
+  level: practitioner
+  difficulty: 1260
+  type: single
+  stem:
+    en: Your sheet has one row per product and a separate column for each month (Jan, Feb, Mar …) holding sales. You want one line chart per product with a month filter. What is the most robust preparation?
+    de: Deine Tabelle hat eine Zeile pro Produkt und für jeden Monat eine eigene Spalte (Jan, Feb, Mär …) mit den Verkäufen. Du willst ein Liniendiagramm je Produkt mit Monatsfilter. Was ist die robusteste Vorbereitung?
+  options:
+  - en: Restructure to one row per product and month, with columns product, month and sales
+    de: Auf eine Zeile pro Produkt und Monat umbauen, mit den Spalten Produkt, Monat und Verkäufe
+    correct: true
+  - en: Add a new column each month and extend the chart's range by hand every time
+    de: Jeden Monat eine neue Spalte anfügen und den Bereich des Diagramms jedes Mal von Hand erweitern
+    correct: false
+  - en: Merge the month headers into one cell above the sales columns
+    de: Die Monatsüberschriften zu einer Zelle über den Verkaufsspalten verbinden
+    correct: false
+  - en: Copy each month into its own sheet and chart the sheets one by one afterwards
+    de: Jeden Monat in ein eigenes Blatt kopieren und die Blätter danach einzeln darstellen
+    correct: false
+  explanation:
+    en: In a tidy layout each variable has its own column and each observation its own row (Wickham, 2014). Months spread across columns are values, not variables, which makes filters, pivot tables and charts awkward and forces manual extension every month. Merged headers and one sheet per month make that worse.
+    de: In einem aufgeräumten Aufbau hat jede Variable eine eigene Spalte und jede Beobachtung eine eigene Zeile (Wickham, 2014). Monate, die über Spalten verteilt sind, sind Werte statt Variablen, was Filter, Pivot-Tabellen und Diagramme umständlich macht und jeden Monat Handarbeit erfordert. Verbundene Überschriften und ein Blatt pro Monat verschlimmern das.
+  source: https://www.jstatsoft.org/article/view/v059i10
+- id: wwd-a-correlation
+  level: advanced
+  difficulty: 1480
+  type: single
+  stem:
+    en: Teams that use the new tool have higher customer satisfaction. A colleague wants to write "the tool raises satisfaction" in the board report. What do you advise?
+    de: Teams, die das neue Werkzeug nutzen, haben eine höhere Kundenzufriedenheit. Ein Kollege will im Vorstandsbericht schreiben „Das Werkzeug erhöht die Zufriedenheit“. Was rätst du?
+  options:
+  - en: Report the association and name other possible explanations, such as team experience
+    de: Den Zusammenhang berichten und andere mögliche Erklärungen wie die Erfahrung der Teams nennen
+    correct: true
+  - en: Keep the sentence, since the difference between the groups is large enough to show a cause
+    de: Den Satz beibehalten, weil der Unterschied zwischen den Gruppen groß genug ist, um eine Ursache zu zeigen
+    correct: false
+  - en: 'Reverse the sentence: satisfied teams are the ones that start using new tools early'
+    de: 'Den Satz umkehren: Zufriedene Teams sind diejenigen, die neue Werkzeuge früh einführen'
+    correct: false
+  - en: Leave the finding out of the report because observational data cannot say anything
+    de: Den Befund weglassen, weil Beobachtungsdaten nichts aussagen können
+    correct: false
+  explanation:
+    en: An association can have a third factor behind it (experienced teams adopt tools earlier and also serve customers better) or can run in the other direction. Before calling a relationship causal, check co-variation, a plausible mechanism, time order and third variables; a fair comparison planned in advance helps. Reversing the claim is just as unproven, and discarding the data throws away a useful signal.
+    de: Hinter einem Zusammenhang kann ein dritter Faktor stehen (erfahrene Teams führen Werkzeuge früher ein und betreuen Kundschaft auch besser) oder er kann in die andere Richtung laufen. Bevor du einen Zusammenhang kausal nennst, prüfe gemeinsame Veränderung, plausiblen Mechanismus, zeitliche Reihenfolge und dritte Größen; ein vorab geplanter fairer Vergleich hilft. Die Behauptung umzukehren ist ebenso unbewiesen, und die Daten zu verwerfen verschenkt ein nützliches Signal.
+  source: https://www.statcan.gc.ca/en/wtc/data-literacy/catalogue/892000062021002
+- id: wwd-a-causal-design
+  level: advanced
+  difficulty: 1600
+  type: single
+  stem:
+    en: You are asked to find out whether a new scheduling tool really shortens response times. Twelve similar support teams are available for a three-month trial. Which design gives the most credible answer?
+    de: Du sollst herausfinden, ob ein neues Planungswerkzeug die Antwortzeiten wirklich verkürzt. Für einen dreimonatigen Test stehen zwölf ähnliche Support-Teams zur Verfügung. Welches Vorgehen liefert die glaubwürdigste Antwort?
+  options:
+  - en: Assign six teams to the tool at random, keep six as comparison, and measure the same times in both
+    de: Sechs Teams per Zufall dem Werkzeug zuweisen, sechs als Vergleich behalten und in beiden dieselben Zeiten messen
+    correct: true
+  - en: Let the six teams that ask for the tool use it and compare them with the six that did not ask
+    de: Die sechs Teams, die das Werkzeug wünschen, es nutzen lassen und mit den sechs anderen vergleichen
+    correct: false
+  - en: Give all twelve teams the tool and compare their response times with the same three months last year
+    de: Allen zwölf Teams das Werkzeug geben und ihre Antwortzeiten mit denselben drei Monaten des Vorjahres vergleichen
+    correct: false
+  - en: Ask the twelve team leads in a survey whether they feel the tool helps
+    de: Die zwölf Teamleitungen in einer Umfrage fragen, ob sie das Gefühl haben, dass das Werkzeug hilft
+    correct: false
+  explanation:
+    en: Random assignment to a tool group and a comparison group makes it unlikely that something other than the tool explains a difference. Teams that volunteer may differ in motivation or workload; a before-and-after comparison confuses the tool with changes over the year; opinions are not measurements. With only twelve teams the result is still an indication, so report its limits.
+    de: Zufällige Zuweisung zu einer Werkzeug- und einer Vergleichsgruppe macht es unwahrscheinlich, dass etwas anderes als das Werkzeug einen Unterschied erklärt. Freiwillige Teams können sich in Motivation oder Arbeitslast unterscheiden; ein Vorher-nachher-Vergleich vermischt das Werkzeug mit Veränderungen im Jahresverlauf; Meinungen sind keine Messungen. Mit nur zwölf Teams bleibt das Ergebnis ein Hinweis, nenne also seine Grenzen.
+  source: https://av.tib.eu/media/65607
+- id: wwd-a-misleading-axis
+  level: advanced
+  difficulty: 1530
+  type: single
+  stem:
+    en: A dashboard bar chart shows two values, 96 and 98, and the vertical axis starts at 90. By what factor does the taller bar look taller than the shorter one, and what do you recommend?
+    de: Ein Dashboard-Balkendiagramm zeigt zwei Werte, 96 und 98, und die senkrechte Achse beginnt bei 90. Um welchen Faktor wirkt der höhere Balken höher als der niedrigere, und was empfiehlst du?
+  options:
+  - en: About 1.3 times (bars of 8 and 6 units, true ratio 1.02); start the axis at zero
+    de: Etwa das 1,3-Fache (Balken von 8 und 6 Einheiten, tatsächlich 1,02); die Achse bei null beginnen lassen
+    correct: true
+  - en: About 1.02 times, as the labels show the true values; the chart is accurate and needs no change
+    de: Etwa das 1,02-Fache, da die Beschriftungen die wahren Werte zeigen; das Diagramm ist korrekt und braucht keine Änderung
+    correct: false
+  - en: About 2 times (bars of 2 and 4 units); keep the chart and add a note on the axis start in the footnote
+    de: Etwa das 2-Fache (Balken von 2 und 4 Einheiten); das Diagramm behalten und den Achsenbeginn in einer Fußnote vermerken
+    correct: false
+  - en: About 8 times (bars of 98 and 12 units); replace the bars with a 3D chart
+    de: Etwa das 8-Fache (Balken von 98 und 12 Einheiten); die Balken durch ein 3D-Diagramm ersetzen
+    correct: false
+  explanation:
+    en: Bar length is read as proportional to the value. With the axis at 90 the bars are 6 and 8 units long, so 8 ÷ 6 ≈ 1.33, while 98 ÷ 96 ≈ 1.02. Experiments found that truncated axes make differences look larger to most viewers, even after they were taught about the effect (Yang et al., 2021, abstract), so a footnote is not enough. A 3D view adds further distortion.
+    de: Die Länge eines Balkens wird als proportional zum Wert gelesen. Bei einer Achse ab 90 sind die Balken 6 und 8 Einheiten lang, also 8 ÷ 6 ≈ 1,33, während 98 ÷ 96 ≈ 1,02 beträgt. Experimente fanden, dass abgeschnittene Achsen Unterschiede für die meisten Betrachtenden größer wirken lassen, auch nach Aufklärung über den Effekt (Yang et al., 2021, Zusammenfassung); eine Fußnote reicht also nicht. Eine 3D-Ansicht verzerrt zusätzlich.
+  source: https://scholars.duke.edu/publication/1474486
+- id: wwd-a-data-quality-controls
+  level: advanced
+  difficulty: 1590
+  type: multi
+  stem:
+    en: A monthly report regularly contains errors because several people enter data into a shared spreadsheet. Which measures address the cause?
+    de: Ein Monatsbericht enthält regelmäßig Fehler, weil mehrere Personen Daten in eine gemeinsame Tabelle eintragen. Welche Maßnahmen setzen an der Ursache an?
+  options:
+  - en: Input rules such as drop-down lists and validation of formats and ranges
+    de: Eingaberegeln wie Auswahllisten und Prüfung von Formaten und Wertebereichen
+    correct: true
+  - en: A written definition of each field with a named person responsible for it
+    de: Eine schriftliche Definition jedes Feldes mit einer namentlich benannten verantwortlichen Person
+    correct: true
+  - en: Automated plausibility checks that run before the report is published
+    de: Automatische Plausibilitätsprüfungen, die vor der Veröffentlichung des Berichts laufen
+    correct: true
+  - en: Asking readers to report errors they notice after the report is out
+    de: Die Lesenden bitten, Fehler zu melden, die ihnen nach Erscheinen des Berichts auffallen
+    correct: false
+  - en: Letting each person choose their own date and number formats for convenience
+    de: Jede Person ihre eigenen Datums- und Zahlenformate nach Bequemlichkeit wählen lassen
+    correct: false
+  explanation:
+    en: Data quality is cheapest to secure where data is entered. Definitions with owners, validation and automated checks prevent errors or catch them before publication. Reader reports find errors late and only some of them, and free-choice formats create exactly the inconsistencies you have to clean every month.
+    de: Datenqualität lässt sich am günstigsten bei der Eingabe sichern. Definitionen mit Verantwortlichen, Eingabeprüfungen und automatische Kontrollen verhindern Fehler oder fangen sie vor der Veröffentlichung ab. Meldungen der Lesenden finden Fehler spät und nur teilweise, und frei gewählte Formate erzeugen genau die Uneinheitlichkeit, die du jeden Monat bereinigen musst.
+  source: https://www.jstatsoft.org/article/view/v059i10
+- id: wwd-a-review
+  level: advanced
+  difficulty: 1500
+  type: single
+  stem:
+    en: A colleague built a spreadsheet model that will decide a 200,000-euro purchase. She is confident it is correct, and the totals look reasonable. What is the best next step?
+    de: Eine Kollegin hat ein Tabellenmodell gebaut, das über einen Einkauf von 200.000 Euro mitentscheidet. Sie ist sicher, dass es stimmt, und die Summen sehen plausibel aus. Was ist der beste nächste Schritt?
+  options:
+  - en: Have an independent person inspect the formulas and test with inputs whose results are known
+    de: Eine unabhängige Person die Formeln durchsehen lassen und mit Eingaben testen, deren Ergebnisse bekannt sind
+    correct: true
+  - en: Colour-code the input cells so that mistakes become visible to everyone who opens the file
+    de: Die Eingabezellen farbig kennzeichnen, damit Fehler für alle sichtbar werden, die die Datei öffnen
+    correct: false
+  - en: Protect the sheet with a password so that nobody can change the formulas by accident
+    de: Das Blatt mit einem Passwort schützen, damit niemand die Formeln versehentlich ändern kann
+    correct: false
+  - en: Let the colleague re-read her own model once more, since she knows it best
+    de: Die Kollegin ihr eigenes Modell noch einmal durchlesen lassen, weil sie es am besten kennt
+    correct: false
+  explanation:
+    en: A 2000 review of spreadsheet research reports that errors are common, that developers tend to be overconfident, and that inspection by a group finds more errors than inspection by one person (Panko, 2000; laboratory evidence, so indicative). Tests with known numbers catch what "looks reasonable" misses. Colours and passwords do not check correctness, and the author's own re-reading is the weakest check.
+    de: Ein Überblick über die Tabellenforschung aus dem Jahr 2000 berichtet, dass Fehler häufig sind, Entwickelnde zur Überschätzung neigen und die Durchsicht in der Gruppe mehr Fehler findet als die durch eine einzelne Person (Panko, 2000; Laborbefunde, also als Richtwert). Tests mit bekannten Zahlen finden, was „plausibel aussieht“ übersieht. Farben und Passwörter prüfen die Richtigkeit nicht, und das eigene erneute Lesen ist die schwächste Kontrolle.
+  source: https://arxiv.org/pdf/0802.3457
+- id: wwd-a-sample
+  level: advanced
+  difficulty: 1640
+  type: single
+  stem:
+    en: A satisfaction survey was answered by 40 of 2,000 customers, mostly people who had recently complained. How should you use the result?
+    de: Eine Zufriedenheitsumfrage wurde von 40 der 2.000 Kundinnen und Kunden beantwortet, überwiegend von Personen, die sich kürzlich beschwert hatten. Wie solltest du das Ergebnis nutzen?
+  options:
+  - en: As an indication for this group of customers, with the limitation stated openly
+    de: Als Hinweis für diese Kundengruppe, mit offen genannter Einschränkung
+    correct: true
+  - en: As the satisfaction of all customers, since 40 answers are enough for a rough picture
+    de: Als Zufriedenheit aller Kundinnen und Kunden, weil 40 Antworten für ein grobes Bild genügen
+    correct: false
+  - en: As the satisfaction of all customers after weighting the 40 answers up to 2,000
+    de: Als Zufriedenheit aller Kundinnen und Kunden, nachdem die 40 Antworten auf 2.000 hochgerechnet wurden
+    correct: false
+  - en: As a result for the complaining customers only, after removing the positive answers
+    de: Als Ergebnis nur der sich beschwerenden Kundschaft, nachdem die positiven Antworten entfernt wurden
+    correct: false
+  explanation:
+    en: 'A small, self-selected sample is biased: scaling it up (multiplying the answers) repeats the bias 50 times instead of removing it. State the limitation and, if the decision matters, collect better data, for example from a randomly drawn group of customers. Removing answers to fit a story changes the data rather than describing it.'
+    de: 'Eine kleine, selbstselektierte Stichprobe ist verzerrt: Hochrechnen (die Antworten zu vervielfachen) wiederholt die Verzerrung 50-fach, statt sie zu beseitigen. Nenne die Einschränkung und erhebe bei wichtigen Entscheidungen bessere Daten, zum Beispiel bei einer zufällig gezogenen Kundengruppe. Antworten zu entfernen, damit sie zu einer Geschichte passen, verändert die Daten, statt sie zu beschreiben.'
+  source: https://openstax.org/books/introductory-statistics-2e/pages/2-introduction
