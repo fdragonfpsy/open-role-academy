@@ -1,290 +1,362 @@
 competency: recruitment-selection
 items:
-  - id: rs-f-process
+  - id: rs-f-order
     level: foundation
     difficulty: 900
     type: single
     stem:
-      en: "Which description of the recruitment process matches the cited sources?"
-      de: "Welche Beschreibung des Einstellungsprozesses passt zu den zitierten Quellen?"
+      en: "A manager wants a job ad online today, but nobody has defined what the role requires. What comes first?"
+      de: "Eine Führungskraft will heute eine Stellenanzeige online, aber niemand hat festgelegt, was die Stelle verlangt. Was kommt zuerst?"
     options:
-      - en: "An overall process of identifying, sourcing, screening, shortlisting, interviewing and hiring, varying by employer and role"
-        de: "Ein Gesamtprozess aus Identifizieren, Ansprechen, Vorauswahl, Shortlist, Interviews und Einstellung, der je nach Arbeitgeber und Rolle variiert"
+      - en: "Analyse the job and write the requirements down"
+        de: "Die Stelle analysieren und die Anforderungen aufschreiben"
         correct: true
-      - en: "A single interview with the hiring manager, after which the offer is made without any further steps or comparison"
-        de: "Ein einziges Gespräch mit der Führungskraft, nach dem das Angebot ohne weitere Schritte oder Vergleich gemacht wird, sodass der Prozess nur wenige Tage dauert und keine Dokumentation anfällt"
+      - en: "Publish an old ad and adjust the criteria later"
+        de: "Eine alte Anzeige veröffentlichen und die Kriterien später anpassen"
         correct: false
-      - en: "Only the writing and posting of a job ad"
-        de: "Nur das Schreiben und Veröffentlichen einer Stellenanzeige"
+      - en: "Collect applications first and then decide what matters"
+        de: "Erst Bewerbungen sammeln und dann entscheiden, worauf es ankommt"
         correct: false
-      - en: "A fixed legal procedure laid down by statute that is identical for every company, role and country"
-        de: "Ein gesetzlich festgelegtes Verfahren, das für jedes Unternehmen, jede Rolle und jedes Land identisch ist"
+      - en: "Copy a competitor's ad because it attracts applicants"
+        de: "Die Anzeige eines Wettbewerbers kopieren, weil sie Bewerbungen bringt"
         correct: false
     explanation:
-      en: "Recruitment covers several stages from identifying to hiring, and the process varies widely with employer, seniority and sector."
-      de: "Personalgewinnung umfasst mehrere Stufen vom Identifizieren bis zur Einstellung, und der Ablauf variiert stark nach Arbeitgeber, Seniorität und Branche."
-    source: https://en.wikipedia.org/wiki/Recruitment
+      en: "Criteria come from the job. An old or copied ad may ask for the wrong things, and criteria fixed after seeing applicants can bend towards a favourite."
+      de: "Kriterien kommen aus der Stelle. Eine alte oder kopierte Anzeige verlangt womöglich das Falsche, und nachträglich festgelegte Kriterien lassen sich auf eine Wunschperson zuschneiden."
+    source: https://bzkj.de/resource/blob/239448/267006a6e2cbea8717cdbbaf141e2e6f/leitfaden-fuer-diskriminierungsfreie-einstellungsverfahren-data.pdf
   - id: rs-f-documents
     level: foundation
     difficulty: 950
     type: single
     stem:
-      en: "Which document focuses on the characteristics a person needs to succeed in a role, weighted by relevance?"
-      de: "Welches Dokument konzentriert sich auf die Merkmale, die eine Person für den Erfolg in einer Stelle braucht, gewichtet nach Relevanz?"
+      en: "Which document says what a person must be able to do, split into essential and nice to have?"
+      de: "Welches Dokument sagt, was eine Person können muss, getrennt nach Muss und Kann?"
     options:
-      - en: "The requirement profile (Anforderungsprofil)"
+      - en: "The requirement profile"
         de: "Das Anforderungsprofil"
         correct: true
-      - en: "The job ad, which lists the benefits and the application deadline for the vacancy"
-        de: "Die Stellenanzeige, die Vorteile und Bewerbungsfrist der Vakanz auflistet"
+      - en: "The job advertisement"
+        de: "Die Stellenanzeige"
         correct: false
-      - en: "The reporting line chart, which shows who reports to whom in the organisation"
-        de: "Das Organigramm, das zeigt, wer an wen berichtet"
+      - en: "The internal job description"
+        de: "Die interne Stellenbeschreibung"
         correct: false
-      - en: "The employment contract, which sets out the agreed terms once someone is hired"
-        de: "Der Arbeitsvertrag, der die vereinbarten Bedingungen festhält, sobald jemand eingestellt wird"
+      - en: "The employment contract"
+        de: "Der Arbeitsvertrag"
         correct: false
     explanation:
-      en: "The requirement profile is the result of a requirements analysis and focuses on the characteristics of the person. The job description focuses on tasks and organisational placement."
-      de: "Das Anforderungsprofil ist das Ergebnis einer Anforderungsanalyse und richtet sich auf die Merkmale der Person. Die Stellenbeschreibung beschreibt Aufgaben und organisatorische Einordnung."
-    source: https://de.wikipedia.org/wiki/Anforderungsprofil
-  - id: rs-f-order
+      en: "The requirement profile describes the person needed. The ad is the public invitation built from it, the job description lists tasks and duties and the contract records agreed terms after hiring."
+      de: "Das Anforderungsprofil beschreibt die gesuchte Person. Die Anzeige ist die daraus abgeleitete öffentliche Einladung, die Stellenbeschreibung nennt Aufgaben und Pflichten und der Vertrag hält nach der Einstellung Vereinbartes fest."
+    source: https://bzkj.de/resource/blob/239448/267006a6e2cbea8717cdbbaf141e2e6f/leitfaden-fuer-diskriminierungsfreie-einstellungsverfahren-data.pdf
+  - id: rs-f-agg-ad
     level: foundation
-    difficulty: 1000
+    difficulty: 990
+    type: multi
+    stem:
+      en: "Which wordings in a German job ad are likely to raise a problem under the AGG?"
+      de: "Welche Formulierungen in einer deutschen Stellenanzeige sind nach dem AGG voraussichtlich problematisch?"
+    options:
+      - en: "\"We are looking for a young, dynamic person\""
+        de: "„Wir suchen eine junge, dynamische Person“"
+        correct: true
+      - en: "\"German as your mother tongue required\""
+        de: "„Deutsch als Muttersprache erforderlich“"
+        correct: true
+      - en: "\"Very good written German for customer letters\""
+        de: "„Sehr gutes schriftliches Deutsch für Kundenbriefe“"
+        correct: false
+      - en: "\"Experience with spreadsheet formulas\""
+        de: "„Erfahrung mit Tabellenformeln“"
+        correct: false
+    explanation:
+      en: "\"Young\" points to age, and \"mother tongue\" to origin; the Anti-Discrimination Agency calls the latter unjustified. Language skill and software experience linked to real tasks are job requirements."
+      de: "„Jung“ zielt auf das Alter, „Muttersprache“ auf die Herkunft; Letzteres nennt die Antidiskriminierungsstelle sachlich nicht gerechtfertigt. Sprach- und Softwarekenntnisse mit Bezug zu echten Aufgaben sind Stellenanforderungen."
+    source: https://bzkj.de/resource/blob/239448/267006a6e2cbea8717cdbbaf141e2e6f/leitfaden-fuer-diskriminierungsfreie-einstellungsverfahren-data.pdf
+  - id: rs-f-applicant-status
+    level: foundation
+    difficulty: 1020
     type: single
     stem:
-      en: "A manager asks you to place a job ad today, but nobody has defined what the role requires. What is the best order?"
-      de: "Eine Führungskraft bittet dich, heute eine Stellenanzeige zu schalten, aber niemand hat definiert, was die Stelle verlangt. Was ist die beste Reihenfolge?"
+      en: "A colleague says the AGG starts to apply once a person has signed a contract. Is that right?"
+      de: "Ein Kollege sagt, das AGG gelte erst, wenn eine Person den Vertrag unterschrieben hat. Stimmt das?"
     options:
-      - en: "Analyse the job, write a requirement profile, then draft the ad from it"
-        de: "Die Stelle analysieren, ein Anforderungsprofil erstellen und daraus die Anzeige entwerfen"
+      - en: "No, applicants count as employees under the act"
+        de: "Nein, Bewerbende gelten nach dem Gesetz als Beschäftigte"
         correct: true
-      - en: "Publish a copy of an old ad now and define the selection criteria after the first interviews"
-        de: "Eine Kopie einer alten Anzeige sofort veröffentlichen und die Auswahlkriterien nach den ersten Gesprächen festlegen"
+      - en: "Yes, because the act protects the staff of a company"
+        de: "Ja, denn das Gesetz schützt die Belegschaft eines Unternehmens"
         correct: false
-      - en: "Wait for applications to arrive and then decide what to look for based on who applies"
-        de: "Auf Bewerbungen warten und dann anhand der Bewerbenden entscheiden, wonach gesucht wird"
+      - en: "Yes, unless the company has promised more in its ad"
+        de: "Ja, außer das Unternehmen hat in der Anzeige mehr zugesagt"
         correct: false
-      - en: "Copy the ad of a competitor without changes, since it has already attracted applicants"
-        de: "Die Anzeige eines Wettbewerbers unverändert übernehmen, da sie bereits Bewerbungen angezogen hat"
+      - en: "No, but it covers applicants only for public employers"
+        de: "Nein, aber es erfasst Bewerbende bei öffentlichen Arbeitgebern"
         correct: false
     explanation:
-      en: "The profile comes from a job and requirements analysis. Defining it first gives you criteria to write the ad and to assess applications fairly."
-      de: "Das Profil entsteht aus einer Stellen- und Anforderungsanalyse. Wenn du es zuerst festlegst, hast du Kriterien für die Anzeige und die faire Bewertung der Bewerbungen."
-    source: https://de.wikipedia.org/wiki/Anforderungsprofil
-  - id: rs-f-fair-docs
+      en: "§ 6(1) AGG says applicants for an employment relationship count as employees. So ads, screening and interviews are covered, for private employers too."
+      de: "Nach § 6 Abs. 1 AGG gelten Bewerberinnen und Bewerber als Beschäftigte. Anzeige, Sichtung und Interviews sind also erfasst, auch bei privaten Arbeitgebern."
+    source: https://www.gesetze-im-internet.de/agg/BJNR189710006.html
+  - id: rs-f-data
     level: foundation
-    difficulty: 1050
+    difficulty: 1045
     type: single
     stem:
-      en: "A colleague wants to ask applicants about a private matter that has no obvious link to the job. What is the best HR response?"
-      de: "Ein Kollege möchte Bewerbende zu einem privaten Thema ohne erkennbaren Bezug zur Stelle befragen. Was ist die beste HR-Reaktion?"
+      en: "A colleague wants to send all CVs to the whole department \"so everyone can have a look\". What is the best reply?"
+      de: "Eine Kollegin will alle Lebensläufe an die ganze Abteilung schicken, „damit alle mal reinschauen“. Was ist die beste Antwort?"
     options:
-      - en: "Check whether it relates to the job and ask the DPO or legal counsel before using it"
-        de: "Prüfen, ob die Frage mit der Stelle zusammenhängt, und vor der Verwendung Datenschutzbeauftragte oder Rechtsberatung fragen"
+      - en: "Share them with those involved in the decision"
+        de: "Sie an die an der Entscheidung Beteiligten weitergeben"
         correct: true
-      - en: "Allow it, because applicants can simply decline to answer and nothing is stored about the refusal"
-        de: "Zulassen, weil Bewerbende die Antwort einfach verweigern können und über die Verweigerung nichts gespeichert wird"
+      - en: "Send them, since applicants chose to apply to the company"
+        de: "Sie verschicken, da sich die Personen beim Unternehmen beworben haben"
         correct: false
-      - en: "Allow it if the manager feels strongly that the answer is important for the team fit"
-        de: "Zulassen, wenn die Führungskraft die Antwort für die Passung ins Team für sehr wichtig hält"
+      - en: "Send them after removing the cover letters from the files"
+        de: "Sie verschicken, nachdem die Anschreiben entfernt wurden"
         correct: false
-      - en: "Give a legal ruling yourself from memory so that the interview does not have to be delayed"
-        de: "Selbst aus dem Gedächtnis eine rechtliche Einschätzung abgeben, damit das Gespräch nicht verschoben werden muss"
+      - en: "Keep them unread until the hiring decision has been made"
+        de: "Sie ungelesen lassen, bis die Einstellungsentscheidung gefallen ist"
         correct: false
     explanation:
-      en: "Criteria and questions should be relevant to the job. Which questions are allowed depends on current law and the case, and HR staff do not give legal advice."
-      de: "Kriterien und Fragen sollen einen Bezug zur Stelle haben. Welche Fragen zulässig sind, hängt vom aktuellen Recht und vom Fall ab, und Personalmitarbeitende geben keine Rechtsberatung."
-    source: https://en.wikipedia.org/wiki/Job_interview
-  - id: rs-p-ad
+      en: "Processing is allowed as far as it is necessary for the hiring decision (§ 26 BDSG). Applying does not permit wide sharing, dropping cover letters does not change that, and unread files cannot support a decision."
+      de: "Die Verarbeitung ist erlaubt, soweit sie für die Einstellungsentscheidung erforderlich ist (§ 26 BDSG). Eine Bewerbung erlaubt keine breite Weitergabe, ohne Anschreiben ändert sich daran nichts, und ungelesene Unterlagen tragen keine Entscheidung."
+    source: https://www.gesetze-im-internet.de/bdsg_2018/__26.html
+  - id: rs-p-pay
     level: practitioner
     difficulty: 1150
     type: single
     stem:
-      en: "Which approach produces the most useful and inclusive job ad?"
-      de: "Welcher Ansatz führt zur nützlichsten und inklusivsten Stellenanzeige?"
+      en: "What does Article 5 of EU Directive 2023/970 provide for job applicants?"
+      de: "Was sieht Artikel 5 der EU-Richtlinie 2023/970 für Bewerbende vor?"
     options:
-      - en: "Describe the tasks and job-relevant requirements, separate essential from nice to have, and state practical facts"
-        de: "Aufgaben und stellenrelevante Anforderungen beschreiben, Muss von Kann trennen und praktische Fakten nennen"
+      - en: "A right to the starting pay or range, and no pay-history questions"
+        de: "Ein Recht auf Einstiegsentgelt oder Spanne und keine Fragen nach dem bisherigen Gehalt"
         correct: true
-      - en: "Describe the ideal personality of the previous post holder, because it shows what already worked well"
-        de: "Die ideale Persönlichkeit der bisherigen Stelleninhaberin oder des Stelleninhabers beschreiben, weil sich so zeigt, was gut funktioniert hat"
+      - en: "A right to the salaries of named colleagues in the same team"
+        de: "Ein Recht auf die Gehälter namentlich genannter Kolleginnen und Kollegen im Team"
         correct: false
-      - en: "List as many requirements as possible so that only strong and committed candidates apply"
-        de: "So viele Anforderungen wie möglich auflisten, damit sich nur starke und engagierte Bewerbende melden"
+      - en: "A duty for applicants to state their current pay before the interview"
+        de: "Eine Pflicht der Bewerbenden, ihr aktuelles Gehalt vor dem ersten Interview schriftlich zu nennen"
         correct: false
-      - en: "Keep the ad deliberately vague so that nobody feels excluded and every profile may apply"
-        de: "Die Anzeige bewusst vage halten, damit sich niemand ausgeschlossen fühlt und jedes Profil sich bewerben kann"
+      - en: "A fixed pay scale that each private employer has to adopt"
+        de: "Eine gesetzlich vorgegebene Gehaltstabelle, die jeder private Arbeitgeber übernehmen muss"
         correct: false
     explanation:
-      en: "An ad built from the profile tells candidates what the job involves and what is really required. Practical facts such as working hours and place of work help them decide."
-      de: "Eine aus dem Profil abgeleitete Anzeige sagt Bewerbenden, was die Stelle umfasst und was wirklich verlangt wird. Praktische Angaben wie Arbeitszeiten und Einsatzort helfen bei der Entscheidung."
-    source: https://de.wikipedia.org/wiki/Personalbeschaffung
-  - id: rs-p-channels
+      en: "Art. 5 is about information on pay for the position and forbids asking about pay history. It gives no access to named colleagues' salaries and sets no pay scale. Germany had not transposed the directive when this was checked."
+      de: "Art. 5 betrifft Informationen zum Entgelt der Stelle und verbietet Fragen nach der Gehaltshistorie. Er gibt keinen Zugang zu Gehälter namentlich genannter Personen und legt keine Tabelle fest. Deutschland hatte die Richtlinie beim Prüfen noch nicht umgesetzt."
+    source: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023L0970
+  - id: rs-p-criteria
     level: practitioner
-    difficulty: 1220
+    difficulty: 1210
     type: single
     stem:
-      en: "Which statement about sourcing channels is supported by the cited sources?"
-      de: "Welche Aussage über Kanäle der Kandidatenansprache wird von den zitierten Quellen gestützt?"
+      en: "You have 40 applications. After reading ten, the manager proposes a new \"must-have\" that the favourite happens to meet. What do you do?"
+      de: "Du hast 40 Bewerbungen. Nach zehn schlägt die Führungskraft ein neues „Muss“ vor, das zufällig die Wunschperson erfüllt. Was tust du?"
     options:
-      - en: "Relying only on employee referrals may reduce the diversity of the workforce"
-        de: "Wer sich nur auf Mitarbeitendenempfehlungen verlässt, kann die Vielfalt der Belegschaft verringern"
+      - en: "Ask why the job needs it, record the change and re-check all"
+        de: "Fragen, warum die Stelle es braucht, die Änderung festhalten und alle neu prüfen"
         correct: true
-      - en: "One channel, usually a large job board, is always the best choice for every role and labour market"
-        de: "Ein Kanal, meist eine große Jobbörse, ist für jede Rolle und jeden Arbeitsmarkt immer die beste Wahl"
+      - en: "Apply it to the remaining thirty, since they are still unread"
+        de: "Es auf die restlichen dreißig anwenden, da diese noch ungelesen sind"
         correct: false
-      - en: "Internal recruitment never makes sense, because outside candidates always bring more value"
-        de: "Interne Besetzung ist nie sinnvoll, weil externe Bewerbende immer mehr Mehrwert bringen"
+      - en: "Accept it quietly, because managers know their own team best"
+        de: "Es ohne Vermerk übernehmen, weil Führungskräfte den Bedarf ihres Teams am besten kennen"
         correct: false
-      - en: "Employer branding makes active sourcing unnecessary, because strong brands receive enough applications"
-        de: "Employer Branding macht aktives Sourcing überflüssig, weil starke Marken genug Bewerbungen erhalten"
+      - en: "Refuse any change, because criteria cannot be altered once set"
+        de: "Jede Änderung ablehnen, weil festgelegte Kriterien unveränderlich sind"
         correct: false
     explanation:
-      en: "Referrals can improve fit, but sourcing only from existing networks may produce a homogeneous workforce. Use several channels and review who they reach."
-      de: "Empfehlungen können die Passung verbessern, doch eine Suche nur im bestehenden Umfeld kann zu einer homogenen Belegschaft führen. Nutze mehrere Kanäle und prüfe, wen sie erreichen."
-    source: https://en.wikipedia.org/wiki/Recruitment
-  - id: rs-p-screening
+      en: "A late criterion may be legitimate, but it must be justified by the job, recorded and applied to everyone. Using it for the unread files only treats people unequally; refusing all changes ignores real errors in a profile."
+      de: "Ein spätes Kriterium kann berechtigt sein, muss aber aus der Stelle begründet, dokumentiert und auf alle angewendet werden. Nur die ungelesenen damit zu prüfen, behandelt ungleich; jede Änderung abzulehnen, ignoriert echte Fehler im Profil."
+    source: https://bzkj.de/resource/blob/239448/267006a6e2cbea8717cdbbaf141e2e6f/leitfaden-fuer-diskriminierungsfreie-einstellungsverfahren-data.pdf
+  - id: rs-p-scoring
     level: practitioner
-    difficulty: 1280
+    difficulty: 1260
     type: single
     stem:
-      en: "You screen 40 applications. What is the fairest approach?"
-      de: "Du sichtest 40 Bewerbungen. Was ist der fairste Ansatz?"
+      en: "Two interviewers will rate three competencies. Which procedure keeps their judgements useful?"
+      de: "Zwei Personen bewerten drei Kompetenzen. Welches Vorgehen hält ihre Urteile aussagekräftig?"
     options:
-      - en: "Prepare a sheet with the essential criteria first and apply it to every application, noting the evidence"
-        de: "Zuerst einen Bogen mit den wesentlichen Kriterien vorbereiten und auf jede Bewerbung anwenden, mit Notizen zu den Belegen"
+      - en: "Each records own scores per competency, then they compare"
+        de: "Jede Person notiert eigene Werte je Kompetenz, dann wird verglichen"
         correct: true
-      - en: "Read the first ones carefully and skim the rest, since the strongest candidates usually apply early"
-        de: "Die ersten sorgfältig lesen und den Rest überfliegen, da die stärksten Bewerbenden meist früh einsenden"
+      - en: "The senior person speaks first and the other adjusts to it"
+        de: "Die erfahrenere Person spricht zuerst, und die andere passt sich an"
         correct: false
-      - en: "Pick the applications that feel most familiar, because familiar backgrounds are easier to assess"
-        de: "Die Bewerbungen auswählen, die vertraut wirken, weil vertraute Hintergründe leichter zu beurteilen sind"
+      - en: "Both give one overall impression after the last candidate"
+        de: "Beide geben nach der letzten Person einen Gesamteindruck ab"
         correct: false
-      - en: "Decide on the criteria after seeing who applied, so that they fit the actual candidate pool"
-        de: "Die Kriterien erst festlegen, wenn man sieht, wer sich beworben hat, damit sie zum tatsächlichen Bewerbendenfeld passen, und sie danach bei Bedarf noch einmal anpassen"
+      - en: "They agree on a score while the candidate is still answering"
+        de: "Sie einigen sich auf einen Wert, während die Person noch antwortet"
         correct: false
     explanation:
-      en: "Fixed criteria applied to every application make assessments comparable and explainable. The criteria come from the requirement profile."
-      de: "Feste Kriterien, die auf jede Bewerbung angewandt werden, machen Bewertungen vergleichbar und erklärbar. Die Kriterien stammen aus dem Anforderungsprofil."
-    source: https://de.wikipedia.org/wiki/Personalbeschaffung
+      en: "Separate, competency-based scores show where views differ before anyone is influenced. A senior-first round anchors the other person, a late overall impression loses detail, and agreeing mid-answer distracts both."
+      de: "Getrennte Werte je Kompetenz zeigen Unterschiede, bevor jemand beeinflusst wird. Wenn die erfahrenere Person zuerst spricht, verankert das die andere; ein später Gesamteindruck verliert Details, und Absprachen während der Antwort lenken ab."
+    source: https://opm.gov/frequently-asked-questions/assessment-policy-faq/structured-interviews/how-do-i-score-a-structured-interview-how-do-i-assign-points-to-the-content-areas-and-rating-scale
   - id: rs-p-structured
     level: practitioner
-    difficulty: 1350
-    type: single
+    difficulty: 1300
+    type: multi
     stem:
-      en: "Which set of elements best describes a structured interview according to the cited article?"
-      de: "Welche Elemente beschreiben laut zitiertem Artikel am besten ein strukturiertes Interview?"
+      en: "Which features belong to a structured interview?"
+      de: "Welche Merkmale gehören zu einem strukturierten Interview?"
     options:
-      - en: "The same job-relevant questions for all candidates, each answer rated against an anchored scale, with notes"
-        de: "Dieselben stellenbezogenen Fragen für alle Bewerbenden, jede Antwort anhand einer verankerten Skala bewertet, mit Notizen"
+      - en: "Job-related questions prepared from the profile for all candidates"
+        de: "Aus dem Profil abgeleitete, stellenbezogene Fragen für alle"
         correct: true
-      - en: "Free conversation with questions chosen on the spot and one overall impression at the end"
-        de: "Freies Gespräch mit spontan gewählten Fragen und einem Gesamteindruck am Ende, das sich je nach Gesprächsverlauf vertiefen lässt, ohne dass Antworten schriftlich festgehalten oder verglichen werden"
-        correct: false
-      - en: "Different questions for each candidate so everyone can shine"
-        de: "Für jede Person andere Fragen, damit alle glänzen können"
-        correct: false
-      - en: "A written test replacing every conversation"
-        de: "Ein schriftlicher Test, der jedes Gespräch ersetzt"
+      - en: "A rating scale with described levels, fixed before the interview"
+        de: "Eine Bewertungsskala mit beschriebenen Stufen, vorab festgelegt"
+        correct: true
+      - en: "Questions about past behaviour or about a described situation"
+        de: "Fragen zu früherem Verhalten oder zu einer beschriebenen Situation"
+        correct: true
+      - en: "New topics chosen on the spot according to how likeable someone seems"
+        de: "Neue Themen, spontan je nach Sympathie gewählt"
         correct: false
     explanation:
-      en: "Structure means standardising content and evaluation: same questions, job relevance, per-answer ratings, anchored scales and notes."
-      de: "Struktur bedeutet, Inhalt und Bewertung zu standardisieren: gleiche Fragen, Stellenbezug, Bewertung je Antwort, verankerte Skalen und Notizen."
-    source: https://en.wikipedia.org/wiki/Job_interview
-  - id: rs-a-bias
+      en: "Structure standardises content and rating. Choosing topics by likeability makes candidates incomparable and invites bias."
+      de: "Struktur vereinheitlicht Inhalt und Bewertung. Themen nach Sympathie zu wählen, macht Bewerbende unvergleichbar und lädt zu Verzerrungen ein."
+    source: https://opm.gov/policy-data-oversight/assessment-and-selection/structured-interviews
+  - id: rs-p-evidence
+    level: practitioner
+    difficulty: 1340
+    type: single
+    stem:
+      en: "A manager says: \"We use structured interviews now, so our selection is accurate.\" What is the best reply?"
+      de: "Eine Führungskraft sagt: „Wir führen jetzt strukturierte Interviews, also ist unsere Auswahl treffsicher.“ Was ist die beste Antwort?"
+    options:
+      - en: "They do well on average, but results vary with how they are built"
+        de: "Sie schneiden im Schnitt gut ab, aber das Ergebnis hängt von der Ausgestaltung ab"
+        correct: true
+      - en: "That holds, since research shows structure removes rating errors"
+        de: "Das stimmt, denn die Forschung zeigt, dass eine feste Struktur Bewertungsfehler zuverlässig beseitigt"
+        correct: false
+      - en: "That is wrong, since research finds free conversation more accurate"
+        de: "Das ist falsch, denn laut Forschung ist ein freies Gespräch treffsicherer"
+        correct: false
+      - en: "It holds as long as the same manager leads each of the interviews"
+        de: "Das gilt, solange dieselbe Führungskraft jedes Interview führt"
+        correct: false
+    explanation:
+      en: "A 2022 re-analysis ranks structured interviews first on average; a 2023 commentary stresses their wide variation between studies. So question quality, scales and interviewer behaviour still need checking."
+      de: "Eine Neuanalyse von 2022 sieht strukturierte Interviews im Schnitt vorn; ein Kommentar von 2023 betont die große Streuung zwischen Studien. Fragen, Skalen und Verhalten der Interviewenden bleiben zu prüfen."
+    source: https://resolve.cambridge.org/core/services/aop-cambridge-core/content/view/7CB1F7C86CB0D15328B3F07AD5F964E2/S1754942623000421a.pdf/structured-interviews-moving-beyond-mean-validity.pdf
+  - id: rs-a-burden
     level: advanced
-    difficulty: 1450
+    difficulty: 1480
     type: single
     stem:
-      en: "Which statement about bias and structured interviews is consistent with the cited article?"
-      de: "Welche Aussage über Verzerrungen und strukturierte Interviews stimmt mit dem zitierten Artikel überein?"
+      en: "A rejected applicant shows that your ad asked for a \"young team player\". What does this mean for the employer under § 22 AGG?"
+      de: "Eine abgelehnte Person belegt, dass eure Anzeige ein „junges Team-Mitglied“ verlangte. Was bedeutet das nach § 22 AGG für den Arbeitgeber?"
     options:
-      - en: "Structure is one possible way to decrease bias, but it should not be treated as a guarantee"
-        de: "Struktur ist eine Möglichkeit, Verzerrungen zu verringern, sollte aber nicht als Garantie gelten"
+      - en: "It may have to prove that age played no part in the decision"
+        de: "Er muss womöglich beweisen, dass das Alter keine Rolle gespielt hat"
         correct: true
-      - en: "Structured interviews remove all bias, so no further checks of the decisions are needed"
-        de: "Strukturierte Interviews beseitigen jede Verzerrung, daher sind keine weiteren Prüfungen der Entscheidungen nötig"
+      - en: "The applicant has to prove the real motive of the manager"
+        de: "Die abgelehnte Person muss das tatsächliche innere Motiv der Führungskraft beweisen"
         correct: false
-      - en: "Bias only occurs when interviewers dislike a candidate, so liking someone is always a safe signal"
-        de: "Verzerrung entsteht nur, wenn Interviewende jemanden unsympathisch finden; Sympathie ist also immer ein sicheres Signal"
+      - en: "The wording matters if the applicant was the best candidate"
+        de: "Die Formulierung zählt, wenn die Person die beste Bewerbung hatte"
         correct: false
-      - en: "Bias is irrelevant if the interviewers are experienced, because experience corrects such effects"
-        de: "Verzerrung spielt keine Rolle, wenn die Interviewenden erfahren sind, da Erfahrung solche Effekte ausgleicht"
+      - en: "The applicant is now entitled to be given the advertised job"
+        de: "Die Person hat nun Anspruch auf die ausgeschriebene Stelle"
         correct: false
     explanation:
-      en: "The article names structured interviewing as one possible way to decrease bias; ratings can still be influenced by factors such as similarity or attractiveness."
-      de: "Der Artikel nennt strukturierte Interviews als eine Möglichkeit, Verzerrungen zu verringern; Bewertungen können dennoch von Faktoren wie Ähnlichkeit oder Attraktivität beeinflusst werden."
-    source: https://en.wikipedia.org/wiki/Job_interview
-  - id: rs-a-manager
+      en: "Facts suggesting discrimination shift the burden of proof. The applicant need not prove the motive, being the best candidate is not a condition for any claim, and § 15(6) gives no right to the job."
+      de: "Indizien für eine Benachteiligung verschieben die Beweislast. Das Motiv muss die Person nicht beweisen, die beste Bewerbung ist keine Voraussetzung für jeden Anspruch, und § 15 Abs. 6 gibt keinen Anspruch auf die Stelle."
+    source: https://www.gesetze-im-internet.de/agg/BJNR189710006.html
+  - id: rs-a-deadline
     level: advanced
     difficulty: 1520
     type: single
     stem:
-      en: "Two finalists score similarly and the hiring manager prefers one because the person \"feels like a good fit\". What is the best next step?"
-      de: "Zwei Finalistinnen oder Finalisten liegen gleichauf, und die Führungskraft bevorzugt eine Person, weil sie \"gut passt\". Was ist der beste nächste Schritt?"
+      en: "A rejection arrives on 3 March. A written compensation claim reaches you on 20 May. No collective agreement applies. What is the position under § 15(4) AGG?"
+      de: "Die Absage geht am 3. März zu. Am 20. Mai erreicht euch eine schriftliche Entschädigungsforderung. Es gilt kein Tarifvertrag. Wie ist die Lage nach § 15 Abs. 4 AGG?"
     options:
-      - en: "Ask which criterion the impression relates to, compare the evidence per criterion, then record the reasons"
-        de: "Fragen, auf welches Kriterium sich der Eindruck bezieht, die Belege je Kriterium vergleichen und die Gründe festhalten"
+      - en: "Late: the two-month period ran from receipt of the rejection"
+        de: "Verspätet: Die Zweimonatsfrist lief ab Zugang der Absage"
         correct: true
-      - en: "Follow the manager's feeling and skip the record, since the manager carries the responsibility for the team"
-        de: "Dem Gefühl der Führungskraft folgen und auf die Dokumentation verzichten, da sie die Verantwortung für das Team trägt"
+      - en: "In time: the period is three monthly salaries, so three months"
+        de: "Rechtzeitig: Die Frist entspricht drei Monatsgehältern, also drei Monate"
         correct: false
-      - en: "Hire the person who interviewed last, because that interview is freshest in everyone's memory"
-        de: "Die zuletzt interviewte Person einstellen, weil dieses Gespräch allen am frischesten in Erinnerung ist"
+      - en: "In time: the period starts when the vacancy has been filled"
+        de: "Rechtzeitig: Die Frist beginnt, sobald die Stelle besetzt ist"
         correct: false
-      - en: "Add a new criterion that favours the preferred candidate, so the choice looks justified afterwards"
-        de: "Ein neues Kriterium ergänzen, das die bevorzugte Person begünstigt, damit die Wahl im Nachhinein begründet wirkt, und den Auswahlbogen anschließend an das Ergebnis anpassen"
+      - en: "Late: a claim has to be made before the rejection is sent"
+        de: "Verspätet: Ein Anspruch muss vor dem Versand der Absage erhoben werden"
         correct: false
     explanation:
-      en: "Tying the impression back to criteria and evidence reduces the risk of affinity-type distortions and gives you a record you can explain."
-      de: "Den Eindruck an Kriterien und Belege zurückzubinden verringert das Risiko von Verzerrungen wie dem Affinity Bias und liefert eine erklärbare Dokumentation."
-    source: https://de.wikipedia.org/wiki/Anforderungsprofil
-  - id: rs-a-data
+      en: "For an application the two months start on receipt of the rejection, so they ended in early May. Three monthly salaries is the cap on the amount, not a period. Get legal advice before answering."
+      de: "Bei Bewerbungen beginnen die zwei Monate mit Zugang der Absage, sie endeten also Anfang Mai. Die drei Monatsgehälter sind die Höchstsumme, keine Frist. Holt vor der Antwort Rechtsrat ein."
+    source: https://www.gesetze-im-internet.de/agg/__15.html
+  - id: rs-a-retention
     level: advanced
-    difficulty: 1580
+    difficulty: 1560
     type: single
     stem:
-      en: "A colleague asks how long rejected applicants' data may be kept. What is the best answer?"
-      de: "Ein Kollege fragt, wie lange die Daten abgelehnter Bewerbender gespeichert werden dürfen. Was ist die beste Antwort?"
+      en: "A manager wants to keep all rejected CVs \"for two years, just in case\". What is the best proposal?"
+      de: "Eine Führungskraft will alle abgelehnten Lebensläufe „vorsichtshalber zwei Jahre“ behalten. Was ist der beste Vorschlag?"
     options:
-      - en: "It depends on current law and company rules: ask the DPO or counsel and document the answer"
-        de: "Das hängt von aktuellem Recht und betrieblichen Regeln ab: Datenschutzbeauftragte oder Rechtsberatung fragen und die Antwort dokumentieren"
+      - en: "Delete after claim periods end; ask consent for a talent pool"
+        de: "Nach Ablauf der Anspruchsfristen löschen; für einen Talentpool um Einwilligung bitten"
         correct: true
-      - en: "Quote a period from memory, since the common rule of thumb is well known in HR"
-        de: "Eine Frist aus dem Gedächtnis nennen, da die gängige Faustregel im HR allgemein bekannt ist"
+      - en: "Keep them for two years, as long as access is restricted to HR"
+        de: "Zwei Jahre behalten, solange der Zugriff auf die Personalabteilung beschränkt ist"
         correct: false
-      - en: "Keep everything forever, just in case a rejected applicant or a new vacancy comes up later"
-        de: "Alles für immer aufbewahren, falls später eine abgelehnte Person oder eine neue Stelle ins Spiel kommt"
+      - en: "Delete everything on the day each rejection letter is sent"
+        de: "Alles am Tag jedes Absageschreibens löschen"
         correct: false
-      - en: "Use the period of another company in the same sector, since similar firms face similar risks"
-        de: "Die Frist eines anderen Unternehmens derselben Branche übernehmen, da ähnliche Firmen ähnliche Risiken haben"
+      - en: "Keep them until a similar vacancy is filled, then decide"
+        de: "Behalten, bis eine ähnliche Stelle besetzt ist, und dann entscheiden"
         correct: false
     explanation:
-      en: "Retention and information duties depend on current law and the case. HR staff do not give legal advice, so the DPO or legal counsel decides."
-      de: "Aufbewahrungs- und Informationspflichten hängen vom aktuellen Recht und vom Fall ab. Personalmitarbeitende geben keine Rechtsberatung, daher entscheiden die Datenschutzbeauftragten oder die Rechtsberatung."
-    source: https://de.wikipedia.org/wiki/Personalbeschaffung
-  - id: rs-a-measure
+      en: "Records may be needed to defend claims, but that purpose ends; a later vacancy is a new purpose that needs informed consent and a time limit. Restricted access does not create a purpose, and immediate deletion removes your evidence."
+      de: "Unterlagen können zur Abwehr von Ansprüchen nötig sein, doch dieser Zweck endet; eine spätere Stelle ist ein neuer Zweck, der informierte Einwilligung und Befristung braucht. Zugriffsschutz schafft keinen Zweck, und sofortiges Löschen nimmt euch die Belege."
+    source: https://lfd.niedersachsen.de/download/174729
+  - id: rs-a-ai-tool
     level: advanced
-    difficulty: 1650
+    difficulty: 1600
     type: single
     stem:
-      en: "How should you use a measure such as time to fill?"
-      de: "Wie solltest du eine Kennzahl wie die Besetzungsdauer nutzen?"
+      en: "A vendor offers software that ranks applications, and you would interview only the top ten. What is the soundest plan?"
+      de: "Ein Anbieter offeriert Software, die Bewerbungen rankt, und ihr würdet nur die ersten zehn einladen. Was ist der solideste Plan?"
     options:
-      - en: "Define start and end points once and compare with your own earlier searches to see where candidates wait"
-        de: "Start- und Endpunkt einmal definieren und mit eigenen früheren Besetzungen vergleichen, um Wartestellen zu erkennen"
+      - en: "Treat it as high-risk, involve the DPO and keep a real human review"
+        de: "Als Hochrisiko behandeln, die oder den DSB einbeziehen und eine echte menschliche Prüfung sichern"
         correct: true
-      - en: "Compare it with a figure found on the internet and aim to beat that benchmark in every search"
-        de: "Mit einem Wert aus dem Internet vergleichen und diesen Richtwert bei jeder Besetzung unterbieten"
+      - en: "Use it freely until December 2027, since no rules apply before then"
+        de: "Bis Dezember 2027 frei nutzen, da vorher keine Regeln gelten"
         correct: false
-      - en: "Always shorten it, whatever happens to quality, since a faster hire is always a better hire"
-        de: "Immer verkürzen, egal was mit der Qualität passiert, da eine schnellere Einstellung immer die bessere ist"
+      - en: "Use it, because a recruiter clicks \"approve\" on the finished list"
+        de: "Nutzen, weil eine Recruiterin auf der fertigen Liste „bestätigen“ klickt"
         correct: false
-      - en: "Change the definition every time so that each result looks good against the previous one"
-        de: "Die Definition jedes Mal ändern, damit jedes Ergebnis gegenüber dem vorherigen gut aussieht"
+      - en: "Use it for the shortlist, as ranking is not a selection decision"
+        de: "Für die Vorauswahl nutzen, da ein Ranking keine Auswahlentscheidung ist"
         correct: false
     explanation:
-      en: "Consistent definitions and comparison with your own history make the measure meaningful; the cited article also notes that results of such efforts can be hard to measure."
-      de: "Einheitliche Definitionen und der Vergleich mit der eigenen Historie machen die Kennzahl aussagekräftig; der zitierte Artikel merkt außerdem an, dass der Ertrag solcher Maßnahmen schwer zu messen sein kann."
-    source: https://en.wikipedia.org/wiki/Employer_branding
+      en: "Recruitment ranking falls in a high-risk area of the AI Act, and GDPR duties and the AGG apply already. A rubber-stamp click is not real review, and filtering who is interviewed does shape the decision."
+      de: "Das Ranking von Bewerbungen fällt in einen Hochrisikobereich der KI-Verordnung, und DSGVO sowie AGG gelten schon jetzt. Ein Durchwinken ist keine echte Prüfung, und wer gefiltert wird, prägt die Entscheidung."
+    source: https://ai-act-service-desk.ec.europa.eu/en/employment-0
+  - id: rs-a-audit
+    level: advanced
+    difficulty: 1640
+    type: single
+    stem:
+      en: "Your audit looks at gender and finds no gap between stages. A manager concludes the process is free of discrimination. What do you say?"
+      de: "Eure Prüfung betrachtet das Geschlecht und findet keine Lücke zwischen den Stufen. Eine Führungskraft folgert, der Prozess sei diskriminierungsfrei. Was sagst du?"
+    options:
+      - en: "Check other grounds such as age and disability before concluding"
+        de: "Vor dem Fazit weitere Merkmale wie Alter und Behinderung prüfen"
+        correct: true
+      - en: "Agree, since gender is the ground where discrimination is strongest"
+        de: "Zustimmen, weil beim Geschlecht die Benachteiligung am stärksten ist"
+        correct: false
+      - en: "Agree, because equal pass rates rule out any biased criterion"
+        de: "Zustimmen, weil gleiche Quoten jedes verzerrende Kriterium ausschließen"
+        correct: false
+      - en: "Stop auditing, since research shows that audits cannot detect bias"
+        de: "Die Prüfung beenden, weil Audits laut Forschung Verzerrung nicht erkennen"
+        correct: false
+    explanation:
+      en: "A meta-analysis of correspondence experiments found strong discrimination by disability, age and appearance, and no general gender pattern. Equal gender rates say nothing about other grounds, and audits remain useful."
+      de: "Eine Metaanalyse von Korrespondenzstudien fand starke Benachteiligung wegen Behinderung, Alter und Aussehen und kein allgemeines Geschlechtermuster. Gleiche Quoten beim Geschlecht sagen nichts über andere Merkmale, und Prüfungen bleiben nützlich."
+    source: https://docs.iza.org/dp14966.pdf
