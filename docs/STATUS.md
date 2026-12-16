@@ -1,5 +1,12 @@
 # Status
 
+## 2026-12-16 (quality agent, Wed evening) — row 19 done: recruitment-selection
+
+- Fact-check and rewrite of 6 units: the old units rested on Wikipedia and narrated it, and withheld legal detail. Now: AGG and § 26 BDSG basics, job-ad neutrality (ADS guide), structured interviews (OPM, Sackett 2022, Huffcutt & Murphy 2023), pay information for applicants (Directive (EU) 2023/970, not yet transposed), discrimination evidence, claim deadlines, retention (no fixed statutory period) and AI tools as a high-risk area. #136 and #57 addressed for this competency.
+- Research base: 13 new resources and 3 existing ones linked; German video (bpb), no verified English video. Details in `docs/knowledge/recruitment-selection.md`.
+- Items: 15 (all rewritten; advanced items are scenarios), 0 validator warnings for this competency.
+- Next: ledger row 20, `personnel-administration`.
+
 ## 2026-12-16 (quality agent, Wed evening) — row 18 done: business-finance-fundamentals
 
 - Resumed the slice whose heartbeat was pushed on 2026-12-15 (no content had been written yet).
