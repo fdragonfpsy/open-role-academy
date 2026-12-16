@@ -1,5 +1,14 @@
 # Status
 
+## 2026-12-16 (quality agent, Wed evening) — row 18 done: business-finance-fundamentals
+
+- Resumed the slice whose heartbeat was pushed on 2026-12-15 (no content had been written yet).
+- Fact-check and rewrite of 6 units (3 levels × en/de): Wikipedia-only sourcing replaced by HGB §§ 242 and 252 (Germany), OpenStax managerial accounting (link only), an IHK liquidity guide, the federal start-up portal, the UK Green Book and a rapid review on unintended effects of performance measurement (health care, hedged). Added: relevant range of fixed costs, break-even assumptions, avoidable fixed costs, switching value.
+- Research base: 10 new resources and 5 existing ones linked; one video per language (link only; neither watched). Details in `docs/knowledge/business-finance-fundamentals.md`.
+- Items: 15 (all rewritten; advanced items are scenarios or calculations), 0 validator warnings for this competency.
+- Counts: roles 14 · competencies 130 · units 728 · items 1455 · resources 984
+- Next: ledger row 19, `recruitment-selection`.
+
 ## 2026-12-15 (quality agent, Tue evening) — row 17 done: self-organisation-project-basics
 
 - Fact-check and rewrite of 6 units (3 levels × en/de): Wikipedia-only sourcing replaced. Project definition, phases, risk log and lessons learned now follow the Commission's PM² material; prioritising and planning follow a University of Vienna guide; goal setting is tied to a meta-analysis of group goals (abstract only, hedged); interruption estimates are described as varying (no single number); Kanban and agile claims are hedged with a 2018 synthesis (20 studies, thin evidence) and a 2024 systematic review (80 papers; no success-rate comparison). Rules of thumb (scope/time/cost trade-off, one "A" per task) are labelled as practice, not research.

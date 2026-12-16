@@ -4,81 +4,79 @@ competency: business-finance-fundamentals
 level: advanced
 title: "Steering with numbers: KPIs, business cases and decisions under financial constraints"
 objectives:
-  - Design a small set of KPIs that are tied to goals and hard to game.
-  - Build and challenge a business case with costs, benefits, assumptions and alternatives.
-  - Use contribution margins and liquidity effects in management decisions.
+  - Design a small set of KPIs and anticipate how they can distort behaviour.
+  - Build and challenge a business case with a baseline, assumptions, sensitivity and switching values.
+  - Use contribution margins and cash effects in management decisions.
 minutes: 30
 resources:
-  - wikipedia-performance-indicator
-  - wikipedia-cash-flow
-  - wikipedia-de-deckungsbeitrag
+  - li-evans-2022-unintended-consequences
+  - govuk-green-book-2026
+  - openstax-finance-cash-management
 status: ai-draft
 sources:
-  - title: "Performance indicator"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Performance_indicator
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
+  - title: "Incentivizing performance in health care: a rapid review, typology and qualitative study of unintended consequences"
+    author: "Li, X. and Evans, J. M. (2022), BMC Health Services Research 22"
+    url: https://link.springer.com/article/10.1186/s12913-022-08032-z
+    license: CC-BY-4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0/
     usage: cited
-  - title: "Contribution margin"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Contribution_margin
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
+  - title: "The Green Book (2026)"
+    author: "HM Treasury"
+    url: https://www.gov.uk/government/publications/the-green-book-appraisal-and-evaluation-in-central-government/the-green-book-2026
+    license: OGL-UK-3.0
+    licenseUrl: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
     usage: cited
-  - title: "Cash flow"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Cash_flow
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
+  - title: "Controlling zu Umsatz, Kosten, Gewinn"
+    author: "Existenzgründungsportal (German Federal Ministry for Economic Affairs)"
+    url: https://www.existenzgruendungsportal.de/SharedDocs/Expertenforum_Unterseiten/Unternehmenssteuerung/Unternehmenszahlen-auswerten-Controlling/Controlling-zu-Umsatz-Kosten-Gewinn/inhalt
     usage: cited
-  - title: "Business case"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Business_case
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
+  - title: "Liquiditätsplanung"
+    author: "IHK Region Stuttgart"
+    url: https://www.ihk.de/stuttgart/gruendung/finanzierung/finanzplanung/liquiditaetsplanung-678178
     usage: cited
 ---
 
 ## From reading numbers to steering with them
 
-At advanced level you own budgets, propose investments and set targets for teams. Financial understanding becomes a management tool: choosing what to measure, deciding between options and anticipating the cash effects of your decisions.
+You own budgets, propose investments and set targets. The questions change: what should be measured, which option is better, and when does the money move?
 
-## KPIs that help
+## KPIs and their side effects
 
-**Key performance indicators (KPIs)** make progress towards goals visible. Useful KPIs are:
+A **key performance indicator (KPI)** makes progress towards a goal visible. It also changes behaviour, not only as intended. A 2022 rapid review of 41 papers on performance measurement in **health care** found that the unintended consequences named most often in the literature were fixation on the measure, tunnel vision, and misrepresentation or gaming. Its additional interviews also pointed to administrative burden and lower morale. Whether this carries over to your team is a judgement, but the risks are worth checking.
 
-- **linked to a clear goal** and few in number;
-- **precisely defined** — how is it calculated, from which data, how often?
-- **balanced** — a speed measure such as "tickets closed per hour" can be improved at the expense of quality, so combine it with a quality measure such as customer satisfaction or reopen rate;
-- **reviewed regularly** — does the KPI still drive the right behaviour?
+Practical safeguards (common practice, not tested in that review):
 
-When a measure becomes a target, people optimise the measure. Design KPIs with that in mind.
+- choose few KPIs and write down exactly how each is calculated;
+- pair a speed or volume measure with a quality measure;
+- ask the people measured how the number could be gamed;
+- review whether the KPI still serves the goal.
 
 ## Business cases
 
-A **business case** supports a decision between options. A sound one contains:
+A business case supports a choice between options. Useful ideas come from the UK Treasury's **Green Book**, guidance written for public spending:
 
-- **costs** — one-off and recurring, including internal effort;
-- **benefits** — with the **assumptions** behind them made explicit;
-- **risks** and what happens if assumptions turn out wrong;
-- **alternatives**, including **"do nothing"**.
+- **Business as usual** (what happens if the proposal is not implemented) is kept as the benchmark.
+- State your **assumptions**, and use **sensitivity analysis** to see how results change when they change.
+- Calculate **switching values**: how far would a key assumption have to move before the option is no longer worthwhile?
+- Correct for **optimism bias**, the tendency to expect lower costs and higher benefits than occur.
 
-Challenge your own business case: which assumption, if wrong, would change the decision? Vendor figures are a starting point, not evidence.
+Also list costs inside the company, such as staff time, and risks that have no price.
 
-## Decisions with contribution margins and cash
+## Contribution margins and cash
 
-If a product line shows a loss only because fixed costs were allocated to it, dropping it can make the overall result worse: as long as those fixed costs remain, every positive contribution margin helps to cover them. Long-term decisions additionally ask whether fixed costs can be reduced.
+A product line may show a loss only because fixed costs were allocated to it. In the short term, dropping it is worth considering when revenue no longer covers its **variable costs**. Otherwise its contribution disappears while the fixed costs stay. Before deciding, check which fixed costs would really fall, what else the capacity could earn and whether other sales depend on the product.
 
-Growth also has a cash side. If customers pay after 60 days but suppliers must be paid within 14, every additional sale ties up cash first. Even profitable, fast-growing companies can run out of money, so payment terms and liquidity planning belong in growth decisions.
+Growth has a cash side. Suppliers and staff are often paid before customers pay. Put the expected payment dates into a liquidity plan.
 
 ## Worked example
 
-Daniel proposes a new customer portal. His business case compares three options — build, buy, do nothing — with five-year costs, expected savings in support time and the key assumption (30 % fewer calls). A sensitivity check shows that the investment still pays off at 15 %. The management board approves the "buy" option with a review after six months.
+Daniel proposes a customer portal. Today support handles 20,000 calls a year at about 5 euros each (100,000 euros). Buying the portal costs 30,000 euros once plus 12,000 euros a year: 90,000 euros over five years. Each 1 % fewer calls is worth 5,000 euros over that time, so the **switching value** is a reduction of 18 %.
+
+His assumption of 30 % gives 150,000 euros of savings. The board asks how sure he is, and whether the saved time will really cut costs. It approves a pilot with a review after six months. (The example does not discount future amounts.)
 
 ## Key takeaways
 
-- Few, goal-linked, precisely defined and balanced KPIs.
-- Business case: costs, benefits, assumptions, risks, alternatives (incl. do nothing).
-- Positive contribution margins cover fixed costs; check before cutting products.
+- KPIs steer behaviour; look for distortions.
+- Compare with business as usual and show the switching value.
+- Check contribution margins and avoidable fixed costs before cutting a product.
 - Plan the cash effects of growth.

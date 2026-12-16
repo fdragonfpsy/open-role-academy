@@ -5,286 +5,358 @@ items:
     difficulty: 880
     type: single
     stem:
-      en: "A company sells goods worth 500,000 euros in a year. Its costs are 460,000 euros. Which statement is correct?"
-      de: "Ein Unternehmen verkauft in einem Jahr Waren im Wert von 500.000 Euro. Seine Kosten betragen 460.000 Euro. Welche Aussage ist richtig?"
+      en: "A shop sold goods for 80,000 euros this quarter. Rent, salaries and goods cost 86,000 euros. How do you describe the result?"
+      de: "Ein Laden hat in diesem Quartal Waren für 80.000 Euro verkauft. Miete, Gehälter und Waren kosteten 86.000 Euro. Wie beschreibst du das Ergebnis?"
     options:
-      - en: "Revenue is 500,000 euros and profit is 40,000 euros"
-        de: "Der Umsatz beträgt 500.000 Euro, der Gewinn 40.000 Euro"
+      - en: "A loss of 6,000 euros, because the costs exceed the revenue"
+        de: "Ein Verlust von 6.000 Euro, weil die Kosten den Umsatz übersteigen"
         correct: true
-      - en: "Profit is 500,000 euros, because profit is what customers pay for the goods sold"
-        de: "Der Gewinn beträgt 500.000 Euro, denn Gewinn ist das, was Kundschaft für die verkauften Waren bezahlt"
+      - en: "A profit of 80,000 euros, because that is what customers paid"
+        de: "Ein Gewinn von 80.000 Euro, weil die Kundschaft so viel bezahlt hat"
         correct: false
-      - en: "Revenue is 40,000 euros, because revenue is what remains after the costs are deducted"
-        de: "Der Umsatz beträgt 40.000 Euro, denn Umsatz ist das, was nach Abzug der Kosten übrig bleibt"
+      - en: "A revenue of 6,000 euros, because that is the difference to the costs"
+        de: "Ein Umsatz von 6.000 Euro, weil das die Differenz zu den Kosten ist"
         correct: false
-      - en: "Profit is 960,000 euros"
-        de: "Der Gewinn beträgt 960.000 Euro"
+      - en: "A profit of 6,000 euros, because the shop sold goods successfully"
+        de: "Ein Gewinn von 6.000 Euro, weil der Laden erfolgreich Waren verkauft hat"
         correct: false
     explanation:
-      en: "Revenue (sales) is what customers pay; profit is what remains after deducting costs: 500,000 − 460,000 = 40,000 euros. High revenue does not automatically mean high profit."
-      de: "Umsatz ist, was Kundinnen und Kunden bezahlen; Gewinn ist, was nach Abzug der Kosten übrig bleibt: 500.000 − 460.000 = 40.000 Euro. Hoher Umsatz bedeutet nicht automatisch hohen Gewinn."
-    source: https://en.wikipedia.org/wiki/Income_statement
+      en: "Profit or loss is revenue minus costs: 80,000 − 86,000 = −6,000 euros. Revenue is the whole amount earned from sales, not what remains. Selling a lot does not guarantee a profit."
+      de: "Gewinn oder Verlust ist Umsatz minus Kosten: 80.000 − 86.000 = −6.000 Euro. Umsatz ist der gesamte Verkaufserlös, nicht das, was übrig bleibt. Viel zu verkaufen garantiert keinen Gewinn."
+    source: https://www.existenzgruendungsportal.de/SharedDocs/Expertenforum_Unterseiten/Unternehmenssteuerung/Unternehmenszahlen-auswerten-Controlling/Controlling-zu-Umsatz-Kosten-Gewinn/inhalt
   - id: bff-f-fixed-variable
     level: foundation
     difficulty: 930
     type: multi
     stem:
-      en: "A bakery wants to know which of its costs are variable, i.e. change with the number of loaves baked. Which are variable costs?"
-      de: "Eine Bäckerei möchte wissen, welche ihrer Kosten variabel sind, sich also mit der Zahl der gebackenen Brote ändern. Welche sind variable Kosten?"
+      en: "A bakery wants to know which costs change with the number of loaves it bakes. Which of these are variable costs?"
+      de: "Eine Bäckerei will wissen, welche Kosten sich mit der Zahl der gebackenen Brote ändern. Welche davon sind variable Kosten?"
     options:
       - en: "Flour and other ingredients"
         de: "Mehl und andere Zutaten"
         correct: true
-      - en: "Packaging for each loaf"
-        de: "Verpackung für jedes Brot"
+      - en: "A paper bag for each loaf sold"
+        de: "Eine Papiertüte für jedes verkaufte Brot"
         correct: true
-      - en: "Monthly rent for the shop"
-        de: "Monatliche Miete für den Laden"
+      - en: "The monthly rent for the shop"
+        de: "Die monatliche Ladenmiete"
         correct: false
-      - en: "Insurance for the building"
-        de: "Versicherung für das Gebäude"
+      - en: "The yearly building insurance"
+        de: "Die jährliche Gebäudeversicherung"
         correct: false
     explanation:
-      en: "Variable costs rise and fall with output (ingredients, packaging). Fixed costs such as rent and insurance stay the same in the short term, whether the bakery bakes 100 or 1,000 loaves."
-      de: "Variable Kosten steigen und sinken mit der Menge (Zutaten, Verpackung). Fixkosten wie Miete und Versicherung bleiben kurzfristig gleich – egal, ob die Bäckerei 100 oder 1.000 Brote backt."
-    source: https://en.wikipedia.org/wiki/Contribution_margin
+      en: "Ingredients and packaging rise and fall with output, so they are variable. Rent and insurance do not change in total in the short term, whether the bakery bakes 100 or 1,000 loaves."
+      de: "Zutaten und Verpackung steigen und sinken mit der Menge, sind also variabel. Miete und Versicherung ändern sich kurzfristig in der Summe nicht, egal ob 100 oder 1.000 Brote gebacken werden."
+    source: https://openstax.org/books/principles-managerial-accounting/pages/2-2-identify-and-apply-basic-cost-behavior-patterns
+  - id: bff-f-relevant-range
+    level: foundation
+    difficulty: 960
+    type: single
+    stem:
+      en: "A workshop pays a fixed rent. Orders are about to double and a second hall will be needed. What happens to the \"fixed\" rent?"
+      de: "Eine Werkstatt zahlt eine feste Miete. Die Aufträge verdoppeln sich bald, und eine zweite Halle wird nötig. Was passiert mit der „fixen“ Miete?"
+    options:
+      - en: "It rises, because a fixed cost holds only within a range of activity"
+        de: "Sie steigt, weil Fixkosten nur in einem Auslastungsbereich gleich bleiben"
+        correct: true
+      - en: "It stays the same, since rent is a fixed cost by definition"
+        de: "Sie bleibt gleich, denn Miete ist per Definition ein Fixkostenposten"
+        correct: false
+      - en: "It turns into a cost that rises with each single order"
+        de: "Sie wird zu Kosten, die mit jedem einzelnen Auftrag steigen"
+        correct: false
+      - en: "It falls per month, because more orders share the first hall"
+        de: "Sie sinkt pro Monat, weil mehr Aufträge die erste Halle teilen"
+        correct: false
+    explanation:
+      en: "Fixed costs stay unchanged only within the relevant range. Beyond it, for example when a second hall is rented, the total jumps to a new level. It still does not move with every single order."
+      de: "Fixkosten bleiben nur im relevanten Bereich gleich. Darüber hinaus, etwa mit einer zweiten Halle, springt die Summe auf ein neues Niveau. Sie bewegt sich trotzdem nicht mit jedem einzelnen Auftrag."
+    source: https://openstax.org/books/principles-managerial-accounting/pages/2-2-identify-and-apply-basic-cost-behavior-patterns
   - id: bff-f-budget
     level: foundation
     difficulty: 990
     type: single
     stem:
-      en: "What is the main purpose of a department budget?"
-      de: "Was ist der Hauptzweck eines Abteilungsbudgets?"
+      en: "Halfway through the year your team has spent much more on travel than budgeted. What is a sensible first step?"
+      de: "Zur Jahresmitte hat dein Team deutlich mehr für Reisen ausgegeben als geplant. Was ist ein sinnvoller erster Schritt?"
     options:
-      - en: "To plan and control how much money may be spent on what in a period"
-        de: "Planen und steuern, wie viel Geld in einem Zeitraum wofür ausgegeben werden darf"
+      - en: "Compare the plan assumptions with what actually happened"
+        de: "Die Planannahmen mit dem vergleichen, was wirklich passiert ist"
         correct: true
-      - en: "To record every payment after it has happened, without a plan"
-        de: "Jede Zahlung nachträglich zu erfassen, ohne Plan"
+      - en: "Conclude that someone on the team broke the rules"
+        de: "Daraus schließen, dass jemand im Team gegen Regeln verstoßen hat"
         correct: false
-      - en: "To calculate employees' taxes"
-        de: "Die Steuern der Beschäftigten zu berechnen"
+      - en: "Delete the travel line, since the budget failed anyway"
+        de: "Den Reiseposten streichen, weil das Budget ohnehin gescheitert ist"
         correct: false
-      - en: "To set product prices for customers"
-        de: "Die Preise für Kundinnen und Kunden festzulegen"
+      - en: "Wait until December, because budgets are checked yearly"
+        de: "Bis Dezember warten, weil Budgets jährlich geprüft werden"
         correct: false
     explanation:
-      en: "A budget is a financial plan for a period. Comparing actual spending with the budget (plan versus actual) shows early where action is needed."
-      de: "Ein Budget ist ein Finanzplan für einen Zeitraum. Der Vergleich der tatsächlichen Ausgaben mit dem Budget (Plan-Ist-Vergleich) zeigt früh, wo gehandelt werden muss."
-    source: https://en.wikipedia.org/wiki/Budget
+      en: "A plan-versus-actual difference is a signal to look closer. Perhaps there were more customer visits than planned, or prices rose. Blame, deleting the line or waiting would not tell you why."
+      de: "Eine Abweichung zwischen Plan und Ist ist ein Signal, genauer hinzusehen. Vielleicht gab es mehr Kundenbesuche als geplant oder die Preise sind gestiegen. Schuldzuweisung, Streichen oder Warten erklären nichts."
+    source: https://openstax.org/books/principles-managerial-accounting/pages/7-1-describe-how-and-why-managers-use-budgets
   - id: bff-f-own-contribution
     level: foundation
     difficulty: 1040
     type: single
     stem:
-      en: "You work in customer service. How does your work most directly affect the company's financial result?"
-      de: "Du arbeitest im Kundenservice. Wie beeinflusst deine Arbeit das finanzielle Ergebnis des Unternehmens am direktesten?"
+      en: "A new self-service page saves your support team 20 hours a month. When does this improve the financial result?"
+      de: "Eine neue Selbsthilfe-Seite spart deinem Support-Team 20 Stunden im Monat. Wann verbessert das das finanzielle Ergebnis?"
     options:
-      - en: "Satisfied customers buy again and cancel less, which protects revenue; efficient handling keeps costs down"
-        de: "Zufriedene Kundschaft kauft wieder und kündigt seltener, das sichert Umsatz; effiziente Bearbeitung hält die Kosten niedrig"
+      - en: "When the hours reduce spending or create extra value"
+        de: "Wenn die Stunden Ausgaben senken oder zusätzlichen Wert schaffen"
         correct: true
-      - en: "Not at all — only sales affects the result, because customer service only causes costs and never protects revenue"
-        de: "Gar nicht – nur der Vertrieb beeinflusst das Ergebnis, weil der Kundenservice nur Kosten verursacht und nie Umsatz sichert"
+      - en: "As soon as the page is online, since time is money"
+        de: "Sobald die Seite online ist, denn Zeit ist schließlich Geld"
         correct: false
-      - en: "Only through the price of the office furniture"
-        de: "Nur über den Preis der Büromöbel"
+      - en: "When the team reports the saved hours in its statistics"
+        de: "Wenn das Team die gesparten Stunden in seiner Statistik ausweist"
         correct: false
-      - en: "Only if you work overtime"
-        de: "Nur, wenn du Überstunden machst"
+      - en: "Not before the company raises the price of its products"
+        de: "Erst wenn das Unternehmen seine Produktpreise erhöht"
         correct: false
     explanation:
-      en: "Every role affects revenue, costs or both. Understanding this link helps you prioritise and explain the value of your work."
-      de: "Jede Rolle beeinflusst Umsatz, Kosten oder beides. Wer diesen Zusammenhang versteht, kann besser priorisieren und den Wert der eigenen Arbeit erklären."
-    source: https://en.wikipedia.org/wiki/Income_statement
+      en: "Salaries do not fall just because calls fall. The benefit appears when the time avoids overtime or extra hiring, or is used for work that keeps or wins revenue. Reporting hours alone changes nothing."
+      de: "Gehälter sinken nicht, nur weil Anrufe wegfallen. Der Nutzen entsteht, wenn die Zeit Überstunden oder Neueinstellungen erspart oder für Arbeit genutzt wird, die Umsatz sichert oder bringt. Stunden auszuweisen ändert nichts."
+    source: https://openstax.org/books/principles-managerial-accounting/pages/7-1-describe-how-and-why-managers-use-budgets
   - id: bff-p-statements
     level: practitioner
-    difficulty: 1170
+    difficulty: 1150
     type: single
     stem:
-      en: "What is the difference between the income statement and the balance sheet?"
-      de: "Was ist der Unterschied zwischen Gewinn- und Verlustrechnung und Bilanz?"
+      en: "A colleague asks where to see how much the company owed on 31 December. Which statement do you open?"
+      de: "Eine Kollegin fragt, wo sie sieht, wie hoch die Schulden am 31. Dezember waren. Welchen Bericht öffnest du?"
     options:
-      - en: "The income statement shows income and expenses over a period; the balance sheet shows assets, liabilities and equity at a point in time"
-        de: "Die GuV zeigt Erträge und Aufwendungen über einen Zeitraum; die Bilanz zeigt Vermögen, Schulden und Eigenkapital zu einem Stichtag"
+      - en: "The balance sheet, which shows the position on a date"
+        de: "Die Bilanz, die die Lage an einem Stichtag zeigt"
         correct: true
-      - en: "Both show exactly the same figures in a different layout"
-        de: "Beide zeigen genau dieselben Zahlen in anderem Layout"
+      - en: "The income statement, which shows expenses of the year"
+        de: "Die GuV, die die Aufwendungen des Jahres zeigt"
         correct: false
-      - en: "The balance sheet only lists the bank balance"
-        de: "Die Bilanz listet nur den Kontostand"
+      - en: "The sales budget, which shows the planned revenue"
+        de: "Das Umsatzbudget, das den geplanten Erlös zeigt"
         correct: false
-      - en: "The income statement is only needed for tax purposes and the balance sheet only for banks, so ordinary managers and team leads never need to read either of them"
-        de: "Die GuV braucht man nur für Steuern und die Bilanz nur für Banken, deshalb müssen normale Führungskräfte und Teamleitungen keine von beiden jemals lesen"
+      - en: "The liquidity plan, which shows expected future payments"
+        de: "Den Liquiditätsplan, der erwartete Zahlungen zeigt"
         correct: false
     explanation:
-      en: "The income statement is a period view (how much profit or loss?), the balance sheet a snapshot (what does the company own and owe on the reporting date?)."
-      de: "Die GuV ist eine Zeitraumbetrachtung (wie viel Gewinn oder Verlust?), die Bilanz eine Momentaufnahme (was besitzt und schuldet das Unternehmen am Stichtag?)."
-    source: https://en.wikipedia.org/wiki/Balance_sheet
+      en: "Debts at a closing date are balance sheet items. The income statement covers a period, a budget is a plan, and a liquidity plan looks ahead at payments."
+      de: "Schulden zu einem Stichtag stehen in der Bilanz. Die GuV erfasst einen Zeitraum, ein Budget ist ein Plan, und ein Liquiditätsplan schaut auf kommende Zahlungen."
+    source: https://www.gesetze-im-internet.de/hgb/__242.html
   - id: bff-p-balance-equation
     level: practitioner
-    difficulty: 1230
+    difficulty: 1190
     type: single
     stem:
-      en: "A company has assets of 2 million euros and liabilities of 1.4 million euros. How high is its equity?"
-      de: "Ein Unternehmen hat ein Vermögen von 2 Mio. Euro und Schulden von 1,4 Mio. Euro. Wie hoch ist sein Eigenkapital?"
+      en: "A company has assets of 3 million euros and equity of 1.1 million euros. How high are its liabilities?"
+      de: "Ein Unternehmen hat ein Vermögen von 3 Mio. Euro und Eigenkapital von 1,1 Mio. Euro. Wie hoch sind seine Schulden?"
     options:
-      - en: "0.6 million euros"
-        de: "0,6 Mio. Euro"
+      - en: "1.9 million euros"
+        de: "1,9 Mio. Euro"
         correct: true
-      - en: "3.4 million euros"
-        de: "3,4 Mio. Euro"
+      - en: "4.1 million euros"
+        de: "4,1 Mio. Euro"
         correct: false
-      - en: "1.4 million euros"
-        de: "1,4 Mio. Euro"
+      - en: "1.1 million euros"
+        de: "1,1 Mio. Euro"
         correct: false
-      - en: "2 million euros"
-        de: "2 Mio. Euro"
+      - en: "3.0 million euros"
+        de: "3,0 Mio. Euro"
         correct: false
     explanation:
-      en: "The balance sheet always balances: assets = liabilities + equity. Equity = 2.0 − 1.4 = 0.6 million euros."
-      de: "Die Bilanz ist immer ausgeglichen: Vermögen = Schulden + Eigenkapital. Eigenkapital = 2,0 − 1,4 = 0,6 Mio. Euro."
-    source: https://en.wikipedia.org/wiki/Balance_sheet
+      en: "Assets = liabilities + equity, so liabilities = 3.0 − 1.1 = 1.9 million euros. Adding the two figures (4.1) breaks the equation."
+      de: "Vermögen = Schulden + Eigenkapital, also Schulden = 3,0 − 1,1 = 1,9 Mio. Euro. Die beiden Zahlen zu addieren (4,1) verletzt die Gleichung."
+    source: https://www.gesetze-im-internet.de/hgb/__242.html
   - id: bff-p-contribution-margin
     level: practitioner
-    difficulty: 1280
+    difficulty: 1240
     type: single
     stem:
-      en: "A product sells for 50 euros; its variable costs are 30 euros per unit. Fixed costs are 40,000 euros per year. How many units must be sold to break even?"
-      de: "Ein Produkt kostet 50 Euro; seine variablen Kosten betragen 30 Euro pro Stück. Die Fixkosten liegen bei 40.000 Euro pro Jahr. Wie viele Stück müssen verkauft werden, um die Gewinnschwelle zu erreichen?"
+      en: "A course sells for 300 euros. Variable costs are 120 euros per participant, fixed costs 9,000 euros. How many participants are needed to break even?"
+      de: "Ein Kurs kostet 300 Euro. Die variablen Kosten betragen 120 Euro je Teilnahme, die Fixkosten 9.000 Euro. Wie viele Teilnahmen braucht es bis zur Gewinnschwelle?"
     options:
-      - en: "2,000 units"
-        de: "2.000 Stück"
+      - en: "50 participants"
+        de: "50 Teilnahmen"
         correct: true
-      - en: "800 units"
-        de: "800 Stück"
+      - en: "30 participants"
+        de: "30 Teilnahmen"
         correct: false
-      - en: "1,333 units"
-        de: "1.333 Stück"
+      - en: "75 participants"
+        de: "75 Teilnahmen"
         correct: false
-      - en: "4,000 units"
-        de: "4.000 Stück"
+      - en: "22 participants"
+        de: "22 Teilnahmen"
         correct: false
     explanation:
-      en: "Contribution margin per unit = 50 − 30 = 20 euros. Break-even quantity = fixed costs / contribution margin = 40,000 / 20 = 2,000 units."
-      de: "Deckungsbeitrag pro Stück = 50 − 30 = 20 Euro. Break-even-Menge = Fixkosten / Deckungsbeitrag = 40.000 / 20 = 2.000 Stück."
-    source: https://en.wikipedia.org/wiki/Contribution_margin
+      en: "Contribution margin = 300 − 120 = 180 euros; 9,000 / 180 = 50. Dividing by the price (30) or by the variable costs (75) ignores what each sale really contributes."
+      de: "Deckungsbeitrag = 300 − 120 = 180 Euro; 9.000 / 180 = 50. Die Fixkosten durch den Preis (30) oder durch die variablen Kosten (75) zu teilen, übersieht, was jeder Verkauf wirklich beiträgt."
+    source: https://openstax.org/books/principles-managerial-accounting/pages/3-2-calculate-a-break-even-point-in-units-and-dollars
+  - id: bff-p-assumptions
+    level: practitioner
+    difficulty: 1290
+    type: multi
+    stem:
+      en: "You calculated a break-even quantity with one price and one variable cost per unit. Which situations weaken the result?"
+      de: "Du hast eine Break-even-Menge mit einem Preis und einem variablen Stückkostensatz berechnet. Welche Situationen schwächen das Ergebnis?"
+    options:
+      - en: "Large orders get a volume discount on the price"
+        de: "Großbestellungen erhalten einen Mengenrabatt auf den Preis"
+        correct: true
+      - en: "Material gets cheaper per unit above a certain volume"
+        de: "Material wird ab einer Menge je Stück günstiger"
+        correct: true
+      - en: "Three products with different margins sell in shifting shares"
+        de: "Drei Produkte mit verschiedenen Margen verkaufen sich in wechselnden Anteilen"
+        correct: true
+      - en: "The fixed rent is paid monthly instead of yearly"
+        de: "Die feste Miete wird monatlich statt jährlich bezahlt"
+        correct: false
+    explanation:
+      en: "The simple formula assumes a constant price, linear costs and a constant sales mix. Discounts, cheaper material and a shifting mix break these assumptions. Paying the same rent in instalments does not change the yearly fixed cost."
+      de: "Die einfache Formel setzt einen konstanten Preis, lineare Kosten und einen gleichbleibenden Verkaufsmix voraus. Rabatte, günstigeres Material und ein wechselnder Mix verletzen das. Dieselbe Miete in Raten zu zahlen, ändert die jährlichen Fixkosten nicht."
+    source: https://openstax.org/books/principles-managerial-accounting/pages/3-2-calculate-a-break-even-point-in-units-and-dollars
   - id: bff-p-profit-vs-cash
     level: practitioner
-    difficulty: 1330
+    difficulty: 1340
     type: single
     stem:
-      en: "A company reports a profit but cannot pay its suppliers on time. What is a plausible explanation?"
-      de: "Ein Unternehmen weist einen Gewinn aus, kann aber seine Lieferanten nicht pünktlich bezahlen. Was ist eine plausible Erklärung?"
+      en: "A company shows a profit but cannot pay a supplier on time. Which explanation fits best?"
+      de: "Ein Unternehmen weist einen Gewinn aus, kann aber eine Lieferantenrechnung nicht pünktlich zahlen. Welche Erklärung passt am besten?"
     options:
-      - en: "Customers pay their invoices late, so cash comes in after the sales have already been recorded as revenue"
-        de: "Kundinnen und Kunden zahlen ihre Rechnungen spät, sodass Geld erst eingeht, nachdem die Verkäufe schon als Umsatz gebucht wurden"
+      - en: "Sales are recorded as income before customers have paid"
+        de: "Verkäufe zählen als Ertrag, bevor die Kundschaft gezahlt hat"
         correct: true
-      - en: "Profit and cash are always identical, so this cannot happen"
-        de: "Gewinn und Zahlungsmittel sind immer identisch, das kann also nicht passieren"
+      - en: "Profit and cash are the same, so the report must be wrong"
+        de: "Gewinn und Geld sind dasselbe, also muss der Bericht falsch sein"
         correct: false
-      - en: "The company has too much cash in the bank"
-        de: "Das Unternehmen hat zu viel Geld auf der Bank"
+      - en: "Depreciation takes money out of the bank account every year"
+        de: "Abschreibungen ziehen jedes Jahr Geld vom Bankkonto ab"
         correct: false
-      - en: "Profit is calculated without considering any costs"
-        de: "Der Gewinn wird ohne Berücksichtigung von Kosten berechnet"
+      - en: "Equity is paid out to suppliers when a profit is reported"
+        de: "Bei einem Gewinn wird das Eigenkapital an Lieferanten ausgezahlt"
         correct: false
     explanation:
-      en: "Profit and cash flow differ in timing. Sales on credit raise profit before cash arrives. Liquidity — being able to pay bills when due — must therefore be managed separately."
-      de: "Gewinn und Zahlungsströme unterscheiden sich zeitlich. Verkäufe auf Rechnung erhöhen den Gewinn, bevor Geld eingeht. Liquidität – Rechnungen bei Fälligkeit bezahlen zu können – muss deshalb eigens gesteuert werden."
-    source: https://en.wikipedia.org/wiki/Cash_flow
+      en: "Income counts in the year it relates to, not when money arrives (§ 252 HGB in Germany). Depreciation is an expense without a payment in that year, and equity is not a pot that pays suppliers."
+      de: "Erträge zählen in dem Jahr, das sie betreffen, nicht beim Geldeingang (in Deutschland § 252 HGB). Abschreibungen sind Aufwand ohne Zahlung im selben Jahr, und Eigenkapital ist kein Topf, aus dem Lieferanten bezahlt werden."
+    source: https://www.gesetze-im-internet.de/hgb/__252.html
   - id: bff-a-kpi-design
     level: advanced
-    difficulty: 1480
-    type: multi
-    stem:
-      en: "You introduce KPIs for your department. Which practices make them useful?"
-      de: "Du führst Kennzahlen (KPIs) für deine Abteilung ein. Welche Vorgehensweisen machen sie nützlich?"
-    options:
-      - en: "Link each KPI to a clear goal and define exactly how it is calculated"
-        de: "Jede Kennzahl mit einem klaren Ziel verknüpfen und genau definieren, wie sie berechnet wird"
-        correct: true
-      - en: "Use few KPIs and combine speed measures with quality measures"
-        de: "Wenige Kennzahlen nutzen und Geschwindigkeits- mit Qualitätskennzahlen kombinieren"
-        correct: true
-      - en: "Review regularly whether a KPI still drives the right behaviour"
-        de: "Regelmäßig prüfen, ob eine Kennzahl noch das richtige Verhalten fördert"
-        correct: true
-      - en: "Measure as many things as possible, so nothing is missed"
-        de: "Möglichst viel messen, damit nichts übersehen wird"
-        correct: false
-    explanation:
-      en: "Good KPIs are tied to goals, precisely defined and few. A single measure such as \"tickets closed per hour\" can be gamed at the expense of quality — balancing measures and regular reviews prevent that."
-      de: "Gute Kennzahlen sind an Ziele gebunden, präzise definiert und wenige. Eine einzelne Kennzahl wie „geschlossene Tickets pro Stunde“ lässt sich auf Kosten der Qualität optimieren – ausgleichende Kennzahlen und regelmäßige Überprüfung verhindern das."
-    source: https://en.wikipedia.org/wiki/Performance_indicator
-  - id: bff-a-drop-product
-    level: advanced
-    difficulty: 1530
+    difficulty: 1470
     type: single
     stem:
-      en: "A product line shows a loss after fixed costs are allocated to it, but it has a positive contribution margin. The fixed costs would remain if the product were dropped. What follows in the short term?"
-      de: "Eine Produktlinie zeigt nach Zuordnung der Fixkosten einen Verlust, hat aber einen positiven Deckungsbeitrag. Die Fixkosten blieben bestehen, wenn das Produkt eingestellt würde. Was folgt kurzfristig?"
+      en: "Your support team is measured only on tickets closed per hour. The number rises, and so do reopened tickets. What do you do?"
+      de: "Dein Support-Team wird nur an geschlossenen Tickets pro Stunde gemessen. Die Zahl steigt, die wiedereröffneten Tickets auch. Was tust du?"
     options:
-      - en: "Dropping it would reduce total profit, because its contribution margin helps to cover fixed costs"
-        de: "Die Einstellung würde den Gesamtgewinn verringern, weil ihr Deckungsbeitrag hilft, die Fixkosten zu decken"
+      - en: "Add a quality measure and ask the team how the target distorts work"
+        de: "Eine Qualitätskennzahl ergänzen und das Team fragen, wie das Ziel die Arbeit verzerrt"
         correct: true
-      - en: "Dropping it always increases profit, because a product that shows a loss after cost allocation must be destroying value"
-        de: "Die Einstellung erhöht immer den Gewinn, weil ein Produkt, das nach der Kostenzuordnung einen Verlust zeigt, Wert vernichten muss"
+      - en: "Raise the target, so that the team works through the backlog faster"
+        de: "Das Ziel anheben, damit das Team den Rückstand schneller abarbeitet"
         correct: false
-      - en: "Contribution margins are irrelevant for such decisions"
-        de: "Deckungsbeiträge sind für solche Entscheidungen irrelevant"
+      - en: "Stop measuring, since measurement tends to distort behaviour"
+        de: "Das Messen beenden, weil Messungen das Verhalten eher verzerren"
         correct: false
-      - en: "The product should be sold below its variable costs to grow volume"
-        de: "Das Produkt sollte unter seinen variablen Kosten verkauft werden, um Menge zu gewinnen"
+      - en: "Keep the target and count each reopened ticket as a new success"
+        de: "Das Ziel behalten und jedes wiedereröffnete Ticket als neuen Erfolg zählen"
         correct: false
     explanation:
-      en: "If fixed costs do not disappear, every product with a positive contribution margin improves the overall result in the short term. Long-term decisions also consider whether fixed costs can be reduced."
-      de: "Wenn Fixkosten nicht wegfallen, verbessert jedes Produkt mit positivem Deckungsbeitrag kurzfristig das Gesamtergebnis. Langfristige Entscheidungen berücksichtigen zusätzlich, ob sich Fixkosten abbauen lassen."
-    source: https://en.wikipedia.org/wiki/Contribution_margin
+      en: "The pattern suggests measure fixation or gaming: tickets are closed too early. A paired quality measure and the team's view target the cause. A higher target or counting reopened tickets rewards it; giving up measurement loses the information."
+      de: "Das Muster spricht für Kennzahlfixierung oder Austricksen: Tickets werden zu früh geschlossen. Eine gekoppelte Qualitätskennzahl und die Sicht des Teams setzen an der Ursache an. Ein höheres Ziel oder das Mitzählen belohnt sie; auf Messung zu verzichten, verliert die Information."
+    source: https://link.springer.com/article/10.1186/s12913-022-08032-z
   - id: bff-a-business-case
     level: advanced
-    difficulty: 1590
-    type: multi
+    difficulty: 1520
+    type: single
     stem:
-      en: "You prepare a business case for new software. What should it contain to support a sound decision?"
-      de: "Du erstellst einen Business Case für eine neue Software. Was sollte er enthalten, um eine fundierte Entscheidung zu ermöglichen?"
+      en: "A tool costs 20,000 euros once and 6,000 euros a year. Over 4 years, each 1 % of time saved is worth 2,000 euros. What is the switching value?"
+      de: "Ein Werkzeug kostet 20.000 Euro einmalig und 6.000 Euro jährlich. Über 4 Jahre ist jedes Prozent Zeitersparnis 2.000 Euro wert. Wo liegt der Schwellenwert?"
     options:
-      - en: "One-off and recurring costs, including internal effort"
-        de: "Einmalige und laufende Kosten, einschließlich interner Aufwände"
+      - en: "22 % time saved"
+        de: "22 % Zeitersparnis"
         correct: true
-      - en: "Expected benefits with the assumptions behind them"
-        de: "Erwarteten Nutzen mit den zugrunde liegenden Annahmen"
-        correct: true
-      - en: "Risks and alternatives, including \"do nothing\""
-        de: "Risiken und Alternativen, einschließlich „nichts tun“"
-        correct: true
-      - en: "Only the vendor's marketing figures"
-        de: "Nur die Marketingzahlen des Anbieters"
+      - en: "13 % time saved"
+        de: "13 % Zeitersparnis"
+        correct: false
+      - en: "10 % time saved"
+        de: "10 % Zeitersparnis"
+        correct: false
+      - en: "26 % time saved"
+        de: "26 % Zeitersparnis"
         correct: false
     explanation:
-      en: "A business case compares costs, benefits and risks of options, and makes assumptions transparent so they can be challenged. Including the \"do nothing\" option shows what the decision really changes."
-      de: "Ein Business Case vergleicht Kosten, Nutzen und Risiken von Optionen und macht Annahmen transparent, damit sie hinterfragt werden können. Die Option „nichts tun“ zeigt, was die Entscheidung wirklich verändert."
-    source: https://en.wikipedia.org/wiki/Business_case
+      en: "Costs over four years are 20,000 + 4 × 6,000 = 44,000 euros; 44,000 / 2,000 = 22 %. 10 % covers the one-off cost alone and 13 % adds just one year of running costs. Amounts are not discounted here."
+      de: "Die Kosten über vier Jahre sind 20.000 + 4 × 6.000 = 44.000 Euro; 44.000 / 2.000 = 22 %. 10 % deckt allein die Einmalkosten, 13 % rechnet nur ein Jahr laufende Kosten dazu. Die Beträge werden hier nicht abgezinst."
+    source: https://www.gov.uk/government/publications/the-green-book-appraisal-and-evaluation-in-central-government/the-green-book-2026
+  - id: bff-a-baseline
+    level: advanced
+    difficulty: 1550
+    type: single
+    stem:
+      en: "A proposal compares \"new system\" with \"no costs at all\" if nothing changes. The old system needs rising repair spending. What is the fix?"
+      de: "Ein Vorschlag vergleicht „neues System“ mit „gar keine Kosten“, falls sich nichts ändert. Das alte System braucht aber steigende Reparaturausgaben. Was ist zu korrigieren?"
+    options:
+      - en: "Model business as usual with its real costs and risks as the benchmark"
+        de: "„Weiter wie bisher“ mit echten Kosten und Risiken als Vergleichsbasis abbilden"
+        correct: true
+      - en: "Remove the comparison, because the old system will be replaced anyway"
+        de: "Den Vergleich streichen, weil das alte System ohnehin ersetzt wird"
+        correct: false
+      - en: "Keep the zero baseline, since it shows the full price of the new system"
+        de: "Die Nullbasis behalten, weil sie den vollen Preis des neuen Systems zeigt"
+        correct: false
+      - en: "Add the repair costs to the new system to make the estimate cautious"
+        de: "Die Reparaturkosten dem neuen System zuschlagen, um vorsichtig zu schätzen"
+        correct: false
+    explanation:
+      en: "Carrying on as now has costs and risks of its own. Without them the comparison is distorted against change. Adding repair costs to the new system puts them on the wrong side."
+      de: "Weiterzumachen wie bisher hat eigene Kosten und Risiken. Ohne sie ist der Vergleich zulasten der Veränderung verzerrt. Die Reparaturkosten dem neuen System zuzuschlagen, bucht sie auf der falschen Seite."
+    source: https://www.gov.uk/government/publications/the-green-book-appraisal-and-evaluation-in-central-government/the-green-book-2026
+  - id: bff-a-drop-product
+    level: advanced
+    difficulty: 1580
+    type: single
+    stem:
+      en: "A line has revenue of 90,000 euros, variable costs of 70,000 and allocated fixed costs of 30,000, of which 5,000 would end if it were dropped. What is the short-term effect of dropping it?"
+      de: "Eine Linie hat 90.000 Euro Umsatz, 70.000 Euro variable Kosten und 30.000 Euro zugeordnete Fixkosten, von denen 5.000 Euro bei Einstellung wegfielen. Wie wirkt die Einstellung kurzfristig?"
+    options:
+      - en: "The overall result falls by 15,000 euros"
+        de: "Das Gesamtergebnis sinkt um 15.000 Euro"
+        correct: true
+      - en: "The overall result rises by 10,000 euros"
+        de: "Das Gesamtergebnis steigt um 10.000 Euro"
+        correct: false
+      - en: "The overall result falls by 20,000 euros"
+        de: "Das Gesamtergebnis sinkt um 20.000 Euro"
+        correct: false
+      - en: "The overall result rises by 5,000 euros"
+        de: "Das Gesamtergebnis steigt um 5.000 Euro"
+        correct: false
+    explanation:
+      en: "Dropping the line loses its contribution margin of 20,000 euros and saves 5,000 of fixed costs: −15,000. The reported loss of 10,000 comes from allocated fixed costs that would mostly remain."
+      de: "Die Einstellung verliert den Deckungsbeitrag von 20.000 Euro und spart 5.000 Euro Fixkosten: −15.000. Der ausgewiesene Verlust von 10.000 Euro stammt aus zugeordneten Fixkosten, die größtenteils bleiben."
+    source: https://www.existenzgruendungsportal.de/SharedDocs/Expertenforum_Unterseiten/Unternehmenssteuerung/Unternehmenszahlen-auswerten-Controlling/Controlling-zu-Umsatz-Kosten-Gewinn/inhalt
   - id: bff-a-working-capital
     level: advanced
     difficulty: 1640
     type: single
     stem:
-      en: "Sales grow strongly, customers get 60 days to pay, and suppliers must be paid within 14 days. What risk should management watch?"
-      de: "Der Umsatz wächst stark, Kundinnen und Kunden haben 60 Tage Zahlungsziel, Lieferanten müssen innerhalb von 14 Tagen bezahlt werden. Welches Risiko sollte das Management beobachten?"
+      en: "A new order brings 100,000 euros; the customer pays after 60 days. Material costs 60,000 euros, payable after 14 days. What must the liquidity plan show?"
+      de: "Ein neuer Auftrag bringt 100.000 Euro; bezahlt wird nach 60 Tagen. Das Material kostet 60.000 Euro, fällig nach 14 Tagen. Was muss der Liquiditätsplan zeigen?"
     options:
-      - en: "A liquidity squeeze: growth ties up more and more cash in receivables before money comes in"
-        de: "Einen Liquiditätsengpass: Wachstum bindet immer mehr Geld in Forderungen, bevor Zahlungen eingehen"
+      - en: "A gap of 60,000 euros to finance from day 14 to day 60"
+        de: "Eine Lücke von 60.000 Euro, die von Tag 14 bis Tag 60 zu finanzieren ist"
         correct: true
-      - en: "Too much cash, because sales are growing"
-        de: "Zu viel Liquidität, weil der Umsatz wächst"
+      - en: "A surplus of 40,000 euros from day 14, as the order is profitable"
+        de: "Einen Überschuss von 40.000 Euro ab Tag 14, weil der Auftrag profitabel ist"
         correct: false
-      - en: "No risk, because every additional sale brings cash into the company and therefore always improves liquidity"
-        de: "Kein Risiko, weil jeder zusätzliche Verkauf Geld ins Unternehmen bringt und die Liquidität deshalb immer verbessert"
+      - en: "A gap of 40,000 euros, equal to the margin still to be received"
+        de: "Eine Lücke von 40.000 Euro in Höhe der noch ausstehenden Marge"
         correct: false
-      - en: "Only a tax risk"
-        de: "Nur ein steuerliches Risiko"
+      - en: "No gap, since the revenue is booked when the order is delivered"
+        de: "Keine Lücke, weil der Umsatz bei Lieferung gebucht wird"
         correct: false
     explanation:
-      en: "When money goes out faster than it comes in, growth must be pre-financed. Even profitable, growing companies can run out of cash; payment terms and liquidity planning matter."
-      de: "Wenn Geld schneller abfließt als zufließt, muss Wachstum vorfinanziert werden. Auch profitable, wachsende Unternehmen können zahlungsunfähig werden; Zahlungsziele und Liquiditätsplanung sind entscheidend."
-    source: https://en.wikipedia.org/wiki/Cash_flow
+      en: "Cash leaves on day 14 (60,000) and arrives on day 60 (100,000). Profitability and booked revenue do not pay the supplier in between."
+      de: "Am Tag 14 fließen 60.000 Euro ab, erst am Tag 60 kommen 100.000 Euro. Rentabilität und gebuchter Umsatz bezahlen den Lieferanten dazwischen nicht."
+    source: https://www.ihk.de/stuttgart/gruendung/finanzierung/finanzplanung/liquiditaetsplanung-678178
