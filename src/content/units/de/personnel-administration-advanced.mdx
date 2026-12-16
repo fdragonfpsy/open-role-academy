@@ -2,98 +2,93 @@
 id: personnel-administration-advanced
 competency: personnel-administration
 level: advanced
-title: "Personaladministration gestalten (Deutschland/EU): Aufbewahrungs- und Löschkonzept, prüffähige Akten, Zugriffsrechte, Automatisierung, Datenkorrekturen und Abgleich mit der Entgeltabrechnung"
+title: "Aufbewahrung, Betroffenenrechte und Datenqualität im HR (Deutschland/EU)"
 objectives:
-  - "Ein Aufbewahrungs- und Löschkonzept skizzieren und wissen, wen du einbeziehst."
-  - "Beschreiben, was eine Personalakte prüffähig macht."
-  - "Den Need-to-know-Gedanken auf Zugriffsrechte für Personaldaten anwenden."
-  - "Verwaltungsprozesse erkennen, die sich für Automatisierung eignen, und sie sicher gestalten."
-  - "Datenkorrekturen und Anfragen von Beschäftigten auf Konzeptebene behandeln und HR-Daten mit Entgeltabrechnung oder Finanzwesen abgleichen."
-minutes: 30
+  - "Ein Aufbewahrungskonzept mit einer eigenen Regel je Dokumentart aufbauen."
+  - "Das Ende einer Aufbewahrungsfrist anhand eines Gesetzes berechnen."
+  - "Auskunfts-, Berichtigungs- und Löschbegehren mit ihren Grenzen beantworten."
+  - "Zugriffsrechte und Abgleichprüfungen für HR-Daten gestalten."
+minutes: 35
 resources:
-  - wikipedia-de-personalakte
-  - wikipedia-de-aufbewahrungsfrist
+  - gesetze-betrvg-83
+  - gesetze-estg-41
+  - gesetze-sgb4-28f
+  - gesetze-hgb-257
+  - gesetze-ao-147
+  - gesetze-bdsg-26
+  - eurlex-gdpr-regulation-2016-679
   - wikipedia-access-control
-  - wikipedia-de-personalinformationssystem
-  - wikipedia-data-cleansing
-  - wikipedia-de-zeiterfassung
 status: ai-draft
 sources:
-  - title: "Personalakte"
-    author: Wikipedia contributors
-    url: https://de.wikipedia.org/wiki/Personalakte
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
+  - title: "§ 41 EStG, Lohnkonto"
+    author: "Gesetze im Internet (Bundesministerium der Justiz)"
+    url: https://www.gesetze-im-internet.de/estg/__41.html
     usage: cited
-  - title: "Aufbewahrungsfrist"
-    author: Wikipedia contributors
-    url: https://de.wikipedia.org/wiki/Aufbewahrungsfrist
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
+  - title: "§ 28f SGB IV, Aufzeichnungspflicht"
+    author: "Gesetze im Internet (Bundesministerium der Justiz)"
+    url: https://www.gesetze-im-internet.de/sgb_4/__28f.html
     usage: cited
-  - title: "Access control"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Access_control
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
+  - title: "§ 257 HGB, Aufbewahrungsfristen"
+    author: "Gesetze im Internet (Bundesministerium der Justiz)"
+    url: https://www.gesetze-im-internet.de/hgb/__257.html
     usage: cited
-  - title: "Personalinformationssystem"
-    author: Wikipedia contributors
-    url: https://de.wikipedia.org/wiki/Personalinformationssystem
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
+  - title: "§ 147 AO, Aufbewahrung von Unterlagen"
+    author: "Gesetze im Internet (Bundesministerium der Justiz)"
+    url: https://www.gesetze-im-internet.de/ao_1977/__147.html
     usage: cited
-  - title: "Data cleansing"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Data_cleansing
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
+  - title: "§ 16 ArbZG, Aushang und Arbeitszeitnachweise"
+    author: "Gesetze im Internet (Bundesministerium der Justiz)"
+    url: https://www.gesetze-im-internet.de/arbzg/__16.html
     usage: cited
-  - title: "Zeiterfassung"
-    author: Wikipedia contributors
-    url: https://de.wikipedia.org/wiki/Zeiterfassung
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
+  - title: "Regulation (EU) 2016/679 (GDPR), Articles 5, 9, 15, 16 and 17"
+    author: "EUR-Lex (European Union)"
+    url: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679
+    usage: cited
+  - title: "§ 83 BetrVG, Einsicht in die Personalakten"
+    author: "Gesetze im Internet (Bundesministerium der Justiz)"
+    url: https://www.gesetze-im-internet.de/betrvg/__83.html
+    usage: cited
+  - title: "§ 26 BDSG, Datenverarbeitung für Zwecke des Beschäftigungsverhältnisses"
+    author: "Gesetze im Internet (Bundesministerium der Justiz)"
+    url: https://www.gesetze-im-internet.de/bdsg_2018/__26.html
     usage: cited
 ---
 
-## Warum das wichtig ist
+## Zwei Pflichten, die auseinanderziehen
 
-Auf Experten-Niveau gestaltest du das System: wie lange Unterlagen leben und wer sie entfernt, wie der Zugriff begrenzt wird, was automatisiert läuft und wie HR-Daten mit Entgeltabrechnung und Finanzwesen konsistent bleiben. Diese Einheit nennt keine Aufbewahrungszeiten, Fristen oder Paragrafen; sie unterscheiden sich nach Dokumentart und Land und ändern sich. Prüfe das aktuelle Recht, frage die Datenschutzbeauftragten, schau in die Betriebsvereinbarung oder hole Rechtsrat ein. Personalmitarbeitende geben keine Rechtsberatung.
+Nach der DSGVO dürfen Daten nur so lange in identifizierbarer Form gespeichert werden, wie der Zweck es erfordert, und es gibt ein Recht auf Löschung. Andere Gesetze verpflichten den Arbeitgeber, bestimmte Unterlagen aufzubewahren. Ein Aufbewahrungskonzept bringt beides zusammen, Dokumentart für Dokumentart.
 
-## Ein Aufbewahrungs- und Löschkonzept
+## Regeln, die dir begegnen (Deutschland)
 
-Der deutsche Artikel zur Aufbewahrungsfrist erklärt, dass abgeschlossene Vorgänge erneut Bedeutung erlangen können, solange Verjährungsfristen nicht abgelaufen sind, und dass die Regeln je nach Bereich verschieden sind, wobei Handels- und Steuerrecht am bekanntesten sind. Der Artikel zur Personalakte ergänzt: Eine allgemeine gesetzliche Pflicht, die Akte nach dem Ausscheiden aufzubewahren, sei nicht genannt, aber aus Arbeitsvertrags-, Sozialversicherungs- und Steuerrecht könne sich für bestimmte Unterlagen etwas anderes ergeben, und aus Beweisgründen werde Aufbewahrung empfohlen, bis zugehörige Ansprüche erfüllt oder verjährt seien. Aufbewahrung ist also dokumentenspezifisch. Ein tragfähiges Konzept listet jede Dokumentart, den Grund, die geltende Regel (von Datenschutzbeauftragten oder Rechtsberatung bestätigt), wer die Löschung verantwortet und wie sie durchgeführt und protokolliert wird. Trage keine Fristen aus dem Gedächtnis ein; nimm sie aus einer bestätigten Quelle und vermerke sie.
+| Unterlage | Aufbewahrung | Grundlage |
+| --- | --- | --- |
+| Lohnkonto | bis zum Ablauf des sechsten Kalenderjahres nach der letzten eingetragenen Lohnzahlung | § 41 Abs. 1 EStG |
+| Entgeltunterlagen für die Sozialversicherung | bis zum Ablauf des auf die letzte Prüfung folgenden Kalenderjahres | § 28f Abs. 1 SGB IV |
+| Buchungsbelege | 8 Jahre (länger bei Banken und Versicherern) | § 257 HGB, § 147 AO |
+| Handelsbriefe | 6 Jahre | § 257 HGB, § 147 AO |
+| Nachweise über Mehrarbeit | mindestens 2 Jahre | § 16 Abs. 2 ArbZG |
 
-## Prüffähige Personalakten
+Die Fristen nach HGB und AO beginnen mit dem Schluss des Kalenderjahres, und die Frist nach der AO kann länger laufen, solange eine Steuerfestsetzung offen ist. Ein Dokument kann unter mehrere Regeln fallen; dann ist jede Pflicht zu erfüllen. Für Personalakten gibt es keine einheitliche Frist, also halte im Konzept zu jedem Eintrag den Grund fest.
 
-Die Anforderung des Artikels, die Akte solle ein vollständiges, wahrheitsgemäßes und sorgfältiges Bild geben, liefert den Test: Kann eine prüfende Person den Ablauf allein anhand der Dokumente nachvollziehen? Praktische Elemente: einheitliche Aktenstruktur, konsistente Benennung, jede Systemänderung auf ein Dokument zurückführbar, sensible Unterlagen wie im Artikel beschrieben getrennt aufbewahrt und ein Verweis in der Hauptakte, wenn Unterlagen andernorts liegen. Laut Artikel ist die Akte bei Einsichtnahme vollständig vorzulegen; ein vorheriges Entfernen und Wiedereinfügen von Unterlagen wäre falsch.
+## Begehren der betroffenen Person
 
-## Zugriffsrechte: Need-to-know
+- **Auskunft:** Beschäftigte dürfen ihre Akte einsehen (§ 83 BetrVG), und die DSGVO gibt ein Auskunftsrecht über ihre personenbezogenen Daten (Artikel 15).
+- **Berichtigung:** Unrichtige Daten sind zu berichtigen (Artikel 16). Die Person kann eine eigene Erklärung zur Akte geben (§ 83 Abs. 2 BetrVG), was auch bei strittigen Bewertungen hilft.
+- **Löschung:** Artikel 17 verlangt die Löschung, wenn Daten nicht mehr erforderlich sind, aber nicht, soweit die Verarbeitung zur Erfüllung einer rechtlichen Pflicht oder zur Geltendmachung, Ausübung oder Verteidigung von Rechtsansprüchen nötig ist (Artikel 17 Abs. 3 Buchst. b und e). Lösche den Rest, beschränke den Zugriff auf das Verbleibende und erkläre der Person den Grund.
 
-Der englische Artikel zu Access control beschreibt die Entscheidung, ob ein Subjekt auf ein Objekt zugreifen darf, und nennt das Prinzip der geringsten Berechtigung (least privilege): Menschen sollen nur auf das zugreifen, was sie für ihre Aufgabe brauchen. Der Artikel zur Personalakte sagt, Zugang solle nur denen gewährt werden, die die Unterlagen bearbeiten, sowie den Vorgesetzten der Person, und Dritten sei der Zugriff grundsätzlich verwehrt. Übersetze das in Rollen: Wer sieht Stammdaten, Abwesenheitsarten, gesundheitsbezogene Informationen (meist sehr wenige) und Entgeltdaten? Überprüfe Rollen regelmäßig, entziehe Zugriff bei Aufgabenwechsel und frage vor Änderungen die Datenschutzbeauftragten und gegebenenfalls den Betriebsrat.
+## Zugriffskonzept und Datenqualität
 
-## Automatisierung der Personaladministration
+Gib jeder Rolle die Daten, die ihre Aufgaben erfordern: Die Schichtplanung braucht Abwesenheitszeiträume, keine Gründe; für Gesundheitsdaten gelten noch engere Grenzen. Prüfe Rechte beim Rollenwechsel und protokolliere Zugriffe auf sensible Unterlagen.
 
-Der deutsche Artikel zum Personalinformationssystem nennt wiederkehrende Verwaltungsaufgaben, etwa Stammdatenverwaltung, Statistiken und Speicherung personenbezogener Daten, als typisch für Rationalisierung. Gute Kandidaten sind wiederholend, regelbasiert und mengenstark. Vor der Automatisierung dokumentierst du den manuellen Prozess, definierst ein korrektes Ergebnis, validierst bei der Eingabe (siehe Artikel zu Data cleansing) und benennst eine Person für Ausnahmen. Derselbe Artikel nennt Datenschutzverstöße durch nicht datenschutzkonforme Anwendungen als Risiko; prüfe Werkzeuge daher vor dem Einsatz mit den Datenschutzbeauftragten und teste mit erfundenen Daten.
+Weichen HR-System und Abrechnung ab, finde die Quelle der Abweichung, korrigiere dort mit Vermerk, gib die Korrektur weiter und ergänze eine Prüfung, die den Fehler erkannt hätte (etwa: Jede Vertragsänderung hat ein Gültigkeitsdatum und einen passenden Abrechnungseintrag).
 
-## Datenkorrekturen und Anfragen
+## Beispiel
 
-Der Artikel zur Personalakte nennt diese Konzepte: Beschäftigte können ihre Akte einsehen, eine Gegendarstellung beifügen lassen und in bestimmten Fällen die Entfernung eines unberechtigten Eintrags verlangen; ein Berichtigungsanspruch besteht nach dem Datenschutzrecht. Auf Konzeptebene: Anfrage mit Datum und Umfang erfassen, nach eurem Verfahren an die Datenschutzbeauftragten oder die HR-Leitung weiterleiten, nie informell Dokumente ändern oder entfernen, nur nachweislich Falsches korrigieren und die Spur belassen und so antworten, wie die Datenschutzbeauftragten es vorgeben. Versprich nichts aus dem Gedächtnis zu Fristen.
+Erfundener Fall. Die letzte Eintragung im Lohnkonto einer ausgeschiedenen Person ist eine Lohnzahlung im März 2026. Nach § 41 Abs. 1 EStG läuft die Frist bis zum Ablauf des sechsten Kalenderjahres, das auf 2026 folgt: die Jahre 2027 bis 2032, also bis zum 31. Dezember 2032. Vor der Löschung prüfst du, ob für dasselbe Dokument noch eine andere Pflicht oder ein offener Anspruch gilt. Verlangt die Person 2027, „alles“ zu löschen, löschst du nicht mehr benötigte Bewerbungsnotizen, behältst das Lohnkonto wegen der gesetzlichen Pflicht und erklärst das.
 
-## Abgleich mit Entgeltabrechnung und Finanzwesen
+## Das Wichtigste in Kürze
 
-Personaldaten speisen die Entgeltabrechnung, diese das Finanzwesen; Abweichungen entstehen daher meist in Stammdaten oder in Zeit- und Abwesenheitsdaten. Der Artikel zum Personalinformationssystem beschreibt Stammdaten, Abrechnungs- und Zeitdaten als Teile eines Systems auf gemeinsamer Datenbasis, der Zeiterfassungs-Artikel Schnittstellen, die Zeitdaten an die Abrechnung geben. Abgleich auf Konzeptebene: Stichtag vereinbaren, Personenzahl und zentrale Stammdatenfelder vergleichen, jede Abweichung untersuchen, an der Quelle beheben und das Ergebnis festhalten. Wie das Entgelt berechnet wird, gehört zum späteren Thema Entgeltabrechnung.
-
-## Beispiel aus der Praxis
-
-Nur zur Illustration; keine echten Zahlen. Eine Prüfung zeigt, dass Urlaubsdaten im HR-System und die an die Entgeltabrechnung übergebenen Daten für "Beschäftigte C" abweichen. Du verfolgst die Spur: Ein Rollenwechsel wurde abgelegt, die Systemänderung kam verspätet. Nicht in der Abrechnung korrigieren, sondern Stammdaten an der Quelle mit Vermerk berichtigen, Entgeltabrechnung und Finanzwesen über die geänderten Datensätze informieren, eine Validierungsregel ergänzen, die bei einer abgelegten Änderung ohne passende Aktualisierung warnt, und die Datenschutzbeauftragten fragen, ob noch etwas zu prüfen ist.
-
-## Wichtigste Erkenntnisse
-
-- Aufbewahrung ist dokumentenspezifisch: Dokumentarten, Gründe, bestätigte Regeln und Verantwortliche plus protokollierte Löschroutine; keine Fristen aus dem Gedächtnis.
-- Prüffähig heißt: Eine prüfende Person kann die Geschichte aus den Dokumenten nachvollziehen.
-- Wende die geringste Berechtigung an: Zugriff nach Rolle und Bedarf, regelmäßig überprüft.
-- Automatisiere wiederholende, regelbasierte Aufgaben; validiere bei der Eingabe und verantworte Ausnahmen.
-- Korrekturen und Anfragen laufen über ein protokolliertes, von den Datenschutzbeauftragten begleitetes Verfahren.
-- Das ist Orientierung für Deutschland/EU; prüfe das aktuelle Recht, frage die Datenschutzbeauftragten, die Betriebsvereinbarung oder die Rechtsberatung. Personalmitarbeitende geben keine Rechtsberatung.
+- Fristen gelten je Dokumentart, mit der Rechtsgrundlage daneben.
+- Löschung und Aufbewahrung werden abgestimmt, nicht aus Gewohnheit entschieden.
+- Zugriff folgt der Aufgabe.
+- Fehler an der Quelle beheben und eine Kontrolle ergänzen.

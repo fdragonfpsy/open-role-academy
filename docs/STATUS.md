@@ -1,5 +1,13 @@
 # Status
 
+## 2026-12-16 (quality agent, Wed evening) — row 20 done: personnel-administration
+
+- Fact-check and rewrite of 6 units (en/de): the old units narrated Wikipedia and withheld legal detail. Now: personnel file and inspection right, lifecycle and notice of changes, sickness and leave, time recording, monitoring, references, retention periods, data-subject requests and access design, with Germany labelled. #136 and #57 addressed for this competency.
+- Research base: statutes, BAG and BMAS sources, one meta-analysis on electronic monitoring, one English video (EDPS); no suitable German video. Details in `docs/knowledge/personnel-administration.md`.
+- Items: 16 (all rewritten; advanced items are scenarios or calculations), 0 validator warnings for this competency.
+- Counts: 14 roles, 130 competencies, 728 units, 1462 items, 1008 resources.
+- Stop reason: 3 competencies done in this run, the cap (CLAUDE.md §14). Next: ledger row 21, `hr-data-protection`.
+
 ## 2026-12-16 (quality agent, Wed evening) — row 19 done: recruitment-selection
 
 - Fact-check and rewrite of 6 units: the old units rested on Wikipedia and narrated it, and withheld legal detail. Now: AGG and § 26 BDSG basics, job-ad neutrality (ADS guide), structured interviews (OPM, Sackett 2022, Huffcutt & Murphy 2023), pay information for applicants (Directive (EU) 2023/970, not yet transposed), discrimination evidence, claim deadlines, retention (no fixed statutory period) and AI tools as a high-risk area. #136 and #57 addressed for this competency.
