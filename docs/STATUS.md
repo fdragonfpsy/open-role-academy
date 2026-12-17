@@ -1,5 +1,9 @@
 # Status
 
+## 2026-12-17 (quality agent, Thu evening) — follow-up: § 26 BDSG caveat
+
+- While checking row 21 the run found that, since CJEU C-34/21, the authorities of Baden-Württemberg and Hessen doubt that § 26(1) sentence 1 BDSG can be relied on. The foundation units (en/de) and one item explanation each in `recruitment-selection` and `personnel-administration` stated it as the basis; they now name the GDPR basis. No other change.
+
 ## 2026-12-17 (quality agent, Thu evening) — row 23 done: payroll-compensation
 
 - Fact-check and rewrite of 6 units: the old units narrated Wikipedia and withheld every rate and deadline. Now: gross to net with official sources, payslip rules, 2026/2027 minimum wage, monthly deadlines for wage tax and contributions, right to pay information, Directive (EU) 2023/970 duties and Germany's open transposition (private source, hedged), research on transparency and variable pay with its strength. #136 and #57 addressed for this competency.
