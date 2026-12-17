@@ -2,115 +2,104 @@
 id: payroll-compensation-practitioner
 competency: payroll-compensation
 level: practitioner
-title: "Den Prozess von HR zur Entgeltabrechnung steuern (Deutschland/EU): Datenübergabe, Stichtagsdisziplin, typische Fehler, Zusatzleistungen und variable Vergütung, Korrekturen"
+title: "Von HR-Ereignissen zur Abrechnung (Deutschland): Fristen, Datenfluss, Korrekturen und Auskunft zum Entgelt"
 objectives:
-  - "Den Datenfluss von HR zur Entgeltabrechnung für Eintritte, Änderungen, Abwesenheiten und Austritte beschreiben."
-  - "Stichtagsdisziplin erklären und beschreiben, was zu tun ist, wenn eine Änderung den Stichtag verpasst."
-  - "Typische Fehlerquellen in der Abrechnung und Kontrollen dagegen benennen."
-  - "Fixe und variable Vergütung sowie Zusatzleistungen konzeptionell unterscheiden und sagen, was die Abrechnung darüber wissen muss."
-  - "Einen nachvollziehbaren Korrekturprozess für Abrechnungsfehler beschreiben."
+  - "Den Datenfluss für Eintritte, Änderungen, Abwesenheiten und Austritte steuern."
+  - "Die wichtigsten Monatsfristen für Lohnsteuer und Beiträge erklären."
+  - "Abrechnungen vor und nach dem Stichtag prüfen und Fehler nachvollziehbar korrigieren."
+  - "Auskunftsanfragen zum Entgelt nach deutschem Recht handhaben."
 minutes: 25
 resources:
-  - wikipedia-payroll
-  - wikipedia-de-entgeltabrechnung
-  - wikipedia-de-sozialversicherung-deutschland
-  - wikipedia-employee-benefits
-  - wikipedia-collective-agreement
-  - wikipedia-de-personalinformationssystem
+  - gesetze-estg-41a
+  - gesetze-sgb4-23
+  - gesetze-gewo-108
+  - gesetze-entgtranspg-12
+  - bundesregierung-mindestlohn-faq
 status: ai-draft
 sources:
-  - title: "Payroll"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Payroll
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
+  - title: "Einkommensteuergesetz (EStG), § 41a Anmeldung und Abführung der Lohnsteuer"
+    author: "Gesetze im Internet (Bundesministerium der Justiz)"
+    url: https://www.gesetze-im-internet.de/estg/__41a.html
+    license: free-access
+    licenseUrl: https://www.gesetze-im-internet.de/estg/__41a.html
     usage: cited
-  - title: "Entgeltabrechnung"
-    author: Wikipedia contributors
-    url: https://de.wikipedia.org/wiki/Entgeltabrechnung
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/deed.de
+  - title: "SGB IV, § 23 Fälligkeit"
+    author: "Gesetze im Internet (Bundesministerium der Justiz)"
+    url: https://www.gesetze-im-internet.de/sgb_4/__23.html
+    license: free-access
+    licenseUrl: https://www.gesetze-im-internet.de/sgb_4/__23.html
     usage: cited
-  - title: "Sozialversicherung (Deutschland)"
-    author: Wikipedia contributors
-    url: https://de.wikipedia.org/wiki/Sozialversicherung_(Deutschland)
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/deed.de
+  - title: "SGB IV, § 28e Zahlungspflicht"
+    author: "Gesetze im Internet (Bundesministerium der Justiz)"
+    url: https://www.gesetze-im-internet.de/sgb_4/__28e.html
+    license: free-access
+    licenseUrl: https://www.gesetze-im-internet.de/sgb_4/__28e.html
     usage: cited
-  - title: "Employee benefits"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Employee_benefits
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
+  - title: "Gewerbeordnung (GewO), § 108 Abrechnung des Arbeitsentgelts"
+    author: "Gesetze im Internet (Bundesministerium der Justiz)"
+    url: https://www.gesetze-im-internet.de/gewo/__108.html
+    license: free-access
+    licenseUrl: https://www.gesetze-im-internet.de/gewo/__108.html
     usage: cited
-  - title: "Collective agreement"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Collective_agreement
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
+  - title: "Entgelttransparenzgesetz (EntgTranspG), § 12 Reichweite des Anspruchs"
+    author: "Gesetze im Internet (Bundesministerium der Justiz)"
+    url: https://www.gesetze-im-internet.de/entgtranspg/__12.html
+    license: free-access
+    licenseUrl: https://www.gesetze-im-internet.de/entgtranspg/__12.html
     usage: cited
-  - title: "Personalinformationssystem"
-    author: Wikipedia contributors
-    url: https://de.wikipedia.org/wiki/Personalinformationssystem
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/deed.de
+  - title: "Fragen und Antworten zum Mindestlohn"
+    author: "Bundesregierung (page dated 16 December 2026)"
+    url: https://www.bundesregierung.de/breg-de/aktuelles/mindestlohn-faq-1688186
+    license: free-access
+    licenseUrl: https://www.bundesregierung.de/breg-de/aktuelles/mindestlohn-faq-1688186
     usage: cited
 ---
 
 ## Warum das wichtig ist
 
-Wenn du in HR selbstständig arbeitest, bist du das Bindeglied zwischen Personalereignissen und Abrechnung. Die Entgeltabrechnenden rechnen, aber sie hängen von dem ab, was du lieferst. Diese Einheit beschreibt das Prozesskonzept für Deutschland/EU. Sie enthält keine Sätze, Grenzen, Freibeträge oder Fristen; die genannten Stichtage sind immer die, die dein Unternehmen oder dein Dienstleister festlegt.
+Du verbindest Ereignisse rund um Menschen mit dem Abrechnungslauf. Die Abrechnung rechnet, ist aber auf deine Daten angewiesen. Kontext: Deutschland; Weiterbildung, keine Steuer- oder Rechtsberatung.
 
 ## Der Datenfluss
 
-Der englische Artikel definiert Payroll als Liste der Beschäftigten mit Anspruch auf Vergütung samt Beträgen und als Aufzeichnung vergangener Zahlungen. Vier Arten von Personalereignissen speisen sie:
+- **Eintritte**: Stammdaten, Eintrittsdatum, Vergütungsvereinbarung, Steuer- und Versicherungsmerkmale.
+- **Änderungen**: Entgelt, Arbeitszeit, Kostenstelle, Vertrag, je mit Wirksamkeitsdatum.
+- **Abwesenheiten**: soweit sie das Entgelt betreffen.
+- **Austritte**: Enddatum, Resturlaub, letzte Posten.
 
-- **Eintritte:** vollständige Stammdaten, Eintrittsdatum, Entgeltvereinbarung, steuerliche und versicherungsrechtliche Merkmale, soweit die Abrechnung sie braucht.
-- **Änderungen:** Entgelt, Arbeitszeit, Kostenstelle und Vertragsänderungen, jeweils mit Wirksamkeitsdatum.
-- **Abwesenheiten:** Urlaub und Krankheit, soweit sie das Entgelt betreffen, aus dem Zeit- und Abwesenheitssystem.
-- **Austritte:** Austrittsdatum, offener Urlaub, Abschlussdokumente.
+Klärt, wem welches Feld gehört, und vermeidet doppeltes Abtippen.
 
-Der deutsche Artikel zum Personalinformationssystem beschreibt den Nutzen einer gemeinsamen Datenbasis für Stamm-, Zeit- und Abrechnungsdaten. Ist HR die Quelle, sollte die Abrechnung nichts neu abtippen; falls doch, kläre, wem welches Feld gehört.
+## Die Monatsuhr
 
-## Stichtagsdisziplin
+Äußere Fristen bestimmen euren Stichtag:
 
-Die Abrechnung läuft in einem festen Zeitraum, meist monatlich. Der **Stichtag** ist der letzte Tag, an dem Änderungen noch für den laufenden Lauf zählen. Ihn legt dein Unternehmen oder dein Dienstleister fest: Finde ihn heraus, trage ihn in den Teamkalender ein und behandle ihn als verbindlich. Verpasst eine Änderung den Stichtag, improvisiere nicht: Informiere die Abrechnung sofort, halte den Grund fest und kläre, ob der Fall im nächsten Lauf oder als Korrektur behandelt wird. Der deutsche Artikel erwähnt, dass rückwirkende Entgeltänderungen, etwa durch Tarifverträge, zu einer korrigierenden Rückrechnung vergangener Abrechnungen führen können; späte Daten sind ein normaler, aber teurer Korrekturgrund.
+- **Sozialversicherungsbeiträge** aus dem Entgelt sind in voraussichtlicher Höhe spätestens am **drittletzten Bankarbeitstag** des Arbeitsmonats fällig; ein Rest folgt im Folgemonat (§ 23 SGB IV).
+- **Lohnsteuer**: Anmeldung elektronisch und Zahlung bis zum **10. Tag nach Ablauf des Anmeldungszeitraums**, in der Regel des Kalendermonats (§ 41a EStG). Bei kleinen Beträgen gilt Quartal oder Jahr.
 
-## Typische Fehler und einfache Kontrollen
+Euer Stichtag liegt davor. Verpasst eine Änderung ihn, informiere sofort die Abrechnung, halte den Grund fest und vereinbart Folgelauf oder Korrektur.
 
-Typische Fehlerquellen sind verspätete oder fehlende Ein- und Austritte, falsche Wirksamkeitsdaten, nicht erfasste Abwesenheiten, doppelte Einträge und Tippfehler bei Bank- oder Steuerdaten. Hilfreiche Kontrollen:
+## Prüfungen
 
-- Eine **Checkliste je Ereignis** (Eintritt, Änderung, Abwesenheit, Austritt) mit Pflichtfeldern.
-- Eine **Plausibilitätsprüfung** vor dem Stichtag: neue Einträge, geänderte Entgelte, auffällig große oder leere Werte.
-- Ein **Vergleich mit dem Vormonat**: Wer ist neu, wer weg, wessen Entgelt hat sich geändert, und passt das zu den HR-Unterlagen?
-- Eine **Vier-Augen-Kontrolle** bei entgeltrelevanten Änderungen.
-
-## Variable Vergütung und Zusatzleistungen
-
-**Fixes Entgelt** ist vereinbart und wiederkehrend. **Variable Vergütung** (zum Beispiel Boni oder Zulagen) hängt von Bedingungen ab. **Zusatzleistungen** beschreibt der englische Artikel als Vergütung ohne Lohn, von Versicherungen bis zum Dienstwagen; er merkt an, dass viele davon in den meisten Ländern zumindest teilweise steuerpflichtig sind und dass gesetzlich vorgeschriebene und freiwillige Leistungen unterschiedlich wahrgenommen werden. Für dich gilt die konzeptionelle Regel: Jede Entgeltkomponente braucht eine klare Grundlage (Vertrag, Betriebsvereinbarung oder Tarifvertrag), einen klaren Beginn und ein klares Ende und eine verantwortliche Person, die die Abrechnung informiert. Wie sie steuer- oder sozialversicherungsrechtlich behandelt wird, entscheiden die Entgeltabrechnenden oder die Steuerberatung.
+- Checkliste je Ereignis
+- Vergleich mit dem Vormonat: neu, weg, geändert
+- Auffällig hohe oder leere Werte ansehen
+- Vier-Augen-Prüfung bei Änderungen an Entgelt und Bankdaten
 
 ## Korrekturen
 
-Wird ein Fehler gefunden, läuft es so: (1) Den Fall erfassen mit Person, Zeitraum und dem Fehler; (2) die Ursache an der Quelle suchen (Daten, Zeitpunkt oder Berechnung); (3) die Korrektur von der Abrechnung im System vornehmen lassen, nie als Zusage außerhalb des Systems; (4) die beschäftigte Person klar und vertraulich informieren; (5) die Korrektur festhalten und bei Wiederholung eine Kontrolle ergänzen. Entscheide nicht selbst, wie Steuer oder Beiträge korrigiert werden: Frage die Entgeltabrechnenden oder die Steuerberatung.
+Fall erfassen, Ursache finden (Daten, Zeitpunkt oder Berechnung), in der Abrechnung im System korrigieren lassen, die Person vertraulich informieren und bei Wiederholung eine Prüfung ergänzen. Sage nicht zu, wie Steuer oder Beiträge korrigiert werden.
+
+## Auskunft zum Entgelt
+
+Das Entgelttransparenzgesetz gibt Beschäftigten in Betrieben mit in der Regel **mehr als 200 Beschäftigten** beim selben Arbeitgeber einen Auskunftsanspruch (§ 12 EntgTranspG). Ein Vergleichswert wird nicht genannt, wenn weniger als sechs Personen des anderen Geschlechts die Vergleichstätigkeit ausüben. Leite Anfragen an die zuständige Stelle weiter und notiere das Datum.
 
 ## Beispiel
 
-Alle Zahlen sind erfunden. Jan ist zum Monatsende ausgeschieden, aber das Austrittsdatum erreichte die Abrechnung nach dem Stichtag. Die nächste Abrechnung zeigt daher noch ein normales Entgelt von 3000 Einheiten.
-
-| Schritt | Was passiert |
-|---|---|
-| 1 | Die Abweichung fällt beim Vergleich mit der HR-Austrittsliste auf. |
-| 2 | HR hält den Fall fest: Austrittsdatum zu spät erfasst; Ursache: fehlender Schritt in der Austritts-Checkliste. |
-| 3 | Die Abrechnung korrigiert den Fall; die Überzahlung von 3000 Einheiten wird nach dem Verfahren behandelt, das Unternehmen und Entgeltabrechnende festlegen. |
-| 4 | HR ergänzt eine Austrittsprüfung zwei Tage vor jedem Stichtag. |
-
-HR entscheidet nicht, wie der Betrag zurückgeholt wird: Das betrifft die Abrechnung und gegebenenfalls Rechtsberatung.
+Erfundene Zahlen: Die Oktoberliste zeigt 41 bezahlte Personen, HR führt 40 aktive. Du vergleichst nach Namen und findest Jan, der zum 30. September ging, dessen Enddatum aber nach dem Stichtag kam. Du erfasst den Fall, die Überzahlung läuft nach dem Unternehmensprozess (bei Bedarf mit Rechtsberatung), und du ergänzt eine Austrittsprüfung zwei Tage vor jedem Stichtag.
 
 ## Das Wichtigste in Kürze
 
-- HR liefert Eintritte, Änderungen, Abwesenheiten und Austritte; die Abrechnung ist nur so richtig wie diese Daten.
-- Den Stichtag legen Unternehmen oder Dienstleister fest; ein verpasster Stichtag erzeugt Korrekturen.
-- Checklisten, Plausibilitätsprüfung, Vormonatsvergleich und Vier-Augen-Prinzip fangen die meisten Fehler ab.
-- Jede Entgeltkomponente braucht Grundlage, Datum und eine verantwortliche Person.
-- Korrekturen werden erfasst, an der Quelle behoben, im System ausgeführt und vertraulich kommuniziert.
-- Fragen zu Steuer und Beiträgen gehen an Entgeltabrechnende oder Steuerberatung.
+- Datenfluss und Stichtag entscheiden über richtige Entgelte.
+- Beiträge: drittletzter Bankarbeitstag; Lohnsteuer: 10. nach dem Zeitraum.
+- Vergleiche mit dem Vorlauf und nutze vier Augen bei heiklen Änderungen.
+- Fehler erfassen und an der Quelle beheben.
+- Der Auskunftsanspruch greift ab mehr als 200 Beschäftigten; Anfragen formell behandeln.
