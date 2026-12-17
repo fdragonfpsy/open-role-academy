@@ -28,3 +28,4 @@ Last research: 2026-12-16 · next refresh: 2027-06-16
 - How should § 26 BDSG be applied in light of European case law? (Not checked in this run.)
 - Holiday carry-over: which employer duties must be met before leave can lapse? (Units only say case law adds conditions.)
 - Retention of personnel-file contents after exit: no single statute was found or claimed.
+- 2026-12-17: § 26(1) sentence 1 BDSG is doubted since CJEU C-34/21 (see `docs/knowledge/hr-data-protection.md`); wording adjusted.

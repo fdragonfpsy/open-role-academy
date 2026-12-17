@@ -26,3 +26,4 @@ Last research: 2026-12-16 · next refresh: 2027-06-16 (check the German pay-tran
 - Exact three-month court deadline under § 61b ArbGG (only read through the LfD FAQ).
 - Has Germany passed the pay-transparency law since December 2026, and how do courts read Art. 5 for private employers meanwhile?
 - Whether ranking tools count as high-risk in the specific case (Art. 6(3) exceptions not checked).
+- 2026-12-17: § 26(1) sentence 1 BDSG is doubted since CJEU C-34/21 (see `docs/knowledge/hr-data-protection.md`); wording adjusted.
