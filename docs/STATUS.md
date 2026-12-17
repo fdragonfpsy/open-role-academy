@@ -1,5 +1,12 @@
 # Status
 
+## 2026-12-17 (quality agent, Thu evening) — row 23 done: payroll-compensation
+
+- Fact-check and rewrite of 6 units: the old units narrated Wikipedia and withheld every rate and deadline. Now: gross to net with official sources, payslip rules, 2026/2027 minimum wage, monthly deadlines for wage tax and contributions, right to pay information, Directive (EU) 2023/970 duties and Germany's open transposition (private source, hedged), research on transparency and variable pay with its strength. #136 and #57 addressed for this competency.
+- Research base: 14 new resources, 3 existing ones linked; no current video in either language. Details in `docs/knowledge/payroll-compensation.md`. Re-check minimum wage and contribution facts in January 2027.
+- Items: 15 (all rewritten; advanced items are scenarios or calculations), 0 validator warnings for this competency.
+- Stop reason (run): 3 competencies done, the cap per run (CLAUDE.md §14). Next: ledger row 24, `performance-feedback`.
+
 ## 2026-12-17 (quality agent, Thu evening) — row 22 done: onboarding-offboarding
 
 - Fact-check and rewrite of 6 units: the old units narrated Wikipedia and withheld legal detail. Now: duties at the start (instruction, information, written terms), planning and hand-offs, exit duties (jobseeker registration, leave, reference), dismissal form and works council hearing, and onboarding and exit-interview evidence stated with its strength. #136 and #57 addressed for this competency.

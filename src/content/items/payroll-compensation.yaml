@@ -5,286 +5,358 @@ items:
     difficulty: 900
     type: single
     stem:
-      en: "A payslip shows gross pay of 2500 units and total deductions of 600 units. What is the net pay?"
-      de: "Eine Entgeltabrechnung zeigt ein Bruttoentgelt von 2500 Einheiten und Abzüge von insgesamt 600 Einheiten. Wie hoch ist das Nettoentgelt?"
+      en: "A payslip shows gross pay of 2,500 and total deductions of 600. What is the net pay?"
+      de: "Eine Abrechnung zeigt 2.500 Brutto und insgesamt 600 Abzüge. Wie hoch ist das Netto?"
     options:
-      - en: "1900 units"
-        de: "1900 Einheiten"
+      - en: "1,900"
+        de: "1.900"
         correct: true
-      - en: "3100 units"
-        de: "3100 Einheiten"
+      - en: "2,500"
+        de: "2.500"
         correct: false
-      - en: "2500 units"
-        de: "2500 Einheiten"
+      - en: "3,100"
+        de: "3.100"
         correct: false
-      - en: "600 units"
-        de: "600 Einheiten"
+      - en: "600"
+        de: "600"
         correct: false
     explanation:
-      en: "Net pay is gross pay minus deductions: 2500 - 600 = 1900."
-      de: "Netto ist Brutto minus Abzüge: 2500 - 600 = 1900."
-    source: https://en.wikipedia.org/wiki/Payroll
+      en: "Net pay is gross pay minus deductions: 2,500 − 600 = 1,900. Adding the deductions or reading off one of the two figures mixes up the columns."
+      de: "Netto ist Brutto minus Abzüge: 2.500 − 600 = 1.900. Abzüge zu addieren oder eine der beiden Zahlen abzulesen verwechselt die Spalten."
+    source: https://www.gesetze-im-internet.de/estg/__38.html
   - id: pc-f-deductions
     level: foundation
     difficulty: 950
     type: single
     stem:
-      en: "Which two categories of statutory deductions between gross and net pay are named for Germany in this unit?"
-      de: "Welche zwei Gruppen gesetzlicher Abzüge zwischen Brutto und Netto werden in dieser Einheit für Deutschland genannt?"
+      en: "Who owes the wage tax on an employee's pay, and who withholds it?"
+      de: "Wer schuldet die Lohnsteuer auf das Entgelt, und wer behält sie ein?"
     options:
-      - en: "Income tax and social insurance contributions"
-        de: "Lohnsteuer und Sozialversicherungsbeiträge"
+      - en: "The employee owes it and the employer withholds it"
+        de: "Schuldnerin ist die Person, der Arbeitgeber behält ein"
         correct: true
-      - en: "Rent and electricity costs"
-        de: "Miete und Stromkosten"
+      - en: "The employer owes it and the employee withholds it"
+        de: "Der Arbeitgeber schuldet sie, die Person behält sie ein"
         correct: false
-      - en: "Training costs and travel costs"
-        de: "Weiterbildungs- und Reisekosten"
+      - en: "The tax office owes it and the bank withholds it"
+        de: "Das Finanzamt schuldet sie, die Bank behält sie ein"
         correct: false
-      - en: "Recruiting costs and office supplies"
-        de: "Recruitingkosten und Büromaterial"
+      - en: "The insurer owes it and the employee pays it later"
+        de: "Die Versicherung schuldet sie, die Person zahlt später"
         correct: false
     explanation:
-      en: "The cited German pages describe the calculation of income tax (and church tax) and social insurance contributions as core tasks of the pay statement."
-      de: "Die zitierten deutschen Seiten nennen die Berechnung von Lohn- und Kirchensteuer sowie Sozialversicherungsbeiträgen als Kernaufgaben der Entgeltabrechnung."
-    source: https://de.wikipedia.org/wiki/Entgeltabrechnung
-  - id: pc-f-data
+      en: "§ 38 EStG: the employee is the debtor of the wage tax; the employer deducts it at each payment and passes it on."
+      de: "§ 38 EStG: Die beschäftigte Person ist Steuerschuldnerin; der Arbeitgeber behält die Steuer bei jeder Zahlung ein und führt sie ab."
+    source: https://www.gesetze-im-internet.de/estg/__38.html
+  - id: pc-f-payslip
     level: foundation
-    difficulty: 980
+    difficulty: 1000
     type: single
     stem:
-      en: "A new colleague starts on the first of the month, but nobody tells payroll before the cut-off. What is the most likely consequence?"
-      de: "Eine neue Kollegin beginnt am Monatsersten, aber niemand informiert die Entgeltabrechnung vor dem Stichtag. Was ist die wahrscheinlichste Folge?"
+      en: "Which detail must a German payslip at least show?"
+      de: "Welche Angabe muss eine Abrechnung in Deutschland mindestens enthalten?"
     options:
-      - en: "The payslip is wrong or missing and a correction is needed"
-        de: "Die Abrechnung ist falsch oder fehlt und eine Korrektur wird nötig"
+      - en: "The pay period and how the pay is made up"
+        de: "Zeitraum und Zusammensetzung"
         correct: true
-      - en: "Payroll guesses the correct data on its own from the previous month and the contract template"
-        de: "Die Entgeltabrechnung errät die richtigen Daten selbst anhand des Vormonats und der Vertragsvorlage"
+      - en: "The pay of each colleague in the same team"
+        de: "Das Entgelt jeder Kollegin und jedes Kollegen im Team"
         correct: false
-      - en: "Nothing happens, because late data never matters as long as it reaches payroll sometime that month"
-        de: "Es passiert nichts, weil verspätete Daten nie eine Rolle spielen, solange sie im selben Monat bei der Abrechnung ankommen"
+      - en: "The company's profit for the past year"
+        de: "Den Gewinn des Unternehmens im Vorjahr"
         correct: false
-      - en: "The cut-off date is automatically moved for the new colleague so that the first payslip is still correct"
-        de: "Der Stichtag wird für die neue Kollegin oder den neuen Kollegen automatisch verschoben, sodass die erste Abrechnung trotzdem stimmt"
+      - en: "The employee's latest performance rating"
+        de: "Die letzte Leistungsbeurteilung der Person"
         correct: false
     explanation:
-      en: "Payroll can only calculate what it is told; data that arrives after the cut-off set by the company or provider normally leads to a correction."
-      de: "Die Abrechnung kann nur berechnen, was sie weiß; Daten nach dem vom Unternehmen oder Dienstleister festgelegten Stichtag führen in der Regel zu einer Korrektur."
-    source: https://en.wikipedia.org/wiki/Payroll
-  - id: pc-f-confidential
+      en: "§ 108 GewO requires at least the period and the composition of pay, in text form. Other people's pay is personal data and does not belong there."
+      de: "§ 108 GewO verlangt mindestens Zeitraum und Zusammensetzung in Textform. Entgelte anderer sind personenbezogene Daten und gehören nicht hinein."
+    source: https://www.gesetze-im-internet.de/gewo/__108.html
+  - id: pc-f-minwage
     level: foundation
-    difficulty: 1020
+    difficulty: 1050
     type: single
     stem:
-      en: "A colleague from another team asks you in the canteen how much a named employee earns. What is the right response?"
-      de: "Ein Kollege aus einem anderen Team fragt dich in der Kantine, wie viel eine namentlich genannte Person verdient. Was ist die richtige Reaktion?"
+      en: "In January 2027, an hourly-paid assistant (not an apprentice) is on EUR 14.10 per hour. What applies?"
+      de: "Im Januar 2027 erhält eine Aushilfe (keine Auszubildende) 14,10 Euro je Stunde. Was gilt?"
     options:
-      - en: "Decline: pay data is confidential and shared only on a need-to-know basis"
-        de: "Ablehnen: Entgeltdaten sind vertraulich und werden nur nach Need-to-know weitergegeben"
+      - en: "The rate is below the minimum wage of EUR 14.60"
+        de: "Er liegt unter 14,60 Euro"
         correct: true
-      - en: "Tell him, since you work in HR and the colleague is part of the same company and knows the team well"
-        de: "Es ihm sagen, da du im HR arbeitest und der Kollege zum selben Unternehmen gehört und das Team gut kennt"
+      - en: "The rate is fine because it exceeds EUR 13.90"
+        de: "Der Satz passt, weil er über 13,90 Euro liegt"
         correct: false
-      - en: "Tell him but ask him to keep it secret, because he promises not to pass the number on to anyone"
-        de: "Es ihm sagen, ihn aber bitten, es geheim zu halten, weil er verspricht, die Zahl nicht weiterzugeben"
+      - en: "The rate is fine as long as the contract names it"
+        de: "Der Satz passt, sofern er im Vertrag steht"
         correct: false
-      - en: "Send the payslip by chat so that he can see the exact figures himself and the matter is settled quickly"
-        de: "Die Gehaltsabrechnung per Chat schicken, damit er die genauen Zahlen selbst sehen kann und die Sache schnell erledigt ist"
+      - en: "The minimum wage starts with the second month"
+        de: "Der Mindestlohn gilt erst ab dem zweiten Monat"
         correct: false
     explanation:
-      en: "Pay data is personal data; only people who need it for their task may receive it."
-      de: "Entgeltdaten sind personenbezogene Daten; nur wer sie für seine Aufgabe braucht, darf sie erhalten."
-    source: https://de.wikipedia.org/wiki/Arbeitnehmerdatenschutz
-  - id: pc-p-flow
+      en: "The minimum wage rises to EUR 14.60 on 1 January 2027; EUR 13.90 applied in 2026. A contract cannot agree less, and there is no one-month waiting period."
+      de: "Der Mindestlohn steigt zum 1. Januar 2027 auf 14,60 Euro; 13,90 Euro galten 2026. Ein Vertrag kann ihn nicht unterschreiten, und es gibt keine Wartefrist von einem Monat."
+    source: https://www.bundesregierung.de/breg-de/aktuelles/mindestlohn-faq-1688186
+  - id: pc-p-deadline-tax
     level: practitioner
     difficulty: 1200
     type: single
     stem:
-      en: "Which four kinds of people events does HR typically pass to payroll?"
-      de: "Welche vier Arten von Personalereignissen gibt HR typischerweise an die Entgeltabrechnung weiter?"
+      en: "Wage tax for May is returned monthly. By when must the return be filed and the tax paid?"
+      de: "Die Lohnsteuer für Mai wird monatlich angemeldet. Bis wann müssen Anmeldung und Zahlung erfolgen?"
     options:
-      - en: "Hires, changes, absences and leavers"
-        de: "Eintritte, Änderungen, Abwesenheiten und Austritte"
+      - en: "By 10 June"
+        de: "Bis zum 10. Juni"
         correct: true
-      - en: "Birthdays, hobbies, lunch orders and parking"
-        de: "Geburtstage, Hobbys, Essensbestellungen und Parkplätze"
+      - en: "By 31 May"
+        de: "Bis zum 31. Mai"
         correct: false
-      - en: "Job ads, interviews, offers and rejections"
-        de: "Stellenanzeigen, Vorstellungsgespräche, Angebote und Absagen"
+      - en: "By 30 June"
+        de: "Bis zum 30. Juni"
         correct: false
-      - en: "Only hires"
-        de: "Nur Eintritte"
+      - en: "By 10 May"
+        de: "Bis zum 10. Mai"
         correct: false
     explanation:
-      en: "These four event types change what must be paid and are the core of the HR-to-payroll data flow."
-      de: "Diese vier Ereignisarten verändern, was gezahlt werden muss, und bilden den Kern des Datenflusses von HR zur Entgeltabrechnung."
-    source: https://de.wikipedia.org/wiki/Entgeltabrechnung
-  - id: pc-p-cutoff
+      en: "§ 41a EStG sets the 10th day after the return period. 31 May ignores the 'after', and 30 June is too late."
+      de: "§ 41a EStG nennt den 10. Tag nach Ablauf des Anmeldungszeitraums. Der 31. Mai übersieht das „nach“, der 30. Juni ist zu spät."
+    source: https://www.gesetze-im-internet.de/estg/__41a.html
+  - id: pc-p-deadline-si
     level: practitioner
     difficulty: 1250
     type: single
     stem:
-      en: "A pay change is agreed two days after the cut-off. What is the best action?"
-      de: "Eine Entgeltänderung wird zwei Tage nach dem Stichtag vereinbart. Was ist die beste Maßnahme?"
+      en: "When are social insurance contributions based on this month's pay due at the latest, in their expected amount?"
+      de: "Wann sind Sozialversicherungsbeiträge aus dem Entgelt dieses Monats in voraussichtlicher Höhe spätestens fällig?"
     options:
-      - en: "Tell payroll at once, record the reason and agree how it is handled (next run or correction)"
-        de: "Die Entgeltabrechnung sofort informieren, den Grund festhalten und die Behandlung vereinbaren (nächster Lauf oder Korrektur)"
+      - en: "On the third-last bank working day of the month"
+        de: "Am drittletzten Bankarbeitstag des Monats"
         correct: true
-      - en: "Promise the employee the new amount in the current run, because the agreement is already made and valid"
-        de: "Der beschäftigten Person den neuen Betrag im laufenden Lauf zusagen, weil die Vereinbarung schon getroffen und gültig ist"
+      - en: "On the 10th day of the following month"
+        de: "Am 10. Tag des Folgemonats"
         correct: false
-      - en: "Say nothing and hope payroll notices the change by itself when it checks the master data next month"
-        de: "Nichts sagen und hoffen, dass die Entgeltabrechnung die Änderung bei der nächsten Stammdatenprüfung von selbst bemerkt"
+      - en: "On the 15th day of the following quarter"
+        de: "Am 15. Tag des folgenden Quartals"
         correct: false
-      - en: "Change the figure in the payslip by hand after the run, so that the employee receives the correct amount"
-        de: "Den Betrag nach dem Lauf von Hand auf der Abrechnung ändern, damit die beschäftigte Person den richtigen Betrag erhält"
+      - en: "On the day the annual accounts are closed"
+        de: "Am Tag des Jahresabschlusses"
         correct: false
     explanation:
-      en: "The cut-off is set by the company or provider; late changes are reported at once and handled in a defined way, never as an off-system promise."
-      de: "Der Stichtag wird vom Unternehmen oder Dienstleister festgelegt; späte Änderungen werden sofort gemeldet und geregelt behandelt, nie als Zusage außerhalb des Systems."
-    source: https://en.wikipedia.org/wiki/Payroll
-  - id: pc-p-check
+      en: "§ 23 SGB IV sets the third-last bank working day, with any remainder the next month. The 10th is the wage tax date, which is why the two are easy to mix up."
+      de: "§ 23 SGB IV nennt den drittletzten Bankarbeitstag; ein Rest folgt im nächsten Monat. Der 10. ist der Lohnsteuertermin, daher werden beide leicht verwechselt."
+    source: https://www.gesetze-im-internet.de/sgb_4/__23.html
+  - id: pc-p-cutoff
     level: practitioner
     difficulty: 1300
     type: single
     stem:
-      en: "Which check best catches a leaver who is still paid in the next run?"
-      de: "Welche Kontrolle fängt am besten eine ausgeschiedene Person ab, die im nächsten Lauf noch bezahlt wird?"
+      en: "A pay rise is signed two days after the payroll cut-off, effective this month. What is the best action?"
+      de: "Zwei Tage nach dem Stichtag wird eine Erhöhung unterschrieben, gültig ab diesem Monat. Was ist am besten?"
     options:
-      - en: "Comparing the HR leaver list with the people in the run before the cut-off"
-        de: "Die HR-Austrittsliste vor dem Stichtag mit den Personen im Abrechnungslauf abgleichen"
+      - en: "Tell payroll now and agree on a next-run correction"
+        de: "Abrechnung sofort informieren"
         correct: true
-      - en: "Reading the payslip only after payment, when the employee has received it and could report a mistake"
-        de: "Die Abrechnung erst nach der Zahlung lesen, wenn die beschäftigte Person sie erhalten hat und einen Fehler melden könnte"
+      - en: "Promise the person a separate cash payment today"
+        de: "Der Person heute eine Barzahlung zusagen"
         correct: false
-      - en: "Waiting for the former employee to complain or return the money once the account shows the extra payment"
-        de: "Abwarten, bis sich die ausgeschiedene Person beschwert oder das Geld zurückzahlt, wenn das Konto die zusätzliche Zahlung zeigt"
+      - en: "Wait and enter it with next month's changes unnoticed"
+        de: "Abwarten und unkommentiert mit dem Folgemonat erfassen"
         correct: false
-      - en: "Deleting the leaver's HR record right after the last day, so that payroll can no longer find the person"
-        de: "Den HR-Datensatz der ausgeschiedenen Person direkt nach dem letzten Tag löschen, damit die Abrechnung sie nicht mehr findet"
+      - en: "Backdate the form so that it meets the cut-off"
+        de: "Das Formular rückdatieren, damit es den Stichtag trifft"
         correct: false
     explanation:
-      en: "A comparison with the HR records before the cut-off is a preventive plausibility check; the other options act too late or destroy information."
-      de: "Der Abgleich mit den HR-Unterlagen vor dem Stichtag ist eine vorbeugende Plausibilitätsprüfung; die anderen Optionen kommen zu spät oder vernichten Informationen."
-    source: https://de.wikipedia.org/wiki/Entgeltabrechnung
-  - id: pc-p-correction
+      en: "Late data is reported at once and handled in a defined, documented way. Off-system cash, silence or backdating break controls and hide the error."
+      de: "Späte Daten werden sofort gemeldet und nachvollziehbar verarbeitet. Barzahlungen, Schweigen oder Rückdatieren umgehen Kontrollen und verdecken den Fehler."
+    source: https://www.gesetze-im-internet.de/estg/__41a.html
+  - id: pc-p-compare
+    level: practitioner
+    difficulty: 1300
+    type: single
+    stem:
+      en: "Which check is best for spotting a leaver who is still being paid?"
+      de: "Welche Prüfung findet am besten eine ausgeschiedene Person, die weiter bezahlt wird?"
+    options:
+      - en: "Comparing the pay list with HR's active staff"
+        de: "Zahlliste mit HR-Bestand abgleichen"
+        correct: true
+      - en: "Totalling the gross pay twice with a calculator"
+        de: "Die Bruttosumme zweimal mit dem Rechner addieren"
+        correct: false
+      - en: "Asking staff to report if they see odd payslips"
+        de: "Beschäftigte bitten, seltsame Abrechnungen zu melden"
+        correct: false
+      - en: "Reading through the tax office's last letter"
+        de: "Das letzte Schreiben des Finanzamts durchlesen"
+        correct: false
+    explanation:
+      en: "Matching the run against HR records shows people paid but no longer employed, before money goes out. Adding the same total twice only confirms arithmetic."
+      de: "Der Abgleich zwischen Lauf und HR-Daten zeigt bezahlte, aber nicht mehr beschäftigte Personen vor der Zahlung. Doppeltes Addieren bestätigt nur die Rechnung."
+    source: https://www.gesetze-im-internet.de/sgb_4/__28f.html
+  - id: pc-p-info
     level: practitioner
     difficulty: 1350
     type: single
     stem:
-      en: "Which sequence describes a traceable correction of a payroll error?"
-      de: "Welche Reihenfolge beschreibt eine nachvollziehbare Korrektur eines Abrechnungsfehlers?"
+      en: "An employee in a site with 260 staff asks for comparison pay information. Only four people of the other sex do the comparison job. What happens?"
+      de: "Ein Beschäftigter in einem Betrieb mit 260 Personen bittet um Vergleichsentgelt. Nur vier Personen des anderen Geschlechts üben die Vergleichstätigkeit aus. Was folgt?"
     options:
-      - en: "Log the case, find the cause at the source, let payroll correct it in the system, inform the person, record the fix"
-        de: "Den Fall protokollieren, die Ursache an der Quelle finden, die Abrechnung im System korrigieren lassen, die Person informieren, die Korrektur festhalten"
+      - en: "No comparison value is disclosed for this job"
+        de: "Für diese Tätigkeit wird kein Vergleichswert genannt"
         correct: true
-      - en: "Pay the difference in cash without a record and tell no one, so that the employee is satisfied quickly"
-        de: "Die Differenz bar ohne Beleg zahlen und niemandem etwas sagen, damit die beschäftigte Person schnell zufrieden ist"
+      - en: "The individual pay of all four people is listed"
+        de: "Die Entgelte aller vier Personen werden aufgelistet"
         correct: false
-      - en: "Correct the HR record only and ignore payroll, since the next run will pick up the new data on its own"
-        de: "Nur den HR-Datensatz korrigieren und die Abrechnung nicht beachten, da der nächste Lauf die neuen Daten von selbst übernimmt"
+      - en: "The request is void as the site has too few staff"
+        de: "Die Anfrage entfällt, weil der Betrieb zu klein ist"
         correct: false
-      - en: "Wait for the annual audit, where the error will be found and corrected together with all other findings"
-        de: "Auf die Jahresprüfung warten, bei der der Fehler gefunden und zusammen mit allen anderen Feststellungen korrigiert wird"
+      - en: "A mean of the whole company is given instead"
+        de: "Stattdessen wird ein Firmenmittelwert genannt"
         correct: false
     explanation:
-      en: "A correction is logged, fixed at the source, executed in the system, communicated and recorded, so that it can be traced later."
-      de: "Eine Korrektur wird erfasst, an der Quelle behoben, im System ausgeführt, kommuniziert und festgehalten, damit sie später nachvollziehbar ist."
-    source: https://en.wikipedia.org/wiki/Payroll
-  - id: pc-a-recon
+      en: "Under § 12(3) EntgTranspG no comparison pay is given when fewer than six people of the other sex do the job; the site itself is above the 200 threshold. Individual pay is not listed."
+      de: "Nach § 12 Abs. 3 EntgTranspG wird bei weniger als sechs Personen des anderen Geschlechts kein Vergleichsentgelt genannt; der Betrieb liegt über der Schwelle von 200. Einzelentgelte werden nicht aufgelistet."
+    source: https://www.gesetze-im-internet.de/entgtranspg/__12.html
+  - id: pc-a-gap
     level: advanced
     difficulty: 1500
     type: single
     stem:
-      en: "In a reconciliation, payroll shows total gross pay of 80000 units and finance shows 77000 units booked as personnel cost. What is the best first step?"
-      de: "Bei einer Abstimmung zeigt die Abrechnung ein Gesamtbrutto von 80000 Einheiten und das Finanzwesen 77000 gebuchte Einheiten Personalkosten. Was ist der beste erste Schritt?"
+      en: "In one job category, men average 5,000 and women 4,700. What is the pay gap relative to men, and what does it call for under the EU Directive's 5 % rule?"
+      de: "In einer Gruppe verdienen Männer im Mittel 5.000, Frauen 4.700. Wie groß ist das Gefälle gegenüber Männern, und was folgt nach der 5-%-Regel der Richtlinie?"
     options:
-      - en: "Trace the 3000 units difference to its source (timing, accruals, corrections, data errors) and fix it there"
-        de: "Die Differenz von 3000 Einheiten bis zur Quelle verfolgen (Zeitpunkt, Abgrenzung, Korrekturen, Datenfehler) und dort beheben"
+      - en: "6 %: check justification and, if unexplained, remedy"
+        de: "6 %: Begründung prüfen und, falls unerklärt, beheben"
         correct: true
-      - en: "Book the 3000 units to any suitable account so that the totals match and the closing can continue on time"
-        de: "Die 3000 Einheiten auf ein passendes Konto buchen, damit die Summen stimmen und der Abschluss pünktlich weitergeht"
+      - en: "6 %: unlawful discrimination is thereby proven"
+        de: "6 %: damit ist Diskriminierung bewiesen"
         correct: false
-      - en: "Ignore it because the difference is below five percent, which is normally accepted as a tolerance"
-        de: "Ignorieren, weil die Differenz unter fünf Prozent liegt, was üblicherweise als Toleranz akzeptiert wird"
+      - en: "4.7 %: below the threshold, so nothing follows"
+        de: "4,7 %: unter der Schwelle, also folgt nichts"
         correct: false
-      - en: "Reduce the payroll figure by 3000 units in the report so that it agrees with the finance ledger"
-        de: "Die Abrechnungszahl im Bericht um 3000 Einheiten senken, damit sie mit dem Finanzbuch übereinstimmt"
+      - en: "3 %: divide the difference by the sum of both"
+        de: "3 %: Differenz durch die Summe beider teilen"
         correct: false
     explanation:
-      en: "Differences between payroll and the booked personnel costs are explained, not smoothed over; the cause is fixed where it arises."
-      de: "Differenzen zwischen Abrechnung und gebuchten Personalkosten werden erklärt, nicht überdeckt; die Ursache wird dort behoben, wo sie entsteht."
-    source: https://de.wikipedia.org/wiki/Entgeltabrechnung
+      en: "(5,000 − 4,700) / 5,000 = 6 %. A gap of at least 5 % matters for reporting employers if it is not justified and not remedied; it does not by itself prove discrimination. Other bases for the division give other numbers."
+      de: "(5.000 − 4.700) / 5.000 = 6 %. Ein Gefälle ab 5 % zählt für berichtspflichtige Arbeitgeber, wenn es nicht begründet und nicht behoben wird; allein beweist es keine Diskriminierung. Andere Bezugsgrößen ergeben andere Zahlen."
+    source: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023L0970
   - id: pc-a-grading
     level: advanced
     difficulty: 1550
     type: single
     stem:
-      en: "What is the idea of job grading (Arbeitsbewertung)?"
-      de: "Was ist die Idee der Arbeitsbewertung?"
+      en: "Two roles are graded differently. A manager argues 'She has always earned less, so keep it.' What is the sound response?"
+      de: "Zwei Stellen sind unterschiedlich eingruppiert. Eine Führungskraft sagt: „Sie hat immer weniger verdient, das bleibt.“ Was ist fachlich richtig?"
     options:
-      - en: "Jobs are rated against comparable criteria so pay differences can be explained; grading attaches to the job, not the person"
-        de: "Stellen werden nach vergleichbaren Kriterien bewertet, damit Entgeltunterschiede erklärbar sind; die Bewertung gilt der Stelle, nicht der Person"
+      - en: "Compare the roles on written, gender-neutral criteria"
+        de: "Stellen nach neutralen Kriterien messen"
         correct: true
-      - en: "Each person is graded by their manager according to the impression they made in the past months"
-        de: "Jede Person wird von ihrer Führungskraft nach dem Eindruck der letzten Monate eingestuft"
+      - en: "Keep the grades, since history is an objective criterion"
+        de: "Die Gruppen behalten, da Historie ein objektives Kriterium ist"
         correct: false
-      - en: "All jobs always receive identical pay, because grading removes every difference between roles"
-        de: "Alle Stellen erhalten immer identisches Entgelt, weil die Bewertung jeden Unterschied zwischen Rollen aufhebt"
+      - en: "Raise her pay without recording any reason"
+        de: "Ihr Entgelt ohne jede Begründung anheben"
         correct: false
-      - en: "Grading is only about job titles and the order of the organisation chart, never about the requirements of the job"
-        de: "Bewertung betrifft nur Stellenbezeichnungen und die Reihenfolge im Organigramm, nie die Anforderungen der Stelle"
+      - en: "Ask her for her pay at the previous employer"
+        de: "Nach ihrem Entgelt beim früheren Arbeitgeber fragen"
         correct: false
     explanation:
-      en: "The German article describes procedures that determine the value of a job as the main parameter of pay differentiation, aiming at approximately fair pay."
-      de: "Der deutsche Artikel beschreibt Verfahren, die den Arbeitswert einer Tätigkeit als Hauptparameter der Entgeltdifferenzierung bestimmen, mit dem Ziel annähernd gerechten Entgelts."
-    source: https://de.wikipedia.org/wiki/Arbeitsbewertung
-  - id: pc-a-outsource
+      en: "Grading attaches to the job's requirements. Past pay is not a job criterion and can carry earlier disparities; the Directive also bars asking applicants about pay history. A change without a documented reason cannot be explained later."
+      de: "Die Eingruppierung folgt den Anforderungen der Stelle. Frühere Entgelte sind kein Stellenmerkmal und können Ungleichheit fortschreiben; die Richtlinie verbietet zudem die Frage nach der Entgelthistorie. Ohne Begründung lässt sich die Änderung später nicht erklären."
+    source: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023L0970
+  - id: pc-a-variable
     level: advanced
-    difficulty: 1580
+    difficulty: 1600
     type: single
     stem:
-      en: "A company outsources payroll to a provider. Which statement is correct?"
-      de: "Ein Unternehmen lagert die Abrechnung an einen Dienstleister aus. Welche Aussage stimmt?"
+      en: "A director wants a large individual bonus for call-centre agents, citing 'meta-analyses show bonuses work'. What is the best advice?"
+      de: "Die Geschäftsführung will einen hohen Einzelbonus für Callcenter-Mitarbeitende, denn „Metaanalysen zeigen, dass Boni wirken“. Was rätst du?"
     options:
-      - en: "The work moves to the provider, but the company stays responsible for correct data, checking results and protecting pay data"
-        de: "Die Arbeit geht an den Dienstleister, aber das Unternehmen bleibt verantwortlich für korrekte Daten, Ergebniskontrolle und Schutz der Entgeltdaten"
+      - en: "Pilot it and watch what else it changes, e.g. quality"
+        de: "Ihn erproben und Nebenwirkungen wie Qualität mitmessen"
         correct: true
-      - en: "The company has no further duties once the contract with the provider is signed and the first run is done"
-        de: "Das Unternehmen hat keine weiteren Pflichten, sobald der Vertrag mit dem Dienstleister unterschrieben und der erste Lauf erledigt ist"
+      - en: "Adopt it, as the average effect guarantees gains here"
+        de: "Ihn einführen, der Durchschnittseffekt sichert Gewinne"
         correct: false
-      - en: "Cut-off dates no longer matter, because the provider adapts to whatever data the company sends it later"
-        de: "Stichtage spielen keine Rolle mehr, weil sich der Dienstleister nach den Daten richtet, die das Unternehmen später schickt"
+      - en: "Reject it, as incentives harm performance overall"
+        de: "Ihn ablehnen, Anreize schaden der Leistung generell"
         correct: false
-      - en: "The provider can see all pay data without any agreement, because it performs the calculation as a service"
-        de: "Der Dienstleister darf alle Entgeltdaten ohne Vereinbarung einsehen, weil er die Berechnung als Service erbringt"
+      - en: "Adopt it for one person and compare with their past"
+        de: "Ihn für eine Person einführen und mit früher vergleichen"
         correct: false
     explanation:
-      en: "Outsourcing moves the work, not the responsibility; roles, deadlines, checks and data protection are agreed in writing."
-      de: "Auslagern verlagert die Arbeit, nicht die Verantwortung; Rollen, Stichtage, Prüfungen und Datenschutz werden schriftlich vereinbart."
-    source: https://en.wikipedia.org/wiki/Payroll
+      en: "The meta-analysis finds a positive average relation that depends on design and culture. An average does not promise results here, so test it with measures that include what a bonus may crowd out; one person is no comparison."
+      de: "Die Metaanalyse findet im Mittel einen positiven Zusammenhang, abhängig von Gestaltung und Kultur. Ein Durchschnitt sichert hier nichts zu; erprobe mit Kennzahlen auch für das, was ein Bonus verdrängen kann. Eine Person ist kein Vergleich."
+    source: https://pmc.ncbi.nlm.nih.gov/articles/PMC9897207
+  - id: pc-a-recon
+    level: advanced
+    difficulty: 1600
+    type: single
+    stem:
+      en: "Payroll gross totals 80,000 but finance booked 77,000 as staff cost. What is the best first step?"
+      de: "Die Abrechnung zeigt 80.000 Brutto, die Buchhaltung hat 77.000 Personalaufwand gebucht. Was tust du zuerst?"
+    options:
+      - en: "List items behind the 3,000 and trace each cause"
+        de: "Die Posten hinter den 3.000 auflisten und Ursachen verfolgen"
+        correct: true
+      - en: "Book 3,000 as a rounding difference to close"
+        de: "Die 3.000 als Rundungsdifferenz ausbuchen"
+        correct: false
+      - en: "Change the payroll total so both systems agree"
+        de: "Die Abrechnungssumme ändern, damit beide passen"
+        correct: false
+      - en: "Wait for the next month to see if it evens out"
+        de: "Den nächsten Monat abwarten, ob es sich ausgleicht"
+        correct: false
+    explanation:
+      en: "A difference is explained from its items (timing, accruals, corrections) and fixed at its source. Writing it off or editing a system hides it, and waiting lets an error repeat."
+      de: "Eine Differenz wird anhand ihrer Posten erklärt (Zeitpunkte, Abgrenzungen, Korrekturen) und an der Quelle behoben. Ausbuchen oder Ändern verdeckt sie, Warten lässt Fehler wiederkehren."
+    source: https://www.gesetze-im-internet.de/sgb_4/__28f.html
   - id: pc-a-controls
     level: advanced
     difficulty: 1650
     type: single
     stem:
-      en: "Someone asks you to change an employee's bank details for the next pay run by email. Which control is most appropriate?"
-      de: "Jemand bittet dich per E-Mail, die Bankdaten einer beschäftigten Person für den nächsten Abrechnungslauf zu ändern. Welche Kontrolle ist am passendsten?"
+      en: "An email, apparently from an employee, asks to change their bank details before tomorrow's run. What is the best control?"
+      de: "Eine E-Mail, scheinbar von einem Mitarbeiter, bittet um neue Bankdaten vor dem Lauf morgen. Welche Kontrolle ist am besten?"
     options:
-      - en: "Verify the request through a known channel and apply a four-eyes check, leaving an audit trail"
-        de: "Die Anfrage über einen bekannten Kanal verifizieren, das Vier-Augen-Prinzip anwenden und eine Nachvollziehbarkeit sichern"
+      - en: "Confirm via a known channel and use four eyes"
+        de: "Über einen bekannten Kanal bestätigen und vier Augen nutzen"
         correct: true
-      - en: "Change it immediately to be helpful, because the email comes from a company address and looks genuine"
-        de: "Sofort ändern, um hilfsbereit zu sein, weil die E-Mail von einer Firmenadresse stammt und echt wirkt"
+      - en: "Change it at once, as the run is due tomorrow"
+        de: "Sofort ändern, weil der Lauf morgen ansteht"
         correct: false
-      - en: "Forward the email to the whole HR team and let whoever has time first make the change in the system"
-        de: "Die E-Mail an das ganze HR-Team weiterleiten und die Änderung von der Person im System durchführen lassen, die zuerst Zeit hat"
+      - en: "Reply to the email and ask for a signature scan"
+        de: "Auf die E-Mail antworten und einen Unterschriftscan erbitten"
         correct: false
-      - en: "Change it only in the HR system and not tell payroll, since payroll reads the master data on its own"
-        de: "Nur im HR-System ändern und die Abrechnung nicht informieren, da diese die Stammdaten selbst ausliest"
+      - en: "Change it and check with them after the payment"
+        de: "Ändern und nach der Zahlung bei der Person nachfragen"
         correct: false
     explanation:
-      en: "Bank detail changes are a classic risk of error and misuse; the four-eyes principle and an audit trail reduce that risk."
-      de: "Änderungen von Bankdaten sind ein klassisches Risiko für Fehler und Missbrauch; Vier-Augen-Prinzip und Prüfspur senken dieses Risiko."
-    source: https://de.wikipedia.org/wiki/Vier-Augen-Prinzip
+      en: "Bank-detail changes are a common fraud target. Replying or scanning uses the possibly fake channel, and checking after payment is too late; a separate confirmation and a second person reduce the risk."
+      de: "Änderungen von Bankdaten sind ein häufiges Betrugsziel. Antwort oder Scan nutzen den womöglich gefälschten Kanal, Nachfragen nach der Zahlung ist zu spät; separate Bestätigung und zweite Person senken das Risiko."
+    source: https://www.gesetze-im-internet.de/sgb_4/__28f.html
+  - id: pc-a-outsource
+    level: advanced
+    difficulty: 1650
+    type: single
+    stem:
+      en: "A payroll provider says it now 'owns compliance'. Your company signs next week. What should the agreement make clear?"
+      de: "Ein Abrechnungsdienstleister sagt, die Compliance liege jetzt bei ihm. Ihr unterschreibt nächste Woche. Was muss die Vereinbarung klären?"
+    options:
+      - en: "Data deadlines, checks, error handling and data protection"
+        de: "Datenfristen, Prüfungen, Fehlerwege und Datenschutz"
+        correct: true
+      - en: "That all responsibility passes to the provider entirely"
+        de: "Dass jede Verantwortung ganz auf den Anbieter übergeht"
+        correct: false
+      - en: "That HR stops reviewing results once it has started"
+        de: "Dass HR die Ergebnisse nach dem Start nicht mehr prüft"
+        correct: false
+      - en: "That only the provider may see HR's master data rules"
+        de: "Dass die Stammdatenregeln von HR geheim bleiben"
+        correct: false
+    explanation:
+      en: "Outsourcing moves work, not responsibility. Agreed deadlines, checks, correction paths and data protection make the split testable; ending your own checks removes the control."
+      de: "Auslagern verlagert Arbeit, nicht Verantwortung. Vereinbarte Fristen, Prüfungen, Korrekturwege und Datenschutz machen die Aufteilung prüfbar; ohne eigene Prüfung fehlt die Kontrolle."
+    source: https://www.gesetze-im-internet.de/sgb_4/__28f.html
