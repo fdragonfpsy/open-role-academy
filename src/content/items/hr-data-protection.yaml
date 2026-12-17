@@ -5,286 +5,358 @@ items:
     difficulty: 900
     type: single
     stem:
-      en: "Which of these is personal data in an HR context?"
-      de: "Welche dieser Angaben ist im HR-Kontext ein personenbezogenes Datum?"
+      en: "A spreadsheet lists no names, just staff numbers next to sick days. HR can match the numbers to people. Is this personal data?"
+      de: "Eine Tabelle enthält keine Namen, sondern Personalnummern neben Krankheitstagen. HR kann die Nummern Personen zuordnen. Sind das personenbezogene Daten?"
     options:
-      - en: "A work email address of an employee"
-        de: "Eine dienstliche E-Mail-Adresse einer beschäftigten Person"
+      - en: "Yes, because the people can be identified indirectly"
+        de: "Ja, weil die Personen indirekt identifizierbar sind"
         correct: true
-      - en: "Only a person's home address"
-        de: "Nur die Privatadresse einer Person"
+      - en: "No, because personal data requires a name in the file"
+        de: "Nein, weil dafür ein Name in der Datei stehen muss"
         correct: false
-      - en: "Only information marked 'confidential'"
-        de: "Nur Informationen, die als „vertraulich“ gekennzeichnet sind"
+      - en: "No, because staff numbers are an internal company code"
+        de: "Nein, weil Personalnummern ein interner Firmencode sind"
         correct: false
-      - en: "Only data stored on paper"
-        de: "Nur Daten, die auf Papier gespeichert sind"
+      - en: "It becomes personal data once the file is sent outside"
+        de: "Personenbezogen wird sie erst, wenn die Datei nach außen geht"
         correct: false
     explanation:
-      en: "Personal data is any information relating to an identified or identifiable person; a work email address counts, regardless of how it is marked or stored."
-      de: "Personenbezogene Daten sind alle Informationen zu einer identifizierten oder identifizierbaren Person; auch eine dienstliche E-Mail-Adresse zählt, unabhängig von Kennzeichnung oder Speicherform."
-    source: https://de.wikipedia.org/wiki/Personenbezogene_Daten
+      en: "The GDPR covers identified or identifiable persons, directly or indirectly. A number that can be matched to someone is enough; whether the file stays internal makes no difference."
+      de: "Die DSGVO erfasst identifizierte oder identifizierbare Personen, auch indirekt. Eine zuordenbare Nummer genügt; ob die Datei intern bleibt, spielt keine Rolle."
+    source: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679
   - id: hrdp-f-minimisation
     level: foundation
     difficulty: 950
     type: single
     stem:
-      en: "What does the principle of data minimisation ask of you?"
-      de: "Was verlangt der Grundsatz der Datenminimierung von dir?"
+      en: "An application form for a warehouse role asks for bank details and marital status. What does data minimisation point to?"
+      de: "Ein Bewerbungsformular für eine Lagerstelle fragt nach Bankverbindung und Familienstand. Was legt die Datenminimierung nahe?"
     options:
-      - en: "Collect and keep only the data you need for the purpose"
-        de: "Nur die Daten erheben und behalten, die du für den Zweck brauchst"
+      - en: "Remove fields the hiring decision does not need"
+        de: "Felder streichen, die die Auswahlentscheidung nicht braucht"
         correct: true
-      - en: "Collect as much as possible in case it is useful later"
-        de: "So viel wie möglich erheben, falls es später nützlich ist"
+      - en: "Keep the fields, as they will be useful after hiring"
+        de: "Die Felder behalten, weil sie nach der Einstellung nützlich sind"
         correct: false
-      - en: "Store all data on private devices to keep it small"
-        de: "Alle Daten auf privaten Geräten speichern, damit im Firmensystem nur wenig bleibt"
+      - en: "Keep them and mention them in the privacy notice"
+        de: "Sie behalten und in den Datenschutzhinweisen erwähnen"
         correct: false
-      - en: "Delete all data every evening"
-        de: "Jeden Abend alle Daten löschen"
+      - en: "Keep them but restrict who can open the form"
+        de: "Sie behalten und den Zugriff auf das Formular einschränken"
         correct: false
     explanation:
-      en: "Data minimisation is one of the named principles: limit data to what is needed for the stated purpose."
-      de: "Datenminimierung ist einer der genannten Grundsätze: Daten auf das für den Zweck Nötige begrenzen."
-    source: https://en.wikipedia.org/wiki/General_Data_Protection_Regulation
+      en: "Data must be limited to what the purpose needs (Art. 5(1)(c)). A notice or access restriction does not make an unnecessary field necessary; bank details can be collected after hiring."
+      de: "Daten sind auf das für den Zweck Nötige zu begrenzen (Art. 5 Abs. 1 Buchst. c). Hinweise oder Zugriffsschutz machen ein unnötiges Feld nicht nötig; die Bankverbindung kann nach der Einstellung erhoben werden."
+    source: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679
   - id: hrdp-f-needtoknow
     level: foundation
     difficulty: 1000
     type: single
     stem:
-      en: "A colleague from another department asks you for a list of employees' salaries 'out of interest'. What is the best response?"
-      de: "Eine Kollegin aus einer anderen Abteilung bittet dich „aus Interesse“ um eine Liste der Gehälter der Beschäftigten. Was ist die beste Reaktion?"
+      en: "A colleague from another department asks you for a salary list 'out of interest'. What do you do?"
+      de: "Ein Kollege aus einer anderen Abteilung bittet dich „aus Interesse“ um eine Gehaltsliste. Was tust du?"
     options:
-      - en: "Decline, because the request does not follow need-to-know, and point her to the HR lead or DPO"
-        de: "Ablehnen, weil die Anfrage dem Need-to-know-Prinzip nicht entspricht, und sie an HR-Leitung oder Datenschutzbeauftragte verweisen"
+      - en: "Decline, since no task of his requires the data"
+        de: "Ablehnen, weil keine seiner Aufgaben diese Daten erfordert"
         correct: true
-      - en: "Send the list, since she works for the same company and colleagues are expected to trust one another"
-        de: "Die Liste schicken, da sie im selben Unternehmen arbeitet und Kolleginnen und Kollegen einander vertrauen sollen"
+      - en: "Send it, since you both work for the same employer"
+        de: "Sie schicken, weil ihr beim selben Arbeitgeber arbeitet"
         correct: false
-      - en: "Send only the half of the list that covers her own team, because that part is closest to her work"
-        de: "Nur die Hälfte der Liste schicken, die ihr eigenes Team betrifft, weil dieser Teil ihrer Arbeit am nächsten liegt, und die Liste vorher als PDF schützen, damit sie nicht verändert wird"
+      - en: "Send the rows for his own team, as they concern him"
+        de: "Die Zeilen seines Teams schicken, da sie ihn betreffen"
         correct: false
-      - en: "Read out the numbers in person so that no written copy exists which could later be forwarded"
-        de: "Die Zahlen mündlich vorlesen, damit keine schriftliche Kopie existiert, die später weitergeleitet werden könnte"
+      - en: "Read the figures aloud so that no copy is created"
+        de: "Die Zahlen vorlesen, damit keine Kopie entsteht"
         correct: false
     explanation:
-      en: "Confidential HR data is shared only with people who need it for their task. Belonging to the same company is not a reason."
-      de: "Vertrauliche HR-Daten gehen nur an Personen, die sie für ihre Aufgabe brauchen. Die Zugehörigkeit zum selben Unternehmen ist kein Grund."
-    source: https://de.wikipedia.org/wiki/Personalakte
-  - id: hrdp-f-dpo
+      en: "Confidential data goes to people who need it for their task. Same employer, a smaller extract or telling it verbally is still a disclosure without a reason."
+      de: "Vertrauliche Daten gehen an Personen, die sie für ihre Aufgabe brauchen. Gleicher Arbeitgeber, ein Ausschnitt oder mündliche Auskunft bleiben eine Weitergabe ohne Grund."
+    source: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679
+  - id: hrdp-f-special
     level: foundation
     difficulty: 1050
     type: single
     stem:
-      en: "You are unsure whether you may share an employee's health-related information with a manager. What should you do first?"
-      de: "Du bist unsicher, ob du gesundheitsbezogene Informationen einer beschäftigten Person an eine Führungskraft weitergeben darfst. Was tust du zuerst?"
+      en: "Which of these HR records falls under a special category of data in Art. 9 GDPR?"
+      de: "Welche dieser HR-Angaben fällt unter eine besondere Kategorie nach Art. 9 DSGVO?"
     options:
-      - en: "Ask the DPO or your HR lead before sharing anything"
-        de: "Die oder den DSB oder die HR-Leitung fragen, bevor du etwas weitergibst"
+      - en: "A note that someone is a trade union member"
+        de: "Eine Notiz, dass jemand Gewerkschaftsmitglied ist"
         correct: true
-      - en: "Share it and ask afterwards"
-        de: "Weitergeben und danach fragen"
+      - en: "A record of the person's monthly gross salary"
+        de: "Die Angabe des monatlichen Bruttogehalts"
         correct: false
-      - en: "Look up a legal deadline online and decide yourself"
-        de: "Eine gesetzliche Frist online nachschlagen und selbst entscheiden, ohne vorher jemanden im Unternehmen zu fragen"
+      - en: "The bank account used for paying the salary"
+        de: "Das Konto, auf das das Gehalt gezahlt wird"
         correct: false
-      - en: "Post a question in a private messaging group"
-        de: "Die Frage in einer privaten Messenger-Gruppe stellen"
+      - en: "The score given in the annual performance review"
+        de: "Die Bewertung aus dem jährlichen Beurteilungsgespräch"
         correct: false
     explanation:
-      en: "The DPO advises on data protection within the organisation. Ask before acting; HR staff do not give legal advice and do not decide such questions alone."
-      de: "Der DSB berät in der Organisation zum Datenschutz. Frage vor dem Handeln; HR-Mitarbeitende geben keine Rechtsberatung und entscheiden solche Fragen nicht allein."
-    source: https://en.wikipedia.org/wiki/Data_protection_officer
+      en: "Trade union membership is listed in Art. 9(1), like health and religious beliefs. Pay, bank details and ratings are confidential personal data but are not on that list."
+      de: "Die Gewerkschaftszugehörigkeit steht in Art. 9 Abs. 1, ebenso Gesundheit und Religion. Gehalt, Konto und Bewertung sind vertrauliche personenbezogene Daten, stehen aber nicht auf der Liste."
+    source: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679
   - id: hrdp-p-basis
     level: practitioner
     difficulty: 1200
     type: single
     stem:
-      en: "Which statement about legal bases in HR is most accurate?"
-      de: "Welche Aussage zu Rechtsgrundlagen im HR-Bereich trifft am ehesten zu?"
+      en: "Which legal basis most directly covers using an employee's bank details to pay the salary?"
+      de: "Welche Rechtsgrundlage deckt die Nutzung der Bankverbindung für die Gehaltszahlung am unmittelbarsten ab?"
     options:
-      - en: "Each HR process should rely on an identifiable legal basis; if you cannot name it, ask the DPO"
-        de: "Jeder HR-Prozess sollte sich auf eine erkennbare Rechtsgrundlage stützen; kannst du sie nicht benennen, frage den DSB"
+      - en: "Performance of the employment contract"
+        de: "Die Erfüllung des Arbeitsvertrags"
         correct: true
-      - en: "Consent from the employee is always the right basis for everything"
-        de: "Die Einwilligung der beschäftigten Person ist immer die richtige Grundlage für alles, weil sie freiwillig erteilt wird und deshalb jede andere Rechtsgrundlage überflüssig macht"
+      - en: "The employee's consent, renewed each year"
+        de: "Eine jährlich erneuerte Einwilligung der Person"
         correct: false
-      - en: "No basis is needed for internal data"
-        de: "Für interne Daten braucht es keine Grundlage"
+      - en: "The employer's interest in any useful data"
+        de: "Das Interesse des Arbeitgebers an nützlichen Daten"
         correct: false
-      - en: "The basis only matters for external customers"
-        de: "Die Grundlage ist nur für externe Kundschaft relevant"
+      - en: "No basis, as the data stays inside the firm"
+        de: "Keine, da die Daten im Unternehmen bleiben"
         correct: false
     explanation:
-      en: "Personal data may not be processed without at least one legal basis. In employment, consent is not a catch-all, because dependency affects how voluntary it is."
-      de: "Ohne mindestens eine Rechtsgrundlage dürfen personenbezogene Daten nicht verarbeitet werden. Im Beschäftigungsverhältnis ist Einwilligung kein Allheilmittel, weil die Abhängigkeit die Freiwilligkeit beeinflusst."
-    source: https://de.wikipedia.org/wiki/Arbeitnehmerdatenschutz
+      en: "Paying salary is needed to perform the contract (Art. 6(1)(b)). Consent is weak in employment and unnecessary here, legitimate interests need a specific interest and balancing, and internal use still needs a basis."
+      de: "Die Zahlung ist zur Vertragserfüllung nötig (Art. 6 Abs. 1 Buchst. b). Eine Einwilligung ist im Arbeitsverhältnis schwach und hier unnötig, berechtigte Interessen brauchen ein konkretes Interesse mit Abwägung, und auch interne Nutzung braucht eine Grundlage."
+    source: https://www.baden-wuerttemberg.datenschutz.de/faq-rechtsgrundlagen-bei-beschaeftigtendaten/
+  - id: hrdp-p-consent
+    level: practitioner
+    difficulty: 1250
+    type: single
+    stem:
+      en: "HR wants employee photos on the public website, based on consent. Which setup best supports that consent being free?"
+      de: "HR will Mitarbeiterfotos auf der öffentlichen Website zeigen, gestützt auf Einwilligung. Welche Gestaltung stützt die Freiwilligkeit am besten?"
+    options:
+      - en: "A separate form, with refusal and withdrawal without disadvantage"
+        de: "Ein eigenes Formular, Ablehnung und Widerruf ohne Nachteil"
+        correct: true
+      - en: "A clause in the employment contract that covers future photos"
+        de: "Eine Klausel im Arbeitsvertrag, die künftige Fotos abdeckt"
+        correct: false
+      - en: "An email that treats silence within two weeks as agreement"
+        de: "Eine E-Mail, bei der Schweigen nach zwei Wochen als Zustimmung gilt"
+        correct: false
+      - en: "A form handed out by the manager during the appraisal talk"
+        de: "Ein Formular, das die Führungskraft im Beurteilungsgespräch austeilt"
+        correct: false
+    explanation:
+      en: "Because of the power imbalance, refusing and withdrawing must carry no disadvantage. Bundling into the contract, silence, or asking during an appraisal all undermine free choice. § 26(2) BDSG also requires written or electronic form and information in text form."
+      de: "Wegen des Machtungleichgewichts dürfen Ablehnung und Widerruf keine Nachteile bringen. Kopplung an den Vertrag, Schweigen oder eine Bitte im Beurteilungsgespräch untergraben die Wahlfreiheit. § 26 Abs. 2 BDSG verlangt außerdem Schrift- oder elektronische Form und Information in Textform."
+    source: https://www.gesetze-im-internet.de/bdsg_2018/__26.html
   - id: hrdp-p-purpose
     level: practitioner
     difficulty: 1250
     type: single
     stem:
-      en: "Data collected for payroll is to be used to rank employees for promotion. What does purpose limitation suggest?"
-      de: "Daten aus der Gehaltsabrechnung sollen genutzt werden, um Beschäftigte für Beförderungen zu ranken. Was legt die Zweckbindung nahe?"
+      en: "Building access logs, collected for security, are now to be used to check who leaves early. What applies?"
+      de: "Zutrittsprotokolle, die für die Sicherheit erhoben werden, sollen nun zeigen, wer früh geht. Was gilt?"
     options:
-      - en: "Do not reuse it quietly; the new purpose needs to be assessed with the DPO first"
-        de: "Nicht stillschweigend wiederverwenden; der neue Zweck muss zuerst mit dem DSB geprüft werden"
+      - en: "This is a new purpose that must be assessed before use"
+        de: "Das ist ein neuer Zweck, der vor der Nutzung zu prüfen ist"
         correct: true
-      - en: "Reuse it, because the data is already in the system"
-        de: "Wiederverwenden, weil die Daten ohnehin im System sind"
+      - en: "It is permitted, because the employer owns the system"
+        de: "Es ist zulässig, weil dem Arbeitgeber das System gehört"
         correct: false
-      - en: "Reuse it, but only on Fridays"
-        de: "Wiederverwenden, aber nur freitags"
+      - en: "It is permitted, because the data was lawfully collected"
+        de: "Es ist zulässig, weil die Daten rechtmäßig erhoben wurden"
         correct: false
-      - en: "Reuse it if the manager asks nicely"
-        de: "Wiederverwenden, wenn die Führungskraft freundlich fragt"
+      - en: "It is permitted if the manager keeps the results private"
+        de: "Es ist zulässig, wenn die Führungskraft Ergebnisse für sich behält"
         correct: false
     explanation:
-      en: "Purpose limitation means data is used for the purpose it was collected for; a new purpose needs its own assessment."
-      de: "Zweckbindung bedeutet, Daten für den Zweck zu nutzen, für den sie erhoben wurden; ein neuer Zweck braucht eine eigene Prüfung."
-    source: https://en.wikipedia.org/wiki/General_Data_Protection_Regulation
-  - id: hrdp-p-special
+      en: "Purpose limitation (Art. 5(1)(b)) means lawful collection for one purpose does not cover another. Ownership of the system and discretion do not change that; performance monitoring also brings in the works council where there is one."
+      de: "Zweckbindung (Art. 5 Abs. 1 Buchst. b) heißt: Eine rechtmäßige Erhebung für einen Zweck deckt keinen anderen. Eigentum am System und Verschwiegenheit ändern daran nichts; bei Leistungskontrolle ist zudem der Betriebsrat zu beteiligen, wo es einen gibt."
+    source: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679
+  - id: hrdp-p-request
     level: practitioner
     difficulty: 1300
     type: single
     stem:
-      en: "Which handling of an employee's sick-note diagnosis is most appropriate?"
-      de: "Welcher Umgang mit der Diagnose auf der Krankmeldung einer beschäftigten Person ist am angemessensten?"
+      en: "An access request from a former employee arrives on 3 March. By when must the controller answer at the latest, unless the period is extended?"
+      de: "Am 3. März geht das Auskunftsersuchen eines ehemaligen Mitarbeiters ein. Bis wann ist spätestens zu antworten, sofern nicht verlängert wird?"
     options:
-      - en: "Collect only what a documented process requires, restrict access to those who need it, and ask the DPO about new uses"
-        de: "Nur erheben, was ein dokumentierter Prozess verlangt, den Zugriff auf die Nötigen beschränken und bei neuen Verwendungen die Datenschutzbeauftragten fragen"
+      - en: "Within one month of receipt, so about 3 April"
+        de: "Innerhalb eines Monats nach Eingang, also etwa 3. April"
         correct: true
-      - en: "Add it to the shared team calendar for transparency, so that colleagues can plan around the absence"
-        de: "In den gemeinsamen Teamkalender eintragen, um Transparenz zu schaffen und die Planung der Abwesenheit zu erleichtern"
+      - en: "Within three months of receipt, so about 3 June"
+        de: "Innerhalb von drei Monaten, also etwa 3. Juni"
         correct: false
-      - en: "Email it to all managers in the department so that they can judge whether the absence is justified"
-        de: "An alle Führungskräfte der Abteilung mailen, damit sie beurteilen können, ob die Abwesenheit berechtigt ist"
+      - en: "Within 72 hours of receipt, so about 6 March"
+        de: "Innerhalb von 72 Stunden, also etwa 6. März"
         correct: false
-      - en: "Store it in a shared folder that any employee can open, so that payroll finds it quickly when needed"
-        de: "In einem Ordner ablegen, den alle Beschäftigten öffnen können, damit die Entgeltabrechnung es bei Bedarf schnell findet"
+      - en: "By the end of the calendar quarter, on 31 March"
+        de: "Bis zum Ende des Quartals, also zum 31. März"
         correct: false
     explanation:
-      en: "Health data is a special category and needs extra care: minimal collection, restricted access and DPO involvement for any new use."
-      de: "Gesundheitsdaten sind eine besondere Kategorie und brauchen besondere Sorgfalt: minimale Erhebung, eingeschränkter Zugriff und Einbindung des DSB bei jeder neuen Nutzung."
-    source: https://de.wikipedia.org/wiki/Personenbezogene_Daten
-  - id: hrdp-p-request
+      en: "Art. 12(3) sets one month, extendable by two further months where necessary; three months is the maximum with an extension. The 72 hours belong to breach notification."
+      de: "Art. 12 Abs. 3 nennt einen Monat, bei Bedarf um zwei Monate verlängerbar; drei Monate sind also das Höchstmaß mit Verlängerung. Die 72 Stunden gehören zur Meldung von Datenpannen."
+    source: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679
+  - id: hrdp-p-erasure
     level: practitioner
     difficulty: 1350
     type: single
     stem:
-      en: "A former employee asks in writing which data you hold about them. What is the right first step?"
-      de: "Eine ehemalige beschäftigte Person fragt schriftlich, welche Daten du über sie hast. Was ist der richtige erste Schritt?"
+      en: "A former employee asks you to delete their whole file. Payroll records are still under a statutory retention duty. What is right?"
+      de: "Ein ehemaliger Mitarbeiter verlangt die Löschung seiner gesamten Akte. Lohnunterlagen unterliegen noch einer gesetzlichen Aufbewahrungspflicht. Was ist richtig?"
     options:
-      - en: "Log the date of receipt and route the request to the DPO immediately, without promising anything"
-        de: "Eingangsdatum festhalten und die Anfrage sofort an die Datenschutzbeauftragten weiterleiten, ohne etwas zuzusagen"
+      - en: "Keep what the duty covers, delete the rest, and explain"
+        de: "Das Pflichtige behalten, den Rest löschen und dies erklären"
         correct: true
-      - en: "Ignore it, because the person has left and the employment relationship has ended, so no rights remain"
-        de: "Ignorieren, weil die Person ausgeschieden ist und das Arbeitsverhältnis endet, sodass keine Rechte mehr bestehen"
+      - en: "Delete the whole file, since erasure rights prevail"
+        de: "Die ganze Akte löschen, weil das Löschrecht vorgeht"
         correct: false
-      - en: "Send everything you find right away, including notes about other employees that mention the person"
-        de: "Sofort alles schicken, was sich findet, auch Notizen über andere Beschäftigte, die die Person erwähnen"
+      - en: "Keep the whole file, since part of it must be kept"
+        de: "Die ganze Akte behalten, weil ein Teil aufzubewahren ist"
         correct: false
-      - en: "Tell them it will be answered within a specific number of days you recall, without checking the deadline"
-        de: "Ihr mitteilen, dass innerhalb einer bestimmten Zahl von Tagen geantwortet wird, an die du dich erinnerst, ohne die Frist zu prüfen"
+      - en: "Wait until the last period ends before replying"
+        de: "Erst nach Ablauf der letzten Frist antworten"
         correct: false
     explanation:
-      en: "Access requests are a data subject right. HR routes them to the DPO or process owner; whether and how to answer depends on current law and the case, so do not promise anything."
-      de: "Auskunftsanfragen sind ein Betroffenenrecht. HR leitet sie an den DSB oder die zuständige Stelle weiter; ob und wie zu antworten ist, hängt von Rechtslage und Fall ab, daher nichts versprechen."
-    source: https://en.wikipedia.org/wiki/General_Data_Protection_Regulation
+      en: "Erasure does not apply where processing is needed for a legal obligation or legal claims (Art. 17(3)), but that covers those records, not the whole file. The person still gets an answer within the Art. 12(3) period."
+      de: "Die Löschpflicht entfällt, soweit die Verarbeitung für eine rechtliche Verpflichtung oder Rechtsansprüche nötig ist (Art. 17 Abs. 3), aber das betrifft diese Unterlagen, nicht die ganze Akte. Die Antwort bleibt innerhalb der Frist des Art. 12 Abs. 3 fällig."
+    source: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679
   - id: hrdp-a-design
     level: advanced
     difficulty: 1500
     type: single
     stem:
-      en: "A new applicant portal is planned. When should the DPO be involved?"
-      de: "Ein neues Bewerbungsportal ist geplant. Wann sollte der DSB einbezogen werden?"
+      en: "A vendor demo of a new applicant portal pre-ticks 'keep my profile for future roles' and shows recruiters every field. What should you require?"
+      de: "Die Demo eines neuen Bewerbungsportals hat „Profil für künftige Stellen speichern“ vorangekreuzt und zeigt Recruitern jedes Feld. Was solltest du verlangen?"
     options:
-      - en: "At the design stage, before go-live, so purpose, data set, access and deletion are defined up front"
-        de: "In der Entwurfsphase vor dem Livegang, damit Zweck, Datenumfang, Zugriff und Löschung vorab festgelegt werden"
+      - en: "Unticked opt-in and role-based field access before go-live"
+        de: "Opt-in ohne Vorauswahl und rollenbasierten Feldzugriff vor dem Start"
         correct: true
-      - en: "Only after the first complaint, because before that there is nothing concrete for the DPO to assess"
-        de: "Erst nach der ersten Beschwerde, weil die Datenschutzbeauftragten vorher nichts Konkretes bewerten können"
+      - en: "Go live as shown and adjust settings after first complaints"
+        de: "So starten und Einstellungen nach ersten Beschwerden anpassen"
         correct: false
-      - en: "Never, because software vendors handle data protection for their customers as part of the product"
-        de: "Nie, weil Softwareanbieter den Datenschutz für ihre Kunden im Rahmen des Produkts übernehmen"
+      - en: "Keep the tick and describe it in a longer privacy notice"
+        de: "Das Häkchen lassen und in längeren Hinweisen beschreiben"
         correct: false
-      - en: "Only shortly before go-live, once the project team has finished the technical work and the settings"
-        de: "Erst kurz vor dem Livegang, wenn das Projektteam die technische Arbeit und die Einstellungen abgeschlossen hat"
+      - en: "Ask recruiters to promise they will skip irrelevant fields"
+        de: "Recruiter versprechen lassen, irrelevante Felder zu überspringen"
         correct: false
     explanation:
-      en: "Privacy by design means taking privacy into account throughout the process, proactively rather than after problems appear."
-      de: "Privacy by Design bedeutet, den Schutz der Privatsphäre über den gesamten Prozess zu berücksichtigen, vorbeugend statt erst nach Problemen."
-    source: https://en.wikipedia.org/wiki/Privacy_by_design
+      en: "Art. 25 requires protection by design and by default: the sparing setting is the default and access follows need. A longer notice or a promise does not change what the system does."
+      de: "Art. 25 verlangt Datenschutz durch Technikgestaltung und Voreinstellungen: Die sparsame Einstellung ist Standard, Zugriff folgt dem Bedarf. Längere Hinweise oder Versprechen ändern nicht, was das System tut."
+    source: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679
   - id: hrdp-a-processor
     level: advanced
     difficulty: 1550
     type: single
     stem:
-      en: "Your company uses external HR software that processes employee data on its behalf. Which statement fits best?"
-      de: "Dein Unternehmen nutzt externe HR-Software, die Beschäftigtendaten in seinem Auftrag verarbeitet. Welche Aussage passt am besten?"
+      en: "A cloud HR system will store employee data for your firm. The vendor says: 'We are certified, so data protection is now our responsibility.' How do you respond?"
+      de: "Ein Cloud-HR-System soll Beschäftigtendaten deiner Firma speichern. Der Anbieter sagt: „Wir sind zertifiziert, der Datenschutz liegt jetzt bei uns.“ Wie reagierst du?"
     options:
-      - en: "The company stays accountable; involve the DPO and procurement and check that terms and tool settings match"
-        de: "Das Unternehmen bleibt verantwortlich; Datenschutzbeauftragte und Einkauf einbinden und prüfen, ob Vertragsbedingungen und Toolkonfiguration passen"
+      - en: "We remain responsible and need a processor contract first"
+        de: "Wir bleiben verantwortlich und brauchen zuerst einen AV-Vertrag"
         correct: true
-      - en: "Responsibility passes completely to the vendor, because the vendor operates the software and stores the data"
-        de: "Die Verantwortung geht vollständig auf den Anbieter über, weil er die Software betreibt und die Daten speichert"
+      - en: "Accept it, as certification moves responsibility to them"
+        de: "Zustimmen, weil die Zertifizierung die Verantwortung verlagert"
         correct: false
-      - en: "No review is needed if the vendor is well known and widely used by other large companies in the sector"
-        de: "Eine Prüfung ist nicht nötig, wenn der Anbieter bekannt ist und von anderen großen Unternehmen der Branche genutzt wird"
+      - en: "Accept it, as they hold the servers and run the software"
+        de: "Zustimmen, weil sie die Server betreiben und die Software führen"
         correct: false
-      - en: "HR staff should draft the legal terms alone, since they know best which employee data the tool will process"
-        de: "Die HR-Mitarbeitenden sollten die rechtlichen Bedingungen allein entwerfen, da sie am besten wissen, welche Daten das Tool verarbeitet"
+      - en: "Skip the contract, since our employment contracts suffice"
+        de: "Auf den Vertrag verzichten, da die Arbeitsverträge reichen"
         correct: false
     explanation:
-      en: "The controller remains responsible and must be able to demonstrate compliance even when a processor does the work."
-      de: "Der Verantwortliche bleibt verantwortlich und muss die Einhaltung nachweisen können, auch wenn ein Auftragsverarbeiter die Arbeit erledigt."
-    source: https://en.wikipedia.org/wiki/General_Data_Protection_Regulation
+      en: "The firm decides purposes and means, so it is the controller; the vendor processing on its behalf needs a contract under Art. 28(3). Certification or hosting does not move the controller's accountability, and employment contracts bind employees, not the vendor."
+      de: "Die Firma entscheidet über Zwecke und Mittel und ist Verantwortliche; der Anbieter braucht einen Vertrag nach Art. 28 Abs. 3. Zertifikate oder Hosting verlagern die Rechenschaft nicht, und Arbeitsverträge binden Beschäftigte, nicht den Anbieter."
+    source: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679
   - id: hrdp-a-breach
     level: advanced
     difficulty: 1600
     type: single
     stem:
-      en: "You accidentally emailed a spreadsheet with employee data to the wrong external address. What is the best action?"
-      de: "Du hast versehentlich eine Tabelle mit Beschäftigtendaten an eine falsche externe Adresse gemailt. Was ist die beste Handlung?"
+      en: "Friday 17:00: a salary list went to an outside address. You cannot yet tell whether it was opened. What is the best next step?"
+      de: "Freitag 17 Uhr: Eine Gehaltsliste ging an eine externe Adresse. Ob sie geöffnet wurde, ist unklar. Was ist der beste nächste Schritt?"
     options:
-      - en: "Escalate immediately to the DPO and IT security per the company process and document the facts"
-        de: "Sofort gemäß Unternehmensprozess an Datenschutzbeauftragte und IT-Sicherheit eskalieren und die Fakten dokumentieren"
+      - en: "Report to the DPO and IT security now with the known facts"
+        de: "Jetzt DSB und IT-Sicherheit mit den bekannten Fakten informieren"
         correct: true
-      - en: "Wait a few days to see whether anything happens, since the recipient may simply delete the message"
-        de: "Ein paar Tage abwarten, ob etwas passiert, da die empfangende Person die Nachricht vielleicht einfach löscht"
+      - en: "Wait until Monday to learn whether the recipient opened it"
+        de: "Bis Montag warten, ob die Empfängerin sie geöffnet hat"
         correct: false
-      - en: "Contact the supervisory authority yourself before telling anyone internally, so that the deadline is met"
-        de: "Die Aufsichtsbehörde selbst kontaktieren, bevor intern jemand informiert wird, damit die Frist eingehalten wird"
+      - en: "Ask the recipient to delete it and close the case if they agree"
+        de: "Um Löschung bitten und den Fall bei Zusage schließen"
         correct: false
-      - en: "Quietly ask the recipient to delete it and consider the matter closed if they confirm by reply"
-        de: "Die empfangende Person still bitten, die Nachricht zu löschen, und die Sache als erledigt ansehen, wenn sie antwortet"
+      - en: "Investigate alone until you are certain a breach occurred"
+        de: "Allein nachforschen, bis die Verletzung sicher feststeht"
         correct: false
     explanation:
-      en: "Breach handling starts with immediate internal escalation; the DPO and management decide on external steps based on current law. Honest, factual documentation helps containment."
-      de: "Der Umgang mit Datenpannen beginnt mit sofortiger interner Eskalation; DSB und Leitung entscheiden anhand der aktuellen Rechtslage über externe Schritte. Ehrliche, sachliche Dokumentation hilft bei der Eindämmung."
-    source: https://en.wikipedia.org/wiki/Data_breach
+      en: "The 72-hour period in Art. 33(1) runs from awareness, includes the weekend, and the controller must document the breach. A deletion request may help limit harm but does not replace escalation or the risk assessment."
+      de: "Die 72 Stunden aus Art. 33 Abs. 1 laufen ab Bekanntwerden, auch übers Wochenende, und der Verantwortliche muss dokumentieren. Eine Löschbitte kann den Schaden begrenzen, ersetzt aber weder Eskalation noch Risikobewertung."
+    source: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679
+  - id: hrdp-a-works-agreement
+    level: advanced
+    difficulty: 1600
+    type: single
+    stem:
+      en: "A draft works agreement allows analysing all employee emails 'because both sides agree'. What is the sound assessment?"
+      de: "Ein Entwurf einer Betriebsvereinbarung erlaubt die Auswertung sämtlicher Mitarbeiter-E-Mails, „weil beide Seiten zustimmen“. Wie ist das einzuschätzen?"
+    options:
+      - en: "It must still meet the GDPR, and a court can review it fully"
+        de: "Sie muss dennoch die DSGVO erfüllen und ist gerichtlich voll prüfbar"
+        correct: true
+      - en: "It is lawful, since the works council speaks for the staff"
+        de: "Sie ist rechtmäßig, weil der Betriebsrat für die Belegschaft spricht"
+        correct: false
+      - en: "It is lawful, since collective agreements override the GDPR"
+        de: "Sie ist rechtmäßig, weil Kollektivvereinbarungen der DSGVO vorgehen"
+        correct: false
+      - en: "It needs no review if each employee also signs a consent"
+        de: "Sie braucht keine Prüfung, wenn jede Person zusätzlich einwilligt"
+        correct: false
+    explanation:
+      en: "In C-65/23 the CJEU held that collective agreements must satisfy the GDPR's requirements, including principles and legal basis, subject to full judicial review. Agreement by both sides or extra signatures do not cure a disproportionate measure."
+      de: "Laut EuGH C-65/23 müssen Kollektivvereinbarungen die Anforderungen der DSGVO erfüllen, einschließlich Grundsätzen und Rechtsgrundlage, und sind voll überprüfbar. Zustimmung beider Seiten oder Unterschriften heilen keine unverhältnismäßige Maßnahme."
+    source: https://cms.law/en/deu/legal-updates/european-court-of-justice-no-deviation-from-gdpr-standards-via-works-agreements
   - id: hrdp-a-monitoring
     level: advanced
     difficulty: 1650
     type: single
     stem:
-      en: "A manager asks you to activate software that logs employees' computer activity. What is the most appropriate response?"
-      de: "Eine Führungskraft bittet dich, eine Software zu aktivieren, die die Computeraktivität von Beschäftigten protokolliert. Was ist die angemessenste Reaktion?"
+      en: "A manager wants activity-logging software switched on next week to find out who works little. Your company has a works council. What is the best response?"
+      de: "Eine Führungskraft will ab nächster Woche eine Aktivitätsprotokollierung, um zu sehen, wer wenig arbeitet. Es gibt einen Betriebsrat. Was ist die beste Reaktion?"
     options:
-      - en: "Do not activate it; document the purpose and involve the DPO and, where applicable, the works council first"
-        de: "Nicht aktivieren; den Zweck dokumentieren und zuerst Datenschutzbeauftragte und gegebenenfalls Betriebsrat einbeziehen"
+      - en: "Hold it, define the goal, and involve DPO and works council"
+        de: "Stoppen, Ziel klären und DSB sowie Betriebsrat einbeziehen"
         correct: true
-      - en: "Activate it quietly, since managers decide how work is organised and what tools are used in their team"
-        de: "Still aktivieren, da Führungskräfte entscheiden, wie die Arbeit organisiert wird und welche Tools im Team genutzt werden"
+      - en: "Run a silent one-week test before raising it with anyone"
+        de: "Eine stille Testwoche fahren, bevor jemand informiert wird"
         correct: false
-      - en: "Activate it for a trial week without informing anyone, to see first whether the data is useful at all"
-        de: "Für eine Testwoche aktivieren, ohne jemanden zu informieren, um zunächst zu sehen, ob die Daten überhaupt nützlich sind"
+      - en: "Switch it on, as managers decide which tools a team uses"
+        de: "Einschalten, weil Führungskräfte über Teamwerkzeuge entscheiden"
         correct: false
-      - en: "Activate it if the vendor says it is compliant, since the vendor knows the legal rules for its own product"
-        de: "Aktivieren, wenn der Anbieter Konformität zusagt, da er die rechtlichen Regeln für sein eigenes Produkt kennt"
+      - en: "Switch it on if the vendor states the tool is compliant"
+        de: "Einschalten, wenn der Anbieter Konformität zusichert"
         correct: false
     explanation:
-      en: "Monitoring at the workplace is a high-caution topic where national rules and collective agreements may apply; the DPO and works council need to be involved before implementation."
-      de: "Überwachung am Arbeitsplatz ist ein Thema besonderer Vorsicht, bei dem nationale Regeln und Kollektivvereinbarungen greifen können; DSB und Betriebsrat sind vor der Umsetzung einzubeziehen."
-    source: https://de.wikipedia.org/wiki/Arbeitnehmerdatenschutz
+      en: "Tools that monitor behaviour or performance need works council co-determination (§ 87(1) no. 6 BetrVG), and purpose, necessity and legal basis must be clear first. A silent test is itself monitoring; a vendor claim is not your assessment."
+      de: "Werkzeuge zur Verhaltens- oder Leistungsüberwachung unterliegen der Mitbestimmung (§ 87 Abs. 1 Nr. 6 BetrVG), und Zweck, Erforderlichkeit und Rechtsgrundlage müssen vorher klar sein. Ein stiller Test ist bereits Überwachung; eine Zusage des Anbieters ersetzt deine Prüfung nicht."
+    source: https://www.gesetze-im-internet.de/betrvg/__87.html
+  - id: hrdp-a-analytics
+    level: advanced
+    difficulty: 1650
+    type: single
+    stem:
+      en: "A tool predicts who is likely to resign, and managers would see the scores. A colleague wants it approved. Which assessment is soundest?"
+      de: "Ein Tool sagt voraus, wer wahrscheinlich kündigt, und Führungskräfte sähen die Werte. Eine Kollegin will es freigeben. Welche Einschätzung trägt am besten?"
+    options:
+      - en: "A high score may change treatment and so fulfil itself"
+        de: "Ein hoher Wert kann den Umgang ändern und sich selbst erfüllen"
+        correct: true
+      - en: "High overall accuracy shows that each single score is fair"
+        de: "Hohe Gesamtgenauigkeit zeigt, dass jeder Einzelwert fair ist"
+        correct: false
+      - en: "Showing scores to managers alone keeps the risk to staff low"
+        de: "Werden Werte Führungskräften gezeigt, bleibt das Risiko klein"
+        correct: false
+      - en: "Without health details in the data there is little to assess"
+        de: "Ohne Gesundheitsangaben in den Daten ist wenig zu prüfen"
+        correct: false
+    explanation:
+      en: "A 2021 review names self-fulfilling predictions as a peril: a manager who sees a high score may withhold development, which pushes the person to leave. Also ask who can explain and contest a score and whether the purpose justifies it."
+      de: "Ein Review von 2021 nennt sich selbst erfüllende Prognosen als Gefahr: Wer einen hohen Wert sieht, fördert vielleicht weniger und treibt die Person so zum Gehen. Frage außerdem, wer den Wert erklären und anfechten kann und ob der Zweck ihn rechtfertigt."
+    source: https://alexandria.unisg.ch/server/api/core/bitstreams/ae2f994d-4acf-4f91-a0f6-81238e1b3f3e/content

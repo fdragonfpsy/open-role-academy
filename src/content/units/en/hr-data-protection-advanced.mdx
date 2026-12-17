@@ -2,94 +2,98 @@
 id: hr-data-protection-advanced
 competency: hr-data-protection
 level: advanced
-title: "Designing data protection into HR (EU/Germany): privacy by design, processors, breach handling, monitoring caution and documentation"
+title: "Designing data protection into HR (EU/Germany): privacy by design, vendors, breaches, monitoring and analytics"
 objectives:
-  - "Apply privacy by design and by default to HR processes and systems."
-  - "Describe the controller-processor relationship for HR software at concept level."
-  - "Outline an internal breach handling process with escalation and documentation."
-  - "Assess employee monitoring and time tracking proposals with caution and the right parties."
-  - "Plan training, documentation and ways to keep up with law and authority guidance."
+  - "Apply data protection by design and by default to HR systems."
+  - "Set up processor contracts, records and impact assessments at the right time."
+  - "Handle a personal data breach within the GDPR clock."
+  - "Judge monitoring, works agreement and people analytics proposals."
 minutes: 30
 resources:
-  - wikipedia-privacy-by-design
-  - wikipedia-gdpr
-  - wikipedia-data-breach
-  - wikipedia-de-arbeitnehmerdatenschutz
-  - wikipedia-de-betriebsrat
-  - wikipedia-data-protection-officer
+  - eurlex-gdpr-regulation-2016-679
+  - hbdi-beschaeftigtendaten-eugh-c34-21
+  - cms-cjeu-c65-23-works-agreements
+  - gesetze-betrvg-87
+  - giermindl-2021-dark-sides-people-analytics
+  - youreurope-data-protection-gdpr
 status: ai-draft
 sources:
-  - title: "Privacy by design"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Privacy_by_design
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
+  - title: "Regulation (EU) 2016/679 (General Data Protection Regulation)"
+    author: "EUR-Lex (European Union)"
+    url: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679
+    license: free-access
+    licenseUrl: https://eur-lex.europa.eu/content/legal-notice/legal-notice.html
     usage: cited
-  - title: "General Data Protection Regulation"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/General_Data_Protection_Regulation
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
+  - title: "Bundesdatenschutzgesetz (BDSG), § 26 Datenverarbeitung für Zwecke des Beschäftigungsverhältnisses"
+    author: "Gesetze im Internet (Bundesministerium der Justiz)"
+    url: https://www.gesetze-im-internet.de/bdsg_2018/__26.html
+    license: free-access
+    licenseUrl: https://www.gesetze-im-internet.de/bdsg_2018/__26.html
     usage: cited
-  - title: "Data breach"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Data_breach
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
+  - title: "Betriebsverfassungsgesetz (BetrVG), § 87 Mitbestimmungsrechte"
+    author: "Gesetze im Internet (Bundesministerium der Justiz)"
+    url: https://www.gesetze-im-internet.de/betrvg/__87.html
+    license: free-access
+    licenseUrl: https://www.gesetze-im-internet.de/betrvg/__87.html
     usage: cited
-  - title: "Arbeitnehmerdatenschutz"
-    author: Wikipedia contributors
-    url: https://de.wikipedia.org/wiki/Arbeitnehmerdatenschutz
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/deed.de
+  - title: "European Court of Justice: No deviation from GDPR standards via works agreements"
+    author: "CMS (law firm)"
+    url: https://cms.law/en/deu/legal-updates/european-court-of-justice-no-deviation-from-gdpr-standards-via-works-agreements
+    license: free-access
+    licenseUrl: https://cms.law/en/deu/legal-updates/european-court-of-justice-no-deviation-from-gdpr-standards-via-works-agreements
     usage: cited
-  - title: "Betriebsrat"
-    author: Wikipedia contributors
-    url: https://de.wikipedia.org/wiki/Betriebsrat
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/deed.de
+  - title: "Handreichung zur Verarbeitung personenbezogener Daten von Beschäftigten im Lichte des EuGH-Urteils C-34/21"
+    author: "Hessischer Beauftragter für Datenschutz und Informationsfreiheit (Stand 25.04.2023)"
+    url: https://datenschutz.hessen.de/sites/datenschutz.hessen.de/files/2023-05/handreichung_beschaeftigtendatenschutz_eugh-urteil.pdf
+    license: free-access
+    licenseUrl: https://datenschutz.hessen.de/sites/datenschutz.hessen.de/files/2023-05/handreichung_beschaeftigtendatenschutz_eugh-urteil.pdf
     usage: cited
-  - title: "Data protection officer"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Data_protection_officer
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
+  - title: "The dark sides of people analytics: reviewing the perils for organisations and employees"
+    author: "Giermindl et al., European Journal of Information Systems"
+    url: https://alexandria.unisg.ch/server/api/core/bitstreams/ae2f994d-4acf-4f91-a0f6-81238e1b3f3e/content
+    license: CC-BY-NC-ND-4.0
+    licenseUrl: https://creativecommons.org/licenses/by-nc-nd/4.0/
     usage: cited
 ---
 
 ## Why this matters
-At advanced level you design how data protection works in HR: new processes, HR software, incident handling, documentation. This unit stays at concept level and contains no deadlines, retention periods, article or section numbers, thresholds or fine amounts, because they depend on current law and the case. Check current law, your data protection officer (DPO) or legal counsel. HR staff do not give legal advice; this is not a substitute for company policy. Context: EU and Germany.
 
-## Privacy by design and by default
+At advanced level you design processes and systems, so mistakes scale. Context: Germany within the EU; education, not legal advice.
 
-The English article on privacy by design describes it as an approach in which privacy is taken into account throughout the whole engineering process, and lists seven foundational principles, among them proactive rather than reactive measures and privacy as the default setting. The GDPR article states that the regulation incorporates data protection by design and by default, that measures should be designed into business processes, and gives pseudonymising data as soon as possible as one example; it also says the controller remains responsible and must be able to demonstrate compliance even when a processor does the work.
+## Design and default
 
-Applied to HR: when a new process or system is planned (a new applicant portal, a new onboarding tool), involve the DPO at the design stage, not at go-live. Define purpose, minimal data set, access, and how long data stays.
+Art. 25 GDPR requires data protection **by design** (build safeguards in when you choose the means) and **by default** (only the data necessary for each purpose is processed). For a new applicant portal, involve the DPO while requirements are written: define purposes, fields, roles, deletion rules.
 
-## Processor relationships (HR software)
-When an HR software vendor processes personal data on your company's behalf, the company is the controller and the vendor the processor, as the GDPR article's terms describe; the controller stays accountable. Involve the DPO and procurement before anything is signed, understand what data goes to the vendor and what happens to it at contract end, and check that tool settings match what was agreed. You do not draft legal terms; you make sure the right people review them.
+## Vendors, records, assessments
 
-## Breach handling process
+A vendor that processes employee data on your behalf is a processor; this needs a contract with the content of Art. 28(3). Your company stays accountable. Keep a record of processing activities (Art. 30); the exemption for organisations under 250 people does not help for regular processing such as HR administration or for special categories. Where processing is likely to result in a high risk, especially with new technologies, carry out a data protection impact assessment **before** starting (Art. 35).
 
-The English article on data breaches defines a breach as unauthorised exposure, disclosure or loss of personal information, with causes such as insider mistakes, lost devices and phishing. It says prevention cannot eliminate risk and that post-breach efforts commonly include containment, investigation of scope and cause, and notification where required by law. Your role in HR is internal: recognise a possible breach and escalate immediately to the DPO and IT security according to your company process. Do not wait to be sure, fix it quietly or contact outsiders yourself. Whether and when anyone outside must be informed is a decision for the DPO and management based on current law. Document facts: what you saw, when, what you did.
+## Breaches
 
-## Employee monitoring and time tracking
-The German article on employee data protection says the GDPR lets national rules and collective agreements cover processing in the employment context, including monitoring systems at the workplace, and that national law applies in Germany. So any proposal to monitor employees (activity tracking, video, location data, evaluating emails or logs, time tracking beyond what is established) is a high-caution topic. Do not implement it on a manager's request. Check with the DPO and, where one exists, the works council or works agreement. Document the purpose, why less intrusive means are insufficient, who sees the data and for how long.
+A breach includes loss, alteration or unauthorised disclosure of personal data. The controller notifies the supervisory authority without undue delay and, where feasible, within **72 hours** of becoming aware, unless a risk to people is unlikely (Art. 33(1)), and documents every breach (Art. 33(5)). If the risk is high, the people affected are informed (Art. 34(1)). Your task: escalate at once to DPO and IT security with facts. The clock does not wait for certainty.
 
-## Training and documenting measures
-Data protection is a continuing practice. The DPO article lists raising awareness among employees and ensuring the organisation is trained as typical DPO tasks. Support this: brief new HR staff at onboarding, record each HR process (purpose, data, access, retention rule) and keep evidence of training.
+## Monitoring and works agreements
 
-## Keeping up with law and guidance
-Rules and authority guidance change, so do not rely on memory or on this unit. Use your DPO as the first contact, follow your supervisory authority's published guidance, and update your documentation when something changes.
+Technical systems that monitor behaviour or performance trigger works council co-determination (§ 87(1) no. 6 BetrVG). A works agreement can carry processing (Art. 88 GDPR, § 26(4) BDSG), but it is no shortcut: in C-65/23 (2024) the CJEU held that such agreements must meet the GDPR's requirements, including principles, legal basis and special categories, and courts can review them fully. No separate German employee data protection act was in force when this unit was checked (December 2026).
+
+## People analytics
+
+A 2021 review of 66 papers names six perils of people analytics, among them an illusion of control and reductionism, self-fulfilling predictions, path dependencies and weaker transparency and accountability. Before approving a scoring or prediction tool, ask what decision it feeds, who can explain and contest a result, and whether a simpler method would do. AI tools used in employment may also fall under the EU AI Act.
 
 ## Worked example
-Illustration only; no real data. Your company wants a tool that tracks how long employees are active on their computers, to "improve productivity". Step 1: do not set it up. Step 2: write down the purpose and data involved. Step 3: bring in the DPO and, where applicable, the works council before any decision. Step 4: ask whether less intrusive means reach the goal. Step 5: if it proceeds, record the decision, access and deletion rule, and brief employees as agreed.
+
+Illustration only. A manager wants software that ranks staff by computer activity.
+
+1. Do not switch it on.
+2. Write down the goal and test whether less intrusive means reach it.
+3. Involve the DPO and works council; consider an impact assessment.
+4. Check the legal basis; a works agreement must meet the GDPR.
+5. Question the measure: activity time is a narrow proxy for performance and can reward looking busy.
 
 ## Key takeaways
 
-- Build data protection into HR processes at design stage; choose protective defaults.
-- With HR software vendors, the company stays accountable; involve DPO and procurement.
-- Breach: recognise, escalate immediately to the DPO and IT security, document facts; the DPO decides on external steps.
-- Monitoring and time tracking proposals need DPO review and works council or works agreement checks before implementation.
-- Train, document and keep up with law and guidance; the DPO is your first contact.
-- Check current law, your DPO or legal counsel. HR staff do not give legal advice.
+- Build protection in at design time and make the sparing option the default.
+- Vendors need an Art. 28 contract; records and impact assessments come before go-live.
+- Breaches: escalate at once; the 72-hour clock runs from awareness.
+- Monitoring needs the works council; a works agreement cannot lower GDPR standards.
+- Challenge analytics: what decision, whose review, what harm?

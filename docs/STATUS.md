@@ -1,5 +1,11 @@
 # Status
 
+## 2026-12-17 (quality agent, Thu evening) — row 21 done: hr-data-protection
+
+- Fact-check and rewrite of 6 units: the old units rested on Wikipedia and withheld legal detail. Now: GDPR basics with article numbers, legal bases in employment after CJEU C-34/21 (§ 26(1) BDSG hedged, authority view), consent, special categories, data subject requests with the one-month period, privacy by design, processors, records, impact assessments, breaches, works agreements (CJEU C-65/23) and people analytics. #136 and #57 addressed for this competency.
+- Research base: 6 new resources and 9 existing ones linked; English video (EDPS), no suitable German video. Details in `docs/knowledge/hr-data-protection.md`.
+- Items: 15 (all rewritten; advanced items are scenarios), 0 validator warnings for this competency.
+
 ## 2026-12-16 (quality agent, Wed evening) — row 20 done: personnel-administration
 
 - Fact-check and rewrite of 6 units (en/de): the old units narrated Wikipedia and withheld legal detail. Now: personnel file and inspection right, lifecycle and notice of changes, sickness and leave, time recording, monitoring, references, retention periods, data-subject requests and access design, with Germany labelled. #136 and #57 addressed for this competency.
