@@ -1,5 +1,11 @@
 # Status
 
+## 2026-12-17 (quality agent, Thu evening) — row 22 done: onboarding-offboarding
+
+- Fact-check and rewrite of 6 units: the old units narrated Wikipedia and withheld legal detail. Now: duties at the start (instruction, information, written terms), planning and hand-offs, exit duties (jobseeker registration, leave, reference), dismissal form and works council hearing, and onboarding and exit-interview evidence stated with its strength. #136 and #57 addressed for this competency.
+- Research base: 10 new resources, 5 existing ones linked; German video (Studyflix), no suitable English video. Details in `docs/knowledge/onboarding-offboarding.md`.
+- Items: 14 (all rewritten; advanced items are scenarios), 0 validator warnings for this competency.
+
 ## 2026-12-17 (quality agent, Thu evening) — row 21 done: hr-data-protection
 
 - Fact-check and rewrite of 6 units: the old units rested on Wikipedia and withheld legal detail. Now: GDPR basics with article numbers, legal bases in employment after CJEU C-34/21 (§ 26(1) BDSG hedged, authority view), consent, special categories, data subject requests with the one-month period, privacy by design, processors, records, impact assessments, breaches, works agreements (CJEU C-65/23) and people analytics. #136 and #57 addressed for this competency.
