@@ -1,12 +1,19 @@
 # Status
 
+## 2026-12-18 (quality agent, Fri evening) — row 25 done: learning-development
+
+- Fact-check and rewrite of 6 units: the old units declared "no legal specifics" and rested on Wikipedia. Now: needs analysis, objectives, formats and four-level evaluation, the works council's rights on training (§§ 96–98 BetrVG), state educational leave (Bavaria and Saxony have no law), 70:20:10 hedged with a critical 2018 review, training and retention evidence stated as low quality, and learning-platform data rules. #136 and #57 addressed for this competency.
+- Research base: 5 new resources, 3 existing linked; no video checked. Details and open questions in `docs/knowledge/learning-development.md`.
+- Items: 15 (all rewritten; advanced items are scenarios), 0 validator warnings for this competency.
+- Counts: 14 roles, 130 competencies, 728 units, 1468 items, 1049 resources.
+- Stop reason (run): 2 competencies done (rows 24 and 25); stopping to keep usage steady. Next: ledger row 26, `employee-relations-conflict`.
+
 ## 2026-12-18 (quality agent, Fri evening) — row 24 done: performance-feedback
 
 - Fact-check and rewrite of 6 units: the old units narrated Wikipedia and declared "no legal specifics". Now: appraisal and goal basics, feedback evidence with its limits (meta-analysis of 24 studies, CIPD rapid evidence assessment, educational meta-analysis), rating errors, employee and works council rights in Germany (§§ 82, 83, 87, 94 BetrVG), and rules for automated appraisal tools (Art. 22 GDPR, AI Act Annex III 4(b)). #136 and #57 addressed for this competency.
 - Research base: 6 new resources, 6 existing linked; no verifiable video in either language. Details and open questions in `docs/knowledge/performance-feedback.md`.
 - Items: 15 (all rewritten; advanced items are scenarios), 0 validator warnings for this competency.
-- Counts: 14 roles, 130 competencies, 728 units, 1465 items, 1014 resources.
-- Stop reason (run): one competency per run; next is ledger row 25, `learning-development`.
+- Counts: 14 roles, 130 competencies, 728 units, 1465 items, 1044 resources.
 
 ## 2026-12-17 (quality agent, Thu evening) — follow-up: § 26 BDSG caveat
 

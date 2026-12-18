@@ -5,286 +5,358 @@ items:
     difficulty: 900
     type: single
     stem:
-      en: "What is the main idea of learning and development (L&D) in a company?"
-      de: "Was ist die Grundidee von Personalentwicklung in einem Unternehmen?"
+      en: "What is the main purpose of learning and development (L&D) in a company?"
+      de: "Was ist der Hauptzweck der Personalentwicklung in einem Unternehmen?"
     options:
-      - en: "Helping people gain knowledge and skills for current and future work"
-        de: "Menschen dabei unterstützen, Wissen und Fähigkeiten für aktuelle und künftige Aufgaben aufzubauen"
+      - en: "To replace appraisals with a yearly exam for every employee in the company in most cases"
+        de: "Beurteilungen durch eine Jahresprüfung für jede Mitarbeiterin im Unternehmen zu ersetzen"
+        correct: false
+      - en: "To reduce the number of employees by testing them against fixed standards"
+        de: "Die Zahl der Beschäftigten zu senken, indem sie an festen Standards gemessen werden"
+        correct: false
+      - en: "To collect certificates so that the training budget is used up each year"
+        de: "Zertifikate zu sammeln, damit das Weiterbildungsbudget jedes Jahr aufgebraucht wird"
+        correct: false
+      - en: "To link what people can do today with what work and the person need tomorrow"
+        de: "Zu verbinden, was Menschen heute können, mit dem, was Arbeit und Person morgen brauchen"
         correct: true
-      - en: "Calculating salaries and benefits so that every employee is paid correctly and on time each month"
-        de: "Gehälter und Zusatzleistungen berechnen, damit alle Beschäftigten jeden Monat korrekt und pünktlich bezahlt werden"
-        correct: false
-      - en: "Recording working hours and absences so that attendance can be reported to management"
-        de: "Arbeitszeiten und Abwesenheiten erfassen, damit die Anwesenheit an die Leitung berichtet werden kann"
-        correct: false
-      - en: "Replacing all jobs with software so that no further employee training is needed in the company"
-        de: "Alle Stellen durch Software ersetzen, sodass im Unternehmen keine Qualifizierung von Beschäftigten mehr nötig ist"
-        correct: false
     explanation:
-      en: "L&D covers activities that help employees acquire knowledge and skills for their job and later roles."
-      de: "Personalentwicklung umfasst Maßnahmen, mit denen Beschäftigte Wissen und Fähigkeiten für ihre Aufgabe und spätere Rollen erwerben."
+      en: "L&D helps employees acquire knowledge and skills for their current job and prepares them for later roles, in line with company goals."
+      de: "Personalentwicklung hilft Beschäftigten, Wissen und Fähigkeiten für die aktuelle Stelle zu erwerben, und bereitet auf spätere Aufgaben vor, im Einklang mit den Unternehmenszielen."
     source: https://en.wikipedia.org/wiki/Training_and_development
-  - id: ld-f-onthejob
+  - id: ld-f-format
     level: foundation
     difficulty: 950
     type: single
     stem:
-      en: "Which is an example of on-the-job learning?"
-      de: "Was ist ein Beispiel für Lernen im Arbeitsalltag (on the job)?"
+      en: "A new colleague learns a task by working next to an experienced person on real work. Which format is this?"
+      de: "Eine neue Kollegin lernt eine Aufgabe, indem sie bei echter Arbeit neben einer erfahrenen Person arbeitet. Welches Format ist das?"
     options:
-      - en: "Shadowing a colleague and then doing the task with support"
-        de: "Einer Kollegin oder einem Kollegen über die Schulter schauen und die Aufgabe dann mit Unterstützung selbst ausführen"
+      - en: "Learning on the job"
+        de: "Lernen am Arbeitsplatz"
         correct: true
-      - en: "Reading a legal text on a topic without having any related task to apply it to afterwards"
-        de: "Einen Gesetzestext zu einem Thema lesen, ohne danach eine passende Aufgabe zu haben, in der man ihn anwendet"
+      - en: "Self-paced e-learning"
+        de: "E-Learning im eigenen Tempo"
         correct: false
-      - en: "Waiting until the next external course is offered and then attending it away from the workplace"
-        de: "Warten, bis der nächste externe Kurs angeboten wird, und ihn dann abseits des Arbeitsplatzes besuchen"
+      - en: "A classroom course"
+        de: "Ein Präsenzkurs"
         correct: false
-      - en: "Archiving old files in the basement for a few days, with no link to any skill needed in the job"
-        de: "Einige Tage lang alte Akten im Keller archivieren, ohne Bezug zu einer im Job benötigten Fähigkeit"
+      - en: "A formal exam"
+        de: "Eine formale Prüfung"
         correct: false
     explanation:
-      en: "On-the-job learning happens while doing real work, with support."
-      de: "Lernen im Arbeitsalltag geschieht bei echter Arbeit mit Unterstützung."
+      en: "Learning while doing real work, for example by shadowing a colleague, is learning on the job."
+      de: "Lernen bei echter Arbeit, etwa durch Mitlaufen bei einer Kollegin, ist Lernen am Arbeitsplatz."
     source: https://en.wikipedia.org/wiki/Training_and_development
   - id: ld-f-need
     level: foundation
     difficulty: 1000
     type: single
     stem:
-      en: "Several people ask the same question about a new tool. What does this most likely indicate?"
-      de: "Mehrere Personen stellen dieselbe Frage zu einem neuen Werkzeug. Worauf deutet das am ehesten hin?"
+      en: "Several people keep asking how to attach receipts in the new expense tool. What is the best first step?"
+      de: "Mehrere Personen fragen immer wieder, wie man im neuen Spesen-Werkzeug Belege anhängt. Was ist der beste erste Schritt?"
     options:
-      - en: "A possible training need worth looking into"
-        de: "Ein möglicher Weiterbildungsbedarf, den man prüfen sollte"
+      - en: "Send a reminder mail that everyone must read the manual before asking"
+        de: "Eine Erinnerungsmail schicken, dass vor Fragen die Anleitung gelesen werden muss in den meisten Fällen"
+        correct: false
+      - en: "Talk to some of them to find the specific gap, then choose a small fitting measure"
+        de: "Mit einigen sprechen, die konkrete Lücke finden und dann eine kleine passende Maßnahme wählen"
         correct: true
-      - en: "That the tool must be removed immediately"
-        de: "Dass das Werkzeug sofort entfernt werden muss"
+      - en: "Book a full-day course on the whole tool for the finance team straight away in most cases"
+        de: "Sofort einen ganztägigen Kurs zum gesamten Werkzeug für das Finanzteam buchen"
         correct: false
-      - en: "That nobody should be asked"
-        de: "Dass niemand gefragt werden sollte"
-        correct: false
-      - en: "That a full-day course is always required"
-        de: "Dass immer ein ganztägiges Seminar nötig ist"
+      - en: "Wait until the yearly appraisal and note it as a weakness in each file"
+        de: "Bis zur Jahresbeurteilung warten und es in jeder Akte als Schwäche notieren"
         correct: false
     explanation:
-      en: "Repeated questions are evidence of a gap. Check the cause first; the right measure can be small, such as a short guide."
-      de: "Wiederholte Fragen sind ein Hinweis auf eine Lücke. Prüfe zuerst die Ursache; die passende Maßnahme kann klein sein, etwa eine Kurzanleitung."
+      en: "A need is a specific gap, and a short conversation shows it before a solution is chosen. A broad course or a reminder may not fit the gap, and waiting wastes time."
+      de: "Ein Bedarf ist eine konkrete Lücke, und ein kurzes Gespräch zeigt sie, bevor eine Lösung gewählt wird. Ein breiter Kurs oder eine Erinnerung passen womöglich nicht zur Lücke, und Abwarten kostet Zeit."
     source: https://en.wikipedia.org/wiki/Needs_assessment
-  - id: ld-f-lms
+  - id: ld-f-rights
     level: foundation
     difficulty: 1050
     type: single
     stem:
-      en: "What is a learning management system (LMS)?"
-      de: "Was ist ein Lernmanagementsystem (LMS)?"
+      en: "In a German establishment with a works council, an employee is rarely offered training because she works part-time. What does § 96(2) BetrVG say?"
+      de: "In einem deutschen Betrieb mit Betriebsrat bekommt eine Teilzeitbeschäftigte selten Weiterbildung angeboten. Was sagt § 96 Abs. 2 BetrVG?"
     options:
-      - en: "Software that offers learning content and tracks learning"
-        de: "Software, die Lerninhalte bereitstellt und Lernfortschritte verfolgt"
+      - en: "The works council alone chooses all participants and the employer has no say in the choice"
+        de: "Der Betriebsrat wählt allein alle Teilnehmenden aus, der Arbeitgeber hat dabei kein Mitspracherecht"
+        correct: false
+      - en: "Only employees who have worked for the company for ten years may demand training"
+        de: "Weiterbildung können nur Beschäftigte verlangen, die zehn Jahre im Unternehmen gearbeitet haben"
+        correct: false
+      - en: "Both must ensure employees can take part, with attention to part-time staff, older staff and family duties"
+        de: "Beide müssen die Teilnahme sichern, mit Blick auf Teilzeit, Ältere und Familienpflichten"
         correct: true
-      - en: "A payroll program that calculates salaries, taxes and social insurance contributions each month"
-        de: "Ein Abrechnungsprogramm, das monatlich Gehälter, Steuern und Sozialabgaben berechnet"
-        correct: false
-      - en: "A type of mentoring relationship in which a senior employee advises a junior colleague over time"
-        de: "Eine Form der Mentoring-Beziehung, in der eine erfahrene Person eine jüngere Kollegin oder einen jüngeren Kollegen langfristig berät"
-        correct: false
-      - en: "A legal contract between the employer and the employee that regulates further training duties"
-        de: "Ein Rechtsvertrag zwischen Arbeitgeber und Beschäftigten, der Pflichten zur Weiterbildung regelt"
+      - en: "Part-time staff may be left out of training if the employer pays the fees for full-time staff in most cases"
+        de: "Teilzeitkräfte dürfen ausgenommen werden, wenn der Arbeitgeber die Gebühren für Vollzeitkräfte trägt"
         correct: false
     explanation:
-      en: "An LMS is a software platform for delivering, managing and tracking learning content."
-      de: "Ein LMS ist eine Softwareplattform, um Lerninhalte bereitzustellen, zu verwalten und zu verfolgen."
-    source: https://en.wikipedia.org/wiki/Learning_management_system
-  - id: ld-p-objective
-    level: practitioner
-    difficulty: 1150
+      en: "§ 96(2) BetrVG obliges employer and works council to ensure that employees can take part in training, considering older employees, part-time employees and employees with family duties. It sets no tenure rule and does not give the works council sole choice."
+      de: "§ 96 Abs. 2 BetrVG verpflichtet Arbeitgeber und Betriebsrat, die Teilnahme der Beschäftigten zu sichern und ältere, Teilzeit- und Beschäftigte mit Familienpflichten zu berücksichtigen. Eine Betriebszugehörigkeitsregel gibt es nicht, und der Betriebsrat wählt nicht allein aus."
+    source: https://www.gesetze-im-internet.de/betrvg/__96.html
+  - id: ld-f-leave
+    level: foundation
+    difficulty: 1050
     type: single
     stem:
-      en: "Which learning objective is best formulated?"
-      de: "Welches Lernziel ist am besten formuliert?"
+      en: "A colleague in Bavaria asks about paid educational leave. What does an October 2025 official overview of the states' rules say?"
+      de: "Eine Kollegin in Bayern fragt nach bezahlter Bildungsfreistellung. Was sagt eine amtliche Übersicht der Länderregeln von Oktober 2025?"
     options:
-      - en: "Learners can create a monthly report using the new template"
-        de: "Lernende können mit der neuen Vorlage einen Monatsbericht erstellen"
+      - en: "A federal law gives every employee in all states exactly 10 days of paid leave a year in most cases"
+        de: "Ein Bundesgesetz gibt allen Beschäftigten in allen Ländern genau 10 Tage bezahlten Urlaub im Jahr in den meisten Fällen"
+        correct: false
+      - en: "Bavaria grants 30 days, and all other states have no law on educational leave"
+        de: "Bayern gewährt 30 Tage, und alle anderen Länder haben kein Gesetz zur Bildungsfreistellung"
+        correct: false
+      - en: "Educational leave exists only for employees in companies with a works council"
+        de: "Bildungsfreistellung gibt es nur für Beschäftigte in Unternehmen mit einem Betriebsrat"
+        correct: false
+      - en: "Bavaria has no such law; most other states grant about 5 days a year or 10 over two years"
+        de: "Bayern hat kein solches Gesetz; die meisten anderen Länder gewähren etwa 5 Tage im Jahr oder 10 in zwei Jahren"
         correct: true
-      - en: "Learners understand reporting and the main ideas behind the way the finance department works"
-        de: "Lernende verstehen das Berichtswesen und die Grundgedanken hinter der Arbeitsweise der Finanzabteilung"
+    explanation:
+      en: "The overview names Bavaria and Saxony as states without such a law; the others typically grant about 5 working days a year or 10 over two years, with conditions that differ by state. Always check the current state law."
+      de: "Die Übersicht nennt Bayern und Sachsen als Länder ohne solches Gesetz; die übrigen gewähren meist etwa 5 Arbeitstage im Jahr oder 10 in zwei Jahren, mit je Land verschiedenen Voraussetzungen. Prüfe das aktuelle Landesrecht."
+    source: https://lsjv.rlp.de/fileadmin/lsjv/Themen/Arbeit/Bildungsfreistellung/Bildungsfreistellung_in_den_Laendern_2026-2025.pdf
+  - id: ld-p-objective
+    level: practitioner
+    difficulty: 1200
+    type: single
+    stem:
+      en: "Which learning objective is observable and testable?"
+      de: "Welches Lernziel ist beobachtbar und prüfbar?"
+    options:
+      - en: "Agents can explain the three invoice sections to a customer without asking a colleague"
+        de: "Mitarbeitende können einer Kundin die drei Rechnungsbereiche erklären, ohne Kollegen zu fragen"
+        correct: true
+      - en: "Agents understand the importance of invoices for the company"
+        de: "Mitarbeitende verstehen die Bedeutung von Rechnungen für das Unternehmen"
         correct: false
-      - en: "Learners know about templates and the different formats that are used in the company's documents"
-        de: "Lernende kennen Vorlagen und die verschiedenen Formate, die in den Dokumenten des Unternehmens genutzt werden"
+      - en: "Agents are aware of the new invoice layout and its background"
+        de: "Mitarbeitende kennen das neue Rechnungslayout und seine Hintergründe"
         correct: false
-      - en: "Learners appreciate reports and see the value that good reporting brings to the whole organisation"
-        de: "Lernende schätzen Berichte und erkennen den Wert, den gutes Berichtswesen für die ganze Organisation hat"
+      - en: "Agents appreciate how invoice rules support good customer relations in most cases as a general rule"
+        de: "Mitarbeitende schätzen, wie Rechnungsregeln gute Kundenbeziehungen stützen in den meisten Fällen"
         correct: false
     explanation:
-      en: "Good objectives describe observable behaviour, which also shows how to test and evaluate."
-      de: "Gute Ziele beschreiben beobachtbares Verhalten; das zeigt auch, wie man testet und auswertet."
+      en: "An objective states what learners will be able to do, using an observable verb such as explain. Verbs like understand, be aware of or appreciate cannot be watched or tested directly."
+      de: "Ein Ziel nennt, was Lernende können werden, mit einem beobachtbaren Verb wie erklären. Verben wie verstehen, kennen oder schätzen lassen sich nicht direkt beobachten oder prüfen."
     source: https://en.wikipedia.org/wiki/Instructional_design
   - id: ld-p-levels
     level: practitioner
-    difficulty: 1220
+    difficulty: 1250
     type: single
     stem:
-      en: "A manager checks six weeks after a workshop whether staff now apply the method at work. Which evaluation level is this?"
-      de: "Eine Führungskraft prüft sechs Wochen nach einem Workshop, ob Mitarbeitende die Methode bei der Arbeit anwenden. Welche Evaluationsebene ist das?"
+      en: "Four weeks after a workshop, a team lead checks whether agents now use the new method in real calls. Which evaluation level is this?"
+      de: "Vier Wochen nach einem Workshop prüft die Teamleitung, ob Mitarbeitende die neue Methode in echten Gesprächen anwenden. Welche Auswertungsebene ist das?"
     options:
+      - en: "Results for the business"
+        de: "Ergebnisse für das Geschäft"
+        correct: false
       - en: "Behaviour"
         de: "Verhalten"
         correct: true
-      - en: "Reaction"
-        de: "Reaktion"
+      - en: "Reaction of the participants"
+        de: "Reaktion der Teilnehmenden"
         correct: false
-      - en: "Learning"
-        de: "Lernen"
-        correct: false
-      - en: "Catering"
-        de: "Verpflegung"
+      - en: "Learning gain in a quiz"
+        de: "Lernzuwachs in einem Test"
         correct: false
     explanation:
-      en: "In the four-level model, applying learning at work is the behaviour level. Reaction is satisfaction, learning is knowledge or skill gained, results are team or organisation effects."
-      de: "Im Vier-Ebenen-Modell ist die Anwendung bei der Arbeit die Verhaltensebene. Reaktion ist Zufriedenheit, Lernen ist gewonnenes Wissen oder Können, Ergebnisse sind Wirkungen auf Team oder Organisation."
+      en: "Behaviour asks whether people apply what they learned at work. Reaction is about how useful participants found it, learning about knowledge or skill gained (for example a quiz), results about the benefit to the team."
+      de: "Verhalten fragt, ob Menschen das Gelernte bei der Arbeit anwenden. Reaktion betrifft den wahrgenommenen Nutzen, Lernen den Wissens- oder Könnenszuwachs (etwa ein Quiz), Ergebnisse den Nutzen für das Team."
     source: https://de.wikipedia.org/wiki/Bildungscontrolling
   - id: ld-p-cause
     level: practitioner
     difficulty: 1300
     type: single
     stem:
-      en: "A manager asks for training because errors keep happening. Analysis shows the process description is unclear. What is the best next step?"
-      de: "Eine Führungskraft fordert eine Schulung, weil immer wieder Fehler passieren. Die Analyse zeigt, dass die Prozessbeschreibung unklar ist. Was ist der beste nächste Schritt?"
+      en: "A team makes the same errors because the new form has an unclear field and no guide exists. What does the needs analysis suggest?"
+      de: "Ein Team macht dieselben Fehler, weil das neue Formular ein unklares Feld hat und keine Anleitung existiert. Was legt die Bedarfsanalyse nahe?"
     options:
-      - en: "Clarify the process first; training alone will not fix the cause"
-        de: "Zuerst den Prozess klären; Schulung allein behebt die Ursache nicht"
+      - en: "Move the errors into the appraisal of each person who made one in the team"
+        de: "Die Fehler in die Beurteilung jeder Person übernehmen, die im Team einen gemacht hat"
+        correct: false
+      - en: "Wait one year to see whether the team learns to cope without any support"
+        de: "Ein Jahr abwarten, ob das Team ohne jede Unterstützung damit zurechtkommt"
+        correct: false
+      - en: "Fix the form and add a short guide first; training alone would not remove the cause"
+        de: "Zuerst Formular beheben und kurze Anleitung ergänzen; Training allein würde die Ursache nicht beseitigen"
         correct: true
-      - en: "Book a course anyway, because training always helps and shows that the problem is taken seriously"
-        de: "Trotzdem einen Kurs buchen, weil Schulung immer hilft und zeigt, dass das Problem ernst genommen wird"
-        correct: false
-      - en: "Ignore the errors, because they will disappear by themselves once people have gained more experience"
-        de: "Die Fehler ignorieren, weil sie von selbst verschwinden, sobald die Leute mehr Erfahrung gesammelt haben"
-        correct: false
-      - en: "Blame the participants and make them repeat the course until their error rates have fallen"
-        de: "Die Teilnehmenden verantwortlich machen und den Kurs wiederholen lassen, bis die Fehlerquoten gesunken sind"
+      - en: "Book a course on careful form filling, since errors always show a skill gap in most cases"
+        de: "Einen Kurs zum sorgfältigen Ausfüllen buchen, denn Fehler zeigen immer eine Kompetenzlücke in den meisten Fällen"
         correct: false
     explanation:
-      en: "Needs analysis looks for causes. Not every problem is a training problem; unclear processes need process fixes."
-      de: "Eine Bedarfsanalyse sucht Ursachen. Nicht jedes Problem ist ein Schulungsproblem; unklare Prozesse brauchen Prozessänderungen."
+      en: "Not every problem is a training problem: an unclear field and a missing guide are process and tool causes. Fixing them is cheaper and more effective than a course."
+      de: "Nicht jedes Problem ist ein Weiterbildungsproblem: Ein unklares Feld und eine fehlende Anleitung sind Ursachen in Prozess und Werkzeug. Sie zu beheben ist günstiger und wirksamer als ein Kurs."
     source: https://en.wikipedia.org/wiki/Needs_assessment
-  - id: ld-p-lmsdata
+  - id: ld-p-works
     level: practitioner
     difficulty: 1350
     type: single
     stem:
-      en: "Before introducing an LMS that records individual learning progress, what should you do?"
-      de: "Was solltest du tun, bevor ein LMS eingeführt wird, das den individuellen Lernfortschritt erfasst?"
+      en: "HR plans an in-house course, and the works council wants to propose participants. Under § 98 BetrVG, what applies if there is no agreement?"
+      de: "Die Personalabteilung plant einen betrieblichen Kurs, und der Betriebsrat möchte Teilnehmende vorschlagen. Was gilt nach § 98 BetrVG ohne Einigung?"
     options:
-      - en: "Involve the DPO and, where applicable, the works council, and define purpose and access"
-        de: "Datenschutzbeauftragte und gegebenenfalls Betriebsrat einbeziehen sowie Zweck und Zugriff festlegen"
+      - en: "The employer decides alone, because the choice of participants is a management matter in most cases"
+        de: "Der Arbeitgeber entscheidet allein, weil die Wahl der Teilnehmenden Sache der Geschäftsleitung ist"
+        correct: false
+      - en: "The works council decides alone, and the employer may only inform the employees"
+        de: "Der Betriebsrat entscheidet allein, und der Arbeitgeber darf die Beschäftigten nur informieren"
+        correct: false
+      - en: "The employees vote by majority on the participants after the course has ended"
+        de: "Die Beschäftigten stimmen nach Kursende per Mehrheit über die Teilnehmenden ab"
+        correct: false
+      - en: "The works council may propose participants; without agreement the conciliation committee decides"
+        de: "Der Betriebsrat darf Teilnehmende vorschlagen; ohne Einigung entscheidet die Einigungsstelle"
         correct: true
-      - en: "Publish everyone's results to the whole company to motivate people through friendly competition"
-        de: "Die Ergebnisse aller im ganzen Unternehmen veröffentlichen, um Menschen durch freundlichen Wettbewerb zu motivieren"
+    explanation:
+      en: "§ 98(3) lets the works council propose participants where the employer runs in-house measures, releases staff for external ones or pays costs; under § 98(4) the conciliation committee decides without agreement and its ruling replaces the agreement."
+      de: "§ 98 Abs. 3 erlaubt dem Betriebsrat, Teilnehmende vorzuschlagen, wenn der Arbeitgeber betriebliche Maßnahmen durchführt, für externe freistellt oder Kosten trägt; nach Abs. 4 entscheidet ohne Einigung die Einigungsstelle, und ihr Spruch ersetzt die Einigung."
+    source: https://www.gesetze-im-internet.de/betrvg/__98.html
+  - id: ld-p-consult
+    level: practitioner
+    difficulty: 1300
+    type: single
+    stem:
+      en: "A reorganisation changes tasks so that employees' present skills will no longer suffice. Which statement fits § 97(2) BetrVG?"
+      de: "Eine Umstrukturierung ändert Aufgaben so, dass die Kenntnisse der Beschäftigten nicht mehr ausreichen. Welche Aussage passt zu § 97 Abs. 2 BetrVG?"
+    options:
+      - en: "The works council co-determines in-house training; without agreement the conciliation committee decides"
+        de: "Der Betriebsrat bestimmt bei betrieblicher Bildung mit; ohne Einigung entscheidet die Einigungsstelle"
+        correct: true
+      - en: "The works council is merely informed after the measures have been decided by HR"
+        de: "Der Betriebsrat wird lediglich informiert, nachdem die Maßnahmen von HR beschlossen wurden"
         correct: false
-      - en: "Nothing, because learning data is not personal data as long as no names appear in the reports"
-        de: "Nichts, denn Lerndaten sind keine personenbezogenen Daten, solange in den Berichten keine Namen stehen"
+      - en: "Employees must pay for the new training themselves, since the change was needed"
+        de: "Die Beschäftigten müssen die neue Weiterbildung selbst bezahlen, weil die Änderung nötig war in den meisten Fällen"
         correct: false
-      - en: "Keep the data forever just in case it is needed for a later analysis or a dispute about training"
-        de: "Die Daten für immer aufbewahren, falls sie für eine spätere Auswertung oder einen Streit über Schulungen gebraucht werden"
+      - en: "The works council must wait for a court to approve any in-house training measure in most cases as a general rule"
+        de: "Der Betriebsrat muss auf die Genehmigung durch ein Gericht für jede Maßnahme warten"
         correct: false
     explanation:
-      en: "Records of individual learning are employee data. Define purpose, access and retention, and involve the right bodies; check current law."
-      de: "Aufzeichnungen über individuelles Lernen sind Beschäftigtendaten. Lege Zweck, Zugriff und Aufbewahrung fest, beziehe die zuständigen Stellen ein und prüfe das aktuelle Recht."
-    source: https://en.wikipedia.org/wiki/Learning_management_system
+      en: "§ 97(2) BetrVG gives the works council a co-determination right on in-house training where measures change activities so that skills no longer suffice; the conciliation committee decides if there is no agreement. It does not mention cost allocation or court approval."
+      de: "§ 97 Abs. 2 BetrVG gibt dem Betriebsrat ein Mitbestimmungsrecht bei betrieblicher Bildung, wenn Maßnahmen Tätigkeiten so ändern, dass Kenntnisse nicht mehr ausreichen; ohne Einigung entscheidet die Einigungsstelle. Kostenverteilung oder Gerichtsgenehmigung nennt die Vorschrift nicht."
+    source: https://www.gesetze-im-internet.de/betrvg/__97.html
   - id: ld-a-702010
     level: advanced
-    difficulty: 1450
+    difficulty: 1500
     type: single
     stem:
-      en: "How should the 70:20:10 idea be used?"
-      de: "Wie sollte die 70:20:10-Idee genutzt werden?"
+      en: "A vendor says: \"70 % of all learning is on the job, so courses are a waste.\" What is the most defensible response?"
+      de: "Ein Anbieter sagt: „70 % allen Lernens passieren am Arbeitsplatz, Kurse sind daher Verschwendung.“ Was ist die am besten vertretbare Antwort?"
     options:
-      - en: "As a prompt to combine courses with on-the-job and social learning, not as a precise measured law"
-        de: "Als Denkanstoß, Seminare mit arbeitsplatznahem und sozialem Lernen zu kombinieren, nicht als exakt gemessenes Gesetz"
+      - en: "The ratio applies to formal learning only, so on-the-job learning is irrelevant in most cases"
+        de: "Das Verhältnis gilt nur für formales Lernen, Lernen am Arbeitsplatz ist unerheblich in den meisten Fällen"
+        correct: false
+      - en: "The 70:20:10 numbers are weakly supported; combine formal learning with practice and feedback"
+        de: "Die Zahlen 70:20:10 sind schwach belegt; formales Lernen mit Praxis und Rückmeldung kombinieren"
         correct: true
-      - en: "As proof that courses never work"
-        de: "Als Beweis, dass Seminare nie wirken"
+      - en: "The numbers are a proven law, so cut the budget for courses to 10 % at once"
+        de: "Die Zahlen sind ein bewiesenes Gesetz, daher das Kursbudget sofort auf 10 % kürzen"
         correct: false
-      - en: "As a legal requirement for every company"
-        de: "Als gesetzliche Pflicht für jedes Unternehmen"
-        correct: false
-      - en: "As an exact budget split that must always be used"
-        de: "Als exakte Budgetaufteilung, die immer gelten muss"
+      - en: "A meta-analysis confirmed the exact ratio in every industry and every country"
+        de: "Eine Metaanalyse bestätigte das genaue Verhältnis in jeder Branche und jedem Land"
         correct: false
     explanation:
-      en: "The ratio is a rule of thumb, not a precise finding for every context. Its useful message is that courses alone rarely change work."
-      de: "Das Verhältnis ist eine Faustregel, kein exakter Befund für jeden Kontext. Nützlich ist die Botschaft, dass Seminare allein die Arbeit selten verändern."
-    source: https://en.wikipedia.org/wiki/Training_and_development
-  - id: ld-a-roi
+      en: "A 2018 review article (abstract only) concluded that the evidence for the claim that 70 % or more of work-based learning is informal is weak. The practical point is to combine formats, not to cut courses on the basis of the numbers."
+      de: "Ein Übersichtsartikel von 2018 (nur Kurzfassung) kam zu dem Schluss, dass die Belege für die Behauptung, 70 % oder mehr des arbeitsbezogenen Lernens seien informell, schwach sind. Praktisch heißt das, Formate zu kombinieren, nicht Kurse wegen der Zahlen zu streichen."
+    source: https://journals.sagepub.com/doi/abs/10.1177/1534484318759399
+  - id: ld-a-evidence
     level: advanced
-    difficulty: 1520
+    difficulty: 1550
     type: single
     stem:
-      en: "A director asks for the exact return on investment of a leadership programme. You cannot support a precise figure. What is the best response?"
-      de: "Eine Geschäftsleiterin verlangt die genaue Rentabilität eines Führungskräfteprogramms. Du kannst keine genaue Zahl belegen. Was ist die beste Antwort?"
+      en: "A 2023 systematic review of 27 studies links training to intention to stay. How should HR use it in a business case?"
+      de: "Ein systematischer Review von 2023 mit 27 Studien verbindet Weiterbildung mit der Bleibeabsicht. Wie sollte HR ihn in einem Business Case nutzen?"
     options:
-      - en: "Report evidence on all evaluation levels, name the comparison used and state the limits of attribution"
-        de: "Belege auf allen Evaluationsebenen berichten, den verwendeten Vergleich nennen und die Grenzen der Zuordnung darlegen"
+      - en: "Ignore it, since 23 of the 27 studies were cross-sectional and say nothing"
+        de: "Ihn ignorieren, da 23 der 27 Studien Querschnittsstudien waren und nichts aussagen"
+        correct: false
+      - en: "Cite it as proof that learning transfer to daily work is high in all companies"
+        de: "Ihn als Beweis zitieren, dass der Lerntransfer in den Arbeitsalltag in allen Firmen hoch ist"
+        correct: false
+      - en: "Describe an association based on low-quality evidence and avoid promising retention"
+        de: "Einen Zusammenhang aus Belegen niedriger Qualität beschreiben und keine Bindung versprechen"
         correct: true
-      - en: "Invent a plausible percentage so that the director receives a clear figure for the planning meeting"
-        de: "Einen plausiblen Prozentsatz erfinden, damit die Direktion für die Planungsrunde eine klare Zahl erhält"
-        correct: false
-      - en: "Copy a figure from another company's published programme, because similar programmes should deliver similar returns"
-        de: "Eine Zahl aus dem veröffentlichten Programm eines anderen Unternehmens übernehmen, da ähnliche Programme ähnliche Erträge bringen sollten"
-        correct: false
-      - en: "Refuse to report anything until a complete and exact calculation is possible for the whole programme"
-        de: "Nichts berichten, bis eine vollständige und exakte Berechnung für das gesamte Programm möglich ist"
+      - en: "State that training causes staff to stay and calculate savings from lower turnover in most cases"
+        de: "Behaupten, Weiterbildung bewirke das Bleiben, und Einsparungen durch geringere Fluktuation berechnen"
         correct: false
     explanation:
-      en: "Business results have many causes. Honest reporting shows what is known and what is not; invented figures damage trust."
-      de: "Geschäftsergebnisse haben viele Ursachen. Ehrliches Berichten zeigt, was bekannt ist und was nicht; erfundene Zahlen schaden dem Vertrauen."
+      en: "The review found an association between continuing training and intention to stay, but rated the evidence low in quality; 23 of 27 studies were cross-sectional and 22 were in health care. It is about staying, not transfer, and it cannot show cause."
+      de: "Der Review fand einen Zusammenhang zwischen Weiterbildung und Bleibeabsicht, stufte die Belege aber als niedrige Qualität ein; 23 von 27 Studien waren Querschnittsstudien, 22 im Gesundheitswesen. Er betrifft das Bleiben, nicht den Transfer, und zeigt keine Ursache."
+    source: https://pmc.ncbi.nlm.nih.gov/articles/PMC10647344/
+  - id: ld-a-impact
+    level: advanced
+    difficulty: 1550
+    type: single
+    stem:
+      en: "Reports of trained teams improved by 12 % after a programme. Which design best supports claiming the programme caused it?"
+      de: "Berichte geschulter Teams wurden nach einem Programm um 12 % besser. Welcher Aufbau stützt die Behauptung am besten, das Programm sei die Ursache?"
+    options:
+      - en: "Compare this year's figures with last year's for the trained teams only in most cases"
+        de: "Die Zahlen dieses Jahres nur für die geschulten Teams mit denen des Vorjahres vergleichen in den meisten Fällen"
+        correct: false
+      - en: "Ask the participants whether they believe the programme was responsible"
+        de: "Die Teilnehmenden fragen, ob sie das Programm für verantwortlich halten"
+        correct: false
+      - en: "Pick the indicator after the programme, whichever one improved the most"
+        de: "Die Kennzahl nach dem Programm wählen, die sich am stärksten verbessert hat"
+        correct: false
+      - en: "Define the indicator first and compare with a group that starts later, stating limits"
+        de: "Kennzahl vorab festlegen und mit einer später startenden Gruppe vergleichen, Grenzen nennen"
+        correct: true
+    explanation:
+      en: "A before-after change for one group can have many causes. A comparison group (here, one that starts later) and an indicator fixed in advance make attribution more credible, and the limits should still be stated."
+      de: "Eine Vorher-nachher-Veränderung bei einer Gruppe kann viele Ursachen haben. Eine Vergleichsgruppe (hier eine später startende) und eine vorab festgelegte Kennzahl machen die Zurechnung glaubwürdiger; die Grenzen gehören trotzdem dazu."
     source: https://de.wikipedia.org/wiki/Bildungscontrolling
   - id: ld-a-strategy
     level: advanced
-    difficulty: 1580
+    difficulty: 1500
     type: single
     stem:
-      en: "Which approach best links the L&D plan to strategy?"
-      de: "Welcher Ansatz verknüpft den Entwicklungsplan am besten mit der Strategie?"
+      en: "The company will enter a new regulated market. Which L&D step should come first?"
+      de: "Das Unternehmen betritt einen neuen regulierten Markt. Welcher Schritt der Personalentwicklung kommt zuerst?"
     options:
-      - en: "Derive needed capabilities from strategic questions, compare with the current skill picture, then prioritise by impact"
-        de: "Benötigte Fähigkeiten aus strategischen Fragen ableiten, mit dem aktuellen Kompetenzbild vergleichen und nach Wirkung priorisieren"
+      - en: "Translate the strategy into needed capabilities, compare with today's skills, then prioritise"
+        de: "Strategie in nötige Fähigkeiten übersetzen, mit dem heutigen Stand vergleichen, dann priorisieren"
         correct: true
-      - en: "Offer every course available on the market, so that employees can choose whatever suits them best"
-        de: "Jeden am Markt verfügbaren Kurs anbieten, damit die Beschäftigten wählen können, was am besten zu ihnen passt"
+      - en: "Buy the most popular compliance course on the market and enrol every employee"
+        de: "Den beliebtesten Compliance-Kurs am Markt kaufen und jede Person anmelden"
         correct: false
-      - en: "Buy the cheapest courses first, because a low price per participant keeps the training budget under control"
-        de: "Zuerst die günstigsten Kurse kaufen, weil ein niedriger Preis pro Teilnehmenden das Weiterbildungsbudget im Griff hält"
+      - en: "Ask each manager to list favourite courses and fund them in the order received in most cases as a general rule"
+        de: "Jede Führungskraft Lieblingskurse nennen lassen und in der Reihenfolge des Eingangs finanzieren in den meisten Fällen"
         correct: false
-      - en: "Let each employee pick anything without a plan, because personal interest is the best driver of learning"
-        de: "Jede beschäftigte Person ohne Plan frei wählen lassen, weil persönliches Interesse der beste Antrieb zum Lernen ist"
+      - en: "Wait for the first audit findings and train only the people named in them"
+        de: "Die ersten Prüfungsfeststellungen abwarten und nur die genannten Personen schulen"
         correct: false
     explanation:
-      en: "Development measures should serve company goals. Prioritising by impact and urgency avoids a scattered offer."
-      de: "Entwicklungsmaßnahmen sollen den Unternehmenszielen dienen. Priorisierung nach Wirkung und Dringlichkeit vermeidet ein zersplittertes Angebot."
+      en: "L&D starts from strategy: derive the capabilities needed, compare them with the current picture and prioritise by impact and urgency. Buying popular courses or funding wishes in order of arrival does not do that."
+      de: "Personalentwicklung geht von der Strategie aus: nötige Fähigkeiten ableiten, mit dem Ist-Bild vergleichen und nach Wirkung und Dringlichkeit priorisieren. Beliebte Kurse oder Wünsche nach Eingang zu finanzieren leistet das nicht."
     source: https://de.wikipedia.org/wiki/Personalentwicklung
   - id: ld-a-lmsuse
     level: advanced
-    difficulty: 1650
+    difficulty: 1600
     type: single
     stem:
-      en: "An LMS holds individual quiz scores. A manager wants to use them for appraisal ratings. What is the sound position?"
-      de: "Ein LMS enthält individuelle Quiz-Ergebnisse. Eine Führungskraft will sie für Beurteilungen nutzen. Welche Haltung ist sinnvoll?"
+      en: "The LMS vendor offers a dashboard that shows managers each person's quiz scores and login times. What is the sound approach in Germany?"
+      de: "Der LMS-Anbieter bietet ein Dashboard, das Führungskräften Testergebnisse und Anmeldezeiten je Person zeigt. Was ist in Deutschland der solide Weg?"
     options:
-      - en: "Only if purpose and use were clearly agreed beforehand and are lawful; otherwise show managers only completion"
-        de: "Nur wenn Zweck und Nutzung vorher klar vereinbart und zulässig sind; sonst zeigen Führungskräften nur den Abschluss"
+      - en: "Use the scores in appraisals, as the data is already collected and available"
+        de: "Die Werte in Beurteilungen verwenden, da die Daten ohnehin erhoben und verfügbar sind"
+        correct: false
+      - en: "Define purpose and access, show managers completion only, and check works council consent"
+        de: "Zweck und Zugriff festlegen, Führungskräften nur den Abschluss zeigen, Betriebsrat einbinden"
         correct: true
-      - en: "Always allowed, because the manager owns the data"
-        de: "Immer erlaubt, weil die Führungskraft die Daten besitzt"
+      - en: "Switch it on, because learning records are not personal data once aggregated"
+        de: "Einschalten, weil Lernprotokolle nach der Aggregation keine personenbezogenen Daten mehr sind"
         correct: false
-      - en: "Allowed if nobody notices"
-        de: "Erlaubt, wenn es niemand merkt"
-        correct: false
-      - en: "Required by every LMS"
-        de: "Von jedem LMS vorgeschrieben"
+      - en: "Switch it on, since the works council only has a say over production machinery in most cases"
+        de: "Einschalten, da der Betriebsrat nur bei Produktionsmaschinen mitzubestimmen hat"
         correct: false
     explanation:
-      en: "Learning data is employee data tied to a purpose. Use beyond that purpose needs agreement and a lawful basis; check current law and involve the data protection officer."
-      de: "Lerndaten sind an einen Zweck gebundene Beschäftigtendaten. Eine darüber hinausgehende Nutzung braucht Vereinbarung und Rechtsgrundlage; prüfe das aktuelle Recht und beziehe die Datenschutzbeauftragte ein."
-    source: https://en.wikipedia.org/wiki/Learning_management_system
+      en: "Individual scores and login times are employee data and can allow monitoring of behaviour or performance (§ 87(1) no. 6 BetrVG). Data minimisation and storage limitation (GDPR Art. 5(1)(c), (e)) point to limited access, and use in appraisals needs a clear, lawful agreement."
+      de: "Einzelne Testwerte und Anmeldezeiten sind Beschäftigtendaten und können Verhaltens- oder Leistungskontrolle ermöglichen (§ 87 Abs. 1 Nr. 6 BetrVG). Datenminimierung und Speicherbegrenzung (DSGVO Art. 5 Abs. 1 Buchst. c, e) sprechen für begrenzten Zugriff, und die Nutzung in Beurteilungen braucht eine klare, zulässige Vereinbarung."
+    source: https://www.gesetze-im-internet.de/betrvg/__87.html
