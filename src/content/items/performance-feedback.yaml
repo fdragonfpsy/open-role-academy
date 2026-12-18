@@ -8,21 +8,21 @@ items:
       en: "What best describes a performance appraisal?"
       de: "Was beschreibt eine Leistungsbeurteilung am besten?"
     options:
-      - en: "A periodic process in which job performance is documented and evaluated, often by the manager"
-        de: "Ein regelmäßiger Prozess, in dem die Arbeitsleistung dokumentiert und bewertet wird, oft durch die Führungskraft"
-        correct: true
-      - en: "A one-off decision by the hiring manager about whether to hire someone after the interviews have ended"
+      - en: "A one-off decision by the hiring manager on whether to employ someone after interviews end"
         de: "Eine einmalige Entscheidung der Führungskraft, ob nach den Interviews jemand eingestellt wird"
         correct: false
-      - en: "A list of tasks handed over to the employee at the start of the year that nobody needs to discuss later"
-        de: "Eine Liste von Aufgaben, die zu Jahresbeginn übergeben wird und über die später niemand sprechen muss"
+      - en: "A list of tasks handed over at the start of the year that is not discussed again"
+        de: "Eine Aufgabenliste zu Jahresbeginn, die später nicht mehr besprochen wird"
         correct: false
-      - en: "A payroll calculation that converts hours worked and the agreed rate into the monthly gross pay"
-        de: "Eine Entgeltberechnung, die geleistete Stunden und den vereinbarten Satz in das monatliche Bruttoentgelt umrechnet"
+      - en: "A payroll calculation that turns hours and rate into the monthly gross pay"
+        de: "Eine Entgeltberechnung, die Stunden und Satz in das monatliche Bruttoentgelt umrechnet"
         correct: false
+      - en: "A periodic process that documents and evaluates job performance, often by the manager"
+        de: "Ein regelmäßiger Prozess, der Arbeitsleistung dokumentiert und bewertet"
+        correct: true
     explanation:
-      en: "A performance appraisal is a periodic process in which job performance is documented and evaluated, most often by the immediate manager."
-      de: "Eine Leistungsbeurteilung ist ein regelmäßiger Prozess, in dem die Arbeitsleistung dokumentiert und bewertet wird, meist durch die direkte Führungskraft."
+      en: "It is a periodic process in which job performance is documented and evaluated, most often by the immediate manager, as part of a wider performance management system."
+      de: "Sie ist ein regelmäßiger Prozess, in dem die Arbeitsleistung dokumentiert und bewertet wird, meist durch die direkte Führungskraft, als Teil eines größeren Leistungsmanagements."
     source: https://en.wikipedia.org/wiki/Performance_appraisal
   - id: pf-f-goal
     level: foundation
@@ -32,17 +32,17 @@ items:
       en: "Which of these is a goal rather than a task?"
       de: "Welche der folgenden Aussagen ist ein Ziel und keine Aufgabe?"
     options:
-      - en: "Send the monthly report to the managers"
-        de: "Den Monatsbericht an die Führungskräfte senden"
+      - en: "Send the monthly report to the managers each month"
+        de: "Den Monatsbericht an die Führungskräfte senden, jeden Monat"
         correct: false
-      - en: "Managers receive reliable figures by the fifth working day"
-        de: "Führungskräfte erhalten bis zum fünften Arbeitstag verlässliche Zahlen"
+      - en: "Managers get reliable figures by day five"
+        de: "Führungskräfte haben bis Tag fünf verlässliche Zahlen"
         correct: true
       - en: "Book a meeting room for the team workshop"
         de: "Einen Besprechungsraum für den Team-Workshop buchen"
         correct: false
-      - en: "Update the spreadsheet with the latest data"
-        de: "Die Tabelle mit den neuesten Daten aktualisieren"
+      - en: "Update the shared spreadsheet with the latest data"
+        de: "Die gemeinsame Tabelle mit den neuesten Daten aktualisieren"
         correct: false
     explanation:
       en: "A goal describes a desired future state or result; the other options are pieces of work to do."
@@ -53,238 +53,310 @@ items:
     difficulty: 1000
     type: single
     stem:
-      en: "Which feedback is specific, timely and focused on behaviour?"
+      en: "Which feedback is specific, timely and about behaviour?"
       de: "Welches Feedback ist konkret, zeitnah und verhaltensbezogen?"
     options:
-      - en: "\"You are careless, and this is not the first time that your work has been full of mistakes.\""
-        de: "\"Du bist unsorgfältig, und das ist nicht das erste Mal, dass deine Arbeit voller Fehler ist.\""
+      - en: "\"Everyone on the team has noticed that you tend to rush things lately.\""
+        de: "„Alle im Team haben bemerkt, dass du Dinge zuletzt oft überstürzt.“"
         correct: false
-      - en: "\"In today's meeting you gave the status only when asked. Please tell the team early about delays.\""
-        de: "\"In der heutigen Besprechung hast du den Stand nur auf Nachfrage genannt. Bitte informiere das Team früh über Verzögerungen.\""
+      - en: "\"You are careless, and your work has been full of mistakes again and again.\""
+        de: "„Du bist unsorgfältig, und deine Arbeit war schon oft voller Fehler, das fällt auf.“"
+        correct: false
+      - en: "\"Yesterday's invoice had the wrong date, so the client paid late. Please check dates.\""
+        de: "„Die gestrige Rechnung hatte ein falsches Datum, der Kunde zahlte spät. Bitte prüfe Daten.“"
         correct: true
-      - en: "\"Your attitude is a problem, as always, and everyone in the team has noticed it by now.\""
-        de: "\"Deine Einstellung ist wie immer ein Problem, und das ist inzwischen allen im Team aufgefallen.\""
-        correct: false
-      - en: "\"We will talk about this at the end of the year, when all the points can be discussed together.\""
-        de: "\"Darüber sprechen wir am Jahresende, wenn alle Punkte gemeinsam besprochen werden können.\""
+      - en: "\"Your attitude to detail needs to improve a lot this year, please work on it.\""
+        de: "„Dein Umgang mit Details muss sich dieses Jahr deutlich verbessern, arbeite daran.“"
         correct: false
     explanation:
-      en: "Useful feedback names a concrete situation and observable behaviour, comes soon after, and says what is wanted. Judgments about character and long waits do not help."
-      de: "Hilfreiches Feedback nennt eine konkrete Situation und beobachtbares Verhalten, kommt bald danach und sagt, was gewünscht ist. Charakterurteile und langes Warten helfen nicht."
-    source: https://de.wikipedia.org/wiki/Feedback_(Gruppendynamik)
-  - id: pf-f-fair
+      en: "It names a situation and a behaviour, was given soon after, and says what to do next. The other options are verdicts about character or vague, and one relies on hearsay. Studies suggest that the information content of feedback strongly affects how well it works."
+      de: "Es nennt Situation und Verhalten, kommt zeitnah und sagt, was als Nächstes zu tun ist. Die anderen Optionen sind Urteile über den Charakter oder vage, eine stützt sich auf Hörensagen. Studien deuten darauf hin, dass der Informationsgehalt stark beeinflusst, wie gut Feedback wirkt."
+    source: https://pmc.ncbi.nlm.nih.gov/articles/PMC6987456/
+  - id: pf-f-rights
     level: foundation
     difficulty: 1050
     type: single
     stem:
-      en: "Which practice supports a fair appraisal?"
-      de: "Welche Praxis unterstützt eine faire Beurteilung?"
+      en: "In Germany, an employee asks HR to discuss how their performance was assessed. Which statement fits § 82(2) BetrVG?"
+      de: "Eine Mitarbeiterin bittet in Deutschland die Personalabteilung, die Beurteilung ihrer Leistung zu besprechen. Was entspricht § 82 Abs. 2 BetrVG?"
     options:
-      - en: "Different criteria for each person, chosen after the fact to match the impression the manager has formed"
-        de: "Für jede Person andere Kriterien, die nachträglich passend zum Eindruck der Führungskraft gewählt werden"
+      - en: "The employee may demand a pay rise if the assessment is discussed with them"
+        de: "Sie kann eine Gehaltserhöhung verlangen, wenn die Beurteilung mit ihr besprochen wird"
         correct: false
-      - en: "Uniform, transparent criteria and a clearly defined scale for everyone"
-        de: "Einheitliche, transparente Kriterien und eine klar definierte Skala für alle"
+      - en: "The employee must first obtain the works council's consent to the discussion before HR may hold it"
+        de: "Sie braucht für das Gespräch zuvor die Zustimmung des Betriebsrats, sonst darf HR es nicht führen"
+        correct: false
+      - en: "Employees may ask for the assessment to be discussed and bring a works council member"
+        de: "Sie kann die Erörterung der Beurteilung verlangen und ein Betriebsratsmitglied hinzuziehen"
         correct: true
-      - en: "Keeping the criteria secret from employees so that nobody can adapt their behaviour to the rating"
-        de: "Die Kriterien vor den Beschäftigten geheim halten, damit niemand sein Verhalten auf die Bewertung ausrichtet"
-        correct: false
-      - en: "Judging only the most recent week, because it shows the current performance most accurately"
-        de: "Nur die letzte Woche beurteilen, weil sie die aktuelle Leistung am genauesten zeigt"
+      - en: "The employee may attend the works council's own closed appraisal meeting at any time"
+        de: "Sie darf an der Beurteilungssitzung des Betriebsrats teilnehmen, die nicht öffentlich ist"
         correct: false
     explanation:
-      en: "Uniform and transparent criteria, a clear scale and the same standards for all make appraisals fairer and easier to accept."
-      de: "Einheitliche, transparente Merkmale, ein klarer Maßstab und gleiche Maßstäbe für alle machen Beurteilungen fairer und besser akzeptierbar."
-    source: https://de.wikipedia.org/wiki/Leistungsbeurteilung_(Personalwesen)
+      en: "§ 82(2) BetrVG lets employees ask that the calculation of their pay be explained and that the assessment of their performance and their career options be discussed, and to bring a works council member. It gives no pay-rise claim and needs no consent."
+      de: "§ 82 Abs. 2 BetrVG erlaubt es, die Erläuterung der Entgeltberechnung sowie die Erörterung der Leistungsbeurteilung und der beruflichen Entwicklungsmöglichkeiten zu verlangen und ein Betriebsratsmitglied hinzuzuziehen. Ein Anspruch auf mehr Gehalt folgt daraus nicht, eine Zustimmung ist nicht nötig."
+    source: https://www.gesetze-im-internet.de/betrvg/__82.html
   - id: pf-p-smart
     level: practitioner
-    difficulty: 1150
+    difficulty: 1200
     type: single
     stem:
-      en: "Which goal best meets SMART-style criteria?"
-      de: "Welches Ziel erfüllt SMART-ähnliche Kriterien am besten?"
+      en: "A manager writes the goal: \"Improve customer service this year.\" Which rewrite best applies SMART as a checklist?"
+      de: "Eine Führungskraft schreibt das Ziel: „Den Kundenservice dieses Jahr verbessern.“ Welche Umformulierung wendet SMART als Checkliste am besten an?"
     options:
-      - en: "Be better at reporting and show more commitment to the quality of the monthly figures"
-        de: "Besser im Berichtswesen werden und mehr Engagement für die Qualität der Monatszahlen zeigen"
+      - en: "Be friendlier to customers and respond quickly whenever possible, as soon as it suits the team"
+        de: "Zu Kunden freundlicher sein und möglichst schnell antworten, sobald es dem Team gerade passt"
         correct: false
-      - en: "Deliver the monthly report to finance by the agreed date in the next three cycles"
-        de: "Den Monatsbericht in den nächsten drei Zyklen zum vereinbarten Termin an das Finanzwesen liefern"
+      - en: "Answer 100 % of e-mails immediately at any hour of the day, starting now"
+        de: "100 % der Mails sofort zu jeder Uhrzeit beantworten, ab sofort"
+        correct: false
+      - en: "Get the highest satisfaction score in the company, with no deadline set"
+        de: "Den besten Zufriedenheitswert im Unternehmen erreichen, ganz ohne Frist"
+        correct: false
+      - en: "Answer 90 % of customer e-mails within a working day by 30 June, agreed with the lead"
+        de: "90 % der Kundenmails bis 30. Juni binnen eines Arbeitstags beantworten, abgestimmt"
         correct: true
-      - en: "Try hard to improve over the coming year and show visible effort in all areas of the job"
-        de: "Sich im kommenden Jahr sehr anstrengen und in allen Bereichen der Arbeit sichtbaren Einsatz zeigen"
-        correct: false
-      - en: "Do everything perfectly in every task of the department, without any mistakes at any time"
-        de: "Jede Aufgabe der Abteilung perfekt erledigen, ohne zu irgendeinem Zeitpunkt Fehler zu machen"
-        correct: false
     explanation:
-      en: "The goal is specific, measurable, has an owner and a time frame; the others are vague. SMART is a checklist, not a guarantee."
-      de: "Das Ziel ist konkret, messbar, hat eine verantwortliche Person und einen Zeitrahmen; die anderen sind vage. SMART ist eine Checkliste, keine Garantie."
-    source: https://en.wikipedia.org/wiki/SMART_criteria
+      en: "It is specific, measurable, time-bound and agreed. The third option is not realistic, and the fourth has no deadline and depends on others. SMART is a checklist: acceptance and realism matter more than the acronym."
+      de: "Es ist konkret, messbar, terminiert und abgestimmt. Die dritte Option ist unrealistisch, die vierte hat keine Frist und hängt von anderen ab. SMART ist eine Checkliste: Annahme und Realismus zählen mehr als das Kürzel."
+    source: https://en.wikipedia.org/wiki/Goal_setting
   - id: pf-p-cycle
     level: practitioner
-    difficulty: 1220
+    difficulty: 1250
     type: single
     stem:
-      en: "Which order matches a typical goal-agreement cycle?"
-      de: "Welche Reihenfolge entspricht einem typischen Zielvereinbarungsprozess?"
+      en: "Which order describes a typical appraisal cycle?"
+      de: "Welche Reihenfolge beschreibt einen typischen Beurteilungszyklus?"
     options:
-      - en: "Implementation, then agreement, then preparation"
-        de: "Umsetzung, dann Vereinbarung, dann Vorbereitung"
-        correct: false
-      - en: "Preparation, agreement, implementation, target-actual comparison, then restart"
-        de: "Vorbereitung, Vereinbarung, Umsetzung, Soll-Ist-Vergleich, danach erneuter Beginn"
+      - en: "Define goals, agree them, work towards them, compare target and actual, start again"
+        de: "Ziele festlegen, vereinbaren, darauf hinarbeiten, Soll und Ist vergleichen, neu beginnen"
         correct: true
-      - en: "Target-actual comparison, then preparation, then nothing"
-        de: "Soll-Ist-Vergleich, dann Vorbereitung, dann nichts mehr"
+      - en: "Compare target and actual, define goals, work towards them, agree them, start again"
+        de: "Soll und Ist vergleichen, Ziele festlegen, darauf hinarbeiten, vereinbaren, neu beginnen"
         correct: false
-      - en: "Agreement only; no review is needed"
-        de: "Nur Vereinbarung; eine Überprüfung ist nicht nötig"
+      - en: "Work towards goals, define them afterwards, compare, then archive the form"
+        de: "Auf Ziele hinarbeiten, sie danach festlegen, vergleichen, dann das Formular ablegen"
+        correct: false
+      - en: "Agree the rating first, collect evidence later, then define the goals"
+        de: "Erst die Bewertung vereinbaren, später Belege sammeln, dann die Ziele festlegen"
         correct: false
     explanation:
-      en: "The process runs from preparation and agreement through implementation to a target-actual comparison, and then begins again."
-      de: "Der Prozess läuft von Vorbereitung und Vereinbarung über Umsetzung zum Soll-Ist-Vergleich und beginnt danach erneut."
-    source: https://de.wikipedia.org/wiki/Zielvereinbarung
+      en: "Goals come first, then the work, then the comparison, then the next cycle. Evidence is collected over the whole period, not afterwards."
+      de: "Zuerst kommen die Ziele, dann die Arbeit, dann der Vergleich, dann der nächste Zyklus. Belege werden über den ganzen Zeitraum gesammelt, nicht nachträglich."
+    source: https://en.wikipedia.org/wiki/Performance_appraisal
   - id: pf-p-sbi
     level: practitioner
     difficulty: 1300
     type: single
     stem:
-      en: "A manager drafts: \"You were rude in the call.\" How do you coach them using situation, behaviour, impact?"
-      de: "Eine Führungskraft formuliert: \"Du warst im Gespräch unhöflich.\" Wie coachst du sie mit Situation, Verhalten, Wirkung?"
+      en: "A manager drafts: \"You are unreliable with reports.\" Using situation-behaviour-impact, what should you coach?"
+      de: "Eine Führungskraft entwirft: „Du bist bei Berichten unzuverlässig.“ Was coachst du nach Situation-Verhalten-Wirkung?"
     options:
-      - en: "Keep the wording as it is, because it is short and clear, and the other person will understand it"
-        de: "Die Formulierung beibehalten, weil sie kurz und klar ist und die andere Person sie verstehen wird"
+      - en: "Move it into the written appraisal without discussing it beforehand"
+        de: "Es ohne vorherige Besprechung in die schriftliche Beurteilung übernehmen"
         correct: false
-      - en: "Name the call, describe what was said or done, explain the effect, then ask for the other person's view"
-        de: "Den Anruf benennen, beschreiben, was gesagt oder getan wurde, die Wirkung erklären und nach der Sicht der anderen Person fragen"
+      - en: "Replace it with a dated situation, observed behaviour and effect, then ask for the employee's view"
+        de: "Durch Situation, beobachtetes Verhalten und Wirkung ersetzen, dann die Sicht der Person erfragen"
         correct: true
-      - en: "Add more adjectives about the person's character, so that the seriousness of the problem becomes clear"
-        de: "Mehr Adjektive zum Charakter der Person ergänzen, damit der Ernst des Problems deutlich wird"
+      - en: "Keep the verdict but add a smile and a compliment before and after, to soften it somewhat"
+        de: "Das Urteil behalten, aber vorher und nachher ein Lächeln und ein Lob ergänzen, um es abzumildern"
         correct: false
-      - en: "Delay the feedback until the annual review, when the manager can address all behaviours together"
-        de: "Das Feedback bis zum Jahresgespräch aufschieben, wenn die Führungskraft alle Verhaltensweisen gemeinsam ansprechen kann"
+      - en: "Send it by e-mail first so that the employee has time to prepare a defence in writing"
+        de: "Es zuerst per Mail schicken, damit die Person Zeit für eine schriftliche Verteidigung hat"
         correct: false
     explanation:
-      en: "Situation, behaviour, impact is one common model: replace judgments with observable facts, state the effect and invite a response."
-      de: "Situation, Verhalten, Wirkung ist ein verbreitetes Modell: Wertungen werden durch beobachtbare Fakten ersetzt, die Wirkung wird genannt und die Antwort eingeladen."
-    source: https://de.wikipedia.org/wiki/Feedback_(Gruppendynamik)
-  - id: pf-p-difficult
+      en: "The model replaces judgments with observable facts and effects, then invites the other person's view and next steps. The Open University article's AID model (action, impact, desired outcome) is a similar scheme."
+      de: "Das Modell ersetzt Urteile durch beobachtbare Fakten und Wirkung und lädt dann zur Sicht der anderen Person und zu nächsten Schritten ein. Das AID-Modell des Open-University-Artikels (Handlung, Wirkung, gewünschtes Ergebnis) ist ein ähnliches Schema."
+    source: https://www.open.edu/openlearn/health-sports-psychology/psychology/giving-and-receiving-powerful-feedback
+  - id: pf-p-works
     level: practitioner
     difficulty: 1350
     type: single
     stem:
-      en: "Which step helps most in a difficult feedback conversation?"
-      de: "Welcher Schritt hilft in einem schwierigen Feedbackgespräch am meisten?"
+      en: "HR plans a new company-wide rating form with fixed criteria for all managers in a German establishment with a works council. What follows from § 94(2) with (1) BetrVG?"
+      de: "Die Personalabteilung plant ein neues Bewertungsformular mit festen Kriterien für alle Führungskräfte in einem deutschen Betrieb mit Betriebsrat. Was folgt aus § 94 Abs. 2 i. V. m. Abs. 1 BetrVG?"
     options:
-      - en: "Prepare examples, state the purpose, listen, and agree a written next step with a follow-up date"
-        de: "Beispiele vorbereiten, den Zweck nennen, zuhören und einen schriftlichen nächsten Schritt mit Nachfasstermin vereinbaren"
+      - en: "The works council must approve each individual rating before the employee sees it"
+        de: "Der Betriebsrat muss jede einzelne Bewertung genehmigen, bevor die Person sie sieht"
+        correct: false
+      - en: "The managers' association decides, since the form concerns only managers"
+        de: "Der Führungskräfteverband entscheidet, weil das Formular nur Führungskräfte betrifft"
+        correct: false
+      - en: "General appraisal principles need works council consent; without agreement the conciliation committee decides"
+        de: "Allgemeine Beurteilungsgrundsätze brauchen die Zustimmung des Betriebsrats; sonst entscheidet die Einigungsstelle"
         correct: true
-      - en: "Speak quickly and without pauses, so the other person cannot respond with objections or excuses"
-        de: "Schnell und ohne Pausen sprechen, damit die andere Person nicht mit Einwänden oder Ausreden antworten kann"
-        correct: false
-      - en: "Avoid concrete examples to keep the atmosphere friendly and to prevent the person from feeling attacked"
-        de: "Konkrete Beispiele vermeiden, damit die Stimmung freundlich bleibt und die Person sich nicht angegriffen fühlt"
-        correct: false
-      - en: "Record nothing at all, so that there is no later dispute about what was said or agreed in the room"
-        de: "Nichts festhalten, damit es später keinen Streit darüber gibt, was im Raum gesagt oder vereinbart wurde"
+      - en: "HR may decide alone, because forms are an employer matter and the works council is only informed afterwards"
+        de: "Die Personalabteilung entscheidet allein, weil Formulare Arbeitgebersache sind und der Betriebsrat nur nachträglich informiert wird"
         correct: false
     explanation:
-      en: "Preparation with concrete examples, active listening and a clear next step make the conversation fair and useful; documenting agreements protects all parties."
-      de: "Vorbereitung mit konkreten Beispielen, aktives Zuhören und ein klarer nächster Schritt machen das Gespräch fair und nützlich; die Dokumentation von Vereinbarungen schützt alle Beteiligten."
-    source: https://en.wikipedia.org/wiki/Performance_appraisal
-  - id: pf-a-bias
-    level: advanced
-    difficulty: 1450
+      en: "§ 94(2) extends the consent requirement of § 94(1) to general appraisal principles; if no agreement is reached the conciliation committee decides and its award replaces the agreement. The right concerns the principles, not each single rating."
+      de: "§ 94 Abs. 2 erstreckt das Zustimmungserfordernis aus Abs. 1 auf allgemeine Beurteilungsgrundsätze; kommt keine Einigung zustande, entscheidet die Einigungsstelle und ersetzt mit ihrem Spruch die Einigung. Das Recht betrifft die Grundsätze, nicht jede einzelne Bewertung."
+    source: https://www.gesetze-im-internet.de/betrvg/__94.html
+  - id: pf-p-difficult
+    level: practitioner
+    difficulty: 1300
     type: single
     stem:
-      en: "A manager rates a strong performer highly on every criterion because of one outstanding project. Which bias is this?"
-      de: "Eine Führungskraft bewertet eine leistungsstarke Person bei allen Kriterien hoch wegen eines herausragenden Projekts. Welcher Fehler ist das?"
+      en: "After a hard feedback talk, a manager says: \"They understood everything.\" What does the CIPD evidence review suggest?"
+      de: "Nach einem schwierigen Feedbackgespräch sagt eine Führungskraft: „Sie haben alles verstanden.“ Was legt der CIPD-Evidenzbericht nahe?"
     options:
-      - en: "Halo effect"
-        de: "Halo-Effekt"
+      - en: "Employees take in negative feedback better than positive, so no check is needed"
+        de: "Beschäftigte nehmen negatives Feedback besser auf als positives, eine Prüfung ist nicht nötig"
+        correct: false
+      - en: "Written feedback is always understood, so the talk can be shortened"
+        de: "Schriftliches Feedback wird immer verstanden, das Gespräch kann verkürzt werden"
+        correct: false
+      - en: "Understanding depends on the manager's seniority rather than on what is said"
+        de: "Das Verständnis hängt von der Position der Führungskraft ab, nicht von dem, was gesagt wird"
+        correct: false
+      - en: "Managers overestimate how well employees take in negative feedback, so check understanding"
+        de: "Führungskräfte überschätzen, wie gut negatives Feedback ankommt; prüfe das Verständnis"
+        correct: true
+    explanation:
+      en: "The review reports that managers tend to overestimate how accurately employees perceive negative feedback (weaker evidence). A practical response is to ask \"What are you taking away?\" and agree a written next step."
+      de: "Der Bericht nennt, dass Führungskräfte überschätzen, wie genau Beschäftigte negatives Feedback wahrnehmen (schwächere Belege). Praktisch hilft die Frage „Was nimmst du mit?“ und ein schriftlich vereinbarter nächster Schritt."
+    source: https://www.cipd.org/globalassets/media/knowledge/knowledge-hub/evidence-reviews/performance-feedback-scientific-summary_tcm18-111387.pdf
+  - id: pf-a-bias
+    level: advanced
+    difficulty: 1500
+    type: single
+    stem:
+      en: "A manager says: \"I remember the last two months best, so those decide the rating.\" Which rating error is this?"
+      de: "Eine Führungskraft sagt: „An die letzten zwei Monate erinnere ich mich am besten, die entscheiden die Bewertung.“ Welcher Beurteilungsfehler ist das?"
+    options:
+      - en: "Recency error"
+        de: "Recency-Fehler"
         correct: true
       - en: "Central tendency"
         de: "Tendenz zur Mitte"
         correct: false
-      - en: "Forced distribution"
-        de: "Erzwungene Verteilung"
+      - en: "Halo error"
+        de: "Halo-Fehler"
         correct: false
-      - en: "Calibration"
-        de: "Kalibrierung"
+      - en: "Strictness error"
+        de: "Strengefehler"
         correct: false
     explanation:
-      en: "The halo effect describes one positive impression influencing the judgment of other areas. Central tendency means rating everyone in the middle."
-      de: "Der Halo-Effekt beschreibt, dass ein positiver Eindruck die Beurteilung anderer Bereiche beeinflusst. Tendenz zur Mitte heißt, alle in der Mitte zu bewerten."
-    source: https://en.wikipedia.org/wiki/Halo_effect
-  - id: pf-a-reduce
+      en: "Weighting the latest period too heavily is the recency error. Central tendency puts most people in the middle, halo lets one impression colour everything, and strictness means rating too harshly."
+      de: "Die jüngste Zeit zu stark zu gewichten ist der Aktualitätsfehler. Die Tendenz zur Mitte ordnet die meisten in die Mitte ein, Halo lässt einen Eindruck alles färben, Strenge heißt zu hart bewerten."
+    source: https://openstax.org/books/organizational-behavior/pages/8-1-performance-appraisal-systems
+  - id: pf-a-calibrate
     level: advanced
-    difficulty: 1520
+    difficulty: 1550
     type: single
     stem:
-      en: "Which measure is a sensible practice for reducing rating bias?"
-      de: "Welche Maßnahme ist eine sinnvolle Praxis, um Beurteilungsfehler zu verringern?"
+      en: "Team X (10 people) is all rated 3 of 5; Team Y (10 people) has eight 5s and two 4s. Which step is sound?"
+      de: "Team X (10 Personen) wird durchgehend mit 3 von 5 bewertet; Team Y (10 Personen) hat acht Fünfen und zwei Vieren. Welcher Schritt ist sinnvoll?"
     options:
-      - en: "Let each manager use private criteria, because they know their own team and its work best"
-        de: "Jede Führungskraft private Kriterien verwenden lassen, weil sie das eigene Team und dessen Arbeit am besten kennt"
+      - en: "Force a distribution on every team so that the means match at 4.0"
+        de: "In jedem Team eine Verteilung erzwingen, damit die Mittelwerte bei 4,0 liegen"
         correct: false
-      - en: "Ask for concrete evidence from the whole period and hold a calibration discussion on the same criteria"
-        de: "Konkrete Belege aus dem gesamten Zeitraum verlangen und eine Kalibrierungsrunde anhand derselben Kriterien führen"
+      - en: "Hold a calibration session with the same criteria and evidence; treat the pattern as a question"
+        de: "Kalibrierungsrunde mit denselben Kriterien und Belegen, das Muster als Frage behandeln"
         correct: true
-      - en: "Base ratings on the manager's memory of last week, because recent events are the most reliable"
-        de: "Bewertungen auf die Erinnerung der Führungskraft an die letzte Woche stützen, weil jüngste Ereignisse am verlässlichsten sind"
+      - en: "Label Y's managers as lenient and cut their ratings by one point without any discussion first"
+        de: "Die Führungskräfte von Y als milde einstufen und ihre Bewertungen ohne vorheriges Gespräch um einen Punkt senken"
         correct: false
-      - en: "Remove all documentation, because written notes only add to the pressure and increase disputes"
-        de: "Jede Dokumentation abschaffen, weil schriftliche Notizen nur den Druck erhöhen und Streit verstärken"
+      - en: "Accept both, because different teams naturally use different scales"
+        de: "Beide akzeptieren, weil verschiedene Teams selbstverständlich verschiedene Skalen nutzen"
         correct: false
     explanation:
-      en: "Evidence from the whole period, shared criteria and calibration are practice insights that reduce, but do not remove, bias such as recency."
-      de: "Belege aus dem ganzen Zeitraum, gemeinsame Kriterien und Kalibrierung sind Praxiswissen, das Fehler wie den Rezenzeffekt verringert, aber nicht beseitigt."
-    source: https://de.wikipedia.org/wiki/Beurteilungsfehler
-  - id: pf-a-data
+      en: "The means are 3.0 and 4.8. The gap may reflect central tendency, leniency or real differences, so it is a reason to ask for evidence per rating, not proof. Cutting ratings unseen or forcing means ignores that, and the same criteria are the point of consistency."
+      de: "Die Mittelwerte sind 3,0 und 4,8. Der Abstand kann Tendenz zur Mitte, Milde oder echte Unterschiede spiegeln; er ist Anlass, Belege je Bewertung zu verlangen, kein Beweis. Bewertungen unbesehen zu kürzen oder Mittelwerte zu erzwingen übergeht das; gleiche Kriterien sind der Kern von Einheitlichkeit."
+    source: https://openstax.org/books/organizational-behavior/pages/8-1-performance-appraisal-systems
+  - id: pf-a-evidence
     level: advanced
-    difficulty: 1580
+    difficulty: 1500
     type: single
     stem:
-      en: "You want to introduce a new tool that stores appraisal results. What is a sound first step?"
-      de: "Du möchtest ein neues Tool einführen, das Beurteilungsergebnisse speichert. Was ist ein vernünftiger erster Schritt?"
+      en: "A vendor claims \"research proves weekly feedback raises performance\". Which reading of the evidence is most defensible?"
+      de: "Ein Anbieter behauptet: „Die Forschung beweist, dass wöchentliches Feedback die Leistung steigert.“ Welche Lesart der Belege ist am besten vertretbar?"
     options:
-      - en: "Upload all records right away and decide on access later, once the tool is running smoothly in daily use"
-        de: "Alle Datensätze sofort hochladen und den Zugriff später festlegen, sobald das Tool im Alltag reibungslos läuft"
+      - en: "Feedback raises performance in nearly every study, so any schedule is fine"
+        de: "Feedback steigert in fast jeder Studie die Leistung, jeder Rhythmus ist daher in Ordnung"
         correct: false
-      - en: "Check with the DPO and company rules what is collected, who has access and how long it is kept"
-        de: "Mit den Datenschutzbeauftragten und den betrieblichen Regeln klären, was erhoben wird, wer Zugriff hat und wie lange gespeichert wird"
+      - en: "The CIPD review concluded that monthly feedback beats weekly in all settings"
+        de: "Der CIPD-Bericht schloss, dass monatliches Feedback in jedem Umfeld besser ist als wöchentliches"
+        correct: false
+      - en: "Effects depend on conditions; reviews are mixed and the main meta-analysis did not measure frequency"
+        de: "Die Wirkung hängt von Bedingungen ab; Reviews sind gemischt, und die Metaanalyse maß die Häufigkeit nicht"
         correct: true
-      - en: "Give every employee access to all records, because transparency builds trust in the appraisal process"
-        de: "Allen Beschäftigten Zugriff auf alle Datensätze geben, weil Transparenz Vertrauen in den Beurteilungsprozess schafft"
-        correct: false
-      - en: "Keep the tool secret from the works council until it has proved its value in a pilot with real data"
-        de: "Das Tool vor dem Betriebsrat geheim halten, bis es sich in einer Pilotphase mit echten Daten bewährt hat"
+      - en: "Frequency is settled by a meta-analysis with N = 595,950, which found that weekly feedback is best"
+        de: "Die Häufigkeit ist durch eine Metaanalyse mit N = 595.950 geklärt, nach der wöchentliches Feedback am besten ist"
         correct: false
     explanation:
-      en: "Appraisal records are personal data. Check with the data protection officer and the applicable rules, including the works council where relevant, before collecting and storing them."
-      de: "Beurteilungsunterlagen sind personenbezogene Daten. Klär vor Erhebung und Speicherung mit den Datenschutzbeauftragten und den geltenden Regeln, wo relevant auch mit dem Betriebsrat."
-    source: https://de.wikipedia.org/wiki/Arbeitnehmerdatenschutz
-  - id: pf-a-improve
+      en: "The 2026 meta-analysis (N = 595,950) links feedback characteristics such as credibility and quality to how employees process feedback (r = 0.36) but did not measure frequency. The CIPD review reports that over a third of earlier studies found feedback lowered performance, and one trial found detailed monthly feedback worked best, which does not generalise."
+      de: "Die Metaanalyse von 2026 (N = 595.950) verknüpft Merkmale wie Glaubwürdigkeit und Qualität mit der Verarbeitung von Feedback (r = 0,36), maß aber nicht die Häufigkeit. Der CIPD-Bericht nennt, dass in über einem Drittel früherer Studien Feedback die Leistung senkte; eine Studie fand ausführliches monatliches Feedback am besten, das lässt sich nicht verallgemeinern."
+    source: https://fis.uni-bamberg.de/bitstreams/1ea93b5f-6fc4-4e21-bd1e-6eb4f96b302b/download
+  - id: pf-a-tool
     level: advanced
-    difficulty: 1650
+    difficulty: 1600
     type: single
     stem:
-      en: "After an appraisal cycle, Team X gave everyone the same middle rating. What is the best response?"
-      de: "Nach einem Beurteilungszyklus hat Team X allen dieselbe mittlere Bewertung gegeben. Was ist die beste Reaktion?"
+      en: "A planned tool scores each employee from activity logs and sends the score straight to the bonus calculation without human review. Which assessment is best?"
+      de: "Ein geplantes Werkzeug bewertet jede Person anhand von Aktivitätsprotokollen und leitet den Wert ohne menschliche Prüfung direkt in die Bonusberechnung. Welche Einschätzung ist am besten?"
     options:
-      - en: "Accuse the manager of dishonesty in front of the other managers, so that the problem is addressed openly"
-        de: "Der Führungskraft vor den anderen Führungskräften Unehrlichkeit vorwerfen, damit das Problem offen angesprochen wird"
+      - en: "Proceed, because internal bonus decisions are outside data protection law"
+        de: "Fortfahren, weil interne Bonusentscheidungen außerhalb des Datenschutzrechts liegen"
         correct: false
-      - en: "Treat it as a reason to ask questions: discuss concrete examples against shared criteria and note what to improve"
-        de: "Als Anlass für Fragen nehmen: konkrete Beispiele anhand gemeinsamer Kriterien besprechen und Verbesserungen festhalten"
+      - en: "Proceed if employees are told in the privacy notice, because no works council step is needed here"
+        de: "Fortfahren, wenn die Datenschutzerklärung informiert, weil hier kein Betriebsratsschritt nötig ist"
+        correct: false
+      - en: "Proceed because only a human-written rating is covered by the monitoring rule"
+        de: "Fortfahren, weil nur eine von Menschen verfasste Bewertung unter die Überwachungsregel fällt"
+        correct: false
+      - en: "Check Art. 22 GDPR, § 87(1) no. 6 BetrVG and the AI Act high-risk list before use"
+        de: "Vorab Art. 22 DSGVO, § 87 Abs. 1 Nr. 6 BetrVG und die KI-Hochrisikoliste prüfen"
         correct: true
-      - en: "Ignore it, because patterns in a single team never matter for the quality of the overall appraisal process"
-        de: "Ignorieren, weil Muster in einem einzelnen Team für die Qualität des gesamten Beurteilungsprozesses nie eine Rolle spielen"
+    explanation:
+      en: "A device designed to monitor performance can trigger § 87(1) no. 6 BetrVG, a solely automated decision with a similarly significant effect is restricted by Art. 22 GDPR, and AI used to monitor and evaluate performance can be high-risk (AI Act Annex III 4(b)). A notice alone is not enough."
+      de: "Eine Einrichtung zur Leistungsüberwachung kann § 87 Abs. 1 Nr. 6 BetrVG auslösen, eine ausschließlich automatisierte Entscheidung mit ähnlich erheblicher Wirkung schränkt Art. 22 DSGVO ein, und KI zur Leistungsüberwachung und -bewertung kann hochriskant sein (KI-VO Anhang III Nr. 4 b). Eine Information allein genügt nicht."
+    source: https://www.legislation.gov.uk/eur/2016/679/article/22/adopted
+  - id: pf-a-art22
+    level: advanced
+    difficulty: 1550
+    type: single
+    stem:
+      en: "An employee contests an automated rating that cut their bonus. If the controller relies on explicit consent under Art. 22(2), what must it at least provide under Art. 22(3)?"
+      de: "Eine Beschäftigte ficht eine automatisierte Bewertung an, die ihren Bonus kürzte. Der Verantwortliche stützt sich auf ausdrückliche Einwilligung nach Art. 22 Abs. 2. Was muss er nach Art. 22 Abs. 3 mindestens vorsehen?"
+    options:
+      - en: "Human intervention, a chance to give the employee's view and a way to contest it"
+        de: "Eingreifen einer Person, Darlegung des Standpunkts und Anfechtung der Entscheidung"
+        correct: true
+      - en: "A written copy of the algorithm's source code, delivered within 24 hours"
+        de: "Eine schriftliche Kopie des Quellcodes des Algorithmus innerhalb von 24 Stunden"
         correct: false
-      - en: "Compare with an invented industry average, and tell the manager that the team deviates from that figure"
-        de: "Mit einem erfundenen Branchendurchschnitt vergleichen und der Führungskraft sagen, dass das Team von dieser Zahl abweicht"
+      - en: "A works council vote on each individual decision before it takes effect"
+        de: "Einen Betriebsratsbeschluss zu jeder Einzelentscheidung, bevor sie wirkt"
+        correct: false
+      - en: "A guarantee that the same decision is reached again in a second automated run of the model"
+        de: "Die Zusicherung, dass ein zweiter automatisierter Durchlauf des Modells dasselbe Ergebnis liefert"
         correct: false
     explanation:
-      en: "A pattern such as all-middle ratings (central tendency) is a prompt for questions, not proof of a mistake. Use evidence and shared criteria rather than invented benchmarks."
-      de: "Ein Muster wie lauter mittlere Bewertungen (Tendenz zur Mitte) ist ein Anlass für Fragen, kein Beweis für einen Fehler. Nutze Belege und gemeinsame Kriterien statt erfundener Vergleichswerte."
-    source: https://de.wikipedia.org/wiki/Beurteilungsfehler
+      en: "Art. 22(3) requires suitable measures, at least the right to obtain human intervention, to express a point of view and to contest the decision, for contract-necessity and consent cases. It does not require source code or a works council vote."
+      de: "Art. 22 Abs. 3 verlangt geeignete Maßnahmen, mindestens das Recht auf Eingreifen einer Person, auf Darlegung des Standpunkts und auf Anfechtung, in den Fällen Vertragserforderlichkeit und Einwilligung. Quellcode oder ein Betriebsratsbeschluss sind nicht verlangt."
+    source: https://www.legislation.gov.uk/eur/2016/679/article/22/adopted
+  - id: pf-a-halo
+    level: advanced
+    difficulty: 1550
+    type: single
+    stem:
+      en: "In a 2025 vignette experiment (abstract only), raters who saw themselves as high performers rated low performers lower, amplifying the halo. What should HR conclude?"
+      de: "In einem Vignettenexperiment von 2025 (nur Kurzfassung) bewerteten Beurteilende, die sich selbst als leistungsstark sahen, Leistungsschwache schlechter und verstärkten so den Halo. Was sollte HR daraus schließen?"
+    options:
+      - en: "Public sector results apply unchanged to every private company in the same way"
+        de: "Ergebnisse des öffentlichen Sektors gelten unverändert für jedes private Unternehmen"
+        correct: false
+      - en: "One study in one setting: it supports calibration and rater awareness but proves no general rule"
+        de: "Eine Studie in einem Umfeld: stützt Kalibrierung, belegt aber keine allgemeine Regel"
+        correct: true
+      - en: "Raters who think highly of themselves should be barred from rating anyone at all"
+        de: "Beurteilende mit hoher Selbsteinschätzung sollten gar niemanden bewerten dürfen"
+        correct: false
+      - en: "Gender matching between rater and ratee removes the halo effect"
+        de: "Geschlechtsgleichheit zwischen Beurteilenden und Beurteilten beseitigt den Halo-Effekt"
+        correct: false
+    explanation:
+      en: "The abstract reports bias from unrelated information, the self-view effect and no gender-matching effect, from one vignette experiment with Korean government workers. That supports checking ratings against evidence, but it cannot show a universal rule or justify excluding raters."
+      de: "Die Kurzfassung berichtet Verzerrung durch sachfremde Informationen, den Effekt der Selbsteinschätzung und keine Wirkung der Geschlechtsgleichheit, aus einem Vignettenexperiment mit koreanischen Beschäftigten. Das stützt den Abgleich mit Belegen, zeigt aber keine allgemeine Regel und rechtfertigt keinen Ausschluss."
+    source: https://journals.sagepub.com/doi/10.1177/0734371X251371241

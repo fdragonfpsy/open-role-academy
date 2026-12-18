@@ -1,5 +1,13 @@
 # Status
 
+## 2026-12-18 (quality agent, Fri evening) — row 24 done: performance-feedback
+
+- Fact-check and rewrite of 6 units: the old units narrated Wikipedia and declared "no legal specifics". Now: appraisal and goal basics, feedback evidence with its limits (meta-analysis of 24 studies, CIPD rapid evidence assessment, educational meta-analysis), rating errors, employee and works council rights in Germany (§§ 82, 83, 87, 94 BetrVG), and rules for automated appraisal tools (Art. 22 GDPR, AI Act Annex III 4(b)). #136 and #57 addressed for this competency.
+- Research base: 6 new resources, 6 existing linked; no verifiable video in either language. Details and open questions in `docs/knowledge/performance-feedback.md`.
+- Items: 15 (all rewritten; advanced items are scenarios), 0 validator warnings for this competency.
+- Counts: 14 roles, 130 competencies, 728 units, 1465 items, 1014 resources.
+- Stop reason (run): one competency per run; next is ledger row 25, `learning-development`.
+
 ## 2026-12-17 (quality agent, Thu evening) — follow-up: § 26 BDSG caveat
 
 - While checking row 21 the run found that, since CJEU C-34/21, the authorities of Baden-Württemberg and Hessen doubt that § 26(1) sentence 1 BDSG can be relied on. The foundation units (en/de) and one item explanation each in `recruitment-selection` and `personnel-administration` stated it as the basis; they now name the GDPR basis. No other change.
