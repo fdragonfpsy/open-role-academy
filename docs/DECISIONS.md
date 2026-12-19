@@ -2,6 +2,20 @@
 
 Format: date — decision — reason — alternatives considered.
 
+## 2026-12-19 — Weekly review: narration check for done competencies, ledger order, link check for blocked hosts
+- **Decision:**
+  - The content validator fails (error) when a unit or item of a competency marked `done` in `docs/QUALITY.md` narrates Wikipedia ("The Wikipedia article says …", "Der deutsche Artikel zur …", "laut Wikipedia"). Open rows are not checked, so qa #57 stays a nit there.
+  - The open rows of `docs/QUALITY.md` were reordered so that the rest of §14 step 1 comes first: `health-safety-wellbeing`, `tax-basics`, `financial-statements-reporting`, then every information-security and data-protection competency (`identity-access-management`, `secure-coding-basics`, `customer-data-privacy-service`, `data-governance-privacy-analytics`). Then come the other HR rows, so that HR is finished, and then the remaining roles in §4.3 order (IT before Finance). The rows of the six core-track competencies now read `core`.
+  - `scripts/link-check.ts` lists a host as "needs a manual check" when every URL on it fails with a network error (at least 3 URLs). gesetze-im-internet.de resets connections from cloud runners.
+- **Reason:**
+  - The quality agent reported "#57 addressed" for `performance-feedback` and `learning-development` (PRs #178, #179), but 18 narrating sentences were left. A ledger-bound check catches this in CI without adding warnings to rows that are not reworked yet.
+  - The ledger put the six core-track rows (13–18) before high-risk HR and Finance rows. §14 says that core comes last and that high-risk comes first. The core rows are already done; the order is fixed for the rows still open.
+  - Link-check issue #156 listed 14 statute pages as broken. These are false alarms, and their number grows with every quality slice, so real breakages would be buried.
+- **Alternatives:**
+  - A repo-wide warning (adds about 300 warnings to rows that are not reworked and blurs the "0 warnings per competency" rule).
+  - Leaving the ledger order alone (the high-risk HR, Finance and security rows would wait behind low-risk rows).
+  - An allowlist of blocked hosts in the link check (needs upkeep; the rule above is generic).
+
 ## 2026-12-06 — L1 recall before reveal: page script, nothing stored, "write it down" prompt
 - **Decision:**
   - The key-takeaways section of every unit is collapsed behind a recall prompt by a small page script (`src/lib/recall-ui.ts`). It finds the takeaways H2 by its text (`src/lib/recall.ts`, one English and seven German headings as authored) and wraps it in `<section data-recall>` in the browser. Without JavaScript the section renders as authored.

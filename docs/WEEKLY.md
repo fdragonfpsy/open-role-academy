@@ -2,6 +2,61 @@
 
 QA and project-management reports by the weekly review run (CLAUDE.md §13). Newest first.
 
+## 2026-12-19 — Weekly review #5 (scope: PRs #149–#179, merged 2026-12-05 to 2026-12-18; two weeks, because no review ran on 12 Dec)
+
+**Done (counts)**
+- 30 PRs merged: 25 quality slices plus 1 quality follow-up (#177), 1 design slice (D1, #149), 1 learning-design element (L1, #153), 1 builder maintenance run (#154) and 1 owner session (#155). 0 open, 0 started but not merged.
+- Phase Q: **25 of 130 ledger rows done** (12 in week 1, 13 in week 2). Legal & Compliance and the core track are complete, and HR has 7 of 10 done. 25 rows have a human-review entry. Phase L: L1 done. Phase D: D1 done. The roadmap boxes for L1, Legal and Core had not been ticked; ticked here.
+- Content: 14 roles · 130 competencies · 728 units · items 1420 → 1476 · resources 843 → 1049 (+206, mostly statutes, official sources and papers). Tests 114 → 166. Validator warnings 23 → 4 (all in rows that are still open).
+- CI: about 100 runs. 0 real failures: 2 `startup_failure` were on GitHub's side on 7 Dec (BLOCKERS, resolved), and 1 run was cancelled because it was superseded. `main` was never red. Locally on `main`: lint, typecheck, tests, validate:content and build all pass.
+
+**Runs (Berlin time, first → last merge)**
+| Run | PRs | Note |
+|---|---|---|
+| Sat 5 Dec, 02:51 | #149 | design D1 |
+| Sat 5 Dec, 20:22–20:41 | #150–#152 | quality, 3 rows |
+| Sun 6 Dec, 02:17 | #153 | learning design L1 |
+| Sun 6 Dec, 20:12 | #154 | builder, maintenance |
+| Mon 7 Dec, 10:23 | #155 | owner session (daytime, not a routine run) |
+| Mon 7 Dec, 21:24–21:34 | #157–#159 | quality, 3 rows (CI did not start for about 50 min) |
+| Tue 8 Dec, 20:17–20:45 | #160–#162 | quality, 3 rows |
+| Wed 9 Dec, 22:22–22:42 | #163–#165 | quality, 3 rows, **fallback firing**: the 20:07 firing did not start |
+| **Thu 10 – Sun 13 Dec** | — | **no output from any agent**: 3 quality evenings, the weekly review, design (D2), learning design (L2) and the Sunday builder |
+| Mon 14 – Fri 18 Dec, ~20:17–20:52 | #166–#179 | quality: 3, 2, 3, 3 (+1 follow-up), 2 rows |
+Every routine merge falls inside the §11 windows.
+
+**QA verdict: high quality overall, the best so far.** The legal and HR units now state verifiable facts with official sources, and the items are real scenarios. Two defects were found and fixed, and one of them is a process problem.
+Sampled: 16 items from 4 competencies (hr-data-protection, employment-law-basics, ai-regulation-digital-law, information-security-basics); the payroll foundation unit (en/de) with all its figures; the learning-development practitioner unit in full (de) and en/de structure for 3 unit pairs; 1 paper claim (Shiri et al. 2023); the D1 and L1 code; an axe scan (WCAG 2.2 AA) on 6 pages, including the opened recall panel.
+- Facts: payroll is correct. The minimum wage is EUR 13.90 (2026) and EUR 14.60 (2027), and the 2027 mini-job limit of EUR 633 follows from the statutory formula. § 249 SGB V and § 108 GewO are stated correctly. The AI Omnibus facts match public sources: Regulation (EU) 2026/1744, Annex III high-risk rules from 2 Dec 2027, Annex I from 2 Aug 2028. NIS-2 24 h / 72 h / 30 days, § 14(2) TzBfG, § 4(3) TVG, GDPR Art. 25 and Art. 28 are correct. The Shiri 2023 summary (systematic review, staying vs. leaving, low-quality evidence) matches the paper. **One ambiguous item, fixed here:** in `elb-a-counsel-triggers`, the "correct" option said that skipping the reason in the letter is a defect. German law does not require a reason in the dismissal letter. Now the option is about dismissing without social justification, and the explanation cites § 102 BetrVG, §§ 1 and 23 KSchG and § 623 BGB.
+- **Process defect:** `performance-feedback` (#178) and `learning-development` (#179) were reported as "#57 addressed", but 18 sentences in 12 units still narrated Wikipedia ("The German article on …", "Der Artikel zum …"). **Fixed here** (wording only). **New check:** competencies marked `done` now fail validation if they narrate Wikipedia. Both slices came from Friday's run, which merged 2 rows in 9 minutes. Pace and thoroughness seem to compete at the end of the week.
+- Items (§8/§14): advanced items are scenarios or trade-offs, the distractors are plausible, and the explanations say why the wrong options are wrong. 0 validator warnings in every done row.
+- Licensing (§6): new resources are `mode: link` with a licence and a date. Papers carry DOI, year and study type. No embeds.
+- en/de: parallel structure (same H2s). The German is natural and uses du-form; it is about 10 % shorter, as is typical.
+- L1 (recall before reveal) against `docs/LEARNING-DESIGN.md`: evidence-based (written retrieval), no storage, no θ change, no timer, skip option, focus handled, works without JS. No dark patterns. Fine.
+- D1 against `docs/DESIGN.md`: tokens with a contrast test (41 pairs), a self-hosted OFL font listed in ASSETS.md, and no third-party `src` requests in `dist/`. axe found 0 violations. Fine.
+- Ledger order: rows 13–18 (core track, low risk) were done before high-risk HR, Finance and security rows, against §14 ("core track last"). They are done now, and the open rows were reordered (see changes).
+- Link check (#156): the 14 "broken" statute pages are false alarms. gesetze-im-internet.de resets connections from cloud IPs (reproduced here). The script now reports such hosts for a manual check.
+
+**Problems found**
+1. **Four days without any run (Thu 10 – Sun 13 Dec)**, including this review, D2 and L2. On Wed 9 the main firing had already failed and only the fallback started. The likely cause is the weekly usage limit: Mon–Wed used 9 quality rows, and there was an owner session on Mon. This is not provable from git. The week after (13 rows in 5 evenings) had no gap.
+2. Friday's quality run: speed over thoroughness (see the process defect above). The new check closes the gap for narration only.
+3. The ledger order deviated from §14 (fixed).
+4. #156 had no label and nobody triaged it; the false alarms are now handled by the script. #57 and #136 stay open and are being closed row by row (25/130).
+5. §12 model use: commits name the quality model in the co-author line, as §14 requires. Nothing against §12.
+
+**Changes made (this PR, `claude/pm-weekly-2026-12-19`)**
+- Content: narration removed in 12 units (performance-feedback, learning-development, en/de). `elb-a-counsel-triggers` fixed (en/de).
+- Checks: validator error for Wikipedia narration in done rows, plus a test. Link check: hosts unreachable from the runner go to the manual list.
+- `docs/QUALITY.md`: open rows reordered (next: `health-safety-wellbeing`, `tax-basics`, `financial-statements-reporting`, 4 security and data-protection rows). Core rows are labelled `core`.
+- `docs/ROADMAP.md`: ticked L1, Phase Q Legal and Core. The Phase D header now says Saturday night (it said Sunday).
+- STATUS and DECISIONS entries.
+
+**Recommendations for the owner**
+- Phase Q pace is about 12–13 rows a week. The remaining 105 rows take about 8–9 weeks (to mid-February) if no week is lost. Keep the cap at 3 per run; do not raise it (see Friday).
+- Run windows: no more windows. Throughput is limited by the weekly usage limit, not by windows. If 10–13 Dec repeats, consider capping the quality agent at 2 rows on Mon–Wed so that the weekend agents (review, design, learning design) still get usage. That is your call (§11/§14 are protected).
+- Still open: apply the Supabase migration (BLOCKERS); fill in the legal placeholders and the Cloudflare steps in `docs/LAUNCH.md`; delete the stale branch `claude/admiring-mayer-dn6uyq` (5th report).
+- Compare this report with the plan's usage meter, especially for 9–13 Dec.
+
 ## 2026-12-05 — Weekly review #4 (scope: PRs #139–#147, merged 2026-11-28 to 2026-12-04)
 
 **Done this week (counts)**

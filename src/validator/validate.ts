@@ -54,6 +54,30 @@ export function correctAvoidsAbsoluteWords(
 export interface ValidateOptions {
   /** ISO date used for "verified in the future" / "older than 180 days" checks. */
   today: string;
+  /** Competency ids marked `done` in docs/QUALITY.md; their units and items must not narrate Wikipedia (qa #57). */
+  qualityDone?: readonly string[];
+}
+
+/**
+ * Phrases that narrate a Wikipedia article instead of explaining ("The English article says …",
+ * "Der deutsche Artikel zur …"). qa issue #57; enforced for competencies marked done in the quality ledger.
+ */
+export const WIKIPEDIA_NARRATION: readonly RegExp[] = [
+  /\bWikipedia[ -](?:article|Artikel)/i,
+  /\bthe (?:English|German) article\b/i,
+  /\b[Tt]he [A-Z][\w-]*(?: [\w-]+)? article (?:also )?(?:says|describes|credits|quotes|stresses|explains|treats|ties|notes|lists|defines|traces|calls|mentions)\b/,
+  /\bDer (?:deutsche |englische )?Artikel (?:zu[mr]?|über)\b/,
+  /\b(?:laut|according to|as summari[sz]ed (?:on|in)) Wikipedia\b/i,
+];
+
+/** Return the narration phrases found in a text (empty if none). */
+export function findWikipediaNarration(text: string): string[] {
+  const out: string[] = [];
+  for (const re of WIKIPEDIA_NARRATION) {
+    const m = re.exec(text);
+    if (m) out.push(m[0]);
+  }
+  return out;
 }
 
 /** Count words of a unit body, ignoring MDX import/export lines, HTML/JSX tags and markdown syntax. */
@@ -194,6 +218,11 @@ export function validateContent(bundle: ContentBundle, opts: ValidateOptions): I
     itemsByComp.set(data.competency, [...(itemsByComp.get(data.competency) ?? []), ...data.items]);
     for (const item of data.items) {
       if (itemIds.has(item.id)) err(file, `duplicate item id "${item.id}"`);
+      if (opts.qualityDone?.includes(data.competency)) {
+        const texts = [item.stem, item.explanation, ...item.options].flatMap((t) => [t.en, t.de]);
+        for (const phrase of texts.flatMap(findWikipediaNarration))
+          err(file, `${item.id}: narrates Wikipedia ("${phrase}") although docs/QUALITY.md marks ${data.competency} done (qa #57)`);
+      }
       itemIds.add(item.id);
       const correct = item.options.filter((o) => o.correct).length;
       if (item.type === 'single' && correct !== 1) err(file, `${item.id}: single-choice item needs exactly 1 correct option`);
@@ -252,6 +281,9 @@ export function validateContent(bundle: ContentBundle, opts: ValidateOptions): I
     const words = countWords(u.body);
     if (words < UNIT_WORDS_MIN || words > UNIT_WORDS_MAX)
       err(file, `unit body has ${words} words (expected ${UNIT_WORDS_MIN}–${UNIT_WORDS_MAX})`);
+    if (opts.qualityDone?.includes(u.data.competency))
+      for (const phrase of findWikipediaNarration(u.body))
+        err(file, `narrates Wikipedia ("${phrase}") although docs/QUALITY.md marks ${u.data.competency} done (qa #57): explain in your own words and cite the source`);
     // L1 recall-before-reveal needs exactly one key-takeaways section with a bullet list (docs/LEARNING-DESIGN.md).
     const takeaways = findTakeawaySections(u.body);
     const headings = TAKEAWAY_HEADINGS[u.lang] as readonly string[];

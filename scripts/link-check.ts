@@ -42,6 +42,29 @@ for (const t of unique) {
   if (status && BLOCKED.test(status)) unverifiable.push({ ...t, status });
   else if (status) broken.push({ ...t, status });
 }
+// A host where every URL fails with a network error (no HTTP status) blocks the runner, e.g.
+// gesetze-im-internet.de resets connections from cloud IPs. That is not proof of dead pages:
+// move those to the manual list so real breakages are not buried (weekly review 2026-12-19).
+const hostOf = (u: string) => {
+  try {
+    return new URL(u).host;
+  } catch {
+    return '';
+  }
+};
+const perHost = new Map<string, number>();
+for (const t of unique) perHost.set(hostOf(t.url), (perHost.get(hostOf(t.url)) ?? 0) + 1);
+const networkFails = new Map<string, number>();
+for (const b of broken) if (!/^HTTP /.test(b.status)) networkFails.set(hostOf(b.url), (networkFails.get(hostOf(b.url)) ?? 0) + 1);
+for (const [host, n] of networkFails) {
+  if (n < 3 || n !== perHost.get(host)) continue;
+  for (let i = broken.length - 1; i >= 0; i--) {
+    const b = broken[i]!;
+    if (hostOf(b.url) !== host) continue;
+    broken.splice(i, 1);
+    unverifiable.push({ ...b, status: `host unreachable from runner (all ${n} URLs: ${b.status})` });
+  }
+}
 console.log(`# Link check ${new Date().toISOString().slice(0, 10)}\n`);
 console.log(`Checked ${unique.length} unique URLs from ${bundle.resources.length} resources.\n`);
 if (broken.length === 0) {

@@ -2,6 +2,8 @@
 
 Maintained by the quality agent (CLAUDE.md §14). One row per competency, in work order (high-risk first; see §14 for the exact rule). Status: `open` → `done`.
 
+Order of open rows (weekly review 2026-12-19): the remaining §14 step-1 rows come first (HR health and safety, Finance tax and financial statements, every information-security and data-protection competency), then the rest of HR so that the role is finished, then the other roles in §4.3 order. Take the first `open` row.
+
 Status values: `open`, `in-progress` (heartbeat of a running slice, see CLAUDE.md §11), `done`.
 
 | # | Role | Competency | Status | Date | Facts fixed | Non-Wikipedia sources | Papers · videos | Items reworked | Human-review risk |
@@ -18,12 +20,12 @@ Status values: `open`, `in-progress` (heartbeat of a running slice, see CLAUDE.m
 | 10 | legal-compliance | `internal-controls-audit` | done | 2026-12-09 | #136/#57: "check your country" hedges and Wikipedia narration removed; added verified retention periods from § 257 HGB and § 147 AO (10 / 8 / 6 years, BEG IV change from 2025, start of period, AO extension), COSO 2013 components and Principle 8, IIA Global Internal Audit Standards 2024 (definition, reporting line, evidence, elements of findings); "5 C's" replaced by the IIA elements | 6 new (HGB, AO, IHK, IIA, KPMG COSO summary, 1 paper) | 1 · 0 (no verifiable video in either language, see knowledge note) | 12 (all rewritten as scenarios; 0 warnings) | high |
 | 11 | legal-compliance | `ai-regulation-digital-law` | done | 2026-12-09 | #136/#57: disclaimer and Wikipedia narration removed; timeline updated for the AI Omnibus (Regulation (EU) 2026/1744: high-risk duties from 2 December 2027 / 2 August 2028); nine prohibited practices (ninth since 2 December 2026); transparency since August 2026; AI literacy (Art. 4 as amended); provider/deployer roles (Art. 3) | 6 new (EUR-Lex ×2, Commission FAQ, Bundesnetzagentur ×2, 1 paper) + Commission AI page re-verified | 1 · 0 (AI4Gov video rejected as outdated; no German video) | 8 (6 rewritten, 2 new; 0 warnings) | high |
 | 12 | legal-compliance | `legal-operations-documentation` | done | 2026-12-09 | #136/#57: disclaimer and Wikipedia narration removed; added verified retention periods (§ 257 HGB, § 147 AO), GDPR storage limitation and Art. 17(3) exceptions for erasure requests and legal claims, GoBD principles (unalterability, reversal instead of overwriting, original format) | 5 new for this competency (HGB, AO, GDPR linked; IHK München GoBD, 1 paper) | 1 · 0 (no video searched within the run budget) | 8 (6 rewritten, 2 new; 0 warnings) | medium |
-| 13 | legal-compliance | `information-security-basics` | done | 2026-12-14 | Wikipedia-only sourcing replaced by BSI/NCSC sources; password advice updated (BSI: 5–6 word passphrases, no routine changes since Jan 2026); 2FA statement made precise (SMS/e-mail/app codes do not stop real-time phishing; passkeys do); NIS-2 duties added (Germany: 24 h / 72 h / 30 days); awareness-training evidence added | 7 new (BSI ×4, NCSC, UCSD health study, BSI video) + 1 paper | 1 · 1 (de BSI explainer; no verified English video) | 15 (12 reworked, 3 new; 0 warnings) | high |
-| 14 | legal-compliance | `digital-ai-literacy` | done | 2026-12-14 | Wikipedia-only sourcing replaced; DigComp 3.0 facts verified (27 Nov 2025: 5 areas, 21 competences, 4 levels, AI in all); Art. 4 AI Act duty added (no certificate, risk-based, supervision from Aug 2026, Omnibus amendment hedged); data-protection wording sharpened (employer responsible, DSK); human-oversight section rebuilt on automation-bias evidence; hallucination defined from a survey | 7 new (Commission AI literacy FAQ, DigComp 3.0 page, DSK press release, Elements of AI, Biagini 2025, Romeo & Conti 2026, Huang et al. survey) | 3 · 0 (no verified video; YouTube not reachable) | 15 (8 reworked, 3 new, 4 kept; 0 warnings) | medium |
-| 15 | legal-compliance | `communication-collaboration` | done | 2026-12-14 | Wikipedia article "Feedback" (a cybernetics article) removed as source for interpersonal feedback; feedback statement tied to a 435-study meta-analysis; psychological safety statement tied to a concept analysis (88 studies) with the point that silence can signal low safety; hybrid-meeting statement hedged to a systematic review; meeting advice labelled as common practice | 3 new (Wisniewski 2020 CC BY, Ito 2022 link-only, Neumayr 2021) | 2 · 0 (no video searched) | 15 (11 reworked, 4 new; 0 warnings) | low |
-| 16 | legal-compliance | `working-with-data` | done | 2026-12-15 | Wikipedia/OpenStax-only sourcing extended: data-organisation rules tied to Broman & Woo 2018 (dates, one thing per cell, colour is not data); silent spreadsheet type conversion (Ziemann et al. 2016: 704 of 3,597 papers, 19.6 %); percentage change tied to the Eurostat formula and percentage points added; correlation/causation tied to the Statistics Canada criteria; truncated axes tied to Yang et al. 2021 (abstract only); spreadsheet review tied to Panko 2000 (hedged); DigComp 3.0 area 1.3 label confirmed | 8 new (Broman & Woo, Wickham, Ziemann, Panko, Eurostat, Berlin-Brandenburg statistics office, 2 videos) | 4 · 2 (1 en, 1 de) | 16 (11 reworked, 5 new; 0 warnings) | low |
-| 17 | legal-compliance | `self-organisation-project-basics` | done | 2026-12-15 | Wikipedia-only sourcing replaced by PM² (project definition, four phases, Risk Log, lessons learned in Closing, RASCI), a Vienna university time-management guide (ABC analysis, four-quadrant matrix, buffer planning), Kleingeld et al. 2011 (group goals, abstract only, hedged), Stangl & Riedl 2023 (interruption estimates vary; no numbers used), dos Santos et al. 2018 (Kanban evidence thin) and Dong et al. 2024 (no agile vs plan-driven success comparison; hybrid research limited); "most neglected quadrant" and absolute claims removed | 5 new (dos Santos, Dong, Stangl & Riedl, PM² Essentials, Uni Wien) + 2 existing linked (PM² overview, Testorelli) | 3 · 0 (no suitable video found) | 15 (12 reworked, 3 new; 0 warnings) | low |
-| 18 | legal-compliance | `business-finance-fundamentals` | done | 2026-12-16 | Wikipedia-only sourcing replaced; HGB basis for statements and accrual accounting added; fixed-cost range and break-even assumptions added; drop-a-product rule made precise; KPI side effects tied to a health-care rapid review; business case tied to the Green Book (benchmark, sensitivity, switching value) | 10 new (HGB ×2, IHK, federal start-up portal, Green Book, OpenStax, 2 videos, 1 paper) + 5 existing linked | 1 · 2 (1 en, 1 de) | 15 (all rewritten; 0 warnings) | medium |
+| 13 | core | `information-security-basics` | done | 2026-12-14 | Wikipedia-only sourcing replaced by BSI/NCSC sources; password advice updated (BSI: 5–6 word passphrases, no routine changes since Jan 2026); 2FA statement made precise (SMS/e-mail/app codes do not stop real-time phishing; passkeys do); NIS-2 duties added (Germany: 24 h / 72 h / 30 days); awareness-training evidence added | 7 new (BSI ×4, NCSC, UCSD health study, BSI video) + 1 paper | 1 · 1 (de BSI explainer; no verified English video) | 15 (12 reworked, 3 new; 0 warnings) | high |
+| 14 | core | `digital-ai-literacy` | done | 2026-12-14 | Wikipedia-only sourcing replaced; DigComp 3.0 facts verified (27 Nov 2025: 5 areas, 21 competences, 4 levels, AI in all); Art. 4 AI Act duty added (no certificate, risk-based, supervision from Aug 2026, Omnibus amendment hedged); data-protection wording sharpened (employer responsible, DSK); human-oversight section rebuilt on automation-bias evidence; hallucination defined from a survey | 7 new (Commission AI literacy FAQ, DigComp 3.0 page, DSK press release, Elements of AI, Biagini 2025, Romeo & Conti 2026, Huang et al. survey) | 3 · 0 (no verified video; YouTube not reachable) | 15 (8 reworked, 3 new, 4 kept; 0 warnings) | medium |
+| 15 | core | `communication-collaboration` | done | 2026-12-14 | Wikipedia article "Feedback" (a cybernetics article) removed as source for interpersonal feedback; feedback statement tied to a 435-study meta-analysis; psychological safety statement tied to a concept analysis (88 studies) with the point that silence can signal low safety; hybrid-meeting statement hedged to a systematic review; meeting advice labelled as common practice | 3 new (Wisniewski 2020 CC BY, Ito 2022 link-only, Neumayr 2021) | 2 · 0 (no video searched) | 15 (11 reworked, 4 new; 0 warnings) | low |
+| 16 | core | `working-with-data` | done | 2026-12-15 | Wikipedia/OpenStax-only sourcing extended: data-organisation rules tied to Broman & Woo 2018 (dates, one thing per cell, colour is not data); silent spreadsheet type conversion (Ziemann et al. 2016: 704 of 3,597 papers, 19.6 %); percentage change tied to the Eurostat formula and percentage points added; correlation/causation tied to the Statistics Canada criteria; truncated axes tied to Yang et al. 2021 (abstract only); spreadsheet review tied to Panko 2000 (hedged); DigComp 3.0 area 1.3 label confirmed | 8 new (Broman & Woo, Wickham, Ziemann, Panko, Eurostat, Berlin-Brandenburg statistics office, 2 videos) | 4 · 2 (1 en, 1 de) | 16 (11 reworked, 5 new; 0 warnings) | low |
+| 17 | core | `self-organisation-project-basics` | done | 2026-12-15 | Wikipedia-only sourcing replaced by PM² (project definition, four phases, Risk Log, lessons learned in Closing, RASCI), a Vienna university time-management guide (ABC analysis, four-quadrant matrix, buffer planning), Kleingeld et al. 2011 (group goals, abstract only, hedged), Stangl & Riedl 2023 (interruption estimates vary; no numbers used), dos Santos et al. 2018 (Kanban evidence thin) and Dong et al. 2024 (no agile vs plan-driven success comparison; hybrid research limited); "most neglected quadrant" and absolute claims removed | 5 new (dos Santos, Dong, Stangl & Riedl, PM² Essentials, Uni Wien) + 2 existing linked (PM² overview, Testorelli) | 3 · 0 (no suitable video found) | 15 (12 reworked, 3 new; 0 warnings) | low |
+| 18 | core | `business-finance-fundamentals` | done | 2026-12-16 | Wikipedia-only sourcing replaced; HGB basis for statements and accrual accounting added; fixed-cost range and break-even assumptions added; drop-a-product rule made precise; KPI side effects tied to a health-care rapid review; business case tied to the Green Book (benchmark, sensitivity, switching value) | 10 new (HGB ×2, IHK, federal start-up portal, Green Book, OpenStax, 2 videos, 1 paper) + 5 existing linked | 1 · 2 (1 en, 1 de) | 15 (all rewritten; 0 warnings) | medium |
 | 19 | human-resources | `recruitment-selection` | done | 2026-12-16 | #136/#57: disclaimer and Wikipedia narration removed; added verified AGG, § 26 BDSG, retention guidance, Directive (EU) 2023/970 Art. 5 (not yet transposed), AI Act high-risk area; bias statements now rest on research | 13 new (statute, DPA, ADS guide, OPM, EU ×2, bpb video, 4 papers) + 3 existing linked | 4 · 1 (de only; no verified English video) | 15 (all rewritten; 0 warnings) | high |
 | 20 | human-resources | `personnel-administration` | done | 2026-12-16 | #136/#57: disclaimer and Wikipedia narration removed; added verified BetrVG §§ 83/87, NachwG § 3, EntgFG § 5 and eAU, BUrlG §§ 3/7/9, time-recording duty (BAG 1 ABR 22/21, ArbZG § 16), GewO § 109, retention periods (EStG § 41, SGB IV § 28f, HGB/AO), GDPR rights; monitoring statement now rests on a meta-analysis | 14 new (11 statutes, BAG, BMAS, EDPS video) + 1 paper; 5 existing linked | 1 · 1 (en only; no suitable German video) | 16 (all rewritten; 0 warnings) | high |
 | 21 | human-resources | `hr-data-protection` | done | 2026-12-17 | #136/#57: disclaimer and Wikipedia narration removed; added verified GDPR Art. 4, 5, 6, 9, 12(3), 15, 17, 25, 28, 30, 33–35, 88, § 26 BDSG after CJEU C-34/21, C-65/23 on works agreements, § 38 BDSG, § 87 BetrVG | 6 new (LfDI BW, HBDI, DSK, EDPB, CMS, 1 paper) + 9 existing linked | 1 · 1 (en only; no suitable German video) | 15 (all rewritten; 0 warnings) | high |
@@ -31,96 +33,96 @@ Status values: `open`, `in-progress` (heartbeat of a running slice, see CLAUDE.m
 | 23 | human-resources | `payroll-compensation` | done | 2026-12-17 | #136/#57: Wikipedia narration and withheld figures removed; added verified wage tax, social insurance, payslip and pay-transparency rules, 2026/2027 minimum wage, Directive (EU) 2023/970 duties and Germany's open transposition | 14 new (9 statutes, federal government FAQ, Faire Integration, 1 status guide, 1 paper, 1 working paper), 3 existing linked | 2 · 0 (no current video in either language) | 15 (all rewritten; 0 warnings) | high |
 | 24 | human-resources | `performance-feedback` | done | 2026-12-18 | #136/#57: Wikipedia narration and the "no legal specifics" disclaimers removed; German rights and co-determination added (§§ 82, 83, 87, 94 BetrVG), Art. 22 GDPR and AI Act Annex III 4(b) for automated appraisal tools; feedback claims tied to a 2026 meta-analysis, a CIPD rapid evidence assessment and the educational meta-analysis with their limits; rating errors tied to OpenStax | 6 new (BetrVG §§ 82 and 94, GDPR Art. 22 copy, Zyberaj 2026, CIPD review, OpenLearn) + 6 existing linked | 2 · 0 (no verifiable video in either language) | 15 (all rewritten; 0 warnings) | medium |
 | 25 | human-resources | `learning-development` | done | 2026-12-18 | #136/#57: "no legal specifics" disclaimers and Wikipedia-only sourcing replaced; works council duties on training (§§ 96–98 BetrVG), state educational leave and learning-platform data rules (§ 87 BetrVG, GDPR Art. 5) added; 70:20:10 hedged with a critical review; training-retention link stated with its low-quality evidence | 5 new (BetrVG §§ 96–98, educational-leave overview, Shiri 2023) + 3 existing linked | 2 · 0 (no video checked this run) | 15 (all rewritten; 0 warnings) | medium |
-| 26 | human-resources | `employee-relations-conflict` | open | | | |  | | |
-| 27 | human-resources | `health-safety-wellbeing` | open | | | |  | | |
-| 28 | human-resources | `diversity-inclusion` | open | | | |  | | |
-| 29 | finance-accounting | `bookkeeping-fundamentals` | open | | | |  | | |
-| 30 | finance-accounting | `accounts-payable` | open | | | |  | | |
-| 31 | finance-accounting | `accounts-receivable` | open | | | |  | | |
-| 32 | finance-accounting | `reconciliation-closing` | open | | | |  | | |
-| 33 | finance-accounting | `financial-statements-reporting` | open | | | |  | | |
-| 34 | finance-accounting | `tax-basics` | open | | | |  | | |
-| 35 | finance-accounting | `cash-liquidity-management` | open | | | |  | | |
-| 36 | finance-accounting | `budgeting-forecasting` | open | | | |  | | |
-| 37 | finance-accounting | `cost-accounting` | open | | | |  | | |
-| 38 | finance-accounting | `financial-analysis-kpis` | open | | | |  | | |
-| 39 | it-support-operations | `incident-request-handling` | open | | | |  | | |
-| 40 | it-support-operations | `troubleshooting-methods` | open | | | |  | | |
-| 41 | it-support-operations | `user-support-communication` | open | | | |  | | |
-| 42 | it-support-operations | `endpoint-management` | open | | | |  | | |
-| 43 | it-support-operations | `it-service-management` | open | | | |  | | |
-| 44 | it-support-operations | `identity-access-management` | open | | | |  | | |
-| 45 | it-support-operations | `networking-fundamentals` | open | | | |  | | |
-| 46 | it-support-operations | `backup-recovery` | open | | | |  | | |
-| 47 | it-support-operations | `change-asset-management` | open | | | |  | | |
-| 48 | it-support-operations | `scripting-automation` | open | | | |  | | |
-| 49 | sales | `sales-process-pipeline` | open | | | |  | | |
-| 50 | sales | `prospecting-lead-qualification` | open | | | |  | | |
-| 51 | sales | `discovery-needs-analysis` | open | | | |  | | |
-| 52 | sales | `solution-presentation-demo` | open | | | |  | | |
-| 53 | sales | `objection-handling-negotiation` | open | | | |  | | |
-| 54 | sales | `proposals-quoting-pricing-basics` | open | | | |  | | |
-| 55 | sales | `closing-contract-handover` | open | | | |  | | |
-| 56 | sales | `account-management-upselling` | open | | | |  | | |
-| 57 | sales | `crm-sales-data-forecasting` | open | | | |  | | |
-| 58 | sales | `sales-ethics-compliance` | open | | | |  | | |
-| 59 | marketing | `marketing-fundamentals-strategy` | open | | | |  | | |
-| 60 | marketing | `market-customer-research` | open | | | |  | | |
-| 61 | marketing | `segmentation-targeting-positioning` | open | | | |  | | |
-| 62 | marketing | `brand-messaging` | open | | | |  | | |
-| 63 | marketing | `content-marketing-copywriting` | open | | | |  | | |
-| 64 | marketing | `digital-channels-seo-sem` | open | | | |  | | |
-| 65 | marketing | `social-media-community` | open | | | |  | | |
-| 66 | marketing | `email-marketing-automation` | open | | | |  | | |
-| 67 | marketing | `campaign-planning-budgeting` | open | | | |  | | |
-| 68 | marketing | `marketing-analytics-attribution` | open | | | |  | | |
-| 69 | customer-service | `customer-service-fundamentals` | open | | | |  | | |
-| 70 | customer-service | `customer-communication-empathy` | open | | | |  | | |
-| 71 | customer-service | `customer-needs-problem-solving` | open | | | |  | | |
-| 72 | customer-service | `complaint-handling-de-escalation` | open | | | |  | | |
-| 73 | customer-service | `omnichannel-support` | open | | | |  | | |
-| 74 | customer-service | `ticketing-knowledge-base` | open | | | |  | | |
-| 75 | customer-service | `service-level-quality-management` | open | | | |  | | |
-| 76 | customer-service | `customer-data-privacy-service` | open | | | |  | | |
-| 77 | customer-service | `customer-retention-feedback-voc` | open | | | |  | | |
-| 78 | customer-service | `consumer-rights-basics` | open | | | |  | | |
-| 79 | project-management | `project-initiation-business-case` | open | | | |  | | |
-| 80 | project-management | `scope-requirements-management` | open | | | |  | | |
-| 81 | project-management | `work-breakdown-scheduling` | open | | | |  | | |
-| 82 | project-management | `project-budget-cost-control` | open | | | |  | | |
-| 83 | project-management | `stakeholder-management-communication` | open | | | |  | | |
-| 84 | project-management | `resource-team-coordination` | open | | | |  | | |
-| 85 | project-management | `agile-hybrid-delivery` | open | | | |  | | |
-| 86 | project-management | `quality-change-management` | open | | | |  | | |
-| 87 | project-management | `project-closure-lessons-learned` | open | | | |  | | |
-| 88 | procurement-supply-chain | `procurement-fundamentals-p2p` | open | | | |  | | |
-| 89 | procurement-supply-chain | `strategic-sourcing-category-management` | open | | | |  | | |
-| 90 | procurement-supply-chain | `supplier-selection-evaluation` | open | | | |  | | |
-| 91 | procurement-supply-chain | `tendering-rfx-contracting` | open | | | |  | | |
-| 92 | procurement-supply-chain | `negotiation-supplier-relationships` | open | | | |  | | |
-| 93 | procurement-supply-chain | `purchase-order-invoice-management` | open | | | |  | | |
-| 94 | procurement-supply-chain | `inventory-warehouse-management` | open | | | |  | | |
-| 95 | procurement-supply-chain | `logistics-transport-planning` | open | | | |  | | |
-| 96 | procurement-supply-chain | `supply-chain-planning-demand` | open | | | |  | | |
-| 97 | procurement-supply-chain | `supply-chain-risk-sustainability` | open | | | |  | | |
-| 98 | data-analytics | `data-analytics-fundamentals` | open | | | |  | | |
-| 99 | data-analytics | `data-sourcing-collection` | open | | | |  | | |
-| 100 | data-analytics | `data-quality-cleaning` | open | | | |  | | |
-| 101 | data-analytics | `sql-data-querying` | open | | | |  | | |
-| 102 | data-analytics | `statistics-fundamentals` | open | | | |  | | |
-| 103 | data-analytics | `data-visualization-dashboards` | open | | | |  | | |
-| 104 | data-analytics | `business-intelligence-reporting` | open | | | |  | | |
-| 105 | data-analytics | `analytical-problem-framing-storytelling` | open | | | |  | | |
-| 106 | data-analytics | `data-governance-privacy-analytics` | open | | | |  | | |
-| 107 | data-analytics | `machine-learning-basics-ai-analytics` | open | | | |  | | |
-| 108 | software-development | `programming-fundamentals-problem-solving` | open | | | |  | | |
-| 109 | software-development | `version-control-collaboration` | open | | | |  | | |
-| 110 | software-development | `software-design-architecture-basics` | open | | | |  | | |
-| 111 | software-development | `software-testing-quality` | open | | | |  | | |
-| 112 | software-development | `software-debugging` | open | | | |  | | |
-| 113 | software-development | `apis-integration` | open | | | |  | | |
-| 114 | software-development | `databases-data-modelling-basics` | open | | | |  | | |
-| 115 | software-development | `secure-coding-basics` | open | | | |  | | |
+| 26 | human-resources | `health-safety-wellbeing` | open | | | |  | | |
+| 27 | finance-accounting | `tax-basics` | open | | | |  | | |
+| 28 | finance-accounting | `financial-statements-reporting` | open | | | |  | | |
+| 29 | it-support-operations | `identity-access-management` | open | | | |  | | |
+| 30 | software-development | `secure-coding-basics` | open | | | |  | | |
+| 31 | customer-service | `customer-data-privacy-service` | open | | | |  | | |
+| 32 | data-analytics | `data-governance-privacy-analytics` | open | | | |  | | |
+| 33 | human-resources | `employee-relations-conflict` | open | | | |  | | |
+| 34 | human-resources | `diversity-inclusion` | open | | | |  | | |
+| 35 | it-support-operations | `incident-request-handling` | open | | | |  | | |
+| 36 | it-support-operations | `troubleshooting-methods` | open | | | |  | | |
+| 37 | it-support-operations | `user-support-communication` | open | | | |  | | |
+| 38 | it-support-operations | `endpoint-management` | open | | | |  | | |
+| 39 | it-support-operations | `it-service-management` | open | | | |  | | |
+| 40 | it-support-operations | `networking-fundamentals` | open | | | |  | | |
+| 41 | it-support-operations | `backup-recovery` | open | | | |  | | |
+| 42 | it-support-operations | `change-asset-management` | open | | | |  | | |
+| 43 | it-support-operations | `scripting-automation` | open | | | |  | | |
+| 44 | finance-accounting | `bookkeeping-fundamentals` | open | | | |  | | |
+| 45 | finance-accounting | `accounts-payable` | open | | | |  | | |
+| 46 | finance-accounting | `accounts-receivable` | open | | | |  | | |
+| 47 | finance-accounting | `reconciliation-closing` | open | | | |  | | |
+| 48 | finance-accounting | `cash-liquidity-management` | open | | | |  | | |
+| 49 | finance-accounting | `budgeting-forecasting` | open | | | |  | | |
+| 50 | finance-accounting | `cost-accounting` | open | | | |  | | |
+| 51 | finance-accounting | `financial-analysis-kpis` | open | | | |  | | |
+| 52 | sales | `sales-process-pipeline` | open | | | |  | | |
+| 53 | sales | `prospecting-lead-qualification` | open | | | |  | | |
+| 54 | sales | `discovery-needs-analysis` | open | | | |  | | |
+| 55 | sales | `solution-presentation-demo` | open | | | |  | | |
+| 56 | sales | `objection-handling-negotiation` | open | | | |  | | |
+| 57 | sales | `proposals-quoting-pricing-basics` | open | | | |  | | |
+| 58 | sales | `closing-contract-handover` | open | | | |  | | |
+| 59 | sales | `account-management-upselling` | open | | | |  | | |
+| 60 | sales | `crm-sales-data-forecasting` | open | | | |  | | |
+| 61 | sales | `sales-ethics-compliance` | open | | | |  | | |
+| 62 | marketing | `marketing-fundamentals-strategy` | open | | | |  | | |
+| 63 | marketing | `market-customer-research` | open | | | |  | | |
+| 64 | marketing | `segmentation-targeting-positioning` | open | | | |  | | |
+| 65 | marketing | `brand-messaging` | open | | | |  | | |
+| 66 | marketing | `content-marketing-copywriting` | open | | | |  | | |
+| 67 | marketing | `digital-channels-seo-sem` | open | | | |  | | |
+| 68 | marketing | `social-media-community` | open | | | |  | | |
+| 69 | marketing | `email-marketing-automation` | open | | | |  | | |
+| 70 | marketing | `campaign-planning-budgeting` | open | | | |  | | |
+| 71 | marketing | `marketing-analytics-attribution` | open | | | |  | | |
+| 72 | customer-service | `customer-service-fundamentals` | open | | | |  | | |
+| 73 | customer-service | `customer-communication-empathy` | open | | | |  | | |
+| 74 | customer-service | `customer-needs-problem-solving` | open | | | |  | | |
+| 75 | customer-service | `complaint-handling-de-escalation` | open | | | |  | | |
+| 76 | customer-service | `omnichannel-support` | open | | | |  | | |
+| 77 | customer-service | `ticketing-knowledge-base` | open | | | |  | | |
+| 78 | customer-service | `service-level-quality-management` | open | | | |  | | |
+| 79 | customer-service | `customer-retention-feedback-voc` | open | | | |  | | |
+| 80 | customer-service | `consumer-rights-basics` | open | | | |  | | |
+| 81 | project-management | `project-initiation-business-case` | open | | | |  | | |
+| 82 | project-management | `scope-requirements-management` | open | | | |  | | |
+| 83 | project-management | `work-breakdown-scheduling` | open | | | |  | | |
+| 84 | project-management | `project-budget-cost-control` | open | | | |  | | |
+| 85 | project-management | `stakeholder-management-communication` | open | | | |  | | |
+| 86 | project-management | `resource-team-coordination` | open | | | |  | | |
+| 87 | project-management | `agile-hybrid-delivery` | open | | | |  | | |
+| 88 | project-management | `quality-change-management` | open | | | |  | | |
+| 89 | project-management | `project-closure-lessons-learned` | open | | | |  | | |
+| 90 | procurement-supply-chain | `procurement-fundamentals-p2p` | open | | | |  | | |
+| 91 | procurement-supply-chain | `strategic-sourcing-category-management` | open | | | |  | | |
+| 92 | procurement-supply-chain | `supplier-selection-evaluation` | open | | | |  | | |
+| 93 | procurement-supply-chain | `tendering-rfx-contracting` | open | | | |  | | |
+| 94 | procurement-supply-chain | `negotiation-supplier-relationships` | open | | | |  | | |
+| 95 | procurement-supply-chain | `purchase-order-invoice-management` | open | | | |  | | |
+| 96 | procurement-supply-chain | `inventory-warehouse-management` | open | | | |  | | |
+| 97 | procurement-supply-chain | `logistics-transport-planning` | open | | | |  | | |
+| 98 | procurement-supply-chain | `supply-chain-planning-demand` | open | | | |  | | |
+| 99 | procurement-supply-chain | `supply-chain-risk-sustainability` | open | | | |  | | |
+| 100 | data-analytics | `data-analytics-fundamentals` | open | | | |  | | |
+| 101 | data-analytics | `data-sourcing-collection` | open | | | |  | | |
+| 102 | data-analytics | `data-quality-cleaning` | open | | | |  | | |
+| 103 | data-analytics | `sql-data-querying` | open | | | |  | | |
+| 104 | data-analytics | `statistics-fundamentals` | open | | | |  | | |
+| 105 | data-analytics | `data-visualization-dashboards` | open | | | |  | | |
+| 106 | data-analytics | `business-intelligence-reporting` | open | | | |  | | |
+| 107 | data-analytics | `analytical-problem-framing-storytelling` | open | | | |  | | |
+| 108 | data-analytics | `machine-learning-basics-ai-analytics` | open | | | |  | | |
+| 109 | software-development | `programming-fundamentals-problem-solving` | open | | | |  | | |
+| 110 | software-development | `version-control-collaboration` | open | | | |  | | |
+| 111 | software-development | `software-design-architecture-basics` | open | | | |  | | |
+| 112 | software-development | `software-testing-quality` | open | | | |  | | |
+| 113 | software-development | `software-debugging` | open | | | |  | | |
+| 114 | software-development | `apis-integration` | open | | | |  | | |
+| 115 | software-development | `databases-data-modelling-basics` | open | | | |  | | |
 | 116 | software-development | `ci-cd-devops-basics` | open | | | |  | | |
 | 117 | software-development | `agile-delivery-code-review` | open | | | |  | | |
 | 118 | controlling | `variance-analysis-performance-management` | open | | | |  | | |

@@ -178,7 +178,7 @@ One role per task, in the order of CLAUDE.md §4.3. Each task = framework + cont
 ## Phase Q — Quality deepening (quality agent, CLAUDE.md §14)
 
 **Owned by the quality agent. The builder does not work on these tasks.** Progress is tracked per competency in `docs/QUALITY.md`; tick a role when all its competencies are `done`.
-- [ ] Legal & Compliance
+- [x] Legal & Compliance (rows 1–12, 2026-12-09)
 - [ ] Human Resources
 - [ ] Finance & Accounting
 - [ ] IT Support & Operations
@@ -191,12 +191,12 @@ One role per task, in the order of CLAUDE.md §4.3. Each task = framework + cont
 - [ ] Software Development
 - [ ] Controlling
 - [ ] People Leadership
-- [ ] Core track
+- [x] Core track (rows 13–18, 2026-12-16; done early, see DECISIONS 2026-12-19)
 
 ## Phase L — Learning design and engagement (learning-design agent, CLAUDE.md §15)
 
 **Owned by the learning-design agent. The builder works only on rollout tasks here that are explicitly marked `(builder)`.** One element per Sunday-night run; the backlog, specs and log are in `docs/LEARNING-DESIGN.md` §3. The learning-design agent adds rollout tasks for content-heavy elements here, marked `(builder)`.
-- [ ] L1 Recall before reveal (key takeaways)
+- [x] L1 Recall before reveal (key takeaways) (#153, 2026-12-06)
 - [ ] L2 Mastery map with level-ups + "hide game elements" setting
 - [ ] L3 Pre-question at unit start
 - [ ] L4 Confidence rating with hypercorrection feedback
@@ -211,7 +211,7 @@ One role per task, in the order of CLAUDE.md §4.3. Each task = framework + cont
 
 ## Phase D — Visual design (design agent, CLAUDE.md §16)
 
-**Owned by the design agent. The builder does not work on these tasks.** One slice per Sunday-night run; the brief, rules, backlog and log are in `docs/DESIGN.md` §5.
+**Owned by the design agent. The builder does not work on these tasks.** One slice per Saturday-night run (02:37, after the weekly review; CLAUDE.md §16); the brief, rules, backlog and log are in `docs/DESIGN.md` §5.
 - [x] D1 Design foundation (direction, tokens, self-hosted font, screenshot and contrast scripts)
 - [ ] D2 Home page
 - [ ] D3 Unit reading experience

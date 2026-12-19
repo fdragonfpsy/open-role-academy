@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import type { ContentBundle } from '../src/validator/bundle';
-import { countWords, validateContent } from '../src/validator/validate';
+import { countWords, findWikipediaNarration, validateContent } from '../src/validator/validate';
 import { loadContent, splitFrontmatter } from '../src/validator/load';
 
 const TODAY = '2026-01-10';
@@ -371,5 +371,20 @@ describe('papers and videos (docs/SOURCES.md)', () => {
     r.studyType = 'meta-analysis';
     r.year = 2020;
     expect(messages(b)).not.toMatch(/format: paper/);
+  });
+});
+
+describe('Wikipedia narration (qa #57)', () => {
+  it('finds narration phrases in en and de', () => {
+    expect(findWikipediaNarration('The Wikipedia article says that X.')).not.toEqual([]);
+    expect(findWikipediaNarration('The German article on Personalentwicklung describes Y.')).not.toEqual([]);
+    expect(findWikipediaNarration('The Halo effect article credits Thorndike.')).not.toEqual([]);
+    expect(findWikipediaNarration('Der deutsche Artikel zur Personalentwicklung bindet Z.')).not.toEqual([]);
+    expect(findWikipediaNarration('Laut Wikipedia kann Feedback helfen.')).not.toEqual([]);
+  });
+  it('does not flag ordinary text or legal articles', () => {
+    expect(findWikipediaNarration('Article 5 GDPR sets out the principles.')).toEqual([]);
+    expect(findWikipediaNarration('Ein Überblick über 116 Artikel zum Projektrisikomanagement.')).toEqual([]);
+    expect(findWikipediaNarration('Nach Artikel 22 DSGVO gilt Folgendes.')).toEqual([]);
   });
 });

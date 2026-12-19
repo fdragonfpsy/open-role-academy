@@ -1,5 +1,13 @@
 # Status
 
+## 2026-12-19 (weekly review #5) — QA fixes, ledger order, narration check
+
+- QA fixes: Wikipedia narration removed from 12 units of `performance-feedback` and `learning-development` (en/de, wording only, no fact changes). In `employment-law-basics`, the option and explanation of `elb-a-counsel-triggers` were fixed: a dismissal letter need not state its reason, but the dismissal needs social justification after 6 months (§§ 1, 23 KSchG), and the works council must hear the reasons (§ 102 BetrVG).
+- Checks: the validator fails on Wikipedia narration in competencies marked `done` (qa #57). The link check moves hosts that are unreachable from the runner to the manual list.
+- **Quality agent: the ledger order changed.** The next row is 26, `health-safety-wellbeing` (not `employee-relations-conflict`). Then come `tax-basics`, `financial-statements-reporting` and the four security and data-protection rows. See DECISIONS 2026-12-19.
+- Roadmap: ticked L1, Phase Q "Legal & Compliance" and "Core track". The Phase D header now says Saturday night.
+- Counts: 14 roles, 130 competencies, 728 units, 1476 items, 1049 resources. Tests: 166.
+
 ## 2026-12-18 (quality agent, Fri evening) — row 25 done: learning-development
 
 - Fact-check and rewrite of 6 units: the old units declared "no legal specifics" and rested on Wikipedia. Now: needs analysis, objectives, formats and four-level evaluation, the works council's rights on training (§§ 96–98 BetrVG), state educational leave (Bavaria and Saxony have no law), 70:20:10 hedged with a critical 2018 review, training and retention evidence stated as low quality, and learning-platform data rules. #136 and #57 addressed for this competency.
