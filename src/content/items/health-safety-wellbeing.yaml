@@ -1,290 +1,434 @@
 competency: health-safety-wellbeing
 items:
-  - id: hsw-f-scope
+  - id: hsw-f-responsible
     level: foundation
     difficulty: 900
     type: single
     stem:
-      en: "Which best describes the scope of occupational safety and health?"
-      de: "Was beschreibt den Umfang des Arbeitsschutzes am besten?"
+      en: "A new employee asks who is mainly responsible for safety and health at work. What is the best answer?"
+      de: "Eine neue Mitarbeiterin fragt, wer hauptsächlich für Sicherheit und Gesundheitsschutz bei der Arbeit verantwortlich ist. Was ist die beste Antwort?"
     options:
-      - en: "Safety, health and welfare of people at work, including work design and mental strain"
-        de: "Sicherheit, Gesundheit und Wohlbefinden der Menschen bei der Arbeit, einschließlich Arbeitsgestaltung und psychischer Belastung"
+      - en: "The safety specialist, because the specialist writes the assessments and is accountable for results"
+        de: "Die Fachkraft für Arbeitssicherheit, weil sie die Beurteilungen schreibt und für die Ergebnisse haftet"
+        correct: false
+      - en: "The employer, who must take the necessary measures, check them and adapt them"
+        de: "Der Arbeitgeber, der die nötigen Maßnahmen treffen, prüfen und anpassen muss"
         correct: true
-      - en: "Only wearing protective helmets and other personal equipment on construction sites and in workshops"
-        de: "Nur das Tragen von Schutzhelmen und anderer persönlicher Ausrüstung auf Baustellen und in Werkstätten"
+      - en: "Each employee alone, since staff know their own workplace better than anyone else"
+        de: "Jede beschäftigte Person allein, weil die Beschäftigten ihren Arbeitsplatz am besten kennen"
         correct: false
-      - en: "Only company sports offers and health days that employees can book during their free time"
-        de: "Nur betriebliche Sportangebote und Gesundheitstage, die Beschäftigte in ihrer Freizeit buchen können"
-        correct: false
-      - en: "Only fire exit signs, extinguishers and the yearly evacuation drill that is held in the building"
-        de: "Nur Fluchtwegschilder, Feuerlöscher und die jährliche Räumungsübung im Gebäude"
+      - en: "The works council, which is appointed by law to run the prevention programme of the company"
+        de: "Der Betriebsrat, der gesetzlich damit beauftragt ist, das Präventionsprogramm des Unternehmens zu leiten"
         correct: false
     explanation:
-      en: "It covers prevention of accidents and health damage in a broad sense, including how work is organised and psychological strain."
-      de: "Er umfasst Vorbeugung von Unfällen und Gesundheitsschäden im weiten Sinne, auch Arbeitsorganisation und psychische Belastung."
-    source: https://en.wikipedia.org/wiki/Occupational_safety_and_health
-  - id: hsw-f-hazard
+      en: "The employer is responsible (Directive 89/391/EEC Art. 5(1); § 3 ArbSchG). Safety specialists advise, the works council co-determines, and employees support the measures."
+      de: "Verantwortlich ist der Arbeitgeber (Richtlinie 89/391/EWG Art. 5 Abs. 1; § 3 ArbSchG). Fachkräfte beraten, der Betriebsrat bestimmt mit, Beschäftigte unterstützen die Maßnahmen."
+    source: https://www.gesetze-im-internet.de/arbschg/ArbSchG.pdf
+  - id: hsw-f-hazard-risk
     level: foundation
     difficulty: 950
     type: single
     stem:
-      en: "What is a hazard?"
-      de: "Was ist eine Gefährdung?"
+      en: "The same loose cable lies in a rarely used storage room and in a busy main corridor. Which statement fits?"
+      de: "Dasselbe lose Kabel liegt in einem selten genutzten Lager und in einem stark frequentierten Hauptflur. Welche Aussage passt?"
     options:
-      - en: "A report form that employees fill in when they want to tell the safety officer about an incident"
-        de: "Ein Meldeformular, das Beschäftigte ausfüllen, wenn sie der Sicherheitsfachkraft einen Vorfall mitteilen wollen"
-        correct: false
-      - en: "Something that can cause harm, such as a loose cable across a walkway"
-        de: "Etwas, das Schaden verursachen kann, etwa ein loses Kabel quer über einem Gehweg"
+      - en: "The hazard is the same in both places, but the risk is higher in the corridor"
+        de: "Die Gefährdung ist an beiden Orten gleich, aber das Risiko ist im Flur höher"
         correct: true
-      - en: "The exact chance that harm happens, which is expressed as a number between zero and one hundred percent"
-        de: "Die genaue Wahrscheinlichkeit, dass ein Schaden eintritt, ausgedrückt als Zahl zwischen null und hundert Prozent"
+      - en: "The risk is the same in both places, because the cable is the same object"
+        de: "Das Risiko ist an beiden Orten gleich, weil es dasselbe Kabel ist"
         correct: false
-      - en: "A completed safety training that an employee has passed and that is recorded in the learning system"
-        de: "Eine abgeschlossene Sicherheitsschulung, die eine beschäftigte Person bestanden hat und die im Lernsystem erfasst ist"
+      - en: "There is a hazard only in the corridor, because nobody walks through the storage room"
+        de: "Eine Gefährdung besteht nur im Flur, weil niemand durch das Lager geht"
+        correct: false
+      - en: "The hazard is higher in the corridor, while the risk is a fixed property of the cable"
+        de: "Die Gefährdung ist im Flur höher, während das Risiko eine feste Eigenschaft des Kabels ist"
         correct: false
     explanation:
-      en: "A hazard is a potential source of harm; a risk adds likelihood and severity."
-      de: "Eine Gefährdung ist eine mögliche Schadensquelle; ein Risiko ergänzt Wahrscheinlichkeit und Schwere."
+      en: "A hazard is a possible source of harm; a risk adds how likely harm is and how serious it would be. More people walking by raises the likelihood."
+      de: "Eine Gefährdung ist eine mögliche Schadensquelle; ein Risiko ergänzt Wahrscheinlichkeit und Schwere. Mehr Personen im Flur erhöhen die Wahrscheinlichkeit."
     source: https://en.wikipedia.org/wiki/Risk_assessment
   - id: hsw-f-report
     level: foundation
     difficulty: 1000
     type: single
     stem:
-      en: "A colleague tells you a power strip gets hot. What is the best first step?"
-      de: "Eine Kollegin sagt dir, dass eine Steckdosenleiste heiß wird. Was ist der beste erste Schritt?"
+      en: "An employee notices that a safety guard on a machine is missing. Under the ArbSchG, what must the employee do?"
+      de: "Ein Mitarbeiter bemerkt, dass an einer Maschine eine Schutzeinrichtung fehlt. Was muss er nach dem ArbSchG tun?"
     options:
-      - en: "Decide alone that it is harmless, since power strips often get warm when several devices are plugged in"
-        de: "Allein entscheiden, dass es harmlos ist, da Steckdosenleisten oft warm werden, wenn mehrere Geräte angeschlossen sind"
+      - en: "Tell colleagues in the team and wait for the next yearly safety instruction to raise it"
+        de: "Im Team Bescheid sagen und die nächste jährliche Unterweisung abwarten, um es anzusprechen"
         correct: false
-      - en: "Discuss it only in the team chat and wait for someone with electrical knowledge to answer there"
-        de: "Es nur im Team-Chat besprechen und warten, bis dort jemand mit elektrotechnischem Wissen antwortet"
+      - en: "Fit a temporary guard himself, so that production does not stop while the issue is discussed"
+        de: "Selbst eine provisorische Schutzeinrichtung anbringen, damit die Produktion nicht stillsteht, während darüber gesprochen wird"
         correct: false
-      - en: "Note the facts and report it the same day to the responsible person"
-        de: "Die Fakten notieren und es noch am selben Tag der zuständigen Person melden"
+      - en: "Report the defect without delay to the employer or the responsible supervisor"
+        de: "Den Mangel unverzüglich dem Arbeitgeber oder der zuständigen Führungskraft melden"
         correct: true
-      - en: "Wait to see if it happens again before bothering anyone, since a single event may be a coincidence"
-        de: "Abwarten, ob es noch einmal passiert, bevor jemand belästigt wird, da ein einzelnes Ereignis Zufall sein kann"
+      - en: "Add it to the suggestion box, where the safety committee reads entries once per quarter"
+        de: "In den Vorschlagskasten einwerfen, den der Arbeitsschutzausschuss einmal pro Quartal liest"
         correct: false
     explanation:
-      en: "Prompt reporting to the responsible person lets qualified people assess and act; you should not judge danger alone."
-      de: "Eine schnelle Meldung an die zuständige Person ermöglicht Bewertung und Handeln durch Fachleute; du beurteilst die Gefahr nicht allein."
-    source: https://en.wikipedia.org/wiki/Occupational_safety_and_health
+      en: "Employees must report defects in protective systems and immediate serious danger without delay to the employer or supervisor (§ 16(1) ArbSchG). The suggestion route in § 17 is for improvements, not urgent defects."
+      de: "Beschäftigte müssen Defekte an Schutzsystemen und unmittelbare erhebliche Gefahren unverzüglich dem Arbeitgeber oder der Führungskraft melden (§ 16 Abs. 1 ArbSchG). Der Vorschlagsweg nach § 17 dient Verbesserungen, nicht dringenden Mängeln."
+    source: https://www.gesetze-im-internet.de/arbschg/ArbSchG.pdf
+  - id: hsw-f-leave
+    level: foundation
+    difficulty: 1050
+    type: single
+    stem:
+      en: "During a chemical spill, an employee faces an immediate serious danger and cannot reach the supervisor. What may the employee do?"
+      de: "Bei einem Chemikalienaustritt ist eine Mitarbeiterin einer unmittelbaren erheblichen Gefahr ausgesetzt und erreicht die Führungskraft nicht. Was darf sie tun?"
+    options:
+      - en: "Stay at the workplace until the supervisor confirms by phone that leaving is allowed, to avoid a later warning"
+        de: "Am Arbeitsplatz bleiben, bis die Führungskraft telefonisch bestätigt, dass sie gehen darf, um eine spätere Abmahnung zu vermeiden"
+        correct: false
+      - en: "Leave the danger zone and take suitable steps to avert the danger, without being disadvantaged"
+        de: "Den Gefahrenbereich verlassen und geeignete Schritte zur Gefahrenabwehr ergreifen, ohne dadurch benachteiligt zu werden"
+        correct: true
+      - en: "Leave, but expect a pay deduction for the time, since the work was interrupted by her own decision"
+        de: "Gehen, aber mit einem Lohnabzug für die Zeit rechnen, weil die Arbeit auf eigene Entscheidung unterbrochen wurde"
+        correct: false
+      - en: "Continue working and report afterwards, because leaving requires a written permission of the employer"
+        de: "Weiterarbeiten und danach melden, weil das Verlassen eine schriftliche Erlaubnis des Arbeitgebers braucht"
+        correct: false
+    explanation:
+      en: "Employees exposed to immediate serious danger may take suitable steps themselves if the supervisor cannot be reached and may leave the workplace; they may not be disadvantaged (§ 9(2) and (3) ArbSchG)."
+      de: "Beschäftigte, die einer unmittelbaren erheblichen Gefahr ausgesetzt sind, dürfen bei unerreichbarer Führungskraft selbst geeignete Schritte ergreifen und den Arbeitsplatz verlassen; sie dürfen nicht benachteiligt werden (§ 9 Abs. 2 und 3 ArbSchG)."
+    source: https://www.gesetze-im-internet.de/arbschg/ArbSchG.pdf
   - id: hsw-f-psych
     level: foundation
     difficulty: 1050
     type: single
     stem:
-      en: "Which is an example of a psychological hazard at work?"
-      de: "Was ist ein Beispiel für eine psychische Gefährdung bei der Arbeit?"
+      en: "A manager says that occupational safety law only covers physical dangers such as falls and noise. What is the best reply?"
+      de: "Eine Führungskraft sagt, das Arbeitsschutzrecht betreffe nur körperliche Gefahren wie Stürze und Lärm. Was ist die beste Antwort?"
     options:
-      - en: "A well-lit corridor with enough daylight and no obstacles on the way to the meeting rooms"
-        de: "Ein gut beleuchteter Flur mit ausreichend Tageslicht und ohne Hindernisse auf dem Weg zu den Besprechungsräumen"
+      - en: "That is right, because stress belongs to private life and falls under the employee's own responsibility at work and at home"
+        de: "Das stimmt, weil Stress zum Privatleben gehört und in der eigenen Verantwortung der Beschäftigten bei der Arbeit und zu Hause liegt"
         correct: false
-      - en: "An adjustable chair that the employee can set to the right height for the desk and the screen"
-        de: "Ein verstellbarer Stuhl, den die beschäftigte Person auf die richtige Höhe für Tisch und Bildschirm einstellen kann"
+      - en: "Psychological strain is covered by the voluntary wellbeing programmes, not by statutory duties"
+        de: "Psychische Belastung ist durch freiwillige Gesundheitsprogramme abgedeckt, nicht durch gesetzliche Pflichten"
         correct: false
-      - en: "A clearly marked fire exit that is kept free and can be reached quickly from every workplace"
-        de: "Ein deutlich gekennzeichneter Notausgang, der freigehalten wird und von jedem Arbeitsplatz schnell erreichbar ist"
-        correct: false
-      - en: "Very high demands combined with little control and little support"
-        de: "Sehr hohe Anforderungen bei geringem Handlungsspielraum und geringer Unterstützung"
+      - en: "The law names risks to psychological health, and psychological strain is a listed source of hazards"
+        de: "Das Gesetz nennt Gefahren für die psychische Gesundheit, und psychische Belastung ist eine genannte Gefährdungsquelle"
         correct: true
+      - en: "It applies to psychological strain from offices, but not from production or care work"
+        de: "Es gilt für psychische Belastung im Büro, aber nicht in Produktion oder Pflege"
+        correct: false
     explanation:
-      en: "Demands, control and support are typical stress factors at work."
-      de: "Anforderungen, Handlungsspielraum und Unterstützung sind typische Stressfaktoren bei der Arbeit."
-    source: https://en.wikipedia.org/wiki/Occupational_stress
-  - id: hsw-p-steps
+      en: "§ 4 no. 1 ArbSchG speaks of risks to physical and psychological health, and § 5(3) no. 6 lists psychological strain at work as a possible source of hazards."
+      de: "§ 4 Nr. 1 ArbSchG nennt Gefahren für die körperliche und psychische Gesundheit, und § 5 Abs. 3 Nr. 6 führt psychische Belastungen bei der Arbeit als mögliche Gefährdungsquelle auf."
+    source: https://www.gesetze-im-internet.de/arbschg/__5.html
+  - id: hsw-f-costs
+    level: foundation
+    difficulty: 1000
+    type: single
+    stem:
+      en: "A company asks employees to pay for the glasses needed after a new workplace assessment. Which statement is correct?"
+      de: "Ein Unternehmen verlangt, dass Beschäftigte die nach einer neuen Gefährdungsbeurteilung nötigen Schutzbrillen selbst bezahlen. Welche Aussage stimmt?"
+    options:
+      - en: "The costs of measures under the ArbSchG may not be imposed on employees"
+        de: "Die Kosten von Maßnahmen nach dem ArbSchG dürfen den Beschäftigten nicht auferlegt werden"
+        correct: true
+      - en: "Employees must share the costs if they use the equipment at home as well as at work"
+        de: "Beschäftigte müssen sich an den Kosten beteiligen, wenn sie die Ausstattung auch zu Hause nutzen"
+        correct: false
+      - en: "Employees may be charged when the company has fewer than twenty employees in total"
+        de: "Beschäftigte dürfen belastet werden, wenn das Unternehmen weniger als zwanzig Beschäftigte hat"
+        correct: false
+      - en: "Employees may be charged if they agree in the employment contract before they start working"
+        de: "Beschäftigte dürfen belastet werden, wenn sie das vor Beginn im Arbeitsvertrag vereinbaren"
+        correct: false
+    explanation:
+      en: "§ 3(3) ArbSchG: the employer may not pass the costs of safety and health measures on to employees. The text names no size exception and no contract exception."
+      de: "§ 3 Abs. 3 ArbSchG: Der Arbeitgeber darf die Kosten der Arbeitsschutzmaßnahmen nicht den Beschäftigten auferlegen. Der Text nennt weder eine Größenausnahme noch eine vertragliche Ausnahme."
+    source: https://www.gesetze-im-internet.de/arbschg/ArbSchG.pdf
+  - id: hsw-p-similar
     level: practitioner
     difficulty: 1150
     type: single
     stem:
-      en: "Which order fits a basic risk assessment?"
-      de: "Welche Reihenfolge passt zu einer einfachen Gefährdungsbeurteilung?"
+      en: "A call centre has 40 identical workstations with the same equipment, tasks and shift pattern. How many workstation assessments does § 5 ArbSchG require?"
+      de: "Ein Call-Center hat 40 gleiche Arbeitsplätze mit derselben Ausstattung, denselben Aufgaben und demselben Schichtmodell. Wie viele Arbeitsplatzbeurteilungen verlangt § 5 ArbSchG?"
     options:
-      - en: "Identify hazards, rate risk, decide measures, implement, check effect, document"
-        de: "Gefährdungen erkennen, Risiko bewerten, Maßnahmen festlegen, umsetzen, Wirkung prüfen, dokumentieren"
+      - en: "Forty, one per workstation, because each employee can face different hazards at a desk"
+        de: "Vierzig, eine je Arbeitsplatz, weil jede beschäftigte Person am Platz anderen Gefährdungen ausgesetzt sein kann"
+        correct: false
+      - en: "One assessment of a single workstation is enough where the working conditions are similar"
+        de: "Eine Beurteilung eines Arbeitsplatzes genügt, wenn die Arbeitsbedingungen gleichartig sind"
         correct: true
-      - en: "Document, then identify hazards, then rate risk"
-        de: "Dokumentieren, dann Gefährdungen erkennen, dann Risiko bewerten"
+      - en: "Ten, since a sample of a quarter of the workstations is the legal minimum for large rooms"
+        de: "Zehn, weil eine Stichprobe von einem Viertel der Arbeitsplätze bei großen Räumen das gesetzliche Minimum ist"
         correct: false
-      - en: "Choose measures first, then look for hazards"
-        de: "Zuerst Maßnahmen wählen, dann Gefährdungen suchen"
-        correct: false
-      - en: "Rate risk only after an accident"
-        de: "Risiko erst nach einem Unfall bewerten"
+      - en: "None, as long as the equipment is certified and no employee has filed a complaint so far"
+        de: "Keine, solange die Ausstattung zertifiziert ist und noch keine Beschwerde vorliegt"
         correct: false
     explanation:
-      en: "Assessment starts with finding hazards and ends with checking and recording whether measures work."
-      de: "Die Beurteilung beginnt mit dem Erkennen von Gefährdungen und endet mit Wirkungsprüfung und Dokumentation."
-    source: https://en.wikipedia.org/wiki/Risk_assessment
-  - id: hsw-p-hierarchy
+      en: "§ 5(2) ArbSchG: for similar working conditions, assessing one workplace or activity is sufficient. The assessment itself is a duty, so it cannot be skipped (§ 5(1)). Individual hazards such as a special need still have to be considered."
+      de: "§ 5 Abs. 2 ArbSchG: Bei gleichartigen Arbeitsbedingungen genügt die Beurteilung eines Arbeitsplatzes oder einer Tätigkeit. Die Beurteilung selbst ist Pflicht und darf nicht entfallen (§ 5 Abs. 1). Besondere Gefährdungen einzelner Personen müssen trotzdem berücksichtigt werden."
+    source: https://www.gesetze-im-internet.de/arbschg/__5.html
+  - id: hsw-p-priority
     level: practitioner
     difficulty: 1200
     type: single
     stem:
-      en: "Which measure is generally preferred according to the hierarchy of hazard controls?"
-      de: "Welche Maßnahme wird nach der Maßnahmenhierarchie grundsätzlich bevorzugt?"
+      en: "A noisy printer in an open-plan office disturbs concentration and raises stress. Which first step best matches the legal order of priority?"
+      de: "Ein lauter Drucker im Großraumbüro stört die Konzentration und erhöht den Stress. Welcher erste Schritt entspricht der gesetzlichen Rangfolge am besten?"
     options:
-      - en: "Waiting for a complaint"
-        de: "Auf eine Beschwerde warten"
+      - en: "Hand out ear protection to the employees sitting nearest to the printer and ask them to wear it during print peaks"
+        de: "Den Beschäftigten, die dem Drucker am nächsten sitzen, Gehörschutz geben und sie bitten, ihn in den Druckspitzen zu tragen"
         correct: false
-      - en: "Eliminating the hazard"
-        de: "Die Gefährdung beseitigen"
+      - en: "Send a reminder that people should use quiet headphones when they need to focus"
+        de: "Eine Erinnerung verschicken, dass man zum Fokussieren ruhige Kopfhörer nutzen soll"
+        correct: false
+      - en: "Move the printer into a separate room or enclose it, so the noise is removed at its source"
+        de: "Den Drucker in einen eigenen Raum stellen oder einhausen, damit der Lärm an der Quelle beseitigt wird"
         correct: true
-      - en: "Asking everyone to be more careful"
-        de: "Alle zu mehr Vorsicht auffordern"
-        correct: false
-      - en: "Relying only on personal protective equipment"
-        de: "Sich nur auf persönliche Schutzausrüstung verlassen"
+      - en: "Offer a short course on concentration techniques for the team that is affected by the noise"
+        de: "Einen kurzen Kurs zu Konzentrationstechniken für das betroffene Team anbieten"
         correct: false
     explanation:
-      en: "Elimination is most effective; personal protective equipment is the last line of defence."
-      de: "Beseitigen wirkt am stärksten; persönliche Schutzausrüstung ist die letzte Verteidigungslinie."
-    source: https://en.wikipedia.org/wiki/Hierarchy_of_hazard_controls
+      en: "§ 4 ArbSchG: combat hazards at their source and rank individual protective measures after other measures. Behaviour-based and personal measures are the weakest options."
+      de: "§ 4 ArbSchG: Gefahren an der Quelle bekämpfen und individuelle Schutzmaßnahmen nachrangig behandeln. Verhaltens- und persönliche Maßnahmen sind die schwächsten Optionen."
+    source: https://www.gesetze-im-internet.de/arbschg/__4.html
   - id: hsw-p-psych-level
     level: practitioner
     difficulty: 1250
     type: single
     stem:
-      en: "In an assessment of psychological stress factors, what do you mainly examine?"
-      de: "Was untersuchst du bei der Beurteilung psychischer Belastung vor allem?"
+      en: "A department head asks you to rate how resilient each team member is, as part of the psychological risk assessment. What is the best response?"
+      de: "Ein Abteilungsleiter bittet dich, im Rahmen der Beurteilung psychischer Belastung einzuschätzen, wie belastbar jedes Teammitglied ist. Was ist die beste Reaktion?"
     options:
-      - en: "Private life of employees"
-        de: "Das Privatleben der Beschäftigten"
+      - en: "Rate the individuals, since personal resilience explains most of the differences in strain between employees"
+        de: "Die Einzelnen bewerten, weil persönliche Belastbarkeit die meisten Unterschiede bei der Beanspruchung zwischen Beschäftigten erklärt"
         correct: false
-      - en: "Only who is absent most"
-        de: "Nur, wer am häufigsten fehlt"
-        correct: false
-      - en: "The work itself: tasks, time pressure, control, support and cooperation"
-        de: "Die Arbeit selbst: Aufgaben, Zeitdruck, Handlungsspielraum, Unterstützung und Zusammenarbeit"
+      - en: "Decline the individual ratings and assess the work: tasks, time pressure, control, support"
+        de: "Die Einzelbewertung ablehnen und die Arbeit beurteilen: Aufgaben, Zeitdruck, Handlungsspielraum, Unterstützung"
         correct: true
-      - en: "The personality of each employee"
-        de: "Die Persönlichkeit jeder einzelnen Person"
+      - en: "Ask the occupational physician to name the weakest team members for targeted coaching"
+        de: "Die Betriebsärztin bitten, die schwächsten Teammitglieder für gezieltes Coaching zu nennen"
+        correct: false
+      - en: "Collect the individual ratings but share them with the department head in anonymised form"
+        de: "Die Einzelbewertungen erheben, aber anonymisiert an den Abteilungsleiter weitergeben"
         correct: false
     explanation:
-      en: "The assessment looks at working conditions, not individual traits, and leads to changes in work design."
-      de: "Die Beurteilung betrachtet Arbeitsbedingungen, nicht Eigenschaften Einzelner, und führt zu Änderungen der Arbeitsgestaltung."
-    source: https://en.wikipedia.org/wiki/Occupational_stress
+      en: "The assessment looks at the work and its conditions (§ 5(3) no. 6 ArbSchG) and leads to changes in work design. Rating individuals is not an assessment of working conditions and creates health-data and fairness problems."
+      de: "Die Beurteilung betrachtet die Arbeit und ihre Bedingungen (§ 5 Abs. 3 Nr. 6 ArbSchG) und führt zu Änderungen der Arbeitsgestaltung. Einzelbewertungen beurteilen keine Arbeitsbedingungen und schaffen Probleme bei Gesundheitsdaten und Fairness."
+    source: https://www.gesetze-im-internet.de/arbschg/__5.html
   - id: hsw-p-bem
+    level: practitioner
+    difficulty: 1300
+    type: single
+    stem:
+      en: "An employee was unfit for work for five weeks in spring and for three more weeks in autumn, in several spells within twelve months. What follows from § 167(2) SGB IX?"
+      de: "Eine Mitarbeiterin war im Frühjahr fünf Wochen und im Herbst weitere drei Wochen arbeitsunfähig, in mehreren Abschnitten innerhalb von zwölf Monaten. Was folgt aus § 167 Abs. 2 SGB IX?"
+    options:
+      - en: "The employer must clarify with her, with her consent and participation, how to overcome the incapacity and prevent it"
+        de: "Der Arbeitgeber muss mit ihr, mit ihrer Zustimmung und Beteiligung, klären, wie die Arbeitsunfähigkeit überwunden und ihr vorgebeugt werden kann"
+        correct: true
+      - en: "Nothing, because the six weeks have to be continuous without a break to trigger a duty"
+        de: "Nichts, weil die sechs Wochen ohne Unterbrechung am Stück vorliegen müssen, damit eine Pflicht entsteht"
+        correct: false
+      - en: "The employer decides on the adjustments, then informs her and the works council of the result"
+        de: "Der Arbeitgeber entscheidet allein über Anpassungen und informiert sie und den Betriebsrat anschließend über das Ergebnis der Entscheidung"
+        correct: false
+      - en: "She must first provide her diagnosis, so that the employer can plan the return in detail"
+        de: "Sie muss zuerst ihre Diagnose mitteilen, damit der Arbeitgeber die Rückkehr genau planen kann"
+        correct: false
+    explanation:
+      en: "The trigger is more than six weeks of incapacity, continuous or repeated, within one year: here eight weeks in total. The process needs the person's consent and participation, and she must be told its goals and the scope of data collected first."
+      de: "Auslöser ist eine Arbeitsunfähigkeit von mehr als sechs Wochen innerhalb eines Jahres, ununterbrochen oder wiederholt: hier insgesamt acht Wochen. Das Verfahren braucht Zustimmung und Beteiligung der Person; sie muss vorab über Ziele und Umfang der Datenerhebung informiert werden."
+    source: https://www.gesetze-im-internet.de/sgb_9_2018/__167.html
+  - id: hsw-p-accident
+    level: practitioner
+    difficulty: 1250
+    type: single
+    stem:
+      en: "On Monday a supervisor learns that an employee slipped on a wet floor the previous Friday and will be unfit for work for five days. By when must the accident be reported to the accident insurance body?"
+      de: "Am Montag erfährt eine Führungskraft, dass ein Mitarbeiter am Freitag zuvor auf einem nassen Boden ausgerutscht ist und fünf Tage arbeitsunfähig sein wird. Bis wann ist der Unfall dem Unfallversicherungsträger anzuzeigen?"
+    options:
+      - en: "Within three days of learning of the accident, because the incapacity exceeds three days"
+        de: "Binnen drei Tagen nach Kenntnis des Unfalls, weil die Arbeitsunfähigkeit mehr als drei Tage beträgt"
+        correct: true
+      - en: "Within three days after the employee has returned to work and the full period of incapacity is known to the employer"
+        de: "Binnen drei Tagen nach der Rückkehr des Mitarbeiters, wenn der gesamte Zeitraum der Arbeitsunfähigkeit dem Arbeitgeber bekannt ist"
+        correct: false
+      - en: "By the end of the quarter, together with the other accident records of the company"
+        de: "Bis zum Quartalsende, zusammen mit den übrigen Unfallaufzeichnungen des Unternehmens"
+        correct: false
+      - en: "No report is due, since the accident happened on a Friday outside of the normal peak hours"
+        de: "Eine Anzeige ist nicht fällig, weil der Unfall an einem Freitag außerhalb der Stoßzeiten geschah"
+        correct: false
+    explanation:
+      en: "§ 193(1) SGB VII requires a report when an insured person is unfit for work for more than three days; § 193(4) sets three days from knowledge. The company must also record the accident (§ 6(2) ArbSchG)."
+      de: "§ 193 Abs. 1 SGB VII verlangt eine Anzeige bei mehr als drei Tagen Arbeitsunfähigkeit; § 193 Abs. 4 setzt eine Frist von drei Tagen ab Kenntnis. Das Unternehmen muss den Unfall zudem aufzeichnen (§ 6 Abs. 2 ArbSchG)."
+    source: https://www.gesetze-im-internet.de/sgb_7/__193.html
+  - id: hsw-p-asa
     level: practitioner
     difficulty: 1350
     type: single
     stem:
-      en: "What is the right stance toward a structured return-to-work process after long illness?"
-      de: "Welche Haltung passt zu einem strukturierten Wiedereingliederungsprozess nach langer Krankheit?"
+      en: "Company A has 15 employees at one site and Company B has 45 employees at one site. Which statement about the occupational safety committee (ASiG § 11) is correct?"
+      de: "Unternehmen A hat 15 Beschäftigte an einem Standort, Unternehmen B hat 45 Beschäftigte an einem Standort. Welche Aussage zum Arbeitsschutzausschuss (ASiG § 11) stimmt?"
     options:
-      - en: "Demand the full diagnosis from the employee, so that HR can plan the adjustments on a medical basis"
-        de: "Die vollständige Diagnose von der beschäftigten Person verlangen, damit HR die Anpassungen medizinisch fundiert planen kann"
+      - en: "Both need one, since the duty depends on the hazards and not on the number of employees"
+        de: "Beide brauchen einen, weil die Pflicht von den Gefahren abhängt und nicht von der Beschäftigtenzahl"
         correct: false
-      - en: "Share the case openly in the team, so that colleagues understand why tasks are being redistributed"
-        de: "Den Fall offen im Team teilen, damit Kolleginnen und Kollegen verstehen, warum Aufgaben neu verteilt werden"
-        correct: false
-      - en: "Use it to prepare a dismissal, since the documented absences show whether the person can still work"
-        de: "Es zur Vorbereitung einer Kündigung nutzen, da die dokumentierten Fehlzeiten zeigen, ob die Person noch arbeiten kann"
-        correct: false
-      - en: "Offer it respectfully, keep medical details with the employee and aim for workable adjustments"
-        de: "Respektvoll anbieten, medizinische Details bei der beschäftigten Person belassen und praktikable Anpassungen anstreben"
+      - en: "Company B needs one and it meets at least once per quarter; Company A has no such duty"
+        de: "Unternehmen B braucht einen, der mindestens einmal vierteljährlich tagt; Unternehmen A hat diese Pflicht nicht"
         correct: true
+      - en: "Company B needs one that meets once per year, and Company A has to join a regional committee"
+        de: "Unternehmen B braucht einen, der einmal jährlich tagt, und Unternehmen A muss einem regionalen Ausschuss beitreten"
+        correct: false
+      - en: "Neither needs one, because the committee is voluntary and replaced by the works council"
+        de: "Keines braucht einen, weil der Ausschuss freiwillig ist und durch den Betriebsrat ersetzt wird"
+        correct: false
     explanation:
-      en: "Such a process supports return, is participatory and treats health data as sensitive. Check current law for details."
-      de: "Ein solcher Prozess unterstützt die Rückkehr, ist beteiligungsorientiert und behandelt Gesundheitsdaten sensibel. Details im aktuellen Recht prüfen."
-    source: https://de.wikipedia.org/wiki/Betriebliches_Eingliederungsmanagement
-  - id: hsw-a-program
+      en: "§ 11 ASiG requires the committee in establishments with more than twenty employees (part-timers count fractionally), unless other rules apply. It meets at least once per quarter. A small business can still have to appoint a safety specialist or company physician under §§ 2 and 5."
+      de: "§ 11 ASiG verlangt den Ausschuss in Betrieben mit mehr als zwanzig Beschäftigten (Teilzeitkräfte zählen anteilig), soweit nichts anderes gilt. Er tagt mindestens einmal vierteljährlich. Auch kleine Betriebe können nach §§ 2 und 5 Fachkräfte oder Betriebsärzte bestellen müssen."
+    source: https://www.gesetze-im-internet.de/asig/BJNR018850973.html
+  - id: hsw-a-evidence
     level: advanced
-    difficulty: 1450
+    difficulty: 1500
     type: single
     stem:
-      en: "A team has permanent understaffing and high stress. What is the strongest response?"
-      de: "Ein Team hat dauerhaft zu wenig Personal und hohen Stress. Was ist die stärkste Reaktion?"
+      en: "A colleague says a US randomised trial of a workplace wellness programme found little effect on health outcomes, so wellbeing offers are pointless. What is the most defensible assessment?"
+      de: "Ein Kollege sagt, eine US-Studie zu einem betrieblichen Gesundheitsprogramm habe kaum Effekte auf Gesundheitsergebnisse gefunden, also seien Gesundheitsangebote sinnlos. Was ist die vertretbarste Einschätzung?"
     options:
-      - en: "Change the work design, for example workload or staffing, and use programmes only as a supplement"
-        de: "Die Arbeitsgestaltung ändern, etwa Arbeitsmenge oder Besetzung, und Programme nur ergänzend nutzen"
+      - en: "The conclusion is right, because a randomised trial overrules all other kinds of evidence"
+        de: "Der Schluss stimmt, weil eine randomisierte Studie jede andere Art von Evidenz widerlegt"
+        correct: false
+      - en: "The trial is flawed, since the results were not confirmed in a second employer after two years"
+        de: "Die Studie ist fehlerhaft, weil die Ergebnisse bei einem zweiten Arbeitgeber nach zwei Jahren nicht bestätigt wurden"
+        correct: false
+      - en: "The finding is one trial at one employer: it weakens the case for this kind of programme but does not show that work-design measures fail"
+        de: "Der Befund stammt aus einer Studie bei einem Arbeitgeber: Er schwächt die Begründung für solche Programme, zeigt aber nicht, dass Arbeitsgestaltung scheitert"
         correct: true
-      - en: "Offer a yoga class and a stress workshop and stop there, as these are visible and popular with staff"
-        de: "Einen Yogakurs und einen Stress-Workshop anbieten und es dabei belassen, da sie sichtbar und bei Beschäftigten beliebt sind"
-        correct: false
-      - en: "Tell people to manage their stress better through breaks, sleep and time management on their own"
-        de: "Den Leuten sagen, sie sollten ihren Stress durch Pausen, Schlaf und Zeitmanagement selbst besser bewältigen"
-        correct: false
-      - en: "Ignore it until absence rises, because only then is there clear evidence that action is really needed"
-        de: "Es ignorieren, bis die Fehlzeiten steigen, weil erst dann klare Belege dafür vorliegen, dass Handeln nötig ist"
+      - en: "The trial shows that programmes cause harm, so they should be stopped to protect staff"
+        de: "Die Studie zeigt, dass Programme schaden, also sollten sie zum Schutz der Beschäftigten gestoppt werden"
         correct: false
     explanation:
-      en: "Wellbeing offers help but do not offset harmful conditions; changing the work is more effective."
-      de: "Gesundheitsangebote helfen, gleichen aber schädliche Bedingungen nicht aus; die Arbeit zu verändern wirkt stärker."
-    source: https://en.wikipedia.org/wiki/Hierarchy_of_hazard_controls
+      en: "In the Illinois trial, no significant effect was found on 40 of 42 first-year outcomes (screening rates did rise). It does not test organisational changes, and legal priority for collective measures comes from the law, not from this trial."
+      de: "In der Illinois-Studie wurde bei 40 von 42 Ergebnissen des ersten Jahres kein signifikanter Effekt gefunden (die Vorsorgequote stieg). Sie prüft keine organisatorischen Änderungen, und der gesetzliche Vorrang kollektiver Maßnahmen folgt aus dem Gesetz, nicht aus dieser Studie."
+    source: https://www.nber.org/sites/default/files/2020-02/IL_Wellness_Study_1.pdf
+  - id: hsw-a-budget
+    level: advanced
+    difficulty: 1600
+    type: single
+    stem:
+      en: "A team has permanent staffing gaps, high overtime and rising short absences. Budget covers one measure this quarter. Which choice is best justified?"
+      de: "Ein Team hat dauerhafte Personallücken, viele Überstunden und zunehmende Kurzfehlzeiten. Das Budget reicht für eine Maßnahme in diesem Quartal. Welche Wahl ist am besten begründet?"
+    options:
+      - en: "Buy a licence for a stress-management app, because it reaches each person individually"
+        de: "Eine Lizenz für eine Stress-Management-App kaufen, weil sie jede Person einzeln erreicht"
+        correct: false
+      - en: "Fund a resilience workshop for the whole team, because it is quick to arrange and visible"
+        de: "Einen Resilienz-Workshop für das ganze Team finanzieren, weil er schnell organisiert und sichtbar ist"
+        correct: false
+      - en: "Hire temporary staff for the peaks, define a measure of overtime and absence, and review after one quarter"
+        de: "Aushilfen für die Spitzen einstellen, ein Maß für Überstunden und Fehlzeiten festlegen und nach einem Quartal prüfen"
+        correct: true
+      - en: "Run an anonymous survey for the team and wait for its results before any other step is taken"
+        de: "Eine anonyme Befragung im Team durchführen und deren Ergebnisse abwarten, bevor andere Schritte folgen"
+        correct: false
+    explanation:
+      en: "The hazard is the work organisation, so it is addressed at its source (§ 4 ArbSchG), and the employer must check effectiveness (§ 3(1)). A survey may help later, but it delays action on a known cause; apps and workshops treat the individual."
+      de: "Die Gefährdung liegt in der Arbeitsorganisation und wird deshalb an der Quelle bekämpft (§ 4 ArbSchG); der Arbeitgeber muss die Wirksamkeit prüfen (§ 3 Abs. 1). Eine Befragung kann später helfen, verzögert aber das Handeln bei bekannter Ursache; Apps und Workshops setzen bei der Einzelperson an."
+    source: https://www.gesetze-im-internet.de/arbschg/__4.html
   - id: hsw-a-indicator
     level: advanced
     difficulty: 1500
     type: single
     stem:
-      en: "Absence rose in one department. How should you use this indicator?"
-      de: "In einer Abteilung sind die Fehlzeiten gestiegen. Wie nutzt du diese Kennzahl?"
+      en: "Absence in a five-person team rose from two to six days a month in total. Leadership wants a report naming the team's weak points. What is the best way to use this indicator?"
+      de: "Die Fehlzeiten in einem Fünf-Personen-Team stiegen von zwei auf sechs Tage im Monat insgesamt. Die Führung will einen Bericht, der die Schwachstellen des Teams nennt. Wie nutzt du diese Kennzahl am besten?"
     options:
-      - en: "As a basis to rate individual performance"
-        de: "Als Grundlage zur Beurteilung der individuellen Leistung"
-        correct: false
-      - en: "As a question to investigate with the team and experts, reporting only aggregated results"
-        de: "Als Frage, die du mit Team und Fachleuten untersuchst, und nur aggregiert berichtest"
+      - en: "Treat it as a question: combine it with neighbouring teams or other indicators before reporting"
+        de: "Als Frage behandeln: vor dem Bericht mit Nachbarteams oder anderen Kennzahlen zusammenführen"
         correct: true
-      - en: "As proof that the manager is at fault"
-        de: "Als Beweis, dass die Führungskraft schuld ist"
+      - en: "Report the exact days per person, so the manager can talk to the employees who are away most"
+        de: "Die genauen Tage je Person berichten, damit die Führungskraft mit den am meisten Fehlenden sprechen kann"
         correct: false
-      - en: "To list who was ill and why"
-        de: "Um aufzulisten, wer warum krank war"
+      - en: "Conclude that the team leader is the cause and recommend a change of leadership for the team"
+        de: "Folgern, dass die Teamleitung die Ursache ist, und einen Wechsel der Leitung empfehlen"
+        correct: false
+      - en: "Ignore it, because three extra days a month in five people is within normal variation"
+        de: "Ignorieren, weil drei zusätzliche Tage im Monat bei fünf Personen im normalen Schwankungsbereich liegen"
         correct: false
     explanation:
-      en: "Absence has many causes; indicators prompt inquiry and must protect privacy."
-      de: "Fehlzeiten haben viele Ursachen; Kennzahlen regen Untersuchung an und müssen die Privatsphäre schützen."
-    source: https://en.wikipedia.org/wiki/Occupational_stress
-  - id: hsw-a-sensitive
+      en: "With five people, the numbers can identify individuals and a few cases can move the total. Indicators are questions, not proof of cause, and health data must not be used to judge individuals."
+      de: "Bei fünf Personen können Zahlen Einzelne erkennbar machen, und wenige Fälle verschieben die Summe. Kennzahlen sind Fragen, kein Beweis für Ursachen, und Gesundheitsdaten dürfen nicht zur Beurteilung Einzelner dienen."
+    source: https://www.gesetze-im-internet.de/arbschg/ArbSchG.pdf
+  - id: hsw-a-bem-data
+    level: advanced
+    difficulty: 1550
+    type: single
+    stem:
+      en: "In a BEM meeting the employee agrees to take part but asks that her line manager does not learn her diagnosis. What is the right way to proceed?"
+      de: "In einem BEM-Gespräch ist die Mitarbeiterin zur Teilnahme bereit, bittet aber darum, dass ihre Führungskraft ihre Diagnose nicht erfährt. Wie gehst du richtig vor?"
+    options:
+      - en: "Respect it: keep medical details with her, agree what data is needed and continue with work adjustments"
+        de: "Das respektieren: medizinische Details bleiben bei ihr, vereinbaren, welche Daten nötig sind, und mit Anpassungen der Arbeit fortfahren"
+        correct: true
+      - en: "End the process, because adjustments cannot be planned without the full diagnosis"
+        de: "Das Verfahren beenden, weil Anpassungen ohne die vollständige Diagnose nicht geplant werden können"
+        correct: false
+      - en: "Ask the company physician to pass the diagnosis to the manager, who needs it to plan the work"
+        de: "Den Betriebsarzt bitten, die Diagnose an die Führungskraft weiterzugeben, die sie für die Arbeitsplanung braucht"
+        correct: false
+      - en: "Continue, but note the diagnosis in the personnel file so it can be used for later decisions"
+        de: "Fortfahren, aber die Diagnose in der Personalakte vermerken, damit sie für spätere Entscheidungen verfügbar ist"
+        correct: false
+    explanation:
+      en: "§ 167(2) SGB IX makes BEM depend on consent and participation and requires telling the person the goals and the nature and scope of the data collected and used. Practice insight: adjustments can often be planned from functional limits rather than a diagnosis."
+      de: "§ 167 Abs. 2 SGB IX macht das BEM von Zustimmung und Beteiligung abhängig und verlangt, die Person über Ziele sowie Art und Umfang der erhobenen und verwendeten Daten zu informieren. Praxishinweis: Anpassungen lassen sich oft aus funktionellen Einschränkungen statt aus einer Diagnose planen."
+    source: https://www.gesetze-im-internet.de/sgb_9_2018/__167.html
+  - id: hsw-a-escalation
     level: advanced
     difficulty: 1600
     type: single
     stem:
-      en: "An employee seems severely distressed and mentions possible burnout. What is appropriate?"
-      de: "Eine Mitarbeiterin wirkt stark belastet und erwähnt möglichen Burnout. Was ist angemessen?"
+      en: "A safety specialist proposes a change to a night-shift rotation. The plant manager rejects it, and the specialist still sees a serious risk. What route does the ASiG provide?"
+      de: "Eine Fachkraft für Arbeitssicherheit schlägt eine Änderung der Nachtschicht-Rotation vor. Der Betriebsleiter lehnt sie ab, die Fachkraft sieht weiterhin ein ernstes Risiko. Welchen Weg sieht das ASiG vor?"
     options:
-      - en: "Tell the team so they can help and take some of the workload off the person in the coming weeks"
-        de: "Dem Team Bescheid geben, damit es helfen und der Person in den nächsten Wochen Arbeit abnehmen kann"
-        correct: false
-      - en: "Promise to keep it secret from everyone in all cases, even if there is an acute danger to the person"
-        de: "Zusagen, es in jedem Fall vor allen geheim zu halten, auch bei akuter Gefahr für die Person"
-        correct: false
-      - en: "Listen neutrally, point to professional support and agree on a follow-up without diagnosing"
-        de: "Neutral zuhören, auf professionelle Hilfe hinweisen und ein Folgegespräch vereinbaren, ohne zu diagnostizieren"
+      - en: "Submit the proposal directly to the employer; the works council receives a copy of the rejection"
+        de: "Den Vorschlag dem Arbeitgeber unmittelbar vorlegen; der Betriebsrat erhält eine Abschrift der Ablehnung"
         correct: true
-      - en: "Give a diagnosis yourself based on your experience, so that the person knows quickly what the problem is"
-        de: "Selbst eine Diagnose stellen, gestützt auf die eigene Erfahrung, damit die Person schnell weiß, was das Problem ist"
+      - en: "Inform the press and the competent authority at once, because specialists are exempt from confidentiality"
+        de: "Sofort Presse und zuständige Behörde informieren, weil Fachkräfte von der Verschwiegenheit befreit sind"
+        correct: false
+      - en: "Accept the decision, since specialists are bound by the instructions of the plant manager"
+        de: "Die Entscheidung hinnehmen, weil Fachkräfte an die Weisungen des Betriebsleiters gebunden sind"
+        correct: false
+      - en: "Ask the works council to order the change, because it decides on the employer's behalf"
+        de: "Den Betriebsrat bitten, die Änderung anzuordnen, weil er anstelle des Arbeitgebers entscheidet"
         correct: false
     explanation:
-      en: "HR is not a medical service: stay neutral, signpost help, follow up and handle sensitive data carefully."
-      de: "Der Personalbereich ist kein medizinischer Dienst: neutral bleiben, auf Hilfe verweisen, nachfassen und sensible Daten sorgfältig behandeln."
-    source: https://en.wikipedia.org/wiki/Occupational_burnout
-  - id: hsw-a-system
+      en: "§ 8(1) ASiG: specialists are free of instructions in applying their expertise; § 8(3): if they cannot agree with the head of the establishment they may submit their proposal directly to the employer, and the works council gets a copy of a rejection."
+      de: "§ 8 Abs. 1 ASiG: Fachkräfte sind bei der Anwendung ihrer Fachkunde weisungsfrei; § 8 Abs. 3: Können sie sich mit der Betriebsleitung nicht einigen, dürfen sie ihren Vorschlag unmittelbar dem Arbeitgeber vorlegen, und der Betriebsrat erhält eine Abschrift der Ablehnung."
+    source: https://www.gesetze-im-internet.de/asig/BJNR018850973.html
+  - id: hsw-a-eu-gap
     level: advanced
     difficulty: 1650
     type: single
     stem:
-      en: "What best marks a mature prevention approach?"
-      de: "Was kennzeichnet einen reifen Präventionsansatz am besten?"
+      en: "A manager argues that the EU framework directive never mentions psychosocial risks or stress, so a German employer need not assess psychological strain. What is the strongest reply?"
+      de: "Eine Führungskraft argumentiert, die EU-Rahmenrichtlinie erwähne psychosoziale Risiken oder Stress nirgends, ein deutscher Arbeitgeber müsse psychische Belastung also nicht beurteilen. Was ist die stärkste Antwort?"
     options:
-      - en: "Running separate one-off campaigns without follow-up, so that each topic gets its own visible launch"
-        de: "Getrennte einmalige Kampagnen ohne Nachverfolgung durchführen, damit jedes Thema einen eigenen sichtbaren Start erhält"
-        correct: false
-      - en: "Reacting only after accidents, when the causes are clear and the need for action is easy to justify"
-        de: "Nur nach Unfällen reagieren, wenn die Ursachen klar sind und die Notwendigkeit zu handeln leicht zu begründen ist"
-        correct: false
-      - en: "Leaving all topics to individual employees, who know their own situation better than any central unit"
-        de: "Alle Themen den einzelnen Beschäftigten überlassen, die ihre eigene Situation besser kennen als jede zentrale Stelle"
-        correct: false
-      - en: "Linking risk assessment, work design, support offers and return-to-work with clear roles"
-        de: "Gefährdungsbeurteilung, Arbeitsgestaltung, Unterstützungsangebote und Wiedereingliederung mit klaren Rollen verbinden"
+      - en: "The directive's duties still cover these risks, and German law lists psychological strain explicitly (§ 5(3) no. 6 ArbSchG)"
+        de: "Die Pflichten der Richtlinie erfassen diese Risiken dennoch, und das deutsche Recht nennt psychische Belastung ausdrücklich (§ 5 Abs. 3 Nr. 6 ArbSchG)"
         correct: true
+      - en: "The manager is right, because national law cannot go beyond the wording of an EU directive"
+        de: "Die Führungskraft hat recht, weil nationales Recht nicht über den Wortlaut einer EU-Richtlinie hinausgehen kann"
+        correct: false
+      - en: "A separate EU directive on psychosocial risks has applied since 2022 and fills the gap"
+        de: "Eine eigene EU-Richtlinie zu psychosozialen Risiken gilt seit 2022 und füllt die Lücke"
+        correct: false
+      - en: "The duty applies only to companies that are certified under a voluntary safety standard"
+        de: "Die Pflicht gilt nur für Unternehmen, die nach einer freiwilligen Sicherheitsnorm zertifiziert sind"
+        correct: false
     explanation:
-      en: "Prevention works as a system where assessment results lead to measures, support and follow-up."
-      de: "Prävention wirkt als System, in dem Beurteilungsergebnisse zu Maßnahmen, Unterstützung und Nachverfolgung führen."
-    source: https://en.wikipedia.org/wiki/Occupational_safety_and_health
+      en: "The framework directive puts duties on the employer for every aspect related to work; EU-OSHA states it does not use the word but covers these risks. § 5(3) no. 6 ArbSchG names psychological strain. An EU initiative was requested but not mentioned as adopted on the source page."
+      de: "Die Rahmenrichtlinie legt dem Arbeitgeber Pflichten für alle Aspekte der Arbeit auf; EU-OSHA erläutert, dass sie das Wort nicht nutzt, diese Risiken aber erfasst. § 5 Abs. 3 Nr. 6 ArbSchG nennt psychische Belastung ausdrücklich. Eine EU-Initiative wurde gefordert, auf der Quellenseite aber nicht als beschlossen erwähnt."
+    source: https://eur-lex.europa.eu/eli/dir/1989/391/oj/eng

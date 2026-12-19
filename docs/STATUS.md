@@ -1,5 +1,13 @@
 # Status
 
+## 2026-12-19 (quality agent, Sat evening) — row 26 done: health-safety-wellbeing
+
+- Fact-check and rewrite of 6 units: the old units declared "no laws, duties or deadlines" and rested on Wikipedia. Now: employer duties and employee duties/rights (ArbSchG §§ 3, 9, 12, 15–17), the legal order of priority (§ 4, Directive Art. 6(2)), the assessment duty incl. psychological strain (§ 5), documentation (§ 6), roles (ASiG §§ 2, 5, 8, 9, 11; § 87(1) no. 7 BetrVG), accident report (§ 193 SGB VII), BEM (§ 167 SGB IX), and evidence on wellbeing programmes (Illinois trial, 2023 health-care review) with limits.
+- Research base: 10 new resources, 1 existing linked; no video verified. Details and open questions (BAuA/GDA page unreadable, § 87 BetrVG summary only) in `docs/knowledge/health-safety-wellbeing.md`.
+- Items: 18 (all rewritten as scenarios), 0 validator warnings for this competency. Human-review row added (risk: high).
+- Counts: 14 roles, 130 competencies, 728 units, 1482 items, 1059 resources.
+- Stop reason (run): one competency done; the evening's research (six official sources, two papers) used the budget. Next: ledger row 27, `tax-basics`.
+
 ## 2026-12-19 (design agent, Sat night) — D2 Home page
 
 - Done: home page redesigned around the level-track figure (hero, two buttons, privacy line), a real four-step "How it works", and the role list with Lucide icons, core track first, then the CLAUDE.md §4.3 order, two columns, 3-line summaries. No behaviour or content facts changed; one new UI string pair (`home.browse`, `home.levelsCaption`) in en and de. Mobile home page 5060 → 3780 px.
