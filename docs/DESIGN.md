@@ -101,7 +101,7 @@ Status: `open` · `in-progress` · `done (date, PR)`.
 | # | Slice | What "done" means | Status |
 |---|---|---|---|
 | D1 | Design foundation | Written direction (brief → token plan: 4–6 named colours, type families and roles, type scale, spacing, radii and elevation by hierarchy, the one signature element), checked against §2's defaults list. Self-hosted OFL font with licence. Tokens in `@theme`; header, footer and base layout moved onto tokens; mobile navigation that does not wrap awkwardly. Screenshot script and contrast check added. `docs/ASSETS.md` started. Direction summary added to §6 of this file. | done (2026-12-05, PR #149) |
-| D2 | Home page | A hero that says what this is for and has one primary action, built around the signature element. Roles shown with a Lucide icon each, the core track clearly marked, sensible order (core track, then §4.3 order) instead of alphabetical. "How it works" as a real sequence. Honest trust line. A great first view on mobile. | done (2026-12-19, PR pending) |
+| D2 | Home page | A hero that says what this is for and has one primary action, built around the signature element. Roles shown with a Lucide icon each, the core track clearly marked, sensible order (core track, then §4.3 order) instead of alphabetical. "How it works" as a real sequence. Honest trust line. A great first view on mobile. | done (2026-12-19, PR #181) |
 | D3 | Unit reading experience | Measure 60–75 characters, a type rhythm for h2/h3, long titles handled typographically (no content change), the objectives panel restyled, distinct but calm styles for worked example, tables and key takeaways, the AI-draft label integrated. No decoration inside content. | open |
 | D4 | Quiz and mastery check | Large, clearly separated answer options; checked, correct and incorrect states with icon plus text; calm feedback; a satisfying (reduced-motion-safe) completion state; consistent styles for the learning-design elements L1–L4. | open |
 | D5 | Dashboard | An inviting empty state (an action, not a mood), the next unit prominent, progress per competency shown visually (ready for L2's mastery map), the review queue as a clear task list. | open |
@@ -151,8 +151,8 @@ Defined in D1 (2026-12-05). Source of truth: `@theme` in `src/styles/global.css`
 
 Newest first. One entry per run: date, slice, PR, preview URL, what changed, what you removed (Chanel rule), what was deferred.
 
-### 2026-12-19 — D2 Home page (PR pending)
-- Preview: see the PR description (taken from the Cloudflare Pages check).
+### 2026-12-19 — D2 Home page (PR #181)
+- Preview: https://claude-design-d2-home.open-role-academy.pages.dev (first deploy: https://0a3285e1.open-role-academy.pages.dev)
 - Before: text-only hero, plain numbered list, 14 identical bordered boxes in A–Z order (Controlling first), about 5060 px tall on mobile.
 - Changed: hero with the level-track figure as the one signature element; primary "Start learning" plus a secondary "Browse the catalog" (existing route, one new UI string pair); privacy line moved under the buttons; "How it works" as four numbered steps; roles with Lucide icons, core track first and highlighted, then the §4.3 order in two columns, summaries clamped to 3 lines; `home.core` was tried and removed. Mobile page is about 3780 px. Contrast test gained the pair `brand` on `sunken` (icons).
 - Removed before shipping: the "For every role" badge on the core card (the title already says it).
