@@ -5,286 +5,406 @@ items:
     difficulty: 900
     type: single
     stem:
-      en: "A business charged 50 units of output tax on its sales and paid 30 units of input tax on its purchases in the period. What does the VAT mechanism say about the net amount to be paid to the tax authority?"
-      de: "Ein Unternehmen hat auf seine Umsätze 50 Einheiten Umsatzsteuer berechnet und auf seine Einkäufe 30 Einheiten Vorsteuer gezahlt. Wie hoch ist nach dem Umsatzsteuer-Prinzip der an das Finanzamt zu zahlende Betrag?"
+      en: "A shop sold goods for a net 1,000 euro (output tax 190 euro at 19 %) and bought stock for a net 600 euro (input tax 114 euro) in the same period. How much VAT does it pay to the Finanzamt?"
+      de: "Ein Geschäft hat Waren für netto 1.000 Euro verkauft (Umsatzsteuer 190 Euro bei 19 %) und im selben Zeitraum Ware für netto 600 Euro eingekauft (Vorsteuer 114 Euro). Wie viel Umsatzsteuer zahlt es an das Finanzamt?"
     options:
-      - en: "20 units"
-        de: "20 Einheiten"
+      - en: "304 euro, because output tax and input tax are added together"
+        de: "304 Euro, weil Umsatzsteuer und Vorsteuer addiert werden"
+        correct: false
+      - en: "190 euro, the full output tax, since input tax is only a cost of the supplier"
+        de: "190 Euro, die volle Umsatzsteuer, da die Vorsteuer nur ein Kostenbestandteil des Lieferanten ist"
+        correct: false
+      - en: "76 euro, the output tax minus the input tax"
+        de: "76 Euro, die Umsatzsteuer abzüglich der Vorsteuer"
         correct: true
-      - en: "80 units"
-        de: "80 Einheiten"
-        correct: false
-      - en: "30 units"
-        de: "30 Einheiten"
-        correct: false
-      - en: "50 units"
-        de: "50 Einheiten"
+      - en: "114 euro, the input tax, which the shop has to return to its supplier after the sale"
+        de: "114 Euro, die Vorsteuer, die das Geschäft nach dem Verkauf an seinen Lieferanten zurückgeben muss"
         correct: false
     explanation:
-      en: "The input tax is deducted from the output tax and the difference is paid: 50 - 30 = 20."
-      de: "Die Vorsteuer wird von der Umsatzsteuer abgezogen und die Differenz gezahlt: 50 - 30 = 20."
-    source: https://en.wikipedia.org/wiki/Value-added_tax
-  - id: tb-f-bearer
-    level: foundation
-    difficulty: 950
-    type: single
-    stem:
-      en: "Who is meant to bear the VAT economically?"
-      de: "Wer soll die Umsatzsteuer wirtschaftlich tragen?"
-    options:
-      - en: "The final consumer"
-        de: "Die Endverbraucherin bzw. der Endverbraucher"
-        correct: true
-      - en: "Every business along the chain, in full"
-        de: "Jedes Unternehmen der Kette in voller Höhe"
-        correct: false
-      - en: "Only the first supplier"
-        de: "Nur der erste Lieferant"
-        correct: false
-      - en: "The tax authority"
-        de: "Das Finanzamt"
-        correct: false
-    explanation:
-      en: "VAT is an indirect tax: businesses collect it and pass it on, but it is built into the price the final consumer pays."
-      de: "Die Umsatzsteuer ist eine indirekte Steuer: Unternehmen vereinnahmen sie und leiten sie weiter, sie steckt aber im Preis, den die Endverbraucherin bzw. der Endverbraucher zahlt."
-    source: https://en.wikipedia.org/wiki/Value-added_tax
+      en: "The amount payable is output tax minus input tax: 190 - 114 = 76. Input tax is deducted, not added or returned (§ 15(1) no. 1 UStG)."
+      de: "Die Zahllast ist Umsatzsteuer minus Vorsteuer: 190 - 114 = 76. Die Vorsteuer wird abgezogen, nicht addiert oder zurückgegeben (§ 15 Abs. 1 Nr. 1 UStG)."
+    source: https://www.gesetze-im-internet.de/ustg_1980/__15.html
   - id: tb-f-invoice
     level: foundation
     difficulty: 1000
     type: single
     stem:
-      en: "Why are invoices central to the VAT system?"
-      de: "Warum sind Rechnungen für die Umsatzsteuer zentral?"
+      en: "An incoming invoice shows the net amount and 19 % VAT but has no consecutive invoice number and no tax number or VAT ID of the supplier. What is the consequence for your input tax deduction?"
+      de: "Eine Eingangsrechnung zeigt den Nettobetrag und 19 % Umsatzsteuer, hat aber keine fortlaufende Rechnungsnummer und keine Steuernummer oder USt-IdNr. des Lieferanten. Was bedeutet das für den Vorsteuerabzug?"
     options:
-      - en: "They document the tax charged, support the input tax deduction and leave an audit trail"
-        de: "Sie belegen die berechnete Steuer, stützen den Vorsteuerabzug und hinterlassen eine Prüfspur"
+      - en: "The deduction is at risk, because it requires an invoice that meets §§ 14 and 14a UStG"
+        de: "Der Abzug ist gefährdet, weil er eine Rechnung nach §§ 14 und 14a UStG voraussetzt"
         correct: true
-      - en: "They replace the periodic VAT return, because the tax authority receives every invoice anyway"
-        de: "Sie ersetzen die periodische Umsatzsteuermeldung, weil das Finanzamt ohnehin jede Rechnung erhält"
+      - en: "The deduction is fine, since the tax amount is shown and the goods have been delivered"
+        de: "Der Abzug ist unproblematisch, da der Steuerbetrag ausgewiesen ist und die Ware geliefert wurde"
         correct: false
-      - en: "They are only needed for private customers"
-        de: "Sie werden nur für Privatkunden gebraucht"
+      - en: "The deduction is fine if the invoice is paid by bank transfer within the payment period"
+        de: "Der Abzug ist unproblematisch, wenn die Rechnung per Überweisung innerhalb der Zahlungsfrist bezahlt wird"
         correct: false
-      - en: "They remove the tax duty of the buyer"
-        de: "Sie heben die Steuerpflicht des Käufers auf"
+      - en: "The deduction moves to the supplier, who has to correct the invoice before the next period"
+        de: "Der Abzug geht auf den Lieferanten über, der die Rechnung vor dem nächsten Zeitraum korrigieren muss"
         correct: false
     explanation:
-      en: "Invoices document the tax; a proper invoice is required, among other things, for input tax deduction, and every transaction leaves a trail for audits."
-      de: "Rechnungen belegen die Steuer; eine ordnungsgemäße Rechnung ist u. a. Voraussetzung für den Vorsteuerabzug, und jede Transaktion hinterlässt eine Spur für Prüfungen."
-    source: https://en.wikipedia.org/wiki/Value-added_tax
+      en: "§ 15(1) no. 1 UStG ties the deduction to an invoice issued under §§ 14, 14a, and § 14(4) lists the required details, including the invoice number and tax number or VAT ID. Ask the supplier for a corrected invoice before posting."
+      de: "§ 15 Abs. 1 Nr. 1 UStG knüpft den Abzug an eine nach §§ 14, 14a ausgestellte Rechnung, und § 14 Abs. 4 nennt die Pflichtangaben, darunter Rechnungsnummer und Steuernummer oder USt-IdNr. Fordere vor dem Buchen eine korrigierte Rechnung an."
+    source: https://www.gesetze-im-internet.de/ustg_1980/__14.html
   - id: tb-f-business
     level: foundation
     difficulty: 1040
     type: single
     stem:
-      en: "Under the German VAT law, who is a business (Unternehmer)?"
-      de: "Wer ist nach dem deutschen Umsatzsteuergesetz Unternehmer?"
+      en: "A person has been selling self-made furniture online for three years. They earn modest income and say they do not aim at a profit. Under § 2(1) UStG, are they a business?"
+      de: "Eine Person verkauft seit drei Jahren selbst gebaute Möbel online. Sie erzielt bescheidene Einnahmen und sagt, sie strebe keinen Gewinn an. Ist sie nach § 2 Abs. 1 UStG Unternehmer?"
     options:
-      - en: "Someone who independently carries out a sustained commercial or professional activity"
-        de: "Wer selbstständig eine nachhaltige gewerbliche oder berufliche Tätigkeit ausübt"
+      - en: "No, because a business needs the intention to make a profit"
+        de: "Nein, weil ein Unternehmer Gewinnerzielungsabsicht braucht"
+        correct: false
+      - en: "No, because only companies entered in the commercial register count as businesses"
+        de: "Nein, weil nur im Handelsregister eingetragene Unternehmen als Unternehmer gelten"
+        correct: false
+      - en: "Yes, a sustained independent activity to earn income is enough"
+        de: "Ja, eine nachhaltige selbstständige Tätigkeit zur Einnahmeerzielung genügt"
         correct: true
-      - en: "Only someone who intends to make a profit and is registered in the commercial register (Handelsregister)"
-        de: "Nur, wer Gewinn erzielen will und im Handelsregister eingetragen ist"
-        correct: false
-      - en: "Only corporations"
-        de: "Nur Kapitalgesellschaften"
-        correct: false
-      - en: "Only someone who exports goods"
-        de: "Nur, wer Waren exportiert"
+      - en: "Yes, but only from the day on which the yearly income exceeds 100,000 euro"
+        de: "Ja, aber erst ab dem Tag, an dem die Jahreseinnahmen 100.000 Euro übersteigen"
         correct: false
     explanation:
-      en: "What counts is an independent, sustained activity intended to generate income. Unlike in income tax law, an intention to make a profit is not required."
-      de: "Maßgeblich ist eine selbstständige, nachhaltige Tätigkeit, mit der Einnahmen erzielt werden sollen. Anders als im Einkommensteuerrecht ist keine Gewinnerzielungsabsicht nötig."
-    source: https://de.wikipedia.org/wiki/Umsatzsteuergesetz_(Deutschland)
-  - id: tb-p-profit
+      en: "§ 2(1) UStG: a business carries out a commercial or professional activity independently; the activity is sustained and aimed at income, and a profit intention is not required. The small-business scheme in § 19 may still apply, but it is a separate question."
+      de: "§ 2 Abs. 1 UStG: Unternehmer ist, wer eine gewerbliche oder berufliche Tätigkeit selbstständig ausübt; sie ist nachhaltig auf Einnahmen gerichtet, Gewinnerzielungsabsicht ist nicht erforderlich. Die Kleinunternehmerregelung des § 19 kann trotzdem greifen, ist aber eine eigene Frage."
+    source: https://www.gesetze-im-internet.de/ustg_1980/UStG.pdf
+  - id: tb-f-rate
+    level: foundation
+    difficulty: 1050
+    type: single
+    stem:
+      en: "A restaurant serves a lunch dish and a soft drink at the table. Which VAT rates does § 12 UStG provide for these two supplies?"
+      de: "Ein Restaurant serviert am Tisch ein Mittagsgericht und ein alkoholfreies Getränk. Welche Steuersätze sieht § 12 UStG für diese beiden Leistungen vor?"
+    options:
+      - en: "7 % on the dish; the drink bears the regular rate of 19 %"
+        de: "7 % auf das Gericht; das Getränk unterliegt dem Regelsatz von 19 %"
+        correct: true
+      - en: "19 % on both, since a restaurant service is never eligible for a reduced rate"
+        de: "19 % auf beides, da Restaurantleistungen nicht für einen ermäßigten Satz in Frage kommen"
+        correct: false
+      - en: "7 % on both, as the rate follows the place where the meal is eaten and not the product"
+        de: "7 % auf beides, weil sich der Satz nach dem Ort des Verzehrs richtet und nicht nach dem Produkt"
+        correct: false
+      - en: "19 % on the dish and 7 % on the drink, because drinks are basic goods for daily needs"
+        de: "19 % auf das Gericht und 7 % auf das Getränk, weil Getränke Güter des täglichen Bedarfs sind"
+        correct: false
+    explanation:
+      en: "§ 12(2) no. 15 UStG covers restaurant and catering services but not the supply of drinks; the regular rate is 19 % (§ 12(1)). Rates change, so check the current text."
+      de: "§ 12 Abs. 2 Nr. 15 UStG erfasst Restaurant- und Verpflegungsdienstleistungen, aber nicht die Abgabe von Getränken; der Regelsatz beträgt 19 % (§ 12 Abs. 1). Sätze ändern sich, prüfe daher den aktuellen Text."
+    source: https://www.gesetze-im-internet.de/ustg_1980/UStG.pdf
+  - id: tb-f-small
+    level: foundation
+    difficulty: 1050
+    type: single
+    stem:
+      en: "Which business can use the small-business scheme of § 19(1) UStG, which exempts its supplies from VAT? Total turnover is shown for the previous year and the expected figure for this year."
+      de: "Welches Unternehmen kann die Kleinunternehmerregelung des § 19 Abs. 1 UStG nutzen, die seine Umsätze von der Umsatzsteuer befreit? Angegeben sind der Gesamtumsatz des Vorjahres und der erwartete Wert für das laufende Jahr."
+    options:
+      - en: "Previous year 26,000 euro, expected this year 40,000 euro"
+        de: "Vorjahr 26.000 Euro, laufendes Jahr erwartet 40.000 Euro"
+        correct: false
+      - en: "Previous year 22,000 euro, expected this year 80,000 euro"
+        de: "Vorjahr 22.000 Euro, laufendes Jahr erwartet 80.000 Euro"
+        correct: true
+      - en: "Previous year 10,000 euro, expected this year 120,000 euro"
+        de: "Vorjahr 10.000 Euro, laufendes Jahr erwartet 120.000 Euro"
+        correct: false
+      - en: "Previous year 30,000 euro, expected this year 90,000 euro"
+        de: "Vorjahr 30.000 Euro, laufendes Jahr erwartet 90.000 Euro"
+        correct: false
+    explanation:
+      en: "§ 19(1) UStG: previous-year total turnover of at most 25,000 euro and expected current-year turnover of at most 100,000 euro. Only the second business meets both limits. The limits can change; check the current text."
+      de: "§ 19 Abs. 1 UStG: Gesamtumsatz im Vorjahr höchstens 25.000 Euro und voraussichtlich im laufenden Jahr höchstens 100.000 Euro. Nur das zweite Unternehmen erfüllt beide Grenzen. Die Grenzen können sich ändern; prüfe den aktuellen Text."
+    source: https://www.gesetze-im-internet.de/ustg_1980/__19.html
+  - id: tb-p-net-gross
     level: practitioner
     difficulty: 1150
     type: single
     stem:
-      en: "A company buys goods for a net 500 (input tax 100) and sells them for a net 800 (output tax 160). How much of the 160 output tax does it keep as part of its profit?"
-      de: "Ein Unternehmen kauft Ware für netto 500 (Vorsteuer 100) und verkauft sie für netto 800 (Umsatzsteuer 160). Wie viel der 160 Umsatzsteuer verbleibt als Teil des Gewinns?"
+      en: "A supplier's invoice shows a gross amount of 1,190 euro including 19 % VAT. How do you post it?"
+      de: "Eine Lieferantenrechnung weist einen Bruttobetrag von 1.190 Euro einschließlich 19 % Umsatzsteuer aus. Wie buchst du sie?"
     options:
-      - en: "None: the 60 difference is paid to the tax authority and profit is 300"
-        de: "Nichts: die Differenz von 60 geht ans Finanzamt, der Gewinn beträgt 300"
+      - en: "1,190 euro as expense; the input tax is posted when the invoice is paid"
+        de: "1.190 Euro als Aufwand; die Vorsteuer wird bei Zahlung der Rechnung gebucht"
+        correct: false
+      - en: "1,000 euro as expense or asset and 190 euro as input tax"
+        de: "1.000 Euro als Aufwand oder Anlage und 190 Euro als Vorsteuer"
         correct: true
-      - en: "All 160, because the customer paid it to the company together with the price"
-        de: "Alle 160, weil die Kundschaft sie zusammen mit dem Preis an das Unternehmen gezahlt hat"
+      - en: "1,071.90 euro as expense and 118.10 euro as input tax, taking 19 % of the net value of 1,190"
+        de: "1.071,90 Euro als Aufwand und 118,10 Euro als Vorsteuer, indem 19 % auf 1.190 gerechnet werden"
         correct: false
-      - en: "60, as extra profit"
-        de: "60 als zusätzlicher Gewinn"
-        correct: false
-      - en: "100, because that was the input tax"
-        de: "100, weil das die Vorsteuer war"
+      - en: "1,190 euro as expense and 226.10 euro as additional input tax on top of the gross amount"
+        de: "1.190 Euro als Aufwand und 226,10 Euro als zusätzliche Vorsteuer auf den Bruttobetrag"
         correct: false
     explanation:
-      en: "Output tax is owed to the authority, input tax is a claim. The difference of 60 is paid over; the profit effect is the net difference of 800 - 500 = 300."
-      de: "Die Umsatzsteuer ist dem Finanzamt geschuldet, die Vorsteuer ein Anspruch. Die Differenz von 60 wird abgeführt; der Gewinneffekt ist die Nettodifferenz 800 - 500 = 300."
-    source: https://en.wikipedia.org/wiki/Value-added_tax
-  - id: tb-p-net-gross
+      en: "Gross = net x 1.19, so net = 1,190 / 1.19 = 1,000 and tax = 190. The tax is posted as input tax (if the invoice is proper), the net amount as expense or asset."
+      de: "Brutto = Netto x 1,19, also Netto = 1.190 / 1,19 = 1.000 und Steuer = 190. Die Steuer wird (bei ordnungsgemäßer Rechnung) als Vorsteuer gebucht, der Nettobetrag als Aufwand oder Anlage."
+    source: https://www.gesetze-im-internet.de/ustg_1980/__15.html
+  - id: tb-p-due
     level: practitioner
-    difficulty: 1220
+    difficulty: 1250
     type: single
     stem:
-      en: "Why do bookkeeping systems keep separate accounts for output tax and input tax?"
-      de: "Warum führen Buchführungssysteme getrennte Konten für Umsatzsteuer und Vorsteuer?"
+      en: "A company's VAT for the previous year was 12,000 euro. For which period and by when is the advance return for March due, according to § 18 UStG?"
+      de: "Die Umsatzsteuer eines Unternehmens betrug im Vorjahr 12.000 Euro. Für welchen Zeitraum und bis wann ist nach § 18 UStG die Voranmeldung für März fällig?"
     options:
-      - en: "Because they are not income or expense: output tax is owed to the authority, input tax is a claim on it"
-        de: "Weil sie kein normaler Ertrag oder Aufwand sind: Die Umsatzsteuer ist dem Finanzamt geschuldet, die Vorsteuer ein Anspruch gegen es"
+      - en: "Monthly return, due by 10 April, because last year's tax was more than 9,000 euro"
+        de: "Monatliche Voranmeldung, fällig bis 10. April, weil die Steuer des Vorjahres mehr als 9.000 Euro betrug"
         correct: true
-      - en: "Because VAT is always a cost of the company and must be separated from revenue for the annual accounts and the VAT return"
-        de: "Weil die Umsatzsteuer immer ein Aufwand des Unternehmens ist und für Jahresabschluss und Umsatzsteuermeldung vom Umsatz getrennt werden muss"
+      - en: "Quarterly return, due by 10 April, since March is the last month of the first quarter"
+        de: "Vierteljährliche Voranmeldung, fällig bis 10. April, weil März der letzte Monat des ersten Quartals ist"
         correct: false
-      - en: "Because gross and net amounts are identical"
-        de: "Weil Brutto- und Nettobetrag identisch sind"
+      - en: "Monthly return, due by 31 March, since the return must be filed in the month of the supply"
+        de: "Monatliche Voranmeldung, fällig bis 31. März, weil die Meldung im Monat der Leistung abzugeben ist"
         correct: false
-      - en: "Because VAT is never reported"
-        de: "Weil Umsatzsteuer nie gemeldet wird"
+      - en: "Quarterly return, due by 10 May, as the deadline is one month after the end of the quarter"
+        de: "Vierteljährliche Voranmeldung, fällig bis 10. Mai, weil die Frist einen Monat nach Quartalsende endet"
         correct: false
     explanation:
-      en: "The tax is passed through, so it is tracked separately and the balance is reported to the authority."
-      de: "Die Steuer ist ein durchlaufender Posten, daher wird sie getrennt geführt und der Saldo dem Finanzamt gemeldet."
-    source: https://de.wikipedia.org/wiki/Umsatzsteuergesetz_(Deutschland)
-  - id: tb-p-eu
+      en: "§ 18(2) UStG: the period is the calendar month if the previous year's tax was more than 9,000 euro, otherwise the quarter. § 18(1): due by the tenth day after the period ends. A one-month extension by regulation may exist (§ 18(6)); check whether it applies."
+      de: "§ 18 Abs. 2 UStG: Zeitraum ist der Kalendermonat, wenn die Steuer des Vorjahres mehr als 9.000 Euro betrug, sonst das Vierteljahr. § 18 Abs. 1: fällig bis zum zehnten Tag nach Ablauf des Zeitraums. Eine Fristverlängerung um einen Monat durch Verordnung kann bestehen (§ 18 Abs. 6); prüfe, ob sie gilt."
+    source: https://www.gesetze-im-internet.de/ustg_1980/__18.html
+  - id: tb-p-einvoice
     level: practitioner
     difficulty: 1280
     type: single
     stem:
-      en: "Which statement about an intra-Community supply between two businesses in different EU states is correct?"
-      de: "Welche Aussage zu einer innergemeinschaftlichen Lieferung zwischen zwei Unternehmen in verschiedenen EU-Staaten ist richtig?"
+      en: "Your company receives an invoice as an XML file in the XRechnung format and another as an ordinary PDF by email. How does § 14(1) UStG classify them?"
+      de: "Dein Unternehmen erhält eine Rechnung als XML-Datei im Format XRechnung und eine weitere als gewöhnliche PDF-Datei per E-Mail. Wie ordnet § 14 Abs. 1 UStG sie ein?"
     options:
-      - en: "The supplier needs proof of the customer's VAT ID and the transport; the recipient taxes the acquisition in their country"
-        de: "Der Lieferant braucht Nachweise, etwa die gültige USt-IdNr. des Kunden und einen Beleg über den Transport, und der Empfänger versteuert den Erwerb in seinem Land"
+      - en: "Both are e-invoices, because both were sent electronically and can be read on a screen"
+        de: "Beide sind E-Rechnungen, weil beide elektronisch verschickt wurden und am Bildschirm lesbar sind"
+        correct: false
+      - en: "The PDF is an e-invoice, while the XML file is an additional document without legal effect"
+        de: "Die PDF ist die E-Rechnung, während die XML-Datei ein zusätzliches Dokument ohne rechtliche Wirkung ist"
+        correct: false
+      - en: "Neither is an e-invoice, since only invoices signed with a qualified signature qualify"
+        de: "Keine ist eine E-Rechnung, weil nur Rechnungen mit qualifizierter Signatur zählen"
+        correct: false
+      - en: "The XRechnung is an e-invoice in a structured format; the PDF is an other invoice"
+        de: "Die XRechnung ist eine E-Rechnung in strukturiertem Format; die PDF ist eine sonstige Rechnung"
         correct: true
-      - en: "No proof or reporting is ever needed"
-        de: "Es sind nie Nachweise oder Meldungen nötig"
-        correct: false
-      - en: "The supplier always charges the recipient's local VAT on the invoice and has to register for VAT in the recipient's country first"
-        de: "Der Lieferant berechnet immer die Umsatzsteuer des Empfängerlandes auf der Rechnung und muss sich dort zuerst umsatzsteuerlich registrieren"
-        correct: false
-      - en: "The recipient may never deduct the tax"
-        de: "Der Empfänger darf die Steuer nie abziehen"
-        correct: false
     explanation:
-      en: "The supply is exempt in the state where transport begins if conditions are met; the supplier carries the burden of proof, and the recipient usually deducts the acquisition tax as input tax."
-      de: "Die Lieferung ist im Staat des Transportbeginns steuerfrei, wenn die Voraussetzungen erfüllt sind; der Lieferant trägt die Nachweislast, und der Empfänger zieht die Erwerbsteuer meist als Vorsteuer ab."
-    source: https://de.wikipedia.org/wiki/Innergemeinschaftliche_Lieferung
-  - id: tb-p-gewst
+      en: "An e-invoice is issued, transmitted and received in a structured electronic format that allows electronic processing (EN 16931). A PDF or paper invoice is an 'other invoice' (§ 14(1)). Whether an other invoice is still allowed depends on the dates in § 27(38)."
+      de: "Eine E-Rechnung wird in einem strukturierten elektronischen Format ausgestellt, übermittelt und empfangen, das die elektronische Verarbeitung erlaubt (EN 16931). Eine PDF- oder Papierrechnung ist eine „sonstige Rechnung“ (§ 14 Abs. 1). Ob sie noch zulässig ist, hängt von den Terminen in § 27 Abs. 38 ab."
+    source: https://www.gesetze-im-internet.de/ustg_1980/__14.html
+  - id: tb-p-eu
     level: practitioner
-    difficulty: 1340
+    difficulty: 1350
     type: single
     stem:
-      en: "Which statement about the Gewerbesteuer (trade tax) is correct?"
-      de: "Welche Aussage zur Gewerbesteuer ist richtig?"
+      en: "A German company ships goods to a customer in another EU state. The customer sent a VAT ID by email, and the goods left Germany by truck. What is the best step before issuing a tax-exempt invoice?"
+      de: "Ein deutsches Unternehmen liefert Waren an einen Kunden in einem anderen EU-Staat. Der Kunde hat eine USt-IdNr. per E-Mail geschickt, die Ware verließ Deutschland per Lkw. Was ist vor einer steuerfreien Rechnung der beste Schritt?"
     options:
-      - en: "A municipal tax on commercial earnings; municipalities set a multiplier (Hebesatz)"
-        de: "Sie ist eine Gemeindesteuer auf den Ertrag gewerblicher Betriebe; die Gemeinden legen den Hebesatz fest"
+      - en: "Check that the VAT ID is valid and keep it with the transport evidence"
+        de: "Prüfen, dass die USt-IdNr. gültig ist, und sie mit den Transportnachweisen aufbewahren"
         correct: true
-      - en: "It is a federal tax on the turnover of every business, collected together with the VAT return each month"
-        de: "Sie ist eine Bundessteuer auf den Umsatz jedes Unternehmens, die zusammen mit der Umsatzsteuermeldung monatlich erhoben wird"
+      - en: "Issue the invoice at once; an ID given by the customer is enough for the exemption"
+        de: "Die Rechnung sofort ausstellen; eine vom Kunden genannte Nummer genügt für die Steuerbefreiung"
         correct: false
-      - en: "It replaces VAT for small businesses"
-        de: "Sie ersetzt für kleine Unternehmen die Umsatzsteuer"
+      - en: "Charge German VAT at 19 % in every case and let the customer reclaim it later"
+        de: "In jedem Fall deutsche Umsatzsteuer von 19 % berechnen und den Kunden sie später zurückfordern lassen"
         correct: false
-      - en: "It applies to freelancers like every other business"
-        de: "Sie gilt für Freiberufler wie für alle anderen Unternehmen"
+      - en: "Wait until the customer has paid, because the exemption is tied to the payment date"
+        de: "Warten, bis der Kunde gezahlt hat, weil die Steuerbefreiung an den Zahlungstermin geknüpft ist"
         correct: false
     explanation:
-      en: "It is levied on the earnings of commercial businesses and is a municipal tax; freelancers are not covered."
-      de: "Sie wird auf den Ertrag gewerblicher Betriebe erhoben und ist eine Gemeindesteuer; Freiberufler sind nicht erfasst."
+      en: "§ 6a(1) UStG requires a buyer registered in another member state who used a valid VAT ID, and the supplier must prove the conditions (§ 6a(3)). A checked ID plus transport proof is the evidence you need if the Finanzamt asks."
+      de: "§ 6a Abs. 1 UStG verlangt einen in einem anderen Mitgliedstaat registrierten Abnehmer, der eine gültige USt-IdNr. verwendet hat, und der Lieferer muss die Voraussetzungen nachweisen (§ 6a Abs. 3). Eine geprüfte Nummer samt Transportnachweis ist der Beleg, den du brauchst, wenn das Finanzamt fragt."
+    source: https://www.gesetze-im-internet.de/ustg_1980/UStG.pdf
+  - id: tb-p-profit
+    level: practitioner
+    difficulty: 1220
+    type: single
+    stem:
+      en: "Your company buys goods for a net 500 euro (input tax 95 euro) and sells them for a net 800 euro (output tax 152 euro). How do the VAT amounts affect profit and what is payable?"
+      de: "Dein Unternehmen kauft Waren für netto 500 Euro (Vorsteuer 95 Euro) und verkauft sie für netto 800 Euro (Umsatzsteuer 152 Euro). Wie wirken die Umsatzsteuerbeträge auf den Gewinn, und was ist zu zahlen?"
+    options:
+      - en: "Profit is 300 euro, because the VAT amounts are not income or expense; 57 euro is payable"
+        de: "Der Gewinn beträgt 300 Euro, weil die Umsatzsteuerbeträge weder Ertrag noch Aufwand sind; 57 Euro sind zu zahlen"
+        correct: true
+      - en: "Profit is 243 euro, because the 57 euro payable reduces the profit of the period"
+        de: "Der Gewinn beträgt 243 Euro, weil die zu zahlenden 57 Euro den Gewinn des Zeitraums mindern"
+        correct: false
+      - en: "Profit is 357 euro, because the input tax is a cost refund that is added to the profit"
+        de: "Der Gewinn beträgt 357 Euro, weil die Vorsteuer eine Kostenerstattung ist, die dem Gewinn zugerechnet wird"
+        correct: false
+      - en: "Profit is 300 euro and 152 euro is payable, since the output tax is paid in full"
+        de: "Der Gewinn beträgt 300 Euro, und 152 Euro sind zu zahlen, weil die Umsatzsteuer in voller Höhe abgeführt wird"
+        correct: false
+    explanation:
+      en: "Revenue and cost are booked net: 800 - 500 = 300. Output tax 152 minus input tax 95 = 57 is payable and does not affect profit; it is a pass-through."
+      de: "Erlös und Kosten werden netto gebucht: 800 - 500 = 300. Umsatzsteuer 152 minus Vorsteuer 95 = 57 sind zu zahlen und berühren den Gewinn nicht; sie sind ein durchlaufender Posten."
+    source: https://www.gesetze-im-internet.de/ustg_1980/__15.html
+  - id: tb-p-gewst
+    level: practitioner
+    difficulty: 1300
+    type: single
+    stem:
+      en: "Which statement about the Gewerbesteuer is correct?"
+      de: "Welche Aussage zur Gewerbesteuer stimmt?"
+    options:
+      - en: "It is a federal tax on all employees, collected through the payslip each month"
+        de: "Sie ist eine Bundessteuer auf alle Beschäftigten, die monatlich über die Lohnabrechnung erhoben wird"
+        correct: false
+      - en: "It is a consumption tax on the final price, charged by the supplier and passed on"
+        de: "Sie ist eine Verbrauchsteuer auf den Endpreis, die der Lieferant erhebt und weitergibt"
+        correct: false
+      - en: "It is a municipal tax on the earnings of trade businesses; each municipality sets a multiplier"
+        de: "Sie ist eine Gemeindesteuer auf den Ertrag gewerblicher Betriebe; jede Gemeinde legt einen Hebesatz fest"
+        correct: true
+      - en: "It replaces corporate tax for companies that are registered in the commercial register"
+        de: "Sie ersetzt die Körperschaftsteuer für Unternehmen, die im Handelsregister eingetragen sind"
+        correct: false
+    explanation:
+      en: "The Gewerbesteuer is a municipal tax on the earnings of commercial businesses with a municipal multiplier (Hebesatz); it is separate from VAT and from income and corporate tax. Details are for the tax advisor."
+      de: "Die Gewerbesteuer ist eine Gemeindesteuer auf den Ertrag gewerblicher Betriebe mit einem kommunalen Hebesatz; sie ist von Umsatzsteuer sowie von Einkommen- und Körperschaftsteuer zu trennen. Einzelheiten klärt die Steuerberatung."
     source: https://de.wikipedia.org/wiki/Gewerbesteuer
   - id: tb-a-reverse
     level: advanced
     difficulty: 1480
     type: single
     stem:
-      en: "What characterises the reverse charge mechanism?"
-      de: "Was kennzeichnet das Reverse-Charge-Verfahren?"
+      en: "A German company, which can deduct input tax in full, receives an invoice for a service from a business without an establishment in Germany. The invoice shows no VAT. What is the right treatment?"
+      de: "Ein deutsches Unternehmen mit vollem Vorsteuerabzug erhält eine Rechnung für eine Leistung von einem Unternehmen ohne Niederlassung im Inland. Die Rechnung weist keine Umsatzsteuer aus. Wie ist richtig zu verfahren?"
     options:
-      - en: "The recipient, not the supplier, reports and pays the tax and can generally deduct it as input tax"
-        de: "Der Empfänger, nicht der Lieferant, meldet und zahlt die Steuer und kann sie grundsätzlich als Vorsteuer abziehen"
+      - en: "Do nothing, because a missing tax amount means that no German VAT is owed"
+        de: "Nichts tun, weil ein fehlender Steuerbetrag bedeutet, dass keine deutsche Umsatzsteuer geschuldet wird"
+        correct: false
+      - en: "Ask the supplier to add 19 % so that the company can deduct it as input tax"
+        de: "Den Lieferanten bitten, 19 % auszuweisen, damit das Unternehmen sie als Vorsteuer abziehen kann"
+        correct: false
+      - en: "Report and pay the tax itself under § 13b UStG and deduct the same amount as input tax"
+        de: "Die Steuer nach § 13b UStG selbst anmelden und abführen und denselben Betrag als Vorsteuer abziehen"
         correct: true
-      - en: "The supplier pays the tax twice, once to the authority and once to the recipient as compensation for the paperwork"
-        de: "Der Lieferant zahlt die Steuer doppelt, einmal ans Finanzamt und einmal an den Empfänger als Ausgleich für den Aufwand"
-        correct: false
-      - en: "No one ever owes any tax"
-        de: "Niemand schuldet jemals Steuer"
-        correct: false
-      - en: "The tax authority refunds the consumer directly"
-        de: "Das Finanzamt erstattet der Verbraucherin direkt"
+      - en: "Wait for the Finanzamt to ask, since the recipient only pays tax after an audit"
+        de: "Abwarten, bis das Finanzamt fragt, da der Empfänger Steuer erst nach einer Prüfung zahlt"
         correct: false
     explanation:
-      en: "Under reverse charge the liability shifts to the recipient; the tax owed can generally be deducted as input tax."
-      de: "Beim Reverse Charge geht die Steuerschuld auf den Empfänger über; die geschuldete Steuer ist grundsätzlich als Vorsteuer abziehbar."
-    source: https://de.wikipedia.org/wiki/Umsatzsteuergesetz_(Deutschland)
+      en: "§ 13b(2) no. 1 and (5) UStG: for services of a business not established in Germany, the recipient owes the tax; § 15(1) no. 4 allows the deduction. With full deduction the net effect is zero, but the reporting must be correct."
+      de: "§ 13b Abs. 2 Nr. 1 und Abs. 5 UStG: Bei Leistungen eines im Inland nicht ansässigen Unternehmers schuldet der Empfänger die Steuer; § 15 Abs. 1 Nr. 4 erlaubt den Abzug. Bei vollem Abzug ist der Nettoeffekt null, die Meldung muss aber stimmen."
+    source: https://www.gesetze-im-internet.de/ustg_1980/__13b.html
   - id: tb-a-proof
     level: advanced
     difficulty: 1540
     type: single
     stem:
-      en: "A company delivered goods to another EU state without German VAT but cannot show proof of the customer's status or of the transport. What is the risk?"
-      de: "Ein Unternehmen lieferte Waren ohne deutsche Umsatzsteuer in einen anderen EU-Staat, kann aber weder den Kundenstatus noch den Transport belegen. Welches Risiko besteht?"
+      en: "A supplier treated a delivery as an exempt intra-Community supply because the buyer wrote by email that it was VAT-registered abroad. The statement was false and the supplier made no check. What does § 6a(4) UStG suggest?"
+      de: "Ein Lieferer behandelte eine Lieferung als steuerfreie innergemeinschaftliche Lieferung, weil der Käufer per E-Mail schrieb, er sei im Ausland umsatzsteuerlich registriert. Die Angabe war falsch, der Lieferer prüfte nichts. Was legt § 6a Abs. 4 UStG nahe?"
     options:
-      - en: "It may have to pay German VAT afterwards, unless it can rely on good faith"
-        de: "Es muss unter Umständen nachträglich deutsche Umsatzsteuer zahlen, sofern es sich nicht auf guten Glauben berufen kann"
+      - en: "The exemption stays, since a written statement of the buyer protects the supplier in any case, even without checks"
+        de: "Die Steuerfreiheit bleibt, weil eine schriftliche Erklärung des Käufers den Lieferer auch ohne eigene Prüfung in jedem Fall schützt"
+        correct: false
+      - en: "The exemption is lost if the buyer turns out to be a consumer, but not if the buyer is a business, whatever it declared"
+        de: "Die Steuerfreiheit entfällt nur, wenn der Käufer ein Verbraucher ist, nicht bei einem Unternehmen"
+        correct: false
+      - en: "The supplier is protected if the Finanzamt did not request proof during the same year"
+        de: "Der Lieferer ist geschützt, wenn das Finanzamt im selben Jahr keinen Nachweis verlangt hat"
+        correct: false
+      - en: "Exempt only if ordinary care would not have revealed the error; without a check, tax is likely owed"
+        de: "Steuerfrei nur, wenn gebotene Sorgfalt den Fehler nicht aufgedeckt hätte; ohne Prüfung droht die Steuer"
         correct: true
-      - en: "The recipient must pay German VAT instead, because the goods were delivered without German VAT"
-        de: "Stattdessen muss der Empfänger deutsche Umsatzsteuer zahlen, weil die Ware ohne deutsche Umsatzsteuer geliefert wurde"
-        correct: false
-      - en: "No risk, because exempt supplies need no evidence"
-        de: "Kein Risiko, weil steuerfreie Lieferungen keinen Nachweis brauchen"
-        correct: false
-      - en: "The supply becomes a private transaction"
-        de: "Die Lieferung wird zu einem privaten Geschäft"
-        correct: false
     explanation:
-      en: "The supplier bears the risk and may have to pay the tax if the conditions cannot be shown and good faith does not apply."
-      de: "Der Lieferant trägt das Risiko und muss die Steuer ggf. nachzahlen, wenn die Voraussetzungen nicht belegt werden und kein guter Glaube greift."
-    source: https://de.wikipedia.org/wiki/Innergemeinschaftliche_Lieferung
+      en: "§ 6a(4): a wrongly exempt supply still counts as exempt only if the supplier could not have noticed the error with ordinary care; the buyer then owes the lost tax. Without any check, the supplier will struggle to show that."
+      de: "§ 6a Abs. 4: Eine zu Unrecht als steuerfrei behandelte Lieferung gilt nur dann als steuerfrei, wenn der Lieferer den Fehler mit gebotener Sorgfalt nicht erkennen konnte; der Abnehmer schuldet dann die entgangene Steuer. Ohne jede Prüfung wird ihm dieser Nachweis schwerfallen."
+    source: https://www.gesetze-im-internet.de/ustg_1980/UStG.pdf
   - id: tb-a-control
     level: advanced
     difficulty: 1600
     type: single
     stem:
-      en: "Which AP control best reduces the risk of wrongly deducting input tax?"
-      de: "Welche Kreditorenkontrolle senkt das Risiko eines unberechtigten Vorsteuerabzugs am besten?"
+      en: "Your AP team missed reverse-charge cases three times this year. Which control best addresses the cause?"
+      de: "Deine Kreditorenbuchhaltung hat dieses Jahr dreimal Reverse-Charge-Fälle übersehen. Welche Kontrolle behebt die Ursache am besten?"
     options:
-      - en: "Checking each incoming invoice against the current legal requirements before the deduction is posted"
-        de: "Jede Eingangsrechnung vor der Buchung des Abzugs anhand der aktuellen gesetzlichen Anforderungen auf Vollständigkeit prüfen"
+      - en: "A rule flagging tax-free invoices from foreign or construction suppliers, with review before posting"
+        de: "Eine Regel, die steuerfreie Rechnungen ausländischer oder Bau-Lieferanten markiert, mit Prüfung vor der Buchung"
         correct: true
-      - en: "Deducting input tax from every document that mentions tax"
-        de: "Vorsteuer aus jedem Beleg abziehen, der Steuer nennt"
+      - en: "A yearly training on VAT for all employees of the finance department"
+        de: "Eine jährliche Umsatzsteuer-Schulung für alle Beschäftigten der Finanzabteilung"
         correct: false
-      - en: "Deducting input tax only once a year at year end, trusting the supplier's invoice layout without checks"
-        de: "Vorsteuer nur einmal jährlich zum Jahresende abziehen und dem Rechnungslayout des Lieferanten ohne Prüfung vertrauen"
+      - en: "A monthly list of all paid invoices that is checked by the person who posted them"
+        de: "Eine monatliche Liste aller bezahlten Rechnungen, die von der buchenden Person selbst geprüft wird"
         correct: false
-      - en: "Letting the supplier decide whether the deduction applies"
-        de: "Den Lieferanten entscheiden lassen, ob der Abzug gilt"
+      - en: "A note in the posting manual that reverse charge exists and that staff should be careful"
+        de: "Ein Hinweis im Buchungshandbuch, dass es Reverse Charge gibt und dass Mitarbeitende sorgfältig sein sollen"
         correct: false
     explanation:
-      en: "A proper invoice is among the conditions for input tax deduction, so completeness should be checked against the current rules before the deduction."
-      de: "Eine ordnungsgemäße Rechnung ist u. a. Voraussetzung für den Vorsteuerabzug; daher wird die Vollständigkeit vor dem Abzug anhand der aktuellen Regeln geprüft."
-    source: https://de.wikipedia.org/wiki/Umsatzsteuergesetz_(Deutschland)
-  - id: tb-a-advisor
+      en: "A control should trigger on the data pattern (§ 13b cases) and require a review before posting. Training, self-review and reminders do not change the process; self-review also breaks segregation of duties."
+      de: "Eine Kontrolle sollte am Datenmuster ansetzen (Fälle des § 13b) und vor der Buchung eine Prüfung verlangen. Schulung, Selbstprüfung und Hinweise ändern den Prozess nicht; Selbstprüfung verletzt zudem die Funktionstrennung."
+    source: https://www.gesetze-im-internet.de/ustg_1980/__13b.html
+  - id: tb-a-einvoice
     level: advanced
     difficulty: 1650
     type: single
     stem:
-      en: "In which situation is involving a tax advisor most clearly advisable?"
-      de: "In welcher Situation ist die Einbeziehung der Steuerberatung am deutlichsten ratsam?"
+      en: "In January 2027, a company with 3 million euro turnover in 2026 wants to keep sending PDF invoices by email, with the recipients' consent, for supplies in 2027. What does § 27(38) UStG say?"
+      de: "Im Januar 2027 möchte ein Unternehmen mit 3 Millionen Euro Umsatz im Jahr 2026 für Leistungen in 2027 weiter PDF-Rechnungen per E-Mail mit Zustimmung der Empfänger versenden. Was sagt § 27 Abs. 38 UStG?"
     options:
-      - en: "A new cross-border service with doubt whether reverse charge applies"
-        de: "Eine neue grenzüberschreitende Dienstleistung mit Zweifel, ob Reverse Charge gilt"
+      - en: "Allowed, because a recipient's consent is enough for any other format until the end of 2027"
+        de: "Zulässig, weil die Zustimmung des Empfängers für jedes andere Format bis Ende 2027 genügt"
+        correct: false
+      - en: "Allowed, since the 800,000 euro limit applies to the recipient's turnover, not to the issuer"
+        de: "Zulässig, da die Grenze von 800.000 Euro für den Umsatz des Empfängers gilt, nicht für den Aussteller"
+        correct: false
+      - en: "Not under the turnover route, as issuer turnover above 800,000 euro rules it out; EDI is separate"
+        de: "Nicht auf dem Umsatzweg, weil über 800.000 Euro Umsatz ihn ausschließen; EDI ist ein eigener Weg"
         correct: true
-      - en: "A routine domestic invoice that matches the standard process"
-        de: "Eine routinemäßige Inlandsrechnung nach dem Standardprozess"
-        correct: false
-      - en: "Posting a standard office supplies invoice"
-        de: "Die Buchung einer Standardrechnung für Büromaterial"
-        correct: false
-      - en: "Filing a document in the archive"
-        de: "Das Ablegen eines Belegs im Archiv"
+      - en: "Not allowed at all, because the transition ended on 31 December 2026 for every business"
+        de: "Gar nicht zulässig, weil die Übergangsfrist für alle Unternehmen am 31. Dezember 2026 endete"
         correct: false
     explanation:
-      en: "Tax advisors help with non-standard questions such as cross-border services, doubtful treatment and notices; routine items follow the standard process."
-      de: "Die Steuerberatung hilft bei Sonderfragen wie grenzüberschreitenden Leistungen, unklarer Behandlung und Behördenschreiben; Routinevorgänge folgen dem Standardprozess."
-    source: https://de.wikipedia.org/wiki/Steuerberater
+      en: "§ 27(38) UStG: for supplies in 2027, other formats stay allowed with consent if the issuer's previous-year total turnover was not more than 800,000 euro (no. 2), or via EDI (no. 3). With 3 million, only EDI remains. Check later BMF guidance."
+      de: "§ 27 Abs. 38 UStG: Für Leistungen in 2027 bleiben andere Formate mit Zustimmung zulässig, wenn der Vorjahresumsatz des Ausstellers nicht mehr als 800.000 Euro betrug (Nr. 2), oder per EDI (Nr. 3). Bei 3 Millionen bleibt nur EDI. Beachte spätere BMF-Schreiben."
+    source: https://www.gesetze-im-internet.de/ustg_1980/__27.html
+  - id: tb-a-vida
+    level: advanced
+    difficulty: 1580
+    type: single
+    stem:
+      en: "A colleague says that the EU's VAT in the Digital Age package makes the German e-invoice rules irrelevant from now on. What is the best reply?"
+      de: "Ein Kollege sagt, das EU-Paket „Mehrwertsteuer im digitalen Zeitalter“ mache die deutschen E-Rechnungsregeln ab sofort bedeutungslos. Was ist die beste Antwort?"
+    options:
+      - en: "Correct, because directives replace national rules on the day on which they are published"
+        de: "Richtig, weil Richtlinien nationale Regeln am Tag ihrer Veröffentlichung ersetzen"
+        correct: false
+      - en: "German rules apply now; the EU package adds cross-border digital reporting from 1 July 2030"
+        de: "Deutsche Regeln gelten jetzt; das EU-Paket bringt ab 1. Juli 2030 grenzüberschreitende Meldepflichten"
+        correct: true
+      - en: "Incorrect, since the package applies only to online platforms and not to ordinary invoices"
+        de: "Falsch, weil das Paket nur Online-Plattformen betrifft und nicht gewöhnliche Rechnungen"
+        correct: false
+      - en: "The package has been withdrawn, so the national transition dates are the only valid rules"
+        de: "Das Paket wurde zurückgezogen, daher sind die nationalen Übergangstermine die einzigen gültigen Regeln"
+        correct: false
+    explanation:
+      en: "The Commission states that the package (Directive (EU) 2025/516 and related acts) was adopted on 11 March 2025 and rolls out progressively until January 2035, with digital reporting for cross-border B2B transactions from 1 July 2030. The German UStG rules continue to apply meanwhile."
+      de: "Die Kommission nennt das Paket (Richtlinie (EU) 2025/516 und weitere Rechtsakte) als am 11. März 2025 angenommen, mit schrittweiser Einführung bis Januar 2035 und digitalen Meldepflichten für grenzüberschreitende Umsätze zwischen Unternehmen ab 1. Juli 2030. Die deutschen UStG-Regeln gelten in der Zwischenzeit weiter."
+    source: https://taxation-customs.ec.europa.eu/news/adoption-vat-digital-age-package-2025-03-11_en
+  - id: tb-a-gap
+    level: advanced
+    difficulty: 1520
+    type: single
+    stem:
+      en: "A report says the EU-wide VAT compliance gap was 128 billion euro in 2023. Your manager wants a slide saying Germany lost one twenty-seventh of that, about 4.7 billion euro. What do you advise?"
+      de: "Ein Bericht nennt für 2023 eine EU-weite Mehrwertsteuerlücke (Compliance Gap) von 128 Milliarden Euro. Deine Chefin will eine Folie, nach der Deutschland ein Siebenundzwanzigstel davon verloren hat, etwa 4,7 Milliarden Euro. Was rätst du?"
+    options:
+      - en: "Use the figure, since an equal share per member state is a fair estimate"
+        de: "Die Zahl verwenden, da ein gleicher Anteil je Mitgliedstaat eine faire Schätzung ist"
+        correct: false
+      - en: "Drop the German figure: the source gives only the EU total, and gaps differ strongly between states"
+        de: "Die deutsche Zahl streichen: Die Quelle nennt nur die EU-Summe, und die Lücken unterscheiden sich stark zwischen den Staaten"
+        correct: true
+      - en: "Use the figure but add 'about' to it, because the rounding makes it correct enough"
+        de: "Die Zahl mit „etwa“ verwenden, weil die Rundung sie ausreichend richtig macht"
+        correct: false
+      - en: "Replace it with the EU policy gap of 50.5 %, which measures the same thing for Germany"
+        de: "Sie durch die Politik-Lücke der EU von 50,5 % ersetzen, die dasselbe für Deutschland misst"
+        correct: false
+    explanation:
+      en: "The Commission page gives the EU total (128 billion euro for 2023) and only the highest and lowest country rates (Romania 30 %, Malta 24.2 %, Austria 1 %, Finland 3 %); it gives no German figure. The policy gap is a different measure."
+      de: "Die Kommissionsseite nennt die EU-Summe (128 Milliarden Euro für 2023) und nur die höchsten und niedrigsten Länderquoten (Rumänien 30 %, Malta 24,2 %, Österreich 1 %, Finnland 3 %); eine deutsche Zahl nennt sie nicht. Die Politik-Lücke ist eine andere Messgröße."
+    source: https://taxation-customs.ec.europa.eu/news/european-commission-releases-report-tax-gaps-support-competitiveness-and-fairer-tax-systems-2025-12-11_en
