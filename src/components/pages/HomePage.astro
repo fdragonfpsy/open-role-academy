@@ -4,37 +4,127 @@ import type { Lang } from '../../config/site';
 import { localizePath, t } from '../../i18n';
 import { supabaseConfig } from '../../config/supabase';
 import { getRoles } from '../../lib/content';
+import { homeRoleOrder, iconMarkup } from '../../lib/role-icons';
 interface Props {
   lang: Lang;
 }
 const { lang } = Astro.props;
-const roles = await getRoles(lang);
+const all = await getRoles(lang);
+// Display order only (core track first, then CLAUDE.md §4.3); the shared role order used by the app is unchanged.
+const roles = homeRoleOrder.flatMap(({ id, icon }) => {
+  const role = all.find((r) => r.id === id);
+  return role ? [{ ...role, icon, core: id === 'core-track' }] : [];
+});
+for (const r of all) if (!roles.some((x) => x.id === r.id)) roles.push({ ...r, icon: 'layers', core: false });
+const steps = ['home.step1', 'home.step2', 'home.step3', 'home.step4'] as const;
+const levels = [
+  { key: 'level.foundation', state: 'reached', height: 'h-14 sm:h-16' },
+  { key: 'level.practitioner', state: 'target', height: 'h-24 sm:h-28' },
+  { key: 'level.advanced', state: 'later', height: 'h-36 sm:h-44' },
+] as const;
 ---
 
 <BaseLayout lang={lang}>
-  <h1 class="mb-4 text-2xl font-bold sm:text-3xl">{t(lang, 'home.title')}</h1>
-  <p class="mb-6 text-lg">{t(lang, 'home.intro')}</p>
-  <a href={localizePath(lang, '/start')} class="inline-block rounded-md bg-brand px-5 py-3 font-semibold text-on-brand">
-    {t(lang, 'nav.start')}
-  </a>
-  <h2 class="mt-10 mb-3 text-2xl font-semibold">{t(lang, 'home.how')}</h2>
-  <ol class="list-decimal space-y-1 pl-6">
-    <li>{t(lang, 'home.step1')}</li>
-    <li>{t(lang, 'home.step2')}</li>
-    <li>{t(lang, 'home.step3')}</li>
-    <li>{t(lang, 'home.step4')}</li>
-  </ol>
-  <p class="mt-4">{t(lang, supabaseConfig.accountsEnabled ? 'home.privacyAccounts' : 'home.privacy')}</p>
-  <h2 class="mt-10 mb-3 text-2xl font-semibold">{t(lang, 'home.roles')}</h2>
-  <ul class="space-y-3">
-    {
-      roles.map((r) => (
-        <li class="rounded-md border border-line bg-surface p-4">
-          <span class="font-semibold">{r.title}</span>
-          <p class="text-muted">{r.summary}</p>
-        </li>
-      ))
-    }
-  </ul>
-  <p class="mt-10 rounded-md border border-note bg-note-soft p-4">{t(lang, 'home.transparency')}</p>
+  <section class="grid items-center gap-8 pb-10 sm:grid-cols-[minmax(0,1fr)_16rem] sm:gap-10 sm:pt-4" aria-labelledby="home-title">
+    <div>
+      <h1 id="home-title" class="mb-4 text-2xl sm:text-3xl">{t(lang, 'home.title')}</h1>
+      <p class="mb-6 max-w-[60ch] text-lg">{t(lang, 'home.intro')}</p>
+      <div class="flex flex-wrap items-center gap-3">
+        <a
+          href={localizePath(lang, '/start')}
+          class="inline-flex min-h-11 items-center rounded-md bg-brand px-5 font-semibold text-on-brand hover:bg-brand-strong"
+        >
+          {t(lang, 'nav.start')}
+        </a>
+        <a
+          href={localizePath(lang, '/catalog')}
+          class="inline-flex min-h-11 items-center rounded-md border border-line-strong bg-surface px-5 font-semibold hover:bg-sunken"
+        >
+          {t(lang, 'home.browse')}
+        </a>
+      </div>
+      <p class="mt-5 max-w-[60ch] text-sm text-muted">{t(lang, supabaseConfig.accountsEnabled ? 'home.privacyAccounts' : 'home.privacy')}</p>
+    </div>
+    <figure class="rounded-lg border border-line bg-surface p-5">
+      <div class="flex items-end gap-2" aria-hidden="true">
+        {
+          levels.map((l) => (
+            <div class="flex flex-1 flex-col justify-end gap-2">
+              <div
+                class:list={[
+                  'rounded-sm',
+                  l.height,
+                  l.state === 'reached' && 'bg-signal',
+                  l.state === 'target' && 'border-2 border-signal bg-signal-soft',
+                  l.state === 'later' && 'bg-sunken',
+                ]}
+              />
+              <span class="block text-center text-xs font-semibold leading-tight">{t(lang, l.key)}</span>
+            </div>
+          ))
+        }
+      </div>
+      <figcaption class="mt-4 border-t border-line pt-3 text-sm text-muted">{t(lang, 'home.levelsCaption')}</figcaption>
+    </figure>
+  </section>
+
+  <section class="border-t border-line py-8" aria-labelledby="how-title">
+    <h2 id="how-title" class="mb-5 text-xl">{t(lang, 'home.how')}</h2>
+    <ol class="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+      {
+        steps.map((key, i) => (
+          <li class="flex gap-3 lg:block">
+            <span class="flex size-8 shrink-0 items-center justify-center rounded-sm bg-brand text-sm font-bold text-on-brand lg:mb-2" aria-hidden="true">
+              {i + 1}
+            </span>
+            <span class="block">{t(lang, key)}</span>
+          </li>
+        ))
+      }
+    </ol>
+  </section>
+
+  <section class="border-t border-line py-8" aria-labelledby="roles-title">
+    <h2 id="roles-title" class="mb-5 text-xl">{t(lang, 'home.roles')}</h2>
+    <ul class="grid gap-4 sm:grid-cols-2">
+      {
+        roles.map((r) => (
+          <li
+            class:list={[
+              'flex gap-4 rounded-md border p-4',
+              r.core ? 'border-brand bg-brand-soft sm:col-span-2' : 'border-line bg-surface',
+            ]}
+          >
+            <span
+              class:list={[
+                'flex size-11 shrink-0 items-center justify-center rounded-sm',
+                r.core ? 'bg-brand text-on-brand' : 'bg-sunken text-brand',
+              ]}
+              aria-hidden="true"
+            >
+              <svg
+                viewBox="0 0 24 24"
+                class="size-6"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                focusable="false"
+                set:html={iconMarkup(r.icon)}
+              />
+            </span>
+            <div class="min-w-0">
+              <h3 class="mb-1 text-base font-bold">
+                {r.title}
+              </h3>
+              <p class="line-clamp-3 text-sm text-muted">{r.summary}</p>
+            </div>
+          </li>
+        ))
+      }
+    </ul>
+  </section>
+
+  <p class="rounded-md border border-note bg-note-soft p-4">{t(lang, 'home.transparency')}</p>
 </BaseLayout>

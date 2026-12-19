@@ -101,7 +101,7 @@ Status: `open` · `in-progress` · `done (date, PR)`.
 | # | Slice | What "done" means | Status |
 |---|---|---|---|
 | D1 | Design foundation | Written direction (brief → token plan: 4–6 named colours, type families and roles, type scale, spacing, radii and elevation by hierarchy, the one signature element), checked against §2's defaults list. Self-hosted OFL font with licence. Tokens in `@theme`; header, footer and base layout moved onto tokens; mobile navigation that does not wrap awkwardly. Screenshot script and contrast check added. `docs/ASSETS.md` started. Direction summary added to §6 of this file. | done (2026-12-05, PR #149) |
-| D2 | Home page | A hero that says what this is for and has one primary action, built around the signature element. Roles shown with a Lucide icon each, the core track clearly marked, sensible order (core track, then §4.3 order) instead of alphabetical. "How it works" as a real sequence. Honest trust line. A great first view on mobile. | open |
+| D2 | Home page | A hero that says what this is for and has one primary action, built around the signature element. Roles shown with a Lucide icon each, the core track clearly marked, sensible order (core track, then §4.3 order) instead of alphabetical. "How it works" as a real sequence. Honest trust line. A great first view on mobile. | done (2026-12-19, PR pending) |
 | D3 | Unit reading experience | Measure 60–75 characters, a type rhythm for h2/h3, long titles handled typographically (no content change), the objectives panel restyled, distinct but calm styles for worked example, tables and key takeaways, the AI-draft label integrated. No decoration inside content. | open |
 | D4 | Quiz and mastery check | Large, clearly separated answer options; checked, correct and incorrect states with icon plus text; calm feedback; a satisfying (reduced-motion-safe) completion state; consistent styles for the learning-design elements L1–L4. | open |
 | D5 | Dashboard | An inviting empty state (an action, not a mood), the next unit prominent, progress per competency shown visually (ready for L2's mastery map), the review queue as a clear task list. | open |
@@ -141,6 +141,8 @@ Defined in D1 (2026-12-05). Source of truth: `@theme` in `src/styles/global.css`
 
 **Space, radius, elevation, motion.** Spacing: Tailwind's 4 px base. Radius by hierarchy: `rounded-sm` 4 px (badges, chips, inputs, track blocks), `rounded-md` 8 px (buttons, panels; bare `rounded` is not used), `rounded-lg` 14 px (one feature panel per page). Elevation: flat with a border by default; `shadow-raised` only for interactive cards (not used yet). Motion: colour transitions only; everything is cut to ~0 under `prefers-reduced-motion`; no entrance animations.
 
+**Home page (D2).** One feature panel (`rounded-lg`): the level-track figure in the hero, in the same geometry as the logo and dashboard (reached = solid `signal`, target = outlined on `signal-soft`, later = `sunken`; text labels visible, graphic `aria-hidden`). Hero: h1, intro (max 60 ch), one primary and one outline button, the privacy line in `muted`. Sections are divided by hairlines, not boxes. "How it works" is a real sequence (numbers 1–4 in `brand` squares). Role list: core track first as a full-width `brand-soft` panel with `brand` border, then the §4.3 order in two columns; each role has a Lucide icon in a `sunken` square (`brand` icon, 3:1 pair in the contrast test); summaries clamped to 3 lines on the home page only. The display order lives in `src/lib/role-icons.ts` (`homeRoleOrder`); `getRoles()` order (used by onboarding and catalog) is unchanged.
+
 **Header and footer.** Logo mark plus name top left; nav as text links with a 3 px `brand` bar under the current page (`aria-current="page"`); language switch as a small outline chip. Under 640 px the nav becomes an equal-width strip under the logo row (no hamburger, wraps at 200 % zoom). Not sticky. Footer: licences on two lines, links on the right, no `A · B · C` trust string.
 
 **Rejected.** Amber for the AI-draft label (three oranges: progress, warning, focus were too close); an orange focus ring (invisible on `signal`); a second display font (file budget, no clear gain); a hamburger menu; a darker, duller petrol (#0B5566, read as "insurance portal"); ascending bar-chart logo (read as a phone-signal icon; now steps that match the track).
@@ -148,6 +150,13 @@ Defined in D1 (2026-12-05). Source of truth: `@theme` in `src/styles/global.css`
 ## 7. Log
 
 Newest first. One entry per run: date, slice, PR, preview URL, what changed, what you removed (Chanel rule), what was deferred.
+
+### 2026-12-19 — D2 Home page (PR pending)
+- Preview: see the PR description (taken from the Cloudflare Pages check).
+- Before: text-only hero, plain numbered list, 14 identical bordered boxes in A–Z order (Controlling first), about 5060 px tall on mobile.
+- Changed: hero with the level-track figure as the one signature element; primary "Start learning" plus a secondary "Browse the catalog" (existing route, one new UI string pair); privacy line moved under the buttons; "How it works" as four numbered steps; roles with Lucide icons, core track first and highlighted, then the §4.3 order in two columns, summaries clamped to 3 lines; `home.core` was tried and removed. Mobile page is about 3780 px. Contrast test gained the pair `brand` on `sunken` (icons).
+- Removed before shipping: the "For every role" badge on the core card (the title already says it).
+- Deferred: role cards as links with unit counts (D7 / D6, needs a deep link into start or catalog, which is a behaviour change); the hero is not yet using an illustration (D8); dark mode (D9); the L1 recall panel in units (D3/D4).
 
 ### 2026-12-05 — D1 Design foundation (PR #149)
 - Preview: https://claude-design-d1-foundation.open-role-academy.pages.dev (first deploy: https://2569aa96.open-role-academy.pages.dev)

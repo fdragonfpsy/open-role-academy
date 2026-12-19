@@ -1,5 +1,13 @@
 # Status
 
+## 2026-12-19 (design agent, Sat night) — D2 Home page
+
+- Done: home page redesigned around the level-track figure (hero, two buttons, privacy line), a real four-step "How it works", and the role list with Lucide icons, core track first, then the CLAUDE.md §4.3 order, two columns, 3-line summaries. No behaviour or content facts changed; one new UI string pair (`home.browse`, `home.levelsCaption`) in en and de. Mobile home page 5060 → 3780 px.
+- Checks: lint, typecheck, 167 tests (contrast pair added), validate:content (0 errors), build and e2e (mobile overflow and 24 px target checks on all pages, en and de) all green. No third-party requests in `dist/`.
+- Assets: 14 Lucide icons (ISC) in `docs/ASSETS.md`. Screenshots before and after were taken at 1280 and 390 px, en and de.
+- Open qa issues #136 and #57 are content issues (quality agent), not design. L1 (recall) looked fine in the weekly review; its styling is part of D3/D4.
+- Next: D3 Unit reading experience.
+
 ## 2026-12-19 (weekly review #5) — QA fixes, ledger order, narration check
 
 - QA fixes: Wikipedia narration removed from 12 units of `performance-feedback` and `learning-development` (en/de, wording only, no fact changes). In `employment-law-basics`, the option and explanation of `elb-a-counsel-triggers` were fixed: a dismissal letter need not state its reason, but the dismissal needs social justification after 6 months (§§ 1, 23 KSchG), and the works council must hear the reasons (§ 102 BetrVG).
