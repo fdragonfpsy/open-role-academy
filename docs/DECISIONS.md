@@ -2,6 +2,11 @@
 
 Format: date — decision — reason — alternatives considered.
 
+## 2026-12-19 — Design D2 home page: display order on the home page only, role cards not linked
+- Decision: the home page shows the core track first and then the roles in the CLAUDE.md §4.3 order, using a list in `src/lib/role-icons.ts`; `getRoles()` (alphabetical, used by onboarding and catalog) is not touched. Role cards are not links. Icons are Lucide (ISC), copied as inline path data. Summaries are clamped to 3 lines on the home page.
+- Reason: changing `getRoles()` would change the default role in onboarding (a behaviour change, forbidden for the design agent). Cards that look clickable but cannot preselect a role would mislead; a deep link needs a change in start or catalog (D6/D7).
+- Alternatives: sorting inside `getRoles()` (behaviour), linking cards to `/catalog` (no preselection, misleading), an icon library (runtime dependency), cutting the summaries (content change).
+
 ## 2026-12-19 — Weekly review: narration check for done competencies, ledger order, link check for blocked hosts
 - **Decision:**
   - The content validator fails (error) when a unit or item of a competency marked `done` in `docs/QUALITY.md` narrates Wikipedia ("The Wikipedia article says …", "Der deutsche Artikel zur …", "laut Wikipedia"). Open rows are not checked, so qa #57 stays a nit there.
