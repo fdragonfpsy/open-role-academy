@@ -1,0 +1,23 @@
+# tax-basics — knowledge note
+Last research: 2026-12-19 · next refresh: 2027-03-19 (tax and e-invoicing are fast fields: check UStG amendments, the e-invoice transition and BMF letters in January 2027)
+
+## Official sources (read 2026-12-19; gesetze-im-internet.de single-section pages show no date; the UStG PDF header reads "zuletzt geändert durch Art. 5 G v. 29.6.2026")
+- UStG § 2(1) (Unternehmer: independent commercial or professional activity; sustained, aimed at income; no profit intention needed), § 12(1) (19 %) and (2) nos. 1, 14, 15 (7 %; restaurant/catering services but not drinks), § 12(3) (0 % for solar modules, not used), § 6a(1)–(4) (intra-Community supply: four conditions, proof, good faith), § 14(1) (invoice, e-invoice, other invoice, consent, EN 16931), § 14(2) (invoice within six months for business customers; e-invoice duty for domestic B2B), § 14(4) nos. 1–10 (required details), § 14a(3) (invoice for intra-Community supply by the 15th of the following month, both VAT IDs), § 15(1) no. 1 (deduction needs an invoice under §§ 14, 14a), no. 3, no. 4 (reverse-charge tax deductible), § 15(1a) and (2) (exclusions), § 18(1) (advance return and prepayment by the tenth day after the period, electronic), § 18(2) (quarter; month if previous year's tax more than 9,000 euro; release if 2,000 euro or less), § 18(2a), § 18(3), § 18(6) (one-month extension by regulation; UStDV not read), § 19(1)–(3) (25,000 euro previous year, 100,000 euro current year; waiver by end of February of the second year; five-year binding), § 13b(2) nos. 1–12, (5), (7) (reverse charge), § 27(38) nos. 1–3 (transition for other invoice formats: 2025–2026 supplies without limit; 2027 supplies up to 800,000 euro previous-year turnover or via EDI).
+- The UStG PDF was read in four chunks; §§ 3a–4, 7–11, 15 (verbatim) and 16–17 were not covered verbatim; § 15 was read from the single-section page.
+- Commission news item "Adoption of the VAT in the Digital Age package" (11 March 2025): Directive (EU) 2025/516, Regulation (EU) 2025/517, Implementing Regulation (EU) 2025/518; rollout until January 2035; digital reporting for cross-border B2B from 1 July 2030; platforms from 1 July 2028; the page says Member States may introduce mandatory e-invoicing "under specific conditions".
+- Commission news item "Mind the Gap" (11 December 2025): EU VAT compliance gap 128 billion euro in 2023; page names no German figure; extremes Romania 30 %, Malta 24.2 %, Austria 1 %, Finland 3 %; separate policy gap 50.5 %. The report PDF itself was not opened (redirect needed an approval).
+- IHK Frankfurt "E-Rechnungspflicht ab 2027" (no date shown): receiving since 1 January 2025; issuing dates; EN 16931 formats; PDF is not an e-invoice; exceptions (up to 250 euro, tickets, small businesses) cite UStDV §§ 33, 34, 34a. IHK München and IHK Konstanz pages were read for comparison; they conflict on the invoice archiving period (8 vs 10 years: not used in the units except to say "keep the structured data") and the München page cites an unofficial BMF letter of 3 December 2026 on a longer transition for 2025–2026 supplies (not used; verify).
+
+## Research
+- No peer-reviewed paper was opened. Candidate papers surfaced in a search ("Mandatory Transaction-Based Reporting and the VAT Compliance Gap: Evidence from EU Member States", Economies 2026; "From periodic VAT listings to real-time reporting…", Cogent Business & Management 2026; Peru e-invoicing study in PMC) could not be fetched (approval or client error). A human could review them for the advanced unit.
+
+## Videos checked
+- None searched or verified this run.
+
+## Open questions for a human expert
+- BMF FAQ and the BMF letters of 15 Oct 2024, 15 Oct 2025 and 15 Oct 2026 (and the unofficial letter of 3 Dec 2026) could not be opened; the units rely on § 27(38) UStG and IHK summaries. Check whether a later BMF letter changed the 2027 transition for supplies in 2025–2026 or the structured-data content rules.
+- § 18(3) annual return deadline and § 18(6) / UStDV Dauerfristverlängerung (not stated in units beyond "one-month extension by regulation").
+- E-invoice exceptions (UStDV §§ 33, 34, 34a) and the archiving period of e-invoices (§ 14b UStG, § 147 AO; 8 vs 10 years in sources).
+- § 15(1a) hospitality example is stated only by the general reference to § 4(5) EStG.
+- Gewerbesteuer details (Messzahl, Freibetrag, minimum multiplier) are not stated; item `tb-p-gewst` rests on a Wikipedia description.
+- ViDA: the single-registration and e-invoicing details beyond the Commission news item; whether Germany's real-time reporting plans have been announced.

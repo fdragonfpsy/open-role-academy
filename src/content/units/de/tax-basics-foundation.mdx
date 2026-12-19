@@ -2,34 +2,56 @@
 id: tax-basics-foundation
 competency: tax-basics
 level: foundation
-title: "Umsatzsteuer-Grundlagen (Deutschland/EU): Umsatzsteuer und Vorsteuer, warum Rechnungen wichtig sind und wer als Unternehmer gilt"
+title: "Umsatzsteuer-Grundlagen (Deutschland/EU): Umsatzsteuer und Vorsteuer, warum Rechnungen zählen und wer Unternehmer ist"
 objectives:
-  - "Die Umsatzsteuer als Kette erklären, in der jedes Unternehmen Umsatzsteuer vereinnahmt und Vorsteuer abzieht."
-  - "Erklären, warum Rechnungen für die Umsatzsteuer zentral sind."
-  - "Beschreiben, wer in Deutschland umsatzsteuerlich Unternehmer ist."
-  - "Erkennen, dass Regeln, Sätze und Details in aktuellen Quellen geprüft werden müssen."
+  - "Die Umsatzsteuer als Kette erklären, in der jedes Unternehmen Umsatzsteuer berechnet und Vorsteuer abzieht."
+  - "Erklären, warum eine ordnungsgemäße Rechnung Voraussetzung für den Vorsteuerabzug ist."
+  - "Beschreiben, wer im Sinne der Umsatzsteuer Unternehmer ist."
+  - "Die beiden Regelsteuersätze und die Kleinunternehmerregelung nennen und wissen, wo aktuelle Regeln stehen."
 minutes: 20
 resources:
+  - gesetze-ustg-text
+  - gesetze-ustg-14
+  - gesetze-ustg-15
+  - gesetze-ustg-19
   - eurlex-vat-directive-2006-112
   - wikipedia-value-added-tax
   - wikipedia-de-umsatzsteuer-deutschland
   - wikipedia-de-umsatzsteuergesetz
 status: ai-draft
 sources:
-  - title: "Umsatzsteuer (Deutschland)"
-    author: Wikipedia contributors
-    url: https://de.wikipedia.org/wiki/Umsatzsteuer_(Deutschland)
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/deed.de
+  - title: "Umsatzsteuergesetz (UStG), full text, §§ 2, 6a, 12"
+    author: "Bundesministerium der Justiz (gesetze-im-internet.de)"
+    url: https://www.gesetze-im-internet.de/ustg_1980/UStG.pdf
+    license: free-access
+    licenseUrl: https://www.gesetze-im-internet.de/ustg_1980/UStG.pdf
     usage: cited
-  - title: "Umsatzsteuergesetz (Deutschland)"
-    author: Wikipedia contributors
-    url: https://de.wikipedia.org/wiki/Umsatzsteuergesetz_(Deutschland)
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/deed.de
+  - title: "UStG § 14 Ausstellung von Rechnungen"
+    author: "Bundesministerium der Justiz (gesetze-im-internet.de)"
+    url: https://www.gesetze-im-internet.de/ustg_1980/__14.html
+    license: free-access
+    licenseUrl: https://www.gesetze-im-internet.de/ustg_1980/__14.html
+    usage: cited
+  - title: "UStG § 15 Vorsteuerabzug"
+    author: "Bundesministerium der Justiz (gesetze-im-internet.de)"
+    url: https://www.gesetze-im-internet.de/ustg_1980/__15.html
+    license: free-access
+    licenseUrl: https://www.gesetze-im-internet.de/ustg_1980/__15.html
+    usage: cited
+  - title: "UStG § 19 Besteuerung der Kleinunternehmer"
+    author: "Bundesministerium der Justiz (gesetze-im-internet.de)"
+    url: https://www.gesetze-im-internet.de/ustg_1980/__19.html
+    license: free-access
+    licenseUrl: https://www.gesetze-im-internet.de/ustg_1980/__19.html
+    usage: cited
+  - title: "Directive 2006/112/EC (Common system of value added tax)"
+    author: "EUR-Lex (European Union)"
+    url: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32006L0112
+    license: free-access
+    licenseUrl: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32006L0112
     usage: cited
   - title: "Value-added tax"
-    author: Wikipedia contributors
+    author: "Wikipedia contributors"
     url: https://en.wikipedia.org/wiki/Value-added_tax
     license: CC-BY-SA-4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
@@ -38,41 +60,40 @@ sources:
 
 ## Warum das wichtig ist
 
-Fast jede Rechnung, die du in Finanzen und Buchhaltung bearbeitest, enthält Umsatzsteuer. Wenn du die Grundlogik verstehst, siehst du, warum Rechnungen vollständig sein müssen, warum die Steuer getrennt vom Nettobetrag gebucht wird und warum das Unternehmen selbst die Steuer wirtschaftlich nicht trägt. Diese Einheit behandelt Konzepte für Deutschland und die EU. Sie enthält bewusst keine Steuersätze, Grenzwerte, Fristen oder Paragraphennummern: Diese ändern sich, daher prüfst du sie immer beim Finanzamt oder bei der Steuerberatung.
+Fast jede Rechnung, die du im Finanzbereich bearbeitest, enthält Umsatzsteuer. Wenn du die Logik verstehst, siehst du, warum Rechnungen vollständig sein müssen, warum die Steuer getrennt vom Nettobetrag gebucht wird und warum das Unternehmen sie nicht endgültig trägt. Die Einheit beschreibt **Deutschland** (Umsatzsteuergesetz, UStG, Fassung auf gesetze-im-internet.de im Dezember 2026) und die **EU**. Steuerregeln ändern sich oft: Prüfe vor jeder Zahl den aktuellen Text. Sie ist Bildung, keine Steuerberatung.
 
-## Was die Umsatzsteuer ist
+## Was ist Umsatzsteuer?
 
-Die Umsatzsteuer (auch Mehrwertsteuer) ist eine indirekte Steuer. Laut deutschem Wikipedia-Artikel erfasst sie wirtschaftlich die Differenz zwischen dem Entgelt für die eigene Lieferung oder Leistung und den Entgelten für Vorleistungen anderer Unternehmen; der Artikel nennt das System ein Allphasen-Nettosystem mit Vorsteuerabzug. Unternehmen vereinnahmen die Steuer bei ihren Kundinnen und Kunden und führen sie ans Finanzamt ab. Tragen soll sie letztlich die Endverbraucherin bzw. der Endverbraucher, weil die Steuer im Preis enthalten ist.
+Die Umsatzsteuer ist eine indirekte Steuer auf die Wertschöpfung jeder Stufe von Produktion und Handel. Unternehmen berechnen sie auf ihre Umsätze und führen sie an das Finanzamt ab; tragen soll sie der Endverbraucher, weil sie im Preis steckt. Das gemeinsame EU-System regelt die Richtlinie 2006/112/EG. In Deutschland heißt sie Umsatzsteuer (auch Mehrwertsteuer). Der Regelsteuersatz beträgt 19 Prozent der Bemessungsgrundlage (§ 12 Abs. 1 UStG); der ermäßigte Satz von 7 Prozent gilt für bestimmte Umsätze, zum Beispiel für Restaurantleistungen ohne Getränke (§ 12 Abs. 2 Nr. 1 und 15).
 
 ## Die Kette: Umsatzsteuer und Vorsteuer
 
-Jedes Unternehmen, das liefert oder leistet, berechnet auf seine Umsätze Umsatzsteuer und weist sie in der Rechnung aus. Kauft ein Unternehmen bei einem anderen ein, steht auf der Eingangsrechnung Steuer: Für den Käufer ist das die **Vorsteuer**. Er darf sie von seiner Umsatzsteuer abziehen. Der Unterschied wird an das Finanzamt gezahlt oder bei negativem Ergebnis erstattet. Durch den Abzug wird jedes Unternehmen nur auf seine eigene Wertschöpfung besteuert.
+Ein Unternehmen, das etwas verkauft, berechnet **Umsatzsteuer** und weist sie auf der Rechnung aus. Ein Unternehmen, das von einem anderen Unternehmen kauft, erhält eine Rechnung mit Steuer: Für den Käufer ist das **Vorsteuer**. Er kann sie von seiner Umsatzsteuer abziehen. Die Differenz zahlt er an das Finanzamt, bei negativer Differenz erhält er eine Erstattung. Durch den Abzug wird jedes Unternehmen nur auf seine eigene Wertschöpfung besteuert.
 
 ## Warum Rechnungen wichtig sind
 
-Die Rechnung belegt die berechnete Steuer und ermöglicht damit den Abzug. Der englische Artikel betont, dass Rechnungen im System zentral sind und dass jede Transaktion eine Spur hinterlässt, die Kontrollen und Prüfungen erleichtert. Der Artikel zum Umsatzsteuergesetz nennt eine ordnungsgemäße Rechnung unter anderem als Voraussetzung für den Vorsteuerabzug. Welche Angaben sie enthalten muss, legt das Gesetz fest: Schlage sie in den aktuellen Vorgaben nach, statt dich auf dein Gedächtnis zu verlassen.
+Der Abzug setzt voraus, dass das Unternehmen eine nach §§ 14 und 14a UStG ausgestellte Rechnung besitzt (§ 15 Abs. 1 Nr. 1). § 14 Abs. 4 nennt die Pflichtangaben, darunter vollständiger Name und Anschrift von Leistendem und Empfänger, Steuernummer oder USt-IdNr., Ausstellungsdatum, fortlaufende einmalige Rechnungsnummer, Menge und Art der Leistung, Zeitpunkt der Leistung, Entgelt nach Steuersätzen sowie Steuersatz und Steuerbetrag oder ein Hinweis auf die Steuerbefreiung. Fehlt eine Pflichtangabe, kann der Vorsteuerabzug gefährdet sein; prüfe deshalb eingehende Rechnungen, bevor du die Vorsteuer buchst.
 
 ## Wer ist Unternehmer?
 
-Nach dem Umsatzsteuergesetz ist Unternehmer, wer selbstständig eine gewerbliche oder berufliche Tätigkeit ausübt. Maßgeblich ist eine nachhaltige Tätigkeit, mit der Einnahmen erzielt werden sollen; anders als im Einkommensteuerrecht kommt es nicht darauf an, ob ein Gewinn angestrebt wird. Die Steuer entsteht, wenn ein Unternehmen im Inland Waren gegen Entgelt liefert oder Dienstleistungen erbringt. Bei Grenzfällen fragst du die Steuerberatung.
+Unternehmer ist, wer eine gewerbliche oder berufliche Tätigkeit selbstständig ausübt (§ 2 Abs. 1 UStG). Eine Tätigkeit zählt, wenn sie nachhaltig auf Einnahmen gerichtet ist; eine Gewinnerzielungsabsicht ist nicht nötig. Für kleine Unternehmen gibt es eine Sonderregelung: Die Umsätze eines Unternehmens, dessen Gesamtumsatz im Vorjahr 25.000 Euro nicht überstiegen hat und im laufenden Jahr voraussichtlich 100.000 Euro nicht übersteigt, sind nach § 19 Abs. 1 UStG steuerfrei. Ein solches Unternehmen berechnet keine Umsatzsteuer; Vorjahr und laufendes Jahr zählen beide.
 
 ## Beispiel
 
-Nur zur Veranschaulichung; alle Beträge sind erfunden, es wird kein echter Steuersatz verwendet. Ein Hersteller verkauft an einen Großhandel, dieser an ein Geschäft, das Geschäft an eine Endverbraucherin.
+Nur zur Veranschaulichung, mit dem Regelsatz von 19 Prozent. Ein Hersteller verkauft an einen Großhändler, dieser an ein Geschäft, das Geschäft an einen Verbraucher.
 
-| Schritt | Nettopreis | Berechnete Umsatzsteuer | Abgezogene Vorsteuer | An das Finanzamt |
+| Schritt | Nettopreis | Umsatzsteuer (19 %) | Abgezogene Vorsteuer | An das Finanzamt gezahlt |
 |---|---|---|---|---|
-| Hersteller an Großhandel | 100 | 20 | 0 | 20 |
-| Großhandel an Geschäft | 150 | 30 | 20 | 10 |
-| Geschäft an Endverbraucherin | 200 | 40 | 30 | 10 |
+| Hersteller an Großhändler | 100 | 19 | 0 | 19 |
+| Großhändler an Geschäft | 200 | 38 | 19 | 19 |
+| Geschäft an Verbraucher | 300 | 57 | 38 | 19 |
 
-Das Finanzamt erhält insgesamt 20 + 10 + 10 = 40, also genau die Steuer auf den Endpreis von 200. Die 40 trägt die Endverbraucherin; die Unternehmen leiten sie nur weiter. Jedes Unternehmen zahlte die Differenz aus Umsatzsteuer und Vorsteuer.
+Das Finanzamt erhält 19 + 19 + 19 = 57, das sind 19 Prozent des Endpreises von 300. Der Verbraucher trägt die 57; jedes Unternehmen führt nur die Differenz zwischen Umsatzsteuer und Vorsteuer ab.
 
 ## Das Wichtigste in Kürze
 
-- Unternehmen vereinnahmen die Umsatzsteuer entlang der Kette, tragen soll sie die Endverbraucherin bzw. der Endverbraucher.
-- Umsatzsteuer fällt auf Verkäufe an; Vorsteuer ist Steuer auf Einkäufe, die ein Unternehmen abziehen darf.
-- Die Zahllast an das Finanzamt ist Umsatzsteuer minus Vorsteuer.
-- Rechnungen belegen die Steuer und sind Grundlage des Abzugs; die aktuellen gesetzlichen Anforderungen prüfen.
-- Unternehmer ist, wer selbstständig nachhaltig gewerblich oder beruflich tätig ist.
-- Sätze, Grenzwerte und Fristen stehen in aktuellen amtlichen Quellen oder bei der Steuerberatung.
+- Unternehmen erheben die Umsatzsteuer entlang der Kette, tragen soll sie der Endverbraucher.
+- Die Zahllast ist Umsatzsteuer minus Vorsteuer.
+- Vorsteuer ist nur mit einer Rechnung nach §§ 14, 14a UStG abziehbar.
+- Unternehmer ist, wer eine nachhaltige Tätigkeit selbstständig ausübt, um Einnahmen zu erzielen; Kleinunternehmen können unter § 19 fallen.
+- Sätze und Schwellen im aktuellen UStG prüfen; sie ändern sich.

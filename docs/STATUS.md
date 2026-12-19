@@ -1,5 +1,13 @@
 # Status
 
+## 2026-12-19 (quality agent, Sat evening) — row 27 done: tax-basics
+
+- Fact-check and rewrite of 6 units: the old units named no rates, thresholds, deadlines or section numbers and rested on Wikipedia. Now: UStG rates and invoice rules, deduction condition (§ 15), advance return deadline and periods (§ 18), small-business limits (§ 19), reverse charge (§ 13b), intra-Community supply conditions and proof (§ 6a), e-invoice definition and transition (§ 14, § 27(38)), ViDA and the VAT gap (Commission).
+- Research base: 11 new resources, 3 existing linked; no paper opened and no video checked (BMF FAQ, BMF letters and three candidate papers could not be read). Details and open questions in `docs/knowledge/tax-basics.md`.
+- Items: 17 (all rewritten as calculations or scenarios), 0 validator warnings for this competency. Human-review row added (risk: high).
+- Counts: 14 roles, 130 competencies, 728 units, 1487 items, 1069 resources.
+- Stop reason (run): 2 competencies done (rows 26 and 27); stopping to keep usage steady. Next: ledger row 28, `financial-statements-reporting`.
+
 ## 2026-12-19 (quality agent, Sat evening) — row 26 done: health-safety-wellbeing
 
 - Fact-check and rewrite of 6 units: the old units declared "no laws, duties or deadlines" and rested on Wikipedia. Now: employer duties and employee duties/rights (ArbSchG §§ 3, 9, 12, 15–17), the legal order of priority (§ 4, Directive Art. 6(2)), the assessment duty incl. psychological strain (§ 5), documentation (§ 6), roles (ASiG §§ 2, 5, 8, 9, 11; § 87(1) no. 7 BetrVG), accident report (§ 193 SGB VII), BEM (§ 167 SGB IX), and evidence on wellbeing programmes (Illinois trial, 2023 health-care review) with limits.
