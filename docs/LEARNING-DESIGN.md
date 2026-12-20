@@ -77,7 +77,7 @@ Status: `open` · `in-progress` · `done (date, PR)`. The agent may swap two nei
 | # | Element | Learning process | Needs new content? | Status |
 |---|---|---|---|---|
 | L1 | Recall before reveal: key takeaways | retrieval (free recall), generation | no | done (2026-12-06, PR #153) |
-| L2 | Mastery map with level-ups + "hide game elements" setting | competence feedback, progress (gamification) | no | open |
+| L2 | Mastery map with level-ups + "hide game elements" setting | competence feedback, progress (gamification) | no | in-progress (2026-12-20) |
 | L3 | Pre-question at the start of a unit | pretesting, curiosity | no (uses items) | open |
 | L4 | Confidence rating with hypercorrection feedback | metacognition, feedback | no | open |
 | L5 | Decision scenarios ("What would you do?") | application, transfer, safe failure | yes: component + 1 per role + rollout tasks | open |
