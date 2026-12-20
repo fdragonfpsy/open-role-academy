@@ -77,7 +77,7 @@ Status: `open` · `in-progress` · `done (date, PR)`. The agent may swap two nei
 | # | Element | Learning process | Needs new content? | Status |
 |---|---|---|---|---|
 | L1 | Recall before reveal: key takeaways | retrieval (free recall), generation | no | done (2026-12-06, PR #153) |
-| L2 | Mastery map with level-ups + "hide game elements" setting | competence feedback, progress (gamification) | no | in-progress (2026-12-20) |
+| L2 | Mastery map with level-ups + "hide game elements" setting | competence feedback, progress (gamification) | no | done (2026-12-20, PR #185) |
 | L3 | Pre-question at the start of a unit | pretesting, curiosity | no (uses items) | open |
 | L4 | Confidence rating with hypercorrection feedback | metacognition, feedback | no | open |
 | L5 | Decision scenarios ("What would you do?") | application, transfer, safe failure | yes: component + 1 per role + rollout tasks | open |
@@ -118,6 +118,12 @@ Status: `open` · `in-progress` · `done (date, PR)`. The agent may swap two nei
   - Map readable as a list for screen readers.
   - Level-up shown once per level (stored flag), included in export/import.
   - The setting hides the map styling and level-up moments but keeps plain progress text.
+
+- **Built (2026-12-20):**
+  - Dashboard: the competency list is now `MasteryMap` (`src/components/islands/MasteryMap.tsx`, logic in `src/engine/levelup.ts`). Each competency shows current level against target, a status word (Target reached / In progress / Not started yet; never colour only), the existing accessible meter, and "Builds on" in-page links to prerequisites that are on the role's map. Role progress reads "X of Y targets reached"; no points anywhere.
+  - Level-up: after a mastery check, if the mastered level rose above the level at the start of the check **and** above the level already celebrated, the result panel shows "Level up: you reached … in …". The flag is `seenLevels` (optional field of `LearnerState`, local only, in export/import, kept by the account merge, not sent to Supabase). Level-ups come only from mastery checks, not from placement or review. A CSS fade-in runs only under `prefers-reduced-motion: no-preference`.
+  - Setting "Hide game elements / Spielelemente ausblenden" on the dashboard (key `open-role-academy.settings.v1`, device preference, not part of the progress export). Hidden: plain list, no status words or prerequisite links, no level-up box; one plain line "Your level in … is now …" remains.
+  - Tests: `tests/levelup.test.ts` (level-up rule, once per level, round trip, merge, map, settings, copy), `tests-e2e/mastery-map.e2e.mjs` (keyboard path en/de: map, prerequisite link, setting persists, level-up once, hidden mode, reduced motion), progress-text assertion in `dashboard.e2e.mjs` updated to the new wording.
 
 ### L3 — Pre-question at the start of a unit
 - **Why:** pretesting (§1). The item must target the unit's objectives.
@@ -224,6 +230,24 @@ The agent does not build any of these. It may propose them in an `owner` issue.
 ## 5. Log
 
 Newest first. One entry per run: date, element, PR, evidence check result, what was deferred.
+
+### 2026-12-20 — L2 Mastery map with level-ups and "Hide game elements" (PR #185)
+- **Built:** see "Built (2026-12-20)" under L2. Works for all 14 roles and the core track because it uses only `LearnerState`, the role's targets and the competency prerequisites. θ, mastery, path and review are unchanged (`levelUp` and `buildMasteryMap` are pure reads; tested).
+- **§2 self-review:**
+  - Process: competence feedback and progress visibility (SDT). ICAP: not applicable; this is a feedback display, not a learning task, so it is a game element and respects the new setting.
+  - Extra time: none. Nothing to click; the level-up box is part of the result panel.
+  - Skippable and optional: yes; one checkbox hides it all.
+  - Access: native checkbox with label and hint; status as words; map is a list with `role="meter"` bars as before; the result panel keeps focus and `role="status"`; no time limit; reduced motion has no animation; targets at least 24 px (checkbox 20 px inside a 44 px row).
+  - Dark patterns: no points, streak, timer, ranking, loot or loss wording (a unit test scans the new strings). Nothing is locked: "Builds on" is information only. No storage beyond localStorage.
+- **Evidence check (2 of 5 searches):**
+  - Nothing found that contradicts the design. The 2026 *Educ. Psychol. Rev.* 38 meta-analysis of gamification in mathematics (secondary and higher education; 11 studies in the meta-analysis, motivation g = .383, I² about 81 %) is a narrow domain and not significant once low-quality studies are excluded (g = 0.107). Its authors discuss, without testing it, that badges work best as informative feedback and that hard badges can reduce engagement. Not added to §1 (domain too narrow, details read from a summary); it supports keeping the map informational and the setting.
+  - A second search for 2025 reviews on game elements and competence returned only secondary pages (ResearchGate, journals not opened). §1 (Li, Hew & Du 2024; Sailer & Homner 2020; Hanus & Fox 2015) stays the basis. Evidence strength for this element: **practice / weak** (competence feedback is supported by SDT reasoning, not by a meta-analysis of level-up moments).
+- **Deferred:**
+  - Level-ups from placement or review answers (only mastery checks now).
+  - A drawn graph of prerequisites (the in-page links are the accessible version; a diagram is a design task).
+  - Syncing `seenLevels` or the setting to accounts (needs an owner decision and a privacy-policy update).
+  - Hiding game elements in the unit page's own sections (none exist yet; L8 and L10 must check the setting).
+- **For the design agent:** the map cards (`rounded-lg border`, status word chip, 2 columns from `sm`) and the level-up box (`border-signal bg-signal-soft`) use existing tokens only and need a visual pass. Do not add decoration or motion beyond the existing fade-in.
 
 ### 2026-12-06 — L1 Recall before reveal (PR #153)
 - **Built:** on every unit page (728 units, all roles and the core track), the key-takeaways list starts hidden behind a prompt that names the number of points. Learners get an optional notes field, "Show takeaways" and "Skip and show". After the reveal, a checkbox per point gives a self-score ("You had X of Y points"), with the notes still visible for comparison. en/de with du-form. Nothing is stored, and θ is unchanged. Without JS the section renders as authored.

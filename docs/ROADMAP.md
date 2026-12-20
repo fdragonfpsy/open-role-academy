@@ -197,7 +197,7 @@ One role per task, in the order of CLAUDE.md §4.3. Each task = framework + cont
 
 **Owned by the learning-design agent. The builder works only on rollout tasks here that are explicitly marked `(builder)`.** One element per Sunday-night run; the backlog, specs and log are in `docs/LEARNING-DESIGN.md` §3. The learning-design agent adds rollout tasks for content-heavy elements here, marked `(builder)`.
 - [x] L1 Recall before reveal (key takeaways) (#153, 2026-12-06)
-- [ ] L2 Mastery map with level-ups + "hide game elements" setting
+- [x] L2 Mastery map with level-ups + "hide game elements" setting (#185, 2026-12-20)
 - [ ] L3 Pre-question at unit start
 - [ ] L4 Confidence rating with hypercorrection feedback
 - [ ] L5 Decision scenarios (component, schema, 1 per role; rollout tasks follow)

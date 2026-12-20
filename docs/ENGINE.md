@@ -67,3 +67,7 @@ In the browser the state is stored in `localStorage` under `open-role-academy.pr
 
 - Answer options are shown in a deterministic shuffled order seeded by the item id (`src/lib/shuffle.ts`), because authors tend to write the correct option first.
 - Islands: `Onboarding` (role, level, placement), `MasteryCheck` (unit page), `Dashboard` (levels vs. targets, path, review queue, export/import/reset).
+
+## 9. Display-only helpers (`levelup.ts`)
+
+`levelUp`, `markLevelSeen`, `seenLevel` and `buildMasteryMap` read the learner state for the dashboard and the level-up moment (docs/LEARNING-DESIGN.md L2). They never change θ, mastery, the path or review cards. The optional `seenLevels` field (competency → highest celebrated level) is part of `LearnerState`, export/import and the account merge, and is not synced to the database rows. A level-up is a mastered level above the level at the start of the mastery check and above `seenLevels[competency]`.
