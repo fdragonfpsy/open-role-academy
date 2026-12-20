@@ -24,5 +24,6 @@ node tests-e2e/placement.e2e.mjs
 node tests-e2e/unit.e2e.mjs
 node tests-e2e/recall.e2e.mjs
 node tests-e2e/dashboard.e2e.mjs
+node tests-e2e/mastery-map.e2e.mjs
 node tests-e2e/catalog.e2e.mjs
 node tests-e2e/mobile.e2e.mjs

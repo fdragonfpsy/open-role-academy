@@ -91,7 +91,7 @@ const recallStrings = {
     }
     <section class="mt-10" aria-labelledby="mastery" data-pagefind-ignore>
       <h2 id="mastery" class="mb-3 text-xl font-semibold">{t(lang, 'mastery.title')}</h2>
-      <MasteryCheck client:load lang={lang} unitId={unit.id} competency={unit.competency} level={unit.level} items={items} />
+      <MasteryCheck client:load lang={lang} unitId={unit.id} competency={unit.competency} competencyTitle={competency?.data.title[lang] ?? unit.competency} level={unit.level} items={items} />
     </section>
   </article>
 </BaseLayout>

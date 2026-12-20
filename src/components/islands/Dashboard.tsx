@@ -1,12 +1,10 @@
 import { useState } from 'preact/hooks';
 import type { Lang } from '../../config/site';
 import {
-  LEVELS,
   buildLearningPath,
-  computeGaps,
+  buildMasteryMap,
   exportProgress,
   importProgress,
-  levelRank,
   recordAnswer,
   reviewQueue,
   type LearnerState,
@@ -15,7 +13,9 @@ import {
 import { localizePath, t } from '../../i18n';
 import { todayIso } from '../../lib/storage';
 import { useProgress } from '../../lib/use-progress';
+import { useSettings } from '../../lib/use-settings';
 import type { CompetencyView, QuizItem, RoleView, UnitView } from '../../lib/types';
+import { MasteryMap } from './MasteryMap';
 import { QuizItemView } from './QuizItemView';
 import { SyncStatus } from './SyncStatus';
 
@@ -31,6 +31,7 @@ const levelLabel = (lang: Lang, level: Level | null) => (level ? t(lang, `level.
 
 export default function Dashboard({ lang, roles, competencies, units, items }: Props) {
   const { state, loaded, save, clear, retry, status } = useProgress(lang);
+  const { settings, update } = useSettings();
   const [message, setMessage] = useState('');
   const [reviewing, setReviewing] = useState<QuizItem[] | null>(null);
   const [reviewIndex, setReviewIndex] = useState(0);
@@ -89,7 +90,7 @@ export default function Dashboard({ lang, roles, competencies, units, items }: P
   if (!role) return <p>{t(lang, 'dashboard.empty')}</p>;
   const roleLevel = state.selfLevel;
   const path = buildLearningPath(role, roleLevel, state, competencies, units);
-  const gaps = computeGaps(role, roleLevel, state);
+  const map = buildMasteryMap(role, roleLevel, state, competencies);
   const today = todayIso();
   const due = reviewQueue(state, today);
   const compTitle = (id: string) => competencies.find((c) => c.id === id)?.title ?? id;
@@ -106,7 +107,6 @@ export default function Dashboard({ lang, roles, competencies, units, items }: P
   };
 
   const next = path[0];
-  const reached = gaps.filter((g) => g.levelGap === 0).length;
   return (
     <div class="space-y-8">
       <section aria-labelledby="next-title" class="rounded-lg border border-brand bg-brand-soft p-5">
@@ -122,41 +122,7 @@ export default function Dashboard({ lang, roles, competencies, units, items }: P
 
       <section aria-labelledby="comp-title">
         <h2 id="comp-title" class="mb-1 text-lg font-semibold">{t(lang, 'dashboard.competencies')}</h2>
-        <p class="mb-3 text-sm text-muted" data-testid="progress">
-          {t(lang, 'dashboard.progress')}: {reached} / {gaps.length}
-        </p>
-        <ul class="space-y-4">
-          {gaps.map((g) => {
-            const current = levelRank(g.mastered);
-            const target = levelRank(g.target);
-            return (
-              <li key={g.competency}>
-                <div class="flex flex-wrap justify-between gap-2">
-                  <span class="font-medium">{compTitle(g.competency)}</span>
-                  <span class="text-sm text-muted">
-                    {t(lang, 'dashboard.current')}: {levelLabel(lang, g.mastered)} · {t(lang, 'dashboard.target')}:{' '}
-                    {levelLabel(lang, g.target)} · {t(lang, 'dashboard.rating')}: {Math.round(state.competencies[g.competency]?.rating ?? 0)}
-                  </span>
-                </div>
-                <div
-                  class="mt-1 flex h-3 gap-0.5"
-                  role="meter"
-                  aria-valuemin={0}
-                  aria-valuemax={LEVELS.length}
-                  aria-valuenow={current}
-                  aria-label={`${compTitle(g.competency)}: ${levelLabel(lang, g.mastered)} / ${levelLabel(lang, g.target)}`}
-                >
-                  {LEVELS.map((l, i) => (
-                    <div
-                      key={l}
-                      class={`flex-1 rounded-sm ${i < current ? 'bg-signal' : i < target ? 'border border-signal bg-signal-soft' : 'bg-sunken'}`}
-                    />
-                  ))}
-                </div>
-              </li>
-            );
-          })}
-        </ul>
+        <MasteryMap lang={lang} map={map} state={state} title={compTitle} game={!settings.hideGame} />
       </section>
 
       <section aria-labelledby="path-title">
@@ -222,6 +188,23 @@ export default function Dashboard({ lang, roles, competencies, units, items }: P
             </button>
           </div>
         )}
+      </section>
+
+      <section aria-labelledby="settings-title" class="space-y-2 border-t border-line pt-6">
+        <h2 id="settings-title" class="text-lg font-semibold">{t(lang, 'settings.title')}</h2>
+        <label class="flex min-h-11 items-start gap-3">
+          <input
+            type="checkbox"
+            class="mt-1 h-5 w-5"
+            checked={settings.hideGame}
+            onChange={(e) => update({ hideGame: (e.currentTarget as HTMLInputElement).checked })}
+            aria-describedby="hide-game-hint"
+          />
+          <span>
+            <span class="font-medium">{t(lang, 'settings.hideGame')}</span>
+            <span id="hide-game-hint" class="block text-sm text-muted">{t(lang, 'settings.hideGame.hint')}</span>
+          </span>
+        </label>
       </section>
 
       <section class="space-y-3 border-t border-line pt-6">

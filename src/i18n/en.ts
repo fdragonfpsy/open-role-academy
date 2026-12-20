@@ -247,6 +247,17 @@ export const en = {
   'profile.err.minutes': 'Enter whole minutes between 0 and 10080.',
   'profile.err.language': 'Please choose English or German.',
   'profile.err.save': 'The profile could not be saved. Please try again.',
+  'map.targetsReached': '{x} of {y} targets reached',
+  'map.status.reached': 'Target reached',
+  'map.status.inProgress': 'In progress',
+  'map.status.notStarted': 'Not started yet',
+  'map.buildsOn': 'Builds on',
+  'levelup.title': 'Level up',
+  'levelup.text': 'You reached {level} in {competency}.',
+  'mastery.levelNow': 'Your level in {competency} is now {level}.',
+  'settings.title': 'Display settings',
+  'settings.hideGame': 'Hide game elements',
+  'settings.hideGame.hint': 'Hides the map styling and the level-up messages. Your progress text stays. Saved in this browser only.',
 } as const;
 
 export type UiKey = keyof typeof en;

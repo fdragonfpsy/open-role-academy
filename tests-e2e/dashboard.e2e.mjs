@@ -71,7 +71,7 @@ async function run(browser, lang, dir) {
     if (!label.includes(':') || !/\d/.test(text) || !text.includes(':')) allLabelled = false;
   }
   check(allLabelled, `${tag} every bar has aria-label and visible current/target/rating text`);
-  check((await page.locator('[data-testid=progress]').innerText()).match(/\d+ \/ \d+/) !== null, `${tag} progress summary shown`);
+  check((await page.locator('[data-testid=progress]').innerText()).match(/\d+ (of|von) \d+/) !== null, `${tag} progress summary shown`);
 
   // Review queue reachable by keyboard.
   const dueBefore = await page.locator('#review-title ~ div ul li').count();

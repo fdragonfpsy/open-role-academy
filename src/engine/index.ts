@@ -8,3 +8,4 @@ export * from './state';
 export * from './path';
 export * from './selection';
 export * from './persistence';
+export * from './levelup';
