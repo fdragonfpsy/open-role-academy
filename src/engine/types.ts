@@ -59,6 +59,8 @@ export interface LearnerState {
   competencies: Record<string, CompetencyState>;
   reviews: Record<string, ReviewCard>;
   completedUnits: string[];
+  /** Highest level per competency for which the level-up moment was already shown (optional, local only). */
+  seenLevels?: Record<string, Level>;
 }
 
 export type AnswerPhase = 'placement' | 'learning' | 'review';

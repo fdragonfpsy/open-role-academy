@@ -1,5 +1,13 @@
 # Status
 
+## 2026-12-20 (learning-design agent, Sun night) — L2 Mastery map with level-ups and "Hide game elements"
+
+- Done (PR #185): dashboard competency list is now a mastery map (status words, accessible meters, "Builds on" links to prerequisites, "X of Y targets reached"), a level-up message in the mastery-check result (once per level, `seenLevels` in the local state and in export/import), and the dashboard setting "Hide game elements / Spielelemente ausblenden". θ, mastery, path and review are unchanged. All 14 roles and the core track; en/de, du-form.
+- Checks: lint, typecheck, 180 unit tests (13 new), validate:content, build, and the full e2e suite (new `tests-e2e/mastery-map.e2e.mjs`: keyboard path, setting persists, level-up once, hidden mode, no animation under reduced motion) all green.
+- Evidence check: 2 of 5 searches; nothing contradicts the design (details and the weak evidence rating in the playbook log). No new dependency.
+- Counts unchanged: 14 roles, 130 competencies, 728 units, 1487 items, 1069 resources.
+- Stop reason (run): one element per run. Next: L3 pre-question at the start of a unit (next Sunday).
+
 ## 2026-12-19 (quality agent, Sat evening) — row 27 done: tax-basics
 
 - Fact-check and rewrite of 6 units: the old units named no rates, thresholds, deadlines or section numbers and rested on Wikipedia. Now: UStG rates and invoice rules, deduction condition (§ 15), advance return deadline and periods (§ 18), small-business limits (§ 19), reverse charge (§ 13b), intra-Community supply conditions and proof (§ 6a), e-invoice definition and transition (§ 14, § 27(38)), ViDA and the VAT gap (Commission).

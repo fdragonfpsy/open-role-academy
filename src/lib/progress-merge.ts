@@ -1,6 +1,6 @@
 // Pure logic for syncing progress between this browser and a signed-in account. No network, no storage.
 // Merge policy (see docs/DECISIONS.md, "Dashboard sync"): union of everything, never delete local data.
-import type { CompetencyState, LearnerState, ReviewCard } from '../engine';
+import { levelRank, type CompetencyState, type LearnerState, type Level, type ReviewCard } from '../engine';
 import type { CompletedUnitRow, ItemResponseRow, ProfileRow, ProgressRow, ProgressRows } from './progress-rows';
 
 export interface MergeContext {
@@ -62,6 +62,11 @@ export function mergeStates(local: LearnerState | null, remote: LearnerState | n
     const b = remote.reviews[key];
     reviews[key] = { ...(a && b ? pickReview(a, b, localNewer) : (a ?? b)!) };
   }
+  // Level-up flags are local-only (not in the account rows); keep the higher level per competency.
+  const seenLevels: Record<string, Level> = { ...remote.seenLevels };
+  for (const [key, lv] of Object.entries(local.seenLevels ?? {})) {
+    if (levelRank(lv) > levelRank(seenLevels[key] ?? null)) seenLevels[key] = lv;
+  }
   return {
     version: 1,
     roleId: id.roleId,
@@ -71,6 +76,7 @@ export function mergeStates(local: LearnerState | null, remote: LearnerState | n
     competencies,
     reviews,
     completedUnits: [...new Set([...local.completedUnits, ...remote.completedUnits])].sort(),
+    ...(Object.keys(seenLevels).length > 0 ? { seenLevels } : {}),
   };
 }
 

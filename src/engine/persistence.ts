@@ -30,6 +30,7 @@ export const learnerStateSchema = z.object({
   competencies: z.record(z.string(), competencyState),
   reviews: z.record(z.string(), reviewCard),
   completedUnits: z.array(z.string()),
+  seenLevels: z.record(z.string(), level).optional(),
 });
 
 const exportSchema = z.object({

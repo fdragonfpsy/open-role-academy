@@ -2,6 +2,16 @@
 
 Format: date — decision — reason — alternatives considered.
 
+## 2026-12-20 — Learning design L2: `seenLevels` in the progress state, "Hide game elements" as a device setting
+- **Decision:**
+  - Level-up flags live in an optional `seenLevels` field of `LearnerState` (competency → highest celebrated level). The Zod schema accepts files without it, so `version` stays 1. It is included in export/import and kept (higher level wins) by `mergeStates`, but it is not written to Supabase rows.
+  - The "Hide game elements" setting is stored under its own key `open-role-academy.settings.v1`. It is a device preference, not progress, so it is not exported and never synced.
+  - A level-up needs the mastered level to rise above the competency state at the start of the check and above `seenLevels`. Only mastery checks trigger it.
+  - `fmt` (placeholder filling) moved into `src/i18n/index.ts` for new code; `AccountPanel` keeps its own copy.
+  - The dashboard progress line changed from "Targets reached: X / Y" to "X of Y targets reached" (en) / "X von Y Zielen erreicht" (de); the dashboard e2e assertion was adapted.
+- **Reason:** the flag must survive reloads and imports to make a level-up show once, and putting it in the state keeps one export file. The device setting belongs to the browser, and keeping it out of the state avoids sync changes (CLAUDE.md §2, §9). Comparing with the start of the check stops θ dips and recoveries from repeating a celebration and avoids a false level-up on a new device.
+- **Alternatives:** a separate localStorage key for the flags (lost on export/import, against §2 of the playbook); syncing flags and setting to accounts (owner decision and privacy update needed); version 2 of the state (a migration for one optional field); an SVG graph of prerequisites (less accessible, more code).
+
 ## 2026-12-19 — Design D2 home page: display order on the home page only, role cards not linked
 - Decision: the home page shows the core track first and then the roles in the CLAUDE.md §4.3 order, using a list in `src/lib/role-icons.ts`; `getRoles()` (alphabetical, used by onboarding and catalog) is not touched. Role cards are not links. Icons are Lucide (ISC), copied as inline path data. Summaries are clamped to 3 lines on the home page.
 - Reason: changing `getRoles()` would change the default role in onboarding (a behaviour change, forbidden for the design agent). Cards that look clickable but cannot preselect a role would mislead; a deep link needs a change in start or catalog (D6/D7).
