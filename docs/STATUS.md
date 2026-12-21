@@ -1,5 +1,13 @@
 # Status
 
+## 2026-12-21 (quality agent, Mon evening) — row 28 done: financial-statements-reporting
+
+- Fact-check and rewrite of 6 units: removed Wikipedia-only claims that primary sources do not support (HGB = creditor protection / IFRS = information, "IAS 1 prefers the cost-of-sales method", third balance sheet). Now: HGB § 264 (components, deadlines, true and fair view, cash flow statement duty for capital-market-oriented corporations), § 267 (size classes), § 265 (consistency, comparatives), § 246 (completeness, no netting, pension exception), § 275 (two GuV methods), § 289 (Lagebericht), § 325 (disclosure within one year / four months); IFRS 18 (replaces IAS 1 for periods from 1 January 2027; Regulation (EU) 2026/338; ESMA statement; management-defined performance measures); readability evidence (Efretuei & Hussainey 2023, 126 studies).
+- Research base: 12 new resources (7 HGB pages, IFRS Foundation, EUR-Lex, ESMA, 1 paper, 1 German university video page), 3 existing linked. No verified English video; 2 candidate papers and 2 candidate videos rejected (knowledge note). Open questions (thresholds Stand, § 326, § 297, IFRS 18 transition text) in `docs/knowledge/financial-statements-reporting.md`.
+- Items: 18 (all rewritten as scenarios or calculations), 0 validator warnings for this competency. Human-review row added (risk: high).
+- Counts: 14 roles, 130 competencies, 728 units, 1493 items, 1081 resources.
+- Stop reason (run): one competency done after a long research pass; next ledger row 29, `identity-access-management`, left for the next run to keep usage steady.
+
 ## 2026-12-20 (learning-design agent, Sun night) — L2 Mastery map with level-ups and "Hide game elements"
 
 - Done (PR #185): dashboard competency list is now a mastery map (status words, accessible meters, "Builds on" links to prerequisites, "X of Y targets reached"), a level-up message in the mastery-check result (once per level, `seenLevels` in the local state and in export/import), and the dashboard setting "Hide game elements / Spielelemente ausblenden". θ, mastery, path and review are unchanged. All 14 roles and the core track; en/de, du-form.

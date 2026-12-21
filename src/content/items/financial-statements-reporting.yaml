@@ -5,286 +5,430 @@ items:
     difficulty: 900
     type: single
     stem:
-      en: "The balance sheet shows assets of 20,000 and liabilities of 12,000. What is the equity?"
-      de: "Die Bilanz zeigt Vermögen von 20.000 und Schulden von 12.000. Wie hoch ist das Eigenkapital?"
+      en: "A small company's balance sheet shows assets of 20,000 and liabilities of 12,000. What is its equity?"
+      de: "Die Bilanz einer kleinen Firma zeigt Vermögen von 20.000 und Schulden von 12.000. Wie hoch ist das Eigenkapital?"
     options:
-      - en: "8,000"
-        de: "8.000"
+      - en: "32,000, because equity and liabilities are added to get the total"
+        de: "32.000, weil Eigenkapital und Schulden zur Summe addiert werden"
+        correct: false
+      - en: "8,000, the difference between assets and liabilities"
+        de: "8.000, die Differenz zwischen Vermögen und Schulden"
         correct: true
-      - en: "32,000"
-        de: "32.000"
+      - en: "12,000, the same as the liabilities"
+        de: "12.000, genauso viel wie die Schulden"
         correct: false
-      - en: "12,000"
-        de: "12.000"
-        correct: false
-      - en: "20,000"
-        de: "20.000"
+      - en: "20,000, the same as the assets"
+        de: "20.000, genauso viel wie das Vermögen"
         correct: false
     explanation:
-      en: "Equity is assets minus liabilities: 20,000 - 12,000 = 8,000."
-      de: "Eigenkapital ist Vermögen minus Schulden: 20.000 - 12.000 = 8.000."
-    source: https://en.wikipedia.org/wiki/Balance_sheet
+      en: "Equity is assets minus liabilities: 20,000 - 12,000 = 8,000. The other side of the balance sheet (equity plus liabilities) then adds up to the assets again: 8,000 + 12,000 = 20,000."
+      de: "Eigenkapital ist Vermögen minus Schulden: 20.000 - 12.000 = 8.000. Die andere Bilanzseite (Eigenkapital plus Schulden) ergibt dann wieder das Vermögen: 8.000 + 12.000 = 20.000."
+    source: https://openstax.org/books/principles-financial-accounting/pages/2-1-describe-the-income-statement-statement-of-owners-equity-balance-sheet-and-statement-of-cash-flows-and-how-they-interrelate
   - id: fsr-f-point-period
     level: foundation
     difficulty: 950
     type: single
     stem:
-      en: "Which statement correctly contrasts the balance sheet and the income statement?"
-      de: "Welche Aussage grenzt Bilanz und GuV richtig voneinander ab?"
+      en: "Your manager wants one statement showing what the company owned and owed on 31 December, and another showing how the year went. Which statements do you prepare?"
+      de: "Deine Chefin möchte eine Rechnung, die zeigt, was dem Unternehmen am 31. Dezember gehörte und was es schuldete, und eine zweite, die zeigt, wie das Jahr verlief. Welche Rechnungen erstellst du?"
     options:
-      - en: "The balance sheet is a snapshot at one date; the income statement covers a period"
-        de: "Die Bilanz ist eine Momentaufnahme zu einem Stichtag; die GuV umfasst einen Zeitraum"
+      - en: "Balance sheet for the first, income statement for the second"
+        de: "Bilanz für die erste, GuV für die zweite"
         correct: true
-      - en: "The balance sheet covers a period of flows; the income statement is a snapshot at the reporting date"
-        de: "Die Bilanz umfasst einen Zeitraum mit Bewegungen; die GuV ist eine Momentaufnahme zum Stichtag"
+      - en: "Income statement for the first, balance sheet for the second"
+        de: "GuV für die erste, Bilanz für die zweite"
         correct: false
-      - en: "Both show only a single date"
-        de: "Beide zeigen nur einen einzelnen Stichtag"
+      - en: "Two balance sheets, one at the start and one at the end of the year"
+        de: "Zwei Bilanzen, eine zu Jahresbeginn und eine zum Jahresende"
         correct: false
-      - en: "Both show only cash movements"
-        de: "Beide zeigen nur Zahlungsströme"
+      - en: "Two income statements, one for each half of the year"
+        de: "Zwei GuV, eine für jede Jahreshälfte"
         correct: false
     explanation:
-      en: "The balance sheet lists assets, liabilities and equity at a point in time, whereas the income statement shows revenue and expenses over a period."
-      de: "Die Bilanz zeigt Vermögen, Schulden und Eigenkapital zu einem Zeitpunkt, die GuV dagegen Erträge und Aufwendungen eines Zeitraums."
-    source: https://en.wikipedia.org/wiki/Financial_statement
-  - id: fsr-f-profit
+      en: "The balance sheet is a snapshot at one date (assets, liabilities, equity). The income statement covers a period (revenue and expenses)."
+      de: "Die Bilanz ist eine Momentaufnahme zu einem Stichtag (Vermögen, Schulden, Eigenkapital). Die GuV deckt einen Zeitraum ab (Erträge und Aufwendungen)."
+    source: https://openstax.org/books/principles-financial-accounting/pages/2-1-describe-the-income-statement-statement-of-owners-equity-balance-sheet-and-statement-of-cash-flows-and-how-they-interrelate
+  - id: fsr-f-profit-link
     level: foundation
     difficulty: 1000
     type: single
     stem:
-      en: "A company has revenue of 50,000 and expenses of 44,000 for the year. What does the income statement show?"
-      de: "Ein Unternehmen hat im Jahr Erträge von 50.000 und Aufwendungen von 44.000. Was zeigt die GuV?"
+      en: "A company starts the year with equity of 2,000. Revenue is 50,000, expenses are 44,000, and the owners make no contributions or withdrawals. What is equity at year end?"
+      de: "Ein Unternehmen beginnt das Jahr mit Eigenkapital von 2.000. Die Erträge betragen 50.000, die Aufwendungen 44.000; Einlagen oder Entnahmen gibt es nicht. Wie hoch ist das Eigenkapital am Jahresende?"
     options:
-      - en: "A profit of 6,000"
-        de: "Einen Gewinn von 6.000"
+      - en: "52,000, the opening equity plus the revenue"
+        de: "52.000, das Anfangseigenkapital plus die Erträge"
+        correct: false
+      - en: "6,000, the profit of the year"
+        de: "6.000, der Gewinn des Jahres"
+        correct: false
+      - en: "4,000, the profit minus the opening equity"
+        de: "4.000, der Gewinn minus das Anfangseigenkapital"
+        correct: false
+      - en: "8,000, the opening equity plus the profit"
+        de: "8.000, das Anfangseigenkapital plus der Gewinn"
         correct: true
-      - en: "A loss of 6,000"
-        de: "Einen Verlust von 6.000"
-        correct: false
-      - en: "A profit of 94,000"
-        de: "Einen Gewinn von 94.000"
-        correct: false
-      - en: "Equity of 6,000 at a single date"
-        de: "Ein Eigenkapital von 6.000 zu einem Stichtag"
-        correct: false
     explanation:
-      en: "Revenue minus expenses gives the profit: 50,000 - 44,000 = 6,000. A profit would turn into a loss only if expenses were higher."
-      de: "Erträge minus Aufwendungen ergeben den Gewinn: 50.000 - 44.000 = 6.000. Ein Verlust entstünde nur, wenn die Aufwendungen höher wären."
-    source: https://en.wikipedia.org/wiki/Income_statement
-  - id: fsr-f-link
+      en: "Profit is 50,000 - 44,000 = 6,000, and a profit adds to equity: 2,000 + 6,000 = 8,000. Revenue is not added directly, because expenses reduce equity as well."
+      de: "Der Gewinn beträgt 50.000 - 44.000 = 6.000, und ein Gewinn erhöht das Eigenkapital: 2.000 + 6.000 = 8.000. Die Erträge werden nicht direkt addiert, weil die Aufwendungen das Eigenkapital ebenfalls verringern."
+    source: https://www.gesetze-im-internet.de/hgb/__264.html
+  - id: fsr-f-components
     level: foundation
-    difficulty: 1040
+    difficulty: 1030
     type: single
     stem:
-      en: "How does a profit earned in the period connect the income statement to the balance sheet?"
-      de: "Wie verbindet ein Gewinn der Periode die GuV mit der Bilanz?"
+      en: "A colleague says the Lagebericht is \"the third part of the Jahresabschluss\" of your GmbH. Under § 264(1) HGB, what is correct?"
+      de: "Ein Kollege sagt, der Lagebericht sei \"der dritte Teil des Jahresabschlusses\" eurer GmbH. Was gilt nach § 264 Abs. 1 HGB?"
     options:
-      - en: "It increases equity (after any owner contributions and withdrawals)"
-        de: "Er erhöht das Eigenkapital (nach Einlagen und Entnahmen der Eigentümer)"
+      - en: "The Jahresabschluss is the balance sheet and the income statement, and the Anhang and Lagebericht are added"
+        de: "Der Jahresabschluss ist Bilanz und GuV, Anhang und Lagebericht kommen hinzu"
+        correct: false
+      - en: "The Jahresabschluss is balance sheet, income statement and Anhang as one unit; the Lagebericht is prepared in addition"
+        de: "Der Jahresabschluss besteht aus Bilanz, GuV und Anhang als Einheit; der Lagebericht wird zusätzlich aufgestellt"
         correct: true
-      - en: "It reduces liabilities by the same amount, because profit is used to repay debt first"
-        de: "Er verringert die Schulden um denselben Betrag, weil Gewinn zuerst zur Schuldentilgung dient"
+      - en: "The Jahresabschluss is balance sheet, income statement, Anhang and Lagebericht"
+        de: "Der Jahresabschluss besteht aus Bilanz, GuV, Anhang und Lagebericht"
         correct: false
-      - en: "It has no effect on the balance sheet"
-        de: "Er hat keine Auswirkung auf die Bilanz"
-        correct: false
-      - en: "It is shown as an asset called \"profit\""
-        de: "Er wird als Vermögensposten \"Gewinn\" ausgewiesen"
+      - en: "The Jahresabschluss is the balance sheet; the income statement and the Anhang are part of the Lagebericht"
+        de: "Der Jahresabschluss ist die Bilanz; GuV und Anhang sind Teil des Lageberichts"
         correct: false
     explanation:
-      en: "Comparing equity at the start and end of the year, allowing for contributions and withdrawals, gives the profit or loss; the income statement shows how it arose."
-      de: "Der Vergleich des Eigenkapitals am Anfang und Ende des Jahres ergibt unter Berücksichtigung von Einlagen und Entnahmen den Gewinn oder Verlust; die GuV zeigt, wie er entstand."
-    source: https://de.wikipedia.org/wiki/Bilanz
+      en: "For a corporation the Jahresabschluss is extended by an Anhang that forms a unit with the balance sheet and the income statement; the Lagebericht is prepared in addition and is not part of it."
+      de: "Bei einer Kapitalgesellschaft wird der Jahresabschluss um einen Anhang erweitert, der mit Bilanz und GuV eine Einheit bildet; der Lagebericht wird zusätzlich aufgestellt und ist nicht Teil davon."
+    source: https://www.gesetze-im-internet.de/hgb/__264.html
+  - id: fsr-f-netting
+    level: foundation
+    difficulty: 1050
+    type: single
+    stem:
+      en: "Your company has a receivable of 5,000 from a customer who is also a supplier owed 3,000. A colleague suggests showing a net receivable of 2,000 to keep the balance sheet short. What does § 246(2) HGB require?"
+      de: "Euer Unternehmen hat eine Forderung von 5.000 gegen einen Kunden, der zugleich Lieferant ist und dem ihr 3.000 schuldet. Ein Kollege schlägt vor, eine Nettoforderung von 2.000 zu zeigen, um die Bilanz kurz zu halten. Was verlangt § 246 Abs. 2 HGB?"
+    options:
+      - en: "Show the receivable of 5,000 and the payable of 3,000 separately"
+        de: "Die Forderung von 5.000 und die Verbindlichkeit von 3.000 getrennt zeigen"
+        correct: true
+      - en: "Show the net amount of 2,000, because both items involve the same business partner"
+        de: "Den Saldo von 2.000 zeigen, weil beide Posten denselben Geschäftspartner betreffen"
+        correct: false
+      - en: "Show only the receivable of 5,000 and mention the payable in the Anhang"
+        de: "Nur die Forderung von 5.000 zeigen und die Verbindlichkeit im Anhang erwähnen"
+        correct: false
+      - en: "Show the net amount if the customer agrees to the netting in writing"
+        de: "Den Saldo zeigen, wenn der Kunde der Verrechnung schriftlich zustimmt"
+        correct: false
+    explanation:
+      en: "Assets are not set off against liabilities (§ 246(2) sentence 1 HGB). Both items appear in full. The law makes an exception only for pension-type assets that are shielded from other creditors, which is not the case here."
+      de: "Posten der Aktivseite werden nicht mit Posten der Passivseite verrechnet (§ 246 Abs. 2 Satz 1 HGB). Beide Posten erscheinen in voller Höhe. Eine Ausnahme sieht das Gesetz nur für Vermögen zur Altersversorgung vor, das dem Zugriff anderer Gläubiger entzogen ist; das liegt hier nicht vor."
+    source: https://www.gesetze-im-internet.de/hgb/__246.html
   - id: fsr-p-cf-groups
     level: practitioner
     difficulty: 1150
     type: single
     stem:
-      en: "Into which three groups does a cash flow statement divide cash movements?"
-      de: "In welche drei Gruppen gliedert eine Kapitalflussrechnung die Zahlungsströme?"
+      en: "A cash flow statement shows a repayment of a bank loan of 2,000. In which group does it belong?"
+      de: "Eine Kapitalflussrechnung zeigt die Tilgung eines Bankdarlehens von 2.000. In welche Gruppe gehört sie?"
     options:
-      - en: "Operating, investing and financing activities"
-        de: "Laufende Geschäftstätigkeit, Investitionstätigkeit und Finanzierungstätigkeit"
+      - en: "Operating activities, because it is a regular payment"
+        de: "Laufende Geschäftstätigkeit, weil es eine regelmäßige Zahlung ist"
+        correct: false
+      - en: "Investing activities, because the loan paid for equipment"
+        de: "Investitionstätigkeit, weil das Darlehen eine Maschine finanzierte"
+        correct: false
+      - en: "Financing activities"
+        de: "Finanzierungstätigkeit"
         correct: true
-      - en: "Current assets, fixed assets and liabilities, as in the balance sheet"
-        de: "Umlaufvermögen, Anlagevermögen und Schulden wie in der Bilanz"
-        correct: false
-      - en: "Revenue, expenses and profit"
-        de: "Erträge, Aufwendungen und Gewinn"
-        correct: false
-      - en: "Current, prior and future periods"
-        de: "Laufende Periode, Vorperiode und Folgeperiode"
+      - en: "None, because a repayment does not move cash"
+        de: "Keine, weil eine Tilgung keine Zahlungsmittel bewegt"
         correct: false
     explanation:
-      en: "The cash flow statement breaks cash movements into operating, investing and financing activities."
-      de: "Die Kapitalflussrechnung gliedert Zahlungsströme in laufende, Investitions- und Finanzierungstätigkeit."
-    source: https://en.wikipedia.org/wiki/Cash_flow_statement
+      en: "Repaying borrowed money is a financing activity; borrowing is as well. Operating activities cover the regular business, investing covers long-term assets."
+      de: "Die Rückzahlung geliehenen Geldes ist Finanzierungstätigkeit, die Aufnahme ebenso. Die laufende Geschäftstätigkeit umfasst das reguläre Geschäft, die Investitionstätigkeit langfristige Vermögenswerte."
+    source: https://openstax.org/books/principles-financial-accounting/pages/2-1-describe-the-income-statement-statement-of-owners-equity-balance-sheet-and-statement-of-cash-flows-and-how-they-interrelate
   - id: fsr-p-cf-tieout
     level: practitioner
     difficulty: 1220
     type: single
     stem:
-      en: "A cash flow statement starts with cash of 3,000, shows operating +9,000, investing -6,000 and financing -2,000. Which cash figure must the balance sheet show?"
+      en: "A cash flow statement starts with cash of 3,000 and shows operating +9,000, investing -6,000 and financing -2,000. Which cash figure must the balance sheet show?"
       de: "Eine Kapitalflussrechnung beginnt mit Zahlungsmitteln von 3.000 und zeigt laufend +9.000, Investition -6.000 und Finanzierung -2.000. Welchen Zahlungsmittelbestand muss die Bilanz zeigen?"
     options:
-      - en: "4,000"
-        de: "4.000"
+      - en: "6,000, the sum of operating and investing"
+        de: "6.000, die Summe aus laufender Tätigkeit und Investition"
+        correct: false
+      - en: "3,000, the opening cash"
+        de: "3.000, der Anfangsbestand"
+        correct: false
+      - en: "10,000, the sum of the three groups plus the opening cash"
+        de: "10.000, die Summe der drei Gruppen plus Anfangsbestand"
+        correct: false
+      - en: "4,000, the opening cash plus the net change"
+        de: "4.000, der Anfangsbestand plus die Veränderung"
         correct: true
-      - en: "6,000"
-        de: "6.000"
-        correct: false
-      - en: "3,000"
-        de: "3.000"
-        correct: false
-      - en: "10,000"
-        de: "10.000"
-        correct: false
     explanation:
-      en: "3,000 + 9,000 - 6,000 - 2,000 = 4,000. The cash flow statement must end at the cash figure on the balance sheet."
-      de: "3.000 + 9.000 - 6.000 - 2.000 = 4.000. Die Kapitalflussrechnung muss beim Zahlungsmittelbestand der Bilanz enden."
-    source: https://en.wikipedia.org/wiki/Cash_flow_statement
-  - id: fsr-p-hgb-ifrs
+      en: "3,000 + 9,000 - 6,000 - 2,000 = 4,000. The cash flow statement ends at the cash figure on the balance sheet; a difference points to an error."
+      de: "3.000 + 9.000 - 6.000 - 2.000 = 4.000. Die Kapitalflussrechnung endet beim Zahlungsmittelbestand der Bilanz; eine Differenz deutet auf einen Fehler hin."
+    source: https://openstax.org/books/principles-financial-accounting/pages/2-1-describe-the-income-statement-statement-of-owners-equity-balance-sheet-and-statement-of-cash-flows-and-how-they-interrelate
+  - id: fsr-p-size
     level: practitioner
-    difficulty: 1280
+    difficulty: 1250
     type: single
     stem:
-      en: "According to the cited sources, what is the main difference in purpose between traditional German HGB statements and IFRS statements?"
-      de: "Was ist laut den zitierten Quellen der wesentliche Zweckunterschied zwischen traditionellen HGB-Abschlüssen und IFRS-Abschlüssen?"
+      en: "A GmbH had total assets of 8,000,000 euro, revenue of 14,000,000 euro and an average of 45 employees in both of the last two years. Which size class applies under § 267 HGB?"
+      de: "Eine GmbH hatte in den letzten beiden Jahren jeweils eine Bilanzsumme von 8.000.000 Euro, Umsatzerlöse von 14.000.000 Euro und durchschnittlich 45 Arbeitnehmer. Welche Größenklasse gilt nach § 267 HGB?"
     options:
-      - en: "HGB emphasises creditor protection; IFRS serves an information function for capital-market users"
-        de: "Das HGB betont den Gläubigerschutz; IFRS dienen der Information von Adressaten wie Kapitalmarktinvestoren"
+      - en: "Medium-sized, because total assets exceed 7,500,000 euro"
+        de: "Mittelgroß, weil die Bilanzsumme 7.500.000 Euro überschreitet"
+        correct: false
+      - en: "Small, because it exceeds at most one of the three limits"
+        de: "Klein, weil sie höchstens eine der drei Grenzen überschreitet"
         correct: true
-      - en: "HGB serves mainly investors and the capital market; IFRS serves mainly the tax authorities and creditors"
-        de: "Das HGB dient vor allem Investoren und dem Kapitalmarkt; IFRS dienen vor allem Finanzbehörden und Gläubigern"
+      - en: "Large, because it exceeds a limit in two consecutive years"
+        de: "Groß, weil sie in zwei aufeinanderfolgenden Jahren eine Grenze überschreitet"
         correct: false
-      - en: "There is no difference in purpose"
-        de: "Es gibt keinen Zweckunterschied"
-        correct: false
-      - en: "IFRS aims at creditor protection; HGB has no purpose"
-        de: "IFRS bezwecken Gläubigerschutz; das HGB hat keinen Zweck"
+      - en: "It depends on the number of employees alone"
+        de: "Das hängt allein von der Zahl der Arbeitnehmer ab"
         correct: false
     explanation:
-      en: "The cited articles describe HGB accounting as aimed mainly at creditor protection under the prudence principle, and IFRS as aimed at informing users."
-      de: "Die zitierten Artikel beschreiben die Rechnungslegung nach HGB als vorwiegend am Gläubigerschutz (Vorsichtsprinzip) ausgerichtet und IFRS als auf Information der Adressaten ausgerichtet."
-    source: https://de.wikipedia.org/wiki/International_Financial_Reporting_Standards
+      en: "A corporation is small if it does not exceed at least two of the three limits (7,500,000 euro total assets, 15,000,000 euro revenue, 50 employees). Here only total assets are above the limit, so revenue and employees are both below it."
+      de: "Eine Kapitalgesellschaft ist klein, wenn sie mindestens zwei der drei Grenzen nicht überschreitet (7.500.000 Euro Bilanzsumme, 15.000.000 Euro Umsatzerlöse, 50 Arbeitnehmer). Hier liegt nur die Bilanzsumme über der Grenze, Umsatz und Arbeitnehmer liegen beide darunter."
+    source: https://www.gesetze-im-internet.de/hgb/__267.html
+  - id: fsr-p-deadline
+    level: practitioner
+    difficulty: 1300
+    type: single
+    stem:
+      en: "A medium-sized GmbH has the calendar year as its financial year. By when are the Jahresabschluss and Lagebericht for 2026 to be prepared under § 264(1) HGB?"
+      de: "Eine mittelgroße GmbH hat das Kalenderjahr als Geschäftsjahr. Bis wann sind Jahresabschluss und Lagebericht für 2026 nach § 264 Abs. 1 HGB aufzustellen?"
+    options:
+      - en: "30 June 2027, six months after the year end"
+        de: "30. Juni 2027, sechs Monate nach dem Jahresende"
+        correct: false
+      - en: "31 March 2027, within the first three months"
+        de: "31. März 2027, in den ersten drei Monaten"
+        correct: true
+      - en: "31 December 2027, one year after the year end"
+        de: "31. Dezember 2027, ein Jahr nach dem Jahresende"
+        correct: false
+      - en: "31 January 2027, within the first month"
+        de: "31. Januar 2027, im ersten Monat"
+        correct: false
+    explanation:
+      en: "Preparation is due in the first three months of the following financial year. Six months is possible only for small corporations, and one year is the outer limit for disclosure (§ 325 HGB), not for preparation."
+      de: "Die Aufstellung ist in den ersten drei Monaten des folgenden Geschäftsjahres fällig. Sechs Monate sind nur für kleine Kapitalgesellschaften möglich, und ein Jahr ist die Höchstfrist für die Offenlegung (§ 325 HGB), nicht für die Aufstellung."
+    source: https://www.gesetze-im-internet.de/hgb/__264.html
   - id: fsr-p-lagebericht
     level: practitioner
-    difficulty: 1340
+    difficulty: 1320
     type: single
     stem:
-      en: "Under the HGB, how does the management report (Lagebericht) relate to the annual financial statements?"
-      de: "Wie steht der Lagebericht nach HGB zum Jahresabschluss?"
+      en: "A bank asks a small GmbH for its \"complete annual report including a Lagebericht\". What does § 264(1) HGB say about the company's own duty?"
+      de: "Eine Bank verlangt von einer kleinen GmbH den \"vollständigen Jahresbericht einschließlich Lagebericht\". Was sagt § 264 Abs. 1 HGB zur Pflicht des Unternehmens selbst?"
     options:
-      - en: "It accompanies the Jahresabschluss of medium-sized and large corporations but is not part of it"
-        de: "Er begleitet den Jahresabschluss mittelgroßer und großer Kapitalgesellschaften, ist aber nicht Teil davon"
+      - en: "Small corporations need not prepare a Lagebericht; the bank can still request one by contract"
+        de: "Kleine Kapitalgesellschaften brauchen keinen Lagebericht aufzustellen; die Bank kann ihn trotzdem vertraglich verlangen"
         correct: true
-      - en: "It is the first component of the Jahresabschluss and must be prepared by every company, whatever its size"
-        de: "Er ist der erste Bestandteil des Jahresabschlusses und von jedem Unternehmen unabhängig von der Größe aufzustellen"
+      - en: "A Lagebericht is part of the Jahresabschluss, so the company has to prepare it"
+        de: "Der Lagebericht ist Teil des Jahresabschlusses, also muss das Unternehmen ihn aufstellen"
         correct: false
-      - en: "It replaces the balance sheet"
-        de: "Er ersetzt die Bilanz"
+      - en: "The company must prepare it, but may publish it later than the balance sheet"
+        de: "Das Unternehmen muss ihn aufstellen, darf ihn aber später als die Bilanz veröffentlichen"
         correct: false
-      - en: "It is only required for sole traders"
-        de: "Er ist nur für Einzelunternehmer vorgeschrieben"
+      - en: "The company must prepare it whenever a bank is among its creditors"
+        de: "Das Unternehmen muss ihn aufstellen, sobald eine Bank zu seinen Gläubigern zählt"
         correct: false
     explanation:
-      en: "The Lagebericht describes business course, results, situation, risks and outlook, and is prepared together with the Jahresabschluss without being a component of it."
-      de: "Der Lagebericht stellt Geschäftsverlauf, Ergebnis, Lage, Risiken und Ausblick dar und wird zusammen mit dem Jahresabschluss erstellt, ohne dessen Bestandteil zu sein."
-    source: https://de.wikipedia.org/wiki/Lagebericht
-  - id: fsr-a-offset
+      en: "Small corporations (§ 267(1) HGB) need not prepare a Lagebericht (§ 264(1) sentence 4). That is a legal minimum: a lender can ask for more in a loan agreement, and the Lagebericht is not part of the Jahresabschluss anyway."
+      de: "Kleine Kapitalgesellschaften (§ 267 Abs. 1 HGB) brauchen keinen Lagebericht aufzustellen (§ 264 Abs. 1 Satz 4). Das ist ein gesetzliches Minimum: Ein Kreditgeber kann im Darlehensvertrag mehr verlangen, und der Lagebericht ist ohnehin nicht Teil des Jahresabschlusses."
+    source: https://www.gesetze-im-internet.de/hgb/__264.html
+  - id: fsr-p-ifrs18
+    level: practitioner
+    difficulty: 1350
+    type: single
+    stem:
+      en: "An IFRS group with a calendar financial year plans its 2027 report. What applies to IFRS 18 in the EU?"
+      de: "Ein IFRS-Konzern mit Kalenderjahr plant seinen Bericht für 2027. Was gilt in der EU für IFRS 18?"
+    options:
+      - en: "It applies from the 2028 report, and 2026 comparatives stay unchanged"
+        de: "Er gilt ab dem Bericht 2028, und die Vergleichszahlen 2026 bleiben unverändert"
+        correct: false
+      - en: "It applies to HGB single-entity statements from 2027 as well"
+        de: "Er gilt ab 2027 auch für HGB-Einzelabschlüsse"
+        correct: false
+      - en: "It applies at the latest from the 2027 financial year, with 2026 comparatives restated"
+        de: "Er gilt spätestens ab dem Geschäftsjahr 2027, die Vergleichszahlen 2026 werden angepasst"
+        correct: true
+      - en: "It is optional in the EU until the Commission sets a date"
+        de: "Er ist in der EU freiwillig, bis die Kommission ein Datum festlegt"
+        correct: false
+    explanation:
+      en: "Regulation (EU) 2026/338 requires application at the latest from the first financial year beginning on or after 1 January 2027, and IFRS 18 is applied retrospectively, so comparatives are restated. It is part of IFRS, not of the HGB."
+      de: "Die Verordnung (EU) 2026/338 verlangt die Anwendung spätestens ab dem ersten Geschäftsjahr, das am oder nach dem 1. Januar 2027 beginnt, und IFRS 18 ist rückwirkend anzuwenden, die Vergleichszahlen werden also angepasst. Er gehört zu den IFRS, nicht zum HGB."
+    source: https://www.esma.europa.eu/sites/default/files/2026-02/ESMA32-193237008-9180_Public_Statement_IFRS_18.pdf
+  - id: fsr-a-comparatives
     level: advanced
     difficulty: 1480
     type: single
     stem:
-      en: "A preparer wants to net a receivable against a payable of the same counterparty to make the balance sheet shorter. Under IFRS, as stated in the cited article, what applies?"
-      de: "Eine erstellende Person möchte eine Forderung gegen eine Verbindlichkeit desselben Geschäftspartners verrechnen, um die Bilanz zu verkürzen. Was gilt nach IFRS laut dem zitierten Artikel?"
+      en: "This year you moved 1,000 of rent from \"other operating expenses\" to a new line. The prior-year column still shows the old layout. Under § 265(2) HGB, what do you do?"
+      de: "In diesem Jahr hast du 1.000 Miete aus \"sonstige betriebliche Aufwendungen\" in einen neuen Posten verschoben. Die Vorjahresspalte zeigt noch die alte Gliederung. Was tust du nach § 265 Abs. 2 HGB?"
     options:
-      - en: "Offsetting is generally forbidden unless a standard specifically requires it"
-        de: "Verrechnung ist grundsätzlich verboten, es sei denn, ein Standard verlangt sie ausdrücklich"
+      - en: "Leave the prior year as it is without a remark, since those figures were already approved"
+        de: "Das Vorjahr ohne Hinweis lassen, weil diese Zahlen bereits festgestellt wurden"
+        correct: false
+      - en: "Adjust the prior-year amounts quietly so the columns look consistent"
+        de: "Die Vorjahresbeträge unauffällig anpassen, damit die Spalten einheitlich aussehen"
+        correct: false
+      - en: "State and explain in the Anhang that amounts are not comparable, or that the prior year was adjusted"
+        de: "Im Anhang angeben und erläutern, dass die Beträge nicht vergleichbar sind oder das Vorjahr angepasst wurde"
         correct: true
-      - en: "Offsetting is always required"
-        de: "Verrechnung ist immer vorgeschrieben"
-        correct: false
-      - en: "Offsetting is allowed whenever the same counterparty is involved, since the net position is what matters"
-        de: "Verrechnung ist immer erlaubt, wenn dieselbe Gegenpartei beteiligt ist, da es auf die Nettoposition ankommt"
-        correct: false
-      - en: "Offsetting is only allowed in the notes"
-        de: "Verrechnung ist nur im Anhang erlaubt"
+      - en: "Explain the change in the Lagebericht instead, because it is a matter of presentation"
+        de: "Die Änderung stattdessen im Lagebericht erläutern, weil es um die Darstellung geht"
         correct: false
     explanation:
-      en: "The article states that offsetting is generally forbidden in IFRS, with exceptions where particular standards require it. Presentation must not be tidied by netting."
-      de: "Der Artikel nennt, dass Verrechnung nach IFRS grundsätzlich verboten ist, mit Ausnahmen, wo einzelne Standards sie verlangen. Die Darstellung darf nicht durch Saldierung verschönert werden."
-    source: https://en.wikipedia.org/wiki/International_Financial_Reporting_Standards
-  - id: fsr-a-reclass
+      en: "Either way, the reader must be told: if prior-year amounts are not comparable, or if they are adjusted, that is stated and explained in the Anhang (§ 265(2) HGB). Silence in either direction misleads, and the Lagebericht is not the place the law names for it."
+      de: "In beiden Fällen muss der Leser es erfahren: Sind Vorjahresbeträge nicht vergleichbar oder werden sie angepasst, ist das im Anhang anzugeben und zu erläutern (§ 265 Abs. 2 HGB). Schweigen führt in beiden Richtungen in die Irre, und der Lagebericht ist nicht die Stelle, die das Gesetz dafür nennt."
+    source: https://www.gesetze-im-internet.de/hgb/__265.html
+  - id: fsr-a-pension-netting
     level: advanced
-    difficulty: 1540
+    difficulty: 1530
     type: single
     stem:
-      en: "Before commenting that an expense line grew sharply, you learn that 1,000 was reclassified into that line this year. What should you do?"
-      de: "Bevor du kommentierst, dass ein Aufwandsposten stark gestiegen ist, erfährst du, dass in diesem Jahr 1.000 in diesen Posten umgegliedert wurden. Was tust du?"
+      en: "A GmbH holds securities that no creditor other than the pension beneficiaries can reach and that serve only to settle its pension obligations. The finance manager wants to show assets and obligations gross, \"for transparency\". What does § 246(2) HGB provide?"
+      de: "Eine GmbH hält Wertpapiere, auf die nur die Versorgungsberechtigten zugreifen können und die ausschließlich der Erfüllung ihrer Pensionsverpflichtungen dienen. Der Finanzleiter will Vermögen und Verpflichtungen \"der Transparenz halber\" brutto zeigen. Was bestimmt § 246 Abs. 2 HGB?"
     options:
-      - en: "Restate or flag the prior-year figure so the comparison is like for like, and say so"
-        de: "Den Vorjahreswert anpassen oder kennzeichnen, damit der Vergleich auf gleicher Grundlage steht, und das benennen"
+      - en: "Gross presentation is mandatory, because netting is banned for assets and liabilities"
+        de: "Der Bruttoausweis ist zwingend, weil Verrechnung von Vermögen und Schulden verboten ist"
+        correct: false
+      - en: "The assets are netted with the obligations; this is a mandatory exception to the ban"
+        de: "Die Vermögensgegenstände werden mit den Verpflichtungen verrechnet; das ist eine zwingende Ausnahme vom Verbot"
         correct: true
-      - en: "Compare with the old prior-year figure as published, since published numbers must never be touched"
-        de: "Mit dem veröffentlichten alten Vorjahreswert vergleichen, da veröffentlichte Zahlen nie angetastet werden dürfen"
+      - en: "Netting is optional if the Anhang explains the choice"
+        de: "Die Verrechnung ist freiwillig, wenn der Anhang die Wahl erläutert"
         correct: false
-      - en: "Delete the prior-year column"
-        de: "Die Vorjahresspalte löschen"
-        correct: false
-      - en: "Explain the growth as better business performance"
-        de: "Das Wachstum als bessere Geschäftsentwicklung erklären"
+      - en: "Netting applies to every asset that is intended to cover liabilities"
+        de: "Die Verrechnung gilt für jeden Vermögensgegenstand, der Schulden decken soll"
         correct: false
     explanation:
-      en: "Comparability needs the same basis in both periods. IFRS requires comparative information and, for reclassifications, an additional balance sheet; whatever the framework, a reclassified item must be flagged."
-      de: "Vergleichbarkeit braucht dieselbe Grundlage in beiden Perioden. IFRS verlangt Vergleichsinformationen und bei Umgliederungen eine zusätzliche Bilanz; unabhängig vom Rahmen muss ein umgegliederter Posten kenntlich gemacht werden."
-    source: https://en.wikipedia.org/wiki/International_Financial_Reporting_Standards
-  - id: fsr-a-format
+      en: "The ban on netting has one exception: assets shielded from all other creditors that serve only to settle pension or comparable long-term obligations are netted with them (§ 246(2) sentence 2 HGB). It is not optional, and it does not extend to assets that are merely earmarked."
+      de: "Das Verrechnungsverbot hat eine Ausnahme: Vermögen, das dem Zugriff aller übrigen Gläubiger entzogen ist und ausschließlich der Erfüllung von Altersversorgungs- oder vergleichbaren langfristigen Verpflichtungen dient, wird mit diesen verrechnet (§ 246 Abs. 2 Satz 2 HGB). Sie ist nicht freiwillig und gilt nicht für Vermögen, das nur vorgemerkt ist."
+    source: https://www.gesetze-im-internet.de/hgb/__246.html
+  - id: fsr-a-method-switch
     level: advanced
-    difficulty: 1600
+    difficulty: 1560
     type: single
     stem:
-      en: "The income statement was presented in report form last year. According to the cited German article, what applies to changing the format?"
-      de: "Die GuV wurde im Vorjahr in Staffelform dargestellt. Was gilt laut dem zitierten deutschen Artikel für einen Wechsel der Form?"
+      en: "A controller proposes switching the income statement from the Gesamtkostenverfahren to the Umsatzkostenverfahren because both are permitted by § 275(1) HGB. What should you point out?"
+      de: "Ein Controller schlägt vor, die GuV vom Gesamtkostenverfahren auf das Umsatzkostenverfahren umzustellen, weil § 275 Abs. 1 HGB beide zulässt. Worauf weist du hin?"
     options:
-      - en: "The chosen format generally has to be kept; deviations must be justified in the Anhang"
-        de: "Die gewählte Form muss in der Regel beibehalten werden; Abweichungen sind im Anhang zu begründen"
+      - en: "Nothing, since the choice between the two methods is free every year"
+        de: "Auf nichts, da die Wahl zwischen den Verfahren jedes Jahr frei ist"
+        correct: false
+      - en: "The change needs exceptional circumstances and an explanation in the Anhang (§ 265(1) HGB)"
+        de: "Die Änderung braucht besondere Umstände und eine Erläuterung im Anhang (§ 265 Abs. 1 HGB)"
         correct: true
-      - en: "The format may change freely each year without explanation"
-        de: "Die Form darf jedes Jahr ohne Erklärung frei wechseln"
+      - en: "The change is allowed only for large corporations"
+        de: "Die Änderung ist nur für große Kapitalgesellschaften zulässig"
         correct: false
-      - en: "Deviations must be explained only in the management report"
-        de: "Abweichungen sind nur im Lagebericht zu erklären"
-        correct: false
-      - en: "The format is irrelevant for comparability"
-        de: "Die Form ist für die Vergleichbarkeit unerheblich"
+      - en: "The change is permitted if prior-year figures are deleted"
+        de: "Die Änderung ist zulässig, wenn die Vorjahreszahlen gestrichen werden"
         correct: false
     explanation:
-      en: "The article states that the form once chosen generally must be retained and deviations explained in the Anhang. This protects comparability between periods."
-      de: "Der Artikel nennt, dass die einmal gewählte Form in der Regel beizubehalten ist und Abweichungen im Anhang zu erläutern sind. Das schützt die Vergleichbarkeit der Perioden."
-    source: https://de.wikipedia.org/wiki/Gewinn-_und_Verlustrechnung
-  - id: fsr-a-limits
+      en: "Both methods are permitted, but § 275(1) does not say the choice may change each year. The presentation is to be kept unless exceptional circumstances require a deviation, which is stated and justified in the Anhang (§ 265(1) HGB). Prior-year figures are needed (§ 265(2))."
+      de: "Beide Verfahren sind zulässig, doch § 275 Abs. 1 sagt nicht, dass die Wahl jährlich wechseln darf. Die Darstellung ist beizubehalten, soweit nicht besondere Umstände eine Abweichung erfordern; sie wird im Anhang angegeben und begründet (§ 265 Abs. 1 HGB). Vorjahreszahlen sind nötig (§ 265 Abs. 2)."
+    source: https://www.gesetze-im-internet.de/hgb/__265.html
+  - id: fsr-a-forecast
     level: advanced
-    difficulty: 1650
+    difficulty: 1590
     type: single
     stem:
-      en: "Which statement about the limits of financial statements fits the cited Financial statement article?"
-      de: "Welche Aussage zu den Grenzen von Abschlüssen passt zum zitierten Artikel Financial statement?"
+      en: "A draft Lagebericht says only: \"We expect revenue to grow by 8 %.\" What does § 289(1) HGB ask you to add?"
+      de: "Ein Lageberichtsentwurf sagt nur: \"Wir erwarten ein Umsatzwachstum von 8 %.\" Was musst du nach § 289 Abs. 1 HGB ergänzen?"
     options:
-      - en: "They give objective information about the past period but are not a direct measure of any reader's individual goals"
-        de: "Sie liefern objektive Informationen über die vergangene Periode, messen aber nicht unmittelbar die individuellen Ziele der Lesenden"
+      - en: "The forecast period in months, since a forecast without a period cannot be assessed"
+        de: "Den Prognosezeitraum in Monaten, da eine Prognose ohne Zeitraum nicht beurteilbar ist"
+        correct: false
+      - en: "Nothing, since forecasts are voluntary and need no support"
+        de: "Nichts, da Prognosen freiwillig sind und keiner Begründung bedürfen"
+        correct: false
+      - en: "A reference to the audit opinion, which confirms the forecast"
+        de: "Einen Verweis auf den Bestätigungsvermerk, der die Prognose bestätigt"
+        correct: false
+      - en: "The main opportunities and risks and the assumptions behind the forecast"
+        de: "Die wesentlichen Chancen und Risiken und die der Prognose zugrunde liegenden Annahmen"
         correct: true
-      - en: "They reliably predict next year's profit"
-        de: "Sie sagen den Gewinn des nächsten Jahres verlässlich voraus"
+    explanation:
+      en: "The Lagebericht must assess the expected development with its main opportunities and risks and state the assumptions it rests on (§ 289(1) sentence 4 HGB). A bare number gives the reader nothing to test."
+      de: "Der Lagebericht muss die voraussichtliche Entwicklung mit ihren wesentlichen Chancen und Risiken beurteilen und die zugrunde liegenden Annahmen angeben (§ 289 Abs. 1 Satz 4 HGB). Eine nackte Zahl gibt den Lesenden nichts zum Prüfen."
+    source: https://www.gesetze-im-internet.de/hgb/__289.html
+  - id: fsr-a-mpm
+    level: advanced
+    difficulty: 1610
+    type: single
+    stem:
+      en: "An IFRS-reporting company presents \"adjusted operating profit\" in its public communications; the measure is not an IFRS subtotal. Which disclosure does IFRS 18 require, per the ESMA statement?"
+      de: "Ein nach IFRS berichtendes Unternehmen nennt in seinen öffentlichen Mitteilungen ein \"bereinigtes operatives Ergebnis\"; die Kennzahl ist keine IFRS-Zwischensumme. Welche Angabe verlangt IFRS 18 laut ESMA?"
+    options:
+      - en: "A footnote with the label of the measure, because the IFRS subtotals are shown anyway"
+        de: "Eine Fußnote mit der Bezeichnung der Kennzahl, da die IFRS-Zwischensummen ohnehin gezeigt werden"
         correct: false
-      - en: "They are identical under every accounting framework"
-        de: "Sie sind unter jedem Rechnungslegungsrahmen identisch"
+      - en: "A note with description, calculation, reconciliation to the nearest IFRS subtotal and a comparability statement"
+        de: "Eine Anhangsangabe mit Beschreibung, Berechnung, Überleitung auf die nächste IFRS-Zwischensumme und einem Hinweis zur Vergleichbarkeit"
+        correct: true
+      - en: "An auditor's confirmation that the measure is comparable with those of other issuers"
+        de: "Die Bestätigung des Abschlussprüfers, dass die Kennzahl mit denen anderer Emittenten vergleichbar ist"
         correct: false
-      - en: "They make a review before release unnecessary"
-        de: "Sie machen eine Prüfung vor der Freigabe überflüssig"
+      - en: "No disclosure, as long as the word \"adjusted\" is in the label"
+        de: "Keine Angabe, solange das Wort \"bereinigt\" in der Bezeichnung steht"
         correct: false
     explanation:
-      en: "The article says statements provide objective information about the reporting period and are better protected against manipulation than forward-looking calculations, without directly measuring individual goal achievement."
-      de: "Der Artikel sagt, dass Abschlüsse objektive Informationen über die Berichtsperiode liefern und besser gegen Manipulation geschützt sind als zukunftsbezogene Rechnungen, ohne die Zielerreichung Einzelner unmittelbar zu messen."
-    source: https://en.wikipedia.org/wiki/Financial_statement
+      en: "ESMA summarises one note per measure: why it is useful, how it is calculated, a reconciliation to the most directly comparable IFRS subtotal including tax and non-controlling-interest effects, and a statement that it reflects management's view and is not necessarily comparable. A label alone does not replace this."
+      de: "ESMA fasst eine Angabe je Kennzahl zusammen: Nutzen, Berechnung, Überleitung auf die direkt vergleichbare IFRS-Zwischensumme einschließlich Steuer- und Minderheitseffekten und ein Hinweis, dass sie die Sicht des Managements spiegelt und nicht zwingend vergleichbar ist. Eine Bezeichnung allein ersetzt das nicht."
+    source: https://www.esma.europa.eu/sites/default/files/2026-02/ESMA32-193237008-9180_Public_Statement_IFRS_18.pdf
+  - id: fsr-a-fog
+    level: advanced
+    difficulty: 1640
+    type: single
+    stem:
+      en: "A reviewer finds a Fog index of 20 in a management report and concludes that the board is hiding bad news. How do you judge this, based on the 2023 systematic review of Fog index studies?"
+      de: "Eine Prüferin findet in einem Lagebericht einen Fog-Index von 20 und schließt, der Vorstand verschleiere schlechte Nachrichten. Wie beurteilst du das nach dem systematischen Review von 2023 zu Fog-Index-Studien?"
+    options:
+      - en: "The score proves obfuscation, because the index was designed to detect intent"
+        de: "Der Wert beweist Verschleierung, weil der Index dafür entwickelt wurde, Absicht zu erkennen"
+        correct: false
+      - en: "The score cannot show intent, since difficult text can also reflect a complex business"
+        de: "Der Wert kann keine Absicht zeigen, da schwierige Texte auch ein komplexes Geschäft spiegeln können"
+        correct: true
+      - en: "The score is meaningless for finance texts and should be ignored"
+        de: "Der Wert ist für Finanztexte bedeutungslos und sollte ignoriert werden"
+        correct: false
+      - en: "The score is reliable once the report has more than 50 pages"
+        de: "Der Wert ist verlässlich, sobald der Bericht mehr als 50 Seiten hat"
+        correct: false
+    explanation:
+      en: "The review (126 studies) says the main challenge is separating real business complexity from deliberate obfuscation, so a high score is a prompt for a closer look, not proof of intent. It does not call the index meaningless either."
+      de: "Der Review (126 Studien) nennt als Hauptschwierigkeit, echte Komplexität des Geschäfts von absichtlicher Verschleierung zu trennen; ein hoher Wert ist also ein Anlass zum genaueren Hinsehen, kein Beweis für Absicht. Er nennt den Index auch nicht bedeutungslos."
+    source: https://research.bangor.ac.uk/portal/files/71383278/The_Fog_Index_in_Accounting_Research_Contributions_and_Challenges.pdf
+  - id: fsr-a-disclosure
+    level: advanced
+    difficulty: 1500
+    type: single
+    stem:
+      en: "A GmbH that is not capital-market-oriented has the balance sheet date 31 December 2026. By when must the adopted statements be disclosed under § 325 HGB?"
+      de: "Eine GmbH, die nicht kapitalmarktorientiert ist, hat den Abschlussstichtag 31. Dezember 2026. Bis wann ist der festgestellte Abschluss nach § 325 HGB offenzulegen?"
+    options:
+      - en: "30 April 2027, four months after the balance sheet date"
+        de: "30. April 2027, vier Monate nach dem Abschlussstichtag"
+        correct: false
+      - en: "31 December 2027, one year after the balance sheet date"
+        de: "31. Dezember 2027, ein Jahr nach dem Abschlussstichtag"
+        correct: true
+      - en: "31 March 2027, the date by which the statements are prepared"
+        de: "31. März 2027, der Termin für die Aufstellung"
+        correct: false
+      - en: "30 June 2028, eighteen months after the balance sheet date"
+        de: "30. Juni 2028, achtzehn Monate nach dem Abschlussstichtag"
+        correct: false
+    explanation:
+      en: "The documents are due at the latest one year after the balance sheet date (§ 325(1a) HGB). Four months applies to capital-market-oriented companies (§ 325(4)), and the three-month date is for preparation under § 264(1)."
+      de: "Die Unterlagen sind spätestens ein Jahr nach dem Abschlussstichtag fällig (§ 325 Abs. 1a HGB). Vier Monate gelten für kapitalmarktorientierte Unternehmen (§ 325 Abs. 4), und der Dreimonatstermin betrifft die Aufstellung nach § 264 Abs. 1."
+    source: https://www.gesetze-im-internet.de/hgb/__325.html
