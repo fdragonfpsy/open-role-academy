@@ -9,78 +9,123 @@ objectives:
   - Explain the role of a directory service as a central source of identity data.
   - Describe federation and where trust between organisations must be defined.
   - Apply segregation of duties and use audit trails as evidence.
+  - "Choose phishing-resistant authentication and plan recovery that is as strong as enrolment."
+  - "Choose phishing-resistant authentication and plan recovery that is as strong as enrolment."
+  - "Choose phishing-resistant authentication and plan recovery that is as strong as enrolment."
+  - "Choose phishing-resistant authentication and plan recovery that is as strong as enrolment."
+  - "Choose phishing-resistant authentication and plan recovery that is as strong as enrolment."
+  - "Choose phishing-resistant authentication and plan recovery that is as strong as enrolment."
+  - "Choose phishing-resistant authentication and plan recovery that is as strong as enrolment."
 minutes: 35
 resources:
+  - bsi-orp-4-identity-access
+  - bsi-orp4-umsetzungshinweise-2020
+  - nist-csf-2-0
+  - nist-sp-800-63b-4
+  - lsi-bayern-phishing-resistente-mfa
+  - ncsc-mfa-choosing-services
+  - blessing-2025-web-authentication-recovery-sok
+  - das-2019-mfa-user-perception-review
+  - bsi-it-grundschutz
   - wikipedia-access-control
   - wikipedia-identity-management
-  - wikipedia-de-identitaetsmanagement
-  - wikipedia-de-rollenbasierte-zugriffskontrolle
-  - bsi-it-grundschutz
 status: ai-draft
 sources:
-  - title: "Access control"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Access_control
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
+  - title: "BSI: Umsetzungshinweise zum Baustein ORP.4 Identitäts- und Berechtigungsmanagement (2020)"
+    author: "BSI"
+    url: https://epflicht.ulb.uni-bonn.de/download/pdf/594051
+    license: free-access
+    licenseUrl: https://epflicht.ulb.uni-bonn.de/download/pdf/594051
     usage: cited
-  - title: "Identity management"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Identity_management
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
+  - title: "The NIST Cybersecurity Framework (CSF) 2.0"
+    author: "NIST"
+    url: https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf
+    license: free-access
+    licenseUrl: https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf
+    usage: cited
+  - title: "Phishing-resistente Multifaktor-Authentifizierung (Leitfaden, Version 1.2)"
+    author: "Landesamt für Sicherheit in der Informationstechnik (LSI), Bayern"
+    url: https://lsi.bayern.de/mam/aktuelles/phishing-resistente_multifaktor-authentifizierung_v1-2.pdf
+    license: free-access
+    licenseUrl: https://lsi.bayern.de/mam/aktuelles/phishing-resistente_multifaktor-authentifizierung_v1-2.pdf
+    usage: cited
+  - title: "Multi-factor authentication for your corporate online services: Choosing online services with the right authentication"
+    author: "National Cyber Security Centre (UK)"
+    url: https://www.ncsc.gov.uk/collection/mfa-for-your-corporate-online-services/choosing-online-services-with-right-authentication
+    license: free-access
+    licenseUrl: https://www.ncsc.gov.uk/collection/mfa-for-your-corporate-online-services/choosing-online-services-with-right-authentication
+    usage: cited
+  - title: "NIST SP 800-63B-4 Digital Identity Guidelines: Authentication and Authenticator Management"
+    author: "NIST"
+    url: https://pages.nist.gov/800-63-4/sp800-63b/authenticators
+    license: free-access
+    licenseUrl: https://pages.nist.gov/800-63-4/sp800-63b/authenticators
+    usage: cited
+  - title: "SoK: Web Authentication and Recovery in the Age of End-to-End Encryption"
+    author: "Blessing, J., Hugenroth, D., Anderson, R. J. and Beresford, A. R."
+    url: https://crysp.petsymposium.org/popets/2025/popets-2025-0113.pdf
+    license: CC-BY-4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0/
+    usage: cited
+  - title: "Evaluating User Perception of Multi-Factor Authentication: A Systematic Review"
+    author: "Das, S., Wang, B., Tingle, Z. and Camp, L. J."
+    url: https://arxiv.org/pdf/1908.05901
+    license: free-access
+    licenseUrl: https://arxiv.org/pdf/1908.05901
     usage: cited
 ---
 
 ## Why this matters
 
-Even with groups and approvals, access grows over time: people change tasks, projects end, exceptions stay. Without checks, the organisation slowly ends up with more access than anyone intended. At the advanced level you design controls that keep access correct over years and that you can explain to an auditor.
+Even with groups and approvals, access grows: people change tasks, projects end, exceptions stay. At advanced level you design controls that keep access correct over years and that you can explain to an auditor.
 
 ## Access reviews (recertification)
 
-An **access review** asks the people who know the need, typically managers and resource owners, to confirm regularly that each person's access is still required. The core ideas:
+An **access review** asks the people who know the need, typically managers and resource owners, to confirm that each person's access is still required. BSI implementation guidance for ORP.4 (2020 edition) asks that the documentation of approved users and profiles is checked regularly, at least every six months. NIST CSF 2.0 lists "reviewed" as part of the permissions outcome (PR.AA-05). In practice:
 
-- Define the **scope** (which systems, which groups), the **frequency** and the **reviewers**. Review more often for sensitive systems.
-- Give reviewers readable information: names, roles, group descriptions, last use, not raw technical identifiers.
-- Treat "no answer" as a decision to be escalated, not as approval.
-- **Act on the result** within a set time, and keep the evidence: who reviewed what, when and what changed.
+- Define the **scope**, the **frequency** and the **reviewers**; review sensitive systems more often.
+- Treat "no answer" as an escalation, not as approval.
+- **Act on the result** within a set time and keep evidence: who reviewed what, when, and what changed.
 
-A review where everyone clicks "approve" without looking is worse than none, as it creates false confidence. Keep lists short and meaningful, for example by reviewing groups rather than thousands of single rights.
+A review where everyone clicks "approve" is worse than none, because it creates false confidence.
 
 ## Privileged access
 
-Accounts with administrator rights can change or disable everything, so an attacker or a mistake there costs the most. Measures that fit together:
+Accounts with administrator rights can change or disable everything. The Bavarian LSI strongly recommends MFA for internet-facing accounts and for highly privileged accounts, and the UK NCSC advises that all users and administrators must use MFA to reach sensitive data in an online service. Measures that fit together:
 
-- **Separate** privileged accounts from everyday accounts; never read mail or browse with them.
+- **Separate** privileged accounts from everyday ones; never read mail or browse with them.
 - Grant privileges **only when needed and for a limited time**, with approval and a recorded reason.
-- Protect them with strong authentication, such as MFA.
-- **Log** privileged activity and review the logs.
-- Keep the number of privileged accounts small and review them more often than ordinary ones.
+- Ask for MFA again for critical operations (LSI).
+- **Log** privileged activity, keep these accounts few, and review them often.
 
-## Directory services
+## Choosing and recovering authentication
 
-A **directory service** is a central store of identity data: users, groups, devices and their attributes. Systems query it to authenticate users and to read group memberships. This gives you one place to create, change and disable accounts, and consistent group definitions for many systems. Its quality matters: wrong or stale attributes lead to wrong access. Decide who owns each attribute (for example the HR process for job title and department) and keep the directory itself highly protected, because it is a prime target.
+Phishing-resistant authentication cannot be relayed to a fake site. LSI (Version 1.2, September 2025) recommends hardware-based PKI certificates and FIDO2 solutions; one-time codes are in general not resistant to real-time phishing, and SMS and e-mail codes are no longer recommended. NIST SP 800-63B-4 (July 2025) requires that services at its middle assurance level offer at least one phishing-resistant option and that the highest level uses a non-exportable key; synced authenticators are not allowed at that highest level.
 
-## Federation
+Recovery is where designs fail. LSI says recovery must not be weaker than enrolment and advises against security questions. A 2025 peer-reviewed systematisation (Blessing et al., PoPETs, CC BY 4.0) notes that a device-bound key cannot be exported, so losing the device can lock a user out for good; enterprises often mandate single-device credentials, and credential sharing and revocation after staff turnover remain open barriers. Plan a verified recovery path first.
 
-**Federation** extends the trust of single sign-on across organisational boundaries. One organisation's identity service vouches for its users to another organisation's applications, so that users need no separate account there. The key design questions are not technical alone: which partner is trusted, for which applications, what information about the user is passed on, and who is responsible when an account at the partner is misused. Agree this in writing and include the removal of trust when the cooperation ends.
+## Directory services and federation
 
-## Segregation of duties
+A **directory service** is the central store of identity data: users, groups, devices and attributes. It gives one place to create, change and disable accounts, but wrong or stale attributes lead to wrong access. Decide who owns each attribute (for example HR for job title) and protect the directory itself, a prime target. **Federation** extends single sign-on across organisational boundaries: one organisation's identity service vouches for its users to another's applications. Agree in writing which partner is trusted, for which applications, what user data is passed on, who is responsible for misuse and how trust ends.
 
-**Segregation of duties** means that no single person can complete a critical process alone, for example both requesting and approving a payment, or both creating and approving their own access. Identify the conflicting combinations in your organisation, ideally with the owners of finance and compliance, and make the access system prevent or flag them. Where small teams cannot separate fully, add compensating controls such as additional review.
+## Segregation of duties and audit trails
 
-## Audit trails
+**Segregation of duties** means no single person completes a critical process alone, for example requesting and approving their own access. BSI guidance (ORP.4.M4) says incompatible tasks must be separated through identity and authorisation management and that conflicts are marked in the documentation. Identify conflicting combinations with finance and compliance owners and make the system prevent or flag them; where small teams cannot, add compensating review.
 
-An **audit trail** records who did what, when and to which object: sign-ins, permission changes, privileged actions. It lets you investigate incidents and show an auditor that controls work. Make sure that logs are complete for important events, protected against changes by the people they record, time-synchronised and kept for the period your policy and legal requirements define. Logs also contain personal data, so limit who may read them.
+An **audit trail** records who did what, when and to which object. Keep logs complete, protected against changes by the people they record, time-synchronised and kept as long as policy and law require. Logs contain personal data, so limit who may read them.
+
+## What the evidence covers
+
+A 2019 systematic review of 623 MFA papers (an arXiv preprint) found that only 9.1 % included a user evaluation and 2.4 % (15 papers) dealt with organisational implementation. Treat rollout advice as practice, not proven effect.
 
 ## Worked example
 
-During the yearly review of the finance application, you export the groups and send each owner a short list. One owner finds that two people hold both "enter invoices" and "approve payments". The conflict is removed: one of them keeps the approval right, the other keeps entry. A former project member still in an admin group is found because the log shows no use for months; the membership is removed. You record who reviewed, what was changed and when, and store the evidence with the review record, and the next review date is set.
+During the yearly review of the finance application you send each owner a short list. One owner finds two people holding both "enter invoices" and "approve payments"; one keeps approval, the other keeps entry. A former project member in an admin group, unused for months, is removed. You record who reviewed, what changed and when.
 
 ## Key takeaways
 
-- Run regular access reviews with clear scope, owners and follow-up; silence is not approval.
-- Restrict privileged access in number, time and protect and log it.
-- A directory service is the central source of identity data; its data needs owners.
-- Federation needs written agreement on trust, data and responsibility.
+- Run regular access reviews with scope, owners and follow-up; silence is not approval.
+- Restrict privileged access in number and time, protect it with phishing-resistant MFA where possible, and log it.
+- Design recovery to be as strong as enrolment before you roll out passkeys or tokens.
+- Federation needs a written agreement on trust, data and responsibility.
 - Separate conflicting duties and keep protected audit trails.

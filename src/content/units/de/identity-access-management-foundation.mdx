@@ -11,68 +11,101 @@ objectives:
   - Ein Passwort nur zurücksetzen, nachdem die Identität der Person geprüft wurde.
 minutes: 25
 resources:
-  - wikipedia-de-identitaetsmanagement
-  - wikipedia-multi-factor-authentication
-  - wikipedia-identity-management
   - bsi-sichere-passwoerter
+  - bsi-aendere-passwort-tag-2026
+  - bsi-2fa-bewertung
+  - nist-sp-800-63b-4
+  - ncsc-mfa-why-it-matters
+  - bsi-orp4-umsetzungshinweise-2020
+  - lsi-bayern-phishing-resistente-mfa
+  - wikipedia-identity-management
+  - wikipedia-multi-factor-authentication
+  - wikipedia-de-identitaetsmanagement
 status: ai-draft
 sources:
-  - title: "Identitätsmanagement"
-    author: Wikipedia contributors
-    url: https://de.wikipedia.org/wiki/Identit%C3%A4tsmanagement
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
+  - title: "Sichere Passwörter erstellen"
+    author: "BSI"
+    url: https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/Informationen-und-Empfehlungen/Cyber-Sicherheitsempfehlungen/Accountschutz/Sichere-Passwoerter-erstellen/sichere-passwoerter-erstellen_node.html
+    license: free-access
+    licenseUrl: https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/Informationen-und-Empfehlungen/Cyber-Sicherheitsempfehlungen/Accountschutz/Sichere-Passwoerter-erstellen/sichere-passwoerter-erstellen_node.html
     usage: cited
-  - title: "Multi-factor authentication"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Multi-factor_authentication
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
+  - title: "Wirksamer Schutz von Benutzerkonten: Der Ändere-dein-Passwort-Tag braucht ein Update"
+    author: "BSI"
+    url: https://www.bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2026/260130_Aendere-dein-Passwort-Tag.html
+    license: free-access
+    licenseUrl: https://www.bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2026/260130_Aendere-dein-Passwort-Tag.html
+    usage: cited
+  - title: "Wie sicher und einfach sind Verfahren der Zwei-Faktor-Authentisierung?"
+    author: "BSI"
+    url: https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/Informationen-und-Empfehlungen/Cyber-Sicherheitsempfehlungen/Accountschutz/Zwei-Faktor-Authentisierung/Bewertung-2FA-Verfahren/bewertung-2fa-verfahren_node.html
+    license: free-access
+    licenseUrl: https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/Informationen-und-Empfehlungen/Cyber-Sicherheitsempfehlungen/Accountschutz/Zwei-Faktor-Authentisierung/Bewertung-2FA-Verfahren/bewertung-2fa-verfahren_node.html
+    usage: cited
+  - title: "NIST SP 800-63B-4 Digital Identity Guidelines: Authentication and Authenticator Management"
+    author: "NIST"
+    url: https://pages.nist.gov/800-63-4/sp800-63b/authenticators
+    license: free-access
+    licenseUrl: https://pages.nist.gov/800-63-4/sp800-63b/authenticators
+    usage: cited
+  - title: "Multi-factor authentication for your corporate online services: Why MFA matters"
+    author: "National Cyber Security Centre (UK)"
+    url: https://www.ncsc.gov.uk/collection/mfa-for-your-corporate-online-services/why-mfa-matters
+    license: free-access
+    licenseUrl: https://www.ncsc.gov.uk/collection/mfa-for-your-corporate-online-services/why-mfa-matters
+    usage: cited
+  - title: "BSI: Umsetzungshinweise zum Baustein ORP.4 Identitäts- und Berechtigungsmanagement (2020)"
+    author: "BSI"
+    url: https://epflicht.ulb.uni-bonn.de/download/pdf/594051
+    license: free-access
+    licenseUrl: https://epflicht.ulb.uni-bonn.de/download/pdf/594051
+    usage: cited
+  - title: "Phishing-resistente Multifaktor-Authentifizierung (Leitfaden, Version 1.2)"
+    author: "Landesamt für Sicherheit in der Informationstechnik (LSI), Bayern"
+    url: https://lsi.bayern.de/mam/aktuelles/phishing-resistente_multifaktor-authentifizierung_v1-2.pdf
+    license: free-access
+    licenseUrl: https://lsi.bayern.de/mam/aktuelles/phishing-resistente_multifaktor-authentifizierung_v1-2.pdf
     usage: cited
 ---
 
 ## Warum das wichtig ist
 
-Fast alles, was Menschen bei der Arbeit tun, beginnt mit der Anmeldung. Kommt die falsche Person in ein Konto oder die richtige nicht hinein, steht die Arbeit still oder Daten sind gefährdet. Identitäts- und Zugriffsmanagement sorgt dafür, dass die richtigen Personen den richtigen Zugriff haben, und nur so lange, wie sie ihn brauchen. Im IT-Support begegnet dir das täglich: neue Konten, vergessene Passwörter, Mitarbeitende, die das Team wechseln oder gehen.
+Fast alles, was jemand bei der Arbeit tut, beginnt mit der Anmeldung. Kommt die falsche Person in ein Konto oder die richtige nicht hinein, steht die Arbeit still oder Daten liegen offen. Identitäts- und Zugriffsmanagement sorgt dafür, dass die richtigen Personen den richtigen Zugriff haben, so lange sie ihn brauchen. Im IT-Support begegnet dir das täglich: neue Konten, vergessene Passwörter, Menschen, die das Team wechseln oder gehen.
 
 ## Konten und Identitäten
 
-Eine **Identität** beschreibt eine Person (oder ein System) in den Unterlagen der Organisation. Ein **Benutzerkonto** ist der Weg, über den sich diese Identität an einem System anmeldet. Daraus folgen zwei Regeln:
+Eine **Identität** beschreibt eine Person (oder ein System) in den Unterlagen der Organisation. Ein **Benutzerkonto** ist der Weg, über den sich diese Identität anmeldet. Zwei in der Praxis verbreitete Regeln:
 
-- **Eine Person, ein Konto.** Gemeinsam genutzte Konten machen es unmöglich nachzuvollziehen, wer etwas getan hat, und sie sind schwer zu sichern, wenn jemand geht.
-- **Alltag und Administration trennen.** Administrierende arbeiten im Alltag mit einem normalen Konto und nutzen ein erhöhtes Konto nur bei Bedarf.
+- **Eine Person, ein Konto.** Gemeinsame Konten machen es unmöglich nachzuvollziehen, wer was getan hat, und sind schwer zu schließen, wenn jemand geht.
+- **Alltag und Administration trennen.** Administrierende arbeiten täglich mit einem normalen Konto und nutzen ein erhöhtes Konto nur bei Bedarf.
 
 ## Passwörter und Passwortmanager
 
-Ein Passwort ist ein Geheimnis, das beweist, dass du die Kontoinhaberin oder der Kontoinhaber bist. Gute Praxis, im Einklang mit den Empfehlungen des BSI:
+Die Empfehlungen des BSI für Nutzende: ein langes, einmaliges Passwort pro Dienst; eine Passphrase aus fünf bis sechs zufälligen Wörtern funktioniert; ein Passwortmanager statt Dutzender auswendig gelernter Passwörter; und keine Änderung nach festem Kalender, nur weil ein Termin ansteht (BSI, Januar 2026). Ändere ein Passwort, wenn es jemand anderem bekannt sein könnte. Teile Passwörter nie per E-Mail, Chat oder Telefon.
 
-- Nutze ein **langes, einmaliges Passwort** für jeden Dienst. Wiederverwendung ist gefährlich, weil ein Datenleck dann viele Türen öffnet.
-- Nutze einen **Passwortmanager**, damit sich niemand Dutzende Passwörter merken muss. Man merkt sich nur ein starkes Hauptpasswort.
-- Gib Passwörter nie per E-Mail, Chat oder Telefon weiter und schreibe sie nicht auf einen Zettel am Arbeitsplatz.
+Wenn deine Organisation ein Anmeldesystem baut oder einstellt, ist die NIST-Empfehlung von 2025 (SP 800-63B-4) ein nützlicher Maßstab: mindestens 15 Zeichen, wenn das Passwort der einzige Faktor ist (8, wenn es nur ein Teil einer Mehr-Faktor-Anmeldung ist), eine zulässige Höchstlänge von mindestens 64 Zeichen, keine erzwungenen Zusammensetzungsregeln, kein erzwungener regelmäßiger Wechsel, eine Sperrliste häufiger oder geleakter Passwörter und Einfügen aus dem Passwortmanager erlaubt. Das ist US-Richtlinie als Referenz, kein deutsches Recht.
 
 ## Mehr-Faktor-Authentisierung
 
-Die **Mehr-Faktor-Authentisierung (MFA)** verlangt mehr als eine Art von Nachweis, bevor der Zugang gewährt wird. Üblich sind etwas, das du **weißt** (ein Passwort), etwas, das du **hast** (ein Smartphone oder ein Sicherheitsschlüssel), und etwas, das du **bist** (ein Fingerabdruck). Selbst wenn ein Passwort gestohlen wird, etwa durch Phishing, fehlt Angreifenden der zweite Faktor. Erkläre den Nutzenden, dass MFA kein Misstrauen ist, sondern ein Sicherheitsnetz, und hilf ihnen, sie korrekt einzurichten, auch mit einer Wiederherstellungsoption.
+**Mehr-Faktor-Authentisierung (MFA)** verlangt mehr als eine Art von Nachweis: etwas, das du weißt (Passwort), etwas, das du hast (Handy oder Sicherheitsschlüssel), oder etwas, das du bist (Fingerabdruck). Nicht alle Verfahren sind gleich gut. Laut BSI schützen E-Mail-Codes, SMS-Codes und per App erzeugte Einmalcodes (TOTP) nicht vor Echtzeit-Phishing, bei dem eine gefälschte Seite den Code sofort weiterreicht; Passkeys widerstehen dem. Das britische NCSC nennt zwei Angriffe auf schwächere MFA: das Abfangen von Einmalcodes über eine getarnte Seite und "Push-Müdigkeit", bei der Nutzende mit Bestätigungsanfragen überflutet werden, bis sie zustimmen. Trotzdem ist jede MFA besser als ein Passwort allein. Hilf beim Einrichten, auch einer Wiederherstellungsoption; das BSI rät, die Wiederherstellung schon bei der Einrichtung zu prüfen.
 
 ## Der Lebenszyklus eines Kontos: Eintritt, Wechsel, Austritt
 
-Konten haben ein eigenes Leben:
-
-1. **Eintritt:** Eine neue Kollegin oder ein neuer Kollege beginnt. Lege das Konto aus einem genehmigten Antrag an, vergib den Standardzugriff für die Rolle und nicht mehr, und übergib die erste Anmeldung sicher.
-2. **Wechsel:** Eine Person wechselt Rolle oder Team. Ergänze den Zugriff, den die neue Rolle braucht, und **entziehe den Zugriff der alten Rolle**. Vergessenes Entziehen ist der Grund, warum sich über die Jahre Rechte ansammeln.
-3. **Austritt:** Eine Person verlässt die Organisation. Sperre das Konto am letzten Tag oder zum vereinbarten Zeitpunkt, behandle Postfach und Dateien nach dem Prozess und nimm Geräte und Token zurück.
+1. **Eintritt:** Lege das Konto aus einem genehmigten Antrag an, vergib den Standardzugriff für die Rolle und nicht mehr, und übergib die erste Anmeldung sicher.
+2. **Wechsel:** Füge den Zugriff der neuen Rolle hinzu und **entziehe, was die alte Rolle brauchte**. Wer das Entziehen vergisst, sammelt über die Jahre Rechte.
+3. **Austritt:** Sperre das Konto innerhalb einer festgelegten Zeit. Die BSI-Umsetzungshinweise (Ausgabe 2020) schlagen vor, zunächst zu deaktivieren, etwa für einen Monat, und Konten nach einer festgelegten Wartezeit aus den Produktivsystemen zu entfernen, etwa innerhalb von drei Monaten nach dem Weggang. Hole Geräte und Token zurück.
 
 ## Sicheres Zurücksetzen von Passwörtern
 
-Ein Passwort-Reset ist ein beliebtes Ziel für Betrügende, denn ein erfolgreicher Anruf liefert ein Konto aus. Bevor du zurücksetzt, **prüfe die Identität** mit dem Verfahren, das deine Organisation festlegt, zum Beispiel ein Rückruf an die im Verzeichnis hinterlegte Nummer, die Bestätigung durch die Führungskraft oder ein Self-Service-Reset mit MFA. Akzeptiere weder „Ich habe es eilig“ noch die eigene Telefonnummer einer unbekannten Person als Nachweis. Nach dem Reset erzwingst du eine Änderung bei der nächsten Anmeldung, übermittelst das temporäre Passwort über einen anderen Kanal als die Anfrage und vermerkst den Reset im Ticket.
+Ein Zurücksetzen ist ein beliebtes Ziel für Betrüger:innen, denn ein erfolgreicher Anruf liefert ein Konto aus. Bevor du zurücksetzt, **prüfe die Identität** mit dem Verfahren deiner Organisation, zum Beispiel Rückruf unter der im Verzeichnis hinterlegten Nummer, Bestätigung durch die Führungskraft oder Selbstbedienung mit MFA. Die Telefonnummer einer unbekannten anrufenden Person ist kein Nachweis. Das bayerische Landesamt LSI ergänzt, dass die Wiederherstellung nie schwächer sein darf als die ursprüngliche Einrichtung. Erzwinge nach dem Zurücksetzen eine Änderung bei der nächsten Anmeldung, übermittle das temporäre Passwort über einen anderen Kanal und vermerke es im Ticket.
 
-## Praxisbeispiel
+## Beispiel
 
-Frau Weber ruft an: Sie hat ihr Passwort vergessen und in zehn Minuten einen Termin. Du kennst ihre Stimme nicht. Du folgst dem Verfahren: Du rufst die im Verzeichnis hinterlegte Nummer zurück, sie meldet sich, und du löst den Reset aus. Das temporäre Passwort geht auf dem freigegebenen Weg an die hinterlegte Mobilnummer, und das System lässt sie ein neues wählen. Die Schritte hältst du im Ticket fest. Eine Woche später stoppt dasselbe Verfahren einen Angreifer, der sich als Geschäftsführer ausgab: Der Rückruf erreicht die echte Person, die von nichts weiß.
+Frau Weber ruft an: Sie hat ihr Passwort vergessen und in zehn Minuten einen Termin. Du kennst ihre Stimme nicht und rufst deshalb die im Verzeichnis hinterlegte Nummer zurück. Sie hebt ab, du löst das Zurücksetzen aus, das temporäre Passwort geht auf ihr registriertes Handy, und sie muss ein neues wählen. Du vermerkst die Schritte im Ticket. Eine Woche später stoppt dasselbe Verfahren einen Anrufer, der sich als Geschäftsführer ausgab: Der Rückruf erreicht die echte Person, die nichts davon weiß.
 
-## Kernaussagen
+## Wichtigste Punkte
 
-- Eine Person, ein Konto; Administrierende nutzen getrennte erhöhte Konten.
-- Lange, einmalige Passwörter im Passwortmanager nutzen; MFA aktivieren.
-- Bei einem Wechsel verfällt der alte Zugriff, beim Austritt wird rechtzeitig gesperrt.
-- Nie ein Passwort zurücksetzen, ohne die Identität nach vereinbartem Verfahren zu prüfen.
+- Eine Person, ein Konto; Administrierende nutzen ein eigenes erhöhtes Konto.
+- Lange, einmalige Passwörter aus einem Passwortmanager; bei Verdacht ändern, nicht nach Kalender.
+- Jede MFA ist besser als keine; App- und SMS-Codes lassen sich noch phishen, Passkeys widerstehen dem.
+- Beim Wechsel werden alte Rechte entzogen; beim Austritt wird rechtzeitig gesperrt.
+- Nie ohne Identitätsprüfung zurücksetzen; die Wiederherstellung darf nicht schwächer sein als die Einrichtung.

@@ -9,78 +9,123 @@ objectives:
   - Die Rolle eines Verzeichnisdienstes als zentrale Quelle für Identitätsdaten erklären.
   - Föderation beschreiben und benennen, wo Vertrauen zwischen Organisationen geregelt werden muss.
   - Funktionstrennung anwenden und Audit-Trails als Nachweis nutzen.
+  - "Phishing-resistente Authentisierung wählen und eine Wiederherstellung planen, die so stark ist wie die Einrichtung."
+  - "Phishing-resistente Authentisierung wählen und eine Wiederherstellung planen, die so stark ist wie die Einrichtung."
+  - "Phishing-resistente Authentisierung wählen und eine Wiederherstellung planen, die so stark ist wie die Einrichtung."
+  - "Phishing-resistente Authentisierung wählen und eine Wiederherstellung planen, die so stark ist wie die Einrichtung."
+  - "Phishing-resistente Authentisierung wählen und eine Wiederherstellung planen, die so stark ist wie die Einrichtung."
+  - "Phishing-resistente Authentisierung wählen und eine Wiederherstellung planen, die so stark ist wie die Einrichtung."
+  - "Phishing-resistente Authentisierung wählen und eine Wiederherstellung planen, die so stark ist wie die Einrichtung."
 minutes: 35
 resources:
-  - wikipedia-de-identitaetsmanagement
-  - wikipedia-de-rollenbasierte-zugriffskontrolle
+  - bsi-orp-4-identity-access
+  - bsi-orp4-umsetzungshinweise-2020
+  - nist-csf-2-0
+  - nist-sp-800-63b-4
+  - lsi-bayern-phishing-resistente-mfa
+  - ncsc-mfa-choosing-services
+  - blessing-2025-web-authentication-recovery-sok
+  - das-2019-mfa-user-perception-review
+  - bsi-it-grundschutz
   - wikipedia-access-control
   - wikipedia-identity-management
-  - bsi-it-grundschutz
 status: ai-draft
 sources:
-  - title: "Identitätsmanagement"
-    author: Wikipedia contributors
-    url: https://de.wikipedia.org/wiki/Identit%C3%A4tsmanagement
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
+  - title: "BSI: Umsetzungshinweise zum Baustein ORP.4 Identitäts- und Berechtigungsmanagement (2020)"
+    author: "BSI"
+    url: https://epflicht.ulb.uni-bonn.de/download/pdf/594051
+    license: free-access
+    licenseUrl: https://epflicht.ulb.uni-bonn.de/download/pdf/594051
     usage: cited
-  - title: "Access control"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Access_control
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
+  - title: "The NIST Cybersecurity Framework (CSF) 2.0"
+    author: "NIST"
+    url: https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf
+    license: free-access
+    licenseUrl: https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf
+    usage: cited
+  - title: "Phishing-resistente Multifaktor-Authentifizierung (Leitfaden, Version 1.2)"
+    author: "Landesamt für Sicherheit in der Informationstechnik (LSI), Bayern"
+    url: https://lsi.bayern.de/mam/aktuelles/phishing-resistente_multifaktor-authentifizierung_v1-2.pdf
+    license: free-access
+    licenseUrl: https://lsi.bayern.de/mam/aktuelles/phishing-resistente_multifaktor-authentifizierung_v1-2.pdf
+    usage: cited
+  - title: "Multi-factor authentication for your corporate online services: Choosing online services with the right authentication"
+    author: "National Cyber Security Centre (UK)"
+    url: https://www.ncsc.gov.uk/collection/mfa-for-your-corporate-online-services/choosing-online-services-with-right-authentication
+    license: free-access
+    licenseUrl: https://www.ncsc.gov.uk/collection/mfa-for-your-corporate-online-services/choosing-online-services-with-right-authentication
+    usage: cited
+  - title: "NIST SP 800-63B-4 Digital Identity Guidelines: Authentication and Authenticator Management"
+    author: "NIST"
+    url: https://pages.nist.gov/800-63-4/sp800-63b/authenticators
+    license: free-access
+    licenseUrl: https://pages.nist.gov/800-63-4/sp800-63b/authenticators
+    usage: cited
+  - title: "SoK: Web Authentication and Recovery in the Age of End-to-End Encryption"
+    author: "Blessing, J., Hugenroth, D., Anderson, R. J. and Beresford, A. R."
+    url: https://crysp.petsymposium.org/popets/2025/popets-2025-0113.pdf
+    license: CC-BY-4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0/
+    usage: cited
+  - title: "Evaluating User Perception of Multi-Factor Authentication: A Systematic Review"
+    author: "Das, S., Wang, B., Tingle, Z. and Camp, L. J."
+    url: https://arxiv.org/pdf/1908.05901
+    license: free-access
+    licenseUrl: https://arxiv.org/pdf/1908.05901
     usage: cited
 ---
 
 ## Warum das wichtig ist
 
-Auch mit Gruppen und Genehmigungen wächst Zugriff mit der Zeit: Aufgaben wechseln, Projekte enden, Ausnahmen bleiben. Ohne Kontrollen hat die Organisation irgendwann mehr Zugriff, als jemand beabsichtigt hat. Auf der fortgeschrittenen Stufe gestaltest du Kontrollen, die Zugriff über Jahre korrekt halten und die du einer Prüfung erklären kannst.
+Selbst mit Gruppen und Genehmigungen wächst Zugriff: Menschen wechseln Aufgaben, Projekte enden, Ausnahmen bleiben. Auf Expertenniveau gestaltest du Kontrollen, die den Zugriff über Jahre korrekt halten und die du einer Prüfung erklären kannst.
 
 ## Berechtigungsprüfungen (Rezertifizierung)
 
-Eine **Berechtigungsprüfung** bittet die Personen, die den Bedarf kennen, meist Führungskräfte und Ressourcenverantwortliche, regelmäßig zu bestätigen, dass der Zugriff jeder Person weiterhin nötig ist. Die Kernideen:
+Bei einer **Berechtigungsprüfung** bestätigen die Personen, die den Bedarf kennen, meist Führungskräfte und Eigentümer:innen von Ressourcen, dass der Zugriff jeder Person noch gebraucht wird. Die BSI-Umsetzungshinweise zu ORP.4 (Ausgabe 2020) verlangen, die Dokumentation der zugelassenen Benutzer und Profile regelmäßig zu prüfen, mindestens alle sechs Monate. Das NIST CSF 2.0 nennt "überprüft" als Teil des Ergebnisses zu Berechtigungen (PR.AA-05). In der Praxis:
 
-- Lege **Umfang** (welche Systeme, welche Gruppen), **Häufigkeit** und **Prüfende** fest. Bei sensiblen Systemen prüfst du häufiger.
-- Gib den Prüfenden lesbare Informationen: Namen, Rollen, Gruppenbeschreibungen, letzte Nutzung, keine rohen technischen Kennungen.
-- Behandle „keine Antwort“ als Entscheidung, die eskaliert wird, nicht als Zustimmung.
-- **Setze das Ergebnis um**, innerhalb einer festgelegten Frist, und bewahre die Nachweise auf: wer was wann geprüft hat und was sich geändert hat.
+- Lege **Umfang**, **Rhythmus** und **Prüfende** fest; sensible Systeme prüfst du öfter.
+- Behandle "keine Antwort" als Eskalation, nicht als Zustimmung.
+- **Setze das Ergebnis** in einer festen Frist **um** und sichere Nachweise: wer was wann geprüft und was geändert hat.
 
-Eine Prüfung, bei der alle ungesehen „genehmigen“ anklicken, ist schlechter als keine, weil sie falsche Sicherheit erzeugt. Halte Listen kurz und aussagekräftig, etwa indem du Gruppen statt Tausender Einzelrechte prüfst.
+Eine Prüfung, bei der alle nur "genehmigt" klicken, ist schlechter als keine, weil sie falsche Sicherheit erzeugt.
 
 ## Privilegierter Zugriff
 
-Konten mit Administratorrechten können alles ändern oder abschalten, deshalb kosten Angriffe oder Fehler dort am meisten. Maßnahmen, die zusammenpassen:
+Konten mit Administratorrechten können alles ändern oder abschalten. Das bayerische LSI empfiehlt MFA dringend für aus dem Internet erreichbare Konten und für hoch privilegierte Konten, und das britische NCSC rät, dass alle Nutzenden und Administrierenden MFA nutzen müssen, um auf sensible Daten in einem Online-Dienst zuzugreifen. Maßnahmen, die zusammenpassen:
 
-- **Trenne** privilegierte Konten von Alltagskonten; lies damit keine Mails und surfe nicht.
+- **Trenne** privilegierte Konten von Alltagskonten; nie damit Mails lesen oder surfen.
 - Vergib Privilegien **nur bei Bedarf und befristet**, mit Genehmigung und dokumentiertem Grund.
-- Schütze sie mit starker Authentisierung wie MFA.
-- **Protokolliere** privilegierte Tätigkeiten und werte die Protokolle aus.
-- Halte die Zahl privilegierter Konten klein und prüfe sie öfter als normale.
+- Verlange bei kritischen Vorgängen erneut MFA (LSI).
+- **Protokolliere** privilegierte Tätigkeiten, halte diese Konten wenige und prüfe sie oft.
 
-## Verzeichnisdienste
+## Verfahren wählen und Wiederherstellung planen
 
-Ein **Verzeichnisdienst** ist ein zentraler Speicher für Identitätsdaten: Benutzer, Gruppen, Geräte und ihre Attribute. Systeme fragen ihn ab, um Nutzende zu authentisieren und Gruppenzugehörigkeiten zu lesen. So hast du einen Ort, um Konten anzulegen, zu ändern und zu sperren, und einheitliche Gruppendefinitionen für viele Systeme. Auf die Qualität kommt es an: falsche oder veraltete Attribute führen zu falschem Zugriff. Lege fest, wer jedes Attribut verantwortet (zum Beispiel der Personalprozess für Funktion und Abteilung), und schütze das Verzeichnis selbst besonders gut, denn es ist ein bevorzugtes Ziel.
+Phishing-resistente Authentisierung lässt sich nicht an eine gefälschte Seite weiterreichen. Das LSI (Version 1.2, September 2025) empfiehlt hardwarebasierte PKI-Zertifikate und FIDO2-Lösungen; Einmalcodes sind in der Regel nicht gegen Echtzeit-Phishing resistent, SMS- und E-Mail-Codes werden nicht mehr empfohlen. NIST SP 800-63B-4 (Juli 2025) verlangt, dass Dienste auf der mittleren Vertrauensstufe mindestens ein phishing-resistentes Verfahren anbieten und die höchste Stufe einen nicht exportierbaren Schlüssel nutzt; synchronisierte Authentikatoren sind auf dieser höchsten Stufe nicht erlaubt.
 
-## Föderation
+An der Wiederherstellung scheitern Konzepte. Das LSI sagt, sie dürfe nicht schwächer sein als die Einrichtung, und rät von Sicherheitsfragen ab. Eine begutachtete Systematisierung von 2025 (Blessing et al., PoPETs, CC BY 4.0) hält fest, dass ein gerätegebundener Schlüssel nicht exportiert werden kann, der Verlust des Geräts also dauerhaft aussperren kann; Unternehmen schreiben oft Ein-Geräte-Zugangsdaten vor, und das Teilen von Zugangsdaten sowie das Entziehen nach Personalwechsel bleiben offene Hürden. Plane vorher einen geprüften Wiederherstellungsweg.
 
-**Föderation** weitet das Vertrauen des Single Sign-on über Organisationsgrenzen aus. Der Identitätsdienst einer Organisation bürgt gegenüber den Anwendungen einer anderen für seine Nutzenden, sodass dort kein eigenes Konto nötig ist. Die zentralen Gestaltungsfragen sind nicht nur technisch: Welchem Partner wird vertraut, für welche Anwendungen, welche Informationen über die Person werden weitergegeben, und wer ist verantwortlich, wenn ein Konto beim Partner missbraucht wird? Vereinbare das schriftlich und regle auch, wie das Vertrauen endet, wenn die Zusammenarbeit endet.
+## Verzeichnisdienste und Föderation
 
-## Funktionstrennung
+Ein **Verzeichnisdienst** ist der zentrale Speicher der Identitätsdaten: Benutzer, Gruppen, Geräte und Attribute. Er bietet einen Ort zum Anlegen, Ändern und Deaktivieren von Konten, aber falsche oder veraltete Attribute führen zu falschem Zugriff. Lege fest, wer welches Attribut verantwortet (zum Beispiel die Personalabteilung für die Funktion), und schütze das Verzeichnis selbst, ein bevorzugtes Ziel. **Föderation** dehnt Single Sign-on über Organisationsgrenzen aus: Der Identitätsdienst einer Organisation bürgt gegenüber den Anwendungen einer anderen für seine Nutzenden. Vereinbare schriftlich, welchem Partner für welche Anwendungen vertraut wird, welche Nutzerdaten weitergegeben werden, wer bei Missbrauch verantwortlich ist und wie das Vertrauen endet.
 
-**Funktionstrennung** bedeutet, dass keine einzelne Person einen kritischen Prozess allein abschließen kann, zum Beispiel eine Zahlung sowohl beantragen als auch freigeben oder den eigenen Zugriff sowohl anlegen als auch genehmigen. Ermittle die unverträglichen Kombinationen in deiner Organisation, am besten mit den Verantwortlichen für Finanzen und Compliance, und lass das Zugriffssystem sie verhindern oder melden. Wo kleine Teams nicht vollständig trennen können, ergänze ausgleichende Kontrollen wie zusätzliche Prüfung.
+## Funktionstrennung und Protokolle
 
-## Audit-Trails
+**Funktionstrennung** heißt, dass niemand einen kritischen Vorgang allein abschließt, etwa die eigenen Zugriffe beantragen und genehmigen. Die BSI-Hinweise (ORP.4.M4) sagen, dass unvereinbare Aufgaben durch das Identitäts- und Berechtigungsmanagement getrennt werden müssen und Konflikte in der Dokumentation hervorzuheben sind. Ermittle unvereinbare Kombinationen mit den Verantwortlichen für Finanzen und Compliance und lass das System sie verhindern oder melden; wo kleine Teams nicht vollständig trennen können, ergänze eine ausgleichende Prüfung.
 
-Ein **Audit-Trail** hält fest, wer wann was an welchem Objekt getan hat: Anmeldungen, Rechteänderungen, privilegierte Aktionen. Er erlaubt, Vorfälle zu untersuchen und einer Prüfung zu zeigen, dass Kontrollen wirken. Sorge dafür, dass Protokolle für wichtige Ereignisse vollständig sind, vor Änderungen durch die Protokollierten geschützt, zeitlich synchronisiert und so lange aufbewahrt werden, wie Richtlinie und rechtliche Vorgaben es verlangen. Protokolle enthalten auch personenbezogene Daten, beschränke also, wer sie lesen darf.
+Ein **Protokoll** hält fest, wer wann was mit welchem Objekt getan hat. Protokolle sollen vollständig, vor Änderungen durch die Protokollierten geschützt, zeitsynchron sein und so lange aufbewahrt werden, wie Richtlinie und Gesetz es verlangen. Protokolle enthalten personenbezogene Daten, beschränke also, wer sie lesen darf.
 
-## Praxisbeispiel
+## Was die Belege abdecken
 
-Bei der jährlichen Prüfung der Finanzanwendung exportierst du die Gruppen und schickst jeder verantwortlichen Person eine kurze Liste. Eine Person stellt fest, dass zwei Mitarbeitende sowohl „Rechnungen erfassen“ als auch „Zahlungen freigeben“ innehaben. Der Konflikt wird beseitigt: Eine Person behält die Freigabe, die andere die Erfassung. Ein ehemaliges Projektmitglied in einer Admin-Gruppe fällt auf, weil das Protokoll seit Monaten keine Nutzung zeigt; die Mitgliedschaft wird entfernt. Du dokumentierst, wer geprüft, was geändert wurde und wann, legst den Nachweis zur Prüfakte und setzt den nächsten Prüftermin.
+Ein systematischer Review von 2019 zu 623 MFA-Arbeiten (arXiv-Preprint) fand, dass nur 9,1 % eine Nutzerbewertung enthielten und 2,4 % (15 Arbeiten) die Einführung in Organisationen behandelten. Behandle Roll-out-Hinweise deshalb als Praxis, nicht als belegte Wirkung.
 
-## Kernaussagen
+## Beispiel
 
-- Regelmäßige Berechtigungsprüfungen mit klarem Umfang, Verantwortlichen und Nachverfolgung durchführen; Schweigen ist keine Zustimmung.
-- Privilegierten Zugriff in Zahl und Dauer begrenzen, schützen und protokollieren.
-- Ein Verzeichnisdienst ist die zentrale Quelle für Identitätsdaten; seine Daten brauchen Verantwortliche.
-- Föderation braucht schriftliche Vereinbarungen zu Vertrauen, Daten und Verantwortung.
-- Unverträgliche Aufgaben trennen und geschützte Audit-Trails führen.
+Bei der jährlichen Prüfung der Finanzanwendung schickst du jeder Eigentümerin eine kurze Liste. Ein Eigentümer findet zwei Personen, die sowohl "Rechnungen erfassen" als auch "Zahlungen freigeben" haben; eine behält die Freigabe, die andere die Erfassung. Ein ehemaliges Projektmitglied in einer Admin-Gruppe, seit Monaten ohne Nutzung, wird entfernt. Du hältst fest, wer geprüft und was sich wann geändert hat.
+
+## Wichtigste Punkte
+
+- Führe regelmäßige Berechtigungsprüfungen mit Umfang, Verantwortlichen und Nachverfolgung durch; Schweigen ist keine Zustimmung.
+- Beschränke privilegierten Zugriff in Zahl und Zeit, schütze ihn möglichst mit phishing-resistenter MFA und protokolliere ihn.
+- Gestalte die Wiederherstellung so stark wie die Einrichtung, bevor du Passkeys oder Token ausrollst.
+- Föderation braucht eine schriftliche Vereinbarung zu Vertrauen, Daten und Verantwortung.
+- Trenne unvereinbare Aufgaben und führe geschützte Protokolle.

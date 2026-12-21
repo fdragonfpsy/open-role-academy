@@ -11,86 +11,115 @@ objectives:
   - Handle account lockouts without weakening security.
 minutes: 30
 resources:
+  - bsi-orp-4-identity-access
+  - bsi-orp4-umsetzungshinweise-2020
+  - nist-csf-2-0
+  - nist-sp-800-63b-4
+  - ncsc-mfa-choosing-services
+  - ncsc-mfa-why-it-matters
+  - bsi-2fa-bewertung
   - wikipedia-role-based-access-control
   - wikipedia-access-control
   - wikipedia-de-rollenbasierte-zugriffskontrolle
   - wikipedia-de-single-sign-on
 status: ai-draft
 sources:
-  - title: "Role-based access control"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Role-based_access_control
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
+  - title: "The NIST Cybersecurity Framework (CSF) 2.0"
+    author: "NIST"
+    url: https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf
+    license: free-access
+    licenseUrl: https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf
     usage: cited
-  - title: "Access control"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Access_control
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
+  - title: "BSI: Umsetzungshinweise zum Baustein ORP.4 Identitäts- und Berechtigungsmanagement (2020)"
+    author: "BSI"
+    url: https://epflicht.ulb.uni-bonn.de/download/pdf/594051
+    license: free-access
+    licenseUrl: https://epflicht.ulb.uni-bonn.de/download/pdf/594051
     usage: cited
-  - title: "Single sign-on"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Single_sign-on
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
+  - title: "Multi-factor authentication for your corporate online services: Why MFA matters"
+    author: "National Cyber Security Centre (UK)"
+    url: https://www.ncsc.gov.uk/collection/mfa-for-your-corporate-online-services/why-mfa-matters
+    license: free-access
+    licenseUrl: https://www.ncsc.gov.uk/collection/mfa-for-your-corporate-online-services/why-mfa-matters
+    usage: cited
+  - title: "Multi-factor authentication for your corporate online services: Choosing online services with the right authentication"
+    author: "National Cyber Security Centre (UK)"
+    url: https://www.ncsc.gov.uk/collection/mfa-for-your-corporate-online-services/choosing-online-services-with-right-authentication
+    license: free-access
+    licenseUrl: https://www.ncsc.gov.uk/collection/mfa-for-your-corporate-online-services/choosing-online-services-with-right-authentication
+    usage: cited
+  - title: "Wie sicher und einfach sind Verfahren der Zwei-Faktor-Authentisierung?"
+    author: "BSI"
+    url: https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/Informationen-und-Empfehlungen/Cyber-Sicherheitsempfehlungen/Accountschutz/Zwei-Faktor-Authentisierung/Bewertung-2FA-Verfahren/bewertung-2fa-verfahren_node.html
+    license: free-access
+    licenseUrl: https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/Informationen-und-Empfehlungen/Cyber-Sicherheitsempfehlungen/Accountschutz/Zwei-Faktor-Authentisierung/Bewertung-2FA-Verfahren/bewertung-2fa-verfahren_node.html
+    usage: cited
+  - title: "NIST SP 800-63B-4 Digital Identity Guidelines: Authentication and Authenticator Management"
+    author: "NIST"
+    url: https://pages.nist.gov/800-63-4/sp800-63b/authenticators
+    license: free-access
+    licenseUrl: https://pages.nist.gov/800-63-4/sp800-63b/authenticators
     usage: cited
 ---
 
 ## Why this matters
 
-At the foundation level you managed single accounts. In real organisations there are hundreds of accounts and many systems. Granting rights person by person does not scale, is error-prone and leaves nobody able to say who may do what. Good structure and clear processes make access both safer and faster.
+At foundation level you managed single accounts. In real organisations there are hundreds of accounts and many systems. Granting rights person by person does not scale, is error-prone and leaves nobody able to say who may do what. Clear structure and processes make access both safer and faster.
 
 ## Groups and roles (RBAC)
 
-In **role-based access control (RBAC)** permissions are attached to **roles**, and people receive roles according to their job. A common practical form is the **group**: you put people in a group such as "Accounting" and give the group access to a shared folder or application. Benefits:
+In **role-based access control (RBAC)** permissions are attached to **roles**, and people receive roles according to their job. The practical form is the **group**: put people in a group such as "Accounting" and give the group access to a share or application. Benefits:
 
 - A new colleague gets the right access by joining the right groups.
 - Changing a role means changing group membership, not hunting for individual rights.
 - You can answer "who has access to this?" by looking at a group.
 
-Keep names clear and descriptions current. Avoid giving rights to individuals directly, because those exceptions are invisible later.
+Keep names clear and descriptions current, and avoid rights granted to individuals directly, because those exceptions are invisible later. The BSI building block ORP.4 (identity and authorisation management) starts the same way: a rule for setting up users and user groups comes first.
 
 ## Least privilege
 
-The **principle of least privilege** says a person or program should have only the access needed for the task, and no more. If a service desk agent only needs to reset passwords, they do not need full administrator rights. Start with little and add on justified request, rather than starting broad and trimming later. Time-limited access for a specific task fits the principle well.
+The **principle of least privilege** says a person or program should have only the access needed for the task. NIST's Cybersecurity Framework 2.0 states that access permissions are defined in a policy, managed, enforced and reviewed, and incorporate least privilege and separation of duties (PR.AA-05). A service desk agent who only resets passwords does not need full administrator rights. Start with little and add on justified request; time-limited access for a specific task fits well.
 
 ## Access requests and approvals
 
-An access request should answer: who needs what, why, for how long, and who approved it. A typical flow:
+An access request should answer: who needs what, why, for how long, and who approved it.
 
 1. The requester or their manager submits the request in the ticket system.
 2. The **owner of the resource** or the manager approves. Support staff do not approve their own or a friend's request.
 3. You grant exactly what was approved, preferably by adding a group.
 4. You document it and tell the requester.
 
-The approval is not bureaucracy: it ties the right to a decision that someone is accountable for, and it provides evidence later.
+Approval ties a right to a decision someone is accountable for, and the documentation is the evidence for the later review.
 
 ## Single sign-on
 
-**Single sign-on (SSO)** lets a person sign in once and then use several applications without entering credentials again. A central identity service checks who the person is, and the applications trust its result. For users this means fewer passwords. For support it means:
+**Single sign-on (SSO)** lets a person sign in once and use several applications. A central identity service checks who the person is, and the applications trust its result. For support this means:
 
-- A problem with the central sign-in can affect many applications at once, so check there first when several systems fail together.
-- Strong protection such as MFA at that one place protects everything behind it.
-- Removing the central account cuts access to connected applications, though a few may still keep their own local accounts; know which ones.
+- A problem with the central sign-in can hit many applications at once, so check there first when several systems fail together.
+- Strong protection such as MFA at that one place protects everything behind it. The UK NCSC advises preferring online services that support a corporately trusted SSO.
+- Removing the central account cuts access to connected applications, but some may keep local accounts; know which ones.
+
+## MFA in operation
+
+Choose methods with the attacks in mind. The BSI says e-mail, SMS and one-time app codes do not stop real-time phishing; the UK NCSC names code interception and push fatigue. If a user reports a flood of approval prompts they did not trigger, treat it as an attack: do not approve, reset the password and report it. NIST's 2025 guidance goes further and no longer accepts a plain approve/deny push as an out-of-band method.
 
 ## Handling lockouts
 
-Accounts lock after repeated failed sign-ins to hinder password guessing. When a user is locked out:
+Accounts lock after repeated failed sign-ins to hinder password guessing; NIST requires verifiers to limit failed attempts by rate limiting. When a user is locked out:
 
 - Verify identity as for a password reset before unlocking.
-- Look for the cause. One wrong password after a change is harmless; repeated attempts from an unusual place or at night may be an attack. In that case, report it as a security incident and reset the password.
-- A saved old password on a phone or mail client is a frequent cause of repeated lockouts; check connected devices.
-- Do not disable the lockout feature to reduce calls; improve self-service instead.
+- Look for the cause. One wrong password after a change is harmless; repeated attempts from an unusual place or at night may be an attack, so report it and reset the password.
+- A saved old password on a phone or mail client is a frequent cause of repeated lockouts.
+- Do not weaken the lockout to reduce calls; improve self-service instead.
 
 ## Worked example
 
-Mr Okafor moves from sales support to the finance team. His manager files a ticket. You remove him from the sales groups, add him to the finance group the manager approved, and check that he can open the finance share but not the sales-only CRM export. Two days later he is locked out. You verify his identity by call-back and find that his old phone still tries the former password every few minutes. You remove the stale mail profile from the phone, unlock the account and note the cause in the ticket.
+Mr Okafor moves from sales support to finance. His manager files a ticket. You remove him from the sales groups, add him to the finance group the manager approved, and check that he can open the finance share but not the sales-only CRM export. Two days later he is locked out. You verify his identity by call-back and find that his old phone still tries the former password every few minutes. You remove the stale mail profile, unlock the account and note the cause in the ticket.
 
 ## Key takeaways
 
-- Grant access through groups and roles, not through individual exceptions.
+- Grant access through groups and roles, not individual exceptions.
 - Give the least privilege needed, preferably time-limited for special tasks.
 - Every access request needs a named approver and a record.
-- With SSO, a central problem hits many applications; protect and check the central sign-in first.
-- Verify identity before unlocking and look for the cause of lockouts.
+- With SSO a central problem hits many applications; protect and check the central sign-in first.
+- Treat unexpected MFA prompts and repeated lockouts as possible attacks, and verify identity before unlocking.
