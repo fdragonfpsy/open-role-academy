@@ -11,86 +11,115 @@ objectives:
   - Kontosperren behandeln, ohne die Sicherheit zu schwächen.
 minutes: 30
 resources:
-  - wikipedia-de-rollenbasierte-zugriffskontrolle
-  - wikipedia-de-single-sign-on
+  - bsi-orp-4-identity-access
+  - bsi-orp4-umsetzungshinweise-2020
+  - nist-csf-2-0
+  - nist-sp-800-63b-4
+  - ncsc-mfa-choosing-services
+  - ncsc-mfa-why-it-matters
+  - bsi-2fa-bewertung
   - wikipedia-role-based-access-control
   - wikipedia-access-control
+  - wikipedia-de-rollenbasierte-zugriffskontrolle
+  - wikipedia-de-single-sign-on
 status: ai-draft
 sources:
-  - title: "Rollenbasierte Zugriffskontrolle"
-    author: Wikipedia contributors
-    url: https://de.wikipedia.org/wiki/Rollenbasierte_Zugriffskontrolle
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
+  - title: "The NIST Cybersecurity Framework (CSF) 2.0"
+    author: "NIST"
+    url: https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf
+    license: free-access
+    licenseUrl: https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf
     usage: cited
-  - title: "Single Sign-on"
-    author: Wikipedia contributors
-    url: https://de.wikipedia.org/wiki/Single_Sign-on
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
+  - title: "BSI: Umsetzungshinweise zum Baustein ORP.4 Identitäts- und Berechtigungsmanagement (2020)"
+    author: "BSI"
+    url: https://epflicht.ulb.uni-bonn.de/download/pdf/594051
+    license: free-access
+    licenseUrl: https://epflicht.ulb.uni-bonn.de/download/pdf/594051
     usage: cited
-  - title: "Access control"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Access_control
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
+  - title: "Multi-factor authentication for your corporate online services: Why MFA matters"
+    author: "National Cyber Security Centre (UK)"
+    url: https://www.ncsc.gov.uk/collection/mfa-for-your-corporate-online-services/why-mfa-matters
+    license: free-access
+    licenseUrl: https://www.ncsc.gov.uk/collection/mfa-for-your-corporate-online-services/why-mfa-matters
+    usage: cited
+  - title: "Multi-factor authentication for your corporate online services: Choosing online services with the right authentication"
+    author: "National Cyber Security Centre (UK)"
+    url: https://www.ncsc.gov.uk/collection/mfa-for-your-corporate-online-services/choosing-online-services-with-right-authentication
+    license: free-access
+    licenseUrl: https://www.ncsc.gov.uk/collection/mfa-for-your-corporate-online-services/choosing-online-services-with-right-authentication
+    usage: cited
+  - title: "Wie sicher und einfach sind Verfahren der Zwei-Faktor-Authentisierung?"
+    author: "BSI"
+    url: https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/Informationen-und-Empfehlungen/Cyber-Sicherheitsempfehlungen/Accountschutz/Zwei-Faktor-Authentisierung/Bewertung-2FA-Verfahren/bewertung-2fa-verfahren_node.html
+    license: free-access
+    licenseUrl: https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/Informationen-und-Empfehlungen/Cyber-Sicherheitsempfehlungen/Accountschutz/Zwei-Faktor-Authentisierung/Bewertung-2FA-Verfahren/bewertung-2fa-verfahren_node.html
+    usage: cited
+  - title: "NIST SP 800-63B-4 Digital Identity Guidelines: Authentication and Authenticator Management"
+    author: "NIST"
+    url: https://pages.nist.gov/800-63-4/sp800-63b/authenticators
+    license: free-access
+    licenseUrl: https://pages.nist.gov/800-63-4/sp800-63b/authenticators
     usage: cited
 ---
 
 ## Warum das wichtig ist
 
-Auf der Einstiegsstufe hast du einzelne Konten verwaltet. In echten Organisationen gibt es Hunderte Konten und viele Systeme. Rechte Person für Person zu vergeben, skaliert nicht, ist fehleranfällig und lässt niemanden mehr sagen, wer was darf. Gute Struktur und klare Prozesse machen Zugriff sicherer und schneller.
+Auf Grundlagenniveau hast du einzelne Konten verwaltet. In echten Organisationen gibt es Hunderte Konten und viele Systeme. Rechte Person für Person zu vergeben skaliert nicht, ist fehleranfällig und lässt niemanden mehr sagen, wer was darf. Klare Strukturen und Abläufe machen Zugriff sicherer und schneller.
 
 ## Gruppen und Rollen (RBAC)
 
-Bei der **rollenbasierten Zugriffskontrolle (RBAC)** hängen Berechtigungen an **Rollen**, und Personen erhalten Rollen entsprechend ihrer Aufgabe. Eine verbreitete praktische Form ist die **Gruppe**: Du nimmst Personen in eine Gruppe wie „Buchhaltung“ auf und gibst der Gruppe Zugriff auf ein gemeinsames Laufwerk oder eine Anwendung. Vorteile:
+Bei der **rollenbasierten Zugriffskontrolle (RBAC)** hängen Berechtigungen an **Rollen**, und Menschen erhalten Rollen entsprechend ihrer Aufgabe. Die praktische Form ist die **Gruppe**: Du nimmst Personen in eine Gruppe wie "Buchhaltung" auf und gibst der Gruppe Zugriff auf eine Ablage oder Anwendung. Vorteile:
 
-- Neue Mitarbeitende erhalten den passenden Zugriff durch die Aufnahme in die richtigen Gruppen.
-- Ein Rollenwechsel bedeutet, Gruppenmitgliedschaften zu ändern, statt einzelne Rechte zu suchen.
-- Die Frage „Wer hat darauf Zugriff?“ beantwortest du mit einem Blick auf eine Gruppe.
+- Neue Kolleg:innen erhalten den richtigen Zugriff, indem sie in die richtigen Gruppen kommen.
+- Ein Rollenwechsel bedeutet geänderte Gruppenmitgliedschaft statt der Suche nach Einzelrechten.
+- Die Frage "Wer hat darauf Zugriff?" beantwortest du mit einem Blick auf die Gruppe.
 
-Halte Namen klar und Beschreibungen aktuell. Vermeide Rechte direkt an Einzelpersonen, denn solche Ausnahmen sind später unsichtbar.
+Halte Namen klar und Beschreibungen aktuell, und vermeide Rechte, die direkt an Einzelpersonen vergeben sind, denn diese Ausnahmen sind später unsichtbar. Auch der BSI-Baustein ORP.4 (Identitäts- und Berechtigungsmanagement) beginnt so: Zuerst kommt eine Regelung für die Einrichtung von Benutzern und Benutzergruppen.
 
-## Minimalprinzip
+## Minimalprinzip (Least Privilege)
 
-Das **Prinzip der geringsten Rechte** besagt, dass eine Person oder ein Programm nur den Zugriff haben sollte, den die Aufgabe braucht, und nicht mehr. Wenn eine Service-Desk-Mitarbeiterin nur Passwörter zurücksetzen muss, braucht sie keine vollen Administratorrechte. Beginne mit wenig und ergänze auf begründeten Antrag, statt breit zu starten und später zu beschneiden. Zeitlich begrenzter Zugriff für eine bestimmte Aufgabe passt gut zum Prinzip.
+Das **Minimalprinzip** besagt, dass eine Person oder ein Programm nur den Zugriff haben soll, den die Aufgabe braucht. Das NIST Cybersecurity Framework 2.0 verlangt, dass Zugriffsberechtigungen in einer Richtlinie definiert, verwaltet, durchgesetzt und überprüft werden und das Minimalprinzip und die Funktionstrennung berücksichtigen (PR.AA-05). Wer im Service Desk nur Passwörter zurücksetzt, braucht keine vollen Administratorrechte. Beginne mit wenig und füge auf begründete Anfrage hinzu; zeitlich befristeter Zugriff für eine bestimmte Aufgabe passt gut.
 
 ## Zugriffsanträge und Genehmigungen
 
-Ein Zugriffsantrag sollte beantworten: Wer braucht was, warum, wie lange, und wer hat es genehmigt? Ein typischer Ablauf:
+Ein Zugriffsantrag sollte beantworten: wer braucht was, warum, wie lange und wer hat es genehmigt.
 
-1. Die antragstellende Person oder ihre Führungskraft stellt den Antrag im Ticketsystem.
-2. Die **verantwortliche Person für die Ressource** oder die Führungskraft genehmigt. Support-Mitarbeitende genehmigen weder eigene Anträge noch die von Bekannten.
+1. Antragstellende oder ihre Führungskraft reichen den Antrag im Ticketsystem ein.
+2. Die **Eigentümer:in der Ressource** oder die Führungskraft genehmigt. Der Support genehmigt weder eigene Anträge noch die von Bekannten.
 3. Du vergibst genau das Genehmigte, am besten durch Aufnahme in eine Gruppe.
 4. Du dokumentierst es und informierst die antragstellende Person.
 
-Die Genehmigung ist keine Bürokratie: Sie bindet das Recht an eine Entscheidung, für die jemand geradesteht, und liefert später einen Nachweis.
+Die Genehmigung bindet ein Recht an eine Entscheidung, für die jemand verantwortlich ist, und die Dokumentation ist der Nachweis für die spätere Prüfung.
 
 ## Single Sign-on
 
-**Single Sign-on (SSO)** lässt Personen sich einmal anmelden und dann mehrere Anwendungen nutzen, ohne erneut Zugangsdaten einzugeben. Ein zentraler Identitätsdienst prüft, wer die Person ist, und die Anwendungen vertrauen seinem Ergebnis. Für Nutzende bedeutet das weniger Passwörter. Für den Support heißt es:
+**Single Sign-on (SSO)** lässt eine Person sich einmal anmelden und mehrere Anwendungen nutzen. Ein zentraler Identitätsdienst prüft, wer die Person ist, und die Anwendungen vertrauen seinem Ergebnis. Für den Support heißt das:
 
-- Ein Problem an der zentralen Anmeldung kann viele Anwendungen gleichzeitig betreffen; prüfe dort zuerst, wenn mehrere Systeme zugleich ausfallen.
-- Starker Schutz wie MFA an dieser einen Stelle schützt alles dahinter.
-- Das Entfernen des zentralen Kontos kappt den Zugang zu angebundenen Anwendungen, doch einige führen eventuell noch lokale Konten; wisse, welche.
+- Ein Problem an der zentralen Anmeldung kann viele Anwendungen gleichzeitig treffen; prüfe dort zuerst, wenn mehrere Systeme zusammen ausfallen.
+- Starker Schutz wie MFA an dieser einen Stelle schützt alles dahinter. Das britische NCSC rät, Online-Dienste zu bevorzugen, die ein unternehmensweit vertrauenswürdiges SSO unterstützen.
+- Wird das zentrale Konto entfernt, ist der Zugang zu angebundenen Anwendungen weg, einige behalten aber vielleicht lokale Konten; wisse, welche.
 
-## Kontosperren behandeln
+## MFA im Betrieb
 
-Konten sperren sich nach wiederholten Fehlversuchen, um Raten von Passwörtern zu erschweren. Ist jemand gesperrt:
+Wähle Verfahren mit Blick auf die Angriffe. Das BSI sagt, dass E-Mail-, SMS- und App-Einmalcodes Echtzeit-Phishing nicht stoppen; das britische NCSC nennt das Abfangen von Codes und Push-Müdigkeit. Meldet eine Nutzerin eine Flut von Bestätigungsanfragen, die sie nicht ausgelöst hat, behandle das als Angriff: nicht bestätigen, Passwort zurücksetzen und melden. Die NIST-Empfehlung von 2025 geht weiter und akzeptiert ein bloßes Bestätigen/Ablehnen per Push nicht mehr als Out-of-Band-Verfahren.
 
-- Prüfe die Identität wie bei einem Passwort-Reset, bevor du entsperrst.
-- Suche die Ursache. Ein falsches Passwort nach einer Änderung ist harmlos; wiederholte Versuche von ungewöhnlichem Ort oder nachts können ein Angriff sein. Melde das dann als Sicherheitsvorfall und setze das Passwort zurück.
-- Ein gespeichertes altes Passwort auf Smartphone oder Mailprogramm ist eine häufige Ursache für wiederholte Sperren; prüfe verbundene Geräte.
-- Schalte die Sperre nicht ab, um Anrufe zu verringern; verbessere stattdessen die Selbstbedienung.
+## Mit Sperrungen umgehen
 
-## Praxisbeispiel
+Konten sperren sich nach wiederholten Fehlanmeldungen, um das Erraten von Passwörtern zu erschweren; NIST verlangt, dass Prüfsysteme Fehlversuche durch eine Ratenbegrenzung beschränken. Ist jemand ausgesperrt:
 
-Herr Okafor wechselt aus dem Vertriebsinnendienst ins Finanzteam. Seine Führungskraft stellt ein Ticket. Du entfernst ihn aus den Vertriebsgruppen, nimmst ihn in die genehmigte Finanzgruppe auf und prüfst, dass er das Finanzlaufwerk öffnen kann, nicht aber den reinen Vertriebs-Export des CRM. Zwei Tage später ist er gesperrt. Du prüfst seine Identität per Rückruf und stellst fest, dass sein altes Smartphone alle paar Minuten das frühere Passwort probiert. Du entfernst das veraltete Mailprofil vom Gerät, entsperrst das Konto und notierst die Ursache im Ticket.
+- Prüfe die Identität wie beim Zurücksetzen, bevor du entsperrst.
+- Suche die Ursache. Ein falsches Passwort nach einer Änderung ist harmlos; wiederholte Versuche von ungewöhnlichem Ort oder nachts können ein Angriff sein, dann melden und Passwort zurücksetzen.
+- Ein gespeichertes altes Passwort auf Handy oder Mailprogramm ist eine häufige Ursache wiederholter Sperrungen.
+- Schwäche die Sperre nicht ab, um Anrufe zu sparen; verbessere stattdessen die Selbstbedienung.
 
-## Kernaussagen
+## Beispiel
 
-- Zugriff über Gruppen und Rollen vergeben, nicht über individuelle Ausnahmen.
-- Nur die nötigen Rechte geben, für Sonderaufgaben möglichst zeitlich begrenzt.
-- Jeder Zugriffsantrag braucht eine benannte genehmigende Person und ein Protokoll.
-- Bei SSO trifft ein zentrales Problem viele Anwendungen; die zentrale Anmeldung zuerst schützen und prüfen.
-- Vor dem Entsperren die Identität prüfen und die Ursache von Sperren suchen.
+Herr Okafor wechselt vom Vertriebssupport in die Finanzabteilung. Seine Führungskraft legt ein Ticket an. Du entfernst ihn aus den Vertriebsgruppen, nimmst ihn in die genehmigte Finanzgruppe auf und prüfst, dass er die Finanzablage öffnen kann, aber nicht den CRM-Export nur für den Vertrieb. Zwei Tage später ist er ausgesperrt. Du prüfst seine Identität per Rückruf und stellst fest, dass sein altes Handy alle paar Minuten das frühere Passwort versucht. Du entfernst das veraltete Mailprofil, entsperrst das Konto und vermerkst die Ursache im Ticket.
+
+## Wichtigste Punkte
+
+- Vergib Zugriff über Gruppen und Rollen, nicht über Einzelausnahmen.
+- Gib das Minimum an Rechten, bei Sonderaufgaben möglichst befristet.
+- Jeder Zugriffsantrag braucht eine benannte genehmigende Person und eine Dokumentation.
+- Bei SSO trifft ein zentrales Problem viele Anwendungen; schütze und prüfe zuerst die zentrale Anmeldung.
+- Behandle unerwartete MFA-Anfragen und wiederholte Sperrungen als mögliche Angriffe und prüfe vor dem Entsperren die Identität.

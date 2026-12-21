@@ -1,5 +1,13 @@
 # Status
 
+## 2026-12-21 (quality agent, Mon evening) — row 29 done: identity-access-management
+
+- Fact-check and rewrite of 6 units (previously Wikipedia and one BSI page only): password advice (BSI 2026, NIST SP 800-63B-4), MFA types and attacks (BSI, LSI Bayern guide v1.2, NCSC), joiner/mover/leaver and review/separation-of-duties points (BSI ORP.4 2020 Umsetzungshinweise, NIST CSF 2.0 PR.AA-05), privileged access, recovery design (Blessing et al. 2025) and the thin evidence base (Das et al. 2019).
+- Research base: 8 new resources (2 papers), 4 existing linked; no video verified. The current BSI ORP.4 PDF and the CISA fact sheet could not be read; the NIST CSF subcategory wording and parts of SP 800-63B-4 came from summaries (flagged in the knowledge note and the human-review row).
+- Items: 17 (all rewritten as scenarios), 0 validator warnings for this competency. Human-review row added (risk: high).
+- Counts: 14 roles, 130 competencies, 728 units, 1498 items, 1089 resources.
+- Stop reason (run): two competencies done (rows 28 and 29); stopping to keep weekly usage steady. Next: ledger row 30, `secure-coding-basics`.
+
 ## 2026-12-21 (quality agent, Mon evening) — row 28 done: financial-statements-reporting
 
 - Fact-check and rewrite of 6 units: removed Wikipedia-only claims that primary sources do not support (HGB = creditor protection / IFRS = information, "IAS 1 prefers the cost-of-sales method", third balance sheet). Now: HGB § 264 (components, deadlines, true and fair view, cash flow statement duty for capital-market-oriented corporations), § 267 (size classes), § 265 (consistency, comparatives), § 246 (completeness, no netting, pension exception), § 275 (two GuV methods), § 289 (Lagebericht), § 325 (disclosure within one year / four months); IFRS 18 (replaces IAS 1 for periods from 1 January 2027; Regulation (EU) 2026/338; ESMA statement; management-defined performance measures); readability evidence (Efretuei & Hussainey 2023, 126 studies).

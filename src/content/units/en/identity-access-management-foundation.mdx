@@ -11,68 +11,101 @@ objectives:
   - Reset a password only after the person's identity has been verified.
 minutes: 25
 resources:
+  - bsi-sichere-passwoerter
+  - bsi-aendere-passwort-tag-2026
+  - bsi-2fa-bewertung
+  - nist-sp-800-63b-4
+  - ncsc-mfa-why-it-matters
+  - bsi-orp4-umsetzungshinweise-2020
+  - lsi-bayern-phishing-resistente-mfa
   - wikipedia-identity-management
   - wikipedia-multi-factor-authentication
   - wikipedia-de-identitaetsmanagement
-  - bsi-sichere-passwoerter
 status: ai-draft
 sources:
-  - title: "Identity management"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Identity_management
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
+  - title: "Sichere Passwörter erstellen"
+    author: "BSI"
+    url: https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/Informationen-und-Empfehlungen/Cyber-Sicherheitsempfehlungen/Accountschutz/Sichere-Passwoerter-erstellen/sichere-passwoerter-erstellen_node.html
+    license: free-access
+    licenseUrl: https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/Informationen-und-Empfehlungen/Cyber-Sicherheitsempfehlungen/Accountschutz/Sichere-Passwoerter-erstellen/sichere-passwoerter-erstellen_node.html
     usage: cited
-  - title: "Multi-factor authentication"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Multi-factor_authentication
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
+  - title: "Wirksamer Schutz von Benutzerkonten: Der Ändere-dein-Passwort-Tag braucht ein Update"
+    author: "BSI"
+    url: https://www.bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2026/260130_Aendere-dein-Passwort-Tag.html
+    license: free-access
+    licenseUrl: https://www.bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2026/260130_Aendere-dein-Passwort-Tag.html
+    usage: cited
+  - title: "Wie sicher und einfach sind Verfahren der Zwei-Faktor-Authentisierung?"
+    author: "BSI"
+    url: https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/Informationen-und-Empfehlungen/Cyber-Sicherheitsempfehlungen/Accountschutz/Zwei-Faktor-Authentisierung/Bewertung-2FA-Verfahren/bewertung-2fa-verfahren_node.html
+    license: free-access
+    licenseUrl: https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/Informationen-und-Empfehlungen/Cyber-Sicherheitsempfehlungen/Accountschutz/Zwei-Faktor-Authentisierung/Bewertung-2FA-Verfahren/bewertung-2fa-verfahren_node.html
+    usage: cited
+  - title: "NIST SP 800-63B-4 Digital Identity Guidelines: Authentication and Authenticator Management"
+    author: "NIST"
+    url: https://pages.nist.gov/800-63-4/sp800-63b/authenticators
+    license: free-access
+    licenseUrl: https://pages.nist.gov/800-63-4/sp800-63b/authenticators
+    usage: cited
+  - title: "Multi-factor authentication for your corporate online services: Why MFA matters"
+    author: "National Cyber Security Centre (UK)"
+    url: https://www.ncsc.gov.uk/collection/mfa-for-your-corporate-online-services/why-mfa-matters
+    license: free-access
+    licenseUrl: https://www.ncsc.gov.uk/collection/mfa-for-your-corporate-online-services/why-mfa-matters
+    usage: cited
+  - title: "BSI: Umsetzungshinweise zum Baustein ORP.4 Identitäts- und Berechtigungsmanagement (2020)"
+    author: "BSI"
+    url: https://epflicht.ulb.uni-bonn.de/download/pdf/594051
+    license: free-access
+    licenseUrl: https://epflicht.ulb.uni-bonn.de/download/pdf/594051
+    usage: cited
+  - title: "Phishing-resistente Multifaktor-Authentifizierung (Leitfaden, Version 1.2)"
+    author: "Landesamt für Sicherheit in der Informationstechnik (LSI), Bayern"
+    url: https://lsi.bayern.de/mam/aktuelles/phishing-resistente_multifaktor-authentifizierung_v1-2.pdf
+    license: free-access
+    licenseUrl: https://lsi.bayern.de/mam/aktuelles/phishing-resistente_multifaktor-authentifizierung_v1-2.pdf
     usage: cited
 ---
 
 ## Why this matters
 
-Almost everything a person does at work starts with signing in. If the wrong person gets into an account, or the right person cannot get in, work stops or data is exposed. Identity and access management is the discipline of making sure the right people have the right access, and only for as long as they need it. In IT support you will touch it every day: new accounts, forgotten passwords, people who change teams or leave.
+Almost everything a person does at work starts with signing in. If the wrong person gets into an account, or the right person cannot get in, work stops or data is exposed. Identity and access management means making sure the right people have the right access, for as long as they need it. In IT support you touch it daily: new accounts, forgotten passwords, movers and leavers.
 
 ## Accounts and identities
 
-An **identity** describes a person (or a system) in the organisation's records. A **user account** is how that identity signs in to a system. Two rules follow:
+An **identity** describes a person (or a system) in the organisation's records. A **user account** is how that identity signs in. Two working rules, widely used in practice:
 
-- **One person, one account.** Shared accounts make it impossible to tell who did what, and they are hard to secure when someone leaves.
-- **Separate everyday and administrative use.** Administrators should work with a normal account for daily tasks and use an elevated account only when needed.
+- **One person, one account.** Shared accounts make it impossible to tell who did what and are hard to close when someone leaves.
+- **Separate everyday and administrative use.** Administrators work with a normal account for daily tasks and use an elevated account only when needed.
 
 ## Passwords and password managers
 
-A password is a secret that proves you are the account holder. Good practice, in line with the guidance of the German BSI:
+German BSI advice for users: use a long, unique password for every service; a passphrase of five to six random words works; use a password manager instead of memorising dozens; and do not change passwords on a fixed schedule just because a calendar says so (BSI, January 2026). Change a password when it may be known to someone else. Never share passwords by email or chat.
 
-- Use a **long, unique password** for every service. Reuse is dangerous because one leak then opens many doors.
-- Use a **password manager** so that nobody has to remember dozens of passwords. The user only memorises one strong main password.
-- Never share passwords by email, chat or phone, and never write them on a note at the desk.
+If your organisation builds or configures a sign-in system, NIST's 2025 guidance (SP 800-63B-4) is a useful benchmark: at least 15 characters when the password is the only factor (8 when it is one part of multi-factor sign-in), a maximum length of at least 64 characters, no forced composition rules, no forced periodic change, a blocklist of common or leaked passwords, and pasting from a password manager allowed. This is US guidance used here as a reference, not German law.
 
 ## Multi-factor authentication
 
-**Multi-factor authentication (MFA)** requires more than one kind of proof before access is granted. The usual kinds are something you **know** (a password), something you **have** (a phone or a security key) and something you **are** (a fingerprint). Even if a password is stolen, for example through phishing, the attacker still lacks the second factor. Explain to users that MFA is not a sign of distrust but a safety net, and help them set it up properly, including a recovery option.
+**Multi-factor authentication (MFA)** needs more than one kind of proof: something you know (a password), something you have (a phone or security key) or something you are (a fingerprint). Not all methods are equal. The BSI states that e-mail codes, SMS codes and app-generated one-time codes (TOTP) do not protect against real-time phishing, where a fake site relays the code at once; passkeys do resist it. The UK NCSC names two attacks on weaker MFA: interception of one-time codes through a disguised site and "push fatigue", where a user is flooded with approval prompts until they tap yes. Still, any MFA is better than a password alone. Help users set it up, including a recovery option; the BSI advises checking recovery at set-up.
 
 ## The account lifecycle: joiner, mover, leaver
 
-Accounts have a life of their own:
-
-1. **Joiner:** a new colleague starts. Create the account from an approved request, give the standard access for their role and no more, and hand over the first sign-in safely.
-2. **Mover:** a colleague changes role or team. Add the access the new role needs and **remove the access the old role needed**. Forgetting the removal is how people collect rights over the years.
-3. **Leaver:** a colleague leaves. Disable the account on the last day or at the agreed time, handle mailbox and files as the process says, and retrieve devices and tokens.
+1. **Joiner:** create the account from an approved request, give the standard access for the role and no more, and hand over the first sign-in safely.
+2. **Mover:** add the access the new role needs and **remove what the old role needed**. Forgetting the removal is how people collect rights over the years.
+3. **Leaver:** block the account within a defined time. BSI implementation guidance (2020 edition) suggests deactivating first, for example for a month, and removing accounts from production systems after a defined waiting period, for example within three months after departure. Retrieve devices and tokens.
 
 ## Secure password resets
 
-A password reset is a favourite target for impostors, because a successful call hands over an account. Before you reset, **verify identity** using the method your organisation defines, for example a call-back to the number stored in the directory, confirmation by the manager, or a self-service reset with MFA. Do not accept "I am in a hurry" or an unknown caller's own phone number as proof. After the reset, force a change at next sign-in, deliver the temporary password over a different channel than the request, and note the reset in the ticket.
+A reset is a favourite target for impostors, because a successful call hands over an account. Before you reset, **verify identity** with the method your organisation defines, for example a call-back to the number stored in the directory, confirmation by the manager, or a self-service reset with MFA. An unknown caller's own phone number is not proof. The Bavarian state agency LSI adds that recovery must never be weaker than the original enrolment. After the reset, force a change at next sign-in, send the temporary password by a different channel, and note it in the ticket.
 
 ## Worked example
 
-Ms Weber calls: she has forgotten her password and has a meeting in ten minutes. You do not know her voice. You follow the procedure: you call back the number stored in the directory, she picks up, and you trigger the reset. The temporary password goes to the registered mobile number by the approved method, and the system makes her choose a new one. You record the steps in the ticket. A week later, the same procedure stops an attacker who called pretending to be an executive: the call-back reaches the real person, who knows nothing about it.
+Ms Weber calls: she has forgotten her password and has a meeting in ten minutes. You do not know her voice, so you call back the number stored in the directory. She picks up, you trigger the reset, the temporary password goes to her registered mobile by the approved method, and she must choose a new one. You record the steps in the ticket. A week later the same procedure stops a caller who pretended to be an executive: the call-back reaches the real person, who knows nothing about it.
 
 ## Key takeaways
 
-- One person, one account; admins use separate elevated accounts.
-- Use long, unique passwords, stored in a password manager; enable MFA.
-- Movers lose old access, leavers are disabled on time.
-- Never reset a password without verifying identity by an agreed method.
+- One person, one account; administrators use a separate elevated account.
+- Long, unique passwords from a password manager; change them on suspicion of compromise, not on a calendar.
+- Any MFA beats none; app and SMS codes can still be phished, passkeys resist it.
+- Movers lose old access; leavers are blocked on time.
+- Never reset a password without verifying identity; recovery must not be weaker than enrolment.
