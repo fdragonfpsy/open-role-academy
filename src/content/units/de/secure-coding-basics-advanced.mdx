@@ -2,14 +2,21 @@
 id: secure-coding-basics-advanced
 competency: secure-coding-basics
 level: advanced
-title: "CSRF, sicheres Design und Sicherheit in der Pipeline"
+title: "CSRF, sicheres Design, Sicherheit in der Pipeline und was die Evidenz sagt"
 objectives:
-  - "Cross-Site-Request-Forgery erklären und gängige Abwehr nennen."
-  - "Serverseitige Validierung und sichere Voreinstellungen als Entwurfsregeln anwenden."
-  - "Fuzzing, statische Analyse und Review als Sicherheitstests einsetzen."
-  - "Risiken durch Abhängigkeiten und Lieferkette für ein Team beurteilen."
-minutes: 30
+  - "Cross-Site-Request-Forgery, ihre Abwehr und die Aushebelung durch eine XSS-Lücke erklären."
+  - "Serverseitige Validierung und sichere Voreinstellungen als Entwurfsregeln anwenden und Abwägungen bei der Passwortspeicherung treffen."
+  - "Sicherheitsprüfungen in der Auslieferungs-Pipeline planen und ihre Funde bewerten, mit Praktiken des NIST SSDF."
+  - "Schwächenlisten und Forschung zu Sicherheitspraxis mit Blick auf ihre Grenzen nutzen."
+minutes: 40
 resources:
+  - owasp-cs-csrf-prevention
+  - owasp-cs-xss-prevention
+  - owasp-cs-password-storage
+  - nist-sp-800-218-ssdf
+  - mitre-cwe-top25-2025
+  - kholoosi-vulnerability-management-slr
+  - kudriavtseva-2023-secure-development-methodologies
   - wikipedia-cross-site-request-forgery
   - wikipedia-data-validation
   - wikipedia-fuzzing
@@ -19,6 +26,44 @@ resources:
   - wikipedia-de-fuzzing
 status: ai-draft
 sources:
+  - title: "Cross-Site Request Forgery Prevention Cheat Sheet"
+    author: "OWASP Cheat Sheet Series Team"
+    url: https://cheatsheetseries.owasp.org/cheatsheets/Cross-Site_Request_Forgery_Prevention_Cheat_Sheet.html
+    license: CC-BY-SA-4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
+    usage: cited
+  - title: "Cross Site Scripting Prevention Cheat Sheet"
+    author: "OWASP Cheat Sheet Series Team"
+    url: https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html
+    license: CC-BY-SA-4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
+    usage: cited
+  - title: "Password Storage Cheat Sheet"
+    author: "OWASP Cheat Sheet Series Team"
+    url: https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html
+    license: CC-BY-SA-4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
+    usage: cited
+  - title: "Secure Software Development Framework (SSDF) Version 1.1, NIST SP 800-218"
+    author: "Souppaya, Scarfone, Dodson (NIST)"
+    url: https://csrc.nist.gov/pubs/sp/800/218/final
+    usage: cited
+  - title: "2025 CWE Top 25 Most Dangerous Software Weaknesses"
+    author: "MITRE"
+    url: https://cwe.mitre.org/top25/archive/2025/2025_cwe_top25.html
+    usage: cited
+  - title: "An Industry Perspective on Software Vulnerability Management: A Systematic Review (arXiv preprint 2611.23267)"
+    author: "Kholoosi, Le, Babar"
+    url: https://arxiv.org/pdf/2611.23267
+    usage: cited
+  - title: "A Systematic Literature Review on Static Application Security Testing (SAST) Tools: Evaluation, Benchmarks, Challenges, and Future Directions (EASE 2025, abstract only)"
+    author: "Dalaq et al."
+    url: https://doi.org/10.1145/3727967.3756838
+    usage: cited
+  - title: "Regulation (EU) 2024/2847 (Cyber Resilience Act), title and dates only"
+    author: "European Parliament and Council"
+    url: https://eur-lex.europa.eu/eli/reg/2024/2847/oj/eng
+    usage: cited
   - title: "Cross-site request forgery"
     author: "Wikipedia contributors"
     url: https://en.wikipedia.org/wiki/Cross-site_request_forgery
@@ -62,48 +107,51 @@ sources:
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/deed.de
     usage: cited
 ---
-
 ## Warum das wichtig ist
 
-Auf fortgeschrittenem Niveau bist du nicht nur für deinen Code verantwortlich, sondern dafür, wie ein Team Sicherheitslücken verhindert, findet und behandelt. Dazu braucht es Entwurfsregeln, die den sicheren Weg zum einfachen machen, und Tests, die bei jeder Änderung laufen.
+Auf fortgeschrittenem Niveau bist du dafür verantwortlich, wie ein Team Sicherheitslücken verhindert, findet und behandelt: Entwurfsregeln, die den sicheren Weg zum einfachen machen, Tests bei jeder Änderung und ein Gefühl dafür, was die Evidenz trägt.
 
 ## Cross-Site-Request-Forgery (CSRF)
 
-**CSRF** bringt den Browser einer angemeldeten Person dazu, eine Anfrage an eine Website zu senden, bei der sie authentifiziert ist, zum Beispiel über einen präparierten Link oder ein Formular auf einer anderen Seite. Hängt der Browser die Sitzungsdaten automatisch an, kann der Server die Anfrage für echt halten. Gängige Abwehr:
+**CSRF** bringt den Browser einer angemeldeten Person dazu, eine Anfrage an eine Seite zu senden, bei der sie authentifiziert ist, etwa über einen präparierten Link auf einer anderen Seite. Hängt der Browser die Sitzungsdaten automatisch an, kann der Server die Anfrage für echt halten. Das Cheat Sheet von OWASP setzt diese Reihenfolge:
 
-- Ein geheimes, unvorhersehbares **Anti-CSRF-Token** pro Sitzung oder Formular, das der Server bei zustandsändernden Anfragen prüft.
-- Cookie-Attribute, die das Senden von Cookies bei seitenübergreifenden Anfragen einschränken (das SameSite-Attribut), als zusätzliche Schicht.
-- Zustand nie mit GET-Anfragen ändern.
+- **Nutze den CSRF-Schutz deines Frameworks** und lass ihn eingeschaltet. Sonst füge jeder zustandsändernden Anfrage ein **CSRF-Token** hinzu und prüfe es auf dem Server: das Synchronizer-Token bei zustandsbehafteten, das signierte Double-Submit-Cookie (an die Sitzung gebunden) bei zustandslosen Anwendungen. Das naive Double-Submit-Cookie wird abgelehnt.
+- **Ändere nie den Zustand per GET.** Tokens in GET-Anfragen können über Verlauf, Logs und Referrer-Header durchsickern.
+- Ergänze Schichten: das **SameSite**-Cookie-Attribut und Herkunftsprüfungen wie Sec-Fetch-Site.
+- **Behebe zuerst XSS.** OWASP stellt fest, dass XSS alle CSRF-Maßnahmen aushebeln kann, weil ein Skript in deiner Seite Tokens lesen und als die Nutzerin handeln kann.
 
-Frameworks bieten diesen Schutz oft an; deine Aufgabe ist zu wissen, wann er aktiv ist, und ihn nicht abzuschalten.
+## Entwurfsregeln
 
-## Entwurfsregeln, die ganze Fehlerklassen verhindern
+- **Validiere auf dem Server, an Vertrauensgrenzen**, mit Positivlisten; Prüfungen im Client sind keine Sicherheitsmaßnahme.
+- **Sicher als Voreinstellung:** Neue Konten, Tokens und Funktionen starten mit minimalen Rechten.
+- **Im Zweifel sperren (fail closed):** Lässt sich eine Prüfung nicht abschließen, verweigere den Zugriff. Beides sind weit verbreitete Entwurfsprinzipien, keine Vorgaben eines Standards.
 
-- **Auf dem Server validieren, an Vertrauensgrenzen**, mit Positivlisten. Prüfungen im Client verbessern die Bedienung, sind aber keine Sicherheitsmaßnahme.
-- **Sicher als Voreinstellung**: Neue Konten, Tokens und Funktionen starten mit minimalen Rechten, riskante Optionen müssen bewusst eingeschaltet werden.
-- **Im Zweifel ablehnen**: Kann eine Prüfung nicht abgeschlossen werden, wird der Zugriff verweigert.
-- **Angriffsfläche verkleinern**: ungenutzte Endpunkte, Funktionen und Abhängigkeiten entfernen.
-- Fehlermeldungen für Nutzende frei von Interna halten; Details stattdessen für das Team protokollieren.
+## Passwortspeicherung: Abwägungen
+
+Argon2id ist die erste Wahl von OWASP, doch PBKDF2 mit HMAC-SHA-256 ist die Wahl, wo FIPS-140-validierte Implementierungen verlangt sind (600.000 Iterationen zum Zeitpunkt des Lesens). bcrypt ist für ältere Systeme gedacht, hat in den meisten Implementierungen eine Eingabegrenze von 72 Bytes, und Vor-Hashing davor ist bei unsorgfältiger Umsetzung gefährlich. Mache Parameter zur Konfiguration statt zu Konstanten und prüfe sie bei jedem Review neu.
 
 ## Sicherheitstests als Teil der Auslieferung
 
-- **Statische Analyse** durchsucht Quellcode nach riskanten Mustern, ohne ihn auszuführen; rechne mit Fehlalarmen und vereinbare, wie Funde bewertet werden.
-- **Abhängigkeits-Scans** melden bekannte Schwachstellen in Paketen.
-- **Fuzzing** füttert ein Programm mit vielen unerwarteten oder zufälligen Eingaben, um Abstürze und Fehler zu finden, die handgeschriebene Tests übersehen.
-- **Code-Review** mit Sicherheits-Checkliste und Tests für Missbrauchsfälle (was, wenn jemand diesen Wert sendet?).
-- Lass diese Prüfungen in der Pipeline laufen, damit sie bei jeder Änderung stattfinden, und halte einen kurzen Ablauf für gemeldete Schwachstellen bereit.
+Das Secure Software Development Framework des NIST (SP 800-218, Version 1.1, Februar 2022) hat vier Bereiche: die Organisation vorbereiten, die Software schützen, gut abgesicherte Software erzeugen, auf Schwachstellen reagieren. PW.5 verlangt sichere Programmierpraktiken, PW.7 die Prüfung oder Analyse menschenlesbaren Codes (durch Menschen oder Werkzeuge), PW.8 das Testen ausführbaren Codes. Es ist ein US-Rahmenwerk und eine nützliche Checkliste.
 
-## Lieferkette auf Teamebene
+- **Statische Analyse** durchsucht Code nach riskanten Mustern. Ein Konferenzbeitrag von 2025, der drei Werkzeuge vergleicht (Abstract gelesen), kommt zu dem Ergebnis, dass kein Werkzeug bei allem am besten ist und Fehlalarme ein Problem bleiben; plane daher Bewertung ein.
+- **Fuzzing** füttert ein Programm mit großen Mengen unerwarteter Eingaben, um Abstürze zu finden, die handgeschriebene Tests übersehen.
+- **Abhängigkeits-Scans** und **Code-Review** mit Sicherheits-Checkliste und Missbrauchsfall-Tests ergänzen das Set.
+- Lass die Prüfungen bei jedem Pull Request laufen, gib jedem Fund eine zuständige Person und eine Frist und halte einen kurzen Ablauf für gemeldete Schwachstellen bereit. Lege fest, wer Abhängigkeiten hinzufügen darf, und begrenze, was das Build-System erreicht.
 
-Lege fest, wer eine Abhängigkeit hinzufügen darf und wie sie geprüft wird. Nutze Lock-Dateien und eine Möglichkeit, zu sehen, was in einer Ausgabe steckt (ein Bestandsverzeichnis der Komponenten). Begrenze die Rechte des Build-Systems, denn ein Build mit Zugriff auf Produktionsgeheimnisse ist ein Ziel.
+## Listen und Forschung mit Sorgfalt nutzen
+
+- **Die CWE Top 25 (2025)** ordnen Schwächen in 39.080 Schwachstelleneinträgen, veröffentlicht zwischen dem 1. Juni 2024 und dem 1. Juni 2025, nach Häufigkeit und durchschnittlichem CVSS-Schweregrad. Sie beschreiben viele Produkte, nicht deine Codebasis; MITRE weist auf geänderte Zuordnungsmethoden hin, kombiniere sie daher mit eigenen Scandaten und lies Platzänderungen vorsichtig.
+- **Eine systematische Übersichtsarbeit zur Schwachstellenverwaltung in der Praxis** (57 Studien; arXiv-Preprint, nicht als begutachtet ausgewiesen) berichtet, dass viele Studien Praktiken beschreiben, statt Werkzeuge mit Praktizierenden zu bewerten, und dass die Hürden meist Fachwissen, Zeit, unklare Verantwortung und Werkzeugeinbindung betreffen. Sicherheitsarbeit braucht Zuständige und Zeit, nicht nur Werkzeuge.
+- In der EU ist die Verordnung (EU) 2024/2847 (Cyber Resilience Act) am 10. Dezember 2024 in Kraft getreten; diese Einheit behandelt ihre Pflichten nicht.
 
 ## Beispiel zur Veranschaulichung
 
-Nur zur Veranschaulichung; erfundene Admin-Seite. Eine interne Seite löscht eine Nutzerin, wenn sie eine GET-Anfrage mit der Nutzernummer erhält. Ein präparierter Link auf einer anderen Seite kann das für einen angemeldeten Administrator auslösen. Das Team stellt die Aktion auf POST um, ergänzt eine Anti-CSRF-Token-Prüfung und setzt das SameSite-Attribut am Sitzungscookie. Ein Test sendet die Anfrage ohne Token und erwartet eine Ablehnung. Ein Fuzzing-Lauf gegen die Importfunktion desselben Dienstes findet eine Eingabe, die den Parser abstürzen lässt; das Team behebt das und behält die Eingabe als Regressionstest.
+Nur zur Veranschaulichung; erfundene Admin-Seite. Eine Seite löscht eine Person bei einer GET-Anfrage mit der Nutzernummer, und die CSRF-Prüfung des Frameworks war abgeschaltet, weil die Seite intern ist. Ein präparierter Link auf einer anderen Seite kann das für eine angemeldete Administratorin auslösen. Das Team stellt die Aktion auf POST um, schaltet die Prüfung ein und setzt SameSite am Sitzungs-Cookie; ein Test sendet die Anfrage ohne Token und erwartet eine Ablehnung. Ein späterer Test findet gespeichertes XSS auf einer Kommentarseite, dringlicher, weil ein Skript das Token lesen könnte. Fuzzing der Importfunktion findet eine abstürzende Eingabe, die zum Regressionstest wird.
 
 ## Wichtige Erkenntnisse
 
-- CSRF missbraucht automatisch gesendete Zugangsdaten; Abwehr mit Tokens, eingeschränkten Cookies und ohne Zustandsänderung per GET.
-- Den sicheren Weg zur Voreinstellung machen: serverseitige Validierung, minimale Rechte, im Zweifel ablehnen.
-- Statische Analyse, Abhängigkeits-Scans, Fuzzing und Review kombinieren und automatisieren.
-- Abhängigkeiten und Build-System als Teil der Angriffsfläche behandeln.
+- Wehre CSRF mit Framework-Schutz oder Tokens, ohne Zustandsänderung per GET und mit zusätzlichen Schichten ab; behebe XSS, weil es alles davon aushebeln kann.
+- Mache den sicheren Weg zur Voreinstellung und halte Passwort-Parameter als Konfiguration.
+- Kombiniere statische Analyse, Abhängigkeits-Scans, Fuzzing und Review bei jeder Änderung, mit verantworteter Bewertung; NIST SSDF PW.5, PW.7 und PW.8 sind eine Checkliste.
+- Nutze die CWE Top 25 und Forschung als Eingaben mit bekannten Grenzen.

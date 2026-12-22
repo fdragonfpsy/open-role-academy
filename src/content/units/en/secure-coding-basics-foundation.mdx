@@ -4,12 +4,16 @@ competency: secure-coding-basics
 level: foundation
 title: "Never trust input: validation, injection and secrets"
 objectives:
-  - "Explain why all input must be treated as untrusted."
-  - "Describe SQL injection and the standard defence."
-  - "Validate input with allow-lists."
-  - "Handle passwords and secrets safely at a basic level."
+  - "Explain why all input from outside your code must be treated as untrusted."
+  - "Describe SQL injection and the standard defence, parameterised queries."
+  - "Validate input with allow-lists, and say what validation cannot do alone."
+  - "Store passwords with a password hashing function and keep secrets out of code and logs."
 minutes: 25
 resources:
+  - owasp-cs-sql-injection-prevention
+  - owasp-cs-password-storage
+  - sei-cyber-minute-sql-injection
+  - mitre-cwe-top25-2025
   - wikipedia-secure-coding
   - wikipedia-data-validation
   - wikipedia-sql-injection
@@ -20,6 +24,32 @@ resources:
   - wikibooks-web-application-security-guide
 status: ai-draft
 sources:
+  - title: "SQL Injection Prevention Cheat Sheet"
+    author: "OWASP Cheat Sheet Series Team"
+    url: https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html
+    license: CC-BY-SA-4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
+    usage: cited
+  - title: "Injection Prevention Cheat Sheet"
+    author: "OWASP Cheat Sheet Series Team"
+    url: https://cheatsheetseries.owasp.org/cheatsheets/Injection_Prevention_Cheat_Sheet.html
+    license: CC-BY-SA-4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
+    usage: cited
+  - title: "Password Storage Cheat Sheet"
+    author: "OWASP Cheat Sheet Series Team"
+    url: https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html
+    license: CC-BY-SA-4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
+    usage: cited
+  - title: "2025 CWE Top 25 Most Dangerous Software Weaknesses"
+    author: "MITRE"
+    url: https://cwe.mitre.org/top25/archive/2025/2025_cwe_top25.html
+    usage: cited
+  - title: "SQL Injection (SEI Cyber Minute)"
+    author: "Alexander P. Corn, Carnegie Mellon University SEI"
+    url: https://www.sei.cmu.edu/library/sql-injection/
+    usage: cited
   - title: "Secure coding"
     author: "Wikipedia contributors"
     url: https://en.wikipedia.org/wiki/Secure_coding
@@ -69,40 +99,39 @@ sources:
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
     usage: cited
 ---
-
 ## Why this matters
 
-Attackers do not need to break encryption if your code does what a crafted input tells it to do. Most common vulnerabilities come from a few habits that are easy to learn: distrust input, keep data and commands apart, and protect secrets. Secure coding means building these habits into everyday work, not adding security at the end.
+Attackers do not need to break encryption if your code does what a crafted input tells it to do. Many common vulnerabilities come from a few habits that are easy to learn: distrust input, keep data and commands apart, and protect secrets. Secure coding means building these habits into everyday work, not adding security at the end. The 2025 edition of MITRE's list of the most dangerous software weaknesses, which is based on 39,080 published vulnerability records, ranks cross-site scripting first and SQL injection second. Both are failures to keep data and commands apart.
 
 ## Treat all input as untrusted
 
-Input is everything that comes from outside your code: form fields, URL parameters, headers, uploaded files, API bodies. An attacker controls these values, and so can a user who simply makes a mistake. Check input on the server, because checks in the browser can be bypassed.
+Input is everything that comes from outside your code: form fields (including hidden ones), URL parameters, headers, file names and uploaded files, API bodies. The sender controls these values, whether an attacker or a user who made a typo. Values that your own code defines, or picks from a fixed list that it owns, are under your control. Check input on the server, because checks in the browser can be skipped by sending the request directly.
 
 ## Validate with allow-lists
 
-**Input validation** checks that data has the expected type, length, range and format before it is used. Prefer an **allow-list** (define what is valid, reject the rest) over a deny-list (try to name everything bad), because nobody can list all bad inputs. Validation reduces risk but is not a full defence on its own; you also need the next point.
+**Input validation** checks that data has the expected type, length, range and format before it is used. Prefer an **allow-list** (define what is valid, reject the rest) over a deny-list (try to name everything bad), because nobody can list all bad inputs. OWASP's injection guidance lists validation first, but also says plainly that it is not a complete defence on its own. You also need the next point.
 
 ## Keep data and commands apart: SQL injection
 
-**SQL injection** happens when user input is pasted into a SQL statement, so the database reads data as part of the command. The standard defence is **parameterised queries** (prepared statements): the statement has placeholders, the values are sent separately, and the database never interprets them as SQL. The same idea applies to other interpreters such as operating system commands.
+**SQL injection** happens when user input is pasted into a SQL statement, so the database reads data as part of the command. The first defence in OWASP's SQL injection guidance is the **parameterised query** (prepared statement): the statement has placeholders, the values are sent separately, and the database never interprets them as SQL. The same guidance strongly discourages escaping values by hand, and it warns that a stored procedure is not safe automatically: if the procedure builds SQL text from its arguments, it has the same flaw inside. Parts of a statement that cannot be parameterised, such as a column name for sorting, should be chosen from a fixed list of allowed values that your application owns. The same idea applies to other interpreters such as operating system commands.
 
 ## Passwords and secrets
 
-- Never store passwords in plain text. Store a salted hash made with a hashing method designed for passwords; a **salt** is a random value added per password so that equal passwords do not give equal hashes.
-- Never put passwords, tokens or keys into source code or version control. Use environment variables or a secrets manager, and rotate a secret that has leaked.
+- Never store passwords in plain text. Fast hashes such as plain SHA-256 or MD5 are not suitable for passwords either. Use a function designed for password storage; OWASP names Argon2id as the first choice. A **salt** is a unique random value added to each password so that equal passwords do not give equal hashes; good libraries create and manage it for you.
+- Do not put passwords, tokens or keys into source code or version control. Use a secrets manager or the environment of the running service, and treat a secret that was committed as leaked: replace it.
 - Do not write secrets or personal data into log files.
 
 ## Learn from shared lists
 
-The OWASP project publishes widely used overviews of common web application risks. Use them as a checklist for what to look out for.
+The OWASP project publishes cheat sheets for common problems (SQL injection, cross-site scripting, password storage and more) under an open licence, and MITRE publishes the CWE Top 25. Use them as checklists. They show what is common across many products, not what is wrong in your code, so use them together with your own test results.
 
 ## Worked example
 
-Illustration only; invented login. A developer builds the query by joining the text `WHERE name = '` with the typed name and `'`. A tester types a name that contains a quote and extra SQL, and the statement changes its meaning. The fix: the statement `WHERE name = ?` with the name passed as a parameter. In addition, the name field is validated (allowed characters, maximum length), and the password column holds a salted hash, not the password.
+Illustration only; invented login. A developer builds the query by joining the text `WHERE name = '` with the typed name and `'`. A tester types a name that contains a quote and extra SQL, and the statement changes its meaning. A colleague suggests removing quote characters, but that is easy to get around. The fix: the statement `WHERE name = ?` with the name passed as a parameter. In addition, the name field is validated against an allow-list (allowed characters, maximum length) on the server, the application account gets no administrator rights, and the password column holds the output of a password hashing function with its own salt, not the password.
 
 ## Key takeaways
 
 - Treat every input as untrusted and validate it on the server with allow-lists.
-- Use parameterised queries so that data is never executed as a command.
-- Store passwords as salted hashes and keep secrets out of code and logs.
-- Use shared lists such as OWASP overviews as a checklist.
+- Use parameterised queries so that data is never executed as a command; do not rely on manual escaping.
+- Store passwords with a password hashing function such as Argon2id, and keep secrets out of code and logs.
+- Use OWASP cheat sheets and the CWE Top 25 as checklists, next to your own findings.

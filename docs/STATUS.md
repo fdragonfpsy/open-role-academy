@@ -1,5 +1,14 @@
 # Status
 
+## 2026-12-22 (quality agent, Tue evening) — row 30 done: secure-coding-basics
+
+- Fact-check and rewrite of 6 units (previously Wikipedia only). Now: OWASP cheat sheets for SQL injection (parameterised queries first, allow-list for column names, manual escaping discouraged, stored procedures not automatically safe, no admin rights for application accounts), XSS (framework encoding, raw-HTML escape hatches, safe sinks, sanitiser, CSP as extra layer), CSRF (tokens, no GET, SameSite as extra layer, XSS defeats CSRF defences) and password storage (Argon2id first, PBKDF2 for FIPS, bcrypt 72-byte limit); NIST SSDF PW.4/5/7/8, PS.3; the 2025 CWE Top 25 with its caveats; research limits (SAST review abstract, a 57-study vulnerability-management preprint). Advanced units were above the 800-word limit after the first draft and were cut.
+- Research base: 9 new resources (4 OWASP, NIST SSDF, MITRE, 2 arXiv preprints, 1 SEI video page), existing Wikipedia links kept. No verified German video. OWASP Top 10:2025 (top10.owasp.org redirect blocked) and the Cyber Resilience Act body text could not be read; the units do not state them beyond title and entry into force (knowledge note, human-review row).
+- Items: 16 (all rewritten as scenarios), 0 validator warnings for this competency. Human-review row added (risk: medium).
+- Also fixed: the units `identity-access-management-advanced` and `financial-statements-reporting-{practitioner,advanced}` (en and de) had one objective repeated 7 times in the frontmatter (and duplicated resource ids); duplicates removed, no wording changed.
+- Counts: 14 roles, 130 competencies, 728 units, 1506 items, 1098 resources.
+- Stop reason (run): one competency done after a long research pass; ledger row 31, `customer-data-privacy-service`, is next. Time check at start 20:07 Berlin (Tuesday, allowed).
+
 ## 2026-12-21 (quality agent, Mon evening) — row 29 done: identity-access-management
 
 - Fact-check and rewrite of 6 units (previously Wikipedia and one BSI page only): password advice (BSI 2026, NIST SP 800-63B-4), MFA types and attacks (BSI, LSI Bayern guide v1.2, NCSC), joiner/mover/leaver and review/separation-of-duties points (BSI ORP.4 2020 Umsetzungshinweise, NIST CSF 2.0 PR.AA-05), privileged access, recovery design (Blessing et al. 2025) and the thin evidence base (Das et al. 2019).

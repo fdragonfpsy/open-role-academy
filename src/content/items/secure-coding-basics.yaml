@@ -5,220 +5,418 @@ items:
   difficulty: 850
   type: single
   stem:
-    en: "Why must input be validated on the server and not only in the browser?"
-    de: "Warum muss Eingabe auf dem Server und nicht nur im Browser validiert werden?"
+    en: "A signup form limits the username to 20 characters with JavaScript in the page. A tester sends a request with 5,000 characters straight to the API, and the server stores it. What is the gap?"
+    de: "Ein Anmeldeformular begrenzt den Benutzernamen per JavaScript auf der Seite auf 20 Zeichen. Eine Testerin sendet direkt an die API eine Anfrage mit 5.000 Zeichen, und der Server speichert sie. Wo liegt die Lücke?"
   options:
-  - en: "Because requests can be sent without the browser checks"
-    de: "Weil Anfragen die Prüfungen des Browsers umgehen können"
+  - en: "The server did not enforce the limit itself"
+    de: "Der Server hat die Begrenzung nicht selbst durchgesetzt"
     correct: true
-  - en: "Because browsers are not able to check text lengths at all"
-    de: "Weil Browser Textlängen grundsätzlich nicht prüfen können"
+  - en: "The database column should have been made much larger"
+    de: "Die Datenbankspalte hätte deutlich größer angelegt werden sollen"
     correct: false
-  - en: "Because server checks make the page load faster for users"
-    de: "Weil Prüfungen auf dem Server die Seite schneller laden lassen"
+  - en: "The username should have been hashed before it was stored"
+    de: "Der Benutzername hätte vor dem Speichern gehasht werden sollen"
     correct: false
-  - en: "Because browser checks are forbidden by the HTTP standard"
-    de: "Weil Prüfungen im Browser durch den HTTP-Standard verboten sind"
+  - en: "The check should have run in a nightly job after storing"
+    de: "Die Prüfung hätte nach dem Speichern in einem nächtlichen Job laufen sollen"
     correct: false
   explanation:
-    en: "Anyone can send requests directly to your server and skip the checks in the page. Client-side validation helps users but is no security measure."
-    de: "Jede Person kann Anfragen direkt an deinen Server senden und die Prüfungen der Seite umgehen. Validierung im Client hilft Nutzenden, ist aber keine Sicherheitsmaßnahme."
-  source: https://en.wikipedia.org/wiki/Data_validation
+    en: "Anyone can send requests without using your page, so checks in the browser only help honest users. The server has to apply the same rules to every request. Hashing is for passwords, and a later job would let bad data in first."
+    de: "Jeder kann Anfragen senden, ohne deine Seite zu benutzen; Prüfungen im Browser helfen daher nur ehrlichen Nutzenden. Der Server muss dieselben Regeln auf jede Anfrage anwenden. Hashing ist für Passwörter gedacht, und ein späterer Job ließe schlechte Daten zuerst herein."
+  source: https://cheatsheetseries.owasp.org/cheatsheets/Injection_Prevention_Cheat_Sheet.html
+- id: sec-f-untrusted
+  level: foundation
+  difficulty: 900
+  type: multi
+  stem:
+    en: "Which of these values should the server treat as untrusted input? Select all that apply."
+    de: "Welche dieser Werte soll der Server als nicht vertrauenswürdige Eingabe behandeln? Wähle alle zutreffenden aus."
+  options:
+  - en: "A query parameter in the URL, such as a search term"
+    de: "Ein Abfrageparameter in der URL, etwa ein Suchbegriff"
+    correct: true
+  - en: "The file name of an uploaded document"
+    de: "Der Dateiname eines hochgeladenen Dokuments"
+    correct: true
+  - en: "The User-Agent header sent by the client"
+    de: "Der vom Client gesendete User-Agent-Header"
+    correct: true
+  - en: "A hidden form field that holds a product number"
+    de: "Ein verstecktes Formularfeld mit einer Produktnummer"
+    correct: true
+  - en: "A constant that is written into your own source code"
+    de: "Eine Konstante, die in deinem eigenen Quellcode steht"
+    correct: false
+  - en: "A table name that your own code selects from a fixed set"
+    de: "Ein Tabellenname, den dein eigener Code aus einer festen Menge wählt"
+    correct: false
+  explanation:
+    en: "Everything that arrives from outside can be changed by the sender: URL parameters, file names, headers and even hidden fields. Values that your own code defines or picks from a fixed list are under your control."
+    de: "Alles, was von außen eintrifft, kann von der absendenden Seite verändert werden: URL-Parameter, Dateinamen, Header und sogar versteckte Felder. Werte, die dein eigener Code festlegt oder aus einer festen Liste wählt, hast du selbst in der Hand."
+  source: https://cheatsheetseries.owasp.org/cheatsheets/Injection_Prevention_Cheat_Sheet.html
 - id: sec-f-sqli
   level: foundation
   difficulty: 950
   type: single
   stem:
-    en: "What is the standard defence against SQL injection?"
-    de: "Was ist die Standardabwehr gegen SQL-Injection?"
+    en: "A login query must look up a user by the name that was typed. Which implementation avoids SQL injection?"
+    de: "Eine Login-Abfrage soll Nutzende anhand des eingegebenen Namens suchen. Welche Umsetzung vermeidet SQL-Injection?"
   options:
-  - en: "Parameterised queries that keep values apart from SQL"
-    de: "Parametrisierte Abfragen, die Werte getrennt vom SQL-Text senden"
+  - en: "A statement with a placeholder, and the name passed as a parameter"
+    de: "Eine Anweisung mit Platzhalter, der Name wird als Parameter übergeben"
     correct: true
-  - en: "Hiding the database name from the pages shown to the user"
-    de: "Den Datenbanknamen auf den angezeigten Seiten vor Nutzenden zu verbergen"
+  - en: "A joined statement, after the quote characters were removed from the name"
+    de: "Eine zusammengesetzte Anweisung, nachdem Anführungszeichen aus dem Namen entfernt wurden"
     correct: false
-  - en: "Deleting every quote character from the data that is stored"
-    de: "Jedes Anführungszeichen aus den gespeicherten Daten zu löschen"
+  - en: "A joined statement, after checking that the name has no spaces"
+    de: "Eine zusammengesetzte Anweisung, nachdem geprüft wurde, dass der Name keine Leerzeichen enthält"
     correct: false
-  - en: "Running the database on a different port than the default"
-    de: "Die Datenbank auf einem anderen Port als dem Standard zu betreiben"
+  - en: "A stored procedure that joins its own SQL text from the name argument"
+    de: "Eine gespeicherte Prozedur, die ihren SQL-Text aus dem Namensargument zusammensetzt"
     correct: false
   explanation:
-    en: "With placeholders, the database treats values only as data and never as part of the command. Hiding names or changing ports does not stop injection."
-    de: "Mit Platzhaltern behandelt die Datenbank Werte nur als Daten und nie als Teil des Befehls. Verbergen von Namen oder ein anderer Port verhindern Injection nicht."
-  source: https://en.wikipedia.org/wiki/SQL_injection
+    en: "With a placeholder, the database receives the command and the value separately, so the value cannot change the command. Removing single characters or spaces is easy to get around, and a stored procedure that builds SQL from text has the same flaw inside it."
+    de: "Bei einem Platzhalter erhält die Datenbank Befehl und Wert getrennt, sodass der Wert den Befehl nicht verändern kann. Das Entfernen einzelner Zeichen oder Leerzeichen lässt sich leicht umgehen, und eine gespeicherte Prozedur, die SQL aus Text baut, hat dieselbe Lücke in ihrem Inneren."
+  source: https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html
+- id: sec-f-allow
+  level: foundation
+  difficulty: 1000
+  type: single
+  stem:
+    en: "A field takes a German postcode, which has five digits. Which server-side check follows the allow-list approach?"
+    de: "Ein Feld nimmt eine deutsche Postleitzahl mit fünf Ziffern entgegen. Welche serverseitige Prüfung folgt dem Positivlisten-Ansatz?"
+  options:
+  - en: "Accept a value of exactly five digits, reject the rest"
+    de: "Einen Wert aus genau fünf Ziffern annehmen, den Rest ablehnen"
+    correct: true
+  - en: "Reject values that contain words such as SELECT or DROP"
+    de: "Werte ablehnen, die Wörter wie SELECT oder DROP enthalten"
+    correct: false
+  - en: "Reject values that contain a quote character or a semicolon"
+    de: "Werte ablehnen, die ein Anführungszeichen oder ein Semikolon enthalten"
+    correct: false
+  - en: "Accept any value that is shorter than fifty characters in total"
+    de: "Jeden Wert annehmen, der kürzer als fünfzig Zeichen ist"
+    correct: false
+  explanation:
+    en: "An allow-list states what is valid and rejects everything else. The other options try to name bad input or only limit the length, and an attacker can find a form that they miss. A strict format also reduces risk but does not replace parameterised queries."
+    de: "Eine Positivliste legt fest, was gültig ist, und lehnt alles andere ab. Die anderen Optionen versuchen, schlechte Eingaben zu benennen oder begrenzen nur die Länge, und Angreifende finden eine Form, die sie nicht erfasst. Ein striktes Format senkt das Risiko, ersetzt aber keine parametrisierten Abfragen."
+  source: https://cheatsheetseries.owasp.org/cheatsheets/Injection_Prevention_Cheat_Sheet.html
 - id: sec-f-secrets
   level: foundation
   difficulty: 1050
   type: multi
   stem:
-    en: "Which practices handle passwords and secrets safely? Select all that apply."
-    de: "Welche Vorgehensweisen gehen sicher mit Passwörtern und Geheimnissen um? Wähle alle zutreffenden aus."
+    en: "In a code review you find the points below. Which of them are findings that the team must fix? Select all that apply."
+    de: "In einem Code-Review findest du die folgenden Punkte. Welche davon sind Befunde, die das Team beheben muss? Wähle alle zutreffenden aus."
   options:
-  - en: "Store passwords as salted hashes made for passwords"
-    de: "Passwörter als gesalzene, für Passwörter gedachte Hashes speichern"
+  - en: "A payment provider's API key sits in a configuration file in the repository"
+    de: "Der API-Schlüssel eines Zahlungsanbieters steht in einer Konfigurationsdatei im Repository"
     correct: true
-  - en: "Keep API keys out of the repository and rotate leaked ones"
-    de: "API-Schlüssel aus dem Repository halten und offengelegte tauschen"
+  - en: "Passwords are stored as plain SHA-256 hashes without a salt"
+    de: "Passwörter werden als einfache SHA-256-Hashes ohne Salt gespeichert"
     correct: true
-  - en: "Keep passwords and personal data out of the log files"
-    de: "Passwörter und personenbezogene Daten aus den Logdateien halten"
+  - en: "A debug log line prints the whole login request including the password"
+    de: "Eine Debug-Logzeile gibt die gesamte Login-Anfrage einschließlich Passwort aus"
     correct: true
-  - en: "Commit a test password to the repository so others can use it"
-    de: "Ein Testpasswort ins Repository einchecken, damit andere es nutzen"
+  - en: "Passwords are hashed with Argon2id and a unique random salt per user"
+    de: "Passwörter werden mit Argon2id und einem eindeutigen zufälligen Salt je Person gehasht"
     correct: false
-  - en: "Store passwords reversibly so support can read them to users"
-    de: "Passwörter umkehrbar speichern, damit der Support sie Nutzenden nennen kann"
+  - en: "The service reads its database password from a secrets manager at start-up"
+    de: "Der Dienst liest sein Datenbankpasswort beim Start aus einem Secrets-Manager"
+    correct: false
+  - en: "A test uses a dummy password that is generated for that test run"
+    de: "Ein Test nutzt ein Dummy-Passwort, das für den Testlauf erzeugt wird"
     correct: false
   explanation:
-    en: "Salted password hashes, secrets outside the repository and clean logs are the basics. A secret that was committed counts as leaked."
-    de: "Gesalzene Passwort-Hashes, Geheimnisse außerhalb des Repositorys und saubere Logs sind die Grundlagen. Ein eingechecktes Geheimnis gilt als offengelegt."
-  source: https://en.wikipedia.org/wiki/Salt_(cryptography)
+    en: "A secret in the repository counts as leaked and has to be replaced. Fast hashes such as SHA-256 are not suitable for password storage, and logs must not hold credentials. A password hashing function with a unique salt, a secrets manager and a generated test value are acceptable."
+    de: "Ein Geheimnis im Repository gilt als offengelegt und muss ersetzt werden. Schnelle Hashes wie SHA-256 eignen sich nicht zur Passwortspeicherung, und Logs dürfen keine Zugangsdaten enthalten. Eine Passwort-Hashfunktion mit eindeutigem Salt, ein Secrets-Manager und ein erzeugter Testwert sind in Ordnung."
+  source: https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html
 - id: sec-p-xss
   level: practitioner
-  difficulty: 1200
+  difficulty: 1150
   type: single
   stem:
-    en: "A comment page shows user names. What is the main defence against cross-site scripting there?"
-    de: "Eine Kommentarseite zeigt Nutzernamen an. Was ist dort die wichtigste Abwehr gegen Cross-Site-Scripting?"
+    en: "A profile page shows the display name that users choose. A tester sets the name to text with a script tag and the script runs for every visitor. The template inserts the name as raw HTML. What is the main fix?"
+    de: "Eine Profilseite zeigt den Anzeigenamen, den Nutzende wählen. Eine Testerin setzt den Namen auf Text mit einem Script-Tag, und das Skript läuft bei allen Besuchenden. Das Template fügt den Namen als rohes HTML ein. Was ist die wichtigste Korrektur?"
   options:
-  - en: "Encode the name for HTML output so it is shown as text"
-    de: "Den Namen für die HTML-Ausgabe kodieren, damit er als Text erscheint"
+  - en: "Let the template encode the name as text for the HTML context"
+    de: "Das Template den Namen als Text für den HTML-Kontext kodieren lassen"
     correct: true
-  - en: "Hash the name with a salt before it is stored in the table"
-    de: "Den Namen vor dem Speichern in der Tabelle mit einem Salt hashen"
+  - en: "Store the name as a salted hash so it cannot contain script"
+    de: "Den Namen als gesalzenen Hash speichern, damit er kein Skript enthalten kann"
     correct: false
-  - en: "Limit the number of comments that one user may post a day"
-    de: "Die Zahl der Kommentare begrenzen, die eine Person pro Tag posten darf"
+  - en: "Switch to parameterised queries when the name is read from the database"
+    de: "Beim Lesen des Namens aus der Datenbank auf parametrisierte Abfragen umstellen"
     correct: false
-  - en: "Use parameterised queries when the name is read back"
-    de: "Beim Zurücklesen des Namens parametrisierte Abfragen verwenden"
+  - en: "Add a content security policy and keep inserting the raw HTML"
+    de: "Eine Content Security Policy einführen und das rohe HTML weiter einfügen"
     correct: false
   explanation:
-    en: "XSS happens when data is inserted into a page in a way that the browser runs it. Encoding output for its context turns it into harmless text. Parameterised queries protect the database, not the page."
-    de: "XSS entsteht, wenn Daten so in eine Seite eingefügt werden, dass der Browser sie ausführt. Kodierung der Ausgabe passend zum Kontext macht daraus harmlosen Text. Parametrisierte Abfragen schützen die Datenbank, nicht die Seite."
-  source: https://en.wikipedia.org/wiki/Cross-site_scripting
+    en: "XSS arises when untrusted data is placed into a page so that the browser runs it. Encoding for the output context turns it into text. A content security policy is an extra layer and should not be the only defence, and parameterised queries protect the database, not the page."
+    de: "XSS entsteht, wenn nicht vertrauenswürdige Daten so in eine Seite eingefügt werden, dass der Browser sie ausführt. Kodierung für den Ausgabekontext macht daraus Text. Eine Content Security Policy ist eine zusätzliche Schicht und sollte nicht die einzige Abwehr sein, und parametrisierte Abfragen schützen die Datenbank, nicht die Seite."
+  source: https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html
+- id: sec-p-sanitize
+  level: practitioner
+  difficulty: 1250
+  type: single
+  stem:
+    en: "A comment box must allow bold and italic text, so the page has to insert some HTML from users. Which approach fits?"
+    de: "Ein Kommentarfeld soll Fett- und Kursivschrift erlauben, die Seite muss also HTML von Nutzenden einfügen. Welcher Ansatz passt?"
+  options:
+  - en: "Run the text through a maintained HTML sanitiser, then insert the output as is"
+    de: "Den Text durch einen gepflegten HTML-Sanitizer schicken, die Ausgabe unverändert einfügen"
+    correct: true
+  - en: "Write a regular expression that strips script tags and event handlers from the text"
+    de: "Einen regulären Ausdruck schreiben, der Script-Tags und Event-Handler aus dem Text entfernt"
+    correct: false
+  - en: "Encode the text once when saving it and insert it as HTML on every page that shows it"
+    de: "Den Text einmal beim Speichern kodieren und auf jeder Seite, die ihn zeigt, als HTML einfügen"
+    correct: false
+  - en: "Use the framework's raw-HTML option because the text is from signed-in users"
+    de: "Die Roh-HTML-Option des Frameworks nutzen, weil der Text von angemeldeten Nutzenden stammt"
+    correct: false
+  explanation:
+    en: "A maintained sanitiser, such as DOMPurify, is the recommended way to allow limited HTML, and its output must not be modified afterwards. A home-made filter misses forms of script that browsers still run, encoding at save time does not fit the output context, and a signed-in user can still be an attacker."
+    de: "Ein gepflegter Sanitizer wie DOMPurify ist der empfohlene Weg, begrenztes HTML zuzulassen, und seine Ausgabe darf danach nicht mehr verändert werden. Ein selbstgebauter Filter übersieht Skriptformen, die Browser noch ausführen, Kodierung beim Speichern passt nicht zum Ausgabekontext, und auch angemeldete Nutzende können Angreifende sein."
+  source: https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html
+- id: sec-p-order
+  level: practitioner
+  difficulty: 1300
+  type: single
+  stem:
+    en: "A product list lets users sort by a column chosen in the URL, such as price or name, and the code puts the chosen column name into the ORDER BY clause. A parameter placeholder cannot stand for a column name. Which fix is right?"
+    de: "Eine Produktliste lässt Nutzende über die URL eine Spalte zum Sortieren wählen, etwa Preis oder Name, und der Code setzt den gewählten Spaltennamen in die ORDER-BY-Klausel. Ein Parameter-Platzhalter kann keinen Spaltennamen ersetzen. Welche Korrektur ist richtig?"
+  options:
+  - en: "Map the choice to a fixed list of allowed column names, reject others"
+    de: "Die Auswahl auf eine feste Liste erlaubter Spaltennamen abbilden und andere ablehnen"
+    correct: true
+  - en: "Pass the column name as a bound parameter and hope the driver copes"
+    de: "Den Spaltennamen als gebundenen Parameter übergeben und darauf vertrauen, dass der Treiber es löst"
+    correct: false
+  - en: "Escape the quote characters in the column name by hand"
+    de: "Die Anführungszeichen im Spaltennamen von Hand maskieren"
+    correct: false
+  - en: "Give the database account fewer rights and keep the code as it is"
+    de: "Dem Datenbankkonto weniger Rechte geben und den Code unverändert lassen"
+    correct: false
+  explanation:
+    en: "Parts of a statement that cannot be parameterised, such as column names or the sort direction, should be chosen from values that the application owns. Manual escaping is strongly discouraged, and fewer rights limit the damage but leave the flaw."
+    de: "Teile einer Anweisung, die sich nicht parametrisieren lassen, etwa Spaltennamen oder die Sortierrichtung, sollen aus Werten gewählt werden, die die Anwendung selbst besitzt. Manuelles Maskieren wird ausdrücklich nicht empfohlen, und weniger Rechte begrenzen den Schaden, lassen die Lücke aber bestehen."
+  source: https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html
 - id: sec-p-priv
   level: practitioner
   difficulty: 1300
   type: single
   stem:
-    en: "A web application only reads and writes its own tables. Which database account setup follows least privilege?"
-    de: "Eine Webanwendung liest und schreibt nur ihre eigenen Tabellen. Welche Einrichtung des Datenbankkontos folgt dem Prinzip der minimalen Rechte?"
+    en: "A web shop connects to its database with an administrator account because a schema migration needed it once. A review finds an injection flaw in the search page. Which change limits the damage best?"
+    de: "Ein Webshop verbindet sich mit einem Administratorkonto mit der Datenbank, weil eine Schemamigration das einmal brauchte. Ein Review findet eine Injection-Lücke auf der Suchseite. Welche Änderung begrenzt den Schaden am besten?"
   options:
-  - en: "An account with read and write rights on those tables only"
-    de: "Ein Konto, das nur Lese- und Schreibrechte auf diese Tabellen hat"
+  - en: "Use a narrow account for the running app and a separate one for migrations"
+    de: "Für die laufende App ein enges Konto nutzen und für Migrationen ein getrenntes"
     correct: true
-  - en: "The administrator account, to avoid permission errors later"
-    de: "Das Administratorkonto, um spätere Berechtigungsfehler zu vermeiden"
+  - en: "Keep the administrator account but allow connections from the app server only"
+    de: "Das Administratorkonto behalten, aber Verbindungen nur vom App-Server zulassen"
     correct: false
-  - en: "One shared account used by all services of the company"
-    de: "Ein gemeinsames Konto, das alle Dienste des Unternehmens nutzen"
+  - en: "Store the administrator password in a secrets manager instead of the code"
+    de: "Das Administratorpasswort in einem Secrets-Manager statt im Code ablegen"
     correct: false
-  - en: "An account without a password so the application can connect"
-    de: "Ein Konto ohne Passwort, damit sich die Anwendung verbinden kann"
+  - en: "Rename the administrator account so that it is harder to guess"
+    de: "Das Administratorkonto umbenennen, damit es schwerer zu erraten ist"
     correct: false
   explanation:
-    en: "Least privilege limits the damage of a flaw: if the application is attacked, the attacker gets only the rights of that narrow account."
-    de: "Minimale Rechte begrenzen den Schaden einer Lücke: Wird die Anwendung angegriffen, erhalten Angreifende nur die Rechte dieses engen Kontos."
-  source: https://en.wikipedia.org/wiki/Principle_of_least_privilege
+    en: "An injection flaw runs with the rights of the account the app uses. Application accounts should not hold administrator rights, so the running app gets only what it needs and the migration step uses its own account. The other changes protect the password or the path but not the rights."
+    de: "Eine Injection-Lücke läuft mit den Rechten des Kontos, das die App nutzt. Anwendungskonten sollen keine Administratorrechte haben; die laufende App erhält daher nur, was sie braucht, und der Migrationsschritt nutzt ein eigenes Konto. Die anderen Änderungen schützen das Passwort oder den Zugangsweg, nicht aber die Rechte."
+  source: https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html
 - id: sec-p-dep
   level: practitioner
   difficulty: 1350
   type: single
   stem:
-    en: "A scan reports a known vulnerability in a library you use. What is a sensible first step?"
-    de: "Ein Scan meldet eine bekannte Schwachstelle in einer Bibliothek, die du nutzt. Was ist ein sinnvoller erster Schritt?"
+    en: "A dependency scan on a service reports 40 findings and the pipeline fails. The team has two days. Which way of working is sensible?"
+    de: "Ein Abhängigkeits-Scan eines Dienstes meldet 40 Funde, und die Pipeline schlägt fehl. Das Team hat zwei Tage. Welches Vorgehen ist sinnvoll?"
   options:
-  - en: "Check the affected version and update to a fixed release"
-    de: "Betroffene Version prüfen, auf behobene Ausgabe aktualisieren"
+  - en: "Rank by severity and use of the affected function, fix in that order, and record accepted risks with a date"
+    de: "Nach Schwere und Nutzung der betroffenen Funktion ordnen, so beheben und akzeptierte Risiken mit Datum festhalten"
     correct: true
-  - en: "Ignore the report until a user complains about the problem"
-    de: "Die Meldung ignorieren, bis sich jemand über das Problem beschwert"
+  - en: "Suppress every finding that is older than a month, so that the pipeline passes again"
+    de: "Jeden Fund unterdrücken, der älter als ein Monat ist, damit die Pipeline wieder durchläuft und niemand warten muss"
     correct: false
-  - en: "Copy the library code into the project and edit it yourself"
-    de: "Den Bibliothekscode ins Projekt kopieren und selbst bearbeiten"
+  - en: "Fix the findings in alphabetical order of the package name, starting with the letter A"
+    de: "Die Funde in alphabetischer Reihenfolge der Paketnamen beheben, beginnend mit dem Buchstaben A, und danach weitermachen"
     correct: false
-  - en: "Switch off the scanner so that the pipeline turns green"
-    de: "Den Scanner abschalten, damit die Pipeline wieder grün wird"
+  - en: "Raise the scanner threshold to critical findings only and leave it there for good"
+    de: "Die Scanner-Schwelle auf nur kritische Funde anheben und dort dauerhaft belassen, damit das Team entlastet wird"
     correct: false
   explanation:
-    en: "First find out whether your version and use are affected, then update to a fixed release and run the tests. Ignoring or disabling the scan keeps the risk."
-    de: "Zuerst klären, ob Version und Nutzung betroffen sind, dann auf eine behobene Ausgabe aktualisieren und die Tests laufen lassen. Ignorieren oder Abschalten des Scans lässt das Risiko bestehen."
-  source: https://en.wikipedia.org/wiki/Software_supply_chain
+    en: "Not every finding is equally urgent: a flaw in code that your service never calls matters less than one on a public path. Triage with a written decision keeps the check meaningful. Suppressing by age or raising the threshold permanently only hides the risk."
+    de: "Nicht jeder Fund ist gleich dringend: Eine Lücke in Code, den dein Dienst nie aufruft, wiegt weniger als eine auf einem öffentlichen Pfad. Eine Bewertung mit schriftlicher Entscheidung hält die Prüfung aussagekräftig. Unterdrücken nach Alter oder dauerhaftes Anheben der Schwelle versteckt das Risiko nur."
+  source: https://csrc.nist.gov/pubs/sp/800/218/final
+- id: sec-p-hash
+  level: practitioner
+  difficulty: 1250
+  type: single
+  stem:
+    en: "After a database leak, a team finds that its old app stores passwords as unsalted SHA-256 hashes. Which target for the new storage fits OWASP guidance?"
+    de: "Nach einem Datenbankleck stellt ein Team fest, dass seine alte App Passwörter als ungesalzene SHA-256-Hashes speichert. Welches Ziel für die neue Speicherung passt zur OWASP-Empfehlung?"
+  options:
+  - en: "A password hashing function like Argon2id, with a unique salt per user"
+    de: "Eine Passwort-Hashfunktion wie Argon2id mit eindeutigem Salt je Person"
+    correct: true
+  - en: "SHA-256 applied twice in a row, to make the hash slower to compute"
+    de: "SHA-256 zweimal hintereinander angewendet, damit der Hash langsamer zu berechnen ist"
+    correct: false
+  - en: "AES encryption of the passwords with one key that the app holds"
+    de: "AES-Verschlüsselung der Passwörter mit einem Schlüssel, den die App besitzt"
+    correct: false
+  - en: "SHA-256 with one shared secret value added to the password of each user"
+    de: "SHA-256 mit einem einzigen geheimen Wert, der jedem Passwort hinzugefügt wird"
+    correct: false
+  explanation:
+    en: "Password hashing functions are designed to be slow and costly to attack, and a unique salt means equal passwords give different hashes. Repeating a fast hash, encrypting with a key the app must hold, or one shared secret leave most of the weakness in place."
+    de: "Passwort-Hashfunktionen sind darauf ausgelegt, langsam und für Angriffe teuer zu sein, und ein eindeutiger Salt sorgt dafür, dass gleiche Passwörter verschiedene Hashes ergeben. Ein wiederholter schneller Hash, Verschlüsselung mit einem Schlüssel, den die App halten muss, oder ein gemeinsames Geheimnis lassen den Großteil der Schwäche bestehen."
+  source: https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html
 - id: sec-a-csrf
   level: advanced
   difficulty: 1450
   type: single
   stem:
-    en: "Which measure helps against cross-site request forgery?"
-    de: "Welche Maßnahme hilft gegen Cross-Site-Request-Forgery?"
+    en: "An admin page deletes a user with a GET request to /admin/delete?id=17, authenticated by a session cookie. The team switched off the framework's CSRF protection because the page is internal. A prepared link on another site deletes users when an administrator opens it. Which fix is best?"
+    de: "Eine Admin-Seite löscht Nutzende per GET-Anfrage an /admin/delete?id=17, authentifiziert über ein Session-Cookie. Das Team hat den CSRF-Schutz des Frameworks abgeschaltet, weil die Seite intern ist. Ein präparierter Link auf einer anderen Seite löscht Nutzende, wenn eine Administratorin ihn öffnet. Welche Korrektur ist die beste?"
   options:
-  - en: "A secret anti-CSRF token that the server checks"
-    de: "Ein geheimes Anti-CSRF-Token, das der Server prüft"
+  - en: "Use POST, switch the framework's CSRF token check back on, and add SameSite on the cookie as an extra layer"
+    de: "POST nutzen, die Token-Prüfung des Frameworks wieder einschalten und SameSite am Cookie als zusätzliche Schicht ergänzen"
     correct: true
-  - en: "Encoding all text that is displayed to the reader on the page"
-    de: "Allen Text, der den Lesenden auf der Seite angezeigt wird, zu kodieren"
+  - en: "Keep GET, but show a JavaScript confirmation dialog to the administrator before the request is sent"
+    de: "GET beibehalten, aber vor dem Senden der Anfrage der Administratorin einen JavaScript-Bestätigungsdialog anzeigen"
     correct: false
-  - en: "Storing the passwords of the users as salted hashes"
-    de: "Die Passwörter der Nutzenden als gesalzene Hashes zu speichern"
+  - en: "Replace the numeric id in the link with a base64-encoded id, so that nobody can guess the target"
+    de: "Die numerische ID im Link durch eine Base64-kodierte ID ersetzen, damit niemand das Ziel erraten kann"
     correct: false
-  - en: "Allowing deletions through GET requests for easy testing"
-    de: "Löschvorgänge über GET-Anfragen zu erlauben, um das Testen zu erleichtern"
+  - en: "Switch to POST and rely on the session cookie alone, with the SameSite attribute set to None"
+    de: "Auf POST umstellen und sich allein auf das Session-Cookie verlassen, mit dem Attribut SameSite auf None"
     correct: false
   explanation:
-    en: "CSRF abuses credentials that the browser attaches automatically. A token that an attacking page cannot know lets the server tell genuine requests apart. State changes through GET make things worse."
-    de: "CSRF missbraucht Zugangsdaten, die der Browser automatisch anhängt. Ein Token, das eine angreifende Seite nicht kennen kann, lässt den Server echte Anfragen erkennen. Zustandsänderungen per GET verschlimmern es."
-  source: https://en.wikipedia.org/wiki/Cross-site_request_forgery
-- id: sec-a-allow
+    en: "State-changing actions must not use GET, and the server has to check a token that a foreign page cannot know. SameSite is a helpful extra layer, not a replacement. A dialog or an encoded id does not stop a forged request, and POST with a cookie that is sent cross-site is still forgeable."
+    de: "Zustandsändernde Aktionen dürfen kein GET nutzen, und der Server muss ein Token prüfen, das eine fremde Seite nicht kennen kann. SameSite ist eine hilfreiche zusätzliche Schicht, kein Ersatz. Ein Dialog oder eine kodierte ID stoppt keine gefälschte Anfrage, und POST mit einem Cookie, das seitenübergreifend gesendet wird, ist weiterhin fälschbar."
+  source: https://cheatsheetseries.owasp.org/cheatsheets/Cross-Site_Request_Forgery_Prevention_Cheat_Sheet.html
+- id: sec-a-xsscsrf
+  level: advanced
+  difficulty: 1500
+  type: single
+  stem:
+    en: "Every form of an app has a CSRF token, and a penetration test now finds a stored XSS flaw on a comment page. What does this mean for the CSRF protection?"
+    de: "Jedes Formular einer App hat ein CSRF-Token, und ein Penetrationstest findet nun eine gespeicherte XSS-Lücke auf einer Kommentarseite. Was bedeutet das für den CSRF-Schutz?"
+  options:
+  - en: "A script on the page can read the token, so fix the XSS flaw first"
+    de: "Ein Skript auf der Seite kann das Token lesen; erst XSS beheben"
+    correct: true
+  - en: "The tokens stay effective because they are secret and random"
+    de: "Die Tokens bleiben wirksam, weil sie geheim und zufällig sind"
+    correct: false
+  - en: "The two flaws are independent, so each is judged on its own"
+    de: "Die beiden Lücken sind unabhängig, daher wird jede für sich bewertet"
+    correct: false
+  - en: "The SameSite attribute on the session cookie also blocks the XSS flaw"
+    de: "Das SameSite-Attribut am Session-Cookie blockiert auch die XSS-Lücke"
+    correct: false
+  explanation:
+    en: "Code that runs inside your own page can read tokens and send requests as the user, so an XSS flaw can defeat all CSRF defences. Tokens remain necessary, but they are no substitute for fixing XSS. SameSite affects cross-site requests, not scripts in your page."
+    de: "Code, der in deiner eigenen Seite läuft, kann Tokens lesen und Anfragen im Namen der Nutzenden senden; eine XSS-Lücke kann daher alle CSRF-Abwehrmaßnahmen aushebeln. Tokens bleiben nötig, ersetzen aber nicht das Beheben von XSS. SameSite betrifft seitenübergreifende Anfragen, nicht Skripte in deiner Seite."
+  source: https://cheatsheetseries.owasp.org/cheatsheets/Cross-Site_Request_Forgery_Prevention_Cheat_Sheet.html
+- id: sec-a-cwe
   level: advanced
   difficulty: 1550
   type: single
   stem:
-    en: "Why is an allow-list for input usually safer than a deny-list?"
-    de: "Warum ist eine Positivliste für Eingaben meist sicherer als eine Negativliste?"
+    en: "A team lead plans secure coding training for the year. The 2025 CWE Top 25 ranks cross-site scripting first and SQL injection second. The team's own scan and incident data show mostly missing authorization checks. How should the lead use the list?"
+    de: "Eine Teamleitung plant die Schulung zu sicherer Entwicklung für das Jahr. Die CWE Top 25 von 2025 führen Cross-Site-Scripting auf Platz 1 und SQL-Injection auf Platz 2. Die eigenen Scan- und Vorfalldaten des Teams zeigen vor allem fehlende Autorisierungsprüfungen. Wie sollte die Leitung die Liste nutzen?"
   options:
-  - en: "Nobody can list all bad inputs, valid ones can be defined"
-    de: "Schlechte Eingaben lassen sich nicht aufzählen, gültige schon"
+  - en: "As one input next to the team's own data, so access-check training comes first"
+    de: "Als Grundlage neben den eigenen Daten, sodass Zugriffsprüfungen zuerst geschult werden"
     correct: true
-  - en: "Allow-lists run on the client and so need no server code"
-    de: "Positivlisten laufen im Client und brauchen daher keinen Servercode"
+  - en: "As the plan itself, so the training covers the top three entries and nothing else"
+    de: "Als den Plan selbst, sodass die Schulung die ersten drei Einträge abdeckt und sonst nichts"
     correct: false
-  - en: "Deny-lists are slower because they always reject all requests"
-    de: "Negativlisten sind langsamer, weil sie immer alle Anfragen ablehnen"
+  - en: "As a probability, so the team's code is most likely to be hit by cross-site scripting"
+    de: "Als Wahrscheinlichkeit, sodass der Code des Teams am ehesten von Cross-Site-Scripting getroffen wird"
     correct: false
-  - en: "Allow-lists replace the need for parameterised queries"
-    de: "Positivlisten ersetzen die Notwendigkeit parametrisierter Abfragen"
+  - en: "As outdated, since missing authorization is not part of the list at all"
+    de: "Als überholt, da fehlende Autorisierung gar nicht in der Liste vorkommt"
     correct: false
   explanation:
-    en: "An allow-list defines what is valid and rejects everything else, so unforeseen bad input is blocked by default. It still complements, and does not replace, parameterised queries and output encoding."
-    de: "Eine Positivliste legt fest, was gültig ist, und lehnt alles andere ab, sodass unvorhergesehene schlechte Eingaben standardmäßig blockiert werden. Sie ergänzt parametrisierte Abfragen und Ausgabekodierung, ersetzt sie aber nicht."
-  source: https://en.wikipedia.org/wiki/Data_validation
-- id: sec-a-tests
+    en: "The list ranks weaknesses found in published vulnerability records across many products, by frequency and severity. It does not describe one code base. Missing authorization ranks high in it as well, in fourth place, and the team's own findings show where its need is greatest."
+    de: "Die Liste ordnet Schwächen aus veröffentlichten Schwachstellendatensätzen vieler Produkte nach Häufigkeit und Schwere. Sie beschreibt keine einzelne Codebasis. Fehlende Autorisierung steht dort ebenfalls weit oben, auf Platz 4, und die eigenen Funde des Teams zeigen, wo der Bedarf am größten ist."
+  source: https://cwe.mitre.org/top25/archive/2025/2025_cwe_top25.html
+- id: sec-a-pipeline
+  level: advanced
+  difficulty: 1600
+  type: single
+  stem:
+    en: "A team of eight has a static analysis tool that produced many false positives, so developers stopped reading its report. The team wants security checks that people trust. Which plan fits best?"
+    de: "Ein Team aus acht Personen hat ein Werkzeug zur statischen Analyse, das viele Fehlalarme erzeugte, sodass Entwickelnde den Bericht nicht mehr lesen. Das Team will Sicherheitsprüfungen, denen Menschen vertrauen. Welcher Plan passt am besten?"
+  options:
+  - en: "Run analysis on each pull request, triage findings with an owner and a deadline, and tune rules by the false-positive rate"
+    de: "Analyse bei jedem Pull Request laufen lassen, Funde mit Zuständigen und Frist bewerten, Regeln nach der Fehlalarmquote anpassen"
+    correct: true
+  - en: "Run the tool once a quarter and fix the whole report in one dedicated sprint of the team"
+    de: "Das Werkzeug einmal im Quartal laufen lassen und den ganzen Bericht in einem eigens dafür vorgesehenen Sprint beheben"
+    correct: false
+  - en: "Replace it with a second static analysis tool and merge the reports of both tools into one"
+    de: "Es durch ein zweites Werkzeug zur statischen Analyse ersetzen und die Berichte beider Werkzeuge zusammenführen"
+    correct: false
+  - en: "Mark every finding as a false positive until a customer reports a problem to support"
+    de: "Jeden Fund als Fehlalarm markieren, bis eine Kundin dem Support ein Problem meldet"
+    correct: false
+  explanation:
+    en: "Checks work when findings arrive while the change is fresh, someone owns each decision, and tuning is based on data. A review of static analysis tools found that no tool is best at everything and that false positives remain a problem, so triage is part of the process. Quarterly runs, a second noisy tool or blanket dismissal lose the benefit."
+    de: "Prüfungen wirken, wenn Funde ankommen, solange die Änderung frisch ist, jemand jede Entscheidung verantwortet und die Anpassung auf Daten beruht. Eine Übersichtsarbeit zu Werkzeugen der statischen Analyse fand, dass kein Werkzeug bei allem am besten ist und Fehlalarme ein Problem bleiben; Bewertung gehört daher zum Prozess. Quartalsläufe, ein zweites lautes Werkzeug oder pauschales Verwerfen verlieren den Nutzen."
+  source: https://doi.org/10.1145/3727967.3756838
+- id: sec-a-fips
   level: advanced
   difficulty: 1650
-  type: multi
+  type: single
   stem:
-    en: "Which measures belong to security testing in a delivery pipeline? Select all that apply."
-    de: "Welche Maßnahmen gehören zu Sicherheitstests in einer Auslieferungs-Pipeline? Wähle alle zutreffenden aus."
+    en: "A vendor must meet a requirement that password hashing uses FIPS-140 validated implementations. Which choice fits OWASP guidance for that case?"
+    de: "Ein Anbieter muss die Vorgabe erfüllen, dass Passwort-Hashing FIPS-140-validierte Implementierungen nutzt. Welche Wahl passt für diesen Fall zur OWASP-Empfehlung?"
   options:
-  - en: "Dependency scanning for known vulnerabilities in packages"
-    de: "Abhängigkeits-Scans auf bekannte Schwachstellen in Paketen"
+  - en: "PBKDF2 with HMAC-SHA-256 and a high iteration count, with a unique salt"
+    de: "PBKDF2 mit HMAC-SHA-256 und hoher Iterationszahl sowie einem eindeutigen Salt"
     correct: true
-  - en: "Static analysis of source code with triage of the findings"
-    de: "Statische Analyse des Quellcodes mit Bewertung der Funde"
-    correct: true
-  - en: "Fuzzing parsers and importers with unexpected input"
-    de: "Fuzzing von Parsern und Importfunktionen mit unerwarteter Eingabe"
-    correct: true
-  - en: "A single manual check shortly before the first release only"
-    de: "Eine einzige manuelle Prüfung nur kurz vor dem ersten Release"
+  - en: "Argon2id, because it is the first choice and the requirement can be waived"
+    de: "Argon2id, weil es die erste Wahl ist und die Vorgabe entfallen kann"
     correct: false
-  - en: "Permanently silencing every finding that is a false positive"
-    de: "Jeden Fund dauerhaft stummzuschalten, der ein Fehlalarm sein könnte"
+  - en: "A single round of SHA-512 with a long salt, because it is a FIPS algorithm"
+    de: "Eine einzelne SHA-512-Runde mit langem Salt, weil es ein FIPS-Algorithmus ist"
+    correct: false
+  - en: "bcrypt with a work factor of 4, because it is fast enough for logins"
+    de: "bcrypt mit Work-Faktor 4, weil es für Logins schnell genug ist"
     correct: false
   explanation:
-    en: "Automated scans, static analysis and fuzzing run on every change and find different kinds of flaws. A one-off check ages quickly, and findings should be triaged individually, not silenced in bulk."
-    de: "Automatische Scans, statische Analyse und Fuzzing laufen bei jeder Änderung und finden verschiedene Arten von Fehlern. Eine einmalige Prüfung veraltet schnell, und Funde sollten einzeln bewertet statt pauschal stummgeschaltet werden."
-  source: https://en.wikipedia.org/wiki/Fuzzing
+    en: "OWASP ranks Argon2id first but names PBKDF2 for environments that need FIPS-140 validated implementations, with HMAC-SHA-256 and a high iteration count (600,000 at the time of writing). A single fast hash round and a very low bcrypt work factor are both too cheap for attackers to test."
+    de: "OWASP nennt Argon2id an erster Stelle, empfiehlt für Umgebungen mit FIPS-140-validierten Implementierungen aber PBKDF2 mit HMAC-SHA-256 und hoher Iterationszahl (zum Zeitpunkt der Erstellung 600.000). Eine einzelne schnelle Hash-Runde und ein sehr niedriger bcrypt-Work-Faktor sind für Angreifende zu billig zu testen."
+  source: https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html
+- id: sec-a-bcrypt
+  level: advanced
+  difficulty: 1500
+  type: single
+  stem:
+    en: "A team uses bcrypt for passwords and encourages long passphrases. A user sets a passphrase of 100 characters. What risk should the team check?"
+    de: "Ein Team nutzt bcrypt für Passwörter und empfiehlt lange Passphrasen. Eine Person legt eine Passphrase mit 100 Zeichen fest. Welches Risiko sollte das Team prüfen?"
+  options:
+  - en: "Most bcrypt implementations use only the first 72 bytes of the input"
+    de: "Die meisten bcrypt-Implementierungen nutzen nur die ersten 72 Bytes"
+    correct: true
+  - en: "bcrypt cannot add a salt to inputs that are longer than 64 characters"
+    de: "bcrypt kann Eingaben, die länger als 64 Zeichen sind, nicht mit Salt versehen"
+    correct: false
+  - en: "Long inputs make the work factor drop, so hashing gets faster"
+    de: "Lange Eingaben senken den Work-Faktor, sodass das Hashing schneller wird"
+    correct: false
+  - en: "bcrypt turns long inputs into plain text for the database"
+    de: "bcrypt wandelt lange Eingaben für die Datenbank in Klartext um"
+    correct: false
+  explanation:
+    en: "bcrypt has an input limit of 72 bytes in most implementations, so characters beyond it may not count. The team should enforce a matching maximum length or choose a function without this limit. Pre-hashing before bcrypt is risky if done carelessly, so it needs a vetted design."
+    de: "bcrypt hat in den meisten Implementierungen eine Eingabegrenze von 72 Bytes, sodass Zeichen darüber hinaus eventuell nicht zählen. Das Team sollte eine passende Maximallänge durchsetzen oder eine Funktion ohne diese Grenze wählen. Ein Vor-Hashing vor bcrypt ist bei unsorgfältiger Umsetzung riskant und braucht daher einen geprüften Entwurf."
+  source: https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html

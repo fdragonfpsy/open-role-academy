@@ -4,12 +4,16 @@ competency: secure-coding-basics
 level: foundation
 title: "Eingaben nie vertrauen: Validierung, Injection und Geheimnisse"
 objectives:
-  - "Erklären, warum jede Eingabe als nicht vertrauenswürdig gilt."
-  - "SQL-Injection und die Standardabwehr beschreiben."
-  - "Eingaben mit Positivlisten validieren."
-  - "Mit Passwörtern und Geheimnissen auf Grundniveau sicher umgehen."
+  - "Erklären, warum jede Eingabe von außerhalb deines Codes als nicht vertrauenswürdig gilt."
+  - "SQL-Injection und die Standardabwehr, parametrisierte Abfragen, beschreiben."
+  - "Eingaben mit Positivlisten validieren und sagen, was Validierung allein nicht leistet."
+  - "Passwörter mit einer Passwort-Hashfunktion speichern und Geheimnisse aus Code und Logs fernhalten."
 minutes: 25
 resources:
+  - owasp-cs-sql-injection-prevention
+  - owasp-cs-password-storage
+  - sei-cyber-minute-sql-injection
+  - mitre-cwe-top25-2025
   - wikipedia-secure-coding
   - wikipedia-data-validation
   - wikipedia-sql-injection
@@ -20,6 +24,32 @@ resources:
   - wikibooks-web-application-security-guide
 status: ai-draft
 sources:
+  - title: "SQL Injection Prevention Cheat Sheet"
+    author: "OWASP Cheat Sheet Series Team"
+    url: https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html
+    license: CC-BY-SA-4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
+    usage: cited
+  - title: "Injection Prevention Cheat Sheet"
+    author: "OWASP Cheat Sheet Series Team"
+    url: https://cheatsheetseries.owasp.org/cheatsheets/Injection_Prevention_Cheat_Sheet.html
+    license: CC-BY-SA-4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
+    usage: cited
+  - title: "Password Storage Cheat Sheet"
+    author: "OWASP Cheat Sheet Series Team"
+    url: https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html
+    license: CC-BY-SA-4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
+    usage: cited
+  - title: "2025 CWE Top 25 Most Dangerous Software Weaknesses"
+    author: "MITRE"
+    url: https://cwe.mitre.org/top25/archive/2025/2025_cwe_top25.html
+    usage: cited
+  - title: "SQL Injection (SEI Cyber Minute)"
+    author: "Alexander P. Corn, Carnegie Mellon University SEI"
+    url: https://www.sei.cmu.edu/library/sql-injection/
+    usage: cited
   - title: "Secure coding"
     author: "Wikipedia contributors"
     url: https://en.wikipedia.org/wiki/Secure_coding
@@ -69,40 +99,39 @@ sources:
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
     usage: cited
 ---
-
 ## Warum das wichtig ist
 
-Angreifende müssen keine Verschlüsselung brechen, wenn dein Code tut, was eine präparierte Eingabe ihm sagt. Die meisten verbreiteten Schwachstellen entstehen aus wenigen Gewohnheiten, die sich leicht lernen lassen: Eingaben misstrauen, Daten und Befehle trennen und Geheimnisse schützen. Sichere Entwicklung heißt, diese Gewohnheiten in die tägliche Arbeit einzubauen, statt Sicherheit am Ende anzukleben.
+Angreifende müssen keine Verschlüsselung brechen, wenn dein Code tut, was eine präparierte Eingabe ihm sagt. Viele verbreitete Schwachstellen entstehen aus wenigen Gewohnheiten, die sich leicht lernen lassen: Eingaben misstrauen, Daten und Befehle trennen und Geheimnisse schützen. Sichere Entwicklung heißt, diese Gewohnheiten in die tägliche Arbeit einzubauen, statt Sicherheit am Ende anzukleben. In der Ausgabe 2025 der MITRE-Liste der gefährlichsten Software-Schwächen, die auf 39.080 veröffentlichten Schwachstelleneinträgen beruht, steht Cross-Site-Scripting auf Platz 1 und SQL-Injection auf Platz 2. Beide sind Fälle, in denen Daten und Befehle nicht getrennt wurden.
 
 ## Jede Eingabe gilt als nicht vertrauenswürdig
 
-Eingabe ist alles, was von außerhalb deines Codes kommt: Formularfelder, URL-Parameter, Header, hochgeladene Dateien, API-Bodys. Angreifende steuern diese Werte, und auch Nutzende können sich einfach vertippen. Prüfe Eingaben auf dem Server, denn Prüfungen im Browser lassen sich umgehen.
+Eingabe ist alles, was von außerhalb deines Codes kommt: Formularfelder (auch versteckte), URL-Parameter, Header, Dateinamen und hochgeladene Dateien, API-Bodys. Die absendende Seite steuert diese Werte, ob Angreifende oder Nutzende mit einem Tippfehler. Werte, die dein eigener Code festlegt oder aus einer festen, ihm gehörenden Liste wählt, hast du selbst in der Hand. Prüfe Eingaben auf dem Server, denn Prüfungen im Browser lassen sich umgehen, indem man die Anfrage direkt sendet.
 
 ## Mit Positivlisten validieren
 
-**Eingabevalidierung** prüft, ob Daten den erwarteten Typ, die Länge, den Bereich und das Format haben, bevor sie verwendet werden. Bevorzuge eine **Positivliste** (festlegen, was gültig ist, den Rest ablehnen) gegenüber einer Negativliste (alles Schlechte benennen wollen), denn niemand kann alle schlechten Eingaben auflisten. Validierung senkt das Risiko, ist allein aber keine vollständige Abwehr; dafür brauchst du den nächsten Punkt.
+**Eingabevalidierung** prüft, ob Daten den erwarteten Typ, die Länge, den Bereich und das Format haben, bevor sie verwendet werden. Bevorzuge eine **Positivliste** (festlegen, was gültig ist, den Rest ablehnen) gegenüber einer Negativliste (alles Schlechte benennen wollen), denn niemand kann alle schlechten Eingaben auflisten. Die Injection-Hinweise von OWASP nennen Validierung zuerst, sagen aber ausdrücklich, dass sie allein keine vollständige Abwehr ist. Dafür brauchst du den nächsten Punkt.
 
 ## Daten und Befehle trennen: SQL-Injection
 
-**SQL-Injection** entsteht, wenn Nutzereingaben in eine SQL-Anweisung eingefügt werden und die Datenbank Daten als Teil des Befehls liest. Die Standardabwehr sind **parametrisierte Abfragen** (Prepared Statements): Die Anweisung hat Platzhalter, die Werte werden getrennt gesendet, und die Datenbank deutet sie nie als SQL. Derselbe Gedanke gilt für andere Interpreter, etwa Betriebssystembefehle.
+**SQL-Injection** entsteht, wenn Nutzereingaben in eine SQL-Anweisung eingefügt werden und die Datenbank Daten als Teil des Befehls liest. Die erste Abwehr in den SQL-Injection-Hinweisen von OWASP ist die **parametrisierte Abfrage** (Prepared Statement): Die Anweisung hat Platzhalter, die Werte werden getrennt gesendet, und die Datenbank deutet sie nie als SQL. Dieselben Hinweise raten ausdrücklich davon ab, Werte von Hand zu maskieren, und warnen, dass eine gespeicherte Prozedur nicht automatisch sicher ist: Baut sie SQL-Text aus ihren Argumenten zusammen, hat sie dieselbe Lücke in ihrem Inneren. Teile einer Anweisung, die sich nicht parametrisieren lassen, etwa ein Spaltenname zum Sortieren, wählst du aus einer festen Liste erlaubter Werte, die deine Anwendung besitzt. Derselbe Gedanke gilt für andere Interpreter, etwa Betriebssystembefehle.
 
 ## Passwörter und Geheimnisse
 
-- Speichere Passwörter nie im Klartext. Speichere einen gesalzenen Hash, erzeugt mit einem für Passwörter gedachten Verfahren; ein **Salt** ist ein zufälliger Wert pro Passwort, damit gleiche Passwörter nicht gleiche Hashes ergeben.
-- Lege Passwörter, Tokens oder Schlüssel nie in Quellcode oder Versionsverwaltung. Nutze Umgebungsvariablen oder einen Secrets-Manager und tausche ein Geheimnis aus, das offengelegt wurde.
+- Speichere Passwörter nie im Klartext. Auch schnelle Hashes wie reines SHA-256 oder MD5 eignen sich nicht für Passwörter. Nimm ein Verfahren, das für die Passwortspeicherung gedacht ist; OWASP nennt Argon2id als erste Wahl. Ein **Salt** ist ein eindeutiger zufälliger Wert pro Passwort, damit gleiche Passwörter nicht gleiche Hashes ergeben; gute Bibliotheken erzeugen und verwalten ihn für dich.
+- Lege Passwörter, Tokens oder Schlüssel nie in Quellcode oder Versionsverwaltung. Nutze einen Secrets-Manager oder die Umgebung des laufenden Dienstes und behandle ein eingechecktes Geheimnis als offengelegt: Tausche es aus.
 - Schreibe keine Geheimnisse oder personenbezogenen Daten in Logdateien.
 
 ## Von gemeinsamen Listen lernen
 
-Das OWASP-Projekt veröffentlicht weit verbreitete Übersichten häufiger Risiken von Webanwendungen. Nutze sie als Checkliste, worauf du achten musst.
+Das OWASP-Projekt veröffentlicht Cheat Sheets zu häufigen Problemen (SQL-Injection, Cross-Site-Scripting, Passwortspeicherung und mehr) unter einer offenen Lizenz, und MITRE veröffentlicht die CWE Top 25. Nutze sie als Checklisten. Sie zeigen, was bei vielen Produkten häufig ist, nicht, was in deinem Code falsch ist; nutze sie daher zusammen mit deinen eigenen Testergebnissen.
 
 ## Beispiel zur Veranschaulichung
 
-Nur zur Veranschaulichung; erfundener Login. Ein Entwickler baut die Abfrage, indem er den Text `WHERE name = '` mit dem eingegebenen Namen und `'` verbindet. Eine Testerin tippt einen Namen mit Anführungszeichen und zusätzlichem SQL, und die Anweisung ändert ihre Bedeutung. Die Lösung: die Anweisung `WHERE name = ?` mit dem Namen als Parameter. Zusätzlich wird das Namensfeld validiert (erlaubte Zeichen, Maximallänge), und die Passwortspalte enthält einen gesalzenen Hash statt des Passworts.
+Nur zur Veranschaulichung; erfundener Login. Ein Entwickler baut die Abfrage, indem er den Text `WHERE name = '` mit dem eingegebenen Namen und `'` verbindet. Eine Testerin tippt einen Namen mit Anführungszeichen und zusätzlichem SQL, und die Anweisung ändert ihre Bedeutung. Ein Kollege schlägt vor, Anführungszeichen zu entfernen, doch das lässt sich leicht umgehen. Die Lösung: die Anweisung `WHERE name = ?` mit dem Namen als Parameter. Zusätzlich wird das Namensfeld serverseitig gegen eine Positivliste validiert (erlaubte Zeichen, Maximallänge), das Anwendungskonto erhält keine Administratorrechte, und die Passwortspalte enthält die Ausgabe einer Passwort-Hashfunktion mit eigenem Salt statt des Passworts.
 
 ## Wichtige Erkenntnisse
 
 - Jede Eingabe als nicht vertrauenswürdig behandeln und serverseitig mit Positivlisten validieren.
-- Parametrisierte Abfragen nutzen, damit Daten nie als Befehl ausgeführt werden.
-- Passwörter als gesalzene Hashes speichern und Geheimnisse aus Code und Logs fernhalten.
-- Gemeinsame Listen wie die OWASP-Übersichten als Checkliste nutzen.
+- Parametrisierte Abfragen nutzen, damit Daten nie als Befehl ausgeführt werden; sich nicht auf manuelles Maskieren verlassen.
+- Passwörter mit einer Passwort-Hashfunktion wie Argon2id speichern und Geheimnisse aus Code und Logs fernhalten.
+- OWASP-Cheat-Sheets und die CWE Top 25 als Checklisten nutzen, neben den eigenen Befunden.
