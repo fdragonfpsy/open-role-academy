@@ -1,0 +1,14 @@
+id: owasp-cs-xss-prevention
+url: "https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html"
+title: "OWASP Cheat Sheet Series: Cross Site Scripting Prevention"
+provider: "OWASP Foundation"
+language: en
+format: article
+minutes: 20
+license: CC-BY-SA-4.0
+licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/"
+licenseVerifiedOn: '2026-12-22'
+mode: link
+competencies: [secure-coding-basics]
+levels: [practitioner]
+note: "Read 2026-12-22 (first ~70 % verbatim, rest summarised): framework default output encoding first, context-specific encoding, escape hatches (dangerouslySetInnerHTML etc.), safe sinks such as textContent, DOMPurify for sanitising HTML, CSP not as sole defence. Licence CC BY-SA 4.0 taken from the site footer (summary part). Link only."

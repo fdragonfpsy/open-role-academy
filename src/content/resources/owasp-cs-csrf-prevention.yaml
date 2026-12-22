@@ -1,0 +1,14 @@
+id: owasp-cs-csrf-prevention
+url: "https://cheatsheetseries.owasp.org/cheatsheets/Cross-Site_Request_Forgery_Prevention_Cheat_Sheet.html"
+title: "OWASP Cheat Sheet Series: Cross-Site Request Forgery Prevention"
+provider: "OWASP Foundation"
+language: en
+format: article
+minutes: 20
+license: CC-BY-SA-4.0
+licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/"
+licenseVerifiedOn: '2026-12-22'
+mode: link
+competencies: [secure-coding-basics]
+levels: [advanced]
+note: "Read 2026-12-22 (first ~50 % verbatim, rest summarised): framework protection first, synchronizer token, signed double-submit cookie recommended and naive double-submit discouraged, SameSite and Fetch Metadata as additional layers, no state change through GET, XSS can defeat all CSRF defences. Licence CC BY-SA 4.0 from the site footer. Link only."

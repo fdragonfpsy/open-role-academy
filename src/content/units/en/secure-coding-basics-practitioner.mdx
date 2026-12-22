@@ -2,14 +2,19 @@
 id: secure-coding-basics-practitioner
 competency: secure-coding-basics
 level: practitioner
-title: "XSS, least privilege and dependency risks"
+title: "XSS, least privilege, password storage and dependency risks"
 objectives:
-  - "Explain cross-site scripting and defend with output encoding."
-  - "Apply the principle of least privilege to accounts and services."
-  - "Assess risks of third-party dependencies."
-  - "Combine several layers of defence."
-minutes: 30
+  - "Explain cross-site scripting and defend with output encoding, safe sinks and a sanitiser where HTML is needed."
+  - "Handle parts of a statement that cannot be parameterised, and limit damage with least privilege."
+  - "Choose a password hashing function and recognise its limits."
+  - "Triage findings from dependency scans and combine several layers of defence."
+minutes: 35
 resources:
+  - owasp-cs-xss-prevention
+  - owasp-cs-sql-injection-prevention
+  - owasp-cs-password-storage
+  - mitre-cwe-top25-2025
+  - nist-sp-800-218-ssdf
   - wikipedia-cross-site-scripting
   - wikipedia-principle-of-least-privilege
   - wikipedia-software-supply-chain
@@ -18,6 +23,32 @@ resources:
   - wikipedia-de-sql-injection
 status: ai-draft
 sources:
+  - title: "Cross Site Scripting Prevention Cheat Sheet"
+    author: "OWASP Cheat Sheet Series Team"
+    url: https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html
+    license: CC-BY-SA-4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
+    usage: cited
+  - title: "SQL Injection Prevention Cheat Sheet"
+    author: "OWASP Cheat Sheet Series Team"
+    url: https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html
+    license: CC-BY-SA-4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
+    usage: cited
+  - title: "Password Storage Cheat Sheet"
+    author: "OWASP Cheat Sheet Series Team"
+    url: https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html
+    license: CC-BY-SA-4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
+    usage: cited
+  - title: "2025 CWE Top 25 Most Dangerous Software Weaknesses"
+    author: "MITRE"
+    url: https://cwe.mitre.org/top25/archive/2025/2025_cwe_top25.html
+    usage: cited
+  - title: "Secure Software Development Framework (SSDF) Version 1.1, NIST SP 800-218"
+    author: "Souppaya, Scarfone, Dodson (NIST)"
+    url: https://csrc.nist.gov/pubs/sp/800/218/final
+    usage: cited
   - title: "Cross-site scripting"
     author: "Wikipedia contributors"
     url: https://en.wikipedia.org/wiki/Cross-site_scripting
@@ -55,44 +86,48 @@ sources:
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/deed.de
     usage: cited
 ---
-
 ## Why this matters
 
-Once you can keep SQL injection out, the next group of problems is about what runs in other people's browsers, how much damage a single compromised part can do, and what you import from others. A practitioner designs for failure: assume that one defence will fail and make sure that others limit the damage.
+Once you can keep SQL injection out, the next problems are about what runs in other people's browsers, how much damage one compromised part can do, how passwords are stored and what you import from others. Design for failure: assume one defence will fail and let others limit the damage. OWASP makes this point about cross-site scripting: protect 99 places and miss one, and the application is still vulnerable. Safe defaults therefore matter more than careful memory.
 
 ## Cross-site scripting (XSS)
 
-**XSS** occurs when an application puts untrusted data into a web page in a way that the browser runs it as script. The script then runs with the rights of the page, for example in the session of a logged-in user. Typical sources are comments, profile names or search terms that are shown again.
+**XSS** occurs when an application puts untrusted data into a web page in a way that the browser runs it as script, with the rights of the page, for example in the session of a logged-in user. Typical sources are comments, profile names or shown search terms. Defences, in the order that OWASP's cheat sheet suggests:
 
-Defences:
+- **Use the output encoding that your framework applies by default.** Encoding must match the place where data is inserted (HTML text, attribute, JavaScript, CSS, URL). Use an encoding library only without a framework.
+- **Do not switch the default off.** Each framework has an escape hatch for raw HTML (React's `dangerouslySetInnerHTML`, Angular's `bypassSecurityTrust…` functions, Lit's `unsafeHTML`). Treat each use as a review item.
+- **Prefer safe sinks in browser code.** Writing into `textContent` treats data as text; `innerHTML` makes the browser parse markup.
+- **If users may supply some HTML**, run it through a maintained sanitiser. OWASP recommends DOMPurify and warns that changing the output afterwards can void the protection. Do not write your own filter.
+- A **content security policy** is an extra layer; OWASP lists relying on it alone as an anti-pattern.
 
-- **Output encoding**: encode data for the place where it is inserted (HTML text, attribute, URL, script). Modern template systems and UI frameworks encode by default; the danger lies in switching this off or inserting raw HTML.
-- Validate input as a second layer, and if you must allow formatting, use a well-maintained sanitising library rather than your own filter.
-- A content security policy sent by the server can limit which scripts a page may run. It is an extra layer, not a replacement for encoding.
+## Parameterised queries: the limits
+
+Parameters stand for values, not names. A column name for sorting cannot be bound, so choose it from a fixed list of allowed values that your code owns. OWASP discourages manual escaping and notes that a stored procedure that builds dynamic SQL inside is still vulnerable.
 
 ## Least privilege
 
-The **principle of least privilege** says that every user, process and service gets only the rights it needs for its task. A web application's database account that can only read and write its own tables limits the damage of an injection flaw, compared with an administrator account. Apply the same to API tokens (narrow scopes), cloud roles and file permissions.
+The **principle of least privilege** gives every user, process and service only the rights it needs. OWASP's SQL guidance lists it as hardening: no administrator rights for application accounts, separate accounts per application, views for narrower access. An injection flaw runs with the rights of the account, so a narrow account limits the damage. Apply the same to API tokens, cloud roles and file permissions, and use a separate account for migrations.
+
+## Password storage
+
+OWASP's cheat sheet currently names Argon2id first, then scrypt, bcrypt for older systems, and PBKDF2 where FIPS-140 validated implementations are required. One accepted minimum for Argon2id is 19 MiB of memory, two iterations and one degree of parallelism. Such numbers change, so read the current page when you implement. Stable points: a unique random salt per password, no fast hashes. Most bcrypt implementations read only the first 72 bytes of input. A **pepper** kept outside the database adds a layer but, according to the cheat sheet, no security on its own.
 
 ## Dependency risks
 
-Modern software consists mostly of third-party packages. A flaw in one of them, or a malicious package, becomes your flaw. This is part of the **software supply chain**. Practical habits:
-
-- Keep a list of your dependencies and their versions, and update regularly.
-- Use automated dependency scanning that reports known vulnerabilities, then judge whether the affected function is used by you.
-- Prefer maintained packages with few extra dependencies, and pin versions with a lock file so that builds are repeatable.
+A flaw in a third-party package, or a malicious package, becomes your flaw; this is the **software supply chain**. NIST's Secure Software Development Framework (SP 800-218) asks teams to reuse well-secured software where feasible (PW.4) and to archive and protect each release (PS.3). Keep an inventory with versions, scan for known vulnerabilities, then triage: which findings are reachable, which are severe, which can wait. Record accepted risks with a review date, and pin versions with a lock file.
 
 ## Defence in depth
 
-No single measure is perfect. Combine validation, parameterised queries, output encoding, least privilege and monitoring, so that a mistake in one layer does not lead to a full compromise.
+Combine validation, parameterised queries, output encoding, least privilege and monitoring. The 2025 CWE Top 25 shows why: besides cross-site scripting and SQL injection, it lists cross-site request forgery third and missing authorization fourth.
 
 ## Worked example
 
-Illustration only; invented forum. The forum shows the display name of a user in the comment list. A user sets the name to text that contains a script tag. Because the template inserts the name as raw HTML, the script runs for every reader. The fix is to let the template encode the name as text. The forum's database account also had rights to change the table structure; the team reduces it to the rights the application needs. A dependency scan reports a known flaw in a library used for image resizing; the team checks the version, updates to the fixed release and runs the tests.
+Illustration only; invented forum. A user sets the display name to text with a script tag. The template inserts names as raw HTML, so the script runs for every reader. The team lets the template encode the name as text and searches for other uses of the raw-HTML option. Comments may contain bold text, so one place gets a maintained sanitiser whose output is inserted unchanged. The database account could change table structure; the team reduces it and adds a separate migration account. A dependency scan reports a flaw in an image library; the team checks whether the vulnerable function is used, updates and runs the tests.
 
 ## Key takeaways
 
-- XSS is untrusted data run as script; encode output for its context.
-- Give every account and service only the rights it needs.
-- Dependencies are part of your attack surface: inventory, scan, update, pin.
-- Layer defences so that one failure does not mean full compromise.
+- Rely on framework output encoding, avoid raw-HTML escape hatches and unsafe sinks, and use a maintained sanitiser if HTML must be allowed.
+- Parts of a statement that cannot be parameterised come from a fixed allow-list.
+- Give accounts and services only the rights they need.
+- Use a password hashing function with a unique salt and check current parameters.
+- Dependencies are part of your attack surface: inventory, scan, triage, update, pin.

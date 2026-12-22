@@ -1,0 +1,14 @@
+id: owasp-cs-sql-injection-prevention
+url: "https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html"
+title: "OWASP Cheat Sheet Series: SQL Injection Prevention"
+provider: "OWASP Foundation"
+language: en
+format: article
+minutes: 15
+license: CC-BY-SA-4.0
+licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/"
+licenseVerifiedOn: '2026-12-22'
+mode: link
+competencies: [secure-coding-basics]
+levels: [foundation, practitioner]
+note: "Read 2026-12-22 (stored copy). Parameterised queries first; allow-list validation for parts that cannot be parameterised (table or column names, sort direction); manual escaping strongly discouraged; stored procedures are not safe if they build dynamic SQL; hardening: no DBA or admin rights for application accounts. Footer: CC BY-SA 4.0. Link only."
