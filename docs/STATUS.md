@@ -1,5 +1,13 @@
 # Status
 
+## 2026-12-23 (quality agent, Wed evening) — row 31 done: customer-data-privacy-service
+
+- Fact-check and rewrite of 6 units (en/de): identity checks now rest on EDPB Guidelines 01/2022 v2.1 (no more data than needed, no routine ID copy, one-month period counted from receipt through a company channel and suspended while identity information is awaited, a request that reaches a service agent must be passed on); Art. 21(2)/(3) objection to direct marketing; Art. 17(3) exceptions; breach triage with Art. 4(12), 33 and 34 and the EDPB reading of "aware"; recording limited to the duty to inform on the call (EDPB SME FAQ, BayLDA 2019) plus § 201 StGB, with the legal basis left to the privacy team (no source found that states it). The wrong claim that every company has a data protection officer is replaced by "privacy contact" and the § 38 BDSG threshold.
+- Research base: 7 new resources (4 EDPB/BayLDA documents, StGB § 201, Art. 21 copy, 1 preprint), 5 existing linked. A 2022 PoPETs paper is cited for its abstract only. No verified video in either language (3 candidates rejected). The EDPB breach paragraphs come from the 2022 consultation version, and the 2024 EDPB access-right enforcement report was not used (only one national section readable); both noted in the knowledge note and the human-review row.
+- Items: 15 (all rewritten as scenarios), 0 validator warnings for this competency. Human-review row added (risk: high).
+- Counts: 14 roles, 130 competencies, 728 units, 1509 items, 1105 resources.
+- Stop reason (run): one competency done after a long research pass; ledger row 32, `data-governance-privacy-analytics`, is next.
+
 ## 2026-12-22 (quality agent, Tue evening) — row 30 done: secure-coding-basics
 
 - Fact-check and rewrite of 6 units (previously Wikipedia only). Now: OWASP cheat sheets for SQL injection (parameterised queries first, allow-list for column names, manual escaping discouraged, stored procedures not automatically safe, no admin rights for application accounts), XSS (framework encoding, raw-HTML escape hatches, safe sinks, sanitiser, CSP as extra layer), CSRF (tokens, no GET, SameSite as extra layer, XSS defeats CSRF defences) and password storage (Argon2id first, PBKDF2 for FIPS, bcrypt 72-byte limit); NIST SSDF PW.4/5/7/8, PS.3; the 2025 CWE Top 25 with its caveats; research limits (SAST review abstract, a 57-study vulnerability-management preprint). Advanced units were above the 800-word limit after the first draft and were cut.

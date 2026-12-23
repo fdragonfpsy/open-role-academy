@@ -2,16 +2,22 @@
 id: customer-data-privacy-service-advanced
 competency: customer-data-privacy-service
 level: advanced
-title: "Datenschutz durch Technikgestaltung in Serviceprozessen und Umgang mit Vorfällen (EU)"
+title: "Datenschutz durch Technikgestaltung in Serviceprozessen und Vorfallbearbeitung (EU)"
 objectives:
   - "Beurteilen, welche Gestaltungsentscheidungen in einem Serviceprozess das Datenschutzrisiko senken."
-  - "Eine vermutete Datenpanne einordnen und dem Unternehmen die nötigen Fakten übermitteln."
+  - "Eine vermutete Datenpanne einordnen und die Fakten weitergeben, die das Unternehmen braucht."
   - "Die Stärke von Identitätsprüfungen gegen Aufwand für Kundschaft und Risiko abwägen."
-  - "Ein einfaches Anfragenprotokoll und eine Prüfroutine für das Team einrichten."
+  - "Ein einfaches Anfragen- und Vorfallsregister samt Prüfroutine für das Team einrichten."
 minutes: 25
 resources:
   - eurlex-gdpr-regulation-2016-679
   - eurlex-de-dsgvo-verordnung-2016-679
+  - edpb-guidelines-01-2022-right-of-access
+  - edpb-data-breaches-at-a-glance
+  - pavur-knerr-2019-gdparrrrr
+  - bsi-der-2-1-incident-handling
+  - gesetze-bdsg-38
+  - wikipedia-data-protection-officer
 status: ai-draft
 sources:
   - title: "Regulation (EU) 2016/679 (General Data Protection Regulation)"
@@ -26,37 +32,79 @@ sources:
     license: free-access
     licenseUrl: https://eur-lex.europa.eu/content/legal-notice/legal-notice.html
     usage: cited
+  - title: "EDPB Guidelines 01/2022 on data subject rights - Right of access (v2.1)"
+    author: European Data Protection Board
+    url: https://www.edpb.europa.eu/system/files/2023-04/edpb_guidelines_202201_data_subject_rights_access_v2_en.pdf
+    license: free-access
+    licenseUrl: https://www.edpb.europa.eu/copyright_de
+    usage: cited
+  - title: "EDPB Guidelines at a glance: Personal data breaches - what to do"
+    author: European Data Protection Board
+    url: https://www.edpb.europa.eu/system/files/2026-10/edpb_guidelines-at-a-glance_data_breaches_en_1.pdf
+    license: free-access
+    licenseUrl: https://www.edpb.europa.eu/copyright_de
+    usage: cited
+  - title: "EDPB: Personal data breaches (lists Guidelines 9/2022, final version of 4 April 2023)"
+    author: European Data Protection Board
+    url: https://www.edpb.europa.eu/topics/security-data-breaches/personal-data-breaches_en
+    license: free-access
+    licenseUrl: https://www.edpb.europa.eu/copyright_de
+    usage: cited
+  - title: "GDPArrrrr: Using Privacy Laws to Steal Identities (2019 preprint)"
+    author: James Pavur and Casey Knerr
+    url: https://arxiv.org/pdf/1912.00731
+    license: free-access
+    licenseUrl: https://arxiv.org/pdf/1912.00731
+    usage: cited
+  - title: "Revisiting Identification Issues in GDPR 'Right Of Access' Policies: A Technical and Longitudinal Analysis (abstract only)"
+    author: Mariano di Martino, Isaac Meers, Peter Quax, Ken Andries and Wim Lamotte
+    url: https://api.crossref.org/works/10.2478%2FPOPETS-2022-0037
+    license: free-access
+    licenseUrl: https://api.crossref.org/works/10.2478%2FPOPETS-2022-0037
+    usage: cited
+  - title: "Bundesdatenschutzgesetz § 38 Datenschutzbeauftragte nichtöffentlicher Stellen"
+    author: Bundesministerium der Justiz
+    url: https://www.gesetze-im-internet.de/bdsg_2018/__38.html
+    license: free-access
+    licenseUrl: https://www.gesetze-im-internet.de/bdsg_2018/__38.html
+    usage: cited
 ---
 
 ## Warum das wichtig ist
 
-Wenn du Themen leitest oder den Prozess eines Teams gestaltest, ist Datenschutz keine Liste von Geboten und Verboten mehr, sondern eine Gestaltungsfrage: Wer sieht was, wie lange, und was passiert, wenn etwas schiefgeht? Diese Einheit bleibt auf EU-Ebene und auf Themenebene. Entscheidungen zu Rechtsgrundlagen, Aufbewahrungsfristen und Meldungen gehören zur Datenschutzbeauftragten oder zum Datenschutzbeauftragten und zur Rechtsabteilung deines Unternehmens; du lieferst die Fakten und einen praktikablen Prozess.
+Wenn du den Prozess eines Teams mitgestaltest, wird Datenschutz zur Gestaltungsfrage: Wer sieht was, wie lange, und was passiert, wenn etwas schiefgeht? Bildung für die EU mit Deutschland als Standard, keine Rechtsberatung: Rechtsgrundlagen, Aufbewahrung und Meldungen gehören ins Datenschutz- oder Rechtsteam; du lieferst Fakten und einen praktikablen Prozess.
 
 ## Den Prozess gestalten, nicht nur die Person
 
-Die DSGVO verlangt von Verantwortlichen, Datenschutz in die Verarbeitung einzubauen und datenschutzfreundliche Voreinstellungen zu nutzen: Standardmäßig werden nur die für den jeweiligen Zweck erforderlichen Daten verarbeitet, das betrifft die Menge der erhobenen Daten, den Umfang der Verarbeitung, die Speicherfrist und die Zugänglichkeit. Die Sicherheit der Verarbeitung muss zum Risiko passen. In einem Serviceteam führt das zu Gestaltungsfragen:
+Art. 25 DSGVO verlangt, Datenschutz in die Verarbeitung einzubauen und datenschutzfreundliche Voreinstellungen zu nutzen: Standardmäßig werden nur die für den Zweck erforderlichen Daten verarbeitet (Menge, Nutzung, Speicherfrist, Zugang). Im Serviceteam werden daraus Gestaltungsfragen:
 
-- Zugriff: Müssen alle Agentinnen und Agenten Zahlungsdaten sehen, oder nur eine geschulte Teilgruppe? Können Werkzeuge maskierte Werte zeigen?
-- Aufbewahrung: Wie lange bleiben Tickets, Aufzeichnungen und Chatprotokolle, und wer löscht sie?
-- Formulare: Hat jedes Feld einen Zweck, oder wurde es „für alle Fälle“ ergänzt?
-- Lieferanten: Wenn ein Ticketwerkzeug oder ein externes Contact-Center Kundendaten für dich verarbeitet, nutzt das Unternehmen einen Auftragsverarbeiter und braucht eine ordentliche Vereinbarung. Sprich das Datenschutzteam an, sobald ein neues Werkzeug vorgeschlagen wird.
+- **Zugriff:** Müssen alle Agentinnen und Agenten Zahlungsdaten sehen oder nur ein geschulter Teil? Kann das Tool Werte maskieren?
+- **Aufbewahrung:** Wie lange bleiben Tickets, Aufzeichnungen und Chats, und wer löscht?
+- **Formulare:** Hat jedes Feld einen Zweck, oder wurde es „für alle Fälle“ ergänzt?
+- **Dienstleister:** Ein Ticket-Tool oder ein externes Contact Center ist Auftragsverarbeiter und braucht einen Vertrag (Art. 28). Bring jedes neue Tool beim Datenschutzteam ein.
+
+## Identitätsprüfung nach Risiko
+
+Zwei Fehler ziehen in entgegengesetzte Richtungen. Zu schwach: In einem Test von 2019 (ein Preprint, etwa 150 Organisationen, inzwischen alt) gab rund ein Viertel der Organisationen, die Daten hatten, sie an eine vorgetäuschte Person heraus (Pavur & Knerr); eine Folgestudie von 2022 fand, dass mehr als die Hälfte der zuvor schwachen Organisationen ihre Regeln nicht korrigiert hatte (nur Abstract gelesen). Zu schwer: Der EDSA sagt, ein Verantwortlicher darf nicht mehr Daten verlangen als nötig, und eine routinemäßige Ausweiskopie ist in der Regel nicht angemessen, kann aber bei hohem Risiko gerechtfertigt sein, möglichst ohne die Kopie zu speichern (Leitlinien 01/2022, Rn. 65, 70, 75 bis 79). Unser eigener Grundsatz: Je größer der mögliche Schaden einer falschen Auskunft, desto stärker die Prüfung, mit dem, was schon da ist, etwa einem geprüften Login oder einem Code an die hinterlegte Adresse.
 
 ## Einordnung einer vermuteten Datenpanne
 
-Eine Verletzung des Schutzes personenbezogener Daten ist eine Verletzung der Sicherheit, die zu Vernichtung, Verlust, Veränderung oder unbefugter Offenlegung von bzw. unbefugtem Zugang zu personenbezogenen Daten führt, ob unbeabsichtigt oder unrechtmäßig. Beispiele: eine E-Mail mit einer Kundenliste an die falsche Person, ein gestohlener Laptop, Zugriff durch jemanden ohne Rolle. Das Unternehmen muss die Aufsichtsbehörde unverzüglich und möglichst binnen 72 Stunden nach Kenntnis informieren, es sei denn, ein Risiko für Menschen ist unwahrscheinlich; bei hohem Risiko müssen auch die Betroffenen in klarer Sprache informiert werden. Jede Panne muss dokumentiert werden. Servicepersonal bemerkt sie oft als Erstes, deshalb hat unsere eigene Einordnungsnotiz fünf Fakten: was passiert ist, wann es bemerkt wurde, welche Daten und wie viele Personen, was schon getan wurde und wer davon weiß. Sende sie sofort; warte nicht, bis du die Ursache ganz verstehst, und versuche nicht, den Fehler still zu verbergen oder zu beheben.
+Eine Verletzung des Schutzes personenbezogener Daten ist eine Sicherheitsverletzung, die zu Vernichtung, Verlust, Veränderung, unbefugter Offenlegung von oder zu unbefugtem Zugang zu personenbezogenen Daten führt (Art. 4 Nr. 12). Das Unternehmen muss die Aufsichtsbehörde unverzüglich und möglichst binnen 72 Stunden nach Kenntnis informieren, außer die Verletzung führt voraussichtlich nicht zu einem Risiko (Art. 33 Abs. 1); jede Verletzung wird dokumentiert (Art. 33 Abs. 5); bei hohem Risiko sind auch die Betroffenen zu informieren (Art. 34). Der EDSA versteht „Kenntnis“ als einen hinreichenden Grad an Gewissheit, dass ein Vorfall personenbezogene Daten kompromittiert hat; ein Auftragsverarbeiter muss den Verantwortlichen unverzüglich informieren, der dann grundsätzlich Kenntnis hat (Leitlinien 9/2022, Konsultationsfassung, Rn. 31 bis 45; Endfassung nicht geöffnet). Das Ergebnis hängt von den Fakten ab: In EDSA-Beispielen braucht es eine Meldung, wenn Schülerdaten an einen falschen Verteiler mit über 1.000 Empfängern gehen; eine Werbemail mit sichtbaren Adressen vielleicht nicht, wenn nur wenige Adressen und keine sensiblen Daten betroffen sind.
 
-## Identitätsprüfung passend zum Risiko (unsere eigene Methode)
+Du kannst das nicht entscheiden, aber beschleunigen. Unsere Einordnungsnotiz hat fünf Fakten: was passiert ist, wann es bemerkt wurde, welche Daten und wie viele Personen, was schon getan wurde und wer es weiß. Sende sie sofort; warte nicht, bis du die Ursache verstehst, und behebe den Fehler nicht heimlich. Der BSI-Baustein DER.2.1 ist eine deutsche Referenz für die technische Vorfallbehandlung.
 
-Unser eigenes Prinzip: Je größer der mögliche Schaden einer falschen Auskunft, desto stärker die Prüfung. Einen Bestellstatus vorzulesen braucht weniger als eine Änderung der Bankverbindung oder E-Mail-Adresse. Bei Anfragen zu personenbezogenen Daten darf das Unternehmen bei bleibenden Zweifeln weitere Informationen verlangen, sollte aber nicht mehr Daten erfragen, als für die Prüfung nötig sind. Ein Anfragenprotokoll mit Eingangsdatum, Kanal, Art, Verantwortlichem, Fälligkeitsdatum und Ergebnis hält die Monatsfrist sichtbar; prüfe es wöchentlich.
+## Anfragen- und Vorfallsregister (unser eigener Ansatz)
+
+Ein Anfragenregister (Eingangsdatum, Kanal, Art, Verantwortliche, Frist, Ergebnis) hält die Monatsfrist sichtbar; ein Verletzungsregister erfüllt die Dokumentationspflicht. Prüfe beide wöchentlich.
 
 ## Praxisbeispiel
 
-Nur zur Veranschaulichung; erfundenes Unternehmen. Ein neuer Agent sendet eine Erstattungsliste mit 40 Kundennamen und IBAN-Endungen an eine falsche externe Adresse. Der Agent schickt der Teamleitung binnen Minuten die Fünf-Fakten-Notiz. Das Datenschutzteam bewertet das Risiko, entscheidet über die Meldung und dokumentiert den Fall. Später verlegt die Teamleitung die Exportfunktion in eine geschulte Rolle und ersetzt die Liste durch eine maskierte Ansicht. Die schnelle Nachricht sparte Zeit im 72-Stunden-Fenster; die Neugestaltung senkte die Wahrscheinlichkeit einer Wiederholung.
+Nur zur Veranschaulichung; erfundenes Unternehmen. Ein neuer Mitarbeiter schickt eine Erstattungsliste mit 40 Kundennamen und IBAN-Endungen an eine falsche externe Adresse. Er sendet die Fünf-Fakten-Notiz binnen Minuten an die Teamleitung. Das Datenschutzteam bewertet das Risiko, entscheidet über die Meldung und dokumentiert den Fall. Später verlegt die Teamleitung die Exportfunktion in eine geschulte Rolle und ersetzt die Liste durch eine maskierte Ansicht. Die schnelle Nachricht sicherte die 72-Stunden-Frist; die Umgestaltung verringerte Wiederholungen.
 
-## Wichtigste Erkenntnisse
+## Das Wichtigste in Kürze
 
-- Baue Datenschutz in Voreinstellungen ein: begrenzter Zugriff, kurze Aufbewahrung, Formulare mit Zweck.
-- Eine vermutete Panne wird sofort mit fünf Fakten gemeldet; andere entscheiden über die Meldung.
-- Für die Behördenmeldung gelten 72 Stunden ab Kenntnis des Unternehmens.
-- Passe die Stärke der Identitätsprüfung an den möglichen Schaden an.
-- Führe ein Anfragenprotokoll, damit Fristen sichtbar bleiben; frag bei Rechtsfragen die Datenschutzbeauftragte oder den Datenschutzbeauftragten.
+- Baue Datenschutz in die Voreinstellungen ein: begrenzter Zugriff, kurze Aufbewahrung, zweckgebundene Formulare.
+- Eine vermutete Datenpanne wird sofort mit fünf Fakten gemeldet; andere entscheiden über die Meldung.
+- Die Behördenmeldung ist möglichst binnen 72 Stunden nach Kenntnis fällig, außer ein Risiko ist unwahrscheinlich; bei hohem Risiko sind auch die Betroffenen zu informieren.
+- Stimme die Stärke der Identitätsprüfung auf den möglichen Schaden ab und verlange nicht mehr als nötig.
+- Führe ein Anfragenregister und ein Verletzungsregister; bei Rechtsfragen frage die Datenschutzbeauftragte oder den Datenschutzbeauftragten.

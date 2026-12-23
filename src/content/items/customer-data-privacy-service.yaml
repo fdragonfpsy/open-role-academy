@@ -3,288 +3,360 @@ items:
   - id: cdp-f-personal
     level: foundation
     difficulty: 900
-    type: single
+    type: multi
     stem:
-      en: "Which of these is personal data?"
-      de: "Welche dieser Angaben sind personenbezogene Daten?"
+      en: "Which of these are personal data in a service tool? Select all that apply."
+      de: "Welche dieser Angaben sind in einem Service-Tool personenbezogene Daten? Wähle alle zutreffenden aus."
     options:
-      - en: "A ticket stating that Ms Weber, order 4711, called about a refund"
-        de: "Ein Ticket mit dem Vermerk, dass Frau Weber, Bestellung 4711, wegen einer Erstattung angerufen hat"
+      - en: "A chat transcript saved under customer number 20417"
+        de: "Ein Chatverlauf, gespeichert unter der Kundennummer 20417"
         correct: true
-      - en: "The total number of tickets closed by the team this week"
-        de: "Die Gesamtzahl der vom Team diese Woche geschlossenen Tickets, ohne Angaben zu einzelnen Personen oder Bestellungen"
+      - en: "The order history of a named customer, Ms Weber"
+        de: "Die Bestellhistorie einer namentlich bekannten Kundin, Frau Weber"
+        correct: true
+      - en: "The team's closed-ticket count for last week, as one number"
+        de: "Die Zahl der vom Team in der letzten Woche geschlossenen Tickets als eine Summe"
         correct: false
-      - en: "The opening hours published on the company website"
-        de: "Die auf der Firmenwebsite veröffentlichten Öffnungszeiten"
-        correct: false
-      - en: "The name of the product that most orders contain"
-        de: "Der Name des Produkts, das die meisten Bestellungen enthalten"
+      - en: "The support hotline number printed on the company website"
+        de: "Die auf der Firmenwebsite abgedruckte Nummer der Support-Hotline"
         correct: false
     explanation:
-      en: "Personal data is any information about an identifiable person, such as a name together with an order and a call. Team totals, opening hours and product names do not point to a person."
-      de: "Personenbezogene Daten sind alle Informationen über eine identifizierbare Person, etwa ein Name zusammen mit Bestellung und Anruf. Teamsummen, Öffnungszeiten und Produktnamen verweisen auf keine Person."
+      en: "Personal data is any information that relates to an identified or identifiable person (Art. 4(1) GDPR). A transcript under a customer number and the order history of a named person can be linked to someone. A team total or a public hotline number points to no individual."
+      de: "Personenbezogene Daten sind alle Informationen, die sich auf eine identifizierte oder identifizierbare Person beziehen (Art. 4 Nr. 1 DSGVO). Ein Chatverlauf unter einer Kundennummer und die Bestellhistorie einer namentlich bekannten Person lassen sich jemandem zuordnen. Eine Teamsumme oder eine öffentliche Hotline-Nummer verweist auf keine einzelne Person."
     source: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679
   - id: cdp-f-identity
     level: foundation
     difficulty: 950
     type: single
     stem:
-      en: "A caller says he is the husband of an account holder and asks for her new address. What do you do?"
-      de: "Ein Anrufer sagt, er sei der Ehemann einer Kontoinhaberin, und fragt nach ihrer neuen Adresse. Was tust du?"
+      en: "A caller says he is the husband of an account holder. He gives her name, her order number and the date of her last purchase, and asks for her new address. What do you do?"
+      de: "Ein Anrufer sagt, er sei der Ehemann einer Kontoinhaberin. Er nennt ihren Namen, ihre Bestellnummer und das Datum ihres letzten Kaufs und fragt nach ihrer neuen Adresse. Was tust du?"
     options:
-      - en: "Share no account details; offer to contact the account holder via the address on file"
-        de: "Keine Kontodaten nennen und anbieten, die Kontoinhaberin über die hinterlegte Adresse zu kontaktieren"
+      - en: "Give the address, because he already knows three details of her account"
+        de: "Die Adresse nennen, weil er schon drei Angaben zu ihrem Konto kennt"
+        correct: false
+      - en: "Ask him to read out the address you hold, then confirm yes or no"
+        de: "Ihn bitten, die bei uns gespeicherte Adresse vorzulesen, und mit Ja oder Nein bestätigen"
+        correct: false
+      - en: "Name no account details and offer to contact her through the address on file"
+        de: "Keine Kontodaten nennen und anbieten, sie über die hinterlegte Adresse zu kontaktieren"
         correct: true
-      - en: "Give the address, since he knows her name, her order number and the date of her last purchase"
-        de: "Die Adresse nennen, weil er ihren Namen, ihre Bestellnummer und das Datum ihres letzten Kaufs genau kennt"
-        correct: false
-      - en: "Ask him to read out the address on file so you can confirm it"
-        de: "Ihn bitten, die hinterlegte Adresse vorzulesen, damit du sie bestätigen kannst"
-        correct: false
-      - en: "Give only the city, because that is not very sensitive"
-        de: "Nur den Ort nennen, weil das nicht sehr sensibel ist"
+      - en: "Give the city and postal code, since a full street address is the sensitive part"
+        de: "Ort und Postleitzahl nennen, weil nur die vollständige Straße heikel ist"
         correct: false
     explanation:
-      en: "Only the verified account holder may receive account details. Knowing a name or order number is not proof, and letting the caller read out or confirm the address would still disclose data."
-      de: "Nur die geprüfte Kontoinhaberin darf Kontodaten erhalten. Name oder Bestellnummer zu kennen ist kein Nachweis, und auch ein Vorlesen oder Bestätigen der Adresse würde Daten preisgeben."
-    source: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679
+      en: "A name, an order number and a purchase date can be found out by someone who wants to impersonate a customer, so they prove nothing. Confirming or correcting an address he recites still discloses data, and so does a partial address. Route the contact through the account holder."
+      de: "Name, Bestellnummer und Kaufdatum kann jemand herausfinden, der sich als Kunde ausgeben will; sie beweisen nichts. Auch das Bestätigen oder Korrigieren einer vorgelesenen Adresse gibt Daten preis, ebenso eine Teiladresse. Lass den Kontakt über die Kontoinhaberin laufen."
+    source: https://arxiv.org/pdf/1912.00731
   - id: cdp-f-minimal
     level: foundation
     difficulty: 1000
     type: multi
     stem:
-      en: "Which habits fit the principle of data minimisation? Select all that apply."
-      de: "Welche Gewohnheiten passen zum Grundsatz der Datenminimierung? Wähle alle zutreffenden aus."
+      en: "Which habits fit the principles of data minimisation and storage limitation? Select all that apply."
+      de: "Welche Gewohnheiten passen zu den Grundsätzen der Datenminimierung und der Speicherbegrenzung? Wähle alle zutreffenden aus."
     options:
-      - en: "Ask only for the details you need for this case"
-        de: "Nur nach den Angaben fragen, die du für diesen Fall brauchst"
+      - en: "Ask for the details this case needs and note only those"
+        de: "Nach den Angaben fragen, die dieser Fall braucht, und nur diese notieren"
         correct: true
-      - en: "Do not copy customer data into private notes or spreadsheets"
-        de: "Kundendaten nicht in private Notizen oder Tabellen kopieren"
+      - en: "Work in the approved ticket system instead of private spreadsheets"
+        de: "Im freigegebenen Ticketsystem arbeiten statt in privaten Tabellen"
         correct: true
-      - en: "Note everything the customer mentions, in case it is useful later"
-        de: "Alles notieren, was die Kundschaft erwähnt, falls es später nützlich ist"
+      - en: "Note extra personal details in the ticket in case they help later"
+        de: "Zusätzliche persönliche Angaben ins Ticket schreiben, falls sie später helfen"
         correct: false
-      - en: "Write the customer's password into the ticket to save time"
-        de: "Das Passwort der Kundschaft ins Ticket schreiben, um Zeit zu sparen"
+      - en: "Paste the customer's password into the ticket so colleagues can log in"
+        de: "Das Passwort der Kundschaft ins Ticket schreiben, damit Kolleginnen und Kollegen sich anmelden können"
         correct: false
     explanation:
-      en: "Data must be adequate, relevant and limited to what is necessary, and not kept longer than needed. Collecting for later use and writing passwords into tickets both break these principles and add risk."
-      de: "Daten müssen angemessen, erheblich und auf das notwendige Maß beschränkt sein und nicht länger als nötig gespeichert werden. Sammeln auf Vorrat und Passwörter in Tickets verstoßen dagegen und erhöhen das Risiko."
+      en: "Data must be adequate, relevant and limited to what is necessary, and kept no longer than needed (Art. 5(1)(c) and (e) GDPR). Collecting on spec and storing credentials in tickets add risk without a purpose, and private spreadsheets sit outside the company's deletion and access controls."
+      de: "Daten müssen angemessen, erheblich und auf das notwendige Maß beschränkt sein und dürfen nicht länger als nötig gespeichert werden (Art. 5 Abs. 1 Buchst. c und e DSGVO). Sammeln auf Vorrat und Zugangsdaten in Tickets erhöhen das Risiko ohne Zweck, und private Tabellen liegen außerhalb von Lösch- und Zugriffskontrollen."
+    source: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679
+  - id: cdp-f-copy
+    level: foundation
+    difficulty: 1000
+    type: single
+    stem:
+      en: "To answer repeat callers faster, a colleague keeps a spreadsheet of customer phone numbers and issues on her own laptop. What should happen?"
+      de: "Um wiederkehrende Anrufende schneller zu bedienen, führt eine Kollegin auf ihrem eigenen Laptop eine Tabelle mit Telefonnummern und Anliegen von Kundschaft. Was sollte passieren?"
+    options:
+      - en: "She protects the file with a password and keeps using it for repeat callers"
+        de: "Sie schützt die Datei mit einem Passwort und nutzt sie für wiederkehrende Anrufende weiter"
+        correct: false
+      - en: "She moves the file to a personal cloud folder she can open from home"
+        de: "Sie legt die Datei in einen privaten Cloud-Ordner, den sie auch von zu Hause öffnen kann"
+        correct: false
+      - en: "She deletes the copy and uses the approved system; the lead is told"
+        de: "Sie löscht die Kopie und arbeitet im freigegebenen System; die Teamleitung wird informiert"
+        correct: true
+      - en: "She keeps it but limits it to the busiest weeks of the year, then deletes it"
+        de: "Sie behält sie, beschränkt sie aber auf die arbeitsreichsten Wochen des Jahres und löscht sie danach"
+        correct: false
+    explanation:
+      en: "A private copy sits outside the company's access, retention and deletion controls, so the data can outlive its purpose and nobody can protect it. A password helps against theft but not against that, and a personal cloud folder adds another uncontrolled copy. Tell the lead because the copy may need a risk check."
+      de: "Eine private Kopie liegt außerhalb der Zugriffs-, Aufbewahrungs- und Löschkontrolle des Unternehmens, die Daten können ihren Zweck überdauern, und niemand kann sie schützen. Ein Passwort hilft gegen Diebstahl, nicht dagegen, und ein privater Cloud-Ordner schafft eine weitere unkontrollierte Kopie. Informiere die Teamleitung, weil die Kopie eventuell auf Risiko geprüft werden muss."
     source: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679
   - id: cdp-f-incident
     level: foundation
     difficulty: 1050
     type: single
     stem:
-      en: "You notice that you sent an email with a customer's order list to the wrong person. What is the best action?"
-      de: "Dir fällt auf, dass du eine E-Mail mit der Bestellliste einer Kundin an die falsche Person geschickt hast. Was ist die beste Maßnahme?"
+      en: "On Friday afternoon you notice you sent an email with a customer's order list to the wrong person. What is the best action?"
+      de: "Am Freitagnachmittag fällt dir auf, dass du eine E-Mail mit der Bestellliste einer Kundin an die falsche Person geschickt hast. Was ist die beste Maßnahme?"
     options:
-      - en: "Tell your lead or the privacy contact immediately, with the facts"
-        de: "Sofort deine Teamleitung oder die Datenschutz-Ansprechperson mit den Fakten informieren"
-        correct: true
-      - en: "Wait until Monday to see whether anyone notices the mistake"
-        de: "Bis Montag abwarten, ob jemand den Fehler bemerkt"
+      - en: "Wait until Monday to see whether the recipient reacts"
+        de: "Bis Montag abwarten, ob die empfangende Person reagiert"
         correct: false
-      - en: "Ask the recipient to delete it and then say nothing further"
-        de: "Den Empfänger bitten, sie zu löschen, und sonst nichts weiter sagen, damit der Vorfall nicht intern bekannt wird"
+      - en: "Tell your lead or the privacy contact at once, with the facts"
+        de: "Sofort deiner Teamleitung oder der Datenschutz-Ansprechperson die Fakten melden"
+        correct: true
+      - en: "Ask the recipient to delete it and keep the matter to yourself"
+        de: "Die empfangende Person bitten, die Mail zu löschen, und die Sache für dich behalten"
         correct: false
       - en: "Send a corrected email and treat the case as closed"
         de: "Eine korrigierte E-Mail senden und den Fall als erledigt betrachten"
         correct: false
     explanation:
-      en: "A company that becomes aware of a personal data breach must act quickly, with a 72-hour target for notifying the authority, so staff report at once. Only the privacy team can assess the risk and decide."
-      de: "Ein Unternehmen, das eine Datenpanne bemerkt, muss schnell handeln, mit 72 Stunden als Ziel für die Meldung an die Behörde, also meldest du sofort. Nur das Datenschutzteam kann das Risiko bewerten und entscheiden."
-    source: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679
-  - id: cdp-p-right
+      en: "The company has 72 hours from becoming aware to notify the authority where a risk is likely (Art. 33), and the EDPB says organisations should act on any first alert. You cannot judge the risk; the privacy team can, so waiting or fixing it quietly costs time they need."
+      de: "Das Unternehmen hat ab Kenntnis 72 Stunden Zeit, die Behörde zu informieren, wenn ein Risiko wahrscheinlich ist (Art. 33), und der EDSA sagt, Organisationen sollten auf jeden ersten Hinweis reagieren. Du kannst das Risiko nicht beurteilen, das Datenschutzteam schon; Abwarten oder stilles Beheben kostet Zeit, die es braucht."
+    source: https://www.edpb.europa.eu/system/files/2026-10/edpb_guidelines-at-a-glance_data_breaches_en_1.pdf
+  - id: cdp-p-recognise
     level: practitioner
     difficulty: 1150
     type: single
     stem:
-      en: "A customer writes: \"Please send me all the data you have about me.\" Which right is this?"
-      de: "Eine Kundin schreibt: „Bitte schickt mir alle Daten, die ihr über mich habt.“ Um welches Recht geht es?"
+      en: "A customer on the phone says: “I want to know what you store about me, and why.” What do you do?"
+      de: "Ein Kunde sagt am Telefon: „Ich möchte wissen, was Sie über mich speichern und wozu.“ Was tust du?"
     options:
-      - en: "Right of access (Art. 15)"
-        de: "Auskunftsrecht (Art. 15)"
+      - en: "Log the wording and route it to the privacy team today; tell him it is received"
+        de: "Wortlaut festhalten, den Fall noch heute ans Datenschutzteam geben und den Eingang bestätigen"
         correct: true
-      - en: "Right to erasure (Art. 17)"
-        de: "Recht auf Löschung (Art. 17)"
+      - en: "Ask him to write a letter that names Art. 15 GDPR, then handle it"
+        de: "Ihn bitten, einen Brief mit Verweis auf Art. 15 DSGVO zu schreiben, und es dann bearbeiten"
         correct: false
-      - en: "Right to object (Art. 21)"
-        de: "Widerspruchsrecht (Art. 21)"
+      - en: "Export his customer record and email it to him on the spot"
+        de: "Seinen Kundendatensatz exportieren und ihm sofort per E-Mail schicken"
         correct: false
-      - en: "Right to be told about a breach (Art. 34)"
-        de: "Recht auf Benachrichtigung bei einer Panne (Art. 34)"
+      - en: "Explain that requests are accepted through the privacy mailbox, and end the call"
+        de: "Erklären, dass Anfragen über das Datenschutz-Postfach angenommen werden, und das Gespräch beenden"
         correct: false
     explanation:
-      en: "The right of access means confirmation whether data is processed and access to it. Erasure is deletion, objection concerns certain processing such as direct marketing, and Art. 34 concerns breaches."
-      de: "Das Auskunftsrecht bedeutet Bestätigung, ob Daten verarbeitet werden, und Zugang zu ihnen. Löschung ist das Entfernen, Widerspruch betrifft bestimmte Verarbeitung wie Direktwerbung, und Art. 34 betrifft Pannen."
-    source: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679
-  - id: cdp-p-time
+      en: "This is an access request (Art. 15). The GDPR sets no format, and the EDPB says a request reaching a regular contact such as a service agent should be passed on with reasonable effort (Guidelines 01/2022, paras 50 to 55). Sending data yourself skips the identity check and the review of what may be disclosed."
+      de: "Das ist eine Auskunftsanfrage (Art. 15). Die DSGVO schreibt keine Form vor, und laut EDSA soll eine Anfrage, die eine regelmäßige Kontaktperson wie eine Servicekraft erreicht, mit angemessenem Aufwand weitergegeben werden (Leitlinien 01/2022, Rn. 50 bis 55). Wer selbst Daten schickt, überspringt Identitätsprüfung und die Prüfung, was offengelegt werden darf."
+    source: https://www.edpb.europa.eu/system/files/2023-04/edpb_guidelines_202201_data_subject_rights_access_v2_en.pdf
+  - id: cdp-p-clock
     level: practitioner
     difficulty: 1200
     type: single
     stem:
-      en: "A customer sends an access request by chat on 3 March. The agent forwards it to the privacy team on 20 March. By when must the company respond in general?"
-      de: "Eine Kundin schickt am 3. März eine Auskunftsanfrage per Chat. Der Agent leitet sie am 20. März an das Datenschutzteam weiter. Bis wann muss das Unternehmen grundsätzlich antworten?"
+      en: "A customer’s access request arrives in chat on 3 March. The agent forwards it to the privacy team on 9 March. When does the standard response period start?"
+      de: "Die Auskunftsanfrage einer Kundin geht am 3. März im Chat ein. Die Mitarbeiterin leitet sie am 9. März ans Datenschutzteam weiter. Wann beginnt die reguläre Antwortfrist?"
     options:
-      - en: "Within one month of 3 March, with an extension only in complex cases"
-        de: "Innerhalb eines Monats nach dem 3. März, eine Verlängerung nur in komplexen Fällen"
+      - en: "On 9 March, when the privacy team receives it and starts to work on it"
+        de: "Am 9. März, wenn das Datenschutzteam sie erhält"
+        correct: false
+      - en: "On 3 March, when it arrived in the company’s chat"
+        de: "Am 3. März, als sie über den Chat-Kanal des Unternehmens einging"
         correct: true
-      - en: "Within one month of 20 March, when the privacy team received it"
-        de: "Innerhalb eines Monats nach dem 20. März, als das Datenschutzteam sie erstmals erhielt"
+      - en: "On the day the identity of the customer is confirmed by the team"
+        de: "Am Tag, an dem die Identität der Kundin bestätigt wird"
         correct: false
-      - en: "Within 72 hours of 3 March, as for a data breach"
-        de: "Innerhalb von 72 Stunden nach dem 3. März, wie bei einer Datenpanne"
-        correct: false
-      - en: "There is no fixed period, only a reply when the team has time"
-        de: "Es gibt keine feste Frist, nur eine Antwort, wenn das Team Zeit hat"
+      - en: "On 4 March, after a day to sort and log the request"
+        de: "Am 4. März, nach einem Tag zum Sortieren und Erfassen der Anfrage"
         correct: false
     explanation:
-      en: "The period is one month from receipt of the request, extendable by two months for complex or numerous requests with notice inside the first month. The 72 hours belong to breaches, and delays inside the company use up the time."
-      de: "Die Frist beträgt einen Monat ab Eingang der Anfrage und ist bei komplexen oder zahlreichen Anfragen um zwei Monate verlängerbar, mit Mitteilung innerhalb des ersten Monats. Die 72 Stunden gehören zu Pannen, und Verzögerungen im Unternehmen verbrauchen die Zeit."
-    source: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679
-  - id: cdp-p-erasure
+      en: "The period of one month (Art. 12(3)) runs from receipt through one of the company’s channels, not from the moment the right team sees it (EDPB Guidelines 01/2022, para. 159). Only if the company has reasonable doubts about identity and asks for more information without undue delay is the period suspended until the answer arrives. Delay between desks therefore eats into the time."
+      de: "Die Frist von einem Monat (Art. 12 Abs. 3) läuft ab Eingang über einen der Kanäle des Unternehmens, nicht ab dem Moment, in dem das richtige Team sie sieht (EDSA-Leitlinien 01/2022, Rn. 159). Nur wenn das Unternehmen begründete Zweifel an der Identität hat und unverzüglich um weitere Angaben bittet, ruht die Frist bis zur Antwort. Verzögerungen zwischen den Schreibtischen gehen daher von der Zeit ab."
+    source: https://www.edpb.europa.eu/system/files/2023-04/edpb_guidelines_202201_data_subject_rights_access_v2_en.pdf
+  - id: cdp-p-identity
     level: practitioner
     difficulty: 1250
     type: single
     stem:
-      en: "A customer writes: \"Delete everything about me.\" What is the best reply from the service agent?"
-      de: "Ein Kunde schreibt: „Löscht alles über mich.“ Was ist die beste Antwort der Servicekraft?"
+      en: "An access request comes from a webmail address that does not match the account. The privacy team has reasonable doubts about who is writing. What is the right approach?"
+      de: "Eine Auskunftsanfrage kommt von einer Webmail-Adresse, die nicht zum Konto passt. Das Datenschutzteam hat begründete Zweifel, wer schreibt. Was ist das richtige Vorgehen?"
     options:
-      - en: "Confirm receipt, say the privacy team will assess and reply, and promise no result"
-        de: "Den Eingang bestätigen, sagen, dass das Datenschutzteam prüft und antwortet, und kein Ergebnis zusagen"
+      - en: "Ask for proportionate confirmation without delay; the period is suspended until then"
+        de: "Unverzüglich um eine verhältnismäßige Bestätigung bitten; die Frist ruht bis zur Antwort"
         correct: true
-      - en: "Promise that everything will be deleted within 24 hours"
-        de: "Zusagen, dass alles innerhalb von 24 Stunden gelöscht wird"
+      - en: "Refuse the request, because a different address proves it is not the customer concerned"
+        de: "Die Anfrage ablehnen, weil eine abweichende Adresse beweist, dass es nicht die Kundin ist"
         correct: false
-      - en: "Tell him this is not possible, because invoices and accounting records have to be kept for years"
-        de: "Ihm sagen, dass das nicht möglich ist, weil Rechnungen und Buchhaltungsunterlagen jahrelang aufbewahrt werden müssen"
+      - en: "Demand a copy of the ID card as standard; the period keeps running in the meantime"
+        de: "Standardmäßig eine Ausweiskopie verlangen; die Frist läuft währenddessen weiter"
         correct: false
-      - en: "Ask him to repeat the request by letter before you do anything"
-        de: "Ihn bitten, die Anfrage per Brief zu wiederholen, bevor du etwas tust"
+      - en: "Send the data to the address on file and ignore the doubt"
+        de: "Die Daten an die hinterlegte Adresse schicken und den Zweifel übergehen"
         correct: false
     explanation:
-      en: "Art. 17 lists grounds and exceptions, so the decision is for the privacy team. The agent should record and route the request, and should not promise deletion, refuse it or add hurdles."
-      de: "Art. 17 nennt Gründe und Ausnahmen, die Entscheidung liegt also beim Datenschutzteam. Die Servicekraft erfasst und leitet die Anfrage weiter und sagt weder Löschung zu noch lehnt sie ab oder baut Hürden auf."
-    source: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679
+      en: "Art. 12(6) lets the company ask for additional information to confirm identity. The EDPB says it may not ask for more data than needed, that a routine ID copy is generally not appropriate, and that the period is suspended while the company waits, provided it asked without undue delay (Guidelines 01/2022, paras 63 to 75, 159). Sending data to the address on file is a safer route than the webmail one, but the doubt still has to be resolved first."
+      de: "Art. 12 Abs. 6 erlaubt, zusätzliche Informationen zur Identitätsbestätigung zu verlangen. Laut EDSA darf das Unternehmen nicht mehr Daten verlangen als nötig, eine routinemäßige Ausweiskopie ist in der Regel nicht angemessen, und die Frist ruht, solange das Unternehmen wartet, sofern es unverzüglich nachgefragt hat (Leitlinien 01/2022, Rn. 63 bis 75, 159). Der Versand an die hinterlegte Adresse ist sicherer als der Weg über die Webmail, aber der Zweifel muss vorher geklärt werden."
+    source: https://www.edpb.europa.eu/system/files/2023-04/edpb_guidelines_202201_data_subject_rights_access_v2_en.pdf
   - id: cdp-p-record
     level: practitioner
     difficulty: 1300
     type: multi
     stem:
-      en: "A customer asks about call recording. Which reactions are appropriate? Select all that apply."
-      de: "Eine Kundin fragt zur Gesprächsaufzeichnung. Welche Reaktionen sind angemessen? Wähle alle zutreffenden aus."
+      en: "Your team records calls for quality control. Which statements are correct? Select all that apply."
+      de: "Dein Team zeichnet Anrufe zur Qualitätssicherung auf. Welche Aussagen sind richtig? Wähle alle zutreffenden aus."
     options:
-      - en: "Follow the announcement and script your company provides"
-        de: "Der Ansage und dem Leitfaden deines Unternehmens folgen"
+      - en: "Callers must be told the purposes of the recording when they call"
+        de: "Anrufende müssen beim Anruf über die Zwecke der Aufzeichnung informiert werden"
         correct: true
-      - en: "Pass questions about the legal details to the data protection officer"
-        de: "Fragen zu rechtlichen Einzelheiten an die Datenschutzbeauftragte oder den Datenschutzbeauftragten weitergeben"
+      - en: "Agents record with the approved system, not with a personal phone"
+        de: "Agentinnen und Agenten zeichnen mit dem freigegebenen System auf, nicht mit einem privaten Handy"
         correct: true
-      - en: "Say that recording is always allowed when it is for quality purposes"
-        de: "Sagen, dass eine Aufzeichnung zu Qualitätszwecken immer erlaubt ist"
+      - en: "A recording on your own phone is fine if the customer sounds relaxed"
+        de: "Eine Aufnahme mit dem eigenen Handy ist in Ordnung, wenn die Kundschaft entspannt klingt"
         correct: false
-      - en: "End the call if the customer objects, without offering any alternative"
-        de: "Das Gespräch beenden, wenn die Kundin widerspricht, ohne eine Alternative anzubieten"
+      - en: "A clause in the contract replaces the notice, so the call needs no announcement"
+        de: "Eine Vertragsklausel ersetzt den Hinweis, die Ansage im Anruf entfällt"
         correct: false
     explanation:
-      en: "Recording needs a legal basis and customers must be informed, and national details differ, so agents follow the process and escalate legal questions. Blanket legal claims or ending the call without alternatives are not appropriate."
-      de: "Aufzeichnung braucht eine Rechtsgrundlage, und Kundschaft muss informiert werden; nationale Einzelheiten unterscheiden sich, also folgen Agentinnen und Agenten dem Ablauf und geben Rechtsfragen weiter. Pauschale Rechtsaussagen oder ein Gesprächsende ohne Alternative sind unangemessen."
-    source: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679
+      en: "The EDPB’s SME guide says clients must be informed of the purposes when they call, and a Bavarian authority accepted a short first layer with a link for the rest. In Germany, recording another person’s non-public spoken word without authorisation is also an offence (§ 201(1) StGB), which is why personal devices are out. Which legal basis applies is for the privacy team."
+      de: "Laut EDSA-KMU-Leitfaden müssen Kundinnen und Kunden beim Anruf über die Zwecke informiert werden, und eine bayerische Aufsichtsbehörde ließ eine kurze erste Stufe mit Link für den Rest zu. In Deutschland ist zudem das unbefugte Aufnehmen des nichtöffentlich gesprochenen Wortes strafbar (§ 201 Abs. 1 StGB); deshalb scheiden private Geräte aus. Welche Rechtsgrundlage gilt, klärt das Datenschutzteam."
+    source: https://www.edpb.europa.eu/node/5410_en
+  - id: cdp-p-objection
+    level: practitioner
+    difficulty: 1300
+    type: single
+    stem:
+      en: "A customer with an open complaint writes: “Stop sending me offers.” What is the right handling?"
+      de: "Eine Kundin mit einer offenen Reklamation schreibt: „Schicken Sie mir keine Angebote mehr.“ Wie ist richtig zu verfahren?"
+    options:
+      - en: "Wait for the privacy team to decide first whether the objection is valid"
+        de: "Abwarten, bis das Datenschutzteam zuerst entscheidet, ob der Widerspruch berechtigt ist"
+        correct: false
+      - en: "Close the complaint, since she is ending the relationship with the company anyway"
+        de: "Die Reklamation schließen, weil sie damit die Beziehung zum Unternehmen beendet"
+        correct: false
+      - en: "Delete her whole account and the complaint file to be on the safe side"
+        de: "Zur Sicherheit ihr gesamtes Konto samt Reklamationsakte löschen"
+        correct: false
+      - en: "Route the objection now so the offers stop; the complaint carries on"
+        de: "Den Widerspruch sofort weiterleiten, damit die Angebote enden; die Reklamation läuft weiter"
+        correct: true
+    explanation:
+      en: "A person can object to direct marketing at any time, and after an objection the data may no longer be processed for that purpose (Art. 21(2) and (3)). It does not need a decision on validity. It also concerns marketing only, so the complaint and the data it needs continue, and deleting the account would harm her."
+      de: "Eine Person kann der Direktwerbung jederzeit widersprechen, und nach dem Widerspruch dürfen die Daten dafür nicht mehr verarbeitet werden (Art. 21 Abs. 2 und 3). Dafür ist keine Prüfung der Berechtigung nötig. Es betrifft zudem nur die Werbung; die Reklamation und die dafür nötigen Daten bleiben, und die Kontolöschung würde ihr schaden."
+    source: https://www.legislation.gov.uk/eur/2016/679/article/21/adopted
   - id: cdp-a-default
     level: advanced
     difficulty: 1450
     type: single
     stem:
-      en: "Every agent can currently see full card numbers in every ticket. Which change best reflects privacy by default?"
-      de: "Alle Agentinnen und Agenten sehen derzeit in jedem Ticket vollständige Kartennummern. Welche Änderung entspricht Datenschutz durch Voreinstellung am besten?"
+      en: "In your 40-agent team every agent sees full card and bank details in the refund screen, although refunds need only the last four digits. Which change best reflects data protection by default?"
+      de: "In deinem Team mit 40 Agentinnen und Agenten sieht jede Person im Erstattungsbildschirm vollständige Karten- und Bankdaten, obwohl für Erstattungen die letzten vier Stellen genügen. Welche Änderung entspricht Datenschutz durch Voreinstellung am besten?"
     options:
-      - en: "Restrict full numbers to a trained role and show masked values to everyone else by default"
-        de: "Vollständige Nummern auf eine geschulte Rolle beschränken und für alle anderen standardmäßig maskierte Werte zeigen"
+      - en: "Add a handbook rule asking agents not to look at the full details unless needed"
+        de: "Im Handbuch eine Regel ergänzen, dass Agentinnen und Agenten die vollständigen Daten nicht ansehen"
+        correct: false
+      - en: "Train agents on payment data and keep the screen as it is for everyone"
+        de: "Die Agentinnen und Agenten zu Zahlungsdaten schulen und den Bildschirm für alle unverändert lassen"
+        correct: false
+      - en: "Mask values by default; show full details to a small trained group"
+        de: "Werte standardmäßig maskieren; vollständige Angaben einer kleinen geschulten Gruppe zeigen"
         correct: true
-      - en: "Add a reminder for all agents to be careful with card numbers"
-        de: "Alle Agentinnen und Agenten an einen sorgfältigen Umgang mit Kartennummern erinnern und weiter vollen Zugriff für alle lassen"
-        correct: false
-      - en: "Keep access as it is, because refunds sometimes need the data"
-        de: "Den Zugriff belassen, weil Erstattungen die Daten manchmal brauchen"
-        correct: false
-      - en: "Export the card numbers to a spreadsheet for the refund team"
-        de: "Die Kartennummern für das Erstattungsteam in eine Tabelle exportieren"
+      - en: "Delete the payment details from the ticket system once a day, needed or not"
+        de: "Die Zahlungsdaten einmal täglich aus dem Ticketsystem löschen, ob nötig oder nicht"
         correct: false
     explanation:
-      en: "By default only data necessary for the purpose should be accessible, so access depends on role and values are masked. Reminders help but do not change what is exposed, and spreadsheets add copies."
-      de: "Standardmäßig sollen nur für den Zweck notwendige Daten zugänglich sein, der Zugriff hängt also von der Rolle ab, und Werte werden maskiert. Erinnerungen helfen, ändern aber nichts an dem, was offenliegt, und Tabellen schaffen zusätzliche Kopien."
+      en: "Art. 25(2) asks that by default only data necessary for each purpose is processed, including who can access it. A rule or training relies on behaviour, while masking changes what the tool exposes. Daily deletion does nothing for the hours before it and may remove data the company needs."
+      de: "Art. 25 Abs. 2 verlangt, dass standardmäßig nur die für den Zweck erforderlichen Daten verarbeitet werden, auch beim Zugang. Regel und Schulung verlassen sich auf Verhalten, Maskierung ändert dagegen, was das Tool zeigt. Eine tägliche Löschung hilft nicht für die Stunden davor und kann Daten entfernen, die das Unternehmen braucht."
     source: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679
   - id: cdp-a-triage
     level: advanced
     difficulty: 1500
     type: single
     stem:
-      en: "You see that a colleague sent a refund list with 40 names and IBAN endings to a wrong external address. What do you do first?"
-      de: "Du siehst, dass ein Kollege eine Erstattungsliste mit 40 Namen und IBAN-Endungen an eine falsche externe Adresse geschickt hat. Was tust du zuerst?"
+      en: "At 17:40 on Friday an agent finds that a chat export with 200 customers went to a wrong external address at 14:00. A colleague suggests waiting until Monday to see whether the recipient replies. What is the best judgement?"
+      de: "Am Freitag um 17:40 Uhr entdeckt ein Agent, dass ein Chat-Export mit 200 Kundinnen und Kunden um 14:00 Uhr an eine falsche externe Adresse ging. Ein Kollege schlägt vor, bis Montag zu warten, ob der Empfänger antwortet. Was ist das beste Urteil?"
     options:
-      - en: "Send the privacy team the facts at once: what, when, which data, how many, what was done"
-        de: "Sofort die Fakten an das Datenschutzteam senden: was, wann, welche Daten, wie viele, was getan wurde"
+      - en: "Wait; the 72 hours start once the recipient confirms having read the file"
+        de: "Abwarten; die 72 Stunden beginnen erst, wenn der Empfänger bestätigt, die Datei gelesen zu haben"
+        correct: false
+      - en: "Send the five-fact note to the privacy team now so the risk is assessed in time"
+        de: "Die Fünf-Fakten-Notiz jetzt ans Datenschutzteam senden, damit das Risiko rechtzeitig bewertet wird"
         correct: true
-      - en: "Decide on your own that the risk is low and note it in the ticket only, without telling anyone"
-        de: "Allein entscheiden, dass das Risiko gering ist, und es nur im Ticket vermerken, ohne es jemandem zu sagen"
+      - en: "Notify the supervisory authority yourself, since the export is large and urgent"
+        de: "Die Aufsichtsbehörde selbst informieren, weil der Export groß und eilig ist"
         correct: false
-      - en: "Write to the 40 customers first to apologise"
-        de: "Zuerst den 40 Kundinnen und Kunden schreiben und sich entschuldigen"
-        correct: false
-      - en: "Wait until the cause is clear, to avoid a false alarm"
-        de: "Warten, bis die Ursache klar ist, um Fehlalarm zu vermeiden"
+      - en: "Ask the recipient to delete the file and report only if he refuses to cooperate"
+        de: "Den Empfänger bitten, die Datei zu löschen, und nur melden, wenn er sich weigert mitzuwirken"
         correct: false
     explanation:
-      en: "The company's 72-hour period starts when it becomes aware, and the risk assessment and notices are decided by the privacy team. Staff provide facts fast and do not wait, judge the risk alone or contact people on their own."
-      de: "Die 72-Stunden-Frist des Unternehmens beginnt mit der Kenntnis, und Risikobewertung und Mitteilungen entscheidet das Datenschutzteam. Mitarbeitende liefern schnell Fakten und warten nicht, bewerten das Risiko nicht allein und kontaktieren nicht selbst."
-    source: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679
+      en: "The clock runs from the company becoming aware, which the EDPB ties to a reasonable degree of certainty that data was compromised, not to the recipient’s reaction. Friday 17:40 plus 72 hours ends on Monday evening, so waiting leaves almost no room. Judging the risk and notifying are the company’s decisions, so you pass on the facts, and a deletion request can be one measure among others."
+      de: "Die Frist läuft ab Kenntnis des Unternehmens, die der EDSA an einen hinreichenden Grad an Gewissheit knüpft, dass Daten kompromittiert wurden, nicht an die Reaktion des Empfängers. Freitag 17:40 Uhr plus 72 Stunden endet am Montagabend, Abwarten lässt also kaum Spielraum. Risikobewertung und Meldung sind Entscheidungen des Unternehmens, du gibst die Fakten weiter, und eine Löschbitte kann eine Maßnahme unter mehreren sein."
+    source: https://www.edpb.europa.eu/topics/security-data-breaches/personal-data-breaches_en
   - id: cdp-a-proportion
     level: advanced
     difficulty: 1550
     type: multi
     stem:
-      en: "Which actions should get a stronger identity check than the others? Select all that apply."
-      de: "Welche Handlungen sollten eine stärkere Identitätsprüfung bekommen als die übrigen? Wähle alle zutreffenden aus."
+      en: "Your team asks every caller for an ID copy before any change; customers complain and the copies pile up. Which changes balance risk and effort better? Select all that apply."
+      de: "Dein Team verlangt vor jeder Änderung eine Ausweiskopie; Kundschaft beschwert sich, und die Kopien sammeln sich an. Welche Änderungen bringen Risiko und Aufwand besser ins Gleichgewicht? Wähle alle zutreffenden aus."
     options:
-      - en: "Changing the bank details on an account"
-        de: "Die Bankverbindung eines Kontos ändern"
+      - en: "Use a code sent to the address on file for low-risk requests"
+        de: "Bei risikoarmen Anliegen einen Code an die hinterlegte Adresse senden"
         correct: true
-      - en: "Changing the email address used to log in"
-        de: "Die zum Einloggen genutzte E-Mail-Adresse ändern"
+      - en: "Ask for ID only for high-risk changes, and do not keep the copy afterwards"
+        de: "Nur bei risikoreichen Änderungen einen Ausweis verlangen und die Kopie danach nicht speichern"
         correct: true
-      - en: "Reading out the expected delivery date of an order"
-        de: "Den voraussichtlichen Liefertermin einer Bestellung nennen"
+      - en: "Keep the ID copies for the audit, so checks can be shown later"
+        de: "Die Ausweiskopien für das Audit aufbewahren, damit die Prüfungen später belegbar sind"
         correct: false
-      - en: "Answering a general product question"
-        de: "Eine allgemeine Produktfrage beantworten"
+      - en: "Accept name and order number for a bank-detail change to cut the effort"
+        de: "Für eine Änderung der Bankverbindung Name und Bestellnummer akzeptieren, um den Aufwand zu senken"
         correct: false
     explanation:
-      en: "Our own principle is that the stronger the possible harm of a wrong disclosure or change, the stronger the check. Bank and login changes enable fraud or takeover; a delivery date or general product question carries little risk."
-      de: "Unser eigenes Prinzip lautet: Je größer der mögliche Schaden einer falschen Auskunft oder Änderung, desto stärker die Prüfung. Bank- und Login-Änderungen ermöglichen Betrug oder Übernahme; ein Liefertermin oder eine allgemeine Produktfrage birgt wenig Risiko."
-    source: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679
-  - id: cdp-a-log
+      en: "The EDPB says a routine ID copy is generally not appropriate, that it may be justified for high-risk data, and that safeguards include not keeping or promptly deleting the copy (Guidelines 01/2022, paras 73 to 79). A code to the address on file uses an existing channel. Name and order number are what an impersonator can find, so they are too weak for a bank detail."
+      de: "Laut EDSA ist eine routinemäßige Ausweiskopie in der Regel nicht angemessen, kann aber bei hohem Risiko gerechtfertigt sein, und zu den Schutzmaßnahmen gehört, die Kopie nicht zu speichern oder sofort zu löschen (Leitlinien 01/2022, Rn. 73 bis 79). Ein Code an die hinterlegte Adresse nutzt einen vorhandenen Kanal. Name und Bestellnummer kann ein Angreifer herausfinden, sie sind für eine Bankverbindung zu schwach."
+    source: https://www.edpb.europa.eu/system/files/2023-04/edpb_guidelines_202201_data_subject_rights_access_v2_en.pdf
+  - id: cdp-a-evidence
     level: advanced
     difficulty: 1600
     type: single
     stem:
-      en: "Which measure best prevents data subject requests from missing the one-month deadline?"
-      de: "Welche Maßnahme verhindert am besten, dass Betroffenenanfragen die Monatsfrist verpassen?"
+      en: "A manager cites a 2019 study (about 150 organisations; around a quarter of those holding data gave it to an impersonator) and proposes ending all phone support for account questions. How do you judge the argument?"
+      de: "Ein Manager verweist auf eine Studie von 2019 (etwa 150 Organisationen; rund ein Viertel derer mit Daten gab sie an eine vorgetäuschte Person heraus) und schlägt vor, den Telefonsupport für Kontofragen einzustellen. Wie beurteilst du das Argument?"
     options:
-      - en: "A log with received date, owner and due date, reviewed weekly"
-        de: "Ein Protokoll mit Eingangsdatum, Verantwortlichem und Fälligkeitsdatum, das wöchentlich geprüft wird"
+      - en: "It proves phone support is unsafe, so ending it for account questions is justified"
+        de: "Sie beweist, dass Telefonsupport unsicher ist, das Einstellen für Kontofragen ist also gerechtfertigt"
+        correct: false
+      - en: "It supports stronger checks, but it is one old preprint on written requests; test your process"
+        de: "Sie stützt stärkere Prüfungen, ist aber ein alter Preprint zu schriftlichen Anfragen; teste den Prozess"
         correct: true
-      - en: "Every agent keeps requests in personal notes until there is time"
-        de: "Jede Servicekraft behält Anfragen in persönlichen Notizen, bis Zeit ist"
+      - en: "It can be ignored, because preprints carry no evidential value in a company setting"
+        de: "Sie kann übergangen werden, weil Preprints im Unternehmensalltag keinen Beweiswert haben"
         correct: false
-      - en: "A monthly summary of all requests in the team meeting"
-        de: "Eine monatliche Zusammenfassung aller Anfragen in der Teambesprechung"
-        correct: false
-      - en: "Waiting for the privacy team to chase the open cases"
-        de: "Abwarten, bis das Datenschutzteam bei offenen Fällen nachfragt"
+      - en: "It applies to the companies in the study only, so nothing follows for yours"
+        de: "Sie gilt nur für die Unternehmen der Studie, für deines folgt daraus nichts"
         correct: false
     explanation:
-      en: "The period runs from receipt, so the received date, an owner and a due date must be visible and reviewed often. Personal notes hide cases, and a monthly summary comes too late for a one-month period."
-      de: "Die Frist läuft ab Eingang, also müssen Eingangsdatum, Verantwortlicher und Fälligkeitsdatum sichtbar sein und oft geprüft werden. Persönliche Notizen verbergen Fälle, und eine Monatszusammenfassung kommt für eine Monatsfrist zu spät."
-    source: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679
+      en: "The study tested written access requests, not phone calls, covers one test from 2019 and was not peer reviewed as far as checked. It shows that weak identity checks can fail, which is a reason to review your process, for example with a test request. It neither proves that your phone support is unsafe nor allows ignoring it. A 2022 follow-up (abstract only) suggests such weaknesses persist."
+      de: "Die Studie testete schriftliche Auskunftsanfragen, nicht Telefonanrufe, umfasst einen Test von 2019 und war, soweit geprüft, nicht begutachtet. Sie zeigt, dass schwache Identitätsprüfungen versagen können, ein Grund, den eigenen Prozess zu prüfen, etwa mit einer Testanfrage. Sie beweist weder, dass dein Telefonsupport unsicher ist, noch erlaubt sie, sie zu übergehen. Eine Folgestudie von 2022 (nur Abstract) deutet an, dass solche Schwächen bestehen bleiben."
+    source: https://arxiv.org/pdf/1912.00731
+  - id: cdp-a-two
+    level: advanced
+    difficulty: 1650
+    type: single
+    stem:
+      en: "Two incidents arrive on one morning. A) A marketing mail to 30 customers shows all addresses in the To field; nothing else is included. B) A refund list with 40 names and IBAN endings went to an external address. What do you do?"
+      de: "An einem Morgen treffen zwei Vorfälle ein. A) Eine Werbemail an 30 Kundinnen und Kunden zeigt alle Adressen im An-Feld; sonst ist nichts enthalten. B) Eine Erstattungsliste mit 40 Namen und IBAN-Endungen ging an eine externe Adresse. Was tust du?"
+    options:
+      - en: "Report B at once and skip A, since A contains only addresses and no other data"
+        de: "B sofort melden und A weglassen, weil A nur Adressen und sonst keine Daten enthält"
+        correct: false
+      - en: "Report neither: both went to a recipient who is probably harmless and will delete them"
+        de: "Keinen melden: beide gingen an eine Empfängerseite, die vermutlich harmlos ist und sie löscht"
+        correct: false
+      - en: "Judge A as minor yourself and send the privacy team only B, to keep their inbox clear"
+        de: "A selbst als geringfügig einstufen und dem Datenschutzteam nur B schicken, um es zu entlasten"
+        correct: false
+      - en: "Send both to the privacy team with five facts each; A may need no notification but is documented"
+        de: "Beide mit je fünf Fakten ans Datenschutzteam geben; A braucht evtl. keine Meldung, wird aber dokumentiert"
+        correct: true
+    explanation:
+      en: "Every breach must be documented (Art. 33(5)), and whether notification is needed depends on risk. In EDPB examples a marketing mail with visible addresses may not need notification where only a few addresses and no sensitive data are involved, while financial details sent outside call for a closer look. That judgement belongs to the privacy team, so you report both and leave out the risk estimate."
+      de: "Jede Verletzung ist zu dokumentieren (Art. 33 Abs. 5), und ob eine Meldung nötig ist, hängt vom Risiko ab. In EDSA-Beispielen braucht eine Werbemail mit sichtbaren Adressen womöglich keine Meldung, wenn nur wenige Adressen und keine sensiblen Daten betroffen sind, während nach außen gesendete Finanzangaben genauer geprüft werden müssen. Dieses Urteil liegt beim Datenschutzteam; du meldest beide und lässt die Risikoschätzung weg."
+    source: https://www.edpb.europa.eu/system/files/2026-10/edpb_guidelines-at-a-glance_data_breaches_en_1.pdf
