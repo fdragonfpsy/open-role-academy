@@ -6,12 +6,18 @@ title: "Privacy by design in service processes and incident response (EU)"
 objectives:
   - "Judge which design choices in a service process reduce privacy risk."
   - "Triage a suspected personal data breach and pass on the facts the company needs."
-  - "Balance strength of identity checks against customer effort and risk."
-  - "Set up a simple request log and review routine for the team."
+  - "Balance the strength of identity checks against customer effort and risk."
+  - "Set up a simple request and incident log and review routine for the team."
 minutes: 25
 resources:
   - eurlex-gdpr-regulation-2016-679
   - eurlex-de-dsgvo-verordnung-2016-679
+  - edpb-guidelines-01-2022-right-of-access
+  - edpb-data-breaches-at-a-glance
+  - pavur-knerr-2019-gdparrrrr
+  - bsi-der-2-1-incident-handling
+  - gesetze-bdsg-38
+  - wikipedia-data-protection-officer
 status: ai-draft
 sources:
   - title: "Regulation (EU) 2016/679 (General Data Protection Regulation)"
@@ -26,37 +32,79 @@ sources:
     license: free-access
     licenseUrl: https://eur-lex.europa.eu/content/legal-notice/legal-notice.html
     usage: cited
+  - title: "EDPB Guidelines 01/2022 on data subject rights - Right of access (v2.1)"
+    author: European Data Protection Board
+    url: https://www.edpb.europa.eu/system/files/2023-04/edpb_guidelines_202201_data_subject_rights_access_v2_en.pdf
+    license: free-access
+    licenseUrl: https://www.edpb.europa.eu/copyright_de
+    usage: cited
+  - title: "EDPB Guidelines at a glance: Personal data breaches - what to do"
+    author: European Data Protection Board
+    url: https://www.edpb.europa.eu/system/files/2026-10/edpb_guidelines-at-a-glance_data_breaches_en_1.pdf
+    license: free-access
+    licenseUrl: https://www.edpb.europa.eu/copyright_de
+    usage: cited
+  - title: "EDPB: Personal data breaches (lists Guidelines 9/2022, final version of 4 April 2023)"
+    author: European Data Protection Board
+    url: https://www.edpb.europa.eu/topics/security-data-breaches/personal-data-breaches_en
+    license: free-access
+    licenseUrl: https://www.edpb.europa.eu/copyright_de
+    usage: cited
+  - title: "GDPArrrrr: Using Privacy Laws to Steal Identities (2019 preprint)"
+    author: James Pavur and Casey Knerr
+    url: https://arxiv.org/pdf/1912.00731
+    license: free-access
+    licenseUrl: https://arxiv.org/pdf/1912.00731
+    usage: cited
+  - title: "Revisiting Identification Issues in GDPR 'Right Of Access' Policies: A Technical and Longitudinal Analysis (abstract only)"
+    author: Mariano di Martino, Isaac Meers, Peter Quax, Ken Andries and Wim Lamotte
+    url: https://api.crossref.org/works/10.2478%2FPOPETS-2022-0037
+    license: free-access
+    licenseUrl: https://api.crossref.org/works/10.2478%2FPOPETS-2022-0037
+    usage: cited
+  - title: "Bundesdatenschutzgesetz § 38 Datenschutzbeauftragte nichtöffentlicher Stellen"
+    author: Bundesministerium der Justiz
+    url: https://www.gesetze-im-internet.de/bdsg_2018/__38.html
+    license: free-access
+    licenseUrl: https://www.gesetze-im-internet.de/bdsg_2018/__38.html
+    usage: cited
 ---
 
 ## Why this matters
 
-When you lead topics or shape a team's process, privacy stops being a list of dos and don'ts and becomes a design question: who can see what, for how long, and what happens when something goes wrong. This unit stays at topic level for the EU. Decisions about legal bases, retention periods and notifications belong to the company's data protection officer and legal team; you provide the facts and a workable process.
+When you shape a team's process, privacy becomes a design question: who can see what, for how long, and what happens when something goes wrong. Education for the EU with Germany as the default, not legal advice: legal bases, retention and notifications belong to the privacy or legal team; you provide facts and a workable process.
 
 ## Design the process, not only the person
 
-The GDPR asks controllers to build data protection into processing and to use privacy-friendly defaults: by default, only data necessary for each purpose is processed, which covers how much is collected, how widely it is processed, how long it is stored and who can access it. Security of processing must fit the risk. In a service team this translates into design questions:
+Art. 25 GDPR asks controllers to build in data protection and privacy-friendly defaults: by default only data necessary for each purpose is processed (amount, use, storage period, access). In a service team this becomes design questions:
 
-- Access: do all agents need to see payment data, or only a trained subset? Can tools show masked values?
-- Retention: how long do tickets, recordings and chat logs stay, and who deletes them?
-- Forms: does each field have a purpose, or was it added "just in case"?
-- Suppliers: when a ticket tool or outsourced contact centre processes customer data for you, the company uses a processor and needs a proper arrangement. Raise it with the privacy team whenever a new tool is proposed.
+- **Access:** must all agents see payment data, or only a trained subset? Can the tool mask values?
+- **Retention:** how long do tickets, recordings and chats stay, and who deletes them?
+- **Forms:** does each field have a purpose, or was it added "just in case"?
+- **Suppliers:** a ticket tool or outsourced contact centre is a processor and needs a contract (Art. 28). Raise every new tool with the privacy team.
+
+## Identity checks proportionate to risk
+
+Two failure modes pull in opposite directions. Too weak: in a 2019 test (one preprint, about 150 organisations, now old), around a quarter of the organisations that held data gave it to an impersonator (Pavur & Knerr); a 2022 follow-up found more than half of the earlier weak organisations had not corrected their policy (abstract only). Too heavy: the EDPB says a controller may not ask for more data than needed, and a routine ID copy is generally not appropriate, though it can be justified for high-risk data, ideally without keeping the copy (Guidelines 01/2022, paras 65, 70, 75 to 79). Our own principle: the more harm a wrong disclosure could cause, the stronger the check, using what exists, such as a verified login or a code to the address on file.
 
 ## Triage of a suspected breach
 
-A personal data breach is a breach of security leading to accidental or unlawful destruction, loss, alteration or unauthorised disclosure of, or access to, personal data. Examples: an email with a customer list sent to the wrong person, a stolen laptop, access by someone without a role. The company must notify the supervisory authority without undue delay and where feasible within 72 hours of becoming aware, unless a risk to people is unlikely; if the risk is high, the people affected must also be informed in clear language. Every breach must be documented. Service staff are often the first to notice, so our own triage note has five facts: what happened, when it was noticed, which data and how many people, what has been done already, and who knows. Send it at once; do not wait to understand the cause fully, and do not try to hide or repair the mistake silently.
+A personal data breach is a security breach leading to accidental or unlawful destruction, loss, alteration, unauthorised disclosure of, or access to, personal data (Art. 4(12)). The company must notify the supervisory authority without undue delay and, where feasible, within 72 hours of becoming aware, unless the breach is unlikely to result in a risk to people (Art. 33(1)); every breach is documented (Art. 33(5)); high risk means telling the people affected (Art. 34). The EDPB reads "aware" as a reasonable degree of certainty that an incident has compromised personal data; a processor must inform the controller promptly, and the controller is then in principle aware (Guidelines 9/2022, consultation version, paras 31 to 45; final text not opened). Outcomes depend on the facts: in EDPB examples, student data sent to a wrong mailing list of 1,000+ recipients needs notification, a marketing mail with visible addresses may not if few addresses and no sensitive data are involved.
 
-## Identity checks proportionate to risk (our own)
+You cannot settle this, but you can speed it up. Our own triage note has five facts: what happened, when it was noticed, which data and how many people, what has been done already, and who knows. Send it at once; do not wait to understand the cause and do not repair the mistake silently. BSI building block DER.2.1 is a German reference for technical incident handling.
 
-Our own principle: the more harm a wrong disclosure could cause, the stronger the check. Reading out an order status needs less than changing a bank detail or an email address. For requests about personal data, the company may ask for further information where doubts remain, but should not ask for more data than needed for the check. A request log, listing date received, channel, type, owner, due date and outcome, keeps the one-month period visible; review it weekly.
+## Request and incident log (our own)
+
+A request log (date received, channel, type, owner, due date, outcome) keeps the one-month period visible; a breach register serves the documentation duty. Review both weekly.
 
 ## Worked example
 
-Illustration only; invented company. A new agent sends a refund list with 40 customer names and IBAN endings to the wrong external address. The agent sends the five-fact note to the lead within minutes. The privacy team assesses the risk, decides on notification and documents the case. Later the team lead moves the export function to a role with training and replaces the list with a masked view. The quick message saved time in the 72-hour window; the redesign reduced the chance of a repeat.
+Illustration only; invented company. A new agent sends a refund list with 40 customer names and IBAN endings to a wrong external address. The agent sends the five-fact note to the lead within minutes. The privacy team assesses the risk, decides on notification and documents the case. Later the lead moves the export function to a trained role and replaces the list with a masked view. The quick message protected the 72-hour window; the redesign reduced repeats.
 
 ## Key takeaways
 
 - Build privacy into defaults: limited access, short retention, purposeful forms.
 - A suspected breach is reported at once with five facts; others decide on notification.
-- The authority notice has a 72-hour target counted from the company's awareness.
-- Match the strength of identity checks to the possible harm.
-- Keep a request log so deadlines stay visible; ask the data protection officer on legal questions.
+- The authority notice is due within 72 hours of awareness where feasible, unless a risk is unlikely; high risk also means informing the people.
+- Match the strength of identity checks to the possible harm, and do not ask for more than you need.
+- Keep a request log and a breach register; ask the data protection officer on legal questions.
