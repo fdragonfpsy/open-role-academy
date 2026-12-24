@@ -11,7 +11,9 @@ objectives:
 minutes: 20
 resources:
   - eurlex-gdpr-regulation-2016-679
-  - wikipedia-de-personenbezogene-daten
+  - uni-bamberg-personenbezug-von-daten
+  - uni-muenster-anonymisierung-pseudonymisierung
+  - bernardo-2024-data-governance-quality-review
   - wikipedia-data-governance
 status: ai-draft
 sources:
@@ -21,13 +23,25 @@ sources:
     license: free-access
     licenseUrl: https://eur-lex.europa.eu/content/legal-notice/legal-notice.html
     usage: cited
-  - title: "Personenbezogene Daten"
-    author: "Wikipedia-Autorinnen und -Autoren"
-    url: https://de.wikipedia.org/wiki/Personenbezogene_Daten
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/deed.de
+  - title: "Personenbezug von Daten"
+    author: "Otto-Friedrich-Universität Bamberg, Datenschutz"
+    url: https://www.uni-bamberg.de/datenschutz/datenschutz-erlaeuterungen/elementaria/personenbezug-von-daten/
+    license: free-access
+    licenseUrl: https://www.uni-bamberg.de/datenschutz/datenschutz-erlaeuterungen/elementaria/personenbezug-von-daten/
     usage: cited
-  - title: "Data governance"
+  - title: "Pseudonymisierung und Anonymisierung"
+    author: "Universität Münster, Stabsstelle Informationssicherheit"
+    url: https://www.uni-muenster.de/Informationssicherheit/sch_tzen/schutz_von_daten/anonymisierung.html
+    license: free-access
+    licenseUrl: https://www.uni-muenster.de/Informationssicherheit/sch_tzen/schutz_von_daten/anonymisierung.html
+    usage: cited
+  - title: "Data governance & quality management - Innovation and breakthroughs across different fields"
+    author: "Bernardo et al."
+    url: https://www.elsevier.es/doi-resolver-10.1016/j.jik.2024.100598
+    license: free-access
+    licenseUrl: https://www.elsevier.es/doi-resolver-10.1016/j.jik.2024.100598
+    usage: cited
+  - title: "Wikipedia: Data governance"
     author: "Wikipedia contributors"
     url: https://en.wikipedia.org/wiki/Data_governance
     license: CC-BY-SA-4.0
@@ -37,36 +51,40 @@ sources:
 
 ## Why this matters
 
-Analysts see more data than most colleagues. That access comes with responsibility. This unit gives you the basic habits for the EU and Germany, where the General Data Protection Regulation (GDPR) applies. It is a topic-level introduction, not legal advice.
+Analysts see more data than most colleagues. In the EU and Germany the General Data Protection Regulation (GDPR) sets the frame for handling it. This unit gives you the basic habits. It explains how the rules work in general and is not legal advice for your case.
 
 ## What counts as personal data
 
-Personal data is any information that relates to an identified or identifiable person. Obvious examples are name, email address and customer number. Less obvious are IP addresses, location data and combinations of values, such as job title plus department plus start date in a small team, that point to one person. If you can reasonably work out who it is, treat the data as personal.
+The GDPR (Art. 4(1)) calls data personal when it relates to an identified or identifiable person. A person is identifiable when they can be singled out, directly or indirectly, for example through a name, an identification number, location data or an online identifier. The EDPB's draft guidelines on anonymisation (2026) describe the same two questions: does the information relate to a person, and is that person identified or identifiable?
 
-## Who is responsible for data
+So an email address, a customer number or an IP address in a log can be personal data. So can a combination such as job title, department and start date when only one person matches. If you can reasonably work out who it is, treat the data as personal.
 
-- Data owner: the person or function accountable for a dataset and for who may use it.
-- Data steward: the person who looks after quality, definitions and documentation day to day.
-- Users such as analysts: use the data only for approved purposes and with the access they were given.
+## Who is responsible
 
-Data governance is the set of rules, roles and processes that makes this clear.
+The GDPR itself speaks of the **controller**: the organisation that decides why and how personal data is processed. Inside organisations, governance usually adds two working roles. These names are common practice, not GDPR terms, and companies define them differently:
+
+- **Data owner:** accountable for a dataset and for who may use it, and for what.
+- **Data steward:** looks after definitions, quality and documentation day to day.
+- **Analysts:** use data only for approved purposes and with the access they were given.
+
+Data governance is the set of rules, roles and processes that makes this clear. A 2024 systematic literature review (87 eligible articles; only the first part of the paper was read for this unit) reports that many businesses lack a sound data governance framework, structure and plan. Unclear roles are therefore a normal problem, not a sign that you did something wrong by asking.
 
 ## Two core ideas
 
-- Purpose limitation: data collected for one purpose should not be reused for an incompatible one without a check.
-- Data minimisation: use only the data that your question needs. If you do not need names, do not load them.
+- **Purpose limitation** (Art. 5(1)(b)): data collected for a specified purpose is not processed further in a way that is incompatible with it. A new purpose needs a check first.
+- **Data minimisation** (Art. 5(1)(c)): use only what your question needs. If you do not need names, do not load them.
 
 ## When to ask
 
-Ask Legal or the data protection officer (DPO) before you start when you want to use personal data for a new purpose, combine datasets, share data outside the organisation or work with sensitive categories such as health data. Whether a DPO must be appointed depends on the organisation, so check who your contact is.
+Ask Legal or the data protection officer (DPO) before you start when you want to use personal data for a new purpose, combine datasets, share data outside the organisation, or work with sensitive categories such as health data. In Germany § 38 BDSG requires a DPO where at least 20 people are constantly engaged in automated processing of personal data; other cases are covered by Art. 37 GDPR. Check who your contact is.
 
 ## Worked example
 
-Illustration only; invented scenario. An analyst wants to study why customers cancel and asks for the full customer export, including names and phone numbers. Following data minimisation, the analyst checks what the question needs: customer ID, sign-up month, plan and cancellation month. The data owner approves exactly these columns for this purpose. A later idea to use the same export for marketing mailings is a different purpose, so the analyst asks Legal or the DPO first.
+Illustration only; invented scenario. An analyst wants to study why customers cancel and asks for the full customer export, including names and phone numbers. Following data minimisation, the analyst lists what the question needs: customer ID, sign-up month, plan and cancellation month. The data owner approves exactly these columns for this purpose. Later, the marketing team asks to use the same export for a mailing campaign. That is a different purpose, so the analyst asks Legal or the DPO before sharing it.
 
 ## Key takeaways
 
-- Personal data includes anything that can reasonably identify a person, also in combinations.
+- Personal data is anything that relates to an identifiable person, also in combinations.
 - Know who owns the data and use only the access you were given.
 - Use data only for its purpose and only the columns you need.
 - When in doubt, ask Legal or the DPO before you start.

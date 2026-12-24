@@ -6,30 +6,56 @@ title: "Minimise, pseudonymise, anonymise (EU/Germany)"
 objectives:
   - "Apply data minimisation when requesting and preparing datasets."
   - "Distinguish pseudonymisation from anonymisation and explain why the difference matters."
-  - "Reduce re-identification risk in small groups and combined columns."
+  - "Reduce re-identification risk in small groups, combined columns and linked data."
   - "Document purpose, access and handling for an analysis."
 minutes: 25
 resources:
-  - wikipedia-pseudonymization
   - eurlex-gdpr-regulation-2016-679
-  - wikipedia-data-protection-officer
+  - edpb-guidelines-01-2025-pseudonymisation
+  - uni-muenster-anonymisierung-pseudonymisierung
+  - uni-bamberg-personenbezug-von-daten
+  - wikipedia-pseudonymization
 status: ai-draft
 sources:
-  - title: "Pseudonymization"
-    author: "Wikipedia contributors"
-    url: https://en.wikipedia.org/wiki/Pseudonymization
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
-    usage: cited
   - title: "Regulation (EU) 2016/679 (General Data Protection Regulation)"
     author: "European Union"
     url: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679
     license: free-access
     licenseUrl: https://eur-lex.europa.eu/content/legal-notice/legal-notice.html
     usage: cited
-  - title: "Data protection officer"
+  - title: "EDPB adopts pseudonymisation guidelines (Guidelines 01/2025)"
+    author: "European Data Protection Board"
+    url: https://www.edpb.europa.eu/news/edpb-adopts-pseudonymisation-guidelines-and-paves-the-way-to-improve-cooperation-with_en
+    license: free-access
+    licenseUrl: https://www.edpb.europa.eu/copyright_en
+    usage: cited
+  - title: "Guidelines 02/2026 on Anonymisation (version 1.0, public consultation draft)"
+    author: "European Data Protection Board"
+    url: https://www.edpb.europa.eu/system/files/2026-07/edpb_guidelines_202602_anonymisation_v1_en_0.pdf
+    license: free-access
+    licenseUrl: https://www.edpb.europa.eu/copyright_en
+    usage: cited
+  - title: "Opinion 05/2014 on Anonymisation Techniques (WP216)"
+    author: "Article 29 Data Protection Working Party"
+    url: https://ec.europa.eu/justice/article-29/documentation/opinion-recommendation/files/2014/wp216_en.pdf
+    license: free-access
+    licenseUrl: https://ec.europa.eu/justice/article-29/documentation/opinion-recommendation/files/2014/wp216_en.pdf
+    usage: cited
+  - title: "Press release No 107/25, Case C-413/23 P EDPS v SRB"
+    author: "Court of Justice of the European Union"
+    url: https://curia.europa.eu/jcms/jcms/p1_5127926/sv
+    license: free-access
+    licenseUrl: https://curia.europa.eu/jcms/jcms/p1_5127926/sv
+    usage: cited
+  - title: "Pseudonymisierung und Anonymisierung"
+    author: "Universität Münster, Stabsstelle Informationssicherheit"
+    url: https://www.uni-muenster.de/Informationssicherheit/sch_tzen/schutz_von_daten/anonymisierung.html
+    license: free-access
+    licenseUrl: https://www.uni-muenster.de/Informationssicherheit/sch_tzen/schutz_von_daten/anonymisierung.html
+    usage: cited
+  - title: "Wikipedia: Pseudonymization"
     author: "Wikipedia contributors"
-    url: https://en.wikipedia.org/wiki/Data_protection_officer
+    url: https://en.wikipedia.org/wiki/Pseudonymization
     license: CC-BY-SA-4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
     usage: cited
@@ -37,38 +63,43 @@ sources:
 
 ## Why this matters
 
-Once you know what personal data is, the practical question is how to work with less of it. This unit covers three tools used in EU and German analytics practice and the limits of each. It is topic-level guidance, not legal advice; ask Legal or the data protection officer (DPO) for decisions.
+Once you know what personal data is, the practical question is how to work with less of it. This unit covers three tools and their limits. It describes how the rules work in general and is not legal advice; Legal or the data protection officer (DPO) decides in your case.
 
 ## Minimise first
 
-Request only the columns and rows your question needs. Replace exact values where a coarser one is enough: age group instead of birth date, postcode area instead of full address. Data you never load cannot leak from your workspace.
+Request only the columns and rows your question needs, and coarser values where they are enough: age group instead of birth date, postcode area instead of full address. Data you never load cannot leak from your workspace.
 
 ## Pseudonymisation
 
-Pseudonymisation replaces direct identifiers, such as name or customer number, with a code or key, while the information that links code and person is kept separately and protected. Analysts can then work with the codes. Pseudonymised data is still personal data under EU rules, because the person can be identified again with the additional information. So purpose limitation, access control and the other duties continue to apply.
+Under Art. 4(5) GDPR, pseudonymisation means processing personal data so that it can no longer be attributed to a specific person without additional information, which is kept separately and protected. In practice you replace names or customer numbers with codes and keep the key table apart. The EDPB's guidelines on pseudonymisation (adopted in January 2025 for consultation) state that pseudonymised data remains personal data if it can be linked back by the controller or by someone else. They also describe pseudonymisation as a measure that can help with data protection by design (Art. 25) and security (Art. 32).
+
+For your daily work this means: if your team holds the key, or can get it, the data is still personal. Purpose limitation and access control keep applying. If the key table sits in the same shared folder as the coded data, you have gained very little.
 
 ## Anonymisation
 
-Anonymisation means the data can no longer be linked to a person by any means reasonably likely to be used. If that is truly achieved, the data is no longer personal data. It is hard to achieve: removing the name column is not enough, because combinations of other fields can still single out people.
+Anonymous data is not personal data, and the GDPR's principles do not apply to it (Recital 26). The bar is high. The EDPB's 2026 draft guidelines on anonymisation say the likelihood of identifying a person does not need to be zero, but it should be insignificant in reality, and they ask you to consider who could receive the data. Removing the name column does not get you there. The Article 29 Working Party said in 2014 that pseudonymisation is not a method of anonymisation.
+
+A ruling of the Court of Justice (C-413/23 P, 4 September 2025) held that pseudonymised data is not to be regarded as personal data in all cases and for every person; it depends on the circumstances. Read this carefully: it does not turn pseudonymised data into anonymous data for the team that holds the key. Whether data counts as personal for a recipient who has no means to identify anyone is a question for Legal.
 
 ## Watch for re-identification
 
-- Small groups: a table cell with one or two people can reveal them. Merge categories or hide small cells.
-- Combined columns: age, postcode and job title together may identify a person.
-- Linking with other data: an extra dataset can unlock identities.
-- Free text: names and details often hide in comment fields.
+- **Small groups:** a table cell with one or two people can reveal them. Merge categories or hide small cells. No law fixes a threshold; many teams set a minimum group size by policy.
+- **Differences:** if you hide a small cell but show the row and column totals, readers can subtract and recover it.
+- **Combined columns:** a modelling study (Rocher et al., 2019, one study) estimated that 15 demographic attributes make almost everyone in the populations it modelled unique, and that releasing only a sample does not give plausible deniability.
+- **Linked data:** an extra dataset can unlock identities. The EDPB draft notes that even aggregate data can still relate to individuals.
+- **Free text:** names and details often hide in comment fields.
 
 ## Document your work
 
-Write down the purpose, the data owner who approved it, the columns used, who has access, where the files are stored and when they will be deleted. Share results in aggregated form where you can.
+Write down the purpose, the data owner who approved it, the columns used, who has access, where the files and the key are stored, and when they will be deleted. Where a processing record is required (Art. 30), your note feeds it. Share results in aggregated form where you can.
 
 ## Worked example
 
-Illustration only; invented scenario. An HR analyst studies overtime by department. The export contains employee numbers, names and birth dates. The analyst asks only for department, month and overtime hours, so names and birth dates are never loaded. One department has two employees; showing its value would reveal them, so it is merged into "Other". The analysis note states purpose, approver and deletion date.
+Illustration only; invented scenario. An HR analyst studies overtime by department. The export contains employee numbers, names and birth dates. The analyst asks only for department, month and overtime hours, so names and birth dates are never loaded. One department has two employees. Hiding its cell is not enough, because the company total is shown and the other cells are visible; the analyst merges it into "Other". The analysis note states purpose, approver and deletion date.
 
 ## Key takeaways
 
 - Minimise columns, rows and precision before anything else.
-- Pseudonymised data is still personal data; anonymised data is hard to achieve and must be judged carefully.
-- Small groups, combined columns and linked data cause re-identification.
-- Document purpose, approval, access and deletion.
+- Pseudonymised data is personal data in the hands of whoever can link it back; anonymisation is a high bar.
+- Small groups, totals, combined columns and linked data cause re-identification.
+- Document purpose, approval, access, key location and deletion.

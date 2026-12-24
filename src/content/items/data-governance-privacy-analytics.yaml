@@ -75,6 +75,30 @@ items:
     en: Minimisation means requesting only what the question needs. Taking everything "just in case" or hiding columns still loads the data, and leaving the choice to the owner skips your own check of need.
     de: Minimierung heißt, nur das anzufordern, was die Frage braucht. Alles "für alle Fälle" zu nehmen oder Spalten auszublenden lädt die Daten trotzdem, und die Wahl den Verantwortlichen zu überlassen übergeht deine eigene Prüfung des Bedarfs.
   source: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679
+- id: dgp-f-role
+  level: foundation
+  difficulty: 1000
+  type: single
+  stem:
+    en: Two dashboards define "active customer" differently, and nobody knows which one is right. Who looks after definitions and quality of this dataset day to day?
+    de: Zwei Dashboards definieren „aktive Kundschaft“ unterschiedlich, und niemand weiß, welche Version stimmt. Wer kümmert sich im Alltag um Definitionen und Qualität dieses Datensatzes?
+  options:
+  - en: The data steward, who documents definitions and quality and works with the data owner
+    de: Die Datenbetreuung (Data Steward), die Definitionen und Qualität dokumentiert und mit der Datenverantwortung zusammenarbeitet
+    correct: true
+  - en: Whichever analyst built the first dashboard, since the older definition is the valid one
+    de: Die Analystin oder der Analyst, der das erste Dashboard gebaut hat, weil die ältere Definition die gültige ist
+    correct: false
+  - en: The data protection officer, who has to decide all business definitions of the company
+    de: Die Datenschutzbeauftragten, die alle fachlichen Definitionen des Unternehmens festlegen müssen
+    correct: false
+  - en: Nobody, because definitions are not part of data governance but only of reporting
+    de: Niemand, weil Definitionen nicht zur Daten-Governance gehören, sondern nur zum Berichtswesen
+    correct: false
+  explanation:
+    en: 'Owners and stewards are common governance roles (not GDPR terms): the owner is accountable, the steward maintains definitions and quality. Analysts building their own versions create the conflict, the DPO advises on data protection rather than business definitions, and definitions are a core part of governance.'
+    de: 'Verantwortliche und Betreuende sind übliche Governance-Rollen (keine DSGVO-Begriffe): Die Verantwortung trägt der Owner, Definitionen und Qualität pflegt der Steward. Eigene Versionen von Analysierenden erzeugen den Konflikt, die DSB beraten zum Datenschutz statt zu fachlichen Definitionen, und Definitionen sind ein Kernbestandteil der Governance.'
+  source: https://www.elsevier.es/doi-resolver-10.1016/j.jik.2024.100598
 - id: dgp-f-ask
   level: foundation
   difficulty: 1050
@@ -155,25 +179,25 @@ items:
   difficulty: 1250
   type: single
   stem:
-    en: A report breaks overtime down by department. One department has two employees. What is the best handling?
-    de: Ein Bericht schlüsselt Überstunden nach Abteilung auf. Eine Abteilung hat zwei Beschäftigte. Was ist die beste Behandlung?
+    en: A report shows overtime hours for five departments and the company total. Department E has two employees. You hide the cell for E. What is the remaining problem?
+    de: Ein Bericht zeigt Überstunden für fünf Abteilungen und die Firmensumme. Abteilung E hat zwei Beschäftigte. Du blendest die Zelle von E aus. Wo liegt das verbleibende Problem?
   options:
-  - en: Merge it into a larger category or hide the small cell
-    de: Sie in eine größere Kategorie zusammenfassen oder die kleine Zelle ausblenden
+  - en: Readers can subtract the other four departments from the total and recover the value for E
+    de: Lesende können die anderen vier Abteilungen von der Summe abziehen und den Wert von E zurückrechnen
     correct: true
-  - en: Show it unchanged, because no names appear in the table and so nobody can be identified
-    de: Unverändert zeigen, weil in der Tabelle keine Namen stehen und deshalb niemand erkennbar ist
+  - en: There is no problem, because a hidden cell cannot be recovered from any other number
+    de: Es gibt kein Problem, weil sich eine ausgeblendete Zelle aus keiner anderen Zahl zurückrechnen lässt
     correct: false
-  - en: Show it unchanged, but add a note asking readers not to draw conclusions about the two staff
-    de: Unverändert zeigen, aber mit einem Hinweis, dass Lesende keine Schlüsse über die zwei Beschäftigten ziehen sollen
+  - en: The problem is that the company total is personal data and must be removed from the report
+    de: Das Problem ist, dass die Firmensumme personenbezogen ist und aus dem Bericht entfernt werden muss
     correct: false
-  - en: Replace the value with a random number so that the department looks like the others
-    de: Den Wert durch eine Zufallszahl ersetzen, damit die Abteilung wie die anderen aussieht
+  - en: The problem is only the number of departments, since five rows is too few for a table
+    de: Das Problem ist nur die Zahl der Abteilungen, weil fünf Zeilen für eine Tabelle zu wenig sind
     correct: false
   explanation:
-    en: With two people, the value is practically a statement about them, even without names. Merging or hiding the cell protects them; a note or an invented number does not fix the exposure and the latter falsifies data.
-    de: Bei zwei Personen ist der Wert praktisch eine Aussage über sie, auch ohne Namen. Zusammenfassen oder Ausblenden schützt sie; ein Hinweis oder eine erfundene Zahl behebt die Offenlegung nicht, und Letztere verfälscht Daten.
-  source: https://en.wikipedia.org/wiki/Pseudonymization
+    en: With the total visible, one hidden cell can be calculated from the others. Merge E with another group or hide a second cell as well. A company total is not personal data by itself, and the number of rows is not the issue.
+    de: Ist die Summe sichtbar, lässt sich eine ausgeblendete Zelle aus den anderen berechnen. Fasse E mit einer anderen Gruppe zusammen oder blende eine zweite Zelle mit aus. Eine Firmensumme ist für sich nicht personenbezogen, und die Zahl der Zeilen ist nicht das Problem.
+  source: https://www.edpb.europa.eu/system/files/2026-07/edpb_guidelines_202602_anonymisation_v1_en_0.pdf
 - id: dgp-p-doc
   level: practitioner
   difficulty: 1300
@@ -201,30 +225,78 @@ items:
     en: Purpose, approval, storage and deletion make the handling transparent and controllable. Extra private notes or attaching the raw export would create new unnecessary personal data copies.
     de: Zweck, Freigabe, Ablage und Löschung machen den Umgang transparent und kontrollierbar. Zusätzliche private Notizen oder der Rohexport im Anhang würden neue, unnötige Kopien personenbezogener Daten schaffen.
   source: https://en.wikipedia.org/wiki/Data_governance
+- id: dgp-p-key
+  level: practitioner
+  difficulty: 1300
+  type: single
+  stem:
+    en: You receive an export in which customer names are replaced by codes. The table mapping codes to names sits in the same shared folder, open to the whole analytics team. How do you assess the dataset?
+    de: Du erhältst einen Export, in dem Kundennamen durch Codes ersetzt sind. Die Tabelle, die Codes den Namen zuordnet, liegt im selben Freigabeordner, offen für das ganze Analyseteam. Wie beurteilst du den Datensatz?
+  options:
+  - en: It is still personal data and the separation is weak; the key table should sit apart with restricted access
+    de: Er ist weiterhin personenbezogen und die Trennung ist schwach; die Schlüsseltabelle gehört getrennt mit eingeschränktem Zugriff abgelegt
+    correct: true
+  - en: It is anonymous, because the names no longer appear in the columns you work with every day
+    de: Er ist anonym, weil die Namen in den Spalten, mit denen du täglich arbeitest, nicht mehr vorkommen
+    correct: false
+  - en: It is fine as it stands, because everybody in the team is allowed to see the names anyway
+    de: Er ist so in Ordnung, weil ohnehin alle im Team die Namen sehen dürfen
+    correct: false
+  - en: It is only a problem if the codes are shorter than the original customer numbers were
+    de: Er ist nur ein Problem, wenn die Codes kürzer sind als die ursprünglichen Kundennummern
+    correct: false
+  explanation:
+    en: Pseudonymisation relies on additional information being kept separately and protected (Art. 4(5)). If anyone with access to the coded data can reach the key, the data stays personal and the safeguard is mostly lost. "Everybody may see names" ignores minimisation, and code length is irrelevant.
+    de: Pseudonymisierung setzt voraus, dass die zusätzlichen Informationen getrennt aufbewahrt und geschützt werden (Art. 4 Nr. 5). Kommt jede Person mit Zugriff auf die codierten Daten an den Schlüssel, bleiben die Daten personenbezogen und der Schutz ist weitgehend dahin. „Alle dürfen die Namen sehen“ übergeht die Minimierung, und die Codelänge ist unerheblich.
+  source: https://www.edpb.europa.eu/news/edpb-adopts-pseudonymisation-guidelines-and-paves-the-way-to-improve-cooperation-with_en
+- id: dgp-p-srb
+  level: practitioner
+  difficulty: 1350
+  type: single
+  stem:
+    en: 'A colleague says: "The Court of Justice ruled that pseudonymised data is not personal data, so we can send our coded customer file to a partner without any check." What is the best reply?'
+    de: 'Eine Kollegin sagt: „Der Gerichtshof hat entschieden, dass pseudonymisierte Daten nicht personenbezogen sind, also können wir unsere codierte Kundendatei ohne Prüfung an eine Partnerfirma schicken.“ Was ist die beste Antwort?'
+  options:
+  - en: The ruling says it depends on the circumstances; our team holds the key, so we ask Legal before sharing
+    de: Das Urteil sagt, es hänge von den Umständen ab; unser Team hält den Schlüssel, also fragen wir vor der Weitergabe Legal
+    correct: true
+  - en: Correct, so we can share it, provided that the partner signs a note that it will not try to identify anybody
+    de: Richtig, also können wir sie weitergeben, wenn die Partnerfirma bestätigt, niemanden identifizieren zu wollen
+    correct: false
+  - en: Wrong, because the court ruled that pseudonymised data is personal data for everybody in every case
+    de: Falsch, weil der Gerichtshof entschied, dass pseudonymisierte Daten für alle in jedem Fall personenbezogen sind
+    correct: false
+  - en: Irrelevant, because court rulings on pseudonymised data only apply to the EU institutions and not to firms
+    de: Unerheblich, weil Urteile zu pseudonymisierten Daten nur für EU-Organe gelten und nicht für Unternehmen
+    correct: false
+  explanation:
+    en: In C-413/23 P (4 September 2025) the Court held that pseudonymised data is not to be regarded as personal data in all cases and for every person, so the answer depends on the circumstances, including the recipient. It did not say pseudonymised data is free of rules for the team that can link it back. A promise not to identify is not a check, and the interpretation of the GDPR concept matters beyond the EU institutions.
+    de: In C-413/23 P (4. September 2025) stellte der Gerichtshof fest, dass pseudonymisierte Daten nicht in jedem Fall und für jede Person als personenbezogen anzusehen sind; die Antwort hängt also von den Umständen ab, auch vom Empfänger. Er sagte nicht, pseudonymisierte Daten seien für das Team frei von Regeln, das sie zurückverknüpfen kann. Ein Versprechen, nicht zu identifizieren, ist keine Prüfung, und die Auslegung des DSGVO-Begriffs wirkt über die EU-Organe hinaus.
+  source: https://curia.europa.eu/jcms/jcms/p1_5127926/sv
 - id: dgp-a-access
   level: advanced
   difficulty: 1450
   type: single
   stem:
-    en: Which access design best follows the principle of least privilege?
-    de: Welche Zugriffsgestaltung folgt dem Prinzip der minimalen Rechte am besten?
+    en: An external consultant needs sales figures by region for three weeks. Which access design best follows least privilege?
+    de: Eine externe Beraterin braucht drei Wochen lang Umsatzzahlen nach Region. Welche Zugriffsgestaltung entspricht dem Prinzip der minimalen Rechte am besten?
   options:
-  - en: Most analysts use aggregated data; a small named group may see raw data
-    de: Die meisten Analysierenden nutzen aggregierte Daten; eine kleine benannte Gruppe sieht bei Bedarf Rohdaten
+  - en: A role with read access to the aggregated regional table only, set to expire after the project and logged
+    de: Eine Rolle mit Lesezugriff nur auf die aggregierte Regionstabelle, befristet auf das Projekt und protokolliert
     correct: true
-  - en: Every analyst gets access to all raw tables so that nobody has to wait for a permission
-    de: Alle Analysierenden erhalten Zugriff auf sämtliche Rohtabellen, damit niemand auf eine Berechtigung warten muss
+  - en: Read access to all raw tables, so that she does not have to wait for further permissions during the work
+    de: Lesezugriff auf alle Rohtabellen, damit sie während der Arbeit nicht auf weitere Freigaben warten muss
     correct: false
-  - en: Access is granted for a project and kept after it ends in case a follow-up question arrives
-    de: Der Zugriff wird für ein Projekt vergeben und nach dessen Ende für eventuelle Folgefragen beibehalten
+  - en: The login of an analyst on the team, so that the access list does not need an extra person for three weeks
+    de: Die Zugangsdaten einer Analystin im Team, damit die Zugriffsliste für drei Wochen keinen Eintrag mehr braucht
     correct: false
-  - en: One shared login for the whole team is used, so that the access list stays short and simple
-    de: Ein gemeinsames Konto für das ganze Team wird genutzt, damit die Zugriffsliste kurz und einfach bleibt
+  - en: A permanent role with read access to the aggregated table, in case a follow-up question comes up later
+    de: Eine dauerhafte Rolle mit Lesezugriff auf die aggregierte Tabelle, falls später eine Anschlussfrage kommt
     correct: false
   explanation:
-    en: Least privilege limits sensitive data to those who need it and gives everyone else safer data. Blanket access, access kept after a project and shared logins make misuse and tracing harder.
-    de: Minimale Rechte beschränken sensible Daten auf alle, die sie brauchen, und geben den übrigen sicherere Daten. Pauschaler Zugriff, über das Projekt hinaus behaltene Rechte und gemeinsame Konten erschweren Missbrauchsschutz und Nachvollziehbarkeit.
-  source: https://en.wikipedia.org/wiki/Data_governance
+    en: Least privilege means the narrowest data and the shortest time that does the job, tied to a named person and logged. Raw tables are more than needed, shared logins remove accountability, and a permanent role "just in case" outlasts the need.
+    de: 'Minimale Rechte heißen: die engsten Daten und die kürzeste Zeit, die die Aufgabe erfüllen, an eine benannte Person gebunden und protokolliert. Rohtabellen sind mehr als nötig, geteilte Zugänge nehmen die Nachvollziehbarkeit, und eine dauerhafte Rolle „für alle Fälle“ überdauert den Bedarf.'
+  source: https://www.w3.org/TR/prov-overview/
 - id: dgp-a-escalate
   level: advanced
   difficulty: 1500
@@ -276,6 +348,78 @@ items:
     en: A catalogue records source, owner, sensitivity and permitted purposes systematically, so the question can be answered for every dataset. Deleting one KPI, relying on memory or merging tables leaves the cause in place.
     de: Ein Katalog hält Quelle, Verantwortliche, Sensibilität und zulässige Zwecke systematisch fest, sodass die Frage für jeden Datensatz beantwortet werden kann. Einen KPI zu streichen, sich auf das Gedächtnis zu verlassen oder Tabellen zu verschmelzen lässt die Ursache bestehen.
   source: https://en.wikipedia.org/wiki/Data_governance
+- id: dgp-a-anon
+  level: advanced
+  difficulty: 1500
+  type: single
+  stem:
+    en: 'A team publishes a "fully anonymised" staff survey: names are removed, but each row keeps birth year, gender, site, job title, start year and 15 other attributes. What is the best assessment?'
+    de: 'Ein Team veröffentlicht eine „vollständig anonymisierte“ Mitarbeitendenbefragung: Namen sind entfernt, aber jede Zeile enthält Geburtsjahr, Geschlecht, Standort, Stellenbezeichnung, Eintrittsjahr und 15 weitere Merkmale. Wie lautet die beste Beurteilung?'
+  options:
+  - en: Anonymity is not shown; test whether records can be isolated, linked or inferred, and treat the file as personal data until then
+    de: Anonymität ist nicht belegt; prüfe, ob sich Datensätze aussondern, verknüpfen oder ableiten lassen, und behandle die Datei bis dahin als personenbezogen
+    correct: true
+  - en: It is anonymous, because the names are removed and nobody in the survey is asked for an identifier
+    de: Sie ist anonym, weil die Namen entfernt sind und in der Befragung niemand nach einer Kennung gefragt wird
+    correct: false
+  - en: It is anonymous as long as the file is published only as a sample and not for the whole workforce
+    de: Sie ist anonym, solange die Datei nur als Stichprobe und nicht für die ganze Belegschaft veröffentlicht wird
+    correct: false
+  - en: It is acceptable once readers promise in the terms of use that they will not try to identify anybody
+    de: Sie ist zulässig, sobald Lesende in den Nutzungsbedingungen versprechen, niemanden identifizieren zu wollen
+    correct: false
+  explanation:
+    en: Many combined attributes can single people out even without names; a 2019 modelling study estimated that 15 demographic attributes make almost everyone unique and rejected sampling as protection. The EDPB draft asks about isolation, linkage and inference. A promise in terms of use does not change what the data allows.
+    de: Viele kombinierte Merkmale können Personen auch ohne Namen aussondern; eine Modellierungsstudie von 2019 schätzte, dass 15 demografische Merkmale fast alle Personen eindeutig machen, und wies Stichproben als Schutz zurück. Der EDSA-Entwurf fragt nach Aussonderung, Verknüpfung und Inferenz. Ein Versprechen in den Nutzungsbedingungen ändert nichts an dem, was die Daten hergeben.
+  source: https://pmc.ncbi.nlm.nih.gov/articles/PMC6650473
+- id: dgp-a-compat
+  level: advanced
+  difficulty: 1600
+  type: single
+  stem:
+    en: Order data was collected to deliver purchases. The product team wants to build a churn-prediction model on it that profiles individual customers. Which first step is best?
+    de: Bestelldaten wurden erhoben, um Käufe auszuliefern. Das Produktteam will darauf ein Abwanderungsmodell bauen, das einzelne Kundinnen und Kunden profiliert. Welcher erste Schritt ist am besten?
+  options:
+  - en: Describe purpose, data and safeguards and ask the DPO and Legal whether the use is compatible and needs an impact assessment
+    de: Zweck, Daten und Schutzmaßnahmen beschreiben und DSB und Legal fragen, ob die Nutzung vereinbar ist und eine Folgenabschätzung braucht
+    correct: true
+  - en: Start the model with the full order table, because the data is already inside the company and was lawfully collected
+    de: Das Modell mit der vollständigen Bestelltabelle starten, weil die Daten schon im Unternehmen liegen und rechtmäßig erhoben wurden
+    correct: false
+  - en: Replace customer names with codes and then start, since pseudonymised data does not need any further check at all
+    de: Kundennamen durch Codes ersetzen und dann starten, weil pseudonymisierte Daten keinerlei weitere Prüfung brauchen
+    correct: false
+  - en: Wait until the model shows good accuracy and only then check whether the data could be used for it
+    de: Warten, bis das Modell gute Treffer zeigt, und erst dann prüfen, ob die Daten dafür genutzt werden dürfen
+    correct: false
+  explanation:
+    en: A new purpose needs a compatibility check against the original one (Art. 5(1)(b), Art. 6(4)), and large-scale profiling can call for a data protection impact assessment (Art. 35). Pseudonymising helps as a safeguard but does not replace the check, and testing first reverses the order.
+    de: Ein neuer Zweck braucht eine Vereinbarkeitsprüfung mit dem ursprünglichen (Art. 5 Abs. 1 Buchst. b, Art. 6 Abs. 4), und umfangreiches Profiling kann eine Datenschutz-Folgenabschätzung erfordern (Art. 35). Pseudonymisieren hilft als Schutzmaßnahme, ersetzt die Prüfung aber nicht, und erst zu testen kehrt die Reihenfolge um.
+  source: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679
+- id: dgp-a-reassess
+  level: advanced
+  difficulty: 1550
+  type: single
+  stem:
+    en: Your team released a dataset in 2022 that was judged anonymous. Since then, large open datasets and new linking tools have appeared. What is the best action?
+    de: Dein Team hat 2022 einen Datensatz veröffentlicht, der als anonym beurteilt wurde. Seitdem sind große offene Datensätze und neue Verknüpfungswerkzeuge entstanden. Was ist die beste Maßnahme?
+  options:
+  - en: Re-assess the likelihood of re-identification against today's data and tools and document the result
+    de: Die Wahrscheinlichkeit der Re-Identifizierung gegen heutige Daten und Werkzeuge neu bewerten und das Ergebnis dokumentieren
+    correct: true
+  - en: Do nothing, since a dataset that was once judged anonymous stays anonymous for all later time
+    de: Nichts tun, weil ein einmal als anonym beurteilter Datensatz für alle Zeit anonym bleibt
+    correct: false
+  - en: Delete the original data, since this removes any risk from the copies that are already out there
+    de: Die Originaldaten löschen, weil das jedes Risiko der bereits verbreiteten Kopien beseitigt
+    correct: false
+  - en: Add a warning to the download page, because a notice shifts responsibility to the people reading it
+    de: Einen Warnhinweis auf die Download-Seite setzen, weil ein Hinweis die Verantwortung auf die Lesenden verlagert
+    correct: false
+  explanation:
+    en: The EDPB draft describes periodic re-assessment as good practice, because linkage means change over time. Deleting the original does not recall released copies, and a notice does not make data anonymous.
+    de: Der EDSA-Entwurf beschreibt eine regelmäßige Neubewertung als gute Praxis, weil sich die Verknüpfungsmöglichkeiten mit der Zeit ändern. Das Löschen des Originals ruft verbreitete Kopien nicht zurück, und ein Hinweis macht Daten nicht anonym.
+  source: https://www.edpb.europa.eu/system/files/2026-07/edpb_guidelines_202602_anonymisation_v1_en_0.pdf
 - id: dgp-a-balance
   level: advanced
   difficulty: 1650

@@ -10,24 +10,38 @@ objectives:
   - "Wissen, wann du Rechtsabteilung oder Datenschutzbeauftragte fragst."
 minutes: 20
 resources:
-  - eurlex-de-dsgvo-verordnung-2016-679
-  - wikipedia-de-personenbezogene-daten
+  - eurlex-gdpr-regulation-2016-679
+  - uni-bamberg-personenbezug-von-daten
+  - uni-muenster-anonymisierung-pseudonymisierung
+  - bernardo-2024-data-governance-quality-review
   - wikipedia-data-governance
 status: ai-draft
 sources:
-  - title: "Verordnung (EU) 2016/679 (Datenschutz-Grundverordnung)"
+  - title: "Regulation (EU) 2016/679 (General Data Protection Regulation)"
     author: "European Union"
-    url: https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX:32016R0679
+    url: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679
     license: free-access
     licenseUrl: https://eur-lex.europa.eu/content/legal-notice/legal-notice.html
     usage: cited
-  - title: "Personenbezogene Daten"
-    author: "Wikipedia-Autorinnen und -Autoren"
-    url: https://de.wikipedia.org/wiki/Personenbezogene_Daten
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/deed.de
+  - title: "Personenbezug von Daten"
+    author: "Otto-Friedrich-Universität Bamberg, Datenschutz"
+    url: https://www.uni-bamberg.de/datenschutz/datenschutz-erlaeuterungen/elementaria/personenbezug-von-daten/
+    license: free-access
+    licenseUrl: https://www.uni-bamberg.de/datenschutz/datenschutz-erlaeuterungen/elementaria/personenbezug-von-daten/
     usage: cited
-  - title: "Data governance"
+  - title: "Pseudonymisierung und Anonymisierung"
+    author: "Universität Münster, Stabsstelle Informationssicherheit"
+    url: https://www.uni-muenster.de/Informationssicherheit/sch_tzen/schutz_von_daten/anonymisierung.html
+    license: free-access
+    licenseUrl: https://www.uni-muenster.de/Informationssicherheit/sch_tzen/schutz_von_daten/anonymisierung.html
+    usage: cited
+  - title: "Data governance & quality management - Innovation and breakthroughs across different fields"
+    author: "Bernardo et al."
+    url: https://www.elsevier.es/doi-resolver-10.1016/j.jik.2024.100598
+    license: free-access
+    licenseUrl: https://www.elsevier.es/doi-resolver-10.1016/j.jik.2024.100598
+    usage: cited
+  - title: "Wikipedia: Data governance"
     author: "Wikipedia contributors"
     url: https://en.wikipedia.org/wiki/Data_governance
     license: CC-BY-SA-4.0
@@ -37,36 +51,40 @@ sources:
 
 ## Warum das wichtig ist
 
-Analytics-Teams sehen mehr Daten als die meisten Kolleginnen und Kollegen. Dieser Zugang bringt Verantwortung mit sich. Diese Einheit vermittelt dir die Grundgewohnheiten für die EU und Deutschland, wo die Datenschutz-Grundverordnung (DSGVO) gilt. Sie ist eine Einführung auf Themenebene, keine Rechtsberatung.
+Analysierende sehen mehr Daten als die meisten Kolleginnen und Kollegen. In der EU und in Deutschland bildet die Datenschutz-Grundverordnung (DSGVO) den Rahmen für den Umgang damit. Diese Einheit gibt dir die Grundgewohnheiten. Sie erklärt, wie die Regeln allgemein funktionieren, und ist keine Rechtsberatung für deinen Fall.
 
 ## Was personenbezogene Daten sind
 
-Personenbezogene Daten sind alle Informationen, die sich auf eine identifizierte oder identifizierbare Person beziehen. Offensichtliche Beispiele sind Name, E-Mail-Adresse und Kundennummer. Weniger offensichtlich sind IP-Adressen, Standortdaten und Kombinationen von Werten, etwa Stellenbezeichnung plus Abteilung plus Eintrittsdatum in einem kleinen Team, die auf eine Person verweisen. Wenn man vernünftigerweise herausfinden kann, wer gemeint ist, behandle die Daten als personenbezogen.
+Die DSGVO (Art. 4 Nr. 1) nennt Daten personenbezogen, wenn sie sich auf eine identifizierte oder identifizierbare Person beziehen. Identifizierbar ist eine Person, wenn sie direkt oder indirekt ausgesondert werden kann, etwa über einen Namen, eine Kennnummer, Standortdaten oder eine Online-Kennung. Die Entwurfsleitlinien des EDSA zur Anonymisierung (2026) stellen dieselben zwei Fragen: Bezieht sich die Information auf eine Person, und ist diese Person identifiziert oder identifizierbar?
 
-## Wer für Daten verantwortlich ist
+Eine E-Mail-Adresse, eine Kundennummer oder eine IP-Adresse in einem Protokoll kann also personenbezogen sein. Das gilt auch für eine Kombination wie Stellenbezeichnung, Abteilung und Eintrittsdatum, wenn nur eine Person passt. Wenn du vernünftigerweise herausfinden kannst, wer es ist, behandle die Daten als personenbezogen.
 
-- Datenverantwortliche (Data Owner): die Person oder Funktion, die für einen Datensatz und für den Kreis der Nutzenden verantwortlich ist.
-- Datenbetreuende (Data Steward): die Person, die sich im Alltag um Qualität, Definitionen und Dokumentation kümmert.
-- Nutzende wie Analysten-Teams: verwenden die Daten nur für freigegebene Zwecke und mit dem Zugriff, den sie erhalten haben.
+## Wer verantwortlich ist
 
-Data Governance ist die Gesamtheit der Regeln, Rollen und Prozesse, die das klärt.
+Die DSGVO selbst spricht vom **Verantwortlichen**: der Organisation, die über Zwecke und Mittel der Verarbeitung entscheidet. Innerhalb von Organisationen kommen in der Daten-Governance meist zwei Arbeitsrollen dazu. Diese Bezeichnungen sind übliche Praxis, keine DSGVO-Begriffe, und Unternehmen definieren sie unterschiedlich:
 
-## Zwei Kerngedanken
+- **Datenverantwortliche (Data Owner):** zuständig für einen Datensatz und dafür, wer ihn wofür nutzen darf.
+- **Datenbetreuende (Data Steward):** kümmern sich im Alltag um Definitionen, Qualität und Dokumentation.
+- **Analysierende:** nutzen Daten nur für freigegebene Zwecke und mit dem Zugriff, den sie erhalten haben.
 
-- Zweckbindung: Daten, die für einen Zweck erhoben wurden, sollen nicht ohne Prüfung für einen unvereinbaren anderen Zweck genutzt werden.
-- Datenminimierung: Nutze nur die Daten, die deine Frage braucht. Wenn du keine Namen brauchst, lade sie nicht.
+Daten-Governance ist das Set aus Regeln, Rollen und Prozessen, das dies klärt. Ein systematischer Literaturüberblick von 2024 (87 geeignete Artikel; für diese Einheit wurde nur der erste Teil des Papiers gelesen) berichtet, dass vielen Unternehmen ein tragfähiger Rahmen, eine Struktur und ein Plan für Daten-Governance fehlen. Unklare Rollen sind also ein normales Problem, und Nachfragen ist kein Fehler.
+
+## Zwei Kernideen
+
+- **Zweckbindung** (Art. 5 Abs. 1 Buchst. b): Für festgelegte Zwecke erhobene Daten werden nicht in einer damit unvereinbaren Weise weiterverarbeitet. Ein neuer Zweck braucht zuerst eine Prüfung.
+- **Datenminimierung** (Art. 5 Abs. 1 Buchst. c): Nutze nur, was deine Frage braucht. Brauchst du keine Namen, lade sie nicht.
 
 ## Wann du fragst
 
-Frage vorab die Rechtsabteilung oder die Datenschutzbeauftragten, wenn du personenbezogene Daten für einen neuen Zweck nutzen, Datensätze verknüpfen, Daten außerhalb der Organisation weitergeben oder mit sensiblen Kategorien wie Gesundheitsdaten arbeiten willst. Ob eine Datenschutzbeauftragte oder ein Datenschutzbeauftragter benannt werden muss, hängt von der Organisation ab, kläre also, wer deine Ansprechperson ist.
+Frage Legal oder die Datenschutzbeauftragten (DSB) vor dem Start, wenn du personenbezogene Daten für einen neuen Zweck nutzen, Datensätze kombinieren, Daten außerhalb der Organisation weitergeben oder mit besonderen Kategorien wie Gesundheitsdaten arbeiten willst. In Deutschland verlangt § 38 BDSG eine DSB, wenn in der Regel mindestens 20 Personen ständig mit der automatisierten Verarbeitung personenbezogener Daten beschäftigt sind; weitere Fälle regelt Art. 37 DSGVO. Kläre, wer deine Ansprechperson ist.
 
 ## Beispiel aus der Praxis
 
-Nur zur Veranschaulichung; erfundenes Szenario. Du willst untersuchen, warum Kundschaft kündigt, und bittest um den vollständigen Kundenexport mit Namen und Telefonnummern. Gemäß Datenminimierung prüfst du, was die Frage braucht: Kunden-ID, Anmeldemonat, Tarif und Kündigungsmonat. Die Datenverantwortlichen geben genau diese Spalten für diesen Zweck frei. Die spätere Idee, denselben Export für Werbe-Mailings zu nutzen, ist ein anderer Zweck, daher fragst du zuerst die Rechtsabteilung oder die Datenschutzbeauftragten.
+Nur zur Veranschaulichung; erfundenes Szenario. Ein Analyst will untersuchen, warum Kundschaft kündigt, und bittet um den vollständigen Kundenexport samt Namen und Telefonnummern. Gemäß Datenminimierung listet er auf, was die Frage braucht: Kunden-ID, Anmeldemonat, Tarif und Kündigungsmonat. Die Datenverantwortliche gibt genau diese Spalten für diesen Zweck frei. Später bittet das Marketing, denselben Export für eine Mailingaktion zu nutzen. Das ist ein anderer Zweck, also fragt der Analyst vor der Weitergabe Legal oder die DSB.
 
 ## Das Wichtigste in Kürze
 
-- Personenbezogene Daten sind alles, was eine Person vernünftigerweise identifizieren kann, auch in Kombination.
-- Wisse, wem die Daten gehören, und nutze nur den Zugriff, den du erhalten hast.
+- Personenbezogen ist alles, was sich auf eine identifizierbare Person bezieht, auch in Kombinationen.
+- Wisse, wem die Daten gehören, und nutze nur den Zugriff, den du bekommen hast.
 - Nutze Daten nur für ihren Zweck und nur die Spalten, die du brauchst.
-- Frage im Zweifel vorab die Rechtsabteilung oder die Datenschutzbeauftragten.
+- Im Zweifel frage vor dem Start Legal oder die DSB.

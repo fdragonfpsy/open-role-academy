@@ -6,69 +6,100 @@ title: "Minimieren, pseudonymisieren, anonymisieren (EU/Deutschland)"
 objectives:
   - "Datenminimierung beim Anfordern und Aufbereiten von Datensätzen anwenden."
   - "Pseudonymisierung von Anonymisierung unterscheiden und erklären, warum der Unterschied zählt."
-  - "Das Risiko der Re-Identifizierung bei kleinen Gruppen und kombinierten Spalten senken."
+  - "Das Risiko der Re-Identifizierung bei kleinen Gruppen, kombinierten Spalten und verknüpften Daten senken."
   - "Zweck, Zugriff und Umgang für eine Analyse dokumentieren."
 minutes: 25
 resources:
+  - eurlex-gdpr-regulation-2016-679
+  - edpb-guidelines-01-2025-pseudonymisation
+  - uni-muenster-anonymisierung-pseudonymisierung
+  - uni-bamberg-personenbezug-von-daten
   - wikipedia-pseudonymization
-  - eurlex-de-dsgvo-verordnung-2016-679
-  - wikipedia-de-dsgvo
 status: ai-draft
 sources:
-  - title: "Pseudonymization"
+  - title: "Regulation (EU) 2016/679 (General Data Protection Regulation)"
+    author: "European Union"
+    url: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679
+    license: free-access
+    licenseUrl: https://eur-lex.europa.eu/content/legal-notice/legal-notice.html
+    usage: cited
+  - title: "EDPB adopts pseudonymisation guidelines (Guidelines 01/2025)"
+    author: "European Data Protection Board"
+    url: https://www.edpb.europa.eu/news/edpb-adopts-pseudonymisation-guidelines-and-paves-the-way-to-improve-cooperation-with_en
+    license: free-access
+    licenseUrl: https://www.edpb.europa.eu/copyright_en
+    usage: cited
+  - title: "Guidelines 02/2026 on Anonymisation (version 1.0, public consultation draft)"
+    author: "European Data Protection Board"
+    url: https://www.edpb.europa.eu/system/files/2026-07/edpb_guidelines_202602_anonymisation_v1_en_0.pdf
+    license: free-access
+    licenseUrl: https://www.edpb.europa.eu/copyright_en
+    usage: cited
+  - title: "Opinion 05/2014 on Anonymisation Techniques (WP216)"
+    author: "Article 29 Data Protection Working Party"
+    url: https://ec.europa.eu/justice/article-29/documentation/opinion-recommendation/files/2014/wp216_en.pdf
+    license: free-access
+    licenseUrl: https://ec.europa.eu/justice/article-29/documentation/opinion-recommendation/files/2014/wp216_en.pdf
+    usage: cited
+  - title: "Press release No 107/25, Case C-413/23 P EDPS v SRB"
+    author: "Court of Justice of the European Union"
+    url: https://curia.europa.eu/jcms/jcms/p1_5127926/sv
+    license: free-access
+    licenseUrl: https://curia.europa.eu/jcms/jcms/p1_5127926/sv
+    usage: cited
+  - title: "Pseudonymisierung und Anonymisierung"
+    author: "Universität Münster, Stabsstelle Informationssicherheit"
+    url: https://www.uni-muenster.de/Informationssicherheit/sch_tzen/schutz_von_daten/anonymisierung.html
+    license: free-access
+    licenseUrl: https://www.uni-muenster.de/Informationssicherheit/sch_tzen/schutz_von_daten/anonymisierung.html
+    usage: cited
+  - title: "Wikipedia: Pseudonymization"
     author: "Wikipedia contributors"
     url: https://en.wikipedia.org/wiki/Pseudonymization
     license: CC-BY-SA-4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
     usage: cited
-  - title: "Verordnung (EU) 2016/679 (Datenschutz-Grundverordnung)"
-    author: "European Union"
-    url: https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX:32016R0679
-    license: free-access
-    licenseUrl: https://eur-lex.europa.eu/content/legal-notice/legal-notice.html
-    usage: cited
-  - title: "Datenschutz-Grundverordnung"
-    author: "Wikipedia-Autorinnen und -Autoren"
-    url: https://de.wikipedia.org/wiki/Datenschutz-Grundverordnung
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/deed.de
-    usage: cited
 ---
 
 ## Warum das wichtig ist
 
-Wenn du weißt, was personenbezogene Daten sind, lautet die praktische Frage, wie du mit weniger davon arbeitest. Diese Einheit behandelt drei Werkzeuge der Analytik-Praxis in der EU und in Deutschland und deren Grenzen. Sie ist Orientierung auf Themenebene, keine Rechtsberatung; Entscheidungen triffst du mit der Rechtsabteilung oder den Datenschutzbeauftragten.
+Wenn du weißt, was personenbezogene Daten sind, lautet die praktische Frage, wie du mit weniger davon arbeitest. Diese Einheit behandelt drei Werkzeuge und ihre Grenzen. Sie beschreibt, wie die Regeln allgemein funktionieren, und ist keine Rechtsberatung; in deinem Fall entscheiden Legal oder die Datenschutzbeauftragten (DSB).
 
 ## Zuerst minimieren
 
-Fordere nur die Spalten und Zeilen an, die deine Frage braucht. Ersetze genaue Werte, wo ein gröberer genügt: Altersgruppe statt Geburtsdatum, Postleitzahlbereich statt vollständiger Adresse. Daten, die du nie lädst, können aus deiner Arbeitsumgebung nicht abfließen.
+Fordere nur die Spalten und Zeilen an, die deine Frage braucht, und gröbere Werte, wo sie genügen: Altersgruppe statt Geburtsdatum, Postleitzahlbereich statt voller Adresse. Daten, die du nie lädst, können aus deinem Arbeitsbereich nicht abfließen.
 
 ## Pseudonymisierung
 
-Pseudonymisierung ersetzt direkte Kennzeichen wie Name oder Kundennummer durch einen Code oder Schlüssel, während die Information, die Code und Person verbindet, getrennt und geschützt aufbewahrt wird. Du kannst dann mit den Codes arbeiten. Pseudonymisierte Daten sind nach EU-Recht weiterhin personenbezogene Daten, weil die Person mit der zusätzlichen Information wieder bestimmt werden kann. Zweckbindung, Zugriffskontrolle und die übrigen Pflichten gelten also weiter.
+Nach Art. 4 Nr. 5 DSGVO heißt Pseudonymisierung, personenbezogene Daten so zu verarbeiten, dass sie ohne zusätzliche Informationen keiner bestimmten Person mehr zugeordnet werden können; diese Informationen werden getrennt aufbewahrt und geschützt. In der Praxis ersetzt du Namen oder Kundennummern durch Codes und hältst die Schlüsseltabelle getrennt. Die Leitlinien des EDSA zur Pseudonymisierung (im Januar 2025 zur Konsultation angenommen) halten fest: Pseudonymisierte Daten bleiben personenbezogen, wenn sie vom Verantwortlichen oder von jemand anderem zurückverknüpft werden können. Sie beschreiben Pseudonymisierung zudem als Maßnahme, die bei Datenschutz durch Technikgestaltung (Art. 25) und Sicherheit (Art. 32) helfen kann.
+
+Für deinen Alltag heißt das: Hält dein Team den Schlüssel oder kommt an ihn heran, sind die Daten weiterhin personenbezogen. Zweckbindung und Zugriffskontrolle gelten weiter. Liegt die Schlüsseltabelle im selben Ordner wie die codierten Daten, hast du kaum etwas gewonnen.
 
 ## Anonymisierung
 
-Anonymisierung bedeutet, dass die Daten mit keinem Mittel, das vernünftigerweise genutzt werden könnte, mehr einer Person zugeordnet werden können. Wird das wirklich erreicht, sind die Daten keine personenbezogenen Daten mehr. Das ist schwer zu erreichen: Die Namensspalte zu löschen genügt nicht, weil Kombinationen anderer Felder weiterhin einzelne Personen herausstellen können.
+Anonyme Daten sind keine personenbezogenen Daten, und die Grundsätze der DSGVO gelten für sie nicht (Erwägungsgrund 26). Die Messlatte liegt hoch. Die Entwurfsleitlinien des EDSA zur Anonymisierung von 2026 sagen, die Wahrscheinlichkeit, eine Person zu identifizieren, muss nicht null sein, aber in der Realität unerheblich, und sie verlangen, zu bedenken, wer die Daten erhalten könnte. Die bloße Entfernung der Namensspalte genügt nicht. Die Artikel-29-Datenschutzgruppe hielt 2014 fest, dass Pseudonymisierung keine Anonymisierungsmethode ist.
+
+Ein Urteil des Gerichtshofs (C-413/23 P, 4. September 2025) stellte fest, dass pseudonymisierte Daten nicht in jedem Fall und für jede Person als personenbezogen anzusehen sind; es kommt auf die Umstände an. Lies das genau: Es macht pseudonymisierte Daten für das Team, das den Schlüssel hält, nicht anonym. Ob Daten für einen Empfänger ohne Mittel zur Identifizierung personenbezogen sind, ist eine Frage für Legal.
 
 ## Auf Re-Identifizierung achten
 
-- Kleine Gruppen: Eine Tabellenzelle mit ein oder zwei Personen kann sie verraten. Fasse Kategorien zusammen oder blende kleine Zellen aus.
-- Kombinierte Spalten: Alter, Postleitzahl und Berufsbezeichnung zusammen können eine Person bestimmen.
-- Verknüpfung mit anderen Daten: Ein zusätzlicher Datensatz kann Identitäten freilegen.
-- Freitext: Namen und Details verstecken sich oft in Kommentarfeldern.
+- **Kleine Gruppen:** Eine Tabellenzelle mit ein oder zwei Personen kann sie verraten. Fasse Kategorien zusammen oder blende kleine Zellen aus. Kein Gesetz legt einen Schwellenwert fest; viele Teams setzen per Richtlinie eine Mindestgruppengröße.
+- **Differenzen:** Blendest du eine kleine Zelle aus, zeigst aber Zeilen- und Spaltensummen, kann man sie durch Subtraktion zurückrechnen.
+- **Kombinierte Spalten:** Eine Modellierungsstudie (Rocher et al., 2019, eine Studie) schätzte, dass 15 demografische Merkmale fast alle Personen in den modellierten Bevölkerungen eindeutig machen und dass die Weitergabe nur einer Stichprobe keine glaubhafte Abstreitbarkeit schafft.
+- **Verknüpfte Daten:** Ein zusätzlicher Datensatz kann Identitäten freilegen. Der EDSA-Entwurf weist darauf hin, dass auch aggregierte Daten sich weiterhin auf Einzelne beziehen können.
+- **Freitext:** Namen und Details verstecken sich oft in Kommentarfeldern.
 
 ## Deine Arbeit dokumentieren
 
-Halte Zweck, die freigebenden Datenverantwortlichen, die verwendeten Spalten, den Zugriffskreis, den Speicherort der Dateien und den Zeitpunkt der Löschung fest. Teile Ergebnisse möglichst in aggregierter Form.
+Halte Zweck, die freigebende Datenverantwortliche, die genutzten Spalten, den Kreis mit Zugriff, den Speicherort der Dateien und des Schlüssels sowie den Löschzeitpunkt fest. Wo ein Verzeichnis von Verarbeitungstätigkeiten nötig ist (Art. 30), speist deine Notiz es. Teile Ergebnisse möglichst aggregiert.
 
 ## Beispiel aus der Praxis
 
-Nur zur Veranschaulichung; erfundenes Szenario. Eine Personalanalyse untersucht Überstunden nach Abteilung. Der Export enthält Personalnummern, Namen und Geburtsdaten. Du forderst nur Abteilung, Monat und Überstunden an, Namen und Geburtsdaten werden nie geladen. Eine Abteilung hat zwei Beschäftigte; ihr Wert würde sie verraten, deshalb wird sie zu "Sonstige" zusammengefasst. Die Analyse-Notiz nennt Zweck, Freigebende und Löschdatum.
+Nur zur Veranschaulichung; erfundenes Szenario. Eine HR-Analystin untersucht Überstunden nach Abteilung. Der Export enthält Personalnummern, Namen und Geburtsdaten. Sie fordert nur Abteilung, Monat und Überstunden an, sodass Namen und Geburtsdaten nie geladen werden. Eine Abteilung hat zwei Beschäftigte. Die Zelle auszublenden genügt nicht, weil die Firmensumme und die übrigen Zellen sichtbar sind; die Analystin fasst sie unter „Sonstige“ zusammen. Die Analysenotiz nennt Zweck, Freigebende und Löschdatum.
 
 ## Das Wichtigste in Kürze
 
 - Minimiere zuerst Spalten, Zeilen und Genauigkeit.
-- Pseudonymisierte Daten bleiben personenbezogen; Anonymisierung ist schwer zu erreichen und sorgfältig zu beurteilen.
-- Kleine Gruppen, kombinierte Spalten und verknüpfte Daten führen zur Re-Identifizierung.
-- Dokumentiere Zweck, Freigabe, Zugriff und Löschung.
+- Pseudonymisierte Daten sind bei allen personenbezogen, die sie zurückverknüpfen können; Anonymisierung ist eine hohe Hürde.
+- Kleine Gruppen, Summen, kombinierte Spalten und verknüpfte Daten führen zur Re-Identifizierung.
+- Dokumentiere Zweck, Freigabe, Zugriff, Schlüsselort und Löschung.
