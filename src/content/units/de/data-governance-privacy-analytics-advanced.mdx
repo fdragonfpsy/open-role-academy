@@ -4,77 +4,119 @@ competency: data-governance-privacy-analytics
 level: advanced
 title: "Governance in der Praxis: Datenherkunft, Zugriff und Eskalation (EU/Deutschland)"
 objectives:
-  - "Datenherkunft, Metadaten und einen Datenkatalog so aufbauen, dass Analysen nachvollziehbar sind."
-  - "Rollenbasierte Zugriffs- und Weitergaberegeln nach dem Prinzip der minimalen Rechte gestalten."
-  - "Eine neue analytische Nutzung personenbezogener Daten bewerten und entscheiden, wann an Rechtsabteilung oder Datenschutzbeauftragte eskaliert wird."
-  - "Datenschutz, Nutzen und Geschwindigkeit bei Datenanfragen abwägen."
+  - "Datenherkunft, Metadaten und einen Datenkatalog aufbauen, damit Analysen nachvollziehbar sind."
+  - "Rollenbasierte Zugriffs- und Weitergaberegeln nach dem Prinzip der minimalen Rechte entwerfen."
+  - "Eine neue analytische Nutzung personenbezogener Daten bewerten und entscheiden, wann du an Legal oder die Datenschutzbeauftragten eskalierst."
+  - "Die Behauptung „anonym“ beurteilen sowie Datenschutz, Nutzen und Tempo abwägen."
 minutes: 30
 resources:
-  - wikipedia-data-governance
-  - eurlex-de-dsgvo-verordnung-2016-679
-  - wikipedia-de-dsgvo
+  - edpb-guidelines-02-2026-anonymisation
+  - wp29-opinion-05-2014-anonymisation
+  - curia-press-release-c-413-23-p-edps-v-srb
+  - rocher-2019-reidentification-incomplete-datasets
+  - w3c-prov-overview
+  - bsi-orp4-umsetzungshinweise-2020
+  - bernardo-2024-data-governance-quality-review
+  - eurlex-gdpr-regulation-2016-679
 status: ai-draft
 sources:
-  - title: "Data governance"
-    author: "Wikipedia contributors"
-    url: https://en.wikipedia.org/wiki/Data_governance
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
-    usage: cited
-  - title: "Verordnung (EU) 2016/679 (Datenschutz-Grundverordnung)"
+  - title: "Regulation (EU) 2016/679 (General Data Protection Regulation)"
     author: "European Union"
-    url: https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX:32016R0679
+    url: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679
     license: free-access
     licenseUrl: https://eur-lex.europa.eu/content/legal-notice/legal-notice.html
     usage: cited
-  - title: "Datenschutz-Grundverordnung"
-    author: "Wikipedia-Autorinnen und -Autoren"
-    url: https://de.wikipedia.org/wiki/Datenschutz-Grundverordnung
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/deed.de
+  - title: "Guidelines 02/2026 on Anonymisation (version 1.0, public consultation draft)"
+    author: "European Data Protection Board"
+    url: https://www.edpb.europa.eu/system/files/2026-07/edpb_guidelines_202602_anonymisation_v1_en_0.pdf
+    license: free-access
+    licenseUrl: https://www.edpb.europa.eu/copyright_en
+    usage: cited
+  - title: "Opinion 05/2014 on Anonymisation Techniques (WP216)"
+    author: "Article 29 Data Protection Working Party"
+    url: https://ec.europa.eu/justice/article-29/documentation/opinion-recommendation/files/2014/wp216_en.pdf
+    license: free-access
+    licenseUrl: https://ec.europa.eu/justice/article-29/documentation/opinion-recommendation/files/2014/wp216_en.pdf
+    usage: cited
+  - title: "Press release No 107/25, Case C-413/23 P EDPS v SRB"
+    author: "Court of Justice of the European Union"
+    url: https://curia.europa.eu/jcms/jcms/p1_5127926/sv
+    license: free-access
+    licenseUrl: https://curia.europa.eu/jcms/jcms/p1_5127926/sv
+    usage: cited
+  - title: "Estimating the success of re-identifications in incomplete datasets using generative models"
+    author: "Rocher, Hendrickx, de Montjoye"
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC6650473
+    license: CC-BY-4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0/
+    usage: cited
+  - title: "PROV-Overview"
+    author: "W3C Provenance Working Group"
+    url: https://www.w3.org/TR/prov-overview/
+    license: free-access
+    licenseUrl: https://www.w3.org/copyright/document-license/
+    usage: cited
+  - title: "BSI ORP.4 Identitäts- und Berechtigungsmanagement, Umsetzungshinweise (2020)"
+    author: "Bundesamt für Sicherheit in der Informationstechnik"
+    url: https://epflicht.ulb.uni-bonn.de/download/pdf/594051
+    license: free-access
+    licenseUrl: https://epflicht.ulb.uni-bonn.de/download/pdf/594051
+    usage: cited
+  - title: "Data governance & quality management - Innovation and breakthroughs across different fields"
+    author: "Bernardo et al."
+    url: https://www.elsevier.es/doi-resolver-10.1016/j.jik.2024.100598
+    license: free-access
+    licenseUrl: https://www.elsevier.es/doi-resolver-10.1016/j.jik.2024.100598
     usage: cited
 ---
 
 ## Warum das wichtig ist
 
-Auf dem Niveau Experte prägst du, wie ein Team mit Daten umgeht, nicht nur, wie du selbst damit umgehst. Gute Governance macht Analysen schneller und sicherer: Alle wissen, woher Daten kommen, wer sie nutzen darf und wann man innehält und nachfragt. Dies ist Orientierung auf Themenebene für die EU und Deutschland, keine Rechtsberatung.
+Auf dem Niveau Experte prägst du, wie ein Team mit Daten umgeht, nicht nur, wie du selbst damit umgehst. Gute Governance macht Analysen schneller und sicherer: Alle wissen, woher Daten kommen, wer sie nutzen darf und wann man innehält und nachfragt. Dies ist Orientierung darüber, wie die Regeln allgemein funktionieren, keine Rechtsberatung.
 
 ## Datenherkunft und Metadaten
 
-Die Datenherkunft (Data Lineage) hält fest, woher Daten stammen und welche Schritte sie verändert haben. Metadaten beschreiben Datensätze: Verantwortliche, Bedeutung der Spalten, Aktualisierungszeit, Sensibilität und zulässige Zwecke. Ein einfacher Datenkatalog, der das je Datensatz auflistet, lässt Prüfende eine Zahl bis zur Quelle zurückverfolgen und zeigt Neuen, ob sie die Daten nutzen dürfen.
+Herkunft (Provenance) ist nach dem W3C die Information über die Entitäten, Aktivitäten und Personen, die an der Entstehung eines Datums beteiligt waren; sie lässt sich nutzen, um dessen Qualität, Verlässlichkeit oder Vertrauenswürdigkeit zu beurteilen (W3C PROV Overview, 2013). Die Datenherkunft (Data Lineage) ist die praktische Form: woher Daten stammen und welche Schritte sie verändert haben. Metadaten beschreiben jeden Datensatz: Verantwortliche, Bedeutung der Spalten, Aktualisierungszeit, Sensibilität und zulässige Zwecke. Ein einfacher Katalog mit diesen Angaben lässt Prüfende eine Zahl bis zur Quelle zurückverfolgen und zeigt Neuen, ob sie die Daten nutzen dürfen.
 
 ## Zugriff: minimale Rechte
 
-- Gib Personen nur den Zugriff, den ihre Rolle und Aufgabe erfordern.
-- Bevorzuge rollenbasierte Gruppen gegenüber Einzelrechten.
-- Trenne personenbezogene Rohdaten von analysefertigen oder aggregierten Daten, und lasse die meisten Analysierenden mit Letzteren arbeiten.
-- Überprüfe Zugriffe regelmäßig und entziehe sie, wenn sich eine Rolle ändert.
+- Gib Personen nur den Zugriff, den ihre Rolle und Aufgabe erfordern, am besten über rollenbasierte Gruppen.
+- Trenne personenbezogene Rohdaten von analysefertigen oder aggregierten Daten; lasse die meisten Analysierenden mit Letzteren arbeiten.
+- Prüfe Zugriffe regelmäßig und entziehe sie bei Rollenwechsel. Die IT-Grundschutz-Hinweise des BSI (ORP.4, Ausgabe 2020) zählen die regelmäßige Überprüfung von Berechtigungen und die Funktionstrennung zum Identitäts- und Berechtigungsmanagement.
 - Protokolliere, wer auf sensible Datensätze zugegriffen hat.
+
+## Die Behauptung „anonym“ beurteilen
+
+Die Entwurfsleitlinien des EDSA zur Anonymisierung (Juli 2026, zur Konsultation, daher änderbar) stellen drei Fragen: Lassen sich Datensätze aussondern, verknüpfen, und lassen sich Merkmale ableiten? Die Stellungnahme der Artikel-29-Datenschutzgruppe von 2014 nennt dieselben drei Risiken (Herausgreifen, Verknüpfbarkeit, Inferenz). Der Entwurf sagt, aggregierte Daten können sich weiterhin auf Einzelne beziehen, die Beurteilung hänge davon ab, wer die Daten erhalten kann, und es sei gute Praxis, regelmäßig neu zu bewerten. Er behandelt auch die Anonymisierung selbst als Verarbeitung personenbezogener Daten; für diesen Schritt brauchst du also ebenfalls einen Zweck und eine Prüfung.
+
+Eine Stichprobe hilft allein nicht. Rocher et al. (2019, eine Modellierungsstudie) wiesen die Annahme zurück, die Veröffentlichung eines Teildatensatzes schaffe glaubhafte Abstreitbarkeit.
+
+Das Urteil des Gerichtshofs vom 4. September 2025 (C-413/23 P) ergänzt, dass die Identifizierbarkeit von den Umständen und von der empfangenden Person abhängen kann. Dasselbe Urteil entschied, dass die Informationspflicht gegenüber Betroffenen aus Sicht des Verantwortlichen zum Zeitpunkt der Erhebung zu beurteilen ist. Nimm beides als Anlass, Legal zu fragen, nicht als Abkürzung. Vorschläge, die DSGVO-Definition personenbezogener Daten im digitalen Omnibus der EU zu ändern, wurden Ende 2026 noch verhandelt; es gilt der aktuelle Text.
 
 ## Eine neue Nutzung bewerten
 
 Frage vor einer neuen analytischen Nutzung personenbezogener Daten:
 
-- Was ist der Zweck, und ist er mit dem Erhebungszweck vereinbar?
-- Welche Spalten werden wirklich gebraucht (Minimierung)?
-- Geht die Arbeit mit pseudonymisierten oder aggregierten Daten?
-- Wer sieht die Ergebnisse, und könnten kleine Gruppen erkennbar werden?
-- Werden Daten außerhalb der Organisation weitergegeben oder mit externen Daten verknüpft?
-- Ist die Nutzung neuartig, umfangreich oder betrifft sie sensible Themen?
+- Was ist der Zweck, und ist er mit dem Erhebungszweck vereinbar? Art. 6 Abs. 4 nennt dafür Kriterien.
+- Welche Spalten sind wirklich nötig?
+- Genügen pseudonymisierte oder aggregierte Daten?
+- Wer sieht die Ergebnisse, und könnten kleine Gruppen oder Kombinationen Personen verraten?
+- Werden Daten außerhalb der Organisation weitergegeben oder mit externen Daten kombiniert?
+- Ist die Nutzung neuartig, großflächig, Profiling oder betrifft sensible Themen?
 
-Wenn die Antworten auf die letzten drei Fragen Zweifel wecken, eskaliere. Die Datenschutzbeauftragten beraten zur Einhaltung des Datenschutzes und überwachen sie; die Rechtsabteilung legt aus, was die Regeln für deinen Fall bedeuten. Bring eine kurze Beschreibung von Zweck, Daten und Schutzmaßnahmen mit, damit sie schnell entscheiden können.
+Wenn die letzten drei Zweifel wecken, eskaliere. Die DSB berät und überwacht die Einhaltung; Legal legt aus, was die Regeln für deinen Fall bedeuten. Eine Datenschutz-Folgenabschätzung (Art. 35) ist nötig, wenn die Verarbeitung voraussichtlich ein hohes Risiko mit sich bringt. Bring eine einseitige Beschreibung von Zweck, Daten und Schutzmaßnahmen mit.
 
 ## Datenschutz und Tempo abwägen
 
-Behandle Governance nicht als Stoppschild. Biete schnelle Wege an: vorab freigegebene aggregierte Datensätze, ein einheitliches Anfrageformular und eine benannte Ansprechperson. Ist Governance langsam und unklar, bauen Leute private Kopien, und das ist das größere Risiko.
+Langsame und unklare Governance lässt Menschen private Kopien anlegen, und das ist das größere Risiko. Biete schnelle Wege: vorab freigegebene aggregierte Datensätze, ein Standardformular für Anfragen und eine benannte Ansprechperson.
 
 ## Beispiel aus der Praxis
 
-Nur zur Veranschaulichung; erfundenes Szenario. Ein Produktteam will App-Nutzungsprotokolle mit Support-Tickets verknüpfen, um vorherzusagen, wer kündigt. Du listest Zweck, Spalten und Empfangende auf und stellst fest, dass Freitext-Tickets personenbezogene Angaben enthalten können und der Plan einzelne Kundschaft bewertet. Weil die Nutzung neu ist und viele Kundinnen und Kunden betrifft, eskalierst du mit einer einseitigen Beschreibung an die Datenschutzbeauftragten. Währenddessen bereitet das Team eine pseudonymisierte Stichprobe mit nur den nötigen Feldern vor, damit das Vorgehen getestet werden kann, ohne unnötige Daten offenzulegen.
+Nur zur Veranschaulichung; erfundenes Szenario. Ein Produktteam will App-Nutzungsprotokolle mit Support-Tickets kombinieren, um vorherzusagen, wer kündigt. Der Analyst hält fest, dass die Tickets Freitext sind, dass der Plan einzelne Kundinnen und Kunden profiliert und dass die Protokolle erhoben wurden, um den Dienst zu betreiben. Die Nutzung ist neu und betrifft viele Kundinnen und Kunden, also schickt er der DSB eine einseitige Beschreibung. Währenddessen bereitet das Team eine pseudonymisierte Stichprobe mit nur den nötigen Feldern vor, lässt die Schlüsseltabelle bei der Datenverantwortlichen und testet das Vorgehen daran.
 
 ## Das Wichtigste in Kürze
 
 - Datenherkunft und Metadaten machen Analysen nachvollziehbar und wiederverwendbar.
 - Minimale Rechte und die Trennung von Roh- und aggregierten Daten senken das Risiko.
-- Nutze eine Checkliste für neue Nutzungen personenbezogener Daten und eskaliere neuartige, große oder sensible Fälle.
-- Schnelle, klare Governance verhindert private Datenkopien.
+- Die Behauptung „anonym“ braucht einen Test auf Aussonderung, Verknüpfung und Inferenz sowie eine spätere Neubewertung.
+- Eskaliere neuartige, großflächige, profilierende oder sensible Nutzungen; schnelle, klare Governance verhindert private Kopien.

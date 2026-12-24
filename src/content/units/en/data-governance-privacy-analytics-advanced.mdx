@@ -7,74 +7,116 @@ objectives:
   - "Set up lineage, metadata and a data catalogue so that analyses can be traced."
   - "Design role-based access and sharing rules that follow least privilege."
   - "Assess a new analytics use of personal data and decide when to escalate to Legal or the DPO."
-  - "Balance privacy, usefulness and speed in data requests."
+  - "Judge a claim that a dataset is anonymous, and balance privacy, usefulness and speed."
 minutes: 30
 resources:
-  - wikipedia-data-governance
+  - edpb-guidelines-02-2026-anonymisation
+  - wp29-opinion-05-2014-anonymisation
+  - curia-press-release-c-413-23-p-edps-v-srb
+  - rocher-2019-reidentification-incomplete-datasets
+  - w3c-prov-overview
+  - bsi-orp4-umsetzungshinweise-2020
+  - bernardo-2024-data-governance-quality-review
   - eurlex-gdpr-regulation-2016-679
-  - wikipedia-data-protection-officer
 status: ai-draft
 sources:
-  - title: "Data governance"
-    author: "Wikipedia contributors"
-    url: https://en.wikipedia.org/wiki/Data_governance
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
-    usage: cited
   - title: "Regulation (EU) 2016/679 (General Data Protection Regulation)"
     author: "European Union"
     url: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679
     license: free-access
     licenseUrl: https://eur-lex.europa.eu/content/legal-notice/legal-notice.html
     usage: cited
-  - title: "Data protection officer"
-    author: "Wikipedia contributors"
-    url: https://en.wikipedia.org/wiki/Data_protection_officer
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
+  - title: "Guidelines 02/2026 on Anonymisation (version 1.0, public consultation draft)"
+    author: "European Data Protection Board"
+    url: https://www.edpb.europa.eu/system/files/2026-07/edpb_guidelines_202602_anonymisation_v1_en_0.pdf
+    license: free-access
+    licenseUrl: https://www.edpb.europa.eu/copyright_en
+    usage: cited
+  - title: "Opinion 05/2014 on Anonymisation Techniques (WP216)"
+    author: "Article 29 Data Protection Working Party"
+    url: https://ec.europa.eu/justice/article-29/documentation/opinion-recommendation/files/2014/wp216_en.pdf
+    license: free-access
+    licenseUrl: https://ec.europa.eu/justice/article-29/documentation/opinion-recommendation/files/2014/wp216_en.pdf
+    usage: cited
+  - title: "Press release No 107/25, Case C-413/23 P EDPS v SRB"
+    author: "Court of Justice of the European Union"
+    url: https://curia.europa.eu/jcms/jcms/p1_5127926/sv
+    license: free-access
+    licenseUrl: https://curia.europa.eu/jcms/jcms/p1_5127926/sv
+    usage: cited
+  - title: "Estimating the success of re-identifications in incomplete datasets using generative models"
+    author: "Rocher, Hendrickx, de Montjoye"
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC6650473
+    license: CC-BY-4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0/
+    usage: cited
+  - title: "PROV-Overview"
+    author: "W3C Provenance Working Group"
+    url: https://www.w3.org/TR/prov-overview/
+    license: free-access
+    licenseUrl: https://www.w3.org/copyright/document-license/
+    usage: cited
+  - title: "BSI ORP.4 Identitäts- und Berechtigungsmanagement, Umsetzungshinweise (2020)"
+    author: "Bundesamt für Sicherheit in der Informationstechnik"
+    url: https://epflicht.ulb.uni-bonn.de/download/pdf/594051
+    license: free-access
+    licenseUrl: https://epflicht.ulb.uni-bonn.de/download/pdf/594051
+    usage: cited
+  - title: "Data governance & quality management - Innovation and breakthroughs across different fields"
+    author: "Bernardo et al."
+    url: https://www.elsevier.es/doi-resolver-10.1016/j.jik.2024.100598
+    license: free-access
+    licenseUrl: https://www.elsevier.es/doi-resolver-10.1016/j.jik.2024.100598
     usage: cited
 ---
 
 ## Why this matters
 
-At advanced level you shape how a team handles data, not only how you handle your own. Good governance makes analysis faster and safer: everyone knows where data comes from, who may use it and when to stop and ask. This is topic-level guidance for the EU and Germany, not legal advice.
+At advanced level you shape how a team handles data, not only how you handle your own. Good governance makes analysis faster and safer: everyone knows where data comes from, who may use it and when to stop and ask. This is guidance on how the rules work in general, not legal advice.
 
 ## Lineage and metadata
 
-Data lineage records where data came from and which steps changed it. Metadata describes datasets: owner, meaning of columns, refresh time, sensitivity and permitted purposes. A simple data catalogue that lists this for each dataset lets reviewers trace a number back to its source and lets newcomers find out whether they may use it.
+Provenance, in the W3C's words, is information about the entities, activities and people involved in producing a piece of data, which can be used to assess its quality, reliability or trustworthiness (W3C PROV overview, 2013). Data lineage is the practical form: where data came from and which steps changed it. Metadata describes each dataset: owner, meaning of columns, refresh time, sensitivity and permitted purposes. A simple catalogue that lists this lets a reviewer trace a number to its source and tells a newcomer whether they may use it.
 
 ## Access: least privilege
 
-- Give people the minimum access needed for their role and task.
-- Prefer role-based groups over individual permissions.
-- Separate raw personal data from analysis-ready or aggregated data, and let most analysts work on the latter.
-- Review access regularly and remove it when a role changes.
+- Give people the minimum access needed for their role and task, preferably through role-based groups.
+- Separate raw personal data from analysis-ready or aggregated data; let most analysts work on the latter.
+- Review access regularly and remove it when roles change. German IT baseline guidance (BSI ORP.4, 2020 edition) treats regular review of rights and separation of duties as part of identity and access management.
 - Keep a log of who accessed sensitive datasets.
+
+## Judging a claim that data is "anonymous"
+
+The EDPB's draft guidelines on anonymisation (July 2026, for consultation, so they may change) give three questions: can records be isolated, can they be linked, can attributes be inferred? The 2014 Article 29 Working Party opinion uses the same three risks (singling out, linkability, inference). The draft says aggregate data may still relate to individuals, that the assessment depends on who may receive the data, and that it is good practice to re-assess periodically. It also treats anonymisation itself as processing of personal data, so you need a purpose and a check for that step too.
+
+Sampling does not help by itself. Rocher et al. (2019, one modelling study) rejected the idea that releasing a partial dataset gives plausible deniability.
+
+The Court of Justice judgment of 4 September 2025 (C-413/23 P) adds that identifiability can depend on the circumstances and on the person receiving the data. The same judgment held that the duty to inform people is judged from the controller's point of view when the data is collected. Treat both as reasons to ask Legal, not as a shortcut. Proposals to change the GDPR's definition of personal data in the EU's digital omnibus were still under negotiation in late 2026; the current text applies.
 
 ## Assess a new use
 
 Before a new analytics use of personal data, ask:
 
-- What is the purpose, and is it compatible with why the data was collected?
-- Which columns are truly needed (minimisation)?
-- Can the work be done with pseudonymised or aggregated data?
-- Who will see results, and could small groups be identified?
+- What is the purpose, and is it compatible with why the data was collected? Art. 6(4) lists factors for this.
+- Which columns are truly needed?
+- Can pseudonymised or aggregated data do the job?
+- Who will see results, and could small groups or combinations identify people?
 - Is the data shared outside the organisation or combined with external data?
-- Is the use novel, large-scale or about sensitive topics?
+- Is the use novel, large-scale, profiling or about sensitive topics?
 
-If the answer to the last three raises doubt, escalate. The data protection officer (DPO) advises on and monitors data protection compliance; Legal interprets what the rules mean for your case. Bring a short description of purpose, data and safeguards so they can decide quickly.
+If the last three raise doubt, escalate. The DPO advises on and monitors compliance; Legal interprets what the rules mean for your case. A data protection impact assessment (Art. 35) is required where processing is likely to result in a high risk. Bring a one-page description of purpose, data and safeguards.
 
 ## Balance privacy and speed
 
-Do not treat governance as a stop sign. Offer fast routes: pre-approved aggregated datasets, a standard request form and a named contact. If governance is slow and unclear, people will build private copies, which is the larger risk.
+Governance that is slow and unclear makes people build private copies, which is the larger risk. Offer fast routes: pre-approved aggregated datasets, a standard request form and a named contact.
 
 ## Worked example
 
-Illustration only; invented scenario. A product team wants to combine app usage logs with support tickets to predict who will cancel. The analyst lists purpose, columns and recipients, and notes that free-text tickets may contain personal details and that the plan involves profiling individual customers. Because the use is new and touches many customers, the analyst escalates to the DPO with a one-page description. Meanwhile, the team prepares a pseudonymised sample with only the needed fields, so that the approach can be tested without exposing unnecessary data.
+Illustration only; invented scenario. A product team wants to combine app usage logs with support tickets to predict who will cancel. The analyst notes that the tickets are free text, that the plan profiles individual customers and that the logs were collected to run the service. The use is new and touches many customers, so the analyst sends the DPO a one-page description. In the meantime the team prepares a pseudonymised sample with only the needed fields, keeps the key table with the data owner and tests the approach on that.
 
 ## Key takeaways
 
 - Lineage and metadata make analyses traceable and reusable.
-- Least privilege and separate raw from aggregated data reduce risk.
-- Use a checklist for new uses of personal data and escalate novel, large or sensitive cases.
-- Fast, clear governance prevents private data copies.
+- Least privilege and the separation of raw from aggregated data reduce risk.
+- A claim of "anonymous" needs a test for isolation, linkage and inference, and a re-check over time.
+- Escalate novel, large, profiling or sensitive uses; fast, clear governance prevents private copies.

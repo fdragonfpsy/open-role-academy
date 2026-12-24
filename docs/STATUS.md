@@ -1,5 +1,13 @@
 # Status
 
+## 2026-12-24 (quality agent, Thu evening) — row 32 done: data-governance-privacy-analytics
+
+- Fact-check and rewrite of 6 units (en/de, previously Wikipedia and the GDPR link only): personal data per Art. 4(1) with the EDPB test; owner/steward labelled as common practice, not GDPR terms; pseudonymisation per Art. 4(5) and EDPB 01/2025 (still personal if linkable by anyone), key-table separation; anonymity judged with the EDPB 02/2026 draft (likelihood insignificant in reality, isolation/linkage/inference, aggregates, re-assessment, anonymisation as processing) and WP216; CJEU C-413/23 P (4 Sep 2025) explained as "depends on the circumstances", explicitly not a shortcut; small-cell difference attack; re-identification evidence (Rocher 2019, one study); provenance via W3C PROV; Digital Omnibus hedged as a proposal.
+- Research base: 9 new resources (EDPB ×2, WP29, Curia press release, Rocher 2019 paper, W3C PROV, 2 German university explainers, 1 systematic review of data governance), 2 existing linked (BSI ORP.4 2020, GDPR). Many sources were read only in part (EDPB 02/2026 first ~40 %, WP216 first ~40 %, review first ~17 %); only the verbatim parts are used, and the gaps are listed in the knowledge note. The CJEU judgment text, the EDPB pseudonymisation PDF and the Parliament Legislative Train page could not be read. No video found in either language.
+- Items: 18 (all rewritten or new, scenarios and judgement at practitioner/advanced), 0 validator warnings for this competency. Human-review row added (risk: high).
+- Counts: 14 roles, 130 competencies, 728 units, 1515 items, 1114 resources.
+- Stop reason (run): one competency done after a long research pass; ledger row 33, `employee-relations-conflict`, is next.
+
 ## 2026-12-23 (quality agent, Wed evening) — row 31 done: customer-data-privacy-service
 
 - Fact-check and rewrite of 6 units (en/de): identity checks now rest on EDPB Guidelines 01/2022 v2.1 (no more data than needed, no routine ID copy, one-month period counted from receipt through a company channel and suspended while identity information is awaited, a request that reaches a service agent must be passed on); Art. 21(2)/(3) objection to direct marketing; Art. 17(3) exceptions; breach triage with Art. 4(12), 33 and 34 and the EDPB reading of "aware"; recording limited to the duty to inform on the call (EDPB SME FAQ, BayLDA 2019) plus § 201 StGB, with the legal basis left to the privacy team (no source found that states it). The wrong claim that every company has a data protection officer is replaced by "privacy contact" and the § 38 BDSG threshold.
