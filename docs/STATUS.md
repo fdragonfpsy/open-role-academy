@@ -1,5 +1,13 @@
 # Status
 
+## 2026-12-25 (quality agent, Fri evening, second slice) — row 34 done: diversity-inclusion
+
+- Fact-check and rewrite of 6 units (en/de; previously Wikipedia narration plus "no legal duties" disclaimers): AGG scope and grounds (§§ 1, 2, 5, 6, 7, 8, 10, 11), burden of proof and compensation cap (§§ 22, 15), disability duties (SGB IX §§ 154, 164, 167), EU duty of appropriate measures (Directive 2000/78/EC Art. 5), and the evidence on diversity training (a narrative review and a meta-review abstract, with their limits). No case law stated on purpose.
+- Research base: 5 new resources (SGB IX §§ 154 and 164, Commission directive page, Commission accommodation guide, Devine & Ash review), 5 existing linked. Two candidate papers were not usable (manuscript without authors/licence; abstract-only record kept as citation only). No verified video. `docs/knowledge/diversity-inclusion.md` written.
+- Items: 14 (all rewritten as scenarios or calculations, 2 new), 0 validator warnings for this competency. Human-review row added (risk: high).
+- Counts: 14 roles, 130 competencies, 728 units, 1519 items, 1138 resources.
+- Stop reason (run): two competencies done in this run; ledger row 35, `incident-request-handling`, is next.
+
 ## 2026-12-25 (quality agent, Fri evening) — row 33 done: employee-relations-conflict
 
 - Fact-check and rewrite of 6 units (en/de, previously Wikipedia narration plus a "no legal specifics" disclaimer): employee complaint rights (§§ 84, 85 BetrVG, §§ 13, 16 AGG), AGG harassment and employer duties (§§ 3, 12, 14, 15 AGG, two-month claim deadline), mediation under MediationsG §§ 2/4 and its limits for bullying, dismissal gates (§ 626 BGB, § 1 KSchG, § 102 BetrVG), works council cooperation (§§ 74, 85, 104 BetrVG), prevention via ArbSchG § 5 and evidence from two meta-analyses (with caveats). No case law stated on purpose.
