@@ -1,5 +1,13 @@
 # Status
 
+## 2026-12-25 (quality agent, Fri evening) — row 33 done: employee-relations-conflict
+
+- Fact-check and rewrite of 6 units (en/de, previously Wikipedia narration plus a "no legal specifics" disclaimer): employee complaint rights (§§ 84, 85 BetrVG, §§ 13, 16 AGG), AGG harassment and employer duties (§§ 3, 12, 14, 15 AGG, two-month claim deadline), mediation under MediationsG §§ 2/4 and its limits for bullying, dismissal gates (§ 626 BGB, § 1 KSchG, § 102 BetrVG), works council cooperation (§§ 74, 85, 104 BetrVG), prevention via ArbSchG § 5 and evidence from two meta-analyses (with caveats). No case law stated on purpose.
+- Research base: 19 new resources (14 statute pages, 3 papers, ILO news item, Acas blog), 3 existing linked. No verified video in either language. `docs/knowledge/employee-relations-conflict.md` written. § 14 AGG was read on a law-firm site only; § 1 MediationsG could not be opened (both listed for the human expert).
+- Items: 14 (all rewritten as scenarios or judgement questions, 2 new), 0 validator warnings for this competency. Human-review row added (risk: high).
+- Counts: 14 roles, 130 competencies, 728 units, 1517 items, 1133 resources.
+- Stop reason (run): one competency done after a long research pass; ledger row 34, `diversity-inclusion`, is next.
+
 ## 2026-12-24 (quality agent, Thu evening) — row 32 done: data-governance-privacy-analytics
 
 - Fact-check and rewrite of 6 units (en/de, previously Wikipedia and the GDPR link only): personal data per Art. 4(1) with the EDPB test; owner/steward labelled as common practice, not GDPR terms; pseudonymisation per Art. 4(5) and EDPB 01/2025 (still personal if linkable by anyone), key-table separation; anonymity judged with the EDPB 02/2026 draft (likelihood insignificant in reality, isolation/linkage/inference, aggregates, re-assessment, anonymisation as processing) and WP216; CJEU C-413/23 P (4 Sep 2025) explained as "depends on the circumstances", explicitly not a shortcut; small-cell difference attack; re-identification evidence (Rocher 2019, one study); provenance via W3C PROV; Digital Omnibus hedged as a proposal.
