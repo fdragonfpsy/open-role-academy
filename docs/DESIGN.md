@@ -102,7 +102,7 @@ Status: `open` · `in-progress` · `done (date, PR)`.
 |---|---|---|---|
 | D1 | Design foundation | Written direction (brief → token plan: 4–6 named colours, type families and roles, type scale, spacing, radii and elevation by hierarchy, the one signature element), checked against §2's defaults list. Self-hosted OFL font with licence. Tokens in `@theme`; header, footer and base layout moved onto tokens; mobile navigation that does not wrap awkwardly. Screenshot script and contrast check added. `docs/ASSETS.md` started. Direction summary added to §6 of this file. | done (2026-12-05, PR #149) |
 | D2 | Home page | A hero that says what this is for and has one primary action, built around the signature element. Roles shown with a Lucide icon each, the core track clearly marked, sensible order (core track, then §4.3 order) instead of alphabetical. "How it works" as a real sequence. Honest trust line. A great first view on mobile. | done (2026-12-19, PR #181) |
-| D3 | Unit reading experience | Measure 60–75 characters, a type rhythm for h2/h3, long titles handled typographically (no content change), the objectives panel restyled, distinct but calm styles for worked example, tables and key takeaways, the AI-draft label integrated. No decoration inside content. | done (2026-12-26, PR pending) |
+| D3 | Unit reading experience | Measure 60–75 characters, a type rhythm for h2/h3, long titles handled typographically (no content change), the objectives panel restyled, distinct but calm styles for worked example, tables and key takeaways, the AI-draft label integrated. No decoration inside content. | done (2026-12-26, PR #195) |
 | D4 | Quiz and mastery check | Large, clearly separated answer options; checked, correct and incorrect states with icon plus text; calm feedback; a satisfying (reduced-motion-safe) completion state; consistent styles for the learning-design elements L1–L4. | open |
 | D5 | Dashboard | An inviting empty state (an action, not a mood), the next unit prominent, progress per competency shown visually (ready for L2's mastery map), the review queue as a clear task list. | open |
 | D6 | Onboarding / start | Role choice as visual cards with icons, level choice with plain descriptions, a step indicator (this is a real sequence), placement-check framing that lowers anxiety ("no score, helps us place you"). | open |
@@ -153,8 +153,8 @@ Defined in D1 (2026-12-05). Source of truth: `@theme` in `src/styles/global.css`
 
 Newest first. One entry per run: date, slice, PR, preview URL, what changed, what you removed (Chanel rule), what was deferred.
 
-### 2026-12-26 — D3 Unit reading experience (PR pending), plus a small L2 pass
-- Preview: see the PR description (taken from the PR's Cloudflare check).
+### 2026-12-26 — D3 Unit reading experience (PR #195), plus a small L2 pass
+- Preview: https://claude-design-d3-unit-readin.open-role-academy.pages.dev (first deploy: https://bd953f53.open-role-academy.pages.dev)
 - Before: text about 105 characters per line at 16 px, objectives in a white bordered box, h2 and h3 only 3 px apart in size, long titles as one heavy block, level/minutes as a `·` string, the AI-draft chip loose under the title, resources as bordered boxes with run-in metadata.
 - Changed: see §6 "Unit page (D3)". Worked example and key takeaways wrapped at build time. L2 (the newest learning-design element): the status word chip on the mastery map no longer wraps inside narrow cards (`whitespace-nowrap`); nothing else in L2 changed (the full dashboard pass is D5).
 - Removed before shipping: the bordered box around the minutes (now plain text).
