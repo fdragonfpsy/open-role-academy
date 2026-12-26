@@ -2,23 +2,47 @@
 id: incident-request-handling-practitioner
 competency: incident-request-handling
 level: practitioner
-title: "Beyond the single ticket: escalation, mass incidents, knowledge and recurring issues"
+title: "From single tickets to the flow of work: escalation, major incidents, security reports and problems"
 objectives:
-  - Escalate in time and with complete information.
-  - Handle many related tickets through one main incident.
-  - Build knowledge-base articles and recognise recurring incidents that need root-cause analysis.
+  - Escalate by expertise and by time, with a complete handover.
+  - Run a major incident with one main ticket, clear roles and central communication.
+  - Recognise reports that are security or personal-data incidents and route them at once.
+  - Separate restoring service from removing the cause.
 minutes: 25
 resources:
+  - uol-incident-management
+  - cabinet-office-technical-incident-management
+  - google-sre-book-managing-incidents
+  - edpb-data-breaches-at-a-glance
+  - bsi-der-2-1-incident-handling
+  - wikipedia-issue-tracking-system
   - wikipedia-knowledge-base
-  - wikipedia-root-cause-analysis
   - wikipedia-incident-management-itsm
 status: ai-draft
 sources:
-  - title: "Incident management (ITSM)"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Incident_management_(ITSM)
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
+  - title: "Incident-Management (IT-Dienste, Universität Oldenburg)"
+    author: "Carl von Ossietzky Universität Oldenburg"
+    url: https://uol.de/itdienste/ueber-uns/it-service-management/incident-management
+    license: free-access
+    licenseUrl: https://uol.de/impressum
+    usage: cited
+  - title: "Technical incident management guidance (Cabinet Office Digital Handbook)"
+    author: "Cabinet Office, UK government"
+    url: https://digital-handbook.cabinetoffice.gov.uk/docs/software/technical-incident-management-guidance.html
+    license: OGL-UK-3.0
+    licenseUrl: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
+    usage: cited
+  - title: "Managing Incidents (Site Reliability Engineering, chapter 14)"
+    author: "Andrew Stribblehill, Google"
+    url: https://sre.google/sre-book/incident-response/
+    license: CC-BY-NC-ND-4.0
+    licenseUrl: https://creativecommons.org/licenses/by-nc-nd/4.0/
+    usage: cited
+  - title: "EDPB Guidelines at a glance: Personal data breaches - what to do"
+    author: "European Data Protection Board"
+    url: https://www.edpb.europa.eu/system/files/2026-10/edpb_guidelines-at-a-glance_data_breaches_en_1.pdf
+    license: free-access
+    licenseUrl: https://www.edpb.europa.eu/copyright_de
     usage: cited
   - title: "Issue tracking system"
     author: Wikipedia contributors
@@ -32,41 +56,49 @@ sources:
     license: CC-BY-SA-4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
     usage: cited
-  - title: "Root cause analysis"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Root_cause_analysis
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
-    usage: cited
 ---
 
 ## From single tickets to the flow of work
 
-At practitioner level you handle complex tickets, support colleagues and notice patterns. Four habits make the difference: escalating well, bundling related tickets, sharing knowledge and spotting recurring issues.
+At practitioner level you handle complex tickets and notice patterns: escalate well, run major incidents, recognise security reports, share knowledge and separate the workaround from the cure. This is general education; your organisation's process and legal duties decide the details.
 
-## Escalate in time — and completely
+## Escalate by expertise and by time
 
-Escalation is not a failure; late escalation is. Escalate when a ticket needs expertise or permissions you do not have, or when the **SLA target is at risk**. Hand over a complete picture: symptoms, impact, steps already tried with their results, and what you suspect. The receiving team should never have to start from zero, and the user should know who is now working on the issue.
+Escalation is not a failure; late escalation is. Service desks are usually organised in levels. In the model of the University of Oldenburg's IT services, first level registers, categorises and fixes simple faults, second level has the specialists for particular systems, and third level is typically the vendor. This is **functional escalation**: the ticket moves to people with the needed knowledge or permissions.
 
-## Mass incidents: one main ticket
+The same page names two **time triggers**: escalate when the agreed response time runs out without a first contact, or the resolution time is missed. An incident manager is the first escalation level for incidents that cannot be solved within the agreed service level.
 
-When many users report the same problem within minutes — VPN down, e-mail slow — create **one main incident**, link the user tickets to it and **communicate centrally** (status page, banner, group message). The technical team focuses on one investigation; every user still gets the resolution when the main incident is closed.
+Hand over a complete picture: symptoms, impact, steps tried with results, and your suspicion. The receiving team should not start from zero, and the user should know who is now working on the issue.
+
+## Major incidents: one main ticket, clear roles
+
+When many users report the same problem within minutes (VPN down, e-mail slow), treat it as a **major incident**: a large number of users are affected and work is disrupted. Create **one main incident**, link the user tickets to it and **communicate centrally** (status page, banner, group message). Linked users get the resolution when the main incident closes.
+
+For the highest priorities, the Cabinet Office guidance names four roles, which one person may combine in a small team: an **incident lead** who coordinates and escalates, a **communications lead**, **technical support**, and a **documenter** who keeps a time-stamped record. It requires a post-incident review for every P1 and P2 incident.
+
+Google's site reliability engineering book adds two habits. **Declare early**: declaring an incident and closing it after a quick fix beats building structure hours into a growing problem; the author's team declares, for example, when a second team is needed, customers see the outage, or an hour of focused analysis has not solved it (your thresholds may differ). **Make handovers explicit**: the outgoing lead says that the role passes on and stays until the new lead acknowledges.
+
+## Security and personal-data reports
+
+Some tickets are security or data-protection incidents: a stolen laptop with customer data, a mailbox sending phishing mails, a file sent to the wrong recipient. Recognise them and hand over at once through your organisation's route; the Cabinet Office guidance notes that cyber incidents and data breaches have separate formal reporting routes.
+
+Legal clocks can run from the moment the organisation becomes aware. Under the GDPR, a personal-data breach is to be notified to the supervisory authority without undue delay and, where feasible, within 72 hours of becoming aware, unless a risk to people is unlikely (Art. 33(1); EDPB summary). A ticket left unread for two days uses up much of that time, so note the exact time of the first report.
 
 ## Knowledge you can reuse
 
-If colleagues solve the same problem again and again from scratch, the team is wasting time. A short **knowledge-base article** — symptoms, cause if known, step-by-step solution, date of the last check — lets anyone solve it quickly and consistently. Good articles can also be offered to users as **self-service**. Link the article in tickets so it gets used and improved.
+If colleagues solve the same problem from scratch again and again, the team wastes time. A short **knowledge-base article** (symptoms, cause if known, steps, date of the last check) helps anyone solve it consistently and can serve as **self-service**. Link it in tickets.
 
 ## Recurring incidents point to problems
 
-If the same incident comes back every Monday and is "fixed" by a restart, the restart is a **workaround**, not a solution. Open a **problem record** and start a **root cause analysis**: collect data (when, where, what changed), test hypotheses and look for the cause behind the symptom. Keep restoring service with the workaround until the cause is removed.
+Incident handling restores the agreed service quickly. In the Oldenburg process description, finding and removing root causes is explicitly not part of it: that is **problem management**, where second level hands over when the cause cannot be removed. If the same incident returns every Monday and a restart "fixes" it, the restart is a **workaround**. Open a **problem record**, collect data (when, where, what changed), test hypotheses, and keep the workaround until the cause is removed.
 
 ## Worked example
 
-Over two weeks, Aylin notices eleven tickets about a scanner that loses its network connection. Each was closed with "restarted scanner". She writes a knowledge-base article with the workaround and opens a problem record. The analysis shows that the scanner's IP address conflicts with a new device. After a fixed address is assigned, the tickets stop.
+Aylin notices eleven tickets about a scanner that loses its network connection, each closed with "restarted scanner". She writes a knowledge-base article with the workaround and opens a problem record; the analysis shows an IP address conflict, and after a fixed address is assigned the tickets stop. Another day, a colleague reports a laptop with a customer list left on a train: Aylin passes it at once, with the exact time, to the security and data protection contact.
 
 ## Key takeaways
 
-- Escalate early and completely; inform the user.
-- Many identical reports → one main incident, central communication.
-- Turn repeated solutions into knowledge-base articles.
-- Recurring incidents need root-cause analysis, not endless workarounds.
+- Escalate by expertise and by time, with a complete handover.
+- Many identical reports are one major incident: one main ticket, named roles, central communication, a review afterwards.
+- Security and personal-data reports go to the defined route at once; the clock can start at awareness.
+- Turn repeated solutions into knowledge-base articles; a workaround restores service, a problem record removes the cause.

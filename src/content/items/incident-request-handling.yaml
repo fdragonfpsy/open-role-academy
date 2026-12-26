@@ -2,52 +2,100 @@ competency: incident-request-handling
 items:
   - id: irh-f-ticket-info
     level: foundation
-    difficulty: 870
-    type: multi
+    difficulty: 880
+    type: single
     stem:
-      en: "A user calls: \"My computer doesn't work.\" Which information should you record in the ticket?"
-      de: "Ein Nutzer ruft an: „Mein Computer geht nicht.“ Welche Informationen solltest du im Ticket festhalten?"
+      en: "A user calls: \"Printing is broken.\" Which ticket description would let a colleague continue the work without calling the user back?"
+      de: "Eine Person ruft an: „Drucken geht nicht.“ Welche Ticketbeschreibung lässt eine Kollegin weiterarbeiten, ohne die Person erneut anzurufen?"
     options:
-      - en: "What exactly does not work, and any error message"
-        de: "Was genau nicht funktioniert und eine eventuelle Fehlermeldung"
+      - en: "Printer error 'paper jam' since 08:30, after the toner change; four colleagues on floor 3 affected; restart tried"
+        de: "Druckerfehler „Papierstau“ seit 8:30 Uhr, nach dem Tonerwechsel; vier Kollegen im 3. Stock betroffen; Neustart versucht"
         correct: true
-      - en: "Since when the problem exists and what changed before"
-        de: "Seit wann das Problem besteht und was sich vorher geändert hat"
-        correct: true
-      - en: "Who is affected — one person or several"
-        de: "Wer betroffen ist – eine Person oder mehrere"
-        correct: true
-      - en: "The user's private opinion about the IT department"
-        de: "Die private Meinung des Nutzers über die IT-Abteilung"
+      - en: "Printer defective, user asks for quick help because an important print job is waiting for the meeting"
+        de: "Drucker defekt, Person bittet um schnelle Hilfe, weil ein wichtiger Ausdruck für die Besprechung wartet"
+        correct: false
+      - en: "Printing problem reported by phone at 08:45, see the call notes of the first-level colleague for details"
+        de: "Druckproblem telefonisch um 8:45 Uhr gemeldet, Details stehen in den Gesprächsnotizen des First Levels"
+        correct: false
+      - en: "User cannot print since this morning and says that the IT department is slow to react to such cases, which annoys the whole team"
+        de: "Person kann seit heute Morgen nicht drucken und sagt, die IT-Abteilung reagiere auf solche Fälle langsam, was das ganze Team ärgert"
         correct: false
     explanation:
-      en: "A good ticket lets anyone continue the work without calling the user again: symptom and error message, time and recent changes, scope of impact, and contact details."
-      de: "Ein gutes Ticket ermöglicht es allen, ohne erneuten Anruf weiterzuarbeiten: Symptom und Fehlermeldung, Zeitpunkt und letzte Änderungen, Ausmaß der Betroffenheit sowie Kontaktdaten."
+      en: "A useful description names the symptom and error message, the time and the change before it, the scope and what was tried. The other descriptions record urgency, a pointer to other notes, or an opinion, but not the facts the next person needs."
+      de: "Eine brauchbare Beschreibung nennt Symptom und Fehlermeldung, Zeitpunkt und vorherige Änderung, Umfang und bisherige Versuche. Die anderen Beschreibungen halten Dringlichkeit, einen Verweis auf andere Notizen oder eine Meinung fest, aber nicht die Fakten, die die nächste Person braucht."
     source: https://en.wikipedia.org/wiki/Issue_tracking_system
+  - id: irh-f-incident-or-request
+    level: foundation
+    difficulty: 900
+    type: single
+    stem:
+      en: "Four messages arrive at the service desk. Which one is a service request rather than an incident?"
+      de: "Beim Service Desk gehen vier Nachrichten ein. Welche ist eine Serviceanfrage und keine Störung?"
+    options:
+      - en: "A team lead asks for a shared drive for the new project team"
+        de: "Eine Teamleiterin bittet um ein Gruppenlaufwerk für das neue Projektteam"
+        correct: true
+      - en: "The shared drive shows 'access denied' for the whole team since this morning"
+        de: "Das Gruppenlaufwerk zeigt seit heute Morgen für das ganze Team „Zugriff verweigert“"
+        correct: false
+      - en: "A laptop battery lasts only 30 minutes since last week's update"
+        de: "Der Akku eines Laptops hält seit dem Update der letzten Woche nur noch 30 Minuten"
+        correct: false
+      - en: "E-mails to external addresses arrive with a delay of 20 minutes"
+        de: "E-Mails an externe Adressen kommen mit 20 Minuten Verzögerung an"
+        correct: false
+    explanation:
+      en: "An incident is an unplanned interruption of an IT service or a reduction in its quality. A request for something new, such as a shared drive, is a service request and follows request fulfilment. The other three describe services that stopped working or got worse."
+      de: "Ein Incident ist eine ungeplante Unterbrechung eines IT-Services oder die Reduktion seiner Qualität. Die Bitte um etwas Neues, etwa ein Gruppenlaufwerk, ist eine Serviceanfrage und folgt dem Request Fulfilment. Die anderen drei beschreiben Services, die ausgefallen sind oder schlechter wurden."
+    source: https://uol.de/itdienste/ueber-uns/it-service-management/incident-management
   - id: irh-f-priority
     level: foundation
     difficulty: 930
     type: single
     stem:
-      en: "Two incidents arrive at the same time: (A) the CEO's mouse is broken, (B) the order system is down for the whole sales team. Using the common approach of prioritising by impact and urgency, which comes first?"
-      de: "Zwei Störungen kommen gleichzeitig: (A) Die Maus der Geschäftsführerin ist defekt, (B) das Bestellsystem ist für den gesamten Vertrieb ausgefallen. Nach dem gängigen Vorgehen, nach Auswirkung und Dringlichkeit zu priorisieren – was kommt zuerst?"
+      en: "Your priority matrix has no special rule for executives. Two incidents arrive at the same time: (A) the CEO's mouse is broken and a spare is on the shelf; (B) the order system is down for the whole sales team on a trading day. Which comes first?"
+      de: "Deine Prioritätenmatrix hat keine Sonderregel für Führungskräfte. Zwei Störungen kommen gleichzeitig: (A) Die Maus der Geschäftsführerin ist defekt, ein Ersatzgerät liegt im Regal; (B) das Bestellsystem ist an einem Handelstag für den gesamten Vertrieb ausgefallen. Was kommt zuerst?"
     options:
-      - en: "B — many users and a business-critical process are affected"
-        de: "B – viele Nutzende und ein geschäftskritischer Prozess sind betroffen"
+      - en: "B, because many users and a business-critical process are affected"
+        de: "B, weil viele Nutzende und ein geschäftskritischer Prozess betroffen sind"
         correct: true
-      - en: "A — because of the person's position"
-        de: "A – wegen der Position der Person"
+      - en: "A, because the person has the highest position in the company and expects it"
+        de: "A, weil die Person die höchste Position im Unternehmen hat"
         correct: false
-      - en: "Whichever ticket was created first, regardless of impact"
-        de: "Das Ticket, das zuerst angelegt wurde, unabhängig von der Auswirkung und der Anzahl betroffener Personen"
+      - en: "The one that was logged first, whatever its impact or urgency"
+        de: "Die Störung, die zuerst erfasst wurde, unabhängig von Auswirkung und Dringlichkeit"
         correct: false
-      - en: "Both wait until the end of the day"
-        de: "Beide warten bis zum Ende des Tages"
+      - en: "Neither, both are handled in the evening when the calls stop"
+        de: "Keine von beiden, beide werden abends bearbeitet, wenn die Anrufe aufhören"
         correct: false
     explanation:
-      en: "Priority is usually derived from impact (how many users, how critical the service) and urgency (how quickly harm occurs). A business-critical outage for a whole team outranks a single broken mouse — which can still be handled quickly with a spare."
-      de: "Die Priorität ergibt sich meist aus Auswirkung (wie viele Nutzende, wie kritisch der Service) und Dringlichkeit (wie schnell Schaden entsteht). Ein geschäftskritischer Ausfall für ein ganzes Team geht einer einzelnen defekten Maus vor – die sich trotzdem schnell mit einem Ersatzgerät lösen lässt."
-    source: https://en.wikipedia.org/wiki/Incident_management_(ITSM)
+      en: "Priority is derived from impact (how many people, which function, whether sensitive data is at risk) and urgency (how soon harm becomes serious). Some organisations deliberately list senior staff as an impact factor; if yours does not, a single broken mouse with a spare available ranks far below a team-wide outage."
+      de: "Die Priorität ergibt sich aus Auswirkung (wie viele Personen, welche Funktion, sind sensible Daten gefährdet) und Dringlichkeit (wie schnell der Schaden ernst wird). Manche Organisationen führen leitende Beschäftigte bewusst als Auswirkungsfaktor; wenn deine das nicht tut, rangiert eine einzelne defekte Maus mit verfügbarem Ersatz weit hinter einem Ausfall für ein ganzes Team."
+    source: https://digital-handbook.cabinetoffice.gov.uk/docs/software/technical-incident-management-guidance.html
+  - id: irh-f-urgency-impact
+    level: foundation
+    difficulty: 1000
+    type: single
+    stem:
+      en: "A bug in a reporting tool used by 300 people produces wrong totals, but the report is only needed for the year-end closing in six months. How do you rate it?"
+      de: "Ein Fehler in einem Berichtswerkzeug, das 300 Personen nutzen, erzeugt falsche Summen, der Bericht wird aber erst für den Jahresabschluss in sechs Monaten gebraucht. Wie stufst du ihn ein?"
+    options:
+      - en: "High impact but low urgency: log it, plan the fix before year end"
+        de: "Hohe Auswirkung, aber geringe Dringlichkeit: erfassen und die Behebung vor dem Jahresende einplanen"
+        correct: true
+      - en: "High impact and high urgency: treat it like an outage today"
+        de: "Hohe Auswirkung und hohe Dringlichkeit: wie einen Ausfall noch heute behandeln"
+        correct: false
+      - en: "Low impact and low urgency: nobody is blocked right now, so no ticket is needed"
+        de: "Geringe Auswirkung und geringe Dringlichkeit: im Moment ist niemand blockiert, also ist kein Ticket nötig"
+        correct: false
+      - en: "Low impact but high urgency: the wrong numbers are visible"
+        de: "Geringe Auswirkung, aber hohe Dringlichkeit: die falschen Zahlen sind sichtbar"
+        correct: false
+    explanation:
+      en: "Impact looks at how many people and processes are affected (300 users); urgency looks at how soon the organisation is significantly harmed. With six months left, urgency is low, but the problem must not be forgotten because the impact is high."
+      de: "Die Auswirkung betrachtet, wie viele Personen und Prozesse betroffen sind (300 Nutzende); die Dringlichkeit, wie bald die Organisation spürbar geschädigt wird. Bei sechs Monaten Frist ist die Dringlichkeit gering, das Problem darf aber wegen der hohen Auswirkung nicht vergessen werden."
+    source: https://www.bu.edu/tech/about/service/incident-management/managing-tickets/priority-matrix
   - id: irh-f-inform-user
     level: foundation
     difficulty: 990
@@ -56,70 +104,94 @@ items:
       en: "You cannot solve a ticket today because a spare part is missing. What should you do?"
       de: "Du kannst ein Ticket heute nicht lösen, weil ein Ersatzteil fehlt. Was solltest du tun?"
     options:
-      - en: "Tell the user the reason and expected date, offer a workaround if possible, and note it in the ticket"
-        de: "Der Person den Grund und den voraussichtlichen Termin nennen, wenn möglich einen Workaround anbieten und es im Ticket vermerken"
+      - en: "Tell the user the reason and expected date, offer a workaround and note it in the ticket"
+        de: "Der Person Grund und voraussichtlichen Termin nennen, einen Workaround anbieten und es im Ticket vermerken"
         correct: true
-      - en: "Say nothing until the part arrives, so that the user is not disturbed by news that may change again"
-        de: "Nichts sagen, bis das Teil eintrifft, damit die Person nicht durch Neuigkeiten gestört wird, die sich wieder ändern können"
+      - en: "Say nothing until the part arrives, so that the user is not disturbed by news that may change"
+        de: "Nichts sagen, bis das Teil eintrifft, damit die Person nicht durch Neuigkeiten gestört wird, die sich ändern können"
         correct: false
-      - en: "Close the ticket and ask the user to open a new one when the part has arrived and work can continue"
-        de: "Das Ticket schließen und die Person bitten, ein neues zu öffnen, sobald das Teil da ist und weitergearbeitet werden kann"
+      - en: "Close the ticket and ask the user to open a new one when the part has arrived"
+        de: "Das Ticket schließen und die Person bitten, ein neues zu öffnen, sobald das Teil da ist"
         correct: false
-      - en: "Set the ticket to \"solved\" so that the SLA is met, and reopen it once the missing part is delivered"
-        de: "Das Ticket auf „gelöst“ setzen, damit das SLA erfüllt ist, und es wieder öffnen, sobald das fehlende Teil geliefert wurde"
+      - en: "Set the ticket to 'solved' to meet the target and reopen it once the part is delivered"
+        de: "Das Ticket auf „gelöst“ setzen, um die Zielzeit zu halten, und es nach der Lieferung wieder öffnen"
         correct: false
     explanation:
-      en: "Users can live with delays if they know why and when. Proactive updates and workarounds reduce frustration and follow-up calls; closing or faking the status hides the real situation."
-      de: "Nutzende können mit Verzögerungen leben, wenn sie wissen, warum und bis wann. Proaktive Updates und Workarounds verringern Frust und Rückfragen; Tickets zu schließen oder den Status zu fälschen verschleiert die tatsächliche Lage."
+      en: "Users can live with delays if they know why and until when. A proactive update with a workaround and a note in the ticket keeps the record true; closing the ticket or faking the status hides the real situation and distorts the statistics."
+      de: "Nutzende können mit Verzögerungen leben, wenn sie wissen, warum und bis wann. Ein proaktives Update mit Workaround und ein Vermerk im Ticket halten die Akte wahr; das Ticket zu schließen oder den Status zu fälschen verschleiert die Lage und verzerrt die Statistik."
     source: https://en.wikipedia.org/wiki/Issue_tracking_system
   - id: irh-f-closing
     level: foundation
     difficulty: 1040
     type: single
     stem:
-      en: "When is the right moment to close an incident ticket?"
-      de: "Wann ist der richtige Zeitpunkt, ein Incident-Ticket zu schließen?"
+      en: "An e-mail fault is fixed and the user confirms that mail works again. Which closing note helps the next colleague most?"
+      de: "Eine E-Mail-Störung ist behoben, und die Person bestätigt, dass Mail wieder funktioniert. Welcher Abschlussvermerk hilft der nächsten Kollegin am meisten?"
     options:
-      - en: "When the service works again, the user has confirmed it (or a set period has passed) and the fix is documented"
-        de: "Wenn der Service wieder funktioniert, die Person es bestätigt hat (oder eine festgelegte Frist verstrichen ist) und die Lösung dokumentiert ist"
+      - en: "Cause: corrupted Outlook profile. Fix: profile recreated. User confirmed at 14:10."
+        de: "Ursache: beschädigtes Outlook-Profil. Lösung: Profil neu angelegt. Bestätigung der Person um 14:10 Uhr."
         correct: true
-      - en: "As soon as you have sent your first reply, because the user now knows that the ticket has been seen"
-        de: "Sobald du die erste Antwort gesendet hast, weil die Person nun weiß, dass das Ticket gesehen wurde"
+      - en: "Solved. User is satisfied and the ticket can be closed now to keep the queue short."
+        de: "Gelöst. Person ist zufrieden, und das Ticket kann jetzt geschlossen werden, damit die Warteschlange kurz bleibt."
         correct: false
-      - en: "When the ticket is older than a week, because old tickets distort the statistics of the whole team"
-        de: "Wenn das Ticket älter als eine Woche ist, weil alte Tickets die Statistik des gesamten Teams verzerren"
+      - en: "Fixed by the second-level colleague after some tries; details were discussed by phone."
+        de: "Vom Second Level nach einigen Versuchen behoben; die Einzelheiten wurden telefonisch besprochen."
         correct: false
-      - en: "When you believe that the problem might be solved, because the user can always open a new ticket later"
-        de: "Wenn du glaubst, dass das Problem gelöst sein könnte, weil die Person später jederzeit ein neues Ticket öffnen kann und das Ticket dadurch aus deiner Warteschlange verschwindet, was die Übersicht verbessert"
+      - en: "Problem went away by itself after a restart, so no further action is planned or needed."
+        de: "Problem war nach einem Neustart von selbst verschwunden, daher ist keine weitere Maßnahme geplant oder nötig."
         correct: false
     explanation:
-      en: "A clean closure confirms that service is restored and records what fixed it. The documented resolution helps colleagues with similar incidents later."
-      de: "Ein sauberer Abschluss bestätigt, dass der Service wiederhergestellt ist, und hält fest, was geholfen hat. Die dokumentierte Lösung hilft Kolleginnen und Kollegen später bei ähnlichen Störungen."
-    source: https://en.wikipedia.org/wiki/Incident_management_(ITSM)
+      en: "The closing note should record what fixed the problem and that the user confirmed it, so that the next person with the same symptom can reuse it. Notes that only say 'solved' or point to a phone call lose the knowledge."
+      de: "Der Abschlussvermerk soll festhalten, was das Problem behoben hat und dass die Person es bestätigt hat, damit die nächste Person mit demselben Symptom ihn nutzen kann. Vermerke, die nur „gelöst“ sagen oder auf ein Telefonat verweisen, verlieren das Wissen."
+    source: https://digital-handbook.cabinetoffice.gov.uk/docs/software/technical-incident-management-guidance.html
+  - id: irh-f-security-report
+    level: foundation
+    difficulty: 1030
+    type: single
+    stem:
+      en: "A user says: \"I clicked a link in an e-mail and typed my password on the page that opened.\" Nothing looks wrong on the screen. What do you do?"
+      de: "Eine Person sagt: „Ich habe in einer E-Mail einen Link angeklickt und auf der geöffneten Seite mein Passwort eingegeben.“ Auf dem Bildschirm sieht alles normal aus. Was tust du?"
+    options:
+      - en: "Record the exact time and facts and hand the report to the security contact at once"
+        de: "Genaue Uhrzeit und Fakten festhalten und die Meldung sofort an die Ansprechperson für Sicherheit übergeben"
+        correct: true
+      - en: "Log it as a password reset request and handle it in the normal queue order"
+        de: "Es als Anfrage zum Zurücksetzen des Passworts erfassen und in der normalen Reihenfolge bearbeiten"
+        correct: false
+      - en: "Tell the user not to worry, since nothing visible has happened on the screen"
+        de: "Der Person sagen, sie solle sich keine Sorgen machen, da auf dem Bildschirm nichts passiert ist"
+        correct: false
+      - en: "Investigate on your own for a few hours and involve security only if you find something"
+        de: "Einige Stunden allein untersuchen und die Sicherheit nur einbeziehen, wenn du etwas findest"
+        correct: false
+    explanation:
+      en: "A possible credential theft is a security incident, not an ordinary ticket. Cyber incidents have their own reporting route, and the time of the first report can matter later. The desk recognises, records and escalates; the security function decides what else is needed."
+      de: "Ein möglicher Zugangsdatendiebstahl ist ein Sicherheitsvorfall und kein normales Ticket. Cyber-Vorfälle haben einen eigenen Meldeweg, und der Zeitpunkt der Erstmeldung kann später wichtig sein. Der Service Desk erkennt, dokumentiert und eskaliert; die Sicherheitsfunktion entscheidet über das Weitere."
+    source: https://digital-handbook.cabinetoffice.gov.uk/docs/software/technical-incident-management-guidance.html
   - id: irh-p-escalation
     level: practitioner
     difficulty: 1170
     type: single
     stem:
-      en: "You have worked on an incident for 30 minutes without progress; it needs database expertise, and the SLA resolution time is at risk. What do you do?"
-      de: "Du arbeitest seit 30 Minuten ohne Fortschritt an einer Störung; sie braucht Datenbankwissen, und die SLA-Lösungszeit ist gefährdet. Was tust du?"
+      en: "The agreed resolution time for an incident is four hours. After three hours, second level still has no cause and needs the vendor. What is the best step?"
+      de: "Die vereinbarte Lösungszeit für eine Störung beträgt vier Stunden. Nach drei Stunden hat der Second Level noch keine Ursache und braucht den Hersteller. Was ist der beste Schritt?"
     options:
-      - en: "Escalate to the database team with a complete ticket (symptoms, steps tried, impact) and inform the user"
-        de: "Mit einem vollständigen Ticket (Symptome, bisherige Schritte, Auswirkung) an das Datenbankteam eskalieren und die Person informieren"
+      - en: "Bring in the vendor and incident manager now, pass on full notes and update the user"
+        de: "Hersteller und Incident Manager jetzt einbeziehen, Notizen übergeben, die Person informieren"
         correct: true
-      - en: "Keep trying alone for the rest of the day, so that the team sees that the first-line staff can solve things"
-        de: "Den Rest des Tages allein weiterprobieren, damit das Team sieht, dass der First Level Dinge lösen kann"
+      - en: "Keep trying for the last hour, then involve the vendor once the target has been missed"
+        de: "Die letzte Stunde weiter probieren und den Hersteller erst hinzuziehen, wenn die Zielzeit verfehlt ist"
         correct: false
-      - en: "Forward the ticket to the database team right away without notes, since the specialists will ask what they need"
-        de: "Das Ticket sofort ohne Notizen an das Datenbankteam weiterleiten, da die Fachleute nachfragen, was sie brauchen"
+      - en: "Ask the user to contact the vendor and to report back whenever there is news"
+        de: "Die Person bitten, den Hersteller selbst zu kontaktieren und sich bei Neuigkeiten zu melden"
         correct: false
-      - en: "Ask the user to contact the database team directly, since they can describe the symptoms best themselves"
-        de: "Die Person bitten, das Datenbankteam direkt zu kontaktieren, da sie die Symptome selbst am besten beschreiben kann, und das Ticket erst wieder anzufassen, wenn sich dort jemand meldet"
+      - en: "Lower the priority so that the resolution time becomes longer and the target is met"
+        de: "Die Priorität senken, damit die Lösungszeit länger wird und die Zielzeit eingehalten ist"
         correct: false
     explanation:
-      en: "Timely escalation with complete information is part of good incident handling. It prevents SLA breaches and avoids that the next team starts from zero."
-      de: "Rechtzeitiges Eskalieren mit vollständigen Informationen gehört zu guter Störungsbearbeitung. Es verhindert SLA-Verletzungen und vermeidet, dass das nächste Team bei null anfängt."
-    source: https://en.wikipedia.org/wiki/Incident_management_(ITSM)
+      en: "Escalation has a time trigger as well as a knowledge trigger: when the resolution time is at risk, the next level and the incident manager must hear about it early, with complete notes. Waiting until the target is missed, pushing work to the user or lowering the priority to hit the target does not help the user."
+      de: "Eskalation hat neben dem Wissensauslöser auch einen Zeitauslöser: Ist die Lösungszeit gefährdet, müssen die nächste Stufe und der Incident Manager früh davon erfahren, mit vollständigen Notizen. Zu warten, bis die Zielzeit verfehlt ist, Arbeit auf die Person abzuwälzen oder die Priorität zu senken, um die Zielzeit zu treffen, hilft der Person nicht."
+    source: https://uol.de/itdienste/ueber-uns/it-service-management/incident-management
   - id: irh-p-mass-incident
     level: practitioner
     difficulty: 1230
@@ -128,163 +200,259 @@ items:
       en: "Within ten minutes, 25 users report that they cannot connect to the VPN. How should the service desk handle the tickets?"
       de: "Innerhalb von zehn Minuten melden 25 Nutzende, dass sie sich nicht mit dem VPN verbinden können. Wie sollte der Service Desk die Tickets behandeln?"
     options:
-      - en: "Create one main incident, link the user tickets to it and inform all affected users centrally"
-        de: "Einen Hauptincident anlegen, die Nutzertickets damit verknüpfen und alle Betroffenen zentral informieren"
+      - en: "Create one main incident, link the user tickets to it and inform affected users centrally"
+        de: "Einen Hauptincident anlegen, die Nutzertickets damit verknüpfen und die Betroffenen zentral informieren"
         correct: true
-      - en: "Work on all 25 tickets separately and in parallel, so that every user receives an individual answer"
-        de: "Alle 25 Tickets getrennt und parallel bearbeiten, damit jede Person eine individuelle Antwort erhält"
+      - en: "Work on the 25 tickets separately and in parallel, so that every user gets an individual answer"
+        de: "Die 25 Tickets getrennt und parallel bearbeiten, damit jede Person eine individuelle Antwort bekommt"
         correct: false
-      - en: "Delete the duplicate tickets without telling the users, so that the queue and the statistics stay clean"
-        de: "Die doppelten Tickets löschen, ohne die Nutzenden zu informieren, damit Warteschlange und Statistik sauber bleiben"
+      - en: "Delete the duplicate tickets and tell nobody, so that queue and statistics stay clean"
+        de: "Die doppelten Tickets löschen und niemandem etwas sagen, damit Warteschlange und Statistik sauber bleiben"
         correct: false
-      - en: "Wait until the calls stop and handle the VPN tickets afterwards, since a mass fault usually fixes itself"
-        de: "Abwarten, bis die Anrufe aufhören, und die VPN-Tickets danach bearbeiten, da sich ein Massenfehler meist von selbst löst"
+      - en: "Wait until the calls stop and handle the VPN tickets afterwards, since mass faults often fix themselves"
+        de: "Abwarten, bis die Anrufe aufhören, und die VPN-Tickets danach bearbeiten, da sich Massenstörungen oft von selbst lösen"
         correct: false
     explanation:
-      en: "Linking related tickets to one main incident focuses the technical work, keeps communication consistent and still lets every user receive the resolution."
-      de: "Zusammengehörige Tickets mit einem Haupt-Incident zu verknüpfen bündelt die technische Arbeit, hält die Kommunikation einheitlich und sorgt trotzdem dafür, dass alle Nutzenden die Lösung erhalten."
-    source: https://en.wikipedia.org/wiki/Issue_tracking_system
-  - id: irh-p-knowledge
+      en: "A large number of affected users makes this a major incident. One main ticket focuses the technical work, keeps communication consistent and lets every linked user receive the resolution when it closes."
+      de: "Viele betroffene Nutzende machen daraus einen Major Incident. Ein Hauptticket bündelt die technische Arbeit, hält die Kommunikation einheitlich und sorgt dafür, dass alle verknüpften Personen die Lösung erhalten, wenn es geschlossen wird."
+    source: https://uol.de/itdienste/ueber-uns/it-service-management/incident-management
+  - id: irh-p-roles
     level: practitioner
     difficulty: 1280
     type: single
     stem:
-      en: "The same printer-driver problem is solved by different colleagues again and again, each time from scratch. What helps most?"
-      de: "Dasselbe Druckertreiber-Problem wird immer wieder von verschiedenen Kolleginnen und Kollegen gelöst, jedes Mal von vorn. Was hilft am meisten?"
+      en: "During a P1 outage, the one technician who is diagnosing the fault also writes a status update every few minutes and keeps losing focus. Which change fits the role guidance for high-priority incidents?"
+      de: "Bei einem P1-Ausfall schreibt die einzige Technikerin, die den Fehler analysiert, zusätzlich alle paar Minuten ein Status-Update und verliert immer wieder den Faden. Welche Änderung passt zur Rollenempfehlung für hochpriore Störungen?"
     options:
-      - en: "Write a short knowledge-base article with symptoms and solution and link it in future tickets"
-        de: "Einen kurzen Wissensartikel mit Symptomen und Lösung schreiben und in künftigen Tickets verlinken"
+      - en: "Name a separate communications lead and a documenter, so the technician can diagnose"
+        de: "Kommunikation und Dokumentation an andere geben, damit die Technikerin analysieren kann"
         correct: true
-      - en: "Rely on the most experienced colleague, who remembers the fix and can pass it on whenever it is needed"
-        de: "Sich auf die erfahrenste Kollegin verlassen, die die Lösung kennt und sie bei Bedarf weitergeben kann"
+      - en: "Stop sending status updates until the fault is fixed, then send one summary"
+        de: "Keine Status-Updates mehr senden, bis die Störung behoben ist, und dann eine Zusammenfassung schicken"
         correct: false
-      - en: "Send an e-mail with the fix to the whole team once, so that everybody has it in their own mailbox"
-        de: "Einmalig eine E-Mail mit der Lösung an das ganze Team senden, damit alle sie im eigenen Postfach haben"
+      - en: "Let the technician decide in each case whether the next update is worth the interruption"
+        de: "Die Technikerin jeweils selbst entscheiden lassen, ob sich das nächste Update die Unterbrechung lohnt"
         correct: false
-      - en: "Ask the vendor to change the driver and stop supporting this printer model until the update is released"
-        de: "Den Hersteller bitten, den Treiber zu ändern, und dieses Druckermodell bis zum Update nicht mehr unterstützen"
+      - en: "Hand the whole incident to a manager who is not familiar with the affected system"
+        de: "Die gesamte Störung an eine Führungskraft übergeben, die das betroffene System nicht kennt"
         correct: false
     explanation:
-      en: "A knowledge base stores reusable solutions so the whole team — and sometimes users via self-service — can solve known issues quickly and consistently."
-      de: "Eine Wissensdatenbank speichert wiederverwendbare Lösungen, damit das ganze Team – und teils die Nutzenden per Self-Service – bekannte Probleme schnell und einheitlich lösen kann."
+      en: "The guidance names an incident lead, a communications lead, technical support and a documenter; in a small team one person may hold several roles, but diagnosis and communication compete for attention in a major outage. Silence or an unfamiliar manager does not fix that."
+      de: "Die Empfehlung nennt Incident-Leitung, Kommunikationsleitung, technische Unterstützung und Dokumentation; in einem kleinen Team kann eine Person mehrere Rollen haben, doch Analyse und Kommunikation konkurrieren bei einem Großausfall um Aufmerksamkeit. Schweigen oder eine Führungskraft ohne Systemkenntnis löst das nicht."
+    source: https://digital-handbook.cabinetoffice.gov.uk/docs/software/technical-incident-management-guidance.html
+  - id: irh-p-security-route
+    level: practitioner
+    difficulty: 1260
+    type: single
+    stem:
+      en: "On Friday at 16:00 a ticket says that a laptop with unencrypted customer data was left on a train. It is first read on Monday at 09:00. What should the desk do with such a report?"
+      de: "Am Freitag um 16:00 Uhr steht in einem Ticket, dass ein Laptop mit unverschlüsselten Kundendaten im Zug liegen geblieben ist. Es wird erst am Montag um 9:00 Uhr gelesen. Was sollte der Service Desk mit so einer Meldung tun?"
+    options:
+      - en: "Route it at once to the data protection or security contact and record the report's exact time"
+        de: "Sie sofort an die Ansprechperson für Datenschutz oder Sicherheit weiterleiten und die genaue Uhrzeit der Meldung festhalten"
+        correct: true
+      - en: "Wait a few days to see whether the laptop is returned before telling anyone"
+        de: "Ein paar Tage abwarten, ob der Laptop zurückgegeben wird, bevor jemand informiert wird"
+        correct: false
+      - en: "Decide yourself that no notification is needed, since the device is probably lost for good"
+        de: "Selbst entscheiden, dass keine Meldung nötig ist, weil das Gerät vermutlich endgültig verloren ist"
+        correct: false
+      - en: "Send a notification to the supervisory authority yourself in the name of the company"
+        de: "Selbst im Namen des Unternehmens eine Meldung an die Aufsichtsbehörde senden"
+        correct: false
+    explanation:
+      en: "Under the GDPR, a personal-data breach is to be notified without undue delay and, where feasible, within 72 hours of becoming aware, unless it is unlikely to result in a risk (Art. 33(1)). Whether and what to notify is decided by the responsible people. The desk's task is to recognise the report, route it without delay and keep the timeline accurate. A ticket that waits over a weekend wastes time."
+      de: "Nach der DSGVO ist eine Verletzung des Schutzes personenbezogener Daten unverzüglich und möglichst binnen 72 Stunden nach Bekanntwerden zu melden, es sei denn, sie führt voraussichtlich nicht zu einem Risiko (Art. 33 Abs. 1). Ob und was gemeldet wird, entscheiden die Verantwortlichen. Aufgabe des Service Desks ist, die Meldung zu erkennen, sofort weiterzuleiten und den Zeitverlauf genau festzuhalten. Ein Ticket, das über ein Wochenende liegt, vergeudet Zeit."
+    source: https://www.edpb.europa.eu/system/files/2026-10/edpb_guidelines-at-a-glance_data_breaches_en_1.pdf
+  - id: irh-p-knowledge
+    level: practitioner
+    difficulty: 1250
+    type: single
+    stem:
+      en: "Nine tickets this month ask how to connect the new meeting-room display, and each was answered by phone from memory. What is the most useful next step?"
+      de: "Neun Tickets in diesem Monat fragen, wie man das neue Display im Besprechungsraum anschließt, und jedes wurde aus dem Gedächtnis telefonisch beantwortet. Was ist der nützlichste nächste Schritt?"
+    options:
+      - en: "Write a short knowledge article with steps and check date, and link it in tickets"
+        de: "Einen kurzen Wissensartikel mit Schritten und Prüfdatum schreiben und in Tickets verlinken"
+        correct: true
+      - en: "Remind colleagues to remember the steps, because repeating them builds expertise"
+        de: "Die Kolleginnen erinnern, sich die Schritte zu merken, weil Wiederholung Fachwissen aufbaut"
+        correct: false
+      - en: "Open a problem record, because each repeated question shows a defect in the display"
+        de: "Einen Problemdatensatz eröffnen, weil jede wiederholte Frage einen Defekt des Displays zeigt"
+        correct: false
+      - en: "Stop answering such questions and tell users to read the manufacturer's manual"
+        de: "Solche Fragen nicht mehr beantworten und auf die Anleitung des Herstellers verweisen"
+        correct: false
+    explanation:
+      en: "A repeated question with a known answer is a case for a knowledge article that anyone can reuse and that can also serve as self-service. A problem record fits recurring faults whose cause is unknown, not questions about how to do something."
+      de: "Eine wiederholte Frage mit bekannter Antwort ist ein Fall für einen Wissensartikel, den alle nutzen können und der auch als Selbsthilfe dient. Ein Problemdatensatz passt zu wiederkehrenden Störungen mit unbekannter Ursache, nicht zu Fragen, wie etwas geht."
     source: https://en.wikipedia.org/wiki/Knowledge_base
   - id: irh-p-recurring
     level: practitioner
     difficulty: 1330
     type: single
     stem:
-      en: "The same incident occurs every Monday morning and is always fixed by a restart. What is the professional next step?"
-      de: "Dieselbe Störung tritt jeden Montagmorgen auf und wird immer durch einen Neustart behoben. Was ist der professionelle nächste Schritt?"
+      en: "Every Monday the file server share becomes unreachable and a restart fixes it. It has happened six times. What is the right approach?"
+      de: "Jeden Montag ist das Share auf dem Dateiserver nicht erreichbar, und ein Neustart behebt es. Das ist sechsmal vorgekommen. Was ist das richtige Vorgehen?"
     options:
-      - en: "Open a problem record to analyse the root cause, while continuing to restore service with the workaround"
-        de: "Einen Problem-Datensatz zur Ursachenanalyse anlegen und den Service weiterhin mit dem Workaround wiederherstellen"
+      - en: "Keep the restart as a documented workaround and open a problem record"
+        de: "Neustart als dokumentierten Workaround beibehalten und Problemdatensatz eröffnen"
         correct: true
-      - en: "Keep restarting every Monday, since the restart works reliably and a deeper analysis would cost more time"
-        de: "Jeden Montag weiter neu starten, da der Neustart zuverlässig funktioniert und eine tiefere Analyse mehr Zeit kostet"
+      - en: "Stop restarting until the cause is known, so that the pattern becomes visible"
+        de: "Nicht mehr neu starten, bis die Ursache bekannt ist, damit das Muster sichtbar wird"
         correct: false
-      - en: "Schedule an automatic restart every night and do not mention it, so that the incident never appears again"
-        de: "Einen automatischen nächtlichen Neustart einrichten und nichts davon erwähnen, damit der Incident nie wieder auftritt"
+      - en: "Treat each Monday as a new incident and close it once the restart has worked"
+        de: "Jeden Montag als neuen Incident behandeln und schließen, sobald der Neustart gewirkt hat"
         correct: false
-      - en: "Ask users to wait for the system to warm up on Monday mornings, because that is how it has always behaved"
-        de: "Die Nutzenden bitten, montags morgens zu warten, bis das System warmgelaufen ist, weil es sich schon immer so verhält"
+      - en: "Agree a longer resolution time for Mondays, so that the target is no longer missed"
+        de: "Für Montage eine längere Lösungszeit vereinbaren, damit die Zielzeit nicht mehr verfehlt wird"
         correct: false
     explanation:
-      en: "Recurring incidents point to an underlying problem. Root cause analysis aims to remove the cause, while the workaround limits the impact in the meantime."
-      de: "Wiederkehrende Störungen deuten auf ein zugrunde liegendes Problem hin. Die Ursachenanalyse soll die Ursache beseitigen; der Workaround begrenzt bis dahin die Auswirkungen."
-    source: https://en.wikipedia.org/wiki/Root_cause_analysis
+      en: "Incident handling restores service; removing the cause belongs to problem management. The restart stays as a workaround so users keep working, while the problem record collects data (when, where, what changed) and tests hypotheses. Repeating restarts without analysis hides the pattern, and a longer target only hides the symptom."
+      de: "Das Incident Management stellt den Service wieder her; die Ursache zu beseitigen ist Aufgabe des Problem Managements. Der Neustart bleibt als Workaround, damit die Nutzenden weiterarbeiten können, während der Problemdatensatz Daten sammelt (wann, wo, was hat sich geändert) und Hypothesen prüft. Wiederholte Neustarts ohne Analyse verdecken das Muster, und eine längere Zielzeit verdeckt nur das Symptom."
+    source: https://uol.de/itdienste/ueber-uns/it-service-management/incident-management
   - id: irh-a-five-whys
     level: advanced
-    difficulty: 1480
+    difficulty: 1520
     type: single
     stem:
-      en: "Your team uses the \"five whys\" for root cause analysis. Which statement is correct?"
-      de: "Dein Team nutzt die „5-Why-Methode“ zur Ursachenanalyse. Welche Aussage ist richtig?"
+      en: "After a service outage caused by an expired certificate, the review stops at \"the administrator forgot to renew it\" and proposes a reminder e-mail and a training. Which next step best reflects the documented limits of the five whys?"
+      de: "Nach einem Ausfall durch ein abgelaufenes Zertifikat endet die Nachbesprechung bei „der Administrator hat die Verlängerung vergessen“ und schlägt eine Erinnerungs-E-Mail und eine Schulung vor. Welcher nächste Schritt berücksichtigt die dokumentierten Grenzen der 5-Why-Methode am besten?"
     options:
-      - en: "It is a simple iterative questioning technique; it can stop at symptoms, so complex cases may need more structured methods"
-        de: "Es ist eine einfache iterative Fragetechnik; sie kann bei Symptomen stehen bleiben, daher brauchen komplexe Fälle ggf. strukturiertere Methoden"
+      - en: "Check logs and change records for further contributing causes and choose a stronger fix with a named owner"
+        de: "Logs und Änderungsprotokolle auf weitere beitragende Ursachen prüfen und eine stärkere Maßnahme mit benannter Verantwortung wählen"
         correct: true
-      - en: "Exactly five questions always find the single true cause, because five steps cover every chain of causes"
-        de: "Genau fünf Fragen finden immer die eine wahre Ursache, weil fünf Schritte jede Ursachenkette abdecken"
+      - en: "Ask a sixth why until the review names the person who failed to act"
+        de: "Ein sechstes Warum stellen, bis die Nachbesprechung die Person nennt, die nicht gehandelt hat"
         correct: false
-      - en: "It is used mainly to find out which person made the error, so that the right colleague can be retrained"
-        de: "Es dient vor allem dazu, herauszufinden, welche Person den Fehler gemacht hat, damit sie nachgeschult werden kann, und damit künftig Fehler in der Personalakte der Betroffenen dokumentiert werden können"
+      - en: "Accept the finding, since the five whys have reached a cause that someone can change"
+        de: "Das Ergebnis annehmen, da die 5-Why-Methode eine Ursache erreicht hat, die jemand ändern kann"
         correct: false
-      - en: "It replaces the need to collect data, because the answers of the team to each question are accepted as facts"
-        de: "Es ersetzt die Datensammlung, weil die Antworten des Teams auf jede Frage als Tatsachen akzeptiert werden"
+      - en: "Drop the review and record the outage as bad luck, as one case proves little"
+        de: "Die Nachbesprechung beenden und den Ausfall als Pech verbuchen, da ein Einzelfall wenig beweist"
         correct: false
     explanation:
-      en: "The five whys repeat \"why?\" to trace a problem back to a cause. Its depth is arbitrary and it may miss multiple causes, so use it with data and, for complex incidents, with more structured analysis."
-      de: "Die 5-Why-Methode fragt wiederholt „warum?“, um ein Problem auf eine Ursache zurückzuführen. Ihre Tiefe ist willkürlich, und sie kann mehrere Ursachen übersehen – nutze sie deshalb mit Daten und bei komplexen Störungen zusammen mit strukturierteren Analysen."
-    source: https://en.wikipedia.org/wiki/Five_whys
+      en: "Critics describe the five whys as following one chain, aiming at one cause and ending where the reasoning stops, and they describe reminders and training as weak fixes compared with removing the hazard. Logs and change records can show other contributing causes, such as missing expiry monitoring or unclear ownership; a stronger fix could be automated renewal or an alert with an owner, tracked to completion. Blame teaches nobody."
+      de: "Kritikerinnen beschreiben die 5-Why-Methode als eine einzelne Kette, die auf eine Ursache zielt und dort endet, wo das Denken aufhört, und sie nennen Erinnerungen und Schulungen schwache Maßnahmen im Vergleich dazu, die Gefahr zu beseitigen. Logs und Änderungsprotokolle können weitere beitragende Ursachen zeigen, etwa fehlende Ablaufüberwachung oder unklare Zuständigkeit; eine stärkere Maßnahme wäre automatische Verlängerung oder ein Alarm mit Verantwortlichen, bis zum Abschluss verfolgt. Schuldzuweisung lehrt niemanden etwas."
+    source: https://qualitysafety.bmj.com/content/early/2016/09/02/bmjqs-2016-005849.full
   - id: irh-a-metrics
     level: advanced
-    difficulty: 1530
-    type: multi
+    difficulty: 1550
+    type: single
     stem:
-      en: "You want a balanced view of your service desk's performance. Which metrics complement each other well?"
-      de: "Du möchtest ein ausgewogenes Bild der Leistung deines Service Desks. Welche Kennzahlen ergänzen sich gut?"
+      en: "After a target of 30 closed tickets per agent per day, closures rise, but the reopen rate goes from 6 % to 12 % and satisfaction after closure falls. What do you conclude and do?"
+      de: "Nach der Vorgabe von 30 geschlossenen Tickets pro Person und Tag steigen die Abschlüsse, aber die Wiedereröffnungsquote steigt von 6 % auf 12 %, und die Zufriedenheit nach dem Abschluss sinkt. Was folgerst du, und was tust du?"
     options:
-      - en: "Resolution time against the SLA"
-        de: "Lösungszeit im Vergleich zum SLA"
+      - en: "The target encourages premature closing; pair speed with reopen rate and satisfaction and review with the team"
+        de: "Die Vorgabe verleitet zu vorschnellem Schließen; Geschwindigkeit mit Wiedereröffnungsquote und Zufriedenheit paaren und mit dem Team auswerten"
         correct: true
-      - en: "Reopen rate of closed tickets"
-        de: "Wiedereröffnungsquote geschlossener Tickets"
-        correct: true
-      - en: "User satisfaction after ticket closure"
-        de: "Zufriedenheit der Nutzenden nach Ticketabschluss"
-        correct: true
-      - en: "Number of tickets closed per agent, as the only target"
-        de: "Anzahl geschlossener Tickets pro Person als einziges Ziel"
+      - en: "The agents are getting faster, so raise the target to 40 and watch the reopen rate"
+        de: "Die Mitarbeitenden werden schneller, daher die Vorgabe auf 40 erhöhen und die Wiedereröffnungsquote beobachten"
+        correct: false
+      - en: "Remove the reopen function in the tool, so that closed tickets stay closed"
+        de: "Die Wiedereröffnungsfunktion im Werkzeug entfernen, damit geschlossene Tickets geschlossen bleiben"
+        correct: false
+      - en: "Rank the agents by reopen rate and talk to the three with the highest values"
+        de: "Die Mitarbeitenden nach Wiedereröffnungsquote ordnen und mit den drei höchsten Werten sprechen"
         correct: false
     explanation:
-      en: "Speed alone invites closing tickets too early. Combining speed (resolution time), quality (reopen rate) and user view (satisfaction) gives a balanced picture."
-      de: "Tempo allein verleitet dazu, Tickets zu früh zu schließen. Die Kombination aus Tempo (Lösungszeit), Qualität (Wiedereröffnungsquote) und Sicht der Nutzenden (Zufriedenheit) ergibt ein ausgewogenes Bild."
-    source: https://en.wikipedia.org/wiki/Service-level_agreement
+      en: "A single speed measure invites premature closing, which shows up as more reopened tickets and lower satisfaction. Balanced metrics (speed, quality, experience, backlog age) make the trade-off visible, and they are for learning, not punishment. Reviews of performance incentives in health care found similar gaming and tunnel vision, so test your own measures."
+      de: "Eine einzelne Geschwindigkeitskennzahl verleitet zu vorschnellem Schließen, das sich in mehr wiedereröffneten Tickets und geringerer Zufriedenheit zeigt. Ausgewogene Kennzahlen (Geschwindigkeit, Qualität, Erleben, Alter des Rückstands) machen den Zielkonflikt sichtbar, und sie dienen dem Lernen, nicht der Bestrafung. Untersuchungen zu Leistungsanreizen im Gesundheitswesen fanden ähnliche Manipulation und Tunnelblick, prüfe also die eigenen Kennzahlen."
+    source: https://link.springer.com/article/10.1186/s12913-022-08032-z
   - id: irh-a-categories
     level: advanced
     difficulty: 1590
     type: single
     stem:
-      en: "Ticket categories in your tool have grown to 140 options, and agents pick \"Other\" in 40 % of cases. What is the best fix?"
-      de: "Die Ticketkategorien in deinem Tool sind auf 140 Optionen angewachsen, und in 40 % der Fälle wählen die Bearbeitenden „Sonstiges“. Was ist die beste Lösung?"
+      en: "Your tool offers 140 ticket categories and 40 % of tickets are filed under \"Other\". Reports show no useful pattern. What is the best response?"
+      de: "Dein Werkzeug bietet 140 Ticketkategorien, und 40 % der Tickets landen unter „Sonstiges“. Die Auswertungen zeigen kein brauchbares Muster. Was ist die beste Reaktion?"
     options:
-      - en: "Redesign a small, clear category set based on what reports and routing actually need, and review it regularly"
-        de: "Ein kleines, klares Kategorieset entwerfen, das sich an Bedarf von Reporting und Routing orientiert, und es regelmäßig überprüfen"
+      - en: "Review the \"Other\" tickets, build a small set from routing and reporting needs and explain it to the team"
+        de: "Die Tickets unter „Sonstiges“ auswerten, aus den Anforderungen an Weiterleitung und Auswertung eine kleine Auswahl bilden und sie dem Team erklären"
         correct: true
-      - en: "Add 60 more categories, so that every kind of case fits and fewer agents need to choose \"Other\""
-        de: "60 weitere Kategorien hinzufügen, damit jeder Fall passt und weniger Servicekräfte „Sonstiges“ wählen müssen"
+      - en: "Add 60 more categories, so that fewer tickets end up under \"Other\""
+        de: "60 weitere Kategorien anlegen, damit weniger Tickets unter „Sonstiges“ landen"
         correct: false
-      - en: "Remove categories altogether and rely on free-text descriptions that agents write for each single ticket"
-        de: "Kategorien ganz abschaffen und sich auf Freitextbeschreibungen verlassen, die Servicekräfte für jedes Ticket schreiben"
+      - en: "Replace categories with a free-text field and search for keywords in reports"
+        de: "Die Kategorien durch ein Freitextfeld ersetzen und in Auswertungen nach Stichwörtern suchen"
         correct: false
-      - en: "Forbid the use of \"Other\" and require a specific category, while keeping the long list of 140 as it is"
-        de: "Die Nutzung von „Sonstiges“ verbieten und eine konkrete Kategorie verlangen, die lange Liste mit 140 aber beibehalten"
+      - en: "Make the category field mandatory and block saving until a specific one is chosen"
+        de: "Das Kategoriefeld zum Pflichtfeld machen und das Speichern sperren, bis eine konkrete gewählt ist"
         correct: false
     explanation:
-      en: "Categories exist to route tickets and to find patterns. Too many options lead to random choices and useless data; a small, purposeful set with regular review gives reliable reports."
-      de: "Kategorien dienen der Zuweisung von Tickets und dem Erkennen von Mustern. Zu viele Optionen führen zu beliebigen Angaben und nutzlosen Daten; ein kleines, zweckmäßiges Set mit regelmäßiger Überprüfung liefert verlässliche Auswertungen."
-    source: https://en.wikipedia.org/wiki/Issue_tracking_system
-  - id: irh-a-backlog
+      en: "Categories exist to route tickets and to reveal patterns. Too many options push people to \"Other\"; more of them makes this worse. Free text is hard to aggregate, and forcing a choice from an unclear list produces random picks. A review of what the \"Other\" tickets really are shows which few categories routing and reporting need."
+      de: "Kategorien dienen dazu, Tickets zu leiten und Muster sichtbar zu machen. Zu viele Optionen treiben Menschen zu „Sonstiges“; mehr davon verschlimmert es. Freitext lässt sich schwer auswerten, und eine Pflichtauswahl aus einer unklaren Liste erzeugt zufällige Treffer. Die Auswertung der Tickets unter „Sonstiges“ zeigt, welche wenigen Kategorien Weiterleitung und Auswertung brauchen."
+    source: https://uol.de/itdienste/ueber-uns/it-service-management/incident-management
+  - id: irh-a-backlog-calc
+    level: advanced
+    difficulty: 1570
+    type: single
+    stem:
+      en: "Your desk receives 420 tickets a week and resolves 380. The backlog is 200 tickets today. If nothing changes, how large is it in five weeks?"
+      de: "Dein Service Desk erhält 420 Tickets pro Woche und löst 380. Der Rückstand beträgt heute 200 Tickets. Wie groß ist er in fünf Wochen, wenn sich nichts ändert?"
+    options:
+      - en: "400 tickets"
+        de: "400 Tickets"
+        correct: true
+      - en: "240 tickets"
+        de: "240 Tickets"
+        correct: false
+      - en: "600 tickets"
+        de: "600 Tickets"
+        correct: false
+      - en: "200 tickets"
+        de: "200 Tickets"
+        correct: false
+    explanation:
+      en: "The backlog changes by inflow minus outflow: 420 - 380 = 40 more tickets each week, so 200 + 5 x 40 = 400. The result shows that capacity alone must grow by about 10 % or demand must fall by about 10 % just to stop the growth."
+      de: "Der Rückstand ändert sich um Zugang minus Abgang: 420 - 380 = 40 Tickets mehr pro Woche, also 200 + 5 x 40 = 400. Das Ergebnis zeigt, dass die Kapazität um rund 10 % wachsen oder die Nachfrage um rund 10 % sinken muss, um das Wachstum nur zu stoppen."
+    source: https://uol.de/itdienste/ueber-uns/it-service-management/incident-management
+  - id: irh-a-backlog-lever
     level: advanced
     difficulty: 1640
     type: single
     stem:
-      en: "The ticket backlog has doubled in two months. What should you analyse first?"
-      de: "Der Ticket-Rückstand hat sich in zwei Monaten verdoppelt. Was solltest du zuerst analysieren?"
+      en: "Your backlog has doubled since a laptop rollout. Analysis shows that 60 % of new tickets concern one docking-station driver. Which lever do you pull first?"
+      de: "Dein Rückstand hat sich seit einem Laptop-Rollout verdoppelt. Die Analyse zeigt, dass 60 % der neuen Tickets einen einzigen Treiber für Docking-Stationen betreffen. Welchen Hebel ziehst du zuerst?"
     options:
-      - en: "Compare incoming and resolved tickets by category and team to see whether demand rose or capacity fell"
-        de: "Eingehende und gelöste Tickets nach Kategorie und Team vergleichen, um zu sehen, ob die Nachfrage stieg oder die Kapazität sank"
+      - en: "Remove the cause with a fixed driver package and add a self-service article, with temporary capacity meanwhile"
+        de: "Die Ursache mit einem festen Treiberpaket beseitigen und einen Selbsthilfe-Artikel ergänzen, zwischenzeitlich mit zusätzlicher Kapazität"
         correct: true
-      - en: "Which agent is the slowest, so that the team lead can discuss performance with that person first"
-        de: "Welche Servicekraft am langsamsten ist, damit die Teamleitung zuerst mit ihr über die Leistung sprechen kann"
+      - en: "Close all tickets older than 30 days to bring the backlog number down quickly"
+        de: "Alle Tickets schließen, die älter als 30 Tage sind, um die Rückstandszahl schnell zu senken"
         correct: false
-      - en: "Which tickets are older than 30 days, because closing them quickly reduces the backlog most efficiently"
-        de: "Welche Tickets älter als 30 Tage sind, weil deren schnelles Schließen den Rückstau am effizientesten abbaut"
+      - en: "Add capacity permanently and leave the driver issue to be solved by itself"
+        de: "Dauerhaft Kapazität aufstocken und das Treiberproblem sich von selbst erledigen lassen"
         correct: false
-      - en: "Only the oldest single ticket, because it shows best why the whole backlog has built up so far"
-        de: "Nur das älteste einzelne Ticket, weil es am besten zeigt, warum der gesamte Rückstau entstanden ist"
+      - en: "Stop accepting driver tickets and send users to the vendor's support page"
+        de: "Treiber-Tickets nicht mehr annehmen und die Nutzenden an die Supportseite des Herstellers verweisen"
         correct: false
     explanation:
-      en: "A growing backlog is a flow problem. Comparing inflow and outflow by category shows whether to reduce demand (e.g. fix recurring causes, self-service) or add capacity. Mass-closing tickets hides the problem."
-      de: "Ein wachsender Rückstand ist ein Flussproblem. Der Vergleich von Zu- und Abfluss nach Kategorie zeigt, ob die Nachfrage gesenkt (z. B. wiederkehrende Ursachen beheben, Self-Service) oder Kapazität erhöht werden muss. Massenhaftes Schließen von Tickets verdeckt das Problem."
-    source: https://en.wikipedia.org/wiki/Issue_tracking_system
+      en: "When one issue drives the volume, reducing demand beats absorbing it: fix the cause, offer self-service and use temporary capacity to bring the backlog down. Closing old tickets in bulk only hides the problem, and refusing tickets pushes the cost onto users."
+      de: "Wenn ein einzelnes Problem das Volumen treibt, ist es besser, die Nachfrage zu senken, als sie aufzufangen: Ursache beheben, Selbsthilfe anbieten und mit vorübergehender Kapazität den Rückstand abbauen. Alte Tickets massenhaft zu schließen verdeckt das Problem nur, und Tickets abzulehnen verlagert die Kosten auf die Nutzenden."
+    source: https://uol.de/itdienste/ueber-uns/it-service-management/incident-management
+  - id: irh-a-legal-clock
+    level: advanced
+    difficulty: 1600
+    type: single
+    stem:
+      en: "An organisation in scope of the EU's NIS 2 scheme becomes aware of a significant incident on Monday at 14:00. By when are the early warning and the incident notification due under the staged scheme?"
+      de: "Eine Einrichtung im Anwendungsbereich des EU-Systems NIS 2 erfährt am Montag um 14:00 Uhr von einem erheblichen Sicherheitsvorfall. Bis wann sind nach dem gestuften Verfahren die frühe Warnung und die Vorfallmeldung fällig?"
+    options:
+      - en: "Early warning Tuesday 14:00, notification Thursday 14:00"
+        de: "Frühe Warnung Dienstag 14:00 Uhr, Vorfallmeldung Donnerstag 14:00 Uhr"
+        correct: true
+      - en: "Early warning Tuesday 14:00, notification Friday 14:00"
+        de: "Frühe Warnung Dienstag 14:00 Uhr, Vorfallmeldung Freitag 14:00 Uhr"
+        correct: false
+      - en: "Early warning Wednesday 14:00, notification Thursday 14:00"
+        de: "Frühe Warnung Mittwoch 14:00 Uhr, Vorfallmeldung Donnerstag 14:00 Uhr"
+        correct: false
+      - en: "Early warning Thursday 14:00, notification one month later"
+        de: "Frühe Warnung Donnerstag 14:00 Uhr, Vorfallmeldung einen Monat später"
+        correct: false
+    explanation:
+      en: "The staged scheme counts from becoming aware: an early warning within 24 hours, an incident notification within 72 hours (Monday 14:00 plus 72 hours is Thursday 14:00) and a final report within one month after the notification. Member States define details, and whether an organisation is in scope is a question for its compliance function; the desk's role is to route reports fast and keep the first-report time accurate."
+      de: "Das gestufte Verfahren zählt ab Kenntnis: eine frühe Warnung binnen 24 Stunden, eine Vorfallmeldung binnen 72 Stunden (Montag 14:00 Uhr plus 72 Stunden ist Donnerstag 14:00 Uhr) und ein Abschlussbericht binnen eines Monats nach der Vorfallmeldung. Die Mitgliedstaaten legen Einzelheiten fest, und ob eine Organisation betroffen ist, klärt ihre Compliance-Funktion; die Rolle des Service Desks ist, Meldungen schnell weiterzuleiten und den Zeitpunkt der Erstmeldung genau festzuhalten."
+    source: https://enisa.europa.eu/topics/cybersecurity-education/awareness-campaigns/network-and-information-systems-directive-2-nis2/files/enisa_nis2_infogr05_incident-reporting.pdf

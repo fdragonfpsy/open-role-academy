@@ -1,5 +1,12 @@
 # Status
 
+## 2026-12-26 (quality agent, Sat evening) — incident-request-handling
+
+- Ledger row 35 done: units (en/de, 3 levels) rewritten on Cabinet Office incident guidance, a Boston University priority matrix, the Oldenburg IT services process page, NIST SP 800-61 Rev. 3, ENISA/IHK on NIS 2 reporting and two BMJ Quality & Safety critiques of root cause analysis; GDPR Art. 33 and NIS 2 clocks added as "route at once" guidance for the desk. 19 items (was 12), 0 validator warnings for this competency. Knowledge note `docs/knowledge/incident-request-handling.md`; human-review row added (risk medium).
+- Not verified (listed in the note): EUR-Lex text of NIS 2 Art. 23 (robots unreachable; Springlex and ENISA used), German BSIG reporting wording, BU grid cell positions; no video found; no systematic review of service desk practice found.
+- Counts: 14 roles, 130 competencies, 728 units, 1526 items, 1148 resources. Validator: 0 errors, 10 warnings (all in open ledger rows).
+- Stop reason (run): one competency done; next open row is 36 `troubleshooting-methods`.
+
 ## 2026-12-26 (design agent, Sat night) — D3 Unit reading experience
 
 - Unit page: reading column of about 65–70 characters (was about 105), 17 px text, h2/h3 rhythm with a hairline, long titles split into main line and subtitle (same text), level chip with the level-track glyph, minutes and the AI-draft label in one row, two calm panel types (objectives and key takeaways tinted; worked example white), table and resource list restyle. Worked example and takeaways are wrapped at build time (Sätteri hast plugin). L2 pass: status chips on the mastery map no longer wrap. Details in `docs/DESIGN.md` §6 and log, decision in `docs/DECISIONS.md`.

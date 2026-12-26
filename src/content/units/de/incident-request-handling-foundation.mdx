@@ -4,16 +4,37 @@ competency: incident-request-handling
 level: foundation
 title: "Tickets gut bearbeiten: erfassen, priorisieren, informieren und abschließen"
 objectives:
-  - Tickets mit den Informationen erfassen, die andere zum Weiterarbeiten brauchen.
-  - Störungen nach Auswirkung und Dringlichkeit priorisieren.
-  - Nutzende informiert halten und Tickets mit bestätigter, dokumentierter Lösung abschließen.
+  - "Störung und Serviceanfrage unterscheiden und Tickets mit den Informationen erfassen, die andere zum Weiterarbeiten brauchen."
+  - "Störungen nach Auswirkung und Dringlichkeit mit einer schriftlichen Matrix priorisieren."
+  - "Nutzende informiert halten, Tickets mit dokumentierter Lösung abschließen und Sicherheitsmeldungen erkennen, die einen anderen Weg brauchen."
 minutes: 20
 resources:
+  - cabinet-office-technical-incident-management
+  - uol-incident-management
+  - bu-incident-priority-matrix
   - wikipedia-de-trouble-ticket-system
   - wikipedia-de-incident-management
   - wikipedia-de-service-level-agreement
 status: ai-draft
 sources:
+  - title: "Technical incident management guidance (Cabinet Office Digital Handbook)"
+    author: "Cabinet Office, UK government"
+    url: https://digital-handbook.cabinetoffice.gov.uk/docs/software/technical-incident-management-guidance.html
+    license: OGL-UK-3.0
+    licenseUrl: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
+    usage: cited
+  - title: "Incident-Management (IT-Dienste, Universität Oldenburg)"
+    author: "Carl von Ossietzky Universität Oldenburg"
+    url: https://uol.de/itdienste/ueber-uns/it-service-management/incident-management
+    license: free-access
+    licenseUrl: https://uol.de/impressum
+    usage: cited
+  - title: "Priority Matrix (Boston University IT)"
+    author: "Boston University Information Services & Technology"
+    url: https://www.bu.edu/tech/about/service/incident-management/managing-tickets/priority-matrix
+    license: free-access
+    licenseUrl: https://www.bu.edu/tech/about/service/incident-management/managing-tickets/priority-matrix
+    usage: cited
   - title: "Issue tracking system"
     author: Wikipedia contributors
     url: https://en.wikipedia.org/wiki/Issue_tracking_system
@@ -36,39 +57,57 @@ sources:
 
 ## Warum das wichtig ist
 
-Tickets sind das Gedächtnis des IT-Supports: Mit ihnen wird Arbeit koordiniert und nachgewiesen. Ein gutes Ticket spart allen Zeit: Die nächste Kollegin kann weitermachen, ohne den Nutzer erneut anzurufen, Muster werden in Auswertungen sichtbar, und Nutzende vertrauen darauf, dass nichts verloren geht. Gute Ticketbearbeitung folgt vier Schritten: erfassen, priorisieren, informieren, abschließen.
+Tickets sind das Gedächtnis des IT-Supports: Sie zeigen, was gemeldet wurde, wer woran arbeitet und was geholfen hat. Ein gutes Ticket lässt die nächste Kollegin weiterarbeiten, macht Muster sichtbar und erhält das Vertrauen der Nutzenden. Ein Ticket gut zu bearbeiten heißt: einordnen, erfassen, priorisieren, informieren, abschließen. Das ist allgemeine Bildung; Ablauf und Prioritätenmatrix legt deine Organisation fest.
+
+## Einordnen: Störung oder Serviceanfrage?
+
+Nicht jede Meldung ist eine Störung. Eine verbreitete Definition, etwa bei den IT-Diensten der Universität Oldenburg, nennt einen **Incident** eine ungeplante Unterbrechung eines IT-Services oder die Reduktion seiner Qualität. Eine **Serviceanfrage** ist ein Auftrag, zum Beispiel eine neue Benutzerkennung oder ein Gruppenlaufwerk; sie folgt einem eigenen Prozess (Request Fulfilment) und wird nicht wie ein Ausfall priorisiert.
 
 ## Erfassen: was die nächste Person braucht
 
-Wenn jemand ein Problem meldet, halte fest:
+Wenn eine Person ein Problem meldet, halte fest:
 
-- **Was genau** nicht funktioniert – das Symptom und eine eventuelle **Fehlermeldung** (ein Screenshot hilft);
+- **was genau** nicht funktioniert – Symptom und eventuelle **Fehlermeldung** (ein Screenshot hilft);
 - **seit wann**, und was sich kurz davor **geändert** hat (Update, neues Gerät, Umzug);
-- **wer betroffen** ist – eine Person, ein Team, alle;
+- **wer betroffen ist** – eine Person, ein Team, alle;
 - **Kontaktdaten** und wann die Person erreichbar ist;
-- was du **schon versucht** hast.
+- was du **bereits versucht** hast.
 
-„Computer geht nicht“ ist ein Anfang, keine Ticketbeschreibung. Stell offene Fragen, bis du das Problem in einem klaren Satz beschreiben kannst.
+„Der Computer geht nicht“ ist ein Anfang, keine Ticketbeschreibung. Stelle offene Fragen, bis du das Problem in einem klaren Satz beschreiben kannst.
 
 ## Priorisieren: Auswirkung und Dringlichkeit
 
-Nicht jedes Ticket ist gleich wichtig. Ein gängiges Vorgehen leitet die Priorität aus zwei Fragen ab: **Wie groß ist die Auswirkung?** (wie viele Nutzende, wie kritisch der Service) und **Wie dringend ist es?** (wie schnell entsteht Schaden). Ein Bestellsystem, das für den ganzen Vertrieb ausgefallen ist, geht einer einzelnen defekten Maus vor – die sich trotzdem schnell austauschen lässt. Die Priorität hängt von der Lage ab, nicht von der Position der anrufenden Person.
+Veröffentlichte Leitlinien, etwa die technische Incident-Management-Anleitung des britischen Cabinet Office, sehen vor, jeden Incident nach zwei Faktoren einzuordnen: **Auswirkung** (Impact) und **Dringlichkeit** (Urgency).
+
+- Die **Auswirkung** fragt: Wie viele Personen sind betroffen, welche Geschäftsfunktion ist blockiert, sind sensible Daten gefährdet?
+- Die **Dringlichkeit** fragt: Wie schnell wird der Schaden ernst? Gibt es eine Frist, gibt es einen Workaround, verschlimmert sich das Problem? Die Matrix der Boston University fasst es so: Wie lange dauert es, bis die Organisation spürbar beeinträchtigt ist? Ein Problem mit großer Auswirkung kann also geringe Dringlichkeit haben, zum Beispiel wenn es erst zum Geschäftsjahresende zählt.
+
+Beide Antworten werden in einer Matrix kombiniert. Das Beispiel des Cabinet Office ist ein Raster aus drei mal drei Feldern, das Prioritäten von P1 (höchste) bis P5 ergibt. Ein Bestellsystem, das für den gesamten Vertrieb an einem Arbeitstag ausfällt, hat hohe Auswirkung und hohe Dringlichkeit; eine defekte Maus bei einer Person, mit einem Ersatzgerät im Regal, hat geringe Auswirkung und geringe Dringlichkeit.
+
+Zählt die Position der anrufenden Person? Das regelt die Organisation. Das Cabinet Office nennt leitende Beschäftigte unter seinen Auswirkungsfaktoren, andere Organisationen tun das nicht. In jedem Fall gehört die Regel in die schriftliche Matrix, damit die Priorität nicht davon abhängt, wer am lautesten anruft.
+
+Die Zielzeiten unterscheiden sich je nach Organisation. Für einen Incident höchster Priorität nennt das Cabinet Office eine Reaktion innerhalb von 20 Minuten und eine Lösung innerhalb einer Stunde; die Boston University nennt die erste Zuweisung innerhalb von 15 Minuten und die Lösung innerhalb von zwei Stunden. Arbeite mit den Zielzeiten der Organisation, für die du tätig bist.
 
 ## Informieren: keine Nachricht ist eine schlechte Nachricht
 
-Nutzende akzeptieren Verzögerungen, wenn sie wissen, **warum** und **bis wann**. Schick kurze Updates, wenn sich der Status ändert oder ein SLA-Ziel gefährdet ist, und biete wo möglich einen **Workaround** an. Setz ein Ticket nie auf „gelöst“, nur um ein Ziel zu erreichen.
+Nutzende können Verzögerungen akzeptieren, wenn sie wissen, **warum** und **bis wann**. Sende kurze Updates, wenn sich der Status ändert oder eine Zielzeit gefährdet ist, und biete einen **Workaround** an. Setze ein Ticket nie auf „gelöst“, nur um eine Zielzeit zu halten.
 
 ## Abschließen: bestätigt und dokumentiert
 
-Schließe einen Incident, wenn der Service wieder funktioniert, der Nutzer das **bestätigt** hat (oder eine vereinbarte Frist verstrichen ist) und die **Lösung so dokumentiert** ist, dass sie der nächsten Person mit demselben Problem hilft.
+Ein Incident ist gelöst, wenn der Service wieder läuft. Nach dem Cabinet Office stimmt die Incident-Leitung dem zu und ergänzt das Ticket um die Lösung und, falls bekannt, die Ursache. Viele Service Desks bitten außerdem um Bestätigung oder schließen nach einer vereinbarten Frist; richte dich nach deiner Organisation. Die Ursache zu beseitigen ist ein eigener Prozess (Problem Management, Niveau „Fortgeschritten“). Schreibe die Lösung so auf, dass die nächste Person sie nutzen kann.
 
-## Beispiel aus der Praxis
+## Manche Meldungen sind keine normalen Tickets
 
-Sven erhält einen Anruf: „Outlook stürzt ständig ab.“ Er notiert die Fehlermeldung, dass es nach dem Update heute Morgen begann und dass zwei Kollegen dasselbe Problem haben. Weil drei Personen betroffen sind und E-Mail kritisch ist, vergibt er eine hohe Priorität, informiert die Betroffenen, dass eine Lösung vorbereitet wird, bietet Webmail als Workaround an und schließt das Ticket später mit der bestätigten Lösung.
+Achte auf Anzeichen für Sicherheits- oder Datenprobleme: ein verlorener Laptop oder ein verlorenes Handy mit Firmendaten, ein angeklickter Phishing-Link, ungewöhnliche Anmeldewarnungen. Das Cabinet Office weist darauf hin, dass Cyber-Vorfälle und Datenpannen eigene formale Meldewege haben. Halte die Fakten fest und gib die Meldung sofort über den Sicherheits- oder Datenschutzweg deiner Organisation weiter.
+
+## Praxisbeispiel
+
+Sven bekommt einen Anruf: „Outlook stürzt ständig ab.“ Er notiert die Fehlermeldung, hält fest, dass es nach dem Update heute Morgen begann und zwei Kolleginnen dasselbe Problem haben. Er ordnet es als Störung ein, nicht als Anfrage. Nach der Matrix seines Teams bedeuten drei Betroffene und ein geschäftskritisches Werkzeug hohe Priorität. Er informiert sie, bietet Webmail als Workaround an und schließt das Ticket später mit der bestätigten Lösung.
 
 ## Das Wichtigste in Kürze
 
-- Symptom, Zeitpunkt, Änderungen, Betroffene, Kontakt und bisherige Schritte erfassen.
-- Priorität = Auswirkung × Dringlichkeit, nicht die Position der anrufenden Person.
-- Proaktiv informieren; Workarounds anbieten.
-- Erst schließen, wenn bestätigt – und die Lösung dokumentieren.
+- Zuerst einordnen: Störung (Service unterbrochen oder beeinträchtigt) oder Serviceanfrage.
+- Erfasse Symptom, Zeitpunkt, Änderungen, Betroffene, Kontakt und bisherige Schritte.
+- Die Priorität ergibt sich aus Auswirkung und Dringlichkeit in einer schriftlichen Matrix, nicht daraus, wer am lautesten anruft; Zielzeiten unterscheiden sich je nach Organisation.
+- Informiere proaktiv, biete Workarounds an und schließe nur mit dokumentierter Lösung.
+- Verlorene Geräte, Phishing und verdächtige Anmeldungen gehen sofort über den Sicherheits- oder Datenschutzweg.
