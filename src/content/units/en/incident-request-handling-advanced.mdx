@@ -2,39 +2,86 @@
 id: incident-request-handling-advanced
 competency: incident-request-handling
 level: advanced
-title: "Steering support operations: root-cause methods, balanced metrics, categories and backlog"
+title: "Steering support operations: root-cause methods, balanced metrics, categories, backlog and legal clocks"
 objectives:
-  - Use root-cause techniques such as the five whys and know their limits.
+  - Use root-cause techniques such as the five whys and know their documented limits.
   - Design balanced support metrics and useful ticket categories.
   - Analyse a growing backlog as a flow problem and choose the right lever.
-minutes: 30
+  - Build triage rules that route security and personal-data incidents before legal deadlines run out.
+minutes: 35
 resources:
+  - card-2017-problem-with-5-whys
+  - peerally-2017-problem-with-root-cause-analysis
+  - google-sre-incident-management-guide
+  - li-evans-2022-unintended-consequences
+  - uol-incident-management
+  - nist-sp-800-61r3
+  - enisa-nis2-incident-reporting-infographic
+  - ihk-braunschweig-nis2-in-kraft
+  - bsi-nis2-pflichten
+  - edpb-data-breaches-at-a-glance
+  - bsi-der-2-1-incident-handling
   - wikipedia-five-whys
   - wikipedia-root-cause-analysis
-  - wikipedia-de-5-why-methode
 status: ai-draft
 sources:
+  - title: "The problem with '5 whys'"
+    author: "Alan J. Card, BMJ Quality & Safety"
+    url: https://qualitysafety.bmj.com/content/early/2016/09/02/bmjqs-2016-005849.full
+    license: free-access
+    licenseUrl: https://qualitysafety.bmj.com/content/early/2016/09/02/bmjqs-2016-005849.info
+    usage: cited
+  - title: "The problem with root cause analysis"
+    author: "Mohammad Farhad Peerally, Susan Carr, Justin Waring, Mary Dixon-Woods"
+    url: https://doi.org/10.1136/bmjqs-2016-005511
+    license: CC-BY-NC-4.0
+    licenseUrl: https://creativecommons.org/licenses/by-nc/4.0/
+    usage: cited
+  - title: "Incident Management Guide (Google SRE)"
+    author: "Google"
+    url: https://sre.google/resources/practices-and-processes/incident-management-guide/
+    license: free-access
+    licenseUrl: https://policies.google.com/terms
+    usage: cited
+  - title: "Incentivizing performance in health care: a rapid review, typology and qualitative study of unintended consequences"
+    author: "Li, Evans, BMC Health Services Research"
+    url: https://link.springer.com/article/10.1186/s12913-022-08032-z
+    license: CC-BY-4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0/
+    usage: cited
+  - title: "Incident-Management (IT-Dienste, Universität Oldenburg)"
+    author: "Carl von Ossietzky Universität Oldenburg"
+    url: https://uol.de/itdienste/ueber-uns/it-service-management/incident-management
+    license: free-access
+    licenseUrl: https://uol.de/impressum
+    usage: cited
+  - title: "NIST SP 800-61 Rev. 3: Incident Response Recommendations and Considerations for Cybersecurity Risk Management"
+    author: "NIST"
+    url: https://csrc.nist.gov/pubs/sp/800/61/r3/final
+    license: free-access
+    licenseUrl: https://www.nist.gov/oism/copyrights
+    usage: cited
+  - title: "NIS2 incident reporting (ENISA infographic)"
+    author: "ENISA"
+    url: https://enisa.europa.eu/topics/cybersecurity-education/awareness-campaigns/network-and-information-systems-directive-2-nis2/files/enisa_nis2_infogr05_incident-reporting.pdf
+    license: free-access
+    licenseUrl: https://www.enisa.europa.eu/legal-notice
+    usage: cited
+  - title: "NIS-2-Richtlinie: Sind Sie betroffen? (IHK Braunschweig)"
+    author: "IHK Braunschweig"
+    url: https://www.ihk.de/braunschweig/beratung-und-service/innovation/cybersicherheit-fuer-ihr-unternehmen/nis-2-richtlinie-in-kraft-getreten-6837460
+    license: free-access
+    licenseUrl: https://www.ihk.de/braunschweig/impressum
+    usage: cited
+  - title: "EDPB Guidelines at a glance: Personal data breaches - what to do"
+    author: "European Data Protection Board"
+    url: https://www.edpb.europa.eu/system/files/2026-10/edpb_guidelines-at-a-glance_data_breaches_en_1.pdf
+    license: free-access
+    licenseUrl: https://www.edpb.europa.eu/copyright_de
+    usage: cited
   - title: "Five whys"
     author: Wikipedia contributors
     url: https://en.wikipedia.org/wiki/Five_whys
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
-    usage: cited
-  - title: "Root cause analysis"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Root_cause_analysis
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
-    usage: cited
-  - title: "Issue tracking system"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Issue_tracking_system
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
-    usage: cited
-  - title: "Service-level agreement"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Service-level_agreement
     license: CC-BY-SA-4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
     usage: cited
@@ -42,38 +89,39 @@ sources:
 
 ## Leading the system, not just the tickets
 
-At advanced level you are responsible for how incident and request handling works as a system: methods, metrics, tool configuration and capacity. Your decisions shape the behaviour of the whole team.
+At advanced level you are responsible for incident and request handling as a system: methods, metrics, categories, capacity and legal duties. This is general education, not legal advice.
 
 ## Root-cause methods and their limits
 
-The **five whys** technique asks "why?" repeatedly to trace a problem back to its cause. It is simple and useful for team discussions. Its limits are well known: the depth of five is arbitrary, it tends to follow one chain of causes when there are several, and it can stop at symptoms. For complex or severe incidents, combine it with data (logs, timelines, change records) and more structured analysis, and look for contributing factors in processes and tools, not for individuals to blame.
+The **five whys** asks "why?" repeatedly to trace a problem to its cause. It is quick to teach, but critics list limits. A 2017 essay in BMJ Quality & Safety (Card) argues that it follows one chain although different teams would build different valid ones, aims at one cause although accidents rarely have one, assumes without justification that the most distant cause is the best target, and invites reasoning instead of observation; at most it is a classroom aid. A narrative critique of root cause analysis in health care (Peerally and colleagues, BMJ Quality & Safety, 2017, peer reviewed, not a systematic review) adds uneven investigation quality, weak fixes such as reminders, findings that do not reach those affected, incidents analysed in isolation, and reports that become a ritual.
+
+Both concern patient safety, so transfer to IT support is by analogy. Practical lessons: use the five whys to start the conversation, back it with logs, timelines and change records, look for several contributing causes, prefer fixes that remove the hazard over reminders, name owners and track actions to completion, share findings across teams, and keep reviews blameless (Google's incident management guide).
 
 ## Balanced metrics
 
-A single speed metric such as "tickets closed per agent" invites closing tickets too early. Combine metrics that balance each other:
-
-- **resolution time** against the SLA (speed);
-- **reopen rate** (quality of the fix);
-- **user satisfaction** after closure (experience);
-- **backlog age** (how long tickets wait).
-
-Review the set regularly and discuss it with the team — metrics are for learning, not for punishment.
+A single speed metric such as "tickets closed per agent" invites closing too early. The Oldenburg IT services, for example, report average resolution time, the share of incidents resolved within the agreed service time and the first-level resolution rate. Add measures of quality and experience such as reopen rate, satisfaction after closure and backlog age (common practice, not findings of the sources used here). A rapid review of 41 papers on performance incentives in health care (Li and Evans, 2022) found fixation on the measure, tunnel vision and gaming; it is health-care evidence, so use it as a reason to test your own metrics. Metrics are for learning, not punishment.
 
 ## Categories that produce useful data
 
-Categories exist to **route** tickets and to **reveal patterns**. If a tool offers 140 categories and "Other" is chosen in 40 % of cases, the data is useless. Design a small, clear set based on what routing and reporting actually need, explain it, and review it periodically.
+Categories exist to **route** tickets and to **reveal patterns**. If a tool offers 140 categories and 40 % of tickets land in "Other", the data shows nothing. Build a small set from what routing and reporting need, include the first decision (incident or service request), and review it regularly.
 
 ## The backlog as a flow problem
 
-When the backlog grows, compare **incoming and resolved tickets** by category and team. Did demand rise — for example after a rollout — or did capacity fall? Which recurring issues drive the volume? The levers differ: reduce demand by removing root causes and offering self-service, or add or shift capacity. Closing old tickets in bulk only hides the problem.
+When the backlog grows, compare **incoming and resolved tickets** by category and team. The backlog changes by inflow minus outflow: 400 in and 360 out means 40 more each week. Did demand rise, for example after a rollout, or did capacity fall? Reduce demand by removing causes and offering self-service, or add capacity. Closing old tickets in bulk only hides the problem.
+
+## When an incident is also a legal event
+
+Some incidents start legal clocks. For a personal-data breach, the GDPR asks, where feasible, for notification of the supervisory authority within 72 hours of becoming aware unless a risk is unlikely (Art. 33(1); EDPB summary). Entities in scope of the EU's NIS 2 scheme report significant incidents in stages: early warning within 24 hours of becoming aware, incident notification within 72 hours, final report within one month after the notification (ENISA infographic; Member States define details). Germany's implementation act has applied since 6 December 2025 according to the IHK; whether your employer is in scope is for its compliance function, not the desk.
+
+The desk can design for these clocks: triage rules that flag lost devices, phishing, malware, unusual access and wrong recipients and route them at once to the security or data protection contact; time-stamped first-report records, because awareness is a legal question; and a clear boundary: the desk recognises and escalates, the responsible people decide on reporting. NIST's 2025 incident response guide (SP 800-61 Rev. 3) likewise treats incident response as part of cybersecurity risk management, with lessons learned feeding improvement.
 
 ## Worked example
 
-Nora's service desk backlog doubled after a new laptop rollout. Her flow analysis shows that 60 % of new tickets concern docking-station drivers. She asks for a fixed driver package, publishes a self-service article and adds temporary capacity for four weeks. The backlog is back to normal within a month.
+Nora's backlog doubled after a laptop rollout, and 60 % of new tickets concern one docking-station driver. She asks for a fixed driver package, publishes a self-service article and adds temporary capacity. Reviewing the queue, she also finds two misdirected-e-mail reports that sat a day, and adds a triage rule routing "sent to the wrong recipient" to the data protection contact.
 
 ## Key takeaways
 
-- Use the five whys with data; look for several causes and avoid blame.
-- Balance speed, quality, satisfaction and backlog age.
-- Few, purposeful categories make reports reliable.
-- Treat backlog growth as a flow problem: inflow, outflow, drivers.
+- Use the five whys with data; look for several causes, prefer strong fixes, track actions and keep reviews blameless.
+- Balance speed, quality, satisfaction and backlog age, and test whether a metric changes behaviour badly.
+- Few, purposeful categories make reports reliable; treat backlog growth as a flow problem.
+- Build triage rules so that security and personal-data reports reach the responsible people at once; legal clocks can run from awareness.

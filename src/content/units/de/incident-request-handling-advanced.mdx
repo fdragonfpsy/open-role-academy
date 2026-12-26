@@ -2,78 +2,126 @@
 id: incident-request-handling-advanced
 competency: incident-request-handling
 level: advanced
-title: "Supportbetrieb steuern: Methoden der Ursachenanalyse, ausgewogene Kennzahlen, Kategorien und Rückstand"
+title: "Supportbetrieb steuern: Ursachenanalyse, ausgewogene Kennzahlen, Kategorien, Rückstand und rechtliche Fristen"
 objectives:
-  - Techniken der Ursachenanalyse wie die 5-Why-Methode nutzen und ihre Grenzen kennen.
-  - Ausgewogene Support-Kennzahlen und sinnvolle Ticketkategorien gestalten.
-  - Einen wachsenden Rückstand als Flussproblem analysieren und den richtigen Hebel wählen.
-minutes: 30
+  - "Techniken der Ursachenanalyse wie die 5-Why-Methode nutzen und ihre belegten Grenzen kennen."
+  - "Ausgewogene Support-Kennzahlen und sinnvolle Ticketkategorien gestalten."
+  - "Einen wachsenden Rückstand als Flussproblem analysieren und den richtigen Hebel wählen."
+  - "Triage-Regeln aufbauen, damit Sicherheits- und Datenschutzmeldungen vor Ablauf rechtlicher Fristen die Verantwortlichen erreichen."
+minutes: 35
 resources:
+  - card-2017-problem-with-5-whys
+  - peerally-2017-problem-with-root-cause-analysis
+  - google-sre-incident-management-guide
+  - li-evans-2022-unintended-consequences
+  - uol-incident-management
+  - nist-sp-800-61r3
+  - enisa-nis2-incident-reporting-infographic
+  - ihk-braunschweig-nis2-in-kraft
+  - bsi-nis2-pflichten
+  - edpb-data-breaches-at-a-glance
+  - bsi-der-2-1-incident-handling
   - wikipedia-de-5-why-methode
   - wikipedia-de-incident-management
-  - wikipedia-root-cause-analysis
 status: ai-draft
 sources:
+  - title: "The problem with '5 whys'"
+    author: "Alan J. Card, BMJ Quality & Safety"
+    url: https://qualitysafety.bmj.com/content/early/2016/09/02/bmjqs-2016-005849.full
+    license: free-access
+    licenseUrl: https://qualitysafety.bmj.com/content/early/2016/09/02/bmjqs-2016-005849.info
+    usage: cited
+  - title: "The problem with root cause analysis"
+    author: "Mohammad Farhad Peerally, Susan Carr, Justin Waring, Mary Dixon-Woods"
+    url: https://doi.org/10.1136/bmjqs-2016-005511
+    license: CC-BY-NC-4.0
+    licenseUrl: https://creativecommons.org/licenses/by-nc/4.0/
+    usage: cited
+  - title: "Incident Management Guide (Google SRE)"
+    author: "Google"
+    url: https://sre.google/resources/practices-and-processes/incident-management-guide/
+    license: free-access
+    licenseUrl: https://policies.google.com/terms
+    usage: cited
+  - title: "Incentivizing performance in health care: a rapid review, typology and qualitative study of unintended consequences"
+    author: "Li, Evans, BMC Health Services Research"
+    url: https://link.springer.com/article/10.1186/s12913-022-08032-z
+    license: CC-BY-4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0/
+    usage: cited
+  - title: "Incident-Management (IT-Dienste, Universität Oldenburg)"
+    author: "Carl von Ossietzky Universität Oldenburg"
+    url: https://uol.de/itdienste/ueber-uns/it-service-management/incident-management
+    license: free-access
+    licenseUrl: https://uol.de/impressum
+    usage: cited
+  - title: "NIST SP 800-61 Rev. 3: Incident Response Recommendations and Considerations for Cybersecurity Risk Management"
+    author: "NIST"
+    url: https://csrc.nist.gov/pubs/sp/800/61/r3/final
+    license: free-access
+    licenseUrl: https://www.nist.gov/oism/copyrights
+    usage: cited
+  - title: "NIS2 incident reporting (ENISA infographic)"
+    author: "ENISA"
+    url: https://enisa.europa.eu/topics/cybersecurity-education/awareness-campaigns/network-and-information-systems-directive-2-nis2/files/enisa_nis2_infogr05_incident-reporting.pdf
+    license: free-access
+    licenseUrl: https://www.enisa.europa.eu/legal-notice
+    usage: cited
+  - title: "NIS-2-Richtlinie: Sind Sie betroffen? (IHK Braunschweig)"
+    author: "IHK Braunschweig"
+    url: https://www.ihk.de/braunschweig/beratung-und-service/innovation/cybersicherheit-fuer-ihr-unternehmen/nis-2-richtlinie-in-kraft-getreten-6837460
+    license: free-access
+    licenseUrl: https://www.ihk.de/braunschweig/impressum
+    usage: cited
+  - title: "EDPB Guidelines at a glance: Personal data breaches - what to do"
+    author: "European Data Protection Board"
+    url: https://www.edpb.europa.eu/system/files/2026-10/edpb_guidelines-at-a-glance_data_breaches_en_1.pdf
+    license: free-access
+    licenseUrl: https://www.edpb.europa.eu/copyright_de
+    usage: cited
   - title: "Five whys"
     author: Wikipedia contributors
     url: https://en.wikipedia.org/wiki/Five_whys
     license: CC-BY-SA-4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
     usage: cited
-  - title: "Root cause analysis"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Root_cause_analysis
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
-    usage: cited
-  - title: "Issue tracking system"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Issue_tracking_system
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
-    usage: cited
-  - title: "Service-level agreement"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Service-level_agreement
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
-    usage: cited
 ---
 
-## Das System führen, nicht nur Tickets
+## Das System steuern, nicht nur die Tickets
 
-Auf Experten-Niveau verantwortest du, wie Störungs- und Anfragebearbeitung als System funktioniert: Methoden, Kennzahlen, Tool-Konfiguration und Kapazität. Deine Entscheidungen prägen das Verhalten des ganzen Teams.
+Auf dem Niveau „Experte“ verantwortest du Störungs- und Anfragebearbeitung als System: Methoden, Kennzahlen, Kategorien, Kapazität und rechtliche Pflichten. Das ist allgemeine Bildung, keine Rechtsberatung.
 
 ## Methoden der Ursachenanalyse und ihre Grenzen
 
-Die **5-Why-Methode** fragt wiederholt „warum?“, um ein Problem auf seine Ursache zurückzuführen. Sie ist einfach und für Teamgespräche nützlich. Ihre Grenzen sind bekannt: Die Tiefe von fünf ist willkürlich, sie folgt oft nur einer Ursachenkette, obwohl es mehrere gibt, und sie kann bei Symptomen stehen bleiben. Kombiniere sie bei komplexen oder schweren Störungen mit Daten (Protokolle, Zeitleisten, Änderungsdatensätze) und strukturierteren Analysen, und suche nach beitragenden Faktoren in Prozessen und Werkzeugen – nicht nach Personen, denen man die Schuld geben kann.
+Die **5-Why-Methode** fragt wiederholt „Warum?“, um ein Problem auf seine Ursache zurückzuführen. Sie ist schnell vermittelt, doch Kritikerinnen nennen Grenzen. Ein Essay von 2017 in BMJ Quality & Safety (Card) argumentiert, sie folge einer einzigen Kette, obwohl verschiedene Teams verschiedene gültige Ketten bilden würden, ziele auf eine Ursache, obwohl Unfälle selten nur eine haben, nehme ohne Begründung an, die am weitesten entfernte Ursache sei das beste Ziel, und lade zum Schlussfolgern statt Beobachten ein; höchstens sei sie eine Lehrhilfe. Eine erzählende Kritik der Ursachenanalyse im Gesundheitswesen (Peerally und Kolleginnen, BMJ Quality & Safety, 2017, begutachtet, keine systematische Übersicht) ergänzt ungleiche Untersuchungsqualität, schwache Maßnahmen wie Erinnerungen, Ergebnisse, die die Betroffenen nicht erreichen, einzeln analysierte Vorfälle und Berichte, die zum Ritual werden.
+
+Beides betrifft Patientensicherheit, die Übertragung auf den IT-Support geschieht also per Analogie. Praktische Lehren: Nutze die 5-Why-Methode als Gesprächseinstieg, stütze sie mit Logs, Zeitleisten und Änderungsprotokollen, suche mehrere beitragende Ursachen, bevorzuge Maßnahmen, die die Gefahr beseitigen, gegenüber Erinnerungen, benenne Verantwortliche und verfolge Maßnahmen bis zum Abschluss, teile Erkenntnisse über Teams hinweg und halte Nachbetrachtungen schuldzuweisungsfrei (Incident-Management-Leitfaden von Google).
 
 ## Ausgewogene Kennzahlen
 
-Eine einzelne Tempo-Kennzahl wie „geschlossene Tickets pro Person“ verleitet dazu, Tickets zu früh zu schließen. Kombiniere Kennzahlen, die sich ausgleichen:
-
-- **Lösungszeit** im Vergleich zum SLA (Tempo);
-- **Wiedereröffnungsquote** (Qualität der Lösung);
-- **Zufriedenheit der Nutzenden** nach Abschluss (Erleben);
-- **Alter des Rückstands** (wie lange Tickets warten).
-
-Überprüfe das Set regelmäßig und besprich es mit dem Team – Kennzahlen dienen dem Lernen, nicht der Bestrafung.
+Eine einzelne Geschwindigkeitskennzahl wie „geschlossene Tickets pro Person“ verleitet zu zu frühem Schließen. Die IT-Dienste der Universität Oldenburg berichten zum Beispiel die durchschnittliche Lösungsdauer, den Anteil der Incidents, die innerhalb der vereinbarten Servicezeit gelöst werden, und die Lösungsquote im First Level. Ergänze Maße für Qualität und Erleben, etwa Wiedereröffnungsquote, Zufriedenheit nach dem Abschluss und Alter des Rückstands (üblich in Service Desks, kein Ergebnis der hier genutzten Quellen). Eine Schnellübersicht von 41 Arbeiten zu Leistungsanreizen im Gesundheitswesen (Li und Evans, 2022) fand Fixierung auf die Messgröße, Tunnelblick und Manipulation; das ist Evidenz aus dem Gesundheitswesen und ein Grund, die eigenen Kennzahlen zu prüfen. Kennzahlen dienen dem Lernen, nicht der Bestrafung.
 
 ## Kategorien, die nützliche Daten liefern
 
-Kategorien dienen dazu, Tickets **zuzuweisen** und **Muster sichtbar** zu machen. Bietet ein Tool 140 Kategorien und wird in 40 % der Fälle „Sonstiges“ gewählt, sind die Daten wertlos. Entwirf ein kleines, klares Set, das sich daran orientiert, was Zuweisung und Berichte wirklich brauchen, erkläre es und überprüfe es regelmäßig.
+Kategorien dienen dazu, Tickets zu **leiten** und **Muster sichtbar** zu machen. Bietet ein Werkzeug 140 Kategorien und landen 40 % der Tickets unter „Sonstiges“, zeigen die Daten nichts. Bilde eine kleine Auswahl nach dem, was Weiterleitung und Auswertung brauchen, nimm die erste Entscheidung (Störung oder Serviceanfrage) hinein und prüfe sie regelmäßig.
 
 ## Der Rückstand als Flussproblem
 
-Wächst der Rückstand, vergleiche **eingehende und gelöste Tickets** nach Kategorie und Team. Ist die Nachfrage gestiegen – etwa nach einem Rollout – oder die Kapazität gesunken? Welche wiederkehrenden Themen treiben das Volumen? Die Hebel unterscheiden sich: Nachfrage senken, indem Ursachen beseitigt und Self-Service angeboten wird, oder Kapazität erhöhen beziehungsweise verlagern. Alte Tickets massenhaft zu schließen verdeckt das Problem nur.
+Wenn der Rückstand wächst, vergleiche **eingehende und gelöste Tickets** nach Kategorie und Team. Der Rückstand ändert sich um Zugang minus Abgang: 400 Zugänge und 360 Abgänge bedeuten 40 mehr pro Woche. Ist die Nachfrage gestiegen, etwa nach einem Rollout, oder die Kapazität gesunken? Senke die Nachfrage, indem du Ursachen beseitigst und Selbsthilfe anbietest, oder erhöhe die Kapazität. Alte Tickets massenhaft zu schließen verdeckt das Problem nur.
 
-## Beispiel aus der Praxis
+## Wenn ein Incident auch ein rechtliches Ereignis ist
 
-Nach einem Laptop-Rollout hat sich der Rückstand in Noras Service Desk verdoppelt. Ihre Flussanalyse zeigt, dass 60 % der neuen Tickets Treiber für Dockingstationen betreffen. Sie fordert ein festes Treiberpaket an, veröffentlicht einen Self-Service-Artikel und plant für vier Wochen zusätzliche Kapazität ein. Innerhalb eines Monats ist der Rückstand wieder normal.
+Manche Incidents setzen rechtliche Fristen in Gang. Bei einer Verletzung des Schutzes personenbezogener Daten verlangt die DSGVO die Meldung an die Aufsichtsbehörde möglichst binnen 72 Stunden nach Bekanntwerden, es sei denn, ein Risiko ist unwahrscheinlich (Art. 33 Abs. 1; Zusammenfassung des EDPB). Einrichtungen im Anwendungsbereich des EU-Systems NIS 2 melden erhebliche Sicherheitsvorfälle in Stufen: frühe Warnung binnen 24 Stunden nach Kenntnis, Vorfallmeldung binnen 72 Stunden, Abschlussbericht binnen eines Monats nach der Vorfallmeldung (ENISA-Infografik; die Mitgliedstaaten legen Einzelheiten fest). Das deutsche Umsetzungsgesetz gilt laut IHK seit dem 6. Dezember 2025; ob dein Arbeitgeber betroffen ist, klärt die Compliance-Funktion, nicht der Service Desk.
+
+Der Service Desk kann diese Fristen einplanen: Triage-Regeln, die verlorene Geräte, Phishing, Schadsoftware, ungewöhnlichen Zugriff und falsche Empfänger markieren und sofort an die Ansprechperson für Sicherheit oder Datenschutz leiten; Erstmeldungen mit Zeitstempel, weil „Kenntnis“ eine Rechtsfrage ist; und eine klare Grenze: Der Service Desk erkennt und eskaliert, die Verantwortlichen entscheiden über die Meldung. Der NIST-Leitfaden zur Vorfallreaktion von 2025 (SP 800-61 Rev. 3) versteht die Vorfallreaktion ebenfalls als Teil des Cybersicherheits-Risikomanagements, mit Erkenntnissen, die in die Verbesserung zurückfließen.
+
+## Praxisbeispiel
+
+Noras Rückstand hat sich nach einem Laptop-Rollout verdoppelt, und 60 % der neuen Tickets betreffen einen Docking-Station-Treiber. Sie bittet um ein festes Treiberpaket, veröffentlicht einen Selbsthilfe-Artikel und stellt vorübergehend Kapazität bereit. Bei der Durchsicht findet sie zwei Meldungen über falsch adressierte E-Mails, die einen Tag lagen, und ergänzt eine Triage-Regel, die „an falschen Empfänger gesendet“ an die Datenschutzansprechperson leitet.
 
 ## Das Wichtigste in Kürze
 
-- Die 5-Why-Methode mit Daten nutzen; mehrere Ursachen suchen, Schuldzuweisungen vermeiden.
-- Tempo, Qualität, Zufriedenheit und Rückstandsalter ausbalancieren.
-- Wenige, zweckmäßige Kategorien machen Berichte verlässlich.
-- Rückstandswachstum als Flussproblem behandeln: Zufluss, Abfluss, Treiber.
+- Nutze die 5-Why-Methode mit Daten, suche mehrere Ursachen, bevorzuge starke Maßnahmen, verfolge sie bis zum Abschluss und halte Nachbetrachtungen schuldzuweisungsfrei.
+- Balanciere Geschwindigkeit, Qualität, Zufriedenheit und Rückstandsalter und prüfe, ob eine Kennzahl unerwünschtes Verhalten auslöst.
+- Wenige, zielgerichtete Kategorien machen Auswertungen verlässlich; wachsender Rückstand ist ein Flussproblem.
+- Baue Triage-Regeln, damit Sicherheits- und Datenschutzmeldungen sofort die Verantwortlichen erreichen; rechtliche Fristen können mit dem Bekanntwerden laufen.

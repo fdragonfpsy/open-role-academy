@@ -2,23 +2,46 @@
 id: incident-request-handling-practitioner
 competency: incident-request-handling
 level: practitioner
-title: "Über das einzelne Ticket hinaus: Eskalation, Massenstörungen, Wissen und wiederkehrende Probleme"
+title: "Vom einzelnen Ticket zum Arbeitsfluss: Eskalation, Großstörungen, Sicherheitsmeldungen und Probleme"
 objectives:
-  - Rechtzeitig und mit vollständigen Informationen eskalieren.
-  - Viele zusammengehörige Tickets über einen Haupt-Incident bearbeiten.
-  - Wissensdatenbank-Artikel aufbauen und wiederkehrende Störungen erkennen, die eine Ursachenanalyse brauchen.
+  - "Nach Fachwissen und nach Zeit eskalieren, mit vollständiger Übergabe."
+  - "Eine Großstörung mit einem Hauptticket, klaren Rollen und zentraler Kommunikation führen."
+  - "Meldungen erkennen, die Sicherheits- oder Datenschutzvorfälle sind, und sofort weiterleiten."
+  - "Wiederherstellung des Services und Beseitigung der Ursache trennen."
 minutes: 25
 resources:
+  - uol-incident-management
+  - cabinet-office-technical-incident-management
+  - google-sre-book-managing-incidents
+  - edpb-data-breaches-at-a-glance
+  - bsi-der-2-1-incident-handling
+  - wikipedia-de-trouble-ticket-system
   - wikipedia-de-incident-management
-  - wikipedia-de-5-why-methode
-  - wikipedia-knowledge-base
 status: ai-draft
 sources:
-  - title: "Incident management (ITSM)"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Incident_management_(ITSM)
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
+  - title: "Incident-Management (IT-Dienste, Universität Oldenburg)"
+    author: "Carl von Ossietzky Universität Oldenburg"
+    url: https://uol.de/itdienste/ueber-uns/it-service-management/incident-management
+    license: free-access
+    licenseUrl: https://uol.de/impressum
+    usage: cited
+  - title: "Technical incident management guidance (Cabinet Office Digital Handbook)"
+    author: "Cabinet Office, UK government"
+    url: https://digital-handbook.cabinetoffice.gov.uk/docs/software/technical-incident-management-guidance.html
+    license: OGL-UK-3.0
+    licenseUrl: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
+    usage: cited
+  - title: "Managing Incidents (Site Reliability Engineering, chapter 14)"
+    author: "Andrew Stribblehill, Google"
+    url: https://sre.google/sre-book/incident-response/
+    license: CC-BY-NC-ND-4.0
+    licenseUrl: https://creativecommons.org/licenses/by-nc-nd/4.0/
+    usage: cited
+  - title: "EDPB Guidelines at a glance: Personal data breaches - what to do"
+    author: "European Data Protection Board"
+    url: https://www.edpb.europa.eu/system/files/2026-10/edpb_guidelines-at-a-glance_data_breaches_en_1.pdf
+    license: free-access
+    licenseUrl: https://www.edpb.europa.eu/copyright_de
     usage: cited
   - title: "Issue tracking system"
     author: Wikipedia contributors
@@ -32,41 +55,49 @@ sources:
     license: CC-BY-SA-4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
     usage: cited
-  - title: "Root cause analysis"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Root_cause_analysis
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
-    usage: cited
 ---
 
 ## Vom einzelnen Ticket zum Arbeitsfluss
 
-Auf diesem Niveau bearbeitest du komplexe Tickets, unterstützt Kolleginnen und Kollegen und erkennst Muster. Vier Gewohnheiten machen den Unterschied: gut eskalieren, zusammengehörige Tickets bündeln, Wissen teilen und wiederkehrende Probleme erkennen.
+Auf dem Niveau „Fortgeschritten“ bearbeitest du komplexe Tickets und erkennst Muster: gut eskalieren, Großstörungen führen, Sicherheitsmeldungen erkennen, Wissen teilen und Umgehungslösung und Beseitigung der Ursache trennen. Das ist allgemeine Bildung; Ablauf und rechtliche Pflichten deiner Organisation klärst du im Einzelfall.
 
-## Rechtzeitig und vollständig eskalieren
+## Eskalieren nach Fachwissen und nach Zeit
 
-Eskalieren ist kein Versagen; zu spätes Eskalieren schon. Eskaliere, wenn ein Ticket Fachwissen oder Berechtigungen braucht, die du nicht hast, oder wenn das **SLA-Ziel gefährdet** ist. Übergib ein vollständiges Bild: Symptome, Auswirkung, bisherige Schritte mit ihren Ergebnissen und deine Vermutung. Das übernehmende Team sollte nie bei null anfangen müssen, und die Nutzenden sollten wissen, wer jetzt an ihrem Anliegen arbeitet.
+Eskalieren ist kein Scheitern; zu spätes Eskalieren ist es. Service Desks sind meist in Stufen organisiert. Im Modell der IT-Dienste der Universität Oldenburg erfasst, kategorisiert und behebt der First Level einfache Störungen, der Second Level hat die Spezialisten für bestimmte Systeme, der Third Level sitzt typischerweise beim Hersteller. Das ist die **funktionale Eskalation**: Das Ticket geht an Personen mit dem nötigen Wissen oder den nötigen Rechten.
 
-## Massenstörungen: ein Hauptticket
+Dieselbe Seite nennt zwei **Zeitauslöser**: Eskaliert wird, wenn die vereinbarte Reaktionszeit ohne ersten Kontakt abläuft oder die Lösungszeit überschritten wird. Ein Incident Manager ist die erste Eskalationsstufe für Incidents, die nicht innerhalb des vereinbarten Service-Levels gelöst werden können.
 
-Melden viele Nutzende innerhalb weniger Minuten dasselbe Problem – VPN ausgefallen, E-Mail langsam –, leg **einen Haupt-Incident** an, verknüpfe die Tickets der Nutzenden damit und **kommuniziere zentral** (Statusseite, Banner, Sammelnachricht). Das technische Team konzentriert sich auf eine Untersuchung; alle Nutzenden erhalten trotzdem die Lösung, wenn der Haupt-Incident geschlossen wird.
+Gib ein vollständiges Bild weiter: Symptome, Auswirkung, bisherige Schritte mit Ergebnissen und deine Vermutung. Das empfangende Team soll nicht bei null anfangen, und die Person soll wissen, wer sich jetzt kümmert.
 
-## Wissen, das man wiederverwenden kann
+## Großstörungen: ein Hauptticket, klare Rollen
 
-Lösen Kolleginnen und Kollegen dasselbe Problem immer wieder von vorn, verschwendet das Team Zeit. Ein kurzer **Wissensdatenbank-Artikel** – Symptome, Ursache (falls bekannt), Lösung Schritt für Schritt, Datum der letzten Prüfung – ermöglicht allen eine schnelle, einheitliche Lösung. Gute Artikel lassen sich Nutzenden auch als **Self-Service** anbieten. Verlinke den Artikel in Tickets, damit er genutzt und verbessert wird.
+Wenn innerhalb weniger Minuten viele Personen dasselbe Problem melden (VPN ausgefallen, E-Mail langsam), behandle es als **Major Incident**: Sehr viele Nutzende sind betroffen, und die Arbeit ist gestört. Lege **ein Hauptticket** an, verknüpfe die Nutzertickets damit und **kommuniziere zentral** (Statusseite, Banner, Gruppennachricht). Verknüpfte Personen erhalten die Lösung, wenn das Hauptticket geschlossen wird.
 
-## Wiederkehrende Störungen deuten auf Probleme hin
+Für die höchsten Prioritäten nennt das Cabinet Office vier Rollen, die in einem kleinen Team eine Person bündeln kann: eine **Incident-Leitung**, die koordiniert und eskaliert, eine **Kommunikationsleitung**, die **technische Unterstützung** und eine **dokumentierende Person** mit Zeitstempel. Es verlangt für jeden P1- und P2-Incident eine Nachbesprechung.
 
-Kommt dieselbe Störung jeden Montag wieder und wird durch einen Neustart „behoben“, ist der Neustart ein **Workaround**, keine Lösung. Leg einen **Problem-Datensatz** an und beginne eine **Ursachenanalyse**: Daten sammeln (wann, wo, was hat sich geändert), Hypothesen prüfen und nach der Ursache hinter dem Symptom suchen. Stell den Service mit dem Workaround wieder her, bis die Ursache beseitigt ist.
+Das Buch zum Site Reliability Engineering von Google ergänzt zwei Gewohnheiten. **Früh ausrufen**: Einen Incident auszurufen und nach schneller Lösung zu schließen ist besser, als die Struktur erst nach Stunden in einem wachsenden Problem aufzubauen; das Team der Autorenschaft ruft zum Beispiel aus, wenn ein zweites Team nötig ist, Kundschaft den Ausfall sieht oder eine Stunde konzentrierter Analyse keine Lösung brachte (deine Schwellen können anders sein). **Übergaben ausdrücklich machen**: Die abgebende Leitung sagt, dass die Rolle übergeht, und bleibt, bis die neue Leitung bestätigt.
 
-## Beispiel aus der Praxis
+## Sicherheits- und Datenschutzmeldungen
 
-In zwei Wochen fallen Aylin elf Tickets zu einem Scanner auf, der seine Netzwerkverbindung verliert. Jedes wurde mit „Scanner neu gestartet“ geschlossen. Sie schreibt einen Wissensdatenbank-Artikel mit dem Workaround und legt einen Problem-Datensatz an. Die Analyse zeigt, dass die IP-Adresse des Scanners mit einem neuen Gerät kollidiert. Nach Vergabe einer festen Adresse hören die Tickets auf.
+Manche Tickets sind Sicherheits- oder Datenschutzvorfälle: ein gestohlener Laptop mit Kundendaten, ein Postfach, das Phishing-Mails versendet, eine Datei an die falsche Adresse. Erkenne sie und gib sie sofort über den Weg deiner Organisation weiter; das Cabinet Office hält fest, dass Cyber-Vorfälle und Datenpannen eigene formale Meldewege haben.
+
+Rechtliche Fristen können ab dem Bekanntwerden laufen. Nach der DSGVO ist eine Verletzung des Schutzes personenbezogener Daten der Aufsichtsbehörde unverzüglich und möglichst binnen 72 Stunden nach Bekanntwerden zu melden, es sei denn, ein Risiko für Personen ist unwahrscheinlich (Art. 33 Abs. 1; Zusammenfassung des EDPB). Ein zwei Tage ungelesenes Ticket verbraucht viel dieser Zeit; halte daher die genaue Uhrzeit der ersten Meldung fest.
+
+## Wissen, das du wiederverwenden kannst
+
+Wenn Kolleginnen und Kollegen dasselbe Problem immer wieder von vorn lösen, verschwendet das Team Zeit. Ein kurzer **Wissensdatenbank-Artikel** (Symptome, Ursache falls bekannt, Schritte, Datum der letzten Prüfung) hilft allen, es einheitlich zu lösen, und dient als **Selbsthilfe**. Verlinke ihn in Tickets.
+
+## Wiederkehrende Störungen deuten auf Probleme
+
+Das Incident Management stellt die vereinbarte Servicequalität schnell wieder her. In der Prozessbeschreibung aus Oldenburg gehört das Beseitigen von Ursachen ausdrücklich nicht dazu: Das ist **Problem Management**, wohin der Second Level übergibt, wenn sich die Ursache nicht beseitigen lässt. Kehrt dieselbe Störung jeden Montag wieder und „behebt“ ein Neustart sie, ist der Neustart ein **Workaround**. Eröffne einen **Problemdatensatz**, sammle Daten (wann, wo, was hat sich geändert), prüfe Hypothesen und behalte den Workaround, bis die Ursache beseitigt ist.
+
+## Praxisbeispiel
+
+Aylin fallen elf Tickets zu einem Scanner auf, der seine Netzwerkverbindung verliert, jedes mit „Scanner neu gestartet“ geschlossen. Sie schreibt einen Wissensdatenbank-Artikel mit dem Workaround und eröffnet einen Problemdatensatz; die Analyse zeigt einen IP-Adresskonflikt, und nach einer festen Adresse hören die Tickets auf. An einem anderen Tag meldet eine Kollegin einen Laptop mit einer Kundenliste, im Zug liegen geblieben: Aylin gibt das sofort mit der genauen Uhrzeit an die Ansprechperson für Sicherheit und Datenschutz weiter.
 
 ## Das Wichtigste in Kürze
 
-- Früh und vollständig eskalieren; die Nutzenden informieren.
-- Viele gleiche Meldungen → ein Haupt-Incident, zentrale Kommunikation.
-- Wiederholte Lösungen in Wissensdatenbank-Artikel überführen.
-- Wiederkehrende Störungen brauchen eine Ursachenanalyse, keine endlosen Workarounds.
+- Eskaliere nach Fachwissen und nach Zeit, mit vollständiger Übergabe.
+- Viele gleiche Meldungen sind ein Major Incident: ein Hauptticket, benannte Rollen, zentrale Kommunikation, eine Nachbesprechung.
+- Sicherheits- und Datenschutzmeldungen gehen sofort auf den festgelegten Weg; die Frist kann mit dem Bekanntwerden beginnen.
+- Wiederholte Lösungen werden zu Wissensartikeln; ein Workaround stellt den Service wieder her, ein Problemdatensatz beseitigt die Ursache.

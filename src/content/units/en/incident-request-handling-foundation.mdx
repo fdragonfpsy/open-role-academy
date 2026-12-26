@@ -4,16 +4,37 @@ competency: incident-request-handling
 level: foundation
 title: "Handling tickets well: recording, prioritising, informing and closing"
 objectives:
-  - Record tickets with the information others need to continue the work.
-  - Prioritise incidents by impact and urgency.
-  - Keep users informed and close tickets with a confirmed, documented resolution.
+  - Tell an incident from a service request and record a ticket with the information others need.
+  - Prioritise incidents by impact and urgency using a written matrix.
+  - Keep users informed, close tickets with a documented resolution and recognise security reports that need a different route.
 minutes: 20
 resources:
+  - cabinet-office-technical-incident-management
+  - uol-incident-management
+  - bu-incident-priority-matrix
   - wikipedia-issue-tracking-system
   - wikipedia-incident-management-itsm
   - wikipedia-service-level-agreement
 status: ai-draft
 sources:
+  - title: "Technical incident management guidance (Cabinet Office Digital Handbook)"
+    author: "Cabinet Office, UK government"
+    url: https://digital-handbook.cabinetoffice.gov.uk/docs/software/technical-incident-management-guidance.html
+    license: OGL-UK-3.0
+    licenseUrl: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
+    usage: cited
+  - title: "Incident-Management (IT-Dienste, Universität Oldenburg)"
+    author: "Carl von Ossietzky Universität Oldenburg"
+    url: https://uol.de/itdienste/ueber-uns/it-service-management/incident-management
+    license: free-access
+    licenseUrl: https://uol.de/impressum
+    usage: cited
+  - title: "Priority Matrix (Boston University IT)"
+    author: "Boston University Information Services & Technology"
+    url: https://www.bu.edu/tech/about/service/incident-management/managing-tickets/priority-matrix
+    license: free-access
+    licenseUrl: https://www.bu.edu/tech/about/service/incident-management/managing-tickets/priority-matrix
+    usage: cited
   - title: "Issue tracking system"
     author: Wikipedia contributors
     url: https://en.wikipedia.org/wiki/Issue_tracking_system
@@ -36,7 +57,11 @@ sources:
 
 ## Why this matters
 
-Tickets are how IT support remembers, coordinates and proves its work. A good ticket saves time for everyone: the next colleague can continue without calling the user again, patterns become visible in reports, and users trust that nothing gets lost. Handling a ticket well follows four steps: record, prioritise, inform, close.
+Tickets are how IT support remembers, coordinates and proves its work. A good ticket lets the next colleague continue without calling the user again, makes patterns visible and keeps users' trust. Handling a ticket well means: sort, record, prioritise, inform, close. This is general education; your organisation's process and priority matrix decide the details.
+
+## Sort: incident or service request?
+
+Not every contact is a fault. A common definition, used for example by the IT services of the University of Oldenburg, calls an **incident** an unplanned interruption of an IT service or a reduction in its quality. A **service request** is an order, such as a new user ID or a shared drive; it follows its own process (request fulfilment) and is not prioritised like an outage.
 
 ## Record: what the next person needs
 
@@ -52,23 +77,37 @@ When a user reports a problem, capture:
 
 ## Prioritise: impact and urgency
 
-Not every ticket is equally important. A common approach derives priority from two questions: **How big is the impact?** (how many users, how critical the service) and **How urgent is it?** (how quickly does harm occur). An order system that is down for the whole sales team outranks a single broken mouse — the mouse can still be swapped quickly. Priority depends on the situation, not on the position of the person who calls.
+Published guidance, such as the UK Cabinet Office's technical incident management guidance, tells staff to classify every incident by two factors: **impact** and **urgency**.
+
+- **Impact** asks how many people are affected, which business function is blocked and whether sensitive data is at risk.
+- **Urgency** asks how soon the harm becomes serious: is there a deadline, is there a workaround, is it getting worse? Boston University's matrix puts it as how long until the organisation is significantly affected, so a high-impact problem can have low urgency (for example, an issue that only matters at the end of the financial year).
+
+The two answers are combined in a matrix. The Cabinet Office example is a three-by-three grid that yields priorities P1 (highest) to P5. An order system down for the whole sales team on a trading day has high impact and high urgency; a broken mouse for one user, with a spare on the shelf, has low impact and low urgency.
+
+Does the caller's position count? That is a policy decision. The Cabinet Office lists senior staff among its impact factors; other organisations do not. Either way, the rule belongs in the written matrix, so that priority does not depend on who calls loudest.
+
+Targets differ between organisations. For a top-priority incident, the Cabinet Office guidance names a response within 20 minutes and resolution within one hour; Boston University names initial assignment within 15 minutes and resolution within two hours. Work with the targets of the organisation you serve.
 
 ## Inform: no news is bad news
 
-Users can accept delays if they know **why** and **until when**. Send short updates when the status changes or when an SLA target is at risk, and offer a **workaround** where possible. Never set a ticket to "solved" just to meet a target.
+Users can accept delays if they know **why** and **until when**. Send short updates when the status changes or a target is at risk, and offer a **workaround**. Never set a ticket to "solved" just to meet a target.
 
 ## Close: confirmed and documented
 
-Close an incident when the service works again, the user has **confirmed** it (or an agreed period has passed) and the **resolution is documented** in a way that helps the next person with the same issue.
+An incident is resolved when service is restored. The Cabinet Office guidance has the incident lead agree this and then update the ticket with the fix and, if known, the root cause. Many service desks also ask the user to confirm, or close after an agreed period; follow your own policy. Removing the underlying cause is a separate process (problem management, practitioner level). Write the resolution so that the next person can use it.
+
+## Some reports are not ordinary tickets
+
+Watch for signs of a security or data problem: a lost laptop or phone with company data, a clicked phishing link, unusual sign-in alerts. The Cabinet Office guidance notes that cyber incidents and data breaches have their own formal reporting routes. Record the facts and pass the report on through your organisation's security or data protection route at once.
 
 ## Worked example
 
-Sven receives a call: "Outlook keeps crashing." He records the error message, notes that it started after this morning's update and that two colleagues have the same issue. Because three users are affected and e-mail is critical, he sets a high priority, informs them that a fix is being prepared, offers webmail as a workaround and later closes the ticket with the confirmed fix.
+Sven receives a call: "Outlook keeps crashing." He records the error message, notes that it started after this morning's update and that two colleagues have the same issue. He treats it as an incident, not a request. Under his team's matrix, three affected users and a business-critical tool mean high priority. He informs them, offers webmail as a workaround and later closes the ticket with the confirmed fix.
 
 ## Key takeaways
 
+- Sort first: incident (service interrupted or degraded) or service request.
 - Record symptom, time, changes, scope, contact and steps tried.
-- Priority = impact × urgency, not the caller's position.
-- Inform proactively; offer workarounds.
-- Close only when confirmed — and document the fix.
+- Priority comes from impact and urgency in a written matrix, not from who calls loudest; targets differ between organisations.
+- Inform proactively; offer workarounds; close only with a documented resolution.
+- Lost devices, phishing and suspicious sign-ins go through the security or data protection route at once.
