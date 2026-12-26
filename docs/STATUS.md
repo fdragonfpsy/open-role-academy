@@ -1,5 +1,12 @@
 # Status
 
+## 2026-12-26 (quality agent, Sat evening) — troubleshooting-methods
+
+- Ledger row 36 done: units (en/de, three levels) re-sourced on NIST SP 800-92, the Git bisect documentation, the NHS QSIR fishbone tool, a systematic review of cognitive biases in medical decisions (with its limits), the two BMJ Quality & Safety critiques of root cause analysis and the Google SRE/Cabinet Office review guidance; 16 items (was 12), 0 warnings for this competency; knowledge note and human-review row (risk low) added.
+- Not verified: the Taymor video itself (description page only), a primary source for the symptomatic/topographic and top-down/bottom-up labels, Section 5 of NIST SP 800-92; no German video found; no systematic review of IT troubleshooting methods found.
+- Counts: 14 roles, 130 competencies, 728 units, 1530 items, 1153 resources. Validator: 0 errors, 10 warnings (all in open ledger rows).
+- Stop reason (run): two competencies done (rows 35 and 36); stopping here to keep the run's depth and usage steady. Next open row: 37 `user-support-communication`.
+
 ## 2026-12-26 (quality agent, Sat evening) — incident-request-handling
 
 - Ledger row 35 done: units (en/de, 3 levels) rewritten on Cabinet Office incident guidance, a Boston University priority matrix, the Oldenburg IT services process page, NIST SP 800-61 Rev. 3, ENISA/IHK on NIS 2 reporting and two BMJ Quality & Safety critiques of root cause analysis; GDPR Art. 33 and NIS 2 clocks added as "route at once" guidance for the desk. 19 items (was 12), 0 validator warnings for this competency. Knowledge note `docs/knowledge/incident-request-handling.md`; human-review row added (risk medium).
