@@ -125,16 +125,28 @@
   }
 }
 
+/*
+ * Unit reading text (D3, docs/DESIGN.md §6): measure about 70 characters (the column is set on the unit page),
+ * line height 1.6, paragraph gap 1em (baseline distance 2.6 lines-heights-of-text, WCAG 1.4.8), left-aligned.
+ * Hierarchy comes from size, weight, space and one hairline; there is no decoration inside the text.
+ */
+.prose-unit {
+  @apply text-base;
+}
+.prose-unit > h2:first-child,
+.prose-unit > section:first-child > h2:first-child {
+  @apply mt-0 border-t-0 pt-0;
+}
 .prose-unit h2 {
-  @apply mt-8 mb-3 text-xl font-bold;
+  @apply mt-12 mb-3 border-t border-line pt-8 text-xl font-bold;
 }
 .prose-unit h3 {
-  @apply mt-6 mb-2 text-lg font-bold;
+  @apply mt-8 mb-2 text-lg font-semibold;
 }
 .prose-unit p,
 .prose-unit ul,
 .prose-unit ol {
-  @apply mb-4 leading-relaxed;
+  @apply mb-4;
 }
 .prose-unit ul {
   @apply list-disc pl-6;
@@ -142,8 +154,21 @@
 .prose-unit ol {
   @apply list-decimal pl-6;
 }
+.prose-unit li {
+  @apply mb-1.5;
+}
+.prose-unit li > ul,
+.prose-unit li > ol {
+  @apply mt-1.5 mb-0;
+}
+.prose-unit li::marker {
+  @apply text-muted;
+}
+.prose-unit strong {
+  @apply font-semibold;
+}
 .prose-unit a {
-  @apply text-brand underline;
+  @apply text-brand underline underline-offset-2;
 }
 .prose-unit code {
   @apply rounded-sm bg-sunken px-1 font-mono text-sm;
@@ -152,14 +177,37 @@
   @apply mb-4 overflow-x-auto rounded-md bg-sunken p-3 text-sm;
 }
 .prose-unit table {
-  @apply mb-4 block max-w-full overflow-x-auto text-sm;
+  @apply mb-6 block max-w-full overflow-x-auto border-collapse text-sm;
+  font-variant-numeric: tabular-nums;
 }
 .prose-unit th,
 .prose-unit td {
-  @apply border border-line px-2 py-1 text-left;
+  @apply border-b border-line px-3 py-2 text-left align-top;
 }
 .prose-unit th {
-  @apply bg-sunken;
+  @apply border-line-strong bg-sunken font-semibold;
+}
+
+/* Worked example: a plain white panel, the story part of the unit. */
+.prose-unit section.unit-example {
+  @apply mt-12 rounded-md border border-line bg-surface p-5;
+}
+.prose-unit section.unit-example > h2 {
+  @apply mt-0 border-t-0 pt-0;
+}
+.prose-unit section.unit-example > :last-child {
+  @apply mb-0;
+}
+
+/* Key takeaways: the same tinted panel as the objectives, so the unit opens and closes on a summary. */
+.prose-unit section[data-recall] {
+  @apply mt-12 rounded-md bg-brand-soft p-5;
+}
+.prose-unit section[data-recall] > h2 {
+  @apply mt-0 border-t-0 pt-0;
+}
+.prose-unit section[data-recall] > :last-child {
+  @apply mb-0;
 }
 
 /* L2 level-up moment: a short fade-in; static under reduced motion (the global rule also shortens it). */

@@ -2,6 +2,12 @@
 
 Format: date — decision — reason — alternatives considered.
 
+## 2026-12-26 — Design D3: wrap unit sections at build time with a Sätteri hast plugin; declare `@astrojs/markdown-satteri` and `satteri`
+
+- Decision: the worked example and key takeaways are wrapped in `<section>` elements by a hast plugin (`src/lib/unit-sections.ts`) set through `markdown.processor: satteri({ hastPlugins })`. `@astrojs/markdown-satteri` 0.4.10 and `satteri` 0.11.7 are now listed in `package.json` (exact versions, already installed as dependencies of Astro 7; no new code in the lockfile).
+- Reason: CSS cannot style a heading plus the siblings that follow it, and wrapping at runtime (as L1 did for the takeaways) shifts the layout after load. In Astro 7 `.mdx` is compiled by Sätteri, which ignores `rehypePlugins` unless `@astrojs/markdown-remark` is installed (a heavier dependency and a slower build).
+- Alternatives: `@astrojs/markdown-remark` with a rehype plugin (new dependency, slower builds); wrapping in `recall-ui.ts` at runtime (layout shift, more runtime JS); styling only the takeaways and leaving the example unstyled; wrapper markup authored in every unit (364 content changes, outside the design agent's remit).
+
 ## 2026-12-26 — Weekly review: warn on padded distractors
 
 - Decision: the validator warns when more than 50 % of a competency's single-choice items have one uniquely longest distractor that is at least 1.3 × the length of the correct option (per language). `prompts/QUALITY.md` tells the quality agent to shorten the correct option instead of padding distractors.

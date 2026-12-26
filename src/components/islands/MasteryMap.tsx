@@ -46,7 +46,7 @@ export function MasteryMap({ lang, map, state, title, game }: Props) {
                 <span class="font-medium">
                   {name}
                   {game && (
-                    <span class="ml-2 rounded-sm border border-current px-1.5 py-0.5 text-xs font-semibold" data-testid="map-status">
+                    <span class="ml-2 inline-block whitespace-nowrap rounded-sm border border-current px-1.5 py-0.5 text-xs font-semibold" data-testid="map-status">
                       {t(lang, STATUS_KEY[n.status])}
                     </span>
                   )}

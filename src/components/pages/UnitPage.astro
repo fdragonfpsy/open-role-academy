@@ -6,6 +6,7 @@ import MasteryCheck from '../islands/MasteryCheck';
 import type { Lang } from '../../config/site';
 import { t } from '../../i18n';
 import { getQuizItems, getRoles } from '../../lib/content';
+import { splitTitle } from '../../lib/unit-title';
 interface Props {
   lang: Lang;
   entry: CollectionEntry<'units'>;
@@ -19,6 +20,8 @@ const resources = unit.resources
   .map((id) => allResources.find((r) => r.data.id === id)?.data)
   .filter((r) => r !== undefined);
 const indexed = (await getRoles(lang)).some((r) => r.competencies.some((c) => c.id === unit.competency));
+const title = splitTitle(unit.title);
+const levelRank = ['foundation', 'practitioner', 'advanced'].indexOf(unit.level) + 1;
 const items = (await getQuizItems(lang)).filter((i) => i.competency === unit.competency);
 const recallStrings = {
   prompt: t(lang, 'recall.prompt'),
@@ -32,32 +35,52 @@ const recallStrings = {
 ---
 
 <BaseLayout lang={lang} title={unit.title}>
-  <article data-pagefind-body={indexed ? '' : undefined}>
-    <p class="text-sm text-muted">
-      {t(lang, 'unit.competency')}: {competency?.data.title[lang]} · {t(lang, 'unit.level')}: {t(lang, `level.${unit.level}`)} ·
-      {unit.minutes}
-      {t(lang, 'unit.minutes')}
-    </p>
-    <h1 class="mt-1 mb-3 text-2xl font-bold sm:text-3xl">{unit.title}</h1>
-    {unit.status === 'ai-draft' && <AiDraftBadge lang={lang} />}
-    <section class="mt-6 rounded-md border border-line bg-surface p-4" aria-labelledby="objectives">
-      <h2 id="objectives" class="mb-2 font-semibold">{t(lang, 'unit.objectives')}</h2>
-      <ul class="list-disc pl-6">{unit.objectives.map((o) => <li>{o}</li>)}</ul>
+  <article class="mx-auto max-w-[34rem]" data-pagefind-body={indexed ? '' : undefined}>
+    <header>
+      <p class="text-sm text-muted">
+        {t(lang, 'unit.competency')}: <span class="font-semibold text-ink">{competency?.data.title[lang]}</span>
+      </p>
+      <h1 class="mt-2 hyphens-auto">
+        {
+          title.sub === null ? (
+            <span class="block text-2xl font-bold sm:text-3xl">{title.main}</span>
+          ) : (
+            <>
+              <span class="block text-2xl font-bold sm:text-3xl">{title.main}</span>{' '}
+              <span class="mt-2 block text-lg font-medium text-muted sm:text-xl">{title.sub}</span>
+            </>
+          )
+        }
+      </h1>
+      <ul class="mt-4 flex flex-wrap items-center gap-2 text-sm">
+        <li class="flex items-center gap-2 rounded-sm border border-line bg-surface px-2 py-1">
+          <span class="flex h-3 gap-0.5" aria-hidden="true">
+            {[1, 2, 3].map((n) => <span class={`w-2.5 shrink-0 rounded-sm ${n <= levelRank ? 'bg-signal' : 'bg-sunken'}`} />)}
+          </span>
+          <span>{t(lang, 'unit.level')}: <span class="font-semibold">{t(lang, `level.${unit.level}`)}</span></span>
+        </li>
+        <li class="px-1 py-1 text-muted">{unit.minutes} {t(lang, 'unit.minutes')}</li>
+        {unit.status === 'ai-draft' && <li><AiDraftBadge lang={lang} /></li>}
+      </ul>
+    </header>
+    <section class="mt-8 rounded-md bg-brand-soft p-5" aria-labelledby="objectives">
+      <h2 id="objectives" class="mb-2 text-base font-bold">{t(lang, 'unit.objectives')}</h2>
+      <ul class="list-disc space-y-1.5 pl-6 marker:text-brand">{unit.objectives.map((o) => <li>{o}</li>)}</ul>
     </section>
-    <div class="prose-unit mt-6" data-recall-root>
+    <div class="prose-unit mt-8" data-recall-root>
       <Content />
     </div>
     <script is:inline type="application/json" id="recall-strings" set:html={JSON.stringify(recallStrings).replace(/</g, '\\u003c')} />
-    <section class="mt-8" aria-labelledby="resources">
-      <h2 id="resources" class="mb-3 text-xl font-semibold">{t(lang, 'unit.resources')}</h2>
-      <ul class="space-y-3">
+    <section class="mt-12 border-t border-line pt-8" aria-labelledby="resources">
+      <h2 id="resources" class="mb-3 text-xl font-bold">{t(lang, 'unit.resources')}</h2>
+      <ul class="divide-y divide-line">
         {
           resources.map((r) => (
-            <li class="rounded-md border border-line bg-surface p-3">
-              <a href={r.url} class="font-medium text-brand underline" rel="noopener noreferrer">
+            <li class="py-3">
+              <a href={r.url} class="font-semibold text-brand underline underline-offset-2" rel="noopener noreferrer">
                 {r.title}
               </a>{' '}
-              <span class="text-sm text-muted">
+              <span class="mt-0.5 block text-sm text-muted">
                 ({r.mode === 'embed' ? t(lang, 'unit.openLink') : t(lang, 'unit.linkOnly')}, {t(lang, `format.${r.format}`)}, {r.language.toUpperCase()}, {r.minutes}{' '}
                 {t(lang, 'unit.minutes')}) · {t(lang, 'unit.author')}: {r.provider} · {t(lang, 'unit.source')}:{' '}
                 <a class="underline" href={r.url} rel="noopener noreferrer">{new URL(r.url).hostname}</a> · {t(lang, 'unit.license')}:{' '}
@@ -70,8 +93,8 @@ const recallStrings = {
     </section>
     {
       unit.sources.length > 0 && (
-        <section class="mt-8" aria-labelledby="sources">
-          <h2 id="sources" class="mb-3 text-xl font-semibold">{t(lang, 'unit.attribution')}</h2>
+        <section class="mt-12 border-t border-line pt-8" aria-labelledby="sources">
+          <h2 id="sources" class="mb-3 text-xl font-bold">{t(lang, 'unit.attribution')}</h2>
           <ul class="list-disc space-y-1 pl-6 text-sm">
             {unit.sources.map((s) => (
               <li>
@@ -89,8 +112,8 @@ const recallStrings = {
         </section>
       )
     }
-    <section class="mt-10" aria-labelledby="mastery" data-pagefind-ignore>
-      <h2 id="mastery" class="mb-3 text-xl font-semibold">{t(lang, 'mastery.title')}</h2>
+    <section class="mt-12 border-t border-line pt-8" aria-labelledby="mastery" data-pagefind-ignore>
+      <h2 id="mastery" class="mb-3 text-xl font-bold">{t(lang, 'mastery.title')}</h2>
       <MasteryCheck client:load lang={lang} unitId={unit.id} competency={unit.competency} competencyTitle={competency?.data.title[lang] ?? unit.competency} level={unit.level} items={items} />
     </section>
   </article>

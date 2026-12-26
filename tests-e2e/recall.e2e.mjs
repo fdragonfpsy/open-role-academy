@@ -117,8 +117,10 @@ async function noJs(browser, lang) {
   const tag = `[${lang}] no-JS:`;
   const { context, page } = await openUnit(browser, lang, { javaScriptEnabled: false });
   check((await page.locator('[data-recall-panel]').count()) === 0, `${tag} no recall panel`);
-  const items = await page.locator('[data-recall-root] > ul').last().locator('li').count();
-  check(items >= 2 && (await page.locator('[data-recall-root] > ul').last().isVisible()), `${tag} takeaways render as authored (${items})`);
+  // Since D3 the section is wrapped at build time, so the list is present and visible without JavaScript.
+  const list = page.locator('[data-recall-root] > section[data-recall] > ul').last();
+  const items = await list.locator('li').count();
+  check(items >= 2 && (await list.isVisible()), `${tag} takeaways render as authored (${items})`);
   await context.close();
 }
 
