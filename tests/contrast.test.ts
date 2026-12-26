@@ -58,6 +58,7 @@ const uiPairs: [string, string][] = [
   ['line-strong', 'surface'],
   ['brand', 'paper'],
   ['brand', 'sunken'],
+  ['brand', 'brand-soft'],
   ['signal', 'paper'],
   ['signal', 'surface'],
   ['signal', 'signal-soft'],

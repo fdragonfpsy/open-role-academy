@@ -214,7 +214,7 @@ One role per task, in the order of CLAUDE.md §4.3. Each task = framework + cont
 **Owned by the design agent. The builder does not work on these tasks.** One slice per Saturday-night run (02:37, after the weekly review; CLAUDE.md §16); the brief, rules, backlog and log are in `docs/DESIGN.md` §5.
 - [x] D1 Design foundation (direction, tokens, self-hosted font, screenshot and contrast scripts)
 - [x] D2 Home page
-- [ ] D3 Unit reading experience
+- [x] D3 Unit reading experience
 - [ ] D4 Quiz and mastery check
 - [ ] D5 Dashboard
 - [ ] D6 Onboarding / start

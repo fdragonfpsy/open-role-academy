@@ -1,5 +1,12 @@
 # Status
 
+## 2026-12-26 (design agent, Sat night) — D3 Unit reading experience
+
+- Unit page: reading column of about 65–70 characters (was about 105), 17 px text, h2/h3 rhythm with a hairline, long titles split into main line and subtitle (same text), level chip with the level-track glyph, minutes and the AI-draft label in one row, two calm panel types (objectives and key takeaways tinted; worked example white), table and resource list restyle. Worked example and takeaways are wrapped at build time (Sätteri hast plugin). L2 pass: status chips on the mastery map no longer wrap. Details in `docs/DESIGN.md` §6 and log, decision in `docs/DECISIONS.md`.
+- Checks: lint, typecheck, 193 tests, validate:content (0 errors, 10 warnings as before), build, e2e all green. One e2e assertion updated for the new DOM (same intent). Screenshots before/after in en/de at 1280 and 390 px reviewed.
+- Counts unchanged: 14 roles, 130 competencies, 728 units, 1519 items, 1138 resources.
+- Stop reason (run): one slice (D3) plus the small L2 fix done; one slice per run. Next: D4 Quiz and mastery check.
+
 ## 2026-12-26 (weekly review, Sat night) — review #6, padded-distractor check
 
 - Weekly review of #181–#192 (report in `docs/WEEKLY.md`). Facts in the sample were correct; padded, partly ungrammatical distractors fixed in `diversity-inclusion` and `employee-relations-conflict`; 3 implausible distractors replaced (`identity-access-management`, `secure-coding-basics`); Devine & Ash year fixed (en/de, wording only).
