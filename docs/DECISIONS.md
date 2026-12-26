@@ -2,6 +2,12 @@
 
 Format: date — decision — reason — alternatives considered.
 
+## 2026-12-26 — Weekly review: warn on padded distractors
+
+- Decision: the validator warns when more than 50 % of a competency's single-choice items have one uniquely longest distractor that is at least 1.3 × the length of the correct option (per language). `prompts/QUALITY.md` tells the quality agent to shorten the correct option instead of padding distractors.
+- Reason: in #192 distractors were padded with redundant clauses to keep the "correct option is uniquely longest" warning at 0; this broke German grammar and created the opposite cue. A warning (not an error) matches the existing cue checks; the 6 files it flags are all `open` ledger rows.
+- Alternatives: an error (too strict for heuristics, would block open rows); a word-count rule (does not catch padding); no check (the pattern returned within a week).
+
 ## 2026-12-20 — Learning design L2: `seenLevels` in the progress state, "Hide game elements" as a device setting
 - **Decision:**
   - Level-up flags live in an optional `seenLevels` field of `LearnerState` (competency → highest celebrated level). The Zod schema accepts files without it, so `version` stays 1. It is included in export/import and kept (higher level wins) by `mergeStates`, but it is not written to Supabase rows.

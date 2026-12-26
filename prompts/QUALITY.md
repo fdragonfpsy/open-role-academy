@@ -20,7 +20,8 @@ You are the quality agent of the repository fdragonfpsy/open-role-academy. This 
    - official reports;
    - one good video per language where one exists (link only);
    - the knowledge note docs/knowledge/<competency>.md;
-   - items;
+   - items (to clear a length-cue warning, shorten the correct option; never pad distractors with extra clauses, which the validator now flags and which broke German grammar in #192);
+   - before you stop early, write the real reason in docs/STATUS.md (time used, usage or rate limit, or research depth), not a generic phrase;
    - en/de;
    - the human-review entry;
    - the ledger row.
