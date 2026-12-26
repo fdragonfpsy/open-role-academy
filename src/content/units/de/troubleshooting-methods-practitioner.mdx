@@ -2,34 +2,43 @@
 id: troubleshooting-methods-practitioner
 competency: troubleshooting-methods
 level: practitioner
-title: "Ursachen eingrenzen: Hypothesen, Schichten, Halbierung und Logs"
+title: "Von der Checkliste zur Diagnose: Hypothesen, Schichten, Vergleich, Logs und zeitweise Fehler"
 objectives:
-  - Prüfbare Hypothesen formulieren und den Test wählen, der am meisten ausschließt.
-  - Netzwerk- und Anwendungsprobleme Schicht für Schicht eingrenzen (top-down, bottom-up, Teile und herrsche).
-  - Den Vergleich mit einem funktionierenden System und die Log-Analyse nutzen, um eine Ursache einzugrenzen.
+  - "Zwischen Mustererkennung und strukturierter Suche wählen."
+  - "Prüfbare Hypothesen bilden und billige, aufschlussreiche Tests wählen."
+  - "Fehler nach Schichten oder durch Halbieren eingrenzen und mit einem funktionierenden System vergleichen."
+  - "Logs lesen und verknüpfen und dabei auf die Uhren achten."
 minutes: 25
 resources:
+  - nist-sp-800-92-log-management
+  - tib-taymor-2017-debugging-scientific-method
   - wikipedia-de-osi-modell
   - wikipedia-de-logdatei
   - wikipedia-troubleshooting
   - wikipedia-osi-model
 status: ai-draft
 sources:
+  - title: "NIST SP 800-92: Guide to Computer Security Log Management"
+    author: "Karen Kent, Murugiah Souppaya (NIST)"
+    url: https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-92.pdf
+    license: free-access
+    licenseUrl: https://www.nist.gov/oism/copyrights
+    usage: cited
+  - title: "Getting Unstuck: Using the Scientific Method for Debugging"
+    author: "Caroline Taymor (Ruby Conference 2017, TIB AV-Portal)"
+    url: https://av.tib.eu/media/37764
+    license: CC-BY-SA-3.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/3.0/
+    usage: cited
   - title: "Troubleshooting"
-    author: Wikipedia contributors
+    author: "Wikipedia contributors"
     url: https://en.wikipedia.org/wiki/Troubleshooting
     license: CC-BY-SA-4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
     usage: cited
   - title: "OSI model"
-    author: Wikipedia contributors
+    author: "Wikipedia contributors"
     url: https://en.wikipedia.org/wiki/OSI_model
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
-    usage: cited
-  - title: "Logging (computing)"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Logging_(computing)
     license: CC-BY-SA-4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
     usage: cited
@@ -37,50 +46,51 @@ sources:
 
 ## Von der Checkliste zur Diagnose
 
-Auf Grundlagen-Niveau folgt die Fehlersuche einer Checkliste. Mit Erfahrung arbeitest du eher wie eine Ermittlerin oder ein Ermittler: Jede Beobachtung stützt mögliche Ursachen oder schließt sie aus. Das Ziel ist nicht, Lösungen auszuprobieren, sondern so schnell wie möglich **einzugrenzen, wo der Fehler liegt**.
+Auf dem Niveau „Grundlagen“ folgt die Fehlersuche einer Checkliste. Mit Erfahrung arbeitest du eher wie eine Detektivin: Jede Beobachtung stützt mögliche Ursachen oder schließt sie aus. Ziel ist nicht, Lösungen auszuprobieren, sondern **so schnell wie möglich einzugrenzen, wo der Fehler liegt**.
 
-## Zwei Strategien – und wann du wechselst
+## Zwei Strategien und wann man wechselt
 
-Die Literatur zur Fehlersuche unterscheidet zwei Arten des Denkens. Bei einer **symptomorientierten** Strategie erkennst du ein Muster aus früheren Fällen: „Dieser Fehler nach einem Update – das kenne ich.“ Das ist schnell, und so beginnen erfahrene Leute meist. Bei einer **topografischen** Strategie nutzt du dein Verständnis davon, wie das System aufgebaut ist, und verfolgst den Weg der Daten oder Signale, bis du findest, wo er abbricht. Das ist langsamer, funktioniert aber auch bei Problemen, die noch niemand gesehen hat. Beginne symptomorientiert; wenn deine ersten Ideen scheitern, wechsle zu einer strukturierten topografischen Suche, statt weiter zu raten.
+Texte zur Fehlersuche unterscheiden häufig zwei Denkweisen. Eine **symptomatische** Strategie erkennt ein Muster aus früheren Fällen („dieser Fehler nach einem Update – kenne ich“). Sie ist schnell, und erfahrene Menschen beginnen meist so. Eine **topografische** Strategie nutzt dein Wissen, wie das System aufgebaut ist, und folgt dem Weg der Daten oder des Signals, bis du die Bruchstelle findest. Sie ist langsamer, funktioniert aber bei Problemen, die niemand kennt. Beginne symptomatisch; wenn deine ersten Ideen scheitern, wechsle zu einer strukturierten Suche, statt weiter zu raten.
 
 ## Hypothesen, die sich prüfen lassen
 
-Schreib deine möglichen Ursachen auf und zu jeder einen Test, der sie bestätigen oder ausschließen würde. Wähle Tests, die **günstig und aussagekräftig** sind: Ein Test, der die Hälfte der Möglichkeiten ausschließt, ist mehr wert als einer, der eine einzelne unwahrscheinliche Ursache prüft. Frag: „Wenn diese Hypothese stimmt, was muss dann noch zutreffen?“ – und prüfe genau das.
+Schreibe mögliche Ursachen auf und zu jeder einen Test, der sie bestätigen oder ausschließen würde. Wähle **billige und aufschlussreiche** Tests: Ein Test, der die Hälfte der Möglichkeiten ausschließt, ist mehr wert als einer, der eine einzelne unwahrscheinliche Ursache prüft. Frage: „Wenn das stimmt, was muss dann noch stimmen?“ und prüfe das. Ein Konferenzvortrag über Fehlersuche mit der wissenschaftlichen Methode (Taymor, 2017, unten verlinkt) versteht eine Fehlersuche im gleichen Sinn als Experiment.
 
 ## Nach Schichten eingrenzen
 
-Viele IT-Probleme lassen sich finden, indem du in Schichten denkst, wie im **OSI-Modell** (vom physischen Kabel bis zur Anwendung). Drei gängige Vorgehen:
+Viele IT-Probleme lassen sich in Schichten einordnen, wie im **OSI-Modell** (vom physischen Kabel bis zur Anwendung). Drei Vorgehensweisen werden häufig gelehrt:
 
-- **Bottom-up:** Beginne bei der physischen Schicht (Link-Lampe, Kabel, WLAN), dann Adressierung, dann Dienste, dann Anwendung. Gut, wenn du Hardware oder Verbindung vermutest.
-- **Top-down:** Beginne bei der Anwendung und arbeite dich nach unten. Gut, wenn andere Anwendungen auf demselben Gerät funktionieren.
-- **Teile und herrsche / Halbierung:** Beginne in der Mitte. Wenn ein Gerät ein anderes über die IP-Adresse erreicht, aber nicht über den Namen, funktionieren die unteren Schichten, und du kannst dich auf die Namensauflösung und darüber konzentrieren. Jeder Test halbiert den Suchraum.
+- **Von unten nach oben:** Beginne bei der physischen Schicht (Link-Leuchte, Kabel, WLAN), dann Adressierung, Dienste, Anwendung. Gut bei Verdacht auf Hardware oder Konnektivität.
+- **Von oben nach unten:** Beginne bei der Anwendung und arbeite dich abwärts. Gut, wenn andere Anwendungen auf demselben Gerät funktionieren.
+- **Teile und herrsche (Halbieren):** Beginne in der Mitte. Erreicht ein Gerät ein anderes über die IP-Adresse, aber nicht über den Namen, funktionieren die unteren Schichten, und du konzentrierst dich auf Namensauflösung und darüber. Jeder Test halbiert den Suchraum.
 
-Die gleiche Idee gilt auch außerhalb von Netzwerken: Teile einen langen Ablauf (Anmeldung → Profil laden → Datei öffnen → speichern) und teste in der Mitte.
+Die Idee funktioniert auch außerhalb von Netzwerken: Teile einen langen Ablauf (Anmeldung, Profil laden, Datei öffnen, speichern) und teste in der Mitte.
 
 ## Mit einem funktionierenden System vergleichen
 
-„Was ist anders?“ ist eine der stärksten Fragen. Tritt das Problem auf einem Laptop auf, aber nicht auf einem baugleichen, vergleiche Versionen, Einstellungen, Konten und Netzwerk. Tritt es bei einer Person auf jedem Gerät auf, liegt die Ursache wahrscheinlich im Konto oder Profil, nicht in der Hardware.
+„Was ist anders?“ ist eine starke Frage. Tritt das Problem an einem Laptop auf, an einem baugleichen aber nicht, vergleiche Versionen, Einstellungen, Konten und Netzwerk. Folgt es einer Person über mehrere Geräte, liegt die Ursache wahrscheinlich im Konto oder Profil, nicht in der Hardware.
 
 ## Logs systematisch lesen
 
-Logs halten Ereignisse mit Zeitstempel, Quelle und Schweregrad fest. Nutze sie gezielt:
+Logs zeichnen Ereignisse mit Zeitstempel, Quelle und Schweregrad auf. Der NIST-Leitfaden zum Log-Management (2006, alt, aber bei diesen Grundlagen noch nützlich) nennt drei Punkte:
 
-- Notiere die **genaue Uhrzeit** des Fehlers und filtere Einträge um diese Zeit.
-- Schau auf den **ersten** Fehler, nicht den letzten – spätere Fehler sind oft Folgen.
-- Verknüpfe Logs mehrerer Systeme (Client, Server, Firewall) über die Zeit; prüfe, ob die Uhren synchron sind.
-- Vergleiche mit Logs eines funktionierenden Falls, um zu sehen, was fehlt.
+- **Uhren:** Jeder Host stempelt Einträge mit der eigenen Uhr, abweichende Uhren verzerren die Reihenfolge der Ereignisse; synchronisiere sie, zum Beispiel per NTP, und rechne alle Zeiten auf eine Zeitzone um.
+- **Korrelation:** Verknüpfe Einträge mehrerer Quellen über Werte wie Zeitstempel, IP-Adressen und Ereignistypen; ein Firewall-Log kann weitere Verbindungsversuche derselben Adresse zeigen wie ein verdächtiger Eintrag anderswo.
+- **Verschiedene Formate:** Quellen erfassen unterschiedliche Felder und Formate, was das Verknüpfen erschwert; notiere, über welches Feld du abgleichst.
 
-## Sporadische Probleme
+Praktische Gewohnheiten: Notiere die **genaue Uhrzeit** des Fehlers und sieh dir die Einträge in dieser Zeit an; schau auf den **ersten** Fehler vor dem letzten, denn spätere Fehler sind oft Folgen (Faustregel, kein Gesetz); vergleiche mit dem Log eines funktionierenden Falls.
 
-Probleme, die kommen und gehen, sind schwierig, weil du nicht auf Abruf testen kannst. Halte jedes Auftreten fest (Zeit, Person, Ort, Aktion), suche nach einem Muster und ergänze, wo möglich, Monitoring oder ausführlichere Protokollierung bis zum nächsten Auftreten.
+## Zeitweise auftretende Probleme
 
-## Beispiel
+Probleme, die kommen und gehen, lassen sich nicht auf Abruf testen. Halte jedes Auftreten fest (Zeit, Person, Ort, Aktion), suche ein Muster und füge, wenn möglich, Überwachung oder detailliertere Protokolle hinzu, bis es wieder passiert.
 
-Mitarbeitende in einem Gebäude melden, dass das Intranet „manchmal“ nicht lädt. Leila sammelt die Zeitpunkte aus fünf Tickets: alle zwischen 8:55 und 9:10 Uhr. Der Laptop eines Kollegen in einem anderen Gebäude funktioniert. Halbierung: Über die IP-Adresse antwortet der Intranet-Server auch um 9:00 Uhr, über den Namen läuft die Anfrage ins Leere. Das Problem liegt also in der Namensauflösung, nicht im Netzwerk oder am Server. Das Log des DNS-Servers zeigt um 9:00 Uhr eine geplante Aufgabe, die ihn überlastet. Die Aufgabe wird verschoben, das Problem ist gelöst; Leila dokumentiert Ursache und Belege.
+## Praxisbeispiel
+
+Nutzende in einem Gebäude melden, dass das Intranet „manchmal“ nicht lädt. Leila sammelt die Zeitstempel aus fünf Tickets: alle zwischen 8:55 und 9:10 Uhr. Der Laptop einer Kollegin in einem anderen Gebäude funktioniert. Halbieren: Per IP-Adresse antwortet der Intranet-Server auch um 9:00 Uhr, per Name läuft die Anfrage in einen Timeout, also liegt das Problem bei der Namensauflösung. Sie prüft, ob die Uhren von DNS-Server und Client übereinstimmen, und findet im DNS-Server-Log eine geplante Aufgabe um 9:00 Uhr, die ihn überlastet. Die Aufgabe zu verschieben löst das Problem; sie dokumentiert Ursache und Belege.
 
 ## Das Wichtigste in Kürze
 
-- Mit Erfahrung beginnen, zur strukturierten Suche wechseln, wenn das scheitert.
-- Tests bevorzugen, die die meisten Möglichkeiten ausschließen.
-- Nach Schichten eingrenzen: bottom-up, top-down oder Halbierung.
-- „Was ist anders?“ fragen und Logs ab dem ersten Fehler lesen.
+- Beginne mit Erfahrung, wechsle bei Misserfolg zur strukturierten Suche.
+- Bevorzuge Tests, die die meisten Möglichkeiten ausschließen.
+- Nach Schichten eingrenzen: von unten nach oben, von oben nach unten oder halbieren.
+- Frage „Was ist anders?“; prüfe Uhren, verknüpfe Logs und schau auf den ersten Fehler.

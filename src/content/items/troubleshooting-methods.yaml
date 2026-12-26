@@ -1,290 +1,386 @@
 competency: troubleshooting-methods
 items:
-  - id: tsm-f-describe
-    level: foundation
-    difficulty: 870
-    type: single
-    stem:
-      en: "Which ticket description gives the best starting point for troubleshooting?"
-      de: "Welche Ticketbeschreibung ist der beste Ausgangspunkt für die Fehlersuche?"
-    options:
-      - en: "\"Printing from the spreadsheet program to the 2nd-floor printer fails since this morning's update; browser printing works.\""
-        de: "„Drucken aus der Tabellenkalkulation auf den Drucker im 2. Stock schlägt seit dem heutigen Update fehl; Drucken aus dem Browser funktioniert.“"
-        correct: true
-      - en: "\"Printer broken, please fix it as soon as possible because it is urgent and many people are waiting.\""
-        de: "„Drucker kaputt, bitte so schnell wie möglich beheben, weil es dringend ist und viele Leute warten.“"
-        correct: false
-      - en: "\"Printing has been annoying for a while now and nobody seems to take care of the problem at all.\""
-        de: "„Das Drucken nervt schon seit einer Weile und niemand scheint sich um das Problem zu kümmern.“"
-        correct: false
-      - en: "\"Please buy a new printer for our floor, because the old one is slow and has caused trouble before.\""
-        de: "„Bitte kauft einen neuen Drucker für unsere Etage, weil der alte langsam ist und schon früher Ärger gemacht hat.“"
-        correct: false
-    explanation:
-      en: "A useful description states the expected vs. actual behaviour, since when, what changed and what still works. The comparison (browser works) already narrows down the cause."
-      de: "Eine brauchbare Beschreibung nennt erwartetes vs. tatsächliches Verhalten, seit wann, was sich geändert hat und was noch funktioniert. Der Vergleich (Browser klappt) grenzt die Ursache bereits ein."
-    source: https://en.wikipedia.org/wiki/Troubleshooting
-  - id: tsm-f-one-change
-    level: foundation
-    difficulty: 930
-    type: single
-    stem:
-      en: "You suspect three possible causes for a problem. Why should you test them by changing one thing at a time?"
-      de: "Du vermutest drei mögliche Ursachen für ein Problem. Warum solltest du sie prüfen, indem du immer nur eine Sache änderst?"
-    options:
-      - en: "So you know which change solved the problem and can undo changes that did not help"
-        de: "Damit du weißt, welche Änderung das Problem gelöst hat, und wirkungslose Änderungen rückgängig machen kannst"
-        correct: true
-      - en: "Because changing several things at once is forbidden by the change rules of every organisation"
-        de: "Weil das gleichzeitige Ändern mehrerer Dinge durch die Änderungsregeln jeder Organisation verboten ist"
-        correct: false
-      - en: "Because it always takes less time than changing everything at once and then testing the result"
-        de: "Weil es immer weniger Zeit kostet, als alles gleichzeitig zu ändern und dann das Ergebnis zu testen"
-        correct: false
-      - en: "So that the ticket stays open long enough for the user to confirm every single step you tried"
-        de: "Damit das Ticket lange genug offen bleibt, damit die Person jeden einzelnen Schritt bestätigen kann"
-        correct: false
-    explanation:
-      en: "If several changes are made at once and the problem disappears, nobody knows which one helped — and unnecessary changes may cause new problems. One change at a time keeps cause and effect clear."
-      de: "Werden mehrere Änderungen gleichzeitig vorgenommen und das Problem verschwindet, weiß niemand, welche geholfen hat – und unnötige Änderungen können neue Probleme verursachen. Eine Änderung nach der anderen hält Ursache und Wirkung klar."
-    source: https://en.wikipedia.org/wiki/Troubleshooting
-  - id: tsm-f-logs
-    level: foundation
-    difficulty: 990
-    type: multi
-    stem:
-      en: "A program crashed at about 10:15. Which steps help you use the log files effectively?"
-      de: "Ein Programm ist gegen 10:15 Uhr abgestürzt. Welche Schritte helfen dir, die Logdateien sinnvoll zu nutzen?"
-    options:
-      - en: "Look for entries around 10:15"
-        de: "Nach Einträgen um 10:15 Uhr suchen"
-        correct: true
-      - en: "Look for words such as \"error\", \"failed\" or \"denied\""
-        de: "Nach Wörtern wie „error“, „failed“ oder „denied“ suchen"
-        correct: true
-      - en: "Delete the log so the error does not happen again"
-        de: "Das Log löschen, damit der Fehler nicht wieder auftritt"
-        correct: false
-      - en: "Read only the oldest entries from last year"
-        de: "Nur die ältesten Einträge vom letzten Jahr lesen"
-        correct: false
-    explanation:
-      en: "Logs record events with timestamps. Filtering by the time of the failure and scanning for error keywords finds relevant entries quickly. Deleting logs destroys evidence and fixes nothing."
-      de: "Logs halten Ereignisse mit Zeitstempel fest. Nach dem Zeitpunkt des Fehlers zu filtern und nach Fehler-Schlüsselwörtern zu suchen, findet relevante Einträge schnell. Logs zu löschen vernichtet Belege und behebt nichts."
-    source: https://en.wikipedia.org/wiki/Logging_(computing)
-  - id: tsm-f-verify
-    level: foundation
-    difficulty: 1040
-    type: single
-    stem:
-      en: "You changed a setting and believe the problem is fixed. When is the problem actually solved?"
-      de: "Du hast eine Einstellung geändert und glaubst, das Problem sei behoben. Wann ist das Problem tatsächlich gelöst?"
-    options:
-      - en: "When the user confirms the original task works again, and the fix is documented"
-        de: "Wenn die Person bestätigt, dass die ursprüngliche Aufgabe wieder funktioniert, und die Lösung dokumentiert ist"
-        correct: true
-      - en: "As soon as you have made the change, because the setting you adjusted was the most likely cause"
-        de: "Sobald du die Änderung vorgenommen hast, weil die angepasste Einstellung die wahrscheinlichste Ursache war"
-        correct: false
-      - en: "When the device restarts without an error message, because the startup then shows that all is well"
-        de: "Wenn das Gerät ohne Fehlermeldung neu startet, weil der Start dann zeigt, dass alles in Ordnung ist"
-        correct: false
-      - en: "When no new ticket arrives from the user within an hour, because silence means that it works"
-        de: "Wenn innerhalb einer Stunde kein neues Ticket der Person eingeht, weil Schweigen bedeutet, dass es funktioniert"
-        correct: false
-    explanation:
-      en: "Troubleshooting ends with confirmation that the system works again for its original purpose. Only the user can confirm that their task works; documentation helps the next person with the same issue."
-      de: "Die Fehlersuche endet mit der Bestätigung, dass das System für seinen ursprünglichen Zweck wieder funktioniert. Nur die Person selbst kann bestätigen, dass ihre Aufgabe klappt; die Dokumentation hilft der nächsten Person mit demselben Problem."
-    source: https://en.wikipedia.org/wiki/Troubleshooting
-  - id: tsm-p-half-split
-    level: practitioner
-    difficulty: 1170
-    type: single
-    stem:
-      en: "A PC can reach the file server by its IP address but not by its name. What does this result tell you?"
-      de: "Ein PC erreicht den Dateiserver über die IP-Adresse, aber nicht über den Namen. Was sagt dir dieses Ergebnis?"
-    options:
-      - en: "The basic network connection works; focus on name resolution (e.g. DNS)"
-        de: "Die grundlegende Netzwerkverbindung funktioniert; konzentriere dich auf die Namensauflösung (z. B. DNS)"
-        correct: true
-      - en: "The network cable is most likely defective, so it should be replaced before any further analysis"
-        de: "Das Netzwerkkabel ist höchstwahrscheinlich defekt und sollte vor jeder weiteren Analyse getauscht werden"
-        correct: false
-      - en: "The file server is switched off, because a server that is on would be reachable by its name too"
-        de: "Der Dateiserver ist ausgeschaltet, denn ein laufender Server wäre auch über seinen Namen erreichbar"
-        correct: false
-      - en: "Nothing, because the test with the IP address does not say anything about the name-based access"
-        de: "Nichts, da der Test mit der IP-Adresse nichts über den namensbasierten Zugriff aussagt"
-        correct: false
-    explanation:
-      en: "Reaching the server by IP proves that the lower layers (cable, addressing, routing) and the server itself work. The fault must lie in translating the name to the address. One test has ruled out half of the possibilities."
-      de: "Dass der Server über die IP erreichbar ist, beweist, dass die unteren Schichten (Kabel, Adressierung, Routing) und der Server selbst funktionieren. Der Fehler muss bei der Übersetzung des Namens in die Adresse liegen. Ein Test hat die Hälfte der Möglichkeiten ausgeschlossen."
-    source: https://en.wikipedia.org/wiki/OSI_model
-  - id: tsm-p-first-error
-    level: practitioner
-    difficulty: 1230
-    type: single
-    stem:
-      en: "A log shows twenty error entries within one minute before an application stopped. Which entry should you examine first?"
-      de: "Ein Log zeigt zwanzig Fehlereinträge innerhalb einer Minute, bevor eine Anwendung stoppte. Welchen Eintrag solltest du zuerst untersuchen?"
-    options:
-      - en: "The first error in the sequence, because later errors are often consequences of it"
-        de: "Den ersten Fehler der Folge, weil spätere Fehler oft dessen Konsequenzen sind"
-        correct: true
-      - en: "The last error, because it is the most recent"
-        de: "Den letzten Fehler, weil er der neueste ist"
-        correct: false
-      - en: "A random entry, because they are all equally important"
-        de: "Einen zufälligen Eintrag, weil alle gleich wichtig sind"
-        correct: false
-      - en: "None — log entries are only relevant for auditors"
-        de: "Keinen – Logeinträge sind nur für die Revision relevant"
-        correct: false
-    explanation:
-      en: "Failures often cascade: one fault triggers follow-up errors in dependent components. The earliest error is usually closest to the cause; the last one often only shows the final effect."
-      de: "Fehler lösen oft Kettenreaktionen aus: Ein Fehler erzeugt Folgefehler in abhängigen Komponenten. Der früheste Fehler liegt meist am nächsten an der Ursache; der letzte zeigt oft nur die Endwirkung."
-    source: https://en.wikipedia.org/wiki/Logging_(computing)
-  - id: tsm-p-compare
-    level: practitioner
-    difficulty: 1280
-    type: single
-    stem:
-      en: "A problem occurs for one user on every device they log in to, but not for colleagues on the same devices. Where is the cause most likely?"
-      de: "Ein Problem tritt bei einer Person auf jedem Gerät auf, an dem sie sich anmeldet, aber nicht bei Kolleginnen und Kollegen auf denselben Geräten. Wo liegt die Ursache am wahrscheinlichsten?"
-    options:
-      - en: "In the user's account or profile (e.g. permissions, settings)"
-        de: "Im Konto oder Profil der Person (z. B. Berechtigungen, Einstellungen)"
-        correct: true
-      - en: "In the hardware of the devices, since the same user works on several machines and uses them intensively"
-        de: "In der Hardware der Geräte, da die Person an mehreren Geräten arbeitet und sie intensiv nutzt"
-        correct: false
-      - en: "In the network or power supply of the building, which can affect individual users more than others"
-        de: "Im Netz oder in der Stromversorgung des Gebäudes, was einzelne Nutzende stärker treffen kann als andere"
-        correct: false
-      - en: "In the operating system of the devices, which must be reinstalled before the user can work again"
-        de: "Im Betriebssystem der Geräte, das neu installiert werden muss, bevor die Person wieder arbeiten kann"
-        correct: false
-    explanation:
-      en: "Comparing with working cases asks \"what is different?\". The devices work for others, so they are ruled out; the one constant factor is the user's account or profile."
-      de: "Der Vergleich mit funktionierenden Fällen fragt: „Was ist anders?“ Die Geräte funktionieren bei anderen, sind also ausgeschlossen; der einzige gleichbleibende Faktor ist das Konto oder Profil der Person."
-    source: https://en.wikipedia.org/wiki/Troubleshooting
-  - id: tsm-p-strategy
-    level: practitioner
-    difficulty: 1330
-    type: single
-    stem:
-      en: "You tried the three fixes that usually solve this kind of error, and none worked. What is the best next step?"
-      de: "Du hast die drei Lösungen ausprobiert, die diese Art von Fehler normalerweise beheben, und keine hat funktioniert. Was ist der beste nächste Schritt?"
-    options:
-      - en: "Switch to a structured search: follow the path of the data through the system and test where it breaks"
-        de: "Auf eine strukturierte Suche wechseln: den Weg der Daten durch das System verfolgen und testen, wo er abbricht"
-        correct: true
-      - en: "Keep trying further fixes from internet forums until one works, since others have seen the same error"
-        de: "Weitere Lösungen aus Internetforen ausprobieren, bis eine funktioniert, da andere denselben Fehler schon hatten"
-        correct: false
-      - en: "Close the ticket as \"cannot be reproduced\", because the usual fixes were tried without any success"
-        de: "Das Ticket als „nicht reproduzierbar“ schließen, weil die üblichen Lösungen ohne Erfolg versucht wurden"
-        correct: false
-      - en: "Reinstall the operating system right away, since it removes every possible software cause at once"
-        de: "Sofort das Betriebssystem neu installieren, da dies jede mögliche Softwareursache auf einmal beseitigt"
-        correct: false
-    explanation:
-      en: "Experience-based (symptomatic) reasoning is fast but fails for unfamiliar problems. Then a topographic strategy — using knowledge of how the system is built to isolate the faulty part — is more reliable than guessing on."
-      de: "Erfahrungsbasiertes (symptomorientiertes) Vorgehen ist schnell, scheitert aber bei unbekannten Problemen. Dann ist eine topografische Strategie – mit Wissen über den Systemaufbau den fehlerhaften Teil eingrenzen – verlässlicher als weiteres Raten."
-    source: https://en.wikipedia.org/wiki/Troubleshooting
-  - id: tsm-a-root-cause
-    level: advanced
-    difficulty: 1480
-    type: single
-    stem:
-      en: "An application was slow because the disk was full; log files are never rotated and disk space is not monitored. Which statement is the root cause?"
-      de: "Eine Anwendung war langsam, weil die Festplatte voll war; Logdateien werden nie rotiert, und der Speicherplatz wird nicht überwacht. Welche Aussage beschreibt die Grundursache?"
-    options:
-      - en: "Log files are never rotated and nobody monitors disk space"
-        de: "Logdateien werden nie rotiert und niemand überwacht den Speicherplatz"
-        correct: true
-      - en: "The application was slow, which is what the user reported and what the ticket describes as the problem"
-        de: "Die Anwendung war langsam, was die Person gemeldet hat und das Ticket als Problem beschreibt"
-        correct: false
-      - en: "The disk was full, which made the application slow and finally caused it to stop working altogether"
-        de: "Die Festplatte war voll, was die Anwendung langsam machte und schließlich zum Stillstand brachte"
-        correct: false
-      - en: "A large amount of log data was written during the last week, which used up the remaining free space"
-        de: "In der letzten Woche wurden viele Logdaten geschrieben, die den verbleibenden freien Speicher aufbrauchten"
-        correct: false
-    explanation:
-      en: "\"Slow\" is the symptom and \"disk full\" the immediate cause. The root cause is the condition that allowed it — removing it prevents recurrence; freeing disk space only restores service."
-      de: "„Langsam“ ist das Symptom, „Festplatte voll“ die unmittelbare Ursache. Die Grundursache ist der Zustand, der das ermöglicht hat – ihre Beseitigung verhindert eine Wiederholung; Speicher freizugeben stellt nur den Dienst wieder her."
-    source: https://en.wikipedia.org/wiki/Root_cause_analysis
-  - id: tsm-a-bisection
-    level: advanced
-    difficulty: 1530
-    type: single
-    stem:
-      en: "A configuration worked before 16 recorded changes and fails after them. Using bisection, roughly how many tests do you need at most to find the change that caused the failure?"
-      de: "Eine Konfiguration funktionierte vor 16 dokumentierten Änderungen und schlägt danach fehl. Wie viele Tests brauchst du mit Bisektion höchstens ungefähr, um die verursachende Änderung zu finden?"
-    options:
-      - en: "About 4, because each test halves the remaining candidates"
-        de: "Etwa 4, weil jeder Test die verbleibenden Kandidaten halbiert"
-        correct: true
-      - en: "16, one test per recorded change, because each change has to be checked on its own to be sure"
-        de: "16, ein Test pro Änderung, weil jede Änderung einzeln geprüft werden muss, um sicher zu sein"
-        correct: false
-      - en: "8, half of the changes, because the first test only rules out the changes after the middle one"
-        de: "8, die Hälfte der Änderungen, weil der erste Test nur die Änderungen nach der mittleren ausschließt"
-        correct: false
-      - en: "It cannot be determined without testing every change, because the failure might depend on a combination"
-        de: "Das lässt sich nicht bestimmen, ohne jede Änderung zu testen, weil der Fehler von einer Kombination abhängen könnte"
-        correct: false
-    explanation:
-      en: "Bisection works like binary search: 16 → 8 → 4 → 2 → 1 candidates, so about four tests suffice. This only works if changes are recorded and the failure can be tested reliably."
-      de: "Bisektion funktioniert wie eine binäre Suche: 16 → 8 → 4 → 2 → 1 Kandidaten, also genügen etwa vier Tests. Das klappt nur, wenn Änderungen dokumentiert sind und sich der Fehler zuverlässig testen lässt."
-    source: https://en.wikipedia.org/wiki/Bisection_(software_engineering)
-  - id: tsm-a-five-whys-limits
-    level: advanced
-    difficulty: 1590
-    type: multi
-    stem:
-      en: "Which statements describe limitations of the five whys, and how to counter them?"
-      de: "Welche Aussagen beschreiben Grenzen der 5-Why-Methode und wie man ihnen begegnet?"
-    options:
-      - en: "It tends to follow a single chain of causes, so contributing factors can be missed"
-        de: "Sie folgt meist einer einzigen Ursachenkette, sodass beitragende Faktoren übersehen werden können"
-        correct: true
-      - en: "Different people may reach different root causes for the same event, so each answer should be checked against evidence"
-        de: "Verschiedene Personen können für dasselbe Ereignis zu unterschiedlichen Grundursachen kommen, daher sollte jede Antwort an Belegen geprüft werden"
-        correct: true
-      - en: "An Ishikawa diagram can help a group consider several categories of causes"
-        de: "Ein Ishikawa-Diagramm kann einer Gruppe helfen, mehrere Kategorien von Ursachen zu betrachten"
-        correct: true
-      - en: "You must always stop after exactly five questions, even if the cause is unclear"
-        de: "Man muss immer nach genau fünf Fragen aufhören, auch wenn die Ursache unklar ist"
-        correct: false
-    explanation:
-      en: "Five is a guideline, not a rule. The method's main weaknesses are its single-chain focus and the subjectivity of answers; evidence checks and fishbone diagrams with several branches address both."
-      de: "Fünf ist ein Richtwert, keine Regel. Die Hauptschwächen der Methode sind der Fokus auf eine Kette und die Subjektivität der Antworten; Belegprüfungen und Fischgrätendiagramme mit mehreren Ästen begegnen beidem."
-    source: https://en.wikipedia.org/wiki/Five_whys
-  - id: tsm-a-bias
-    level: advanced
-    difficulty: 1640
-    type: single
-    stem:
-      en: "After yesterday's update, a service fails. A colleague says: \"It's obviously the update,\" and only searches for evidence supporting this. What is the best response?"
-      de: "Nach dem gestrigen Update fällt ein Dienst aus. Ein Kollege sagt: „Das ist offensichtlich das Update“, und sucht nur nach Belegen dafür. Was ist die beste Reaktion?"
-    options:
-      - en: "Treat the update as a strong suspect, but also ask what would disprove it and check that it explains all symptoms"
-        de: "Das Update als starken Verdächtigen behandeln, aber auch fragen, was es widerlegen würde, und prüfen, ob es alle Symptome erklärt"
-        correct: true
-      - en: "Roll back the update and close the case without further checks, since the quickest fix is the best one"
-        de: "Das Update zurückrollen und den Fall ohne weitere Prüfung schließen, da die schnellste Lösung die beste ist"
-        correct: false
-      - en: "Ignore the update completely and look elsewhere, because recent changes are very rarely the cause of faults"
-        de: "Das Update völlig ignorieren und woanders suchen, weil kürzliche Änderungen nur selten die Ursache von Fehlern sind"
-        correct: false
-      - en: "Find out who installed the update and ask that person to explain, since individual accountability speeds up the fix"
-        de: "Herausfinden, wer das Update installiert hat, und diese Person um eine Erklärung bitten, da persönliche Verantwortung die Lösung beschleunigt"
-        correct: false
-    explanation:
-      en: "Recent changes are good suspects, but looking only for confirming evidence (confirmation bias) can hide the real cause. Seek disconfirming evidence, check that the explanation covers every symptom, and keep reviews blameless."
-      de: "Jüngste Änderungen sind gute Verdächtige, aber nur nach bestätigenden Belegen zu suchen (Bestätigungsfehler) kann die eigentliche Ursache verdecken. Suche nach widerlegenden Belegen, prüfe, ob die Erklärung jedes Symptom abdeckt, und werte ohne Schuldzuweisung aus."
-    source: https://en.wikipedia.org/wiki/Root_cause_analysis
+- id: tsm-f-describe
+  level: foundation
+  difficulty: 880
+  type: single
+  stem:
+    en: 'A user reports: "The spreadsheet program is broken." Which description is the best starting point for troubleshooting?'
+    de: 'Eine Person meldet: „Das Tabellenprogramm ist kaputt.“ Welche Beschreibung ist der beste Ausgangspunkt für die Fehlersuche?'
+  options:
+  - en: Saving to the shared drive fails with 'access denied' since Monday; saving locally works
+    de: Speichern auf dem Gruppenlaufwerk scheitert seit Montag mit „Zugriff verweigert“; lokales Speichern funktioniert
+    correct: true
+  - en: The program is slow and annoying, and the user wants a quick fix before the meeting
+    de: Das Programm ist langsam und lästig, und die Person will vor der Besprechung eine schnelle Lösung
+    correct: false
+  - en: The whole computer has some trouble, and the user thinks it is the newest update
+    de: Der ganze Rechner hat irgendwelche Probleme, und die Person vermutet das neueste Update
+    correct: false
+  - en: Something is wrong with the office software again, as it was a few weeks ago
+    de: Mit der Büro-Software stimmt wieder etwas nicht, wie schon vor einigen Wochen
+    correct: false
+  explanation:
+    en: A usable description states what happens, where, since when, with the error message, and what still works. The other descriptions give feelings, guesses or urgency but nothing that can be tested.
+    de: Eine brauchbare Beschreibung nennt, was wo seit wann passiert, mit Fehlermeldung, und was noch funktioniert. Die anderen geben Gefühle, Vermutungen oder Dringlichkeit wieder, aber nichts Prüfbares.
+  source: https://en.wikipedia.org/wiki/Troubleshooting
+- id: tsm-f-one-change
+  level: foundation
+  difficulty: 930
+  type: single
+  stem:
+    en: A laptop is slow. A colleague installs a new driver, cleans the disk and applies a system update in one session, and the laptop is fast again. What is the main weakness of this approach?
+    de: Ein Laptop ist langsam. Ein Kollege installiert einen neuen Treiber, räumt die Festplatte auf und spielt ein Systemupdate ein, alles in einer Sitzung, und der Laptop ist wieder schnell. Was ist die Hauptschwäche dieses Vorgehens?
+  options:
+  - en: Nobody knows which change helped, so the cause stays unknown and may return
+    de: Niemand weiß, welche Änderung geholfen hat, die Ursache bleibt also unbekannt und kann wiederkehren
+    correct: true
+  - en: Updates should be applied last, after the disk cleanup and the driver have been tested
+    de: Updates sollten zuletzt eingespielt werden, nachdem Aufräumen und Treiber getestet wurden
+    correct: false
+  - en: Three changes take more time than one, so the repair has become too expensive
+    de: Drei Änderungen dauern länger als eine, die Reparatur ist also zu teuer geworden
+    correct: false
+  - en: A faster laptop proves that the driver was the cause, so the other steps were wasted
+    de: Ein schnellerer Laptop beweist, dass der Treiber die Ursache war, die anderen Schritte waren also umsonst
+    correct: false
+  explanation:
+    en: Changing one thing at a time shows which change had an effect. After three changes at once the cause is unknown, and an undetected side effect is possible. Writing down each change also allows undoing it.
+    de: Immer nur eine Sache zu ändern zeigt, welche Änderung gewirkt hat. Nach drei Änderungen auf einmal ist die Ursache unbekannt, und ein unbemerkter Nebeneffekt ist möglich. Jede Änderung aufzuschreiben erlaubt es auch, sie rückgängig zu machen.
+  source: https://en.wikipedia.org/wiki/Troubleshooting
+- id: tsm-f-simple-first
+  level: foundation
+  difficulty: 900
+  type: single
+  stem:
+    en: A monitor shows no picture. Which step should you take first?
+    de: Ein Monitor zeigt kein Bild. Welchen Schritt gehst du zuerst?
+  options:
+  - en: Check that the monitor is on and that power and video cables are firmly connected
+    de: Prüfen, ob der Monitor eingeschaltet ist und Strom- und Videokabel fest verbunden sind
+    correct: true
+  - en: Reinstall the operating system of the connected computer and test the monitor again
+    de: Das Betriebssystem des angeschlossenen Rechners neu installieren und den Monitor erneut testen
+    correct: false
+  - en: Replace the graphics card of the computer and keep the old one for further tests
+    de: Die Grafikkarte des Rechners austauschen und die alte für weitere Tests aufbewahren
+    correct: false
+  - en: Order a new monitor, as a missing picture usually means that the panel is defective
+    de: Einen neuen Monitor bestellen, da ein fehlendes Bild meist einen Defekt der Anzeige bedeutet
+    correct: false
+  explanation:
+    en: 'Simple causes are cheap to rule out, so they come first: power, switch, cable, input selection. Costly or drastic steps only make sense when the basics are checked.'
+    de: 'Einfache Ursachen lassen sich billig ausschließen, deshalb kommen sie zuerst: Strom, Schalter, Kabel, Eingangswahl. Aufwendige oder drastische Schritte lohnen sich erst, wenn die Grundlagen geprüft sind.'
+  source: https://en.wikipedia.org/wiki/Troubleshooting
+- id: tsm-f-clocks
+  level: foundation
+  difficulty: 1030
+  type: single
+  stem:
+    en: A user's laptop log shows the failed sign-in at 10:03:10, the server log records it at 10:05:30. Before you conclude that the network delays requests by two minutes, what should you check?
+    de: Das Log des Laptops zeigt die fehlgeschlagene Anmeldung um 10:03:10 Uhr, das Server-Log verzeichnet sie um 10:05:30 Uhr. Was prüfst du, bevor du schließt, dass das Netzwerk Anfragen um zwei Minuten verzögert?
+  options:
+  - en: Whether the clocks of the laptop and the server show the same time
+    de: Ob die Uhren von Laptop und Server dieselbe Zeit anzeigen
+    correct: true
+  - en: Whether the user typed the password slowly during the sign-in attempt
+    de: Ob die Person das Passwort bei der Anmeldung langsam eingegeben hat
+    correct: false
+  - en: Whether the server log is longer than the log of the laptop
+    de: Ob das Server-Log länger ist als das Log des Laptops
+    correct: false
+  - en: Whether the sign-in failed on other days at the same time as well
+    de: Ob die Anmeldung an anderen Tagen zur selben Zeit auch scheiterte
+    correct: false
+  explanation:
+    en: Each device stamps entries from its own clock. Logs from different systems can only be compared after the clocks are known to agree, for example by NTP; NIST's log guide gives an example in which wrong clocks reverse the order of events.
+    de: Jedes Gerät stempelt Einträge mit der eigenen Uhr. Logs verschiedener Systeme lassen sich erst vergleichen, wenn die Uhren nachweislich übereinstimmen, etwa per NTP; der NIST-Leitfaden zum Log-Management nennt ein Beispiel, in dem falsche Uhren die Reihenfolge von Ereignissen umkehren.
+  source: https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-92.pdf
+- id: tsm-f-verify
+  level: foundation
+  difficulty: 1000
+  type: single
+  stem:
+    en: After restarting the router, a ping test succeeds. The user has not yet tried the application that failed. How should you treat the ticket?
+    de: Nach einem Neustart des Routers ist ein Ping-Test erfolgreich. Die Person hat die Anwendung, die ausfiel, noch nicht ausprobiert. Wie behandelst du das Ticket?
+  options:
+  - en: Ask the user to repeat the original task, then close the ticket
+    de: Die Person bitten, die ursprüngliche Aufgabe zu wiederholen, und das Ticket schließen, sobald sie klappt
+    correct: true
+  - en: Close it now, because the successful ping proves that the fault is gone
+    de: Es jetzt schließen, da der erfolgreiche Ping beweist, dass der Fehler weg ist
+    correct: false
+  - en: Leave it open for a week to see whether the fault comes back by itself
+    de: Es eine Woche offen lassen, um zu sehen, ob der Fehler von selbst wiederkommt
+    correct: false
+  - en: Reboot all other routers as well, as one restart is rarely enough
+    de: Auch alle anderen Router neu starten, da ein Neustart selten genügt
+    correct: false
+  explanation:
+    en: A problem is solved when the original task works again for the user. A technical test shows part of the picture; the confirmation by the user, followed by documentation, completes it.
+    de: Ein Problem ist gelöst, wenn die ursprüngliche Aufgabe für die Person wieder funktioniert. Ein technischer Test zeigt einen Teil; die Bestätigung der Person und die anschließende Dokumentation vervollständigen es.
+  source: https://en.wikipedia.org/wiki/Troubleshooting
+- id: tsm-p-half-split
+  level: practitioner
+  difficulty: 1230
+  type: single
+  stem:
+    en: From a laptop, the intranet server answers when called by its IP address but the browser times out when you use its name. Where do you look next?
+    de: Von einem Laptop antwortet der Intranet-Server, wenn man ihn über die IP-Adresse aufruft, doch der Browser läuft bei Verwendung des Namens in einen Timeout. Wo suchst du als Nächstes?
+  options:
+  - en: 'Name resolution: the DNS settings and the DNS server'
+    de: 'Namensauflösung: die DNS-Einstellungen und der DNS-Server'
+    correct: true
+  - en: The network cable and the port of the switch at the user's desk
+    de: Das Netzwerkkabel und der Switch-Port am Arbeitsplatz der Person
+    correct: false
+  - en: The hard disk of the intranet server and its free storage space
+    de: Die Festplatte des Intranet-Servers und ihr freier Speicherplatz
+    correct: false
+  - en: The web browser installation, which should be removed and installed again
+    de: Die Installation des Webbrowsers, die entfernt und neu installiert werden sollte
+    correct: false
+  explanation:
+    en: Reaching the server by IP address shows that cable, addressing and routing work. Only the step from name to address fails, so name resolution is the next place to test; each test halves the search space.
+    de: Dass der Server über die IP-Adresse erreichbar ist, zeigt, dass Kabel, Adressierung und Routing funktionieren. Nur der Schritt vom Namen zur Adresse scheitert, also ist die Namensauflösung der nächste Prüfpunkt; jeder Test halbiert den Suchraum.
+  source: https://en.wikipedia.org/wiki/OSI_model
+- id: tsm-p-strategy
+  level: practitioner
+  difficulty: 1280
+  type: single
+  stem:
+    en: You have spent 20 minutes on a fault that does not match any case you know; your first ideas from earlier cases all failed. What is the best next move?
+    de: Du arbeitest seit 20 Minuten an einem Fehler, der zu keinem dir bekannten Fall passt; deine ersten Ideen aus früheren Fällen sind gescheitert. Was ist der beste nächste Schritt?
+  options:
+  - en: Follow the path of the data step by step and test where it breaks
+    de: Dem Weg der Daten Schritt für Schritt folgen und prüfen, wo er bricht
+    correct: true
+  - en: Try the next most familiar fix from your list of earlier cases
+    de: Die nächste vertraute Lösung aus deiner Liste früherer Fälle ausprobieren
+    correct: false
+  - en: Reinstall the affected program and hope that the fault disappears
+    de: Das betroffene Programm neu installieren und hoffen, dass der Fehler verschwindet
+    correct: false
+  - en: Hand the ticket to the next level without notes, so that a specialist decides
+    de: Das Ticket ohne Notizen an die nächste Stufe geben, damit eine Fachkraft entscheidet
+    correct: false
+  explanation:
+    en: Pattern recognition is fast but only works for known cases. When it fails, a structured search that uses knowledge of how the system is built works for new problems too. Guessing on or handing over without notes wastes time.
+    de: Mustererkennung ist schnell, funktioniert aber nur bei bekannten Fällen. Scheitert sie, funktioniert eine strukturierte Suche, die das Wissen über den Aufbau des Systems nutzt, auch bei neuen Problemen. Weiterzuraten oder ohne Notizen zu übergeben kostet Zeit.
+  source: https://en.wikipedia.org/wiki/Troubleshooting
+- id: tsm-p-compare
+  level: practitioner
+  difficulty: 1250
+  type: single
+  stem:
+    en: A user's e-mail fails on the office PC, on a spare laptop and on the phone, while colleagues are fine. What is the most likely area of the cause?
+    de: Bei einer Person funktioniert E-Mail am Büro-PC, am Ersatzlaptop und am Telefon nicht, bei Kolleginnen schon. In welchem Bereich liegt die Ursache am wahrscheinlichsten?
+  options:
+  - en: The user's account or mailbox settings
+    de: Im Konto oder in den Postfacheinstellungen der Person
+    correct: true
+  - en: The hardware of the office PC, which is the first device with the fault
+    de: In der Hardware des Büro-PCs, des ersten Geräts mit dem Fehler
+    correct: false
+  - en: The Wi-Fi of the building, since it serves all three devices
+    de: Im WLAN des Gebäudes, da es alle drei Geräte versorgt
+    correct: false
+  - en: The mail server as a whole, even if other users are not affected
+    de: Im Mailserver insgesamt, auch wenn andere Nutzende nicht betroffen sind
+    correct: false
+  explanation:
+    en: 'Comparing with a working case is a strong test: the problem follows the user across three devices and does not affect colleagues, which points to the account or mailbox, not to hardware, network or the whole server.'
+    de: 'Der Vergleich mit einem funktionierenden Fall ist ein starker Test: Das Problem folgt der Person über drei Geräte und betrifft Kolleginnen nicht, was auf Konto oder Postfach deutet, nicht auf Hardware, Netzwerk oder den gesamten Server.'
+  source: https://en.wikipedia.org/wiki/Troubleshooting
+- id: tsm-p-first-error
+  level: practitioner
+  difficulty: 1300
+  type: single
+  stem:
+    en: 'The application log shows three errors within five seconds: a database timeout (09:00:01), a failed page render (09:00:03) and a user session error (09:00:05). Where do you start?'
+    de: 'Das Anwendungs-Log zeigt drei Fehler innerhalb von fünf Sekunden: einen Datenbank-Timeout (09:00:01), eine fehlgeschlagene Seitendarstellung (09:00:03) und einen Sitzungsfehler (09:00:05). Wo beginnst du?'
+  options:
+  - en: With the database timeout, as later errors are often consequences of the first
+    de: Beim Datenbank-Timeout, da spätere Fehler oft Folgen des ersten sind
+    correct: true
+  - en: With the session error, since it is the one that the user noticed
+    de: Beim Sitzungsfehler, da ihn die Person bemerkt hat
+    correct: false
+  - en: With the page render, because it lies in the middle of the three errors
+    de: Bei der Seitendarstellung, da sie in der Mitte der drei Fehler liegt
+    correct: false
+  - en: With all three at once, so that no time is lost by working one after the other
+    de: Mit allen dreien gleichzeitig, damit keine Zeit durch das Nacheinander verloren geht
+    correct: false
+  explanation:
+    en: The first error is the best lead, because later ones are often consequences; this is a rule of thumb, so confirm it with the timeline and the other logs. Working on all three at once breaks the one-change-at-a-time discipline.
+    de: Der erste Fehler ist die beste Spur, da spätere oft Folgen sind; das ist eine Faustregel, bestätige sie also mit Zeitverlauf und weiteren Logs. Alle drei gleichzeitig anzugehen bricht die Disziplin, nur eine Sache auf einmal zu ändern.
+  source: https://en.wikipedia.org/wiki/Logging_(computing)
+- id: tsm-p-tests
+  level: practitioner
+  difficulty: 1320
+  type: single
+  stem:
+    en: A request passes through eight components in a row, exactly one of them is faulty, and you can inspect the output of any component. Which check is the most informative first step?
+    de: Eine Anfrage durchläuft hintereinander acht Komponenten, genau eine ist fehlerhaft, und du kannst die Ausgabe jeder Komponente prüfen. Welche Prüfung ist als Erstes am aufschlussreichsten?
+  options:
+  - en: The output of the fourth component, which splits the chain in two halves
+    de: Die Ausgabe der vierten Komponente, die die Kette in zwei Hälften teilt
+    correct: true
+  - en: The output of the first component, as every chain starts there
+    de: Die Ausgabe der ersten Komponente, da jede Kette dort beginnt
+    correct: false
+  - en: The output of the last component, because users see its result
+    de: Die Ausgabe der letzten Komponente, da Nutzende ihr Ergebnis sehen
+    correct: false
+  - en: The output of the component that failed in the most recent incident
+    de: Die Ausgabe der Komponente, die beim letzten Vorfall ausfiel
+    correct: false
+  explanation:
+    en: Testing in the middle rules out four of the eight candidates whatever the result. Testing the first or last component rules out at most one or tells you what you already know.
+    de: Ein Test in der Mitte schließt unabhängig vom Ergebnis vier der acht Kandidaten aus. Ein Test an erster oder letzter Stelle schließt höchstens eine aus oder sagt dir, was du schon weißt.
+  source: https://en.wikipedia.org/wiki/OSI_model
+- id: tsm-a-root-cause
+  level: advanced
+  difficulty: 1500
+  type: single
+  stem:
+    en: An application was slow because the disk was full. The disk filled up because log files are not rotated, and nobody monitors disk space. After freeing space, service is normal. Which statement is correct?
+    de: Eine Anwendung war langsam, weil die Platte voll war. Die Platte lief voll, weil Logdateien nicht rotiert werden und niemand den Speicherplatz überwacht. Nach dem Freigeben von Platz läuft der Betrieb normal. Welche Aussage stimmt?
+  options:
+  - en: The full disk is the immediate cause; missing rotation and monitoring are still to fix
+    de: Die volle Platte ist die unmittelbare Ursache; fehlende Rotation und Überwachung sind zugrunde liegende Ursachen, die noch zu beheben sind
+    correct: true
+  - en: The slowness is the root cause, and the full disk is only a side effect of it
+    de: Die Langsamkeit ist die Grundursache, und die volle Platte nur ein Nebeneffekt davon
+    correct: false
+  - en: The incident is closed, since freeing space removed everything that users noticed
+    de: Der Vorfall ist abgeschlossen, da das Freigeben von Platz alles beseitigt hat, was Nutzende bemerkten
+    correct: false
+  - en: The user who started the large export caused the problem and should be informed
+    de: Die Person, die den großen Export startete, hat das Problem verursacht und sollte informiert werden
+    correct: false
+  explanation:
+    en: Slowness is the symptom, the full disk the immediate cause, and missing rotation and monitoring the underlying causes. Fixing only the immediate cause restores service but leaves the next incident likely; the analysis of underlying causes belongs to problem management.
+    de: Die Langsamkeit ist das Symptom, die volle Platte die unmittelbare Ursache, fehlende Rotation und Überwachung sind die zugrunde liegenden Ursachen. Nur die unmittelbare Ursache zu beheben stellt den Betrieb wieder her, lässt den nächsten Vorfall aber wahrscheinlich; die Analyse der zugrunde liegenden Ursachen gehört zum Problem Management.
+  source: https://en.wikipedia.org/wiki/Root_cause_analysis
+- id: tsm-a-bisection-calc
+  level: advanced
+  difficulty: 1550
+  type: single
+  stem:
+    en: Something worked before 1,000 recorded changes and fails now. You can test any single state of the system. How many tests do you need at most to find the first bad change by bisection?
+    de: Etwas funktionierte vor 1.000 dokumentierten Änderungen und scheitert jetzt. Du kannst jeden einzelnen Systemzustand testen. Wie viele Tests brauchst du mit Bisektion höchstens, um die erste fehlerhafte Änderung zu finden?
+  options:
+  - en: '10'
+    de: '10'
+    correct: true
+  - en: '500'
+    de: '500'
+    correct: false
+  - en: '100'
+    de: '100'
+    correct: false
+  - en: '32'
+    de: '32'
+    correct: false
+  explanation:
+    en: 'Each test halves the candidates: 2^10 = 1,024 is the first power of two above 1,000, so 10 tests suffice. Git''s own example reports roughly 10 steps for 675 revisions. Checking each change one by one would need up to 1,000 tests.'
+    de: 'Jeder Test halbiert die Kandidaten: 2^10 = 1.024 ist die erste Zweierpotenz über 1.000, also genügen 10 Tests. Das Beispiel der Git-Dokumentation nennt etwa 10 Schritte für 675 Revisionen. Jede Änderung einzeln zu prüfen bräuchte bis zu 1.000 Tests.'
+  source: https://www.git-scm.com/docs/git-bisect
+- id: tsm-a-bisect-skip
+  level: advanced
+  difficulty: 1620
+  type: single
+  stem:
+    en: During a bisection, the suggested revision does not build for an unrelated reason. What is the right way to continue?
+    de: Bei einer Bisektion lässt sich die vorgeschlagene Revision aus einem fremden Grund nicht bauen. Wie machst du richtig weiter?
+  options:
+  - en: Skip it and test a neighbouring revision, accepting a possible small range
+    de: Sie überspringen und eine benachbarte Revision testen, mit dem Wissen, dass das Ergebnis einen kleinen Bereich nennen kann
+    correct: true
+  - en: Mark it as bad, as a revision that does not build counts as a failure
+    de: Sie als fehlerhaft markieren, da eine Revision, die sich nicht bauen lässt, als Fehlschlag zählt
+    correct: false
+  - en: Mark it as good, so that the search can go on without delay
+    de: Sie als fehlerfrei markieren, damit die Suche ohne Verzögerung weitergehen kann
+    correct: false
+  - en: Restart the search from the beginning with a different list of changes
+    de: Die Suche mit einer anderen Liste von Änderungen von vorn beginnen
+    correct: false
+  explanation:
+    en: A wrong good or bad mark misdirects the whole search. Skipping a revision that cannot be tested keeps the result honest; if the skipped revision lies next to the culprit, the tool can only name a range of candidates.
+    de: Eine falsche Markierung als fehlerfrei oder fehlerhaft lenkt die ganze Suche fehl. Eine nicht testbare Revision zu überspringen hält das Ergebnis ehrlich; liegt sie neben dem Verursacher, kann das Werkzeug nur einen Bereich von Kandidaten nennen.
+  source: https://www.git-scm.com/docs/git-bisect
+- id: tsm-a-five-whys-limits
+  level: advanced
+  difficulty: 1580
+  type: single
+  stem:
+    en: 'A workshop finishes five whys with one chain: export failed, timeout, backup running, same schedule, no coordination. You suspect more factors. What is the best next step?'
+    de: 'Ein Workshop beendet 5-Why mit einer Kette: Export fehlgeschlagen, Timeout, Backup lief, gleicher Zeitplan, keine Abstimmung. Du vermutest weitere Faktoren. Was ist der beste nächste Schritt?'
+  options:
+  - en: Build a fishbone diagram with the people involved, then check each factor against logs and data
+    de: Mit den Beteiligten ein Ishikawa-Diagramm erstellen und jeden Faktor dann an Logs und Daten prüfen
+    correct: true
+  - en: Add a sixth why until a person or a team can be named as the single cause
+    de: Ein sechstes Warum ergänzen, bis eine Person oder ein Team als einzige Ursache feststeht
+    correct: false
+  - en: Accept the chain, as five whys always lead to the single true root cause
+    de: Die Kette akzeptieren, da 5-Why stets zur einen wahren Grundursache führt
+    correct: false
+  - en: Replace the chain by the guess of the most senior person in the workshop
+    de: Die Kette durch die Vermutung der dienstältesten Person im Workshop ersetzen
+    correct: false
+  explanation:
+    en: The five whys follow one chain and aim at one cause, which critics see as a limit. A fishbone diagram collects several possible factors, and the QSIR tool stresses that these are possible factors to be checked with data. Blame or seniority is not evidence.
+    de: Die 5-Why-Methode folgt einer Kette und zielt auf eine Ursache, was Kritikerinnen als Grenze sehen. Ein Ishikawa-Diagramm sammelt mehrere mögliche Faktoren, und das QSIR-Werkzeug betont, dass diese mit Daten zu prüfen sind. Schuld oder Dienstalter sind kein Beleg.
+  source: https://www.dchft.nhs.uk/wp-content/uploads/2022/07/QSIR-Cause-Effect-Fishbone.pdf
+- id: tsm-a-bias
+  level: advanced
+  difficulty: 1640
+  type: single
+  stem:
+    en: After an update, e-mail fails. A colleague is sure the update is the cause. Logs show that a mail certificate expired two days before the update. Which response fits good diagnostic practice?
+    de: Nach einem Update fällt E-Mail aus. Ein Kollege ist sicher, dass das Update die Ursache ist. Die Logs zeigen, dass ein Mailzertifikat zwei Tage vor dem Update ablief. Welche Reaktion passt zu guter Diagnosepraxis?
+  options:
+  - en: Treat the update as one suspect, ask what would disprove it and check the timeline of both events
+    de: Das Update als einen Verdächtigen behandeln, fragen, was es widerlegen würde, und den Zeitverlauf beider Ereignisse prüfen
+    correct: true
+  - en: Roll back the update at once, as the first idea of an experienced colleague is usually right
+    de: Das Update sofort zurücknehmen, da die erste Idee eines erfahrenen Kollegen meist stimmt
+    correct: false
+  - en: Ignore the certificate, because the update is the more recent change in the system
+    de: Das Zertifikat ignorieren, da das Update die neuere Änderung im System ist
+    correct: false
+  - en: Conclude that both are related, since two events close in time share a cause
+    de: Schließen, dass beide zusammenhängen, da zwei zeitnahe Ereignisse eine Ursache teilen
+    correct: false
+  explanation:
+    en: 'Confirmation bias, anchoring and fixation on the latest change are common traps. The timeline suggests that the certificate may have failed first. Asking what would prove the favourite idea wrong is sensible practice, though the evidence for such debiasing is thin: a review of medical decisions found only one study that tested a way to reduce bias.'
+    de: 'Bestätigungsfehler, Verankerung und Fixierung auf die letzte Änderung sind häufige Fallen. Der Zeitverlauf legt nahe, dass das Zertifikat zuerst ausgefallen sein könnte. Zu fragen, was die Lieblingsidee widerlegen würde, ist vernünftige Praxis, auch wenn die Evidenz für solche Gegenmittel dünn ist: Eine Übersicht zu medizinischen Entscheidungen fand nur eine Studie, die ein Mittel gegen Verzerrung erprobte.'
+  source: https://doi.org/10.1186/s12911-016-0377-1
+- id: tsm-a-review
+  level: advanced
+  difficulty: 1600
+  type: single
+  stem:
+    en: After a three-hour outage, the team writes the review. Which result is most useful?
+    de: Nach einem dreistündigen Ausfall verfasst das Team die Nachbesprechung. Welches Ergebnis ist am nützlichsten?
+  options:
+  - en: A timeline, root cause and contributing factors, and actions with owners tracked in the backlog
+    de: Ein Zeitverlauf, Grundursache und beitragende Faktoren sowie Maßnahmen mit Verantwortlichen, im Backlog verfolgt
+    correct: true
+  - en: The name of the technician who started the change and a reminder to be more careful
+    de: Der Name des Technikers, der die Änderung startete, und eine Erinnerung, vorsichtiger zu sein
+    correct: false
+  - en: A short note that the outage is over and that service has been restored for everybody
+    de: Eine kurze Notiz, dass der Ausfall vorbei ist und der Betrieb für alle wiederhergestellt wurde
+    correct: false
+  - en: A long description of every command typed during the night, without conclusions
+    de: Eine lange Beschreibung jedes nachts eingegebenen Befehls, ohne Schlussfolgerungen
+    correct: false
+  explanation:
+    en: Published guidance asks for blameless reviews written soon after resolution, with action items that are tracked, and for a review of every top-priority incident. Naming a person, announcing the end or logging commands does not remove the causes.
+    de: Veröffentlichte Leitlinien verlangen schuldzuweisungsfreie Nachbesprechungen, zeitnah verfasst, mit verfolgten Maßnahmen, und eine Nachbesprechung bei jedem Incident höchster Priorität. Einen Namen zu nennen, das Ende zu melden oder Befehle zu protokollieren beseitigt die Ursachen nicht.
+  source: https://sre.google/resources/practices-and-processes/incident-management-guide/

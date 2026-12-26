@@ -2,26 +2,33 @@
 id: troubleshooting-methods-foundation
 competency: troubleshooting-methods
 level: foundation
-title: "Fehlersuche Schritt für Schritt: beschreiben, nachstellen, prüfen, eine Sache ändern, bestätigen"
+title: "Strukturierte Fehlersuche: beschreiben, nachstellen, eine Änderung testen, prüfen"
 objectives:
-  - Ein Problem als Unterschied zwischen erwartetem und tatsächlichem Verhalten beschreiben.
-  - Einer einfachen, wiederholbaren Reihenfolge bei der Fehlersuche folgen, statt zu raten.
-  - Eine Lösung mit den Nutzenden bestätigen und dokumentieren, was das Problem behoben hat.
+  - "Ein Problem genau als erwartetes gegenüber tatsächlichem Verhalten beschreiben."
+  - "Einfache Ursachen zuerst prüfen und immer nur eine Sache ändern."
+  - "Fehlermeldungen und Logs nutzen sowie die Lösung prüfen und dokumentieren."
 minutes: 20
 resources:
+  - nist-sp-800-92-log-management
   - wikipedia-de-logdatei
   - wikipedia-troubleshooting
   - wikipedia-logging-computing
 status: ai-draft
 sources:
+  - title: "NIST SP 800-92: Guide to Computer Security Log Management"
+    author: "Karen Kent, Murugiah Souppaya (NIST)"
+    url: https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-92.pdf
+    license: free-access
+    licenseUrl: https://www.nist.gov/oism/copyrights
+    usage: cited
   - title: "Troubleshooting"
-    author: Wikipedia contributors
+    author: "Wikipedia contributors"
     url: https://en.wikipedia.org/wiki/Troubleshooting
     license: CC-BY-SA-4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
     usage: cited
   - title: "Logging (computing)"
-    author: Wikipedia contributors
+    author: "Wikipedia contributors"
     url: https://en.wikipedia.org/wiki/Logging_(computing)
     license: CC-BY-SA-4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
@@ -30,48 +37,48 @@ sources:
 
 ## Warum das wichtig ist
 
-Wenn etwas kaputt ist, wirkt es am schnellsten, einfach Lösungen auszuprobieren: neu installieren, neu starten, Kabel tauschen, Treiber aktualisieren – alles auf einmal. Manchmal verschwindet das Problem, aber niemand weiß, warum, und es kann wiederkommen. **Strukturierte Fehlersuche** (englisch *troubleshooting*) ist das Gegenteil: eine logische, systematische Suche nach der Ursache eines Problems und danach die Prüfung, ob das System wirklich wieder funktioniert.
+Wenn etwas kaputt ist, wirkt es am schnellsten, wahllos Lösungen auszuprobieren: neu installieren, neu starten, das Kabel tauschen, den Treiber aktualisieren – alles auf einmal. Manchmal verschwindet das Problem, aber niemand weiß, warum, und es kann wiederkommen. **Fehlersuche** ist das Gegenteil: eine logische, systematische Suche nach der Ursache, gefolgt von der Prüfung, dass das System wirklich wieder funktioniert.
 
 ## Schritt 1: Das Problem genau beschreiben
 
-Ein Problem ist ein **Unterschied zwischen dem, was passieren sollte, und dem, was tatsächlich passiert**. „Drucken geht nicht“ ist vage. „Wenn Anna aus der Tabellenkalkulation druckt, kommt am Drucker im zweiten Stock nichts an; aus dem Browser funktioniert es“ ist eine Beschreibung, mit der du arbeiten kannst. Frag:
+Ein Problem ist ein **Unterschied zwischen dem, was passieren soll, und dem, was tatsächlich passiert**. „Drucken geht nicht“ ist vage. „Wenn Anna aus dem Tabellenprogramm druckt, kommt am Drucker im zweiten Stock nichts heraus; aus dem Browser funktioniert es“ ist eine Beschreibung, mit der du arbeiten kannst. Frage nach:
 
-- Was genau passiert, und welche **Fehlermeldung** erscheint (wörtlich oder als Screenshot)?
+- Was passiert genau, und welche **Fehlermeldung** erscheint (Wortlaut oder Screenshot)?
 - Was **sollte** stattdessen passieren?
-- **Seit wann** – und was hat sich kurz vorher geändert (Update, neues Gerät, neues Passwort, Umzug)?
-- **Wer und was** ist betroffen – eine Person, ein Gerät, ein Programm, alle?
+- **Seit wann**, und was hat sich kurz davor geändert (Update, neues Gerät, neues Passwort, Umzug)?
+- **Wer und was** ist betroffen: eine Person, ein Gerät, ein Programm, alle?
 
-## Schritt 2: Das Problem nachstellen
+## Schritt 2: Nachstellen
 
-Versuche, das Problem erneut auftreten zu lassen, am besten, während du zusiehst. Ein Problem, das du nachstellen kannst, lässt sich testen; für ein Problem, das du nicht nachstellen kannst, brauchst du zuerst mehr Informationen (genaue Uhrzeit, genaue Schritte). Notiere die Schritte.
+Versuche, das Problem erneut auszulösen, am besten, während du zusiehst. Ein nachstellbares Problem lässt sich testen; bei einem nicht nachstellbaren brauchst du zuerst mehr Informationen (genaue Uhrzeit, genaue Schritte). Notiere die Schritte.
 
-## Schritt 3: Zuerst das Einfache prüfen
+## Schritt 3: Zuerst die einfachen Dinge prüfen
 
-Viele Probleme haben einfache Ursachen. Prüfe sie früh, weil sie sich schnell ausschließen lassen: Ist das Gerät eingeschaltet und angeschlossen? Ist das Netzwerk verfügbar? Ist die Person mit dem richtigen Konto angemeldet? Tritt das Problem auch nach dem Schließen und erneuten Öffnen des Programms auf? Ist noch Speicherplatz frei?
+Viele Probleme haben einfache Ursachen, die sich billig ausschließen lassen. Ist das Gerät eingeschaltet und verbunden? Ist das Netzwerk verfügbar? Ist die Person mit dem richtigen Konto angemeldet? Tritt das Problem auch nach dem Schließen und erneuten Öffnen des Programms auf? Ist noch Speicherplatz frei?
 
 ## Schritt 4: Immer nur eine Sache ändern
 
-Bilde eine Vermutung („vielleicht ist der Druckertreiber veraltet“), ändere **eine** Sache, um sie zu prüfen, und beobachte das Ergebnis. Wenn du drei Dinge gleichzeitig änderst und das Problem verschwindet, weißt du nicht, welche Änderung geholfen hat – und hast vielleicht ein neues Problem geschaffen. Schreib auf, was du geändert hast, damit du es rückgängig machen kannst, falls es nicht geholfen hat.
+Bilde eine Vermutung („vielleicht ist der Druckertreiber veraltet“), ändere **eine** Sache, um sie zu prüfen, und beobachte das Ergebnis. Wenn du drei Dinge gleichzeitig änderst und das Problem verschwindet, weißt du nicht, was geholfen hat, und hast vielleicht ein neues Problem erzeugt. Schreibe auf, was du geändert hast, damit du es rückgängig machen kannst.
 
-## Schritt 5: Nutzen, was das System dir sagt
+## Schritt 5: Nutze, was das System dir sagt
 
-Fehlermeldungen und **Logdateien** – Protokolle, die Systeme über ihre Ereignisse schreiben – nennen die Ursache oft direkt. Notiere den Zeitpunkt des Problems und suche nach Einträgen um diese Zeit. Du musst nicht jede Zeile verstehen; achte auf Wörter wie „error“, „failed“ oder „denied“.
+Fehlermeldungen und **Protokolldateien (Logs)**, in denen Systeme ihre Ereignisse aufzeichnen, nennen die Ursache oft direkt. Notiere den Zeitpunkt des Fehlers und sieh dir die Einträge in dieser Zeit an; Wörter wie „error“, „failed“ oder „denied“ sind gute Anhaltspunkte. Vorsicht bei Zeiten: Jedes Gerät stempelt seine Einträge mit der eigenen Uhr. Der NIST-Leitfaden zum Log-Management nennt ein Beispiel, in dem falsche Uhren ein Ereignis 45 Sekunden vor einem anderen erscheinen lassen, das tatsächlich zwei Minuten früher passierte. Wenn du Logs von zwei Geräten vergleichst, prüfe, ob ihre Uhren übereinstimmen.
 
-## Schritt 6: Bestätigen und dokumentieren
+## Schritt 6: Prüfen und dokumentieren
 
-Ein Problem ist gelöst, wenn die **Nutzenden bestätigen**, dass die ursprüngliche Aufgabe wieder funktioniert – nicht, wenn du meinst, dass es klappen müsste. Dokumentiere dann Symptom, Ursache und Lösung im Ticket, damit die nächste Person die Lösung schneller findet.
+Ein Problem ist gelöst, wenn die **Person bestätigt**, dass die ursprüngliche Aufgabe wieder funktioniert, nicht wenn du meinst, dass es so sein sollte. Dokumentiere dann Symptom, Ursache und Lösung im Ticket, damit die nächste Person schneller fündig wird.
 
-## Wann du eskalierst
+## Wann eskalieren
 
-Wenn du die Grundlagen geprüft hast, die Ursache nicht in der vereinbarten Zeit findest oder die Lösung Rechte oder Wissen erfordert, die du nicht hast, eskaliere – und übergib alles, was du bereits herausgefunden und ausprobiert hast.
+Wenn du die Grundlagen geprüft hast, die Ursache nicht in der vereinbarten Zeit findest oder die Lösung Rechte oder Wissen braucht, die du nicht hast, eskaliere und gib alles weiter, was du gefunden und versucht hast. Veröffentlichte Service-Desk-Leitlinien eskalieren sowohl nach Fachwissen als auch, wenn eine Reaktions- oder Lösungszeit gefährdet ist (siehe die Kompetenz zur Bearbeitung von Störungen und Anfragen).
 
-## Beispiel
+## Praxisbeispiel
 
-Jonas bekommt ein Ticket: „Laptop hat kein Internet.“ Er fragt nach und erfährt: seit heute Morgen, nur dieser Laptop, bei Kolleginnen und Kollegen klappt es, der Laptop ist im Büro im WLAN. Er stellt es nach: Der Browser zeigt „Keine Verbindung“. Einfache Prüfungen: Das WLAN ist an, aber der Laptop ist mit dem Gästenetz verbunden, das keinen Zugriff auf interne Systeme hat. Er verbindet ihn mit dem Firmennetz – die Seiten laden. Die Nutzerin bestätigt, dass es funktioniert, und Jonas dokumentiert „mit Gäste-WLAN verbunden; auf Firmen-WLAN umgestellt“ im Ticket.
+Jonas bekommt ein Ticket: „Laptop hat kein Internet.“ Er erfährt: seit heute Morgen, nur dieser Laptop, die Kollegen haben keine Probleme, im Büro im WLAN. Er stellt es nach: Der Browser zeigt „Keine Verbindung“. Einfache Prüfungen: Das WLAN ist an, aber der Laptop ist mit dem Gastnetz verbunden, das keinen Zugriff auf interne Systeme hat. Er verbindet ihn mit dem Firmennetz, und die Seiten laden. Die Person bestätigt, und Jonas dokumentiert „mit Gast-WLAN verbunden; auf Firmen-WLAN gewechselt“.
 
 ## Das Wichtigste in Kürze
 
-- Ein Problem = erwartetes Verhalten vs. tatsächliches Verhalten.
-- Beschreiben, nachstellen, Einfaches prüfen, immer nur eine Sache ändern.
-- Fehlermeldungen und Logs lesen; den Zeitpunkt notieren.
-- Gelöst heißt: von den Nutzenden bestätigt – und dokumentiert.
+- Ein Problem ist erwartetes gegenüber tatsächlichem Verhalten.
+- Beschreiben, nachstellen, einfache Dinge prüfen, immer nur eine Sache ändern.
+- Fehlermeldungen und Logs lesen, die Zeit notieren und prüfen, ob die Uhren übereinstimmen.
+- Gelöst heißt: von der Person bestätigt und dokumentiert.

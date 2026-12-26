@@ -2,47 +2,84 @@
 id: troubleshooting-methods-advanced
 competency: troubleshooting-methods
 level: advanced
-title: "Beyond the fix: root causes, bisection, bias and learning from failures"
+title: "Root causes, bisection, reasoning traps and blameless reviews"
 objectives:
-  - Distinguish symptoms, immediate causes and root causes, and apply the five whys and Ishikawa diagrams.
-  - Use bisection to find the change that introduced a fault.
-  - Recognise common reasoning traps and lead a structured, blameless failure review.
+  - "Separate symptom, immediate cause and root cause."
+  - "Use five whys and fishbone diagrams with their documented limits."
+  - "Apply bisection to find the change that broke a system."
+  - "Recognise reasoning traps and run blameless reviews."
 minutes: 30
 resources:
+  - card-2017-problem-with-5-whys
+  - peerally-2017-problem-with-root-cause-analysis
+  - nhs-qsir-cause-effect-fishbone
+  - git-scm-git-bisect
+  - saposnik-2016-cognitive-biases-medical-decisions
+  - google-sre-incident-management-guide
+  - cabinet-office-technical-incident-management
+  - tib-taymor-2017-debugging-scientific-method
   - wikipedia-root-cause-analysis
   - wikipedia-five-whys
   - wikipedia-ishikawa-diagram
-  - wikipedia-de-5-why-methode
-  - wikipedia-de-ursache-wirkungs-diagramm
 status: ai-draft
 sources:
+  - title: "The problem with '5 whys'"
+    author: "Alan J. Card, BMJ Quality & Safety"
+    url: https://qualitysafety.bmj.com/content/early/2016/09/02/bmjqs-2016-005849.full
+    license: free-access
+    licenseUrl: https://qualitysafety.bmj.com/content/early/2016/09/02/bmjqs-2016-005849.info
+    usage: cited
+  - title: "The problem with root cause analysis"
+    author: "Peerally, Carr, Waring, Dixon-Woods"
+    url: https://doi.org/10.1136/bmjqs-2016-005511
+    license: CC-BY-NC-4.0
+    licenseUrl: https://creativecommons.org/licenses/by-nc/4.0/
+    usage: cited
+  - title: "QSIR tool: Cause and effect (fishbone) diagram"
+    author: "NHS England and NHS Improvement"
+    url: https://www.dchft.nhs.uk/wp-content/uploads/2022/07/QSIR-Cause-Effect-Fishbone.pdf
+    license: free-access
+    licenseUrl: https://www.dchft.nhs.uk/wp-content/uploads/2022/07/QSIR-Cause-Effect-Fishbone.pdf
+    usage: cited
+  - title: "git-bisect (Git documentation)"
+    author: "Git project"
+    url: https://www.git-scm.com/docs/git-bisect
+    license: free-access
+    licenseUrl: https://git-scm.com/site
+    usage: cited
+  - title: "Cognitive biases associated with medical decisions: a systematic review"
+    author: "Saposnik, Redelmeier, Ruff, Tobler"
+    url: https://doi.org/10.1186/s12911-016-0377-1
+    license: CC-BY-4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0/
+    usage: cited
+  - title: "Incident Management Guide (Google SRE)"
+    author: "Google"
+    url: https://sre.google/resources/practices-and-processes/incident-management-guide/
+    license: free-access
+    licenseUrl: https://policies.google.com/terms
+    usage: cited
+  - title: "Technical incident management guidance (Cabinet Office Digital Handbook)"
+    author: "Cabinet Office, UK government"
+    url: https://digital-handbook.cabinetoffice.gov.uk/docs/software/technical-incident-management-guidance.html
+    license: OGL-UK-3.0
+    licenseUrl: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
+    usage: cited
+  - title: "Getting Unstuck: Using the Scientific Method for Debugging"
+    author: "Caroline Taymor (Ruby Conference 2017, TIB AV-Portal)"
+    url: https://av.tib.eu/media/37764
+    license: CC-BY-SA-3.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/3.0/
+    usage: cited
   - title: "Root cause analysis"
-    author: Wikipedia contributors
+    author: "Wikipedia contributors"
     url: https://en.wikipedia.org/wiki/Root_cause_analysis
     license: CC-BY-SA-4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
     usage: cited
-  - title: "Five whys"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Five_whys
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
-    usage: cited
   - title: "Ishikawa diagram"
-    author: Wikipedia contributors
+    author: "Wikipedia contributors"
     url: https://en.wikipedia.org/wiki/Ishikawa_diagram
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
-    usage: cited
-  - title: "Bisection (software engineering)"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Bisection_(software_engineering)
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
-    usage: cited
-  - title: "Troubleshooting"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Troubleshooting
     license: CC-BY-SA-4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
     usage: cited
@@ -56,40 +93,42 @@ Restarting a server may restore service, but if nobody knows why it failed, it w
 
 - **Symptom:** what users notice ("the application is slow").
 - **Immediate cause:** what directly produced it ("the disk was full").
-- **Root cause:** why that could happen ("log files are never rotated, and nobody monitors disk space").
+- **Root cause:** why that could happen ("log files are never rotated and nobody monitors disk space").
 
-Fixing the immediate cause restores service; fixing the root cause prevents the next incident. Root cause analysis looks for the factors that, if removed, would have prevented the problem.
+Fixing the immediate cause restores service; fixing the underlying causes prevents the next incident. In incident handling, this analysis belongs to problem management rather than to restoring service.
 
-## Five whys and Ishikawa diagrams
+## Five whys and fishbone diagrams, with their limits
 
-The **five whys** ask "why?" repeatedly, each answer becoming the next question. It is simple and useful in a workshop, but it has limits: it tends to follow a single chain, and different people can reach different "root causes" for the same event. Treat the number five as a guideline and check each answer against evidence.
+The **five whys** ask "why?" repeatedly. It is quick, but a 2017 essay in BMJ Quality & Safety (Card) argues that it follows one chain although different teams would build different valid ones, aims at one cause although accidents rarely have one, and assumes without justification that the most distant cause is the best target; the author sees value at most in teaching. A broader critique of root cause analysis (Peerally and colleagues, 2017) adds weak fixes such as reminders and reviews that become a ritual. Both come from health care, so the transfer is by analogy.
 
-An **Ishikawa (fishbone) diagram** counters the single-chain problem: you write the problem at the "head" and collect possible causes along several branches — for IT, for example, people, processes, technology, environment, suppliers. It helps a group consider several contributing factors before deciding which to investigate.
+A **fishbone (Ishikawa) diagram** widens the view. In the NHS England QSIR tool, you write the problem at the head, add main branches such as equipment, environment, procedures and people, and list possible factors under each; for IT you might use people, process, technology, environment and suppliers. The tool stresses that the diagram shows **possible** factors, which then need checking with data, interviews or process maps, and that it is best built with the people involved.
 
 ## Bisection: finding the change that broke it
 
-When something worked last week and fails today, the cause is often a change in between. **Bisection** searches the list of changes like a binary search: test the version in the middle; if it fails, the culprit is in the first half, otherwise in the second. With each test the candidate set halves, so even a long list of changes is reduced quickly. Version-control tools support this for code, and the same idea works for configuration changes, updates or rollout groups — provided changes are recorded.
+When something worked last week and fails today, the cause is often a change in between. **Bisection** searches the list of changes like a binary search: test the middle one; if it fails, the culprit is earlier, otherwise later. The Git documentation describes it for commits: you name a good and a bad commit, Git picks one in between, and its example reports about 10 steps left for 675 revisions. Each test halves the candidates, so 1,000 changes need at most 10 tests (2^10 = 1,024). Git can automate the test with a script (`git bisect run`) and lets you skip a revision that cannot be tested. The same idea works for configuration changes, updates or rollout groups, provided changes are recorded.
 
 ## Reasoning traps
 
 Experienced people are fast because they recognise patterns, but that speed has risks:
 
-- **Confirmation bias:** looking only for evidence that supports your first idea. Ask, "What would prove me wrong?"
-- **Fixation on the latest change:** the recent update is a good suspect, not a proven cause.
-- **Correlation vs. cause:** two things happening together do not mean one caused the other.
-- **Stopping at the first plausible cause:** check that your explanation accounts for *all* symptoms.
+- **Confirmation bias:** looking only for evidence for your first idea; ask "What would prove me wrong?"
+- **Anchoring and overconfidence:** sticking to the first explanation and trusting it too much.
+- **Fixation on the latest change:** a recent update is a good suspect, not a proven cause.
+- **Correlation versus cause:** two things happening together do not mean one caused the other.
+
+A systematic review of cognitive biases in medical decisions (Saposnik et al., 2016; 20 studies, 6,810 physicians) found biases linked to diagnostic and treatment errors, naming overconfidence, anchoring and availability among them. It also warns that most studies were of low quality, mostly used vignettes, and that only one tested a way to reduce bias. So the countermeasures above are sensible practice, not proven remedies, and the evidence is from medicine, not IT.
 
 ## Blameless reviews
 
-After a significant incident, run a short review: timeline, impact, what helped, what slowed diagnosis, root cause and contributing factors, and concrete actions with owners. Focus on systems and conditions, not on individual blame — people share information openly only if they are not punished for it. Feed the results into problem management, the knowledge base and monitoring.
+After a significant incident, run a short review: timeline, impact, what helped, what slowed diagnosis, root cause and contributing factors, and concrete actions with owners. Google's incident management guide advises writing it right after resolution, keeping it blameless and tracking action items in the team backlog; the UK Cabinet Office guidance requires a review for every P1 and P2 incident. Feed results into problem management, the knowledge base and monitoring.
 
 ## Worked example
 
-A nightly data export failed three times in two weeks. Each time, someone restarted it. Mira runs a review. Five whys: the export failed → the database connection timed out → a backup job was running at the same time → both were scheduled at 02:00 → nobody coordinates job schedules. An Ishikawa session adds a second factor: no alert reached anyone until the morning. Actions: a shared job calendar, an alert on export failure, and a knowledge-base article. The export has run reliably since; the review is documented with evidence.
+A nightly data export failed three times in two weeks, and each time someone restarted it. Mira runs a review. Five whys: the export failed, the database connection timed out, a backup was running at the same time, both were scheduled at 02:00, nobody coordinates job schedules. A fishbone session adds a second factor: no alert reached anyone until morning. She checks both against the job logs before acting. Actions: a shared job calendar, an alert on export failure and a knowledge-base article.
 
 ## Key takeaways
 
 - Separate symptom, immediate cause and root cause.
-- Use five whys with evidence; use fishbone diagrams to see several factors.
-- Bisection finds the breaking change quickly if changes are recorded.
-- Challenge your own hypothesis; review incidents without blame.
+- Use five whys with evidence and fishbone diagrams to see several possible factors, then verify them.
+- Bisection finds the breaking change in about log2(n) tests if changes are recorded.
+- Challenge your own hypothesis; the bias evidence comes from medicine; review incidents without blame.

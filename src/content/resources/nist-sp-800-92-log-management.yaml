@@ -1,0 +1,15 @@
+id: nist-sp-800-92-log-management
+url: "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-92.pdf"
+title: "NIST SP 800-92: Guide to Computer Security Log Management (September 2006)"
+provider: NIST
+language: en
+format: report
+minutes: 30
+license: free-access
+licenseUrl: "https://www.nist.gov/oism/copyrights"
+licenseVerifiedOn: '2026-12-26'
+mode: link
+competencies: [troubleshooting-methods]
+levels: [practitioner]
+studyType: guideline
+note: "Old (2006) US guide, 'Legacy' in the URL; used only for timeless points: each host stamps events from its own clock, inconsistent timestamps make combined analysis hard (example of a 45-second error), time synchronisation such as NTP, normalising time zones, event correlation as finding relationships between log entries. About 80k of 193k characters read verbatim; the rest unverified. Front matter: not subject to copyright, attribution desired."

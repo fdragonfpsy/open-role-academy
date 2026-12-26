@@ -2,13 +2,22 @@
 id: troubleshooting-methods-advanced
 competency: troubleshooting-methods
 level: advanced
-title: "Mehr als die Lösung: Grundursachen, Bisektion, Denkfallen und Lernen aus Störungen"
+title: "Grundursachen, Bisektion, Denkfallen und schuldzuweisungsfreie Nachbesprechungen"
 objectives:
-  - Symptome, unmittelbare Ursachen und Grundursachen unterscheiden und die 5-Why-Methode sowie Ishikawa-Diagramme anwenden.
-  - Mit Bisektion die Änderung finden, die einen Fehler eingeführt hat.
-  - Typische Denkfallen erkennen und eine strukturierte Störungsauswertung ohne Schuldzuweisung leiten.
+  - "Symptom, unmittelbare Ursache und Grundursache trennen."
+  - "5-Why und Ishikawa-Diagramme mit ihren dokumentierten Grenzen nutzen."
+  - "Bisektion anwenden, um die Änderung zu finden, die ein System kaputt gemacht hat."
+  - "Denkfallen erkennen und schuldzuweisungsfreie Nachbesprechungen durchführen."
 minutes: 30
 resources:
+  - card-2017-problem-with-5-whys
+  - peerally-2017-problem-with-root-cause-analysis
+  - nhs-qsir-cause-effect-fishbone
+  - git-scm-git-bisect
+  - saposnik-2016-cognitive-biases-medical-decisions
+  - google-sre-incident-management-guide
+  - cabinet-office-technical-incident-management
+  - tib-taymor-2017-debugging-scientific-method
   - wikipedia-de-5-why-methode
   - wikipedia-de-ursache-wirkungs-diagramm
   - wikipedia-root-cause-analysis
@@ -16,80 +25,112 @@ resources:
   - wikipedia-ishikawa-diagram
 status: ai-draft
 sources:
+  - title: "The problem with '5 whys'"
+    author: "Alan J. Card, BMJ Quality & Safety"
+    url: https://qualitysafety.bmj.com/content/early/2016/09/02/bmjqs-2016-005849.full
+    license: free-access
+    licenseUrl: https://qualitysafety.bmj.com/content/early/2016/09/02/bmjqs-2016-005849.info
+    usage: cited
+  - title: "The problem with root cause analysis"
+    author: "Peerally, Carr, Waring, Dixon-Woods"
+    url: https://doi.org/10.1136/bmjqs-2016-005511
+    license: CC-BY-NC-4.0
+    licenseUrl: https://creativecommons.org/licenses/by-nc/4.0/
+    usage: cited
+  - title: "QSIR tool: Cause and effect (fishbone) diagram"
+    author: "NHS England and NHS Improvement"
+    url: https://www.dchft.nhs.uk/wp-content/uploads/2022/07/QSIR-Cause-Effect-Fishbone.pdf
+    license: free-access
+    licenseUrl: https://www.dchft.nhs.uk/wp-content/uploads/2022/07/QSIR-Cause-Effect-Fishbone.pdf
+    usage: cited
+  - title: "git-bisect (Git documentation)"
+    author: "Git project"
+    url: https://www.git-scm.com/docs/git-bisect
+    license: free-access
+    licenseUrl: https://git-scm.com/site
+    usage: cited
+  - title: "Cognitive biases associated with medical decisions: a systematic review"
+    author: "Saposnik, Redelmeier, Ruff, Tobler"
+    url: https://doi.org/10.1186/s12911-016-0377-1
+    license: CC-BY-4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0/
+    usage: cited
+  - title: "Incident Management Guide (Google SRE)"
+    author: "Google"
+    url: https://sre.google/resources/practices-and-processes/incident-management-guide/
+    license: free-access
+    licenseUrl: https://policies.google.com/terms
+    usage: cited
+  - title: "Technical incident management guidance (Cabinet Office Digital Handbook)"
+    author: "Cabinet Office, UK government"
+    url: https://digital-handbook.cabinetoffice.gov.uk/docs/software/technical-incident-management-guidance.html
+    license: OGL-UK-3.0
+    licenseUrl: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
+    usage: cited
+  - title: "Getting Unstuck: Using the Scientific Method for Debugging"
+    author: "Caroline Taymor (Ruby Conference 2017, TIB AV-Portal)"
+    url: https://av.tib.eu/media/37764
+    license: CC-BY-SA-3.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/3.0/
+    usage: cited
   - title: "Root cause analysis"
-    author: Wikipedia contributors
+    author: "Wikipedia contributors"
     url: https://en.wikipedia.org/wiki/Root_cause_analysis
     license: CC-BY-SA-4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
     usage: cited
-  - title: "Five whys"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Five_whys
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
-    usage: cited
   - title: "Ishikawa diagram"
-    author: Wikipedia contributors
+    author: "Wikipedia contributors"
     url: https://en.wikipedia.org/wiki/Ishikawa_diagram
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
-    usage: cited
-  - title: "Bisection (software engineering)"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Bisection_(software_engineering)
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
-    usage: cited
-  - title: "Troubleshooting"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Troubleshooting
     license: CC-BY-SA-4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
     usage: cited
 ---
 
-## Den Dienst wiederherzustellen ist nicht das Ende
+## Den Betrieb wiederherstellen ist nicht das Ende
 
-Ein Neustart des Servers stellt den Dienst vielleicht wieder her – aber wenn niemand weiß, warum er ausgefallen ist, fällt er wieder aus. Auf Experten-Niveau leitest du die Arbeit nach der Lösung: die **Grundursache** finden, eine Wiederholung verhindern und das Team besser in der Diagnose machen.
+Einen Server neu zu starten kann den Betrieb wiederherstellen, aber wenn niemand weiß, warum er ausgefallen ist, fällt er wieder aus. Auf dem Niveau „Experte“ leitest du die Arbeit nach der Behebung: die **Ursache** finden, Wiederholung verhindern und das Team besser in der Diagnose machen.
 
 ## Symptom, unmittelbare Ursache, Grundursache
 
-- **Symptom:** was Nutzende bemerken („die Anwendung ist langsam“).
-- **Unmittelbare Ursache:** was es direkt ausgelöst hat („die Festplatte war voll“).
-- **Grundursache:** warum das passieren konnte („Logdateien werden nie rotiert, und niemand überwacht den Speicherplatz“).
+- **Symptom:** was die Nutzenden bemerken („die Anwendung ist langsam“).
+- **Unmittelbare Ursache:** was es direkt ausgelöst hat („die Platte war voll“).
+- **Grundursache:** warum das passieren konnte („Logdateien werden nicht rotiert, und niemand überwacht den Speicherplatz“).
 
-Die unmittelbare Ursache zu beheben stellt den Dienst wieder her; die Grundursache zu beheben verhindert den nächsten Vorfall. Die Ursachenanalyse (*root cause analysis*) sucht die Faktoren, deren Beseitigung das Problem verhindert hätte.
+Die unmittelbare Ursache zu beheben stellt den Betrieb wieder her; die zugrunde liegenden Ursachen zu beheben verhindert den nächsten Vorfall. In der Störungsbearbeitung gehört diese Analyse zum Problem Management und nicht zur Wiederherstellung des Services.
 
-## 5-Why-Methode und Ishikawa-Diagramm
+## 5-Why und Ishikawa-Diagramm mit ihren Grenzen
 
-Bei der **5-Why-Methode** fragst du wiederholt „Warum?“; jede Antwort wird zur nächsten Frage. Sie ist einfach und in Workshops nützlich, hat aber Grenzen: Sie folgt meist einer einzigen Kette, und verschiedene Personen können für dasselbe Ereignis zu unterschiedlichen „Grundursachen“ kommen. Nimm die Zahl fünf als Richtwert und prüfe jede Antwort an Belegen.
+Die **5-Why-Methode** fragt wiederholt „Warum?“. Sie ist schnell, doch ein Essay von 2017 in BMJ Quality & Safety (Card) argumentiert, sie folge einer Kette, obwohl verschiedene Teams verschiedene gültige Ketten bilden würden, ziele auf eine Ursache, obwohl Unfälle selten nur eine haben, und nehme ohne Begründung an, die am weitesten entfernte Ursache sei das beste Ziel; einen Wert sieht der Autor höchstens in der Lehre. Eine breitere Kritik der Ursachenanalyse (Peerally und Kolleginnen, 2017) ergänzt schwache Maßnahmen wie Erinnerungen und Nachbesprechungen, die zum Ritual werden. Beides stammt aus dem Gesundheitswesen, die Übertragung geschieht also per Analogie.
 
-Ein **Ishikawa-Diagramm** (Ursache-Wirkungs- oder Fischgrätendiagramm) wirkt dem Ein-Ketten-Problem entgegen: Du schreibst das Problem an den „Kopf“ und sammelst mögliche Ursachen entlang mehrerer Äste – in der IT etwa Menschen, Prozesse, Technik, Umgebung, Lieferanten. So betrachtet eine Gruppe mehrere beitragende Faktoren, bevor sie entscheidet, was sie genauer untersucht.
+Ein **Ishikawa-Diagramm (Fischgräten)** weitet den Blick. Im QSIR-Werkzeug von NHS England schreibst du das Problem an den Kopf, ergänzt Hauptäste wie Ausstattung, Umgebung, Verfahren und Menschen und listest darunter mögliche Faktoren; für IT bieten sich Menschen, Prozess, Technik, Umgebung und Zulieferer an. Das Werkzeug betont, dass das Diagramm **mögliche** Faktoren zeigt, die danach mit Daten, Interviews oder Prozesslandkarten geprüft werden müssen, und dass man es am besten mit den Beteiligten erstellt.
 
 ## Bisektion: die Änderung finden, die es kaputt gemacht hat
 
-Wenn etwas letzte Woche funktioniert hat und heute nicht, liegt die Ursache oft in einer Änderung dazwischen. **Bisektion** durchsucht die Liste der Änderungen wie eine binäre Suche: Teste die Version in der Mitte; schlägt sie fehl, liegt die Ursache in der ersten Hälfte, sonst in der zweiten. Mit jedem Test halbiert sich die Menge der Kandidaten, sodass auch eine lange Liste schnell schrumpft. Versionsverwaltungen unterstützen das für Code; die gleiche Idee funktioniert für Konfigurationsänderungen, Updates oder Rollout-Gruppen – vorausgesetzt, Änderungen werden dokumentiert.
+Wenn etwas letzte Woche funktionierte und heute nicht, ist die Ursache oft eine Änderung dazwischen. Die **Bisektion** durchsucht die Liste der Änderungen wie eine binäre Suche: Teste die mittlere; schlägt sie fehl, liegt der Verursacher früher, sonst später. Die Git-Dokumentation beschreibt es für Commits: Du nennst einen guten und einen schlechten Commit, Git wählt einen dazwischen, und ihr Beispiel meldet für 675 Revisionen noch etwa 10 Schritte. Jeder Test halbiert die Kandidaten, also brauchen 1.000 Änderungen höchstens 10 Tests (2^10 = 1.024). Git kann den Test per Skript automatisieren (`git bisect run`) und erlaubt es, eine nicht testbare Revision zu überspringen. Die Idee funktioniert auch bei Konfigurationsänderungen, Updates oder Rollout-Gruppen, sofern Änderungen dokumentiert sind.
 
 ## Denkfallen
 
-Erfahrene Leute sind schnell, weil sie Muster erkennen – aber diese Geschwindigkeit hat Risiken:
+Erfahrene Menschen sind schnell, weil sie Muster erkennen, doch diese Schnelligkeit birgt Risiken:
 
-- **Bestätigungsfehler:** nur nach Belegen suchen, die die erste Idee stützen. Frag: „Was würde mich widerlegen?“
-- **Fixierung auf die letzte Änderung:** Das jüngste Update ist ein guter Verdächtiger, keine bewiesene Ursache.
-- **Korrelation vs. Ursache:** Zwei Dinge, die zusammen auftreten, bedeuten nicht, dass eines das andere verursacht.
-- **Stopp bei der ersten plausiblen Ursache:** Prüfe, ob deine Erklärung *alle* Symptome erklärt.
+- **Bestätigungsfehler:** nur Belege für die erste Idee suchen; frage „Was würde mich widerlegen?“
+- **Verankerung und Selbstüberschätzung:** an der ersten Erklärung festhalten und ihr zu sehr trauen.
+- **Fixierung auf die letzte Änderung:** ein neues Update ist ein guter Verdächtiger, aber keine bewiesene Ursache.
+- **Korrelation und Ursache:** Dass zwei Dinge zusammen auftreten, heißt nicht, dass eines das andere verursacht.
 
-## Auswertungen ohne Schuldzuweisung
+Eine systematische Übersicht zu kognitiven Verzerrungen bei medizinischen Entscheidungen (Saposnik et al., 2016; 20 Studien, 6.810 Ärztinnen und Ärzte) fand Verzerrungen im Zusammenhang mit Diagnose- und Behandlungsfehlern, darunter Selbstüberschätzung, Verankerung und Verfügbarkeit. Sie warnt zugleich, dass die meisten Studien von geringer Qualität waren, überwiegend Fallvignetten nutzten und nur eine ein Mittel gegen Verzerrung erprobte. Die Gegenmittel oben sind also vernünftige Praxis, keine bewiesenen Heilmittel, und die Evidenz stammt aus der Medizin, nicht aus der IT.
 
-Führe nach einer bedeutenden Störung eine kurze Auswertung durch: Zeitlinie, Auswirkung, was geholfen hat, was die Diagnose verlangsamt hat, Grundursache und beitragende Faktoren sowie konkrete Maßnahmen mit Verantwortlichen. Konzentriere dich auf Systeme und Bedingungen, nicht auf persönliche Schuld – Menschen teilen Informationen nur offen, wenn sie dafür nicht bestraft werden. Lass die Ergebnisse ins Problemmanagement, in die Wissensdatenbank und ins Monitoring einfließen.
+## Schuldzuweisungsfreie Nachbesprechungen
 
-## Beispiel
+Führe nach einem erheblichen Vorfall eine kurze Nachbesprechung durch: Zeitverlauf, Auswirkung, was geholfen hat, was die Diagnose verzögerte, Grundursache und beitragende Faktoren sowie konkrete Maßnahmen mit Verantwortlichen. Der Incident-Management-Leitfaden von Google rät, sie direkt nach der Lösung zu verfassen, schuldzuweisungsfrei zu halten und Maßnahmen im Backlog des Teams zu verfolgen; die Anleitung des britischen Cabinet Office verlangt sie für jeden P1- und P2-Incident. Speise die Ergebnisse in Problem Management, Wissensdatenbank und Überwachung ein.
 
-Ein nächtlicher Datenexport ist in zwei Wochen dreimal fehlgeschlagen. Jedes Mal hat ihn jemand neu gestartet. Mira leitet eine Auswertung. 5-Why: Der Export schlug fehl → die Datenbankverbindung lief in eine Zeitüberschreitung → gleichzeitig lief ein Backup-Job → beide waren für 02:00 Uhr geplant → niemand koordiniert die Job-Zeitpläne. Eine Ishikawa-Runde ergänzt einen zweiten Faktor: Kein Alarm erreichte jemanden vor dem Morgen. Maßnahmen: ein gemeinsamer Job-Kalender, ein Alarm bei fehlgeschlagenem Export und ein Artikel in der Wissensdatenbank. Seitdem läuft der Export zuverlässig; die Auswertung ist mit Belegen dokumentiert.
+## Praxisbeispiel
+
+Ein nächtlicher Datenexport schlug in zwei Wochen dreimal fehl, und jedes Mal startete ihn jemand neu. Mira führt eine Nachbesprechung durch. 5-Why: Der Export schlug fehl, die Datenbankverbindung lief in einen Timeout, ein Backup lief gleichzeitig, beide waren auf 02:00 Uhr gelegt, niemand koordiniert die Zeitpläne. Eine Fischgräten-Runde ergänzt einen zweiten Faktor: Bis zum Morgen erreichte niemanden ein Alarm. Beides prüft sie an den Job-Logs, bevor sie handelt. Maßnahmen: ein gemeinsamer Job-Kalender, ein Alarm bei Exportfehlern und ein Wissensartikel.
 
 ## Das Wichtigste in Kürze
 
-- Symptom, unmittelbare Ursache und Grundursache trennen.
-- 5-Why mit Belegen nutzen; Fischgrätendiagramme zeigen mehrere Faktoren.
-- Bisektion findet die verursachende Änderung schnell, wenn Änderungen dokumentiert sind.
-- Die eigene Hypothese hinterfragen; Störungen ohne Schuldzuweisung auswerten.
+- Trenne Symptom, unmittelbare Ursache und Grundursache.
+- Nutze 5-Why mit Belegen und Ishikawa-Diagramme, um mehrere mögliche Faktoren zu sehen, und prüfe sie dann.
+- Bisektion findet die verursachende Änderung in etwa log2(n) Tests, wenn Änderungen dokumentiert sind.
+- Hinterfrage die eigene Hypothese; die Evidenz zu Verzerrungen stammt aus der Medizin; Vorfälle ohne Schuldzuweisung nachbesprechen.
