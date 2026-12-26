@@ -267,6 +267,23 @@ describe('content validator', () => {
     expect(cueWarnings(b)).toHaveLength(0);
   });
 
+  it('warns when distractors are padded far beyond the correct option (per language)', () => {
+    const padWarnings = (b: ContentBundle) =>
+      validateContent(b, { today: TODAY }).filter((i) => i.level === 'warning' && /far longer/.test(i.message));
+    const b = validBundle();
+    for (const item of d(b.items[0]!.data).items) item.options = [
+      { en: 'Correct answer', de: 'Richtige Antwort', correct: true },
+      { en: 'A wrong answer, padded with clause after clause so that it is long', de: 'Falsch', correct: false },
+      { en: 'Wrong', de: 'Auch falsch', correct: false },
+    ];
+    const warnings = padWarnings(b);
+    expect(warnings).toHaveLength(1);
+    expect(warnings[0]!.message).toMatch(/\(en\)/);
+    // Similar lengths are fine.
+    for (const item of d(b.items[0]!.data).items) item.options[1]!.en = 'A wrong answer';
+    expect(padWarnings(b)).toHaveLength(0);
+  });
+
   it('warns when absolute words mark the distractors but not the correct option (per language)', () => {
     const absWarnings = (b: ContentBundle) =>
       validateContent(b, { today: TODAY }).filter((i) => i.level === 'warning' && /absolute words/.test(i.message));

@@ -242,15 +242,15 @@ items:
   - en: "Suppress every finding that is older than a month, so that the pipeline passes again"
     de: "Jeden Fund unterdrücken, der älter als ein Monat ist, damit die Pipeline wieder durchläuft und niemand warten muss"
     correct: false
-  - en: "Fix the findings in alphabetical order of the package name, starting with the letter A"
-    de: "Die Funde in alphabetischer Reihenfolge der Paketnamen beheben, beginnend mit dem Buchstaben A, und danach weitermachen"
+  - en: "Update every dependency to its latest major version at once, then rerun the scan"
+    de: "Alle Abhängigkeiten auf einmal auf die neueste Hauptversion heben und dann neu scannen"
     correct: false
   - en: "Raise the scanner threshold to critical findings only and leave it there for good"
     de: "Die Scanner-Schwelle auf nur kritische Funde anheben und dort dauerhaft belassen, damit das Team entlastet wird"
     correct: false
   explanation:
-    en: "Not every finding is equally urgent: a flaw in code that your service never calls matters less than one on a public path. Triage with a written decision keeps the check meaningful. Suppressing by age or raising the threshold permanently only hides the risk."
-    de: "Nicht jeder Fund ist gleich dringend: Eine Lücke in Code, den dein Dienst nie aufruft, wiegt weniger als eine auf einem öffentlichen Pfad. Eine Bewertung mit schriftlicher Entscheidung hält die Prüfung aussagekräftig. Unterdrücken nach Alter oder dauerhaftes Anheben der Schwelle versteckt das Risiko nur."
+    en: "Not every finding is equally urgent: a flaw in code that your service never calls matters less than one on a public path. Triage with a written decision keeps the check meaningful. Suppressing by age or raising the threshold permanently only hides the risk. Upgrading everything to new major versions at once risks breaking changes in two days and still sets no order of urgency."
+    de: "Nicht jeder Fund ist gleich dringend: Eine Lücke in Code, den dein Dienst nie aufruft, wiegt weniger als eine auf einem öffentlichen Pfad. Eine Bewertung mit schriftlicher Entscheidung hält die Prüfung aussagekräftig. Unterdrücken nach Alter oder dauerhaftes Anheben der Schwelle versteckt das Risiko nur. Alles auf einmal auf neue Hauptversionen zu heben, riskiert in zwei Tagen inkompatible Änderungen und legt trotzdem keine Dringlichkeit fest."
   source: https://csrc.nist.gov/pubs/sp/800/218/final
 - id: sec-p-hash
   level: practitioner
@@ -413,10 +413,10 @@ items:
   - en: "Long inputs make the work factor drop, so hashing gets faster"
     de: "Lange Eingaben senken den Work-Faktor, sodass das Hashing schneller wird"
     correct: false
-  - en: "bcrypt turns long inputs into plain text for the database"
-    de: "bcrypt wandelt lange Eingaben für die Datenbank in Klartext um"
+  - en: "bcrypt rejects long inputs, so the user cannot log in"
+    de: "bcrypt lehnt lange Eingaben ab, sodass die Anmeldung scheitert"
     correct: false
   explanation:
-    en: "bcrypt has an input limit of 72 bytes in most implementations, so characters beyond it may not count. The team should enforce a matching maximum length or choose a function without this limit. Pre-hashing before bcrypt is risky if done carelessly, so it needs a vetted design."
-    de: "bcrypt hat in den meisten Implementierungen eine Eingabegrenze von 72 Bytes, sodass Zeichen darüber hinaus eventuell nicht zählen. Das Team sollte eine passende Maximallänge durchsetzen oder eine Funktion ohne diese Grenze wählen. Ein Vor-Hashing vor bcrypt ist bei unsorgfältiger Umsetzung riskant und braucht daher einen geprüften Entwurf."
+    en: "bcrypt has an input limit of 72 bytes in most implementations, so characters beyond it may not count. The team should enforce a matching maximum length or choose a function without this limit. Pre-hashing before bcrypt is risky if done carelessly, so it needs a vetted design. Most implementations do not reject the long input; they silently ignore the rest, which is why the risk goes unnoticed."
+    de: "bcrypt hat in den meisten Implementierungen eine Eingabegrenze von 72 Bytes, sodass Zeichen darüber hinaus eventuell nicht zählen. Das Team sollte eine passende Maximallänge durchsetzen oder eine Funktion ohne diese Grenze wählen. Ein Vor-Hashing vor bcrypt ist bei unsorgfältiger Umsetzung riskant und braucht daher einen geprüften Entwurf. Die meisten Implementierungen lehnen die lange Eingabe nicht ab, sondern ignorieren den Rest stillschweigend; deshalb fällt das Risiko nicht auf."
   source: https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html

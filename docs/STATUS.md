@@ -1,5 +1,12 @@
 # Status
 
+## 2026-12-26 (weekly review, Sat night) — review #6, padded-distractor check
+
+- Weekly review of #181–#192 (report in `docs/WEEKLY.md`). Facts in the sample were correct; padded, partly ungrammatical distractors fixed in `diversity-inclusion` and `employee-relations-conflict`; 3 implausible distractors replaced (`identity-access-management`, `secure-coding-basics`); Devine & Ash year fixed (en/de, wording only).
+- New validator warning for padded distractors (+1 test); `prompts/QUALITY.md` sharpened (no padding; real stop reason). Phase Q Human Resources ticked in the roadmap (10/10 rows done).
+- Counts: 14 roles, 130 competencies, 728 units, 1519 items, 1138 resources. Validator: 0 errors, 10 warnings (all in open ledger rows).
+- Next: quality agent continues with ledger row 35, `incident-request-handling`.
+
 ## 2026-12-25 (quality agent, Fri evening, second slice) — row 34 done: diversity-inclusion
 
 - Fact-check and rewrite of 6 units (en/de; previously Wikipedia narration plus "no legal duties" disclaimers): AGG scope and grounds (§§ 1, 2, 5, 6, 7, 8, 10, 11), burden of proof and compensation cap (§§ 22, 15), disability duties (SGB IX §§ 154, 164, 167), EU duty of appropriate measures (Directive 2000/78/EC Art. 5), and the evidence on diversity training (a narrative review and a meta-review abstract, with their limits). No case law stated on purpose.

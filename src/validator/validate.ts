@@ -115,6 +115,30 @@ export function correctIsUniquelyLongest(
   return others.length > 0 && correct[0]![lang].length > Math.max(...others);
 }
 
+/**
+ * Padding cue (weekly review 2026-12-26): to avoid the "longest is correct" warning, distractors were padded with
+ * redundant clauses, which made them ungrammatical and created the opposite cue ("the longest is wrong").
+ * An item is padded when one distractor is uniquely longest and at least PADDED_DISTRACTOR_RATIO times the correct option.
+ */
+export const PADDED_DISTRACTOR_RATIO = 1.3;
+export const PADDED_DISTRACTOR_MAX_SHARE = 0.5;
+
+/** True if one distractor is uniquely longest and ≥ PADDED_DISTRACTOR_RATIO × the correct option (single-choice items). */
+export function distractorIsPadded(
+  options: readonly { en: string; de: string; correct: boolean }[],
+  lang: 'en' | 'de' = 'en',
+): boolean {
+  const correct = options.filter((o) => o.correct);
+  if (correct.length !== 1) return false;
+  const others = options
+    .filter((o) => !o.correct)
+    .map((o) => o[lang].length)
+    .sort((x, y) => y - x);
+  if (others.length === 0) return false;
+  const [longest, second = -1] = others;
+  return longest! > second && longest! >= correct[0]![lang].length * PADDED_DISTRACTOR_RATIO;
+}
+
 function fileStem(file: string): string {
   const name = file.split('/').pop() ?? file;
   return name.replace(/\.(ya?ml|mdx)$/, '');
@@ -241,6 +265,13 @@ export function validateContent(bundle: ContentBundle, opts: ValidateOptions): I
           file,
           `${cued}/${singles.length} single-choice items have the correct option as the uniquely longest (${lang}); ` +
             `rewrite options so length gives no clue (max ${Math.round(LONGEST_CORRECT_MAX_SHARE * 100)}%)`,
+        );
+      const padded = singles.filter((i) => distractorIsPadded(i.options, lang)).length;
+      if (singles.length >= LONGEST_CORRECT_MIN_ITEMS && padded / singles.length > PADDED_DISTRACTOR_MAX_SHARE)
+        warn(
+          file,
+          `${padded}/${singles.length} single-choice items have one distractor far longer than the correct option (${lang}); ` +
+            `shorten padded distractors or the correct option instead of adding clauses (max ${Math.round(PADDED_DISTRACTOR_MAX_SHARE * 100)}%)`,
         );
       const absCued = singles.filter((i) => correctAvoidsAbsoluteWords(i.options, lang)).length;
       if (singles.length >= LONGEST_CORRECT_MIN_ITEMS && absCued / singles.length > ABSOLUTE_CUE_MAX_SHARE)

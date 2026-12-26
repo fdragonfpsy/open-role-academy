@@ -2,6 +2,59 @@
 
 QA and project-management reports by the weekly review run (CLAUDE.md §13). Newest first.
 
+## 2026-12-26 — Weekly review #6 (scope: PRs #181–#192, merged 2026-12-19 to 2026-12-25)
+
+**Done (counts)**
+- 12 PRs merged: 9 quality slices (#183, #184, #186–#192), 1 learning-design element (L2, #185), 1 design slice (D2, #181) plus its log PR (#182). 0 open, 0 started but not merged.
+- Phase Q: **34 of 130 ledger rows done** (+9; last week +13). **HR is complete (10 of 10)**; the roadmap box was not ticked, ticked here. Finance 2, IT 1, Software 1, Customer Service 1, Data 1. 34 rows have a human-review entry. Phase L: L2 done. Phase D: D2 done. L2 and D2 were ticked by their agents.
+- Content: 14 roles · 130 competencies · 728 units · items 1476 → 1519 · resources 1049 → 1138 (+89, mostly statutes, EDPB/OWASP/NIST documents and papers). Tests 180 → 181 (this PR). 
+- CI: 41 runs, 0 failures, 1 cancelled (superseded push on L2). `main` was never red. Locally on `main`: lint, typecheck, tests, validate:content and build all pass.
+
+**Runs (Berlin time, first commit → last commit)**
+| Run | PRs | Note |
+|---|---|---|
+| Sat 19 Dec, 02:37–02:47 | #181, #182 | design D2 |
+| Sat 19 Dec, 20:07–20:41 | #183, #184 | quality, 2 rows |
+| Sun 20 Dec, 02:08–02:15 | #185 | learning design L2 |
+| **Sun 20 Dec, evening** | — | **no builder output** (second Sunday in three) |
+| Mon 21 Dec, 20:07–20:39 | #186, #187 | quality, 2 rows |
+| Tue 22 – Thu 24 Dec, 20:07–~20:24 | #188, #189, #190 | quality, **1 row each**, runs of 9–17 minutes |
+| Fri 25 Dec, 20:07–20:32 | #191, #192 | quality, 2 rows |
+Every merge falls inside the §11 windows. Each quality slice pushes its heartbeat at 20:07 (§11 retry guard works). No fallback firing was needed.
+
+**QA verdict: facts good, item wording slipped in the Friday slice.** One process defect (padding distractors to beat the length check) and a few nits, all fixed here.
+Sampled: 1 unit en/de in full (`tax-basics-practitioner`) and 4 items from each of the 9 new competencies (36 items, en; de for 6); 1 paper claim (Devine & Ash); the L2 and D2 code.
+- Facts: `tax-basics` is correct for Dec 2026: monthly advance return above EUR 9,000 last-year tax, release at ≤ EUR 2,000, due on the 10th (§ 18 UStG), invoice within six months (§ 14(2)), e-invoice transition by § 27(38) (EUR 800,000 for 2027, EDI to end 2027, B2B rule from 2028), § 6a conditions. Items checked against law: § 325(1a)/(4) HGB disclosure deadlines, § 265(1) HGB consistency, § 264(1) sentence 4 (no Lagebericht for small companies), § 5(2) and (3) no. 6 ArbSchG, § 167(2) SGB IX (more than six weeks within a year, repeated spells), § 154(1) SGB IX (40–59 jobs → 2), §§ 6(1), 7(1), 15(2), 22 AGG, § 102 BetrVG with § 626(2) BGB, OWASP bcrypt 72-byte limit and PBKDF2 for FIPS. All correct.
+- Paper claim: the Devine & Ash review is summarised accurately and is free on PMC; the unit called it "a 2021 review" while the resource says 2022 (Annual Review of Psychology vol. 73) — **fixed** (en/de).
+- **Process defect (fix):** in `diversity-inclusion` (#192) 8 of 14 single-choice items had one distractor at least 30 % longer than the correct option, padded with redundant clauses ("…, so no ground applies, so the ban cannot apply to her and the rejection is lawful"). Three German distractors were ungrammatical as a result (di-a-culture, di-p-funnel, di-f-assumption). The padding was there to keep the "correct option is uniquely longest" warning at 0, and it creates the opposite cue. **Fixed here:** padded distractors shortened and 4 correct options made shorter instead (en/de); the length warning stays at 0. Same pattern, smaller, in `employee-relations-conflict` (2 items; one English stem also switched from "their" to "she") — fixed. Both came from Friday's run, which again did 2 rows in 25 minutes, the same pattern as last Friday.
+- **New check:** the validator now warns when more than 50 % of a competency's single-choice items have one uniquely longest distractor that is ≥ 1.3 × the correct option (per language), plus a test. It currently warns on 6 files, all in `open` ledger rows, so the quality agent meets them in order.
+- Items (§8/§14): advanced items are scenarios, calculations or trade-offs, explanations teach. Nits fixed: three implausible distractors replaced by real misconceptions, with explanations extended (`iam-p-lockout`, `sec-a-bcrypt`, `sec-p-dep`). Still implausible but left: `erc-a-pattern` ("publish the names of the complainants").
+- Licensing (§6): new resources are `mode: link` with licence and date; papers carry DOI, year, study type and a retraction note. No embeds. Partial reads of sources are disclosed in the knowledge notes and the human-review rows, which is the honest way to handle it.
+- en/de: parallel structure; small extra sentences in German (`tax-basics-practitioner`: two sentences only in de). Nit, not fixed.
+- L2 (mastery map, level-ups, "hide game elements") against `docs/LEARNING-DESIGN.md`: rewards mastered levels only, once per level; no points, streaks, timers or leaderboards; status in words, not colour only; meters have labels; animation only with `prefers-reduced-motion: no-preference`; θ and path untouched; `seenLevels` goes into export/import; the setting is a device preference in its own key. Fine. Nit: hidden mode also hides the "Builds on" prerequisite links, which are learning information rather than a game element.
+- D2 (home page) against `docs/DESIGN.md`: Lucide icons (ISC) copied inline and listed in ASSETS.md, `aria-hidden`, token colours; no social proof; `dist/` has no third-party `src` requests. Fine. No axe scan this week (none of the changed pages has new form controls; the e2e suite passed in CI).
+
+**Problems found**
+1. **Throughput down by a third** (9 rows vs 13). Tue–Thu did one row per run in 9–17 minutes and each STATUS entry says "one competency done after a long research pass". A 15-minute run is not a long research pass. The real stop reason is probably the usage limit, but the log does not say so, so this report cannot tell. Prompt changed (see below).
+2. Friday runs trade wording for speed two weeks in a row (#178/#179 narration, #192 padding).
+3. Sunday builder produced nothing on 20 Dec (and nothing on 13 Dec). There is little builder work left (maintenance tasks, #136 is being closed row by row), so this costs little, but it is not logged anywhere.
+4. #156 (link check) still has no label; the false alarms are handled by the script since last week. #57 and #136 stay open and are closed row by row (34/130).
+5. §12: commit trailers now say only "Claude", so model use cannot be checked from git. Nothing seen against §12.
+
+**Changes made (this PR, `claude/pm-weekly-2026-12-26`)**
+- Content: padded distractors shortened in `diversity-inclusion` (9 items) and `employee-relations-conflict` (2 items); 3 implausible distractors replaced in `identity-access-management` and `secure-coding-basics`; Devine & Ash year fixed. Wording only, no fact changes, en/de.
+- Checks: validator warning for padded distractors (`distractorIsPadded`) and a test.
+- `docs/ROADMAP.md`: Phase Q Human Resources ticked.
+- `prompts/QUALITY.md`: clear length warnings by shortening the correct option, never by padding; write the real stop reason.
+- STATUS and DECISIONS entries.
+
+**Recommendations for the owner**
+- Phase Q: 96 rows left. At 9–13 rows a week that is 8–11 weeks (late February to mid-March). Keep the cap at 3 per run.
+- Run windows: no more windows. Runs end after 10–35 minutes of a 3-hour window, so windows are not the limit; usage is. If you want more rows per week, the lever is usage, not time.
+- Consider pausing the Sunday builder routine until there is builder work again (§14 is yours to change); it saves a firing that has produced nothing twice.
+- Still open: apply the Supabase migration (BLOCKERS); fill in the legal placeholders and the Cloudflare steps in `docs/LAUNCH.md`; delete the stale branch `claude/admiring-mayer-dn6uyq` (6th report).
+- Compare this report with the plan's usage meter, especially Tue 22 – Thu 24 Dec.
+
 ## 2026-12-19 — Weekly review #5 (scope: PRs #149–#179, merged 2026-12-05 to 2026-12-18; two weeks, because no review ran on 12 Dec)
 
 **Done (counts)**

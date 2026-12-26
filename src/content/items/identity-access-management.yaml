@@ -233,12 +233,12 @@ items:
       - en: "The lockout feature is faulty; disable it for the whole department until the next update"
         de: "Die Sperrfunktion ist fehlerhaft; für die ganze Abteilung bis zum nächsten Update deaktivieren"
         correct: false
-      - en: "The user types too slowly; extend the lockout time"
-        de: "Der Nutzer tippt zu langsam; die Sperrzeit verlängern"
+      - en: "The lockout threshold is too strict; raise it for this user"
+        de: "Der Sperr-Schwellenwert ist zu streng; ihn für diesen Nutzer erhöhen"
         correct: false
     explanation:
-      en: "Regular, repeated lockouts after a change usually come from a phone or mail client with the old password. Verify identity before unlocking, fix the cause, and keep the lockout; NIST requires verifiers to limit failed attempts by rate limiting."
-      de: "Regelmäßige, wiederholte Sperrungen nach einer Änderung kommen meist von einem Handy oder Mailprogramm mit dem alten Passwort. Prüfe die Identität vor dem Entsperren, behebe die Ursache und behalte die Sperre; NIST verlangt, dass Prüfsysteme Fehlversuche durch Ratenbegrenzung beschränken."
+      en: "Regular, repeated lockouts after a change usually come from a phone or mail client with the old password. Verify identity before unlocking, fix the cause, and keep the lockout; NIST requires verifiers to limit failed attempts by rate limiting. Raising the threshold weakens that protection and leaves the stale device in place."
+      de: "Regelmäßige, wiederholte Sperrungen nach einer Änderung kommen meist von einem Handy oder Mailprogramm mit dem alten Passwort. Prüfe die Identität vor dem Entsperren, behebe die Ursache und behalte die Sperre; NIST verlangt, dass Prüfsysteme Fehlversuche durch Ratenbegrenzung beschränken. Einen höheren Schwellenwert zu setzen, schwächt diesen Schutz und lässt das Gerät mit dem alten Passwort unberührt."
     source: https://pages.nist.gov/800-63-4/sp800-63b/authenticators
   - id: iam-a-review
     level: advanced
