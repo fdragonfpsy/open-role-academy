@@ -15,7 +15,7 @@ Each row has the evidence strength as this project rates it: **strong** means se
 | Spacing | Dunlosky rates distributed practice "high utility". Spaced vs. massed retrieval practice: g = 0.74 (Latimier et al. 2021, as summarised in the review linked here). | strong | Dunlosky et al. 2013; review with summary [PMC10950551](https://pmc.ncbi.nlm.nih.gov/articles/PMC10950551) |
 | Generative and constructive activity (ICAP) | Interactive > Constructive > Active > Passive. Reading alone is passive, highlighting is active, explaining in your own words is constructive. Replications are mixed: one experiment found passive best when cognitive load was high, and teachers struggle to design truly interactive tasks. | moderate | Chi & Wylie 2014, *Educ. Psychol.* 49(4) [pdf](https://csi.asu.edu/wp-content/uploads/2018/01/ChiWylie2014ICAP.pdf); Chi et al. 2018 [pdf](https://education.asu.edu/sites/default/files/lcl/chi_et_al-2018-cognitive_science.pdf) |
 | Self-explanation prompts | Prompting learners to explain why: g = 0.55 (64 reports, 69 effect sizes), stable across settings. | strong (one large meta-analysis, consistent with Dunlosky's "moderate utility") | Bisra et al. 2018, *Educ. Psychol. Rev.* 30 [doi](https://doi.org/10.1007/s10648-018-9434-x) |
-| Pre-questions (pretesting) | Guessing before learning helps when the correct answer is studied afterwards. Benefit for the pre-questioned content: g = 0.54 (k = 97). Almost no benefit for other content, so pre-questions must target the unit's key points. | moderate–strong | Pan & Carpenter 2023, *Educ. Psychol. Rev.* 35:97 [doi](https://doi.org/10.1007/s10648-023-09814-5); St. Hilaire, Chan & Ahn 2024, *Psychon. Bull. Rev.* 31 [doi](https://doi.org/10.3758/s13423-023-02353-8) |
+| Pre-questions (pretesting) | Guessing before learning helps when the correct answer is studied afterwards. Benefit for the pre-questioned content: g = 0.54 (k = 97); for other content of the same text almost none: g = 0.04 (k = 91) (preregistered meta-analysis, verified against the abstract on 2026-12-27). Pre-questions must therefore target the unit's key points. Further moderator results come from a machine summary of the full text and are **not verified**: guessing beat reading the answer (g = 0.65 vs 0.22), adults gained more than grade-school children, short-answer tests more than multiple choice (0.67 vs 0.42), heterogeneity is high (I² about 80 %). The meta-analysis covers independent pre-study questions, not questions embedded in the text. | moderate–strong | St. Hilaire, Chan & Ahn 2024, *Psychon. Bull. Rev.* 31:411–441 [doi](https://doi.org/10.3758/s13423-023-02353-8); Pan & Carpenter 2023, *Educ. Psychol. Rev.* 35:97 [doi](https://doi.org/10.1007/s10648-023-09814-5) (page not opened in the 2026-12-27 run; human to confirm) |
 | Feedback | Mean d = 0.48 with large heterogeneity. Feedback that carries more information works better (why, not only right/wrong). Effects are larger on cognitive than on motivational outcomes. | strong | Wisniewski, Zierer & Hattie 2020, *Front. Psychol.* 10:3087 [doi](https://doi.org/10.3389/fpsyg.2019.03087) |
 | Confidence and hypercorrection | Errors made with high confidence are corrected more often after feedback than low-confidence errors. The effect holds for a week, but some high-confidence errors come back, so they belong in review. | moderate (robust lab effect, little field data) | Butterfield & Metcalfe 2001; Metcalfe & Finn 2011 [PMC3079415](https://pmc.ncbi.nlm.nih.gov/articles/PMC3079415); Butler, Fazio & Marsh 2011 [PubMed](https://pubmed.ncbi.nlm.nih.gov/21989771/) |
 | Interleaving | Mixed practice beats blocked practice: g = 0.42 overall, but heterogeneity is very high. The benefit is largest when categories are similar and must be told apart; be cautious with expository text. | moderate | Brunmair & Richter 2019, *Psychol. Bull.* 145(11) [PubMed](https://pubmed.ncbi.nlm.nih.gov/31556629/) |
@@ -78,7 +78,7 @@ Status: `open` · `in-progress` · `done (date, PR)`. The agent may swap two nei
 |---|---|---|---|---|
 | L1 | Recall before reveal: key takeaways | retrieval (free recall), generation | no | done (2026-12-06, PR #153) |
 | L2 | Mastery map with level-ups + "hide game elements" setting | competence feedback, progress (gamification) | no | done (2026-12-20, PR #185) |
-| L3 | Pre-question at the start of a unit | pretesting, curiosity | no (uses items) | open |
+| L3 | Pre-question at the start of a unit | pretesting, curiosity | no (uses items) | done (2026-12-27, PR #199) |
 | L4 | Confidence rating with hypercorrection feedback | metacognition, feedback | no | open |
 | L5 | Decision scenarios ("What would you do?") | application, transfer, safe failure | yes: component + 1 per role + rollout tasks | open |
 | L6 | Transfer plan (if-then) | implementation intention, relevance | no | open |
@@ -135,6 +135,14 @@ Status: `open` · `in-progress` · `done (date, PR)`. The agent may swap two nei
   - Deterministic item choice (testable).
   - Skippable.
   - Works for every unit. If there is no item at the unit's level, use the nearest level; the validator already guarantees ≥ 6 items per competency.
+
+- **Built (2026-12-27):**
+  - Every unit page (728 units, all roles and the core track) with at least one item of its competency gets a panel before the text, "Quick guess before you start" / "Kurz raten, bevor du startest". It shows one item (single or multi) with the line "No score, nothing is saved". Buttons: "Lock in my guess" (disabled until an option is chosen) and "Skip".
+  - After locking, a status message says that the answer comes after the text and offers "See the answer now" (moves focus to the answer panel). The answer panel sits after the unit text, before the resources: the question, the learner's guess, the correct answer and the explanation, with the verdict in words.
+  - Nothing is stored (like L1, so no export/import or sync change) and θ, `answeredItems`, mastery, path and review are untouched. Logic: `src/lib/prequestion.ts`; page script: `src/lib/prequestion-ui.ts`; data embedded at build time in `UnitPage.astro`. Without JavaScript the page is unchanged.
+  - **Item choice:** among the competency's items at the unit's level (nearest level, lower first on a tie, if there are none), ordered by difficulty then id, the lower median. Deterministic and the same in en and de.
+  - **Mastery check:** the pre-question is left out of the check's pool if the unit's level keeps at least 4 other items (the check keeps its full length, and nobody is assessed on an answer shown minutes earlier). Where the level has 4 or fewer items (most units), it stays in the pool and is repeated on purpose, and the answer panel says so ("This question can come up again in the mastery check below"). Reason and alternatives: `docs/DECISIONS.md` 2026-12-27.
+  - Tests: `tests/prequestion.test.ts` (choice, tie-breaks, fallback level, pool rule, mastery length unchanged for all 728 units' competency/level pairs, answer marking, copy has no pressure or game wording, en/de parity), `tests-e2e/prequestion.e2e.mjs` (keyboard guess path, skip path, no-JS, targets, no storage, en/de; added to `scripts/e2e.sh`).
 
 ### L4 — Confidence rating with hypercorrection feedback
 - **Why:** metacognition plus attention to surprising errors (§1).
@@ -230,6 +238,24 @@ The agent does not build any of these. It may propose them in an `owner` issue.
 ## 5. Log
 
 Newest first. One entry per run: date, element, PR, evidence check result, what was deferred.
+
+### 2026-12-27 — L3 Pre-question at the start of a unit (PR #199)
+- **Built:** see "Built (2026-12-27)" under L3. Works for all 14 roles and the core track because it uses only the unit's competency, level and items. θ, mastery, path and review are unchanged.
+- **§2 self-review:**
+  - Process: pretesting (a committed guess before the text, feedback after it). ICAP: active (choosing an answer); the answer panel is a feedback display. The panel is a learning element, not a game element, so it stays on when game elements are hidden.
+  - Extra time: about 1 minute per unit. Skippable in one step; it never blocks reading or the mastery check.
+  - Access: native radio or checkbox inputs in a labelled group (`role="radiogroup"` / `group`), full keyboard path, `role="status"` message with focus, verdict as words, targets of at least 44 px, no time limit, no animation.
+  - Dark patterns: no points, streak, timer, ranking, loot or loss wording (a unit test scans the new strings). Nothing stored, nothing locked.
+- **Evidence check (3 of 5 searches, 1 page-reading agent):**
+  - The St. Hilaire, Chan & Ahn (2024) abstract was read and confirms the §1 row (g = 0.54, k = 97 for pre-questioned content; g = 0.04, k = 91 for other content). No newer review found that contradicts it. Spec change: none to the flow; the §1 row now states the g = 0.04 for non-pretested content and marks the unverified moderators.
+  - Moderators read only from a machine summary (adults more than children, committed guess more than reading, short answer more than multiple choice): consistent with asking for a committed guess from adult learners, but unverified. Our items are multiple choice, the smaller-effect format; a free-text guess is a possible later variant (deferred, because it needs a scoring rule and changes the time cost).
+  - Not opened: the Pan & Carpenter 2023 page (the link returned the St. Hilaire paper) and a 2025 PMC paper on feedback and final-test timing (redirect blocked by the fetch rule). Feedback timing is therefore not evidence-based here: the answer comes after the text, as in the spec.
+  - Evidence strength for this element: **moderate–strong** for recall of the pre-questioned point, none shown for transfer.
+- **Deferred:**
+  - Free-text guess variant; more than one pre-question per unit (the meta-analysis shows gains only on the asked content, so more questions could be added later if the time cost allows).
+  - Showing the pre-question verdict on the dashboard (would need storage).
+  - A recorded learner signal (see §4; needs an owner decision).
+- **For the design agent:** the panel and the answer panel use existing tokens only (`border-line bg-surface`, `text-muted`). The panel moves the unit text down by about one screen on a phone; a visual pass may want a more compact layout, for example a collapsed state. Do not add decoration or motion.
 
 ### 2026-12-20 — L2 Mastery map with level-ups and "Hide game elements" (PR #185)
 - **Built:** see "Built (2026-12-20)" under L2. Works for all 14 roles and the core track because it uses only `LearnerState`, the role's targets and the competency prerequisites. θ, mastery, path and review are unchanged (`levelUp` and `buildMasteryMap` are pure reads; tested).

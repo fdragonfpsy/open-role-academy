@@ -1,5 +1,12 @@
 # Status
 
+## 2026-12-27 (learning-design agent, Sun night) — L3 Pre-question at the start of a unit
+
+- Every unit page now opens with "Quick guess before you start" (one item of the unit's competency and level, no score, nothing stored); the answer, the learner's guess and the explanation appear after the unit text. Skippable; no change to θ, mastery, path or review. The pre-question is left out of the mastery check when the level keeps at least 4 other items, otherwise it is repeated on purpose (docs/DECISIONS.md). Evidence check: St. Hilaire et al. 2024 abstract confirms g = 0.54 for pre-questioned content and g = 0.04 for other content; §1 row updated. Backlog, log and roadmap updated.
+- Checks: lint, typecheck, 207 tests, validate:content (0 errors, 10 warnings as before), build and the full e2e suite (including the new `prequestion.e2e.mjs`, en/de) green.
+- Counts unchanged: 14 roles, 130 competencies, 728 units, 1530 items, 1153 resources.
+- Stop reason (run): one element per run. Next element: L4 Confidence rating with hypercorrection feedback.
+
 ## 2026-12-26 (quality agent, Sat evening) — troubleshooting-methods
 
 - Ledger row 36 done: units (en/de, three levels) re-sourced on NIST SP 800-92, the Git bisect documentation, the NHS QSIR fishbone tool, a systematic review of cognitive biases in medical decisions (with its limits), the two BMJ Quality & Safety critiques of root cause analysis and the Google SRE/Cabinet Office review guidance; 16 items (was 12), 0 warnings for this competency; knowledge note and human-review row (risk low) added.
