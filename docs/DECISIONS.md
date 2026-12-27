@@ -2,6 +2,22 @@
 
 Format: date — decision — reason — alternatives considered.
 
+## 2026-12-27 — Learning design L3: pre-question stays in the mastery pool unless the check keeps its full length; guess not stored; labelled group instead of fieldset
+- **Decision:**
+  - The pre-question is the lower median (by difficulty, then id) of the competency's items at the unit's level, with the nearest level as fallback. It is removed from the mastery check's pool only if at least 4 other items of that level remain; otherwise it is repeated on purpose and the answer panel says so.
+  - The guess is not stored (no `LearnerState` field, no export/import or sync change), like L1.
+  - The options are a `role="radiogroup"` (`group` for multi) with `aria-labelledby`, not a `<fieldset>`.
+  - No new dependency.
+- **Reason:**
+  - 4 items per level is the norm (72–82 of the 130 competencies, depending on the level). Always excluding the pre-question would leave the check with 3 items, and mastery needs 2 correct answers, which would be harsher for no learning gain. Excluding it where possible avoids assessing an answer the learner was shown a few minutes earlier.
+  - Storing the guess would need export/import tests and a privacy review for a feature with no stated use; the verdict is only useful on this page.
+  - Four existing e2e suites select the mastery item with the tag name `fieldset`; a second `fieldset` on the unit page made them wait on the wrong element. The ARIA group has the same accessible name and role semantics for the radio inputs, and keeps those suites unchanged.
+- **Alternatives:**
+  - Always exclude (shorter checks) or always repeat (inflated mastery evidence on that item).
+  - A dedicated extra item per unit (new content, which belongs to the quality agent).
+  - Scoping the four test files to `#mastery fieldset` (more test churn).
+  - A Preact island (more JS for two static panels).
+
 ## 2026-12-26 — Design D3: wrap unit sections at build time with a Sätteri hast plugin; declare `@astrojs/markdown-satteri` and `satteri`
 
 - Decision: the worked example and key takeaways are wrapped in `<section>` elements by a hast plugin (`src/lib/unit-sections.ts`) set through `markdown.processor: satteri({ hastPlugins })`. `@astrojs/markdown-satteri` 0.4.10 and `satteri` 0.11.7 are now listed in `package.json` (exact versions, already installed as dependencies of Astro 7; no new code in the lockfile).

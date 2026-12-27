@@ -7,6 +7,7 @@ import type { Lang } from '../../config/site';
 import { t } from '../../i18n';
 import { getQuizItems, getRoles } from '../../lib/content';
 import { splitTitle } from '../../lib/unit-title';
+import { masteryPool, selectPreQuestion } from '../../lib/prequestion';
 interface Props {
   lang: Lang;
   entry: CollectionEntry<'units'>;
@@ -31,6 +32,29 @@ const recallStrings = {
   checkLegend: t(lang, 'recall.checkLegend'),
   score: t(lang, 'recall.score'),
   hint: t(lang, 'recall.hint'),
+};
+// L3: one pre-question before the text. Left out of the mastery check when the check keeps its full length.
+const pre = selectPreQuestion(items, unit.level);
+const checkItems = masteryPool(items, unit.level, pre);
+const preQuestionData = pre && {
+  strings: {
+    title: t(lang, 'prequestion.title'),
+    intro: t(lang, 'prequestion.intro'),
+    lock: t(lang, 'prequestion.lock'),
+    skip: t(lang, 'prequestion.skip'),
+    locked: t(lang, 'prequestion.locked'),
+    jump: t(lang, 'prequestion.jump'),
+    answerTitle: t(lang, 'prequestion.answerTitle'),
+    yourGuess: t(lang, 'prequestion.yourGuess'),
+    right: t(lang, 'prequestion.right'),
+    wrong: t(lang, 'prequestion.wrong'),
+    correct: t(lang, 'prequestion.correct'),
+    repeatNote: t(lang, 'prequestion.repeatNote'),
+    selectOne: t(lang, 'quiz.selectOne'),
+    selectAll: t(lang, 'quiz.selectAll'),
+  },
+  repeated: checkItems.some((i) => i.id === pre.id),
+  item: { id: pre.id, type: pre.type, stem: pre.stem, options: pre.options, explanation: pre.explanation },
 };
 ---
 
@@ -67,6 +91,7 @@ const recallStrings = {
       <h2 id="objectives" class="mb-2 text-base font-bold">{t(lang, 'unit.objectives')}</h2>
       <ul class="list-disc space-y-1.5 pl-6 marker:text-brand">{unit.objectives.map((o) => <li>{o}</li>)}</ul>
     </section>
+    {preQuestionData && <script is:inline type="application/json" id="prequestion-data" set:html={JSON.stringify(preQuestionData).replace(/</g, '\\u003c')} />}
     <div class="prose-unit mt-8" data-recall-root>
       <Content />
     </div>
@@ -114,12 +139,14 @@ const recallStrings = {
     }
     <section class="mt-12 border-t border-line pt-8" aria-labelledby="mastery" data-pagefind-ignore>
       <h2 id="mastery" class="mb-3 text-xl font-bold">{t(lang, 'mastery.title')}</h2>
-      <MasteryCheck client:load lang={lang} unitId={unit.id} competency={unit.competency} competencyTitle={competency?.data.title[lang] ?? unit.competency} level={unit.level} items={items} />
+      <MasteryCheck client:load lang={lang} unitId={unit.id} competency={unit.competency} competencyTitle={competency?.data.title[lang] ?? unit.competency} level={unit.level} items={checkItems} />
     </section>
   </article>
 </BaseLayout>
 
 <script>
   import { initRecall } from '../../lib/recall-ui';
+  import { initPreQuestion } from '../../lib/prequestion-ui';
+  initPreQuestion();
   initRecall();
 </script>
