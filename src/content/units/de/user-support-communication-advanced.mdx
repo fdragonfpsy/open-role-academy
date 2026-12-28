@@ -2,34 +2,89 @@
 id: user-support-communication-advanced
 competency: user-support-communication
 level: advanced
-title: "Eskalationen, Kommunikation bei Großstörungen, Nutzende befähigen und Feedback-Schleifen"
+title: "Eskalationen, Kommunikation bei Großstörungen, Nutzende coachen und Rückmeldeschleifen"
 objectives:
-  - Eine Eskalation so schreiben, dass die nächste Person weiterarbeiten kann, ohne die Nutzenden erneut zu fragen.
-  - "Kommunikation bei einer Großstörung planen: Zielgruppen, Takt, Inhalt und Abschluss."
-  - Nutzende zur Selbsthilfe befähigen, Wissensartikel pflegen und Feedback zur Verbesserung des Supports nutzen.
+  - "Eine Eskalation schreiben, mit der die nächste Person weiterarbeiten kann, ohne die Nutzenden erneut zu fragen."
+  - "Kommunikation bei einem Major Incident planen: Zielgruppen, Stufen, Rhythmus, Wortwahl und Abschluss."
+  - "Nutzende zur Selbsthilfe anleiten, Wissensartikel pflegen und Rückmeldungen zur Verbesserung des Supports nutzen."
 minutes: 30
 resources:
-  - wikipedia-de-incident-management
+  - govuk-post-a-statuspage-message
+  - cabinet-office-technical-incident-management
+  - google-sre-incident-management-guide
+  - kcs-practices-guide
+  - van-vaerenbergh-2018-customer-participation-service-recovery
+  - gelbrich-roschk-2011-complaint-handling-meta-analysis
+  - bhutto-2026-customer-incivility-systematic-review
+  - ncsc-nz-attack-on-the-helpdesk
   - wikipedia-incident-management-itsm
+  - wikipedia-de-incident-management
   - wikipedia-knowledge-base
-  - wikipedia-de-service-level-agreement
-  - wikipedia-customer-support
+  - wikipedia-service-level-agreement
 status: ai-draft
 sources:
+  - title: "Post a message on the status page"
+    author: "GOV.UK developer documentation"
+    url: https://docs.publishing.service.gov.uk/manual/post-a-statuspage-message.html
+    license: OGL-UK-3.0
+    licenseUrl: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
+    usage: cited
+  - title: "Knowledge-Centered Success Practices Guide"
+    author: "Consortium for Service Innovation"
+    url: https://library.serviceinnovation.org/KCS/Knowledge-Centered_Success_Practices_Guide
+    license: CC-BY-NC-4.0
+    licenseUrl: https://creativecommons.org/licenses/by-nc/4.0/
+    usage: cited
+  - title: "Customer participation in service recovery: a meta-analysis"
+    author: "Van Vaerenbergh, Hazee & Costers, Marketing Letters 2018"
+    url: https://doi.org/10.1007/s11002-018-9470-9
+    license: free-access
+    licenseUrl: https://doi.org/10.1007/s11002-018-9470-9
+    usage: cited
+  - title: "A meta-analysis of organizational complaint handling and customer responses"
+    author: "Gelbrich & Roschk, Journal of Service Research 2011"
+    url: https://doi.org/10.1177/1094670510387914
+    license: free-access
+    licenseUrl: https://doi.org/10.1177/1094670510387914
+    usage: cited
+  - title: "Exploring customer incivility in the service sector: a systematic review and roadmap for future research"
+    author: "Bhutto, Dineva, Mero & Karjaluoto, International Journal of Consumer Studies 2026"
+    url: https://doi.org/10.1111/ijcs.70180
+    license: CC-BY-4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0/
+    usage: cited
+  - title: "Focus area: Attack on the helpdesk"
+    author: "NCSC New Zealand"
+    url: https://www.ncsc.govt.nz/insights-and-research/insights-reports/quarter-two-cyber-security-insights-2025/attack-on-the-helpdesk/
+    license: free-access
+    licenseUrl: https://www.ncsc.govt.nz/legal-privacy-and-copyright/
+    usage: cited
+  - title: "Technical incident management guidance"
+    author: "Cabinet Office (UK government)"
+    url: https://digital-handbook.cabinetoffice.gov.uk/docs/software/technical-incident-management-guidance.html
+    license: OGL-UK-3.0
+    licenseUrl: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
+    usage: cited
+  - title: "Incident Management Guide (Google SRE)"
+    author: "Google"
+    url: https://sre.google/resources/practices-and-processes/incident-management-guide/
+    license: free-access
+    licenseUrl: https://policies.google.com/terms
+    usage: cited
   - title: "Incident management (ITSM)"
-    author: Wikipedia contributors
+    author: "Wikipedia contributors"
     url: https://en.wikipedia.org/wiki/Incident_management_(ITSM)
     license: CC-BY-SA-4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
     usage: cited
   - title: "Knowledge base"
-    author: Wikipedia contributors
+    author: "Wikipedia contributors"
     url: https://en.wikipedia.org/wiki/Knowledge_base
     license: CC-BY-SA-4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
     usage: cited
   - title: "Service-level agreement"
-    author: Wikipedia contributors
+    author: "Wikipedia contributors"
     url: https://en.wikipedia.org/wiki/Service-level_agreement
     license: CC-BY-SA-4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
@@ -38,56 +93,55 @@ sources:
 
 ## Von einem Gespräch zu einem Kommunikationssystem
 
-Auf Experten-Niveau gestaltest du mit, wie das gesamte Support-Team kommuniziert: wie Fälle übergeben werden, wie viele Menschen gleichzeitig informiert werden und wie das Gelernte in besseren Service zurückfließt.
+Auf fortgeschrittenem Niveau prägst du, wie das ganze Team kommuniziert: Übergaben, Mitteilungen an viele und Rückmeldungen. Ein großer Teil der Forschung stammt aus Konsumdienstleistungen; nimm sie als Hinweis.
 
 ## Kommunikation bei Eskalationen
 
-Bei einer Eskalation geht ein Ticket an jemanden mit mehr Fachwissen oder Entscheidungsbefugnis. Sie scheitert, wenn die nächste Person von vorn beginnen muss. Eine gute Übergabe enthält:
+Eine Eskalation scheitert, wenn die nächste Person von vorn anfangen muss. Eine gute Übergabe (gängige Praxis) enthält:
 
-- **Zusammenfassung in ein bis zwei Sätzen:** Wer ist betroffen und was ist jetzt nicht möglich?
-- **Auswirkung und Dringlichkeit** in Geschäftsbegriffen, wie es dein Prioritätenschema vorsieht.
-- **Was beobachtet und versucht wurde**, mit Zeiten und Ergebnissen – auch, was nicht geholfen hat.
-- **Was den Nutzenden bereits gesagt wurde**, damit der nächste Kontakt früheren Nachrichten nicht widerspricht.
-- **Was du brauchst und bis wann:** eine Entscheidung, eine Lösung, Zugriffsrechte.
+- **Eine Zusammenfassung in ein bis zwei Sätzen:** wer betroffen ist und was für sie derzeit unmöglich ist.
+- **Auswirkung und Dringlichkeit** in geschäftlichen Begriffen, wie dein Prioritätenschema sie definiert.
+- **Was beobachtet und versucht wurde,** mit Zeiten und Ergebnissen, auch was nicht half.
+- **Was den Nutzenden gesagt wurde,** damit spätere Kontakte nicht widersprechen.
+- **Was du brauchst und bis wann:** eine Entscheidung, eine Lösung, Zugriff.
 
-Informiere auch die Nutzenden über die Eskalation: Wer hat das Ticket jetzt, was bedeutet das für den Zeitplan, und dass sie nicht alles noch einmal erklären müssen. Bleibe die Ansprechperson, wenn das eure Teamregel ist; sonst sage klar, wer es ist.
+Informiere auch die Nutzenden, wer das Ticket jetzt hat und was das für den Zeitplan bedeutet.
 
-## Kommunikation bei einer Großstörung
+## Kommunikation bei einem Großstörungsfall (Major Incident)
 
-Eine Großstörung (Major Incident) betrifft viele Nutzende oder einen kritischen Dienst. Im IT-Service-Management wird sie mit besonderer Priorität und Koordination bearbeitet. Die Kommunikation braucht einen eigenen Plan:
+Ein Major Incident betrifft viele Nutzende oder einen kritischen Dienst. Die Incident-Leitlinie des britischen Cabinet Office (für seine beiden höchsten Prioritätsstufen) und der Incident-Leitfaden von Google SRE geben der Kommunikation eine eigene Rolle, die Kommunikationsleitung, damit die Menschen, die das Problem beheben, nicht auch die Nachrichten schreiben. Ein Plan umfasst:
 
-- **Zielgruppen:** betroffene Nutzende, Führungskräfte, Service Desk, eventuell Kundschaft. Jede braucht andere Details.
-- **Erste Nachricht früh**, auch wenn du nur sagen kannst: „Wir kennen das Problem und untersuchen es.“ Schweigen führt dazu, dass der Service Desk überrannt wird.
-- **Fester Takt:** kündige an, wann das nächste Update kommt, und halte dich daran, auch ohne Neuigkeiten.
-- **Inhalt:** was betroffen ist, was die Nutzenden zwischenzeitlich tun können, was getan wird, wann das nächste Update kommt. Keine Spekulationen, keine internen Schuldzuweisungen, keine unbestätigten Ursachen.
-- **Eine verlässliche Quelle** (Statusseite oder angepinnte Nachricht), die auch der Service Desk nutzt, damit Antworten nicht voneinander abweichen.
-- **Abschluss:** Wiederherstellung melden, sagen was zu prüfen ist und dass eine Nachbetrachtung folgt. Ergebnisse danach in passendem Detailgrad teilen.
+- **Stufen.** Das Handbuch der GOV.UK-Statusseite kennt vier: Investigating (bekannt, wird analysiert), Identified (Problem einfach benennen, geschätzte Behebungszeit nennen), Monitoring (Lösung eingespielt und beobachtet; sagen, ob es bis zur Wirkung dauert) und Resolved. Die Seite weist darauf hin, dass sie veraltet sein könnte.
+- **Wortwahl:** nicht-technisch, keine internen Abkürzungen; nenne die betroffene Anwendung und den Fehler und beschreibe, was Nutzende erleben, statt interner Komponenten.
+- **Frühe erste Nachricht und fester Rhythmus:** kündige das nächste Update an und halte dich daran, auch ohne Neuigkeiten. Das wird breit empfohlen; das Handbuch nennt keine Frist für die erste Meldung.
+- **Inhalt:** was betroffen ist, was Nutzende tun können, wann das nächste Update kommt; keine Spekulation, Schuldzuweisung oder unbestätigte Ursache.
+- **Eine Informationsquelle,** die auch der Service Desk nutzt, und eine **Abschlussmeldung**.
 
-Gleiche den Plan mit den vereinbarten Service-Levels ab, denn Zusagen zu Reaktions- und Lösungszeiten bestimmen, was du versprechen darfst.
+Behalte die Identitätsprüfungen auch bei einem Ausfall bei: Druck und Dringlichkeit sind die Vorwände, die das neuseeländische Cybersicherheitszentrum für Helpdesk-Angriffe nennt, und eine Flut von Anrufen macht Abkürzungen verlockend.
 
-## Nutzende befähigen und Wissensartikel pflegen
+## Nutzende coachen und Wissensartikel pflegen
 
-Guter Support macht sich ein Stück weit überflüssig. Befähigen heißt: das Warum kurz erklären („Diese Einstellung speichert deine Dateien in der Cloud, deshalb erscheinen sie auch auf deinem anderen Laptop“) und die Nutzenden den nächsten Schritt selbst tun lassen, während du zusiehst, statt ihn für sie zu erledigen. Tu das, wenn Zeit und Interesse da sind; in einer Notlage kurz vor einer Frist löst du zuerst und gibst den Tipp danach.
+Guter Support macht sich selbst weniger nötig. Coaching heißt, das Warum kurz zu erklären und Nutzende den nächsten Schritt selbst tun zu lassen, während du zusiehst. Eine Metaanalyse von 30 Stichproben (21 Studien, 7.872 Personen) dazu, dass Kundschaft bei der Behebung eines Servicefehlers mitwirkt, fand positive, aber schwache Effekte auf wahrgenommene Gerechtigkeit, Zufriedenheit und Wiederkauf (korrigierte Korrelationen von etwa 0,19 bis 0,27), schwächer bei zusätzlicher Entschädigung und online. Coache also, wenn die Person Zeit und Interesse hat; unter Zeitdruck löst du zuerst und gibst den Tipp danach.
 
-Eine **Wissensdatenbank** enthält strukturierte Informationen, die andere finden und wiederverwenden können. So bleiben Artikel nützlich:
+Eine **Wissensdatenbank** enthält strukturierte Informationen, die andere finden und wiederverwenden können. Der Leitfaden „Knowledge-Centered Success“ (eine Praxismethode, keine Forschung) schlägt vor, Wissen „im Moment“ als Teil der Support-Arbeit wiederzuverwenden, zu verbessern und festzuhalten. Artikel bleiben nützlich, wenn du:
 
-- aus Sicht der Suchwörter und des Symptoms schreiben, nicht aus Sicht der internen Ursache;
-- eine verantwortliche Person, ein Prüfdatum und einen Link zu Tickets festlegen, in denen der Artikel geholfen hat;
-- Artikel aktualisieren oder streichen, wenn sich das System ändert;
-- kurz halten, mit nummerierten Schritten und dem erwarteten Ergebnis.
+- aus den Suchwörtern der Nutzenden und dem Symptom heraus schreibst, nicht aus der internen Ursache;
+- jedem Artikel eine verantwortliche Person, ein Prüfdatum und Links zu Tickets gibst, in denen er geholfen hat;
+- einen Artikel verbesserst, wenn du ihn nutzt und er nicht genügt;
+- sie kurz hältst, mit nummerierten Schritten.
 
-## Feedback-Schleifen
+## Rückmeldeschleifen
 
-Behandle Kommunikation als messbar. Kurze Zufriedenheitsfragen nach Abschluss, Kommentare der Nutzenden, wieder geöffnete Tickets und wiederkehrende Fragen zeigen, was unklar ist. Prüfe regelmäßig eine kleine Stichprobe, suche Muster (derselbe Artikel hilft nicht, dieselbe Nachricht sorgt für Verwirrung), ändere eine Sache und sieh nach, ob sich das Signal verbessert. Teile die Erkenntnisse im Team, ohne Einzelne zu beschuldigen.
+Behandle Kommunikation als messbar, aber lies Zahlen als Fragen, nicht als Urteile. Zufriedenheitswerte, Kommentare, wieder geöffnete Tickets und wiederkehrende Fragen zeigen, was unklar ist; nur ein Teil der Nutzenden antwortet, lies also die Kommentare hinter einem Wert. Prüfe eine Stichprobe, ändere eine Sache und sieh nach, ob sich das Signal verbessert. Achte auch auf das Team: Ein systematischer Review von 2026 mit 112 Studien verbindet wiederholte Unhöflichkeit von Kundschaft mit Erschöpfung und Fluktuation. Beleidigende Kontakte brauchen daher Unterstützung für die Menschen, die sie bearbeitet haben.
 
 ## Beispiel
 
-Montag, 8:10 Uhr: Die E-Mail ist im ganzen Unternehmen nicht verfügbar. Samir eröffnet einen Major Incident, veröffentlicht um 8:20 Uhr auf der Statusseite „E-Mail ist derzeit nicht verfügbar. Wir untersuchen die Ursache. Nächstes Update um 8:50 Uhr.“ und informiert den Service Desk mit demselben Text. Um 8:50 Uhr meldet er, dass die Ursache noch nicht bestätigt ist, und empfiehlt als Übergangslösung das Web-Mail; um 9:30 Uhr meldet er die Wiederherstellung. Danach ergänzt er den Wissensartikel „E-Mail-Ausfall: Was tun?“ und liest die 30 Freitextkommentare der Umfrage. Viele schreiben „Ich wusste nicht, wo ich Neuigkeiten finde“ – also setzt er den Link zur Statusseite auf die Anmeldeseite.
+Am Montag um 8:10 Uhr ist die E-Mail im ganzen Unternehmen ausgefallen. Samir eröffnet einen Major Incident, benennt eine Kommunikationsleitung und veröffentlicht um 8:20 Uhr: „E-Mail ist derzeit nicht verfügbar. Wir analysieren die Ursache. Nächstes Update um 8:50 Uhr.“ Der Service Desk erhält denselben Text. Um 9:30 Uhr steht dort „behoben“. Während des Ausfalls ruft jemand an, gibt sich als Finanzvorstand aus und verlangt ein neues Passwort; die Mitarbeiterin hält die normale Prüfung ein. Spätere Umfragekommentare sagen „Ich wusste nicht, wo ich Neuigkeiten finde“, also ergänzt Samir den Link zur Statusseite auf der Anmeldeseite.
 
 ## Das Wichtigste in Kürze
 
 - Eine gute Eskalation lässt die nächste Person weiterarbeiten, ohne die Nutzenden erneut zu fragen.
-- Großstörungen: frühe erste Nachricht, fester Takt, eine verlässliche Quelle, klarer Abschluss.
-- Befähigen, wenn Zeit ist; zuerst lösen, wenn nicht.
-- Wissensartikel brauchen Verantwortliche, ein Prüfdatum und die Sprache der Nutzenden.
-- Feedback nutzen, um eine Sache zu ändern und die Wirkung zu prüfen.
+- Major Incidents: Kommunikationsleitung, frühe erste Nachricht, fester Rhythmus, einfache Wortwahl, eine Informationsquelle, klarer Abschluss und weiter geltende Prüfschritte.
+- Coache, wenn Zeit ist; die Forschung zur Mitwirkung von Nutzenden zeigt schwache Effekte.
+- Wissensartikel brauchen eine verantwortliche Person, ein Prüfdatum und die Wörter der Nutzenden.
+- Ändere eine Sache, prüfe die Wirkung und kümmere dich um die Menschen, die Beleidigungen abbekommen.
