@@ -1,5 +1,12 @@
 # Status
 
+## 2026-12-28 (quality agent, Mon evening) — it-service-management
+
+- Ledger row 39 done: units (en/de, three levels) re-sourced and Wikipedia narration removed; SLA content tied to the Ontario GO-ITS 41 standard, ITIL 4 structure from a University of Utah summary, ISO/IEC 20000-1 described from the catalogue page, PeopleCert wording corrected to "custodian", an evidence section on two ITSM literature reviews (47 and 37 studies), problem-vs-incident and change-request practice, major-incident roles, SLA breach analysis. 16 items (was 12), 0 warnings for this competency; knowledge note and human-review row (risk medium) added; 5 new resources.
+- Not verified: ISO/IEC 20000-1 text and the ITIL manuals (paywalled), GO-ITS 41 after the first ~40k characters, Cabinet Office and SRE guides (not re-read), Iden and Eikebrokk beyond ~57 % (no DOI), no video searched.
+- Counts: 14 roles, 130 competencies, 728 units, 1546 items, 1172 resources. Validator: 0 errors, 10 warnings (all in open ledger rows).
+- Stop reason (run): three competencies done (rows 37, 38, 39), the per-run maximum of CLAUDE.md §14; time window respected.
+
 ## 2026-12-28 (quality agent, Mon evening) — endpoint-management
 
 - Ledger row 38 done: units (en/de, three levels) re-sourced on NIST SP 800-40 Rev. 4, CISA BOD 22-01 and the KEV catalogue, Microsoft's end-of-support page and ring guidance, NIST SP 800-88 Rev. 2 (landing page and FAQ) and a 2021 systematic-review preprint on patch management; new content: end of support, exploited-first prioritisation, unpatchable assets, sanitisation methods and the conditions for cryptographic erase. 17 items (was 12), 0 warnings for this competency; knowledge note and human-review row (risk medium) added; 6 new resources.
@@ -11,7 +18,7 @@
 - Ledger row 37 done: units (en/de, three levels) re-sourced and shortened to the 800-word limit; added a verification-before-sensitive-requests section (NCSC New Zealand helpdesk page), "trust runs both ways" (users can check you), plain-language advice tied to the Digital.gov guide and a 2025 readability review (abstract only, health materials), frustrated-user advice tied to a complaint-handling meta-analysis (87 studies) and a 2026 customer-incivility systematic review (112 studies; no effect sizes for de-escalation seen), major-incident stages tied to the GOV.UK status-page runbook (OGL), knowledge-article advice tied to the KCS guide (CC BY-NC, method not research), coaching tied to a 30-sample meta-analysis (weak effects). 18 items (was 12), 0 warnings for this competency; knowledge note and human-review row (risk medium) added; 8 new resources.
 - Not verified: FTC tech-support-scam page (fetch failed, not used), publisher pages and retraction status of the two consumer-service meta-analyses, results section of the incivility review, rule content of the BMAS Leichte-Sprache guide (page description only); no suitable video found in either language.
 - Counts: 14 roles, 130 competencies, 728 units, 1536 items, 1161 resources. Validator: 0 errors, 10 warnings (all in open ledger rows).
-- Stop reason (run): see end of run entry below.
+- Stop reason (run): see the it-service-management entry above (run ended after three competencies).
 
 ## 2026-12-27 (learning-design agent, Sun night) — L3 Pre-question at the start of a unit
 

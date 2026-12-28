@@ -1,290 +1,410 @@
 competency: it-service-management
 items:
-  - id: itsm-f-service
-    level: foundation
-    difficulty: 880
-    type: single
-    stem:
-      en: "What is the core idea of IT service management (ITSM)?"
-      de: "Was ist der Grundgedanke des IT-Service-Managements (ITSM)?"
-    options:
-      - en: "IT is delivered as services that meet customer needs, with defined processes and continual improvement"
-        de: "IT wird als Service erbracht, der Kundenbedürfnisse erfüllt – mit festgelegten Prozessen und kontinuierlicher Verbesserung"
-        correct: true
-      - en: "IT is mainly a cost centre that keeps hardware running and should be kept as small as possible"
-        de: "IT ist vor allem eine Kostenstelle, die Hardware am Laufen hält und möglichst klein gehalten werden sollte"
-        correct: false
-      - en: "IT is a set of tools, and the tool vendor decides which processes the organisation should follow"
-        de: "IT ist eine Sammlung von Werkzeugen, und der Hersteller bestimmt, welchen Prozessen die Organisation folgt"
-        correct: false
-      - en: "IT work is organised by technology (servers, networks, apps) so that every team optimises its own area"
-        de: "IT-Arbeit wird nach Technologie (Server, Netze, Anwendungen) gegliedert, damit jedes Team seinen eigenen Bereich optimiert"
-        correct: false
-    explanation:
-      en: "ITSM is the set of activities to design, deliver, operate and control IT services for customers, with a process approach that focuses on customer needs and continual improvement."
-      de: "ITSM umfasst die Tätigkeiten, um IT-Services für Kundinnen und Kunden zu gestalten, bereitzustellen, zu betreiben und zu steuern – mit einem Prozessansatz, der sich an deren Bedürfnissen und an kontinuierlicher Verbesserung orientiert."
-    source: https://en.wikipedia.org/wiki/IT_service_management
-  - id: itsm-f-incident-vs-request
-    level: foundation
-    difficulty: 930
-    type: single
-    stem:
-      en: "Which of these is an incident rather than a service request?"
-      de: "Was davon ist ein Incident (Störung) und kein Service Request (Serviceanfrage)?"
-    options:
-      - en: "The e-mail system is unavailable for a whole team"
-        de: "Das E-Mail-System ist für ein ganzes Team nicht erreichbar"
-        correct: true
-      - en: "A new employee needs a laptop"
-        de: "Eine neue Mitarbeiterin braucht einen Laptop"
-        correct: false
-      - en: "A user asks for access to a shared folder"
-        de: "Ein Nutzer bittet um Zugriff auf einen gemeinsamen Ordner"
-        correct: false
-      - en: "Someone wants a second monitor"
-        de: "Jemand möchte einen zweiten Monitor"
-        correct: false
-    explanation:
-      en: "An incident is an unplanned interruption or reduction in the quality of an IT service. Service requests are planned, routine requests such as equipment or access."
-      de: "Ein Incident ist eine ungeplante Unterbrechung oder Qualitätsminderung eines IT-Service. Service Requests sind geplante Routineanfragen, etwa nach Geräten oder Zugriffen."
-    source: https://en.wikipedia.org/wiki/Incident_management_(ITSM)
-  - id: itsm-f-service-desk
-    level: foundation
-    difficulty: 990
-    type: single
-    stem:
-      en: "What is the main role of a service desk?"
-      de: "Was ist die Hauptaufgabe eines Service Desks?"
-    options:
-      - en: "A single point of contact where users report incidents, make requests and get updates"
-        de: "Eine zentrale Anlaufstelle, an der Nutzende Störungen melden, Anfragen stellen und Rückmeldungen erhalten"
-        correct: true
-      - en: "A team that decides which IT projects the company funds and approves each year's IT budget"
-        de: "Ein Team, das entscheidet, welche IT-Projekte das Unternehmen finanziert, und das jährliche IT-Budget freigibt"
-        correct: false
-      - en: "The group of specialists who develop and maintain the company's in-house business applications"
-        de: "Die Gruppe von Fachleuten, die die unternehmensinternen Geschäftsanwendungen entwickelt und pflegt"
-        correct: false
-      - en: "A procurement office that buys and delivers hardware and software for all departments"
-        de: "Eine Beschaffungsstelle, die Hard- und Software für alle Abteilungen einkauft und ausliefert"
-        correct: false
-    explanation:
-      en: "The service desk is the single point of contact between users and IT. It records, routes and follows up incidents and requests, and keeps users informed."
-      de: "Der Service Desk ist die zentrale Anlaufstelle zwischen Nutzenden und IT. Er erfasst, verteilt und verfolgt Störungen und Anfragen und hält die Nutzenden auf dem Laufenden."
-    source: https://en.wikipedia.org/wiki/Service_desk
-  - id: itsm-f-sla
-    level: foundation
-    difficulty: 1040
-    type: multi
-    stem:
-      en: "Which of these are typical targets in a service-level agreement (SLA)?"
-      de: "Welche davon sind typische Zielwerte in einem Service-Level-Agreement (SLA)?"
-    options:
-      - en: "Availability of a service, e.g. during business hours"
-        de: "Verfügbarkeit eines Service, z. B. während der Geschäftszeiten"
-        correct: true
-      - en: "Response time until work on a ticket starts"
-        de: "Reaktionszeit, bis die Bearbeitung eines Tickets beginnt"
-        correct: true
-      - en: "Resolution time for incidents"
-        de: "Lösungszeit für Störungen"
-        correct: true
-      - en: "The favourite programming language of the IT team"
-        de: "Die Lieblingsprogrammiersprache des IT-Teams"
-        correct: false
-    explanation:
-      en: "An SLA defines measurable service targets between provider and customer, such as availability, response and resolution times."
-      de: "Ein SLA legt messbare Servicezielwerte zwischen Anbieter und Kundschaft fest, etwa Verfügbarkeit, Reaktions- und Lösungszeiten."
-    source: https://en.wikipedia.org/wiki/Service-level_agreement
-  - id: itsm-p-restore-first
-    level: practitioner
-    difficulty: 1170
-    type: single
-    stem:
-      en: "A business application is down. You know a workaround that restores it, but the root cause is still unknown. What is the goal of incident management now?"
-      de: "Eine Geschäftsanwendung ist ausgefallen. Du kennst einen Workaround, der sie wiederherstellt, aber die Ursache ist noch unbekannt. Was ist jetzt das Ziel des Incident-Managements?"
-    options:
-      - en: "Restore service quickly with the workaround and leave root-cause analysis to problem management"
-        de: "Den Service schnell mit dem Workaround wiederherstellen und die Ursachenanalyse dem Problem Management überlassen"
-        correct: true
-      - en: "Keep the service down until the root cause is fully understood, so that the same fault cannot return later"
-        de: "Den Service ausgeschaltet lassen, bis die Ursache vollständig verstanden ist, damit der Fehler später nicht wiederkehrt"
-        correct: false
-      - en: "Close the ticket at once because a workaround means the incident is permanently resolved"
-        de: "Das Ticket sofort schließen, weil ein Workaround den Incident dauerhaft behebt"
-        correct: false
-      - en: "Test the workaround on a few users for several weeks before offering it to everyone affected"
-        de: "Den Workaround mehrere Wochen an wenigen Nutzenden testen, bevor er allen Betroffenen angeboten wird"
-        correct: false
-    explanation:
-      en: "Incident management aims to restore normal service operation (within the SLA) as quickly as possible. Finding and removing the underlying cause is a separate activity, typically called problem management."
-      de: "Incident-Management soll den normalen Servicebetrieb (innerhalb des SLA) so schnell wie möglich wiederherstellen. Die zugrunde liegende Ursache zu finden und zu beseitigen ist eine eigene Tätigkeit, meist Problem-Management genannt."
-    source: https://en.wikipedia.org/wiki/Incident_management_(ITSM)
-  - id: itsm-p-change
-    level: practitioner
-    difficulty: 1230
-    type: single
-    stem:
-      en: "Why should changes to production systems go through a defined change process?"
-      de: "Warum sollten Änderungen an Produktivsystemen einen festgelegten Change-Prozess durchlaufen?"
-    options:
-      - en: "To assess risk, plan, approve and prepare a rollback, so changes do not cause new incidents"
-        de: "Um Risiken zu bewerten, Änderungen zu planen, freizugeben und einen Rückweg vorzubereiten, damit keine neuen Störungen entstehen"
-        correct: true
-      - en: "To document each change after it was made, so that auditors can later see what was done to the system"
-        de: "Um jede Änderung nachträglich zu dokumentieren, damit Prüfende später sehen können, was am System gemacht wurde"
-        correct: false
-      - en: "Because only large projects carry risk; routine changes to production systems never cause incidents"
-        de: "Weil nur große Projekte Risiken bergen; Routineänderungen an Produktivsystemen verursachen nie Störungen"
-        correct: false
-      - en: "So that the person making the change alone decides when to do it and whether anyone is informed"
-        de: "Damit die Person, die die Änderung durchführt, allein entscheidet, wann sie umgesetzt wird und ob jemand informiert wird"
-        correct: false
-    explanation:
-      en: "Many incidents are caused by changes. A change process balances speed and risk: assess, approve, plan, test, implement with a back-out plan, and review."
-      de: "Viele Störungen werden durch Änderungen verursacht. Ein Change-Prozess wägt Tempo und Risiko ab: bewerten, freigeben, planen, testen, mit Rückfallplan umsetzen und nachbetrachten."
-    source: https://en.wikipedia.org/wiki/Change_management_(ITSM)
-  - id: itsm-p-catalogue
-    level: practitioner
-    difficulty: 1280
-    type: single
-    stem:
-      en: "Users keep asking the service desk what IT can provide and how long it takes. What helps most?"
-      de: "Nutzende fragen beim Service Desk ständig, was die IT anbietet und wie lange es dauert. Was hilft am meisten?"
-    options:
-      - en: "A service catalogue listing available services, how to request them and expected delivery times"
-        de: "Ein Servicekatalog mit den verfügbaren Services, dem Anfrageweg und den erwarteten Lieferzeiten"
-        correct: true
-      - en: "A detailed monthly report of all tickets, sent to every user so they can look up answers themselves"
-        de: "Ein ausführlicher Monatsbericht aller Tickets an alle Nutzenden, damit sie Antworten selbst nachlesen können"
-        correct: false
-      - en: "A longer phone queue message that explains the opening hours and the names of all support staff"
-        de: "Eine längere Ansage in der Telefonwarteschleife mit Öffnungszeiten und den Namen aller Support-Mitarbeitenden"
-        correct: false
-      - en: "A shared mailbox where users can send any IT wish and receive an answer when time allows"
-        de: "Ein gemeinsames Postfach, in das Nutzende jeden IT-Wunsch senden und bei Gelegenheit eine Antwort erhalten"
-        correct: false
-    explanation:
-      en: "A service catalogue makes services and their conditions transparent and enables standardised, often self-service requests — fewer questions, clearer expectations."
-      de: "Ein Servicekatalog macht Services und ihre Bedingungen transparent und ermöglicht standardisierte, oft selbst auszulösende Anfragen – weniger Rückfragen, klarere Erwartungen."
-    source: https://en.wikipedia.org/wiki/Service_catalog
-  - id: itsm-p-sla-breach
-    level: practitioner
-    difficulty: 1330
-    type: single
-    stem:
-      en: "The SLA promises a first response to high-priority tickets within 1 hour. Reports show this target was missed in 30 % of cases last month. What is the best next step?"
-      de: "Das SLA verspricht bei hoch priorisierten Tickets eine erste Reaktion innerhalb von 1 Stunde. Laut Bericht wurde dieses Ziel im letzten Monat in 30 % der Fälle verfehlt. Was ist der beste nächste Schritt?"
-    options:
-      - en: "Analyse when and why the target was missed (time of day, staffing, ticket routing) and agree improvements"
-        de: "Analysieren, wann und warum das Ziel verfehlt wurde (Tageszeit, Besetzung, Ticket-Zuweisung), und Verbesserungen vereinbaren"
-        correct: true
-      - en: "Change the ticket timestamps so the report looks better"
-        de: "Die Zeitstempel der Tickets ändern, damit der Bericht besser aussieht"
-        correct: false
-      - en: "Lower the priority of all tickets"
-        de: "Die Priorität aller Tickets senken"
-        correct: false
-      - en: "Ignore the report until customers complain"
-        de: "Den Bericht ignorieren, bis sich Kundschaft beschwert"
-        correct: false
-    explanation:
-      en: "SLA reports are a starting point for continual improvement. Analysing patterns leads to real fixes; manipulating data or priorities destroys trust."
-      de: "SLA-Berichte sind ein Ausgangspunkt für kontinuierliche Verbesserung. Muster zu analysieren führt zu echten Lösungen; Daten oder Prioritäten zu manipulieren zerstört Vertrauen."
-    source: https://en.wikipedia.org/wiki/Service-level_agreement
-  - id: itsm-a-frameworks
-    level: advanced
-    difficulty: 1480
-    type: multi
-    stem:
-      en: "Which statements about ITSM frameworks and standards are correct?"
-      de: "Welche Aussagen über ITSM-Rahmenwerke und -Normen sind richtig?"
-    options:
-      - en: "ITIL is a widely used framework of ITSM practices; its trademark is owned by PeopleCert"
-        de: "ITIL ist ein weit verbreitetes Rahmenwerk von ITSM-Praktiken; die Marke gehört PeopleCert"
-        correct: true
-      - en: "ISO/IEC 20000 is an international standard for IT service management"
-        de: "ISO/IEC 20000 ist eine internationale Norm für IT-Service-Management"
-        correct: true
-      - en: "Using a framework means copying all of its processes unchanged"
-        de: "Ein Rahmenwerk zu nutzen heißt, alle seine Prozesse unverändert zu übernehmen"
-        correct: false
-      - en: "ITSM frameworks are only allowed in large corporations"
-        de: "ITSM-Rahmenwerke sind nur in Großkonzernen erlaubt"
-        correct: false
-    explanation:
-      en: "ITIL and ISO/IEC 20000 are common references for ITSM. Frameworks are meant to be adapted to the organisation's size and needs, not copied blindly."
-      de: "ITIL und ISO/IEC 20000 sind gängige Bezugspunkte für ITSM. Rahmenwerke sollen an Größe und Bedarf der Organisation angepasst und nicht blind kopiert werden."
-    source: https://en.wikipedia.org/wiki/IT_service_management
-  - id: itsm-a-improvement
-    level: advanced
-    difficulty: 1530
-    type: single
-    stem:
-      en: "You lead the service desk. Which approach to continual improvement is most effective?"
-      de: "Du leitest den Service Desk. Welcher Ansatz zur kontinuierlichen Verbesserung ist am wirksamsten?"
-    options:
-      - en: "Review data such as top categories, SLA trends and feedback, pick a few improvements and measure the effect"
-        de: "Daten wie häufigste Kategorien, SLA-Trends und Feedback auswerten, wenige Verbesserungen auswählen und die Wirkung messen"
-        correct: true
-      - en: "Buy a modern ITSM platform that promises automatic improvements, and rely on its dashboards to show what to fix"
-        de: "Eine moderne ITSM-Plattform kaufen, die automatische Verbesserungen verspricht, und sich auf deren Dashboards verlassen, um Handlungsbedarf zu erkennen"
-        correct: false
-      - en: "Let each agent improve whatever annoys them most, since they know the daily work better than any report does"
-        de: "Jede Servicekraft verbessern lassen, was sie am meisten stört, da sie die tägliche Arbeit besser kennt als jeder Bericht"
-        correct: false
-      - en: "Run an annual satisfaction survey and implement every request mentioned in it, starting with the most frequent"
-        de: "Einmal jährlich eine Zufriedenheitsumfrage durchführen und alle genannten Wünsche umsetzen, beginnend mit dem häufigsten"
-        correct: false
-    explanation:
-      en: "Continual improvement works in small, measured cycles based on data and feedback. This keeps improvements aligned with customer needs."
-      de: "Kontinuierliche Verbesserung funktioniert in kleinen, gemessenen Zyklen auf Basis von Daten und Feedback. So bleiben Verbesserungen an den Bedürfnissen der Kundschaft ausgerichtet."
-    source: https://en.wikipedia.org/wiki/IT_service_management
-  - id: itsm-a-sla-design
-    level: advanced
-    difficulty: 1590
-    type: single
-    stem:
-      en: "You negotiate a new SLA with a business department. What makes it a good agreement?"
-      de: "Du verhandelst ein neues SLA mit einem Fachbereich. Was macht es zu einer guten Vereinbarung?"
-    options:
-      - en: "Targets that reflect business impact, are measurable and achievable, with agreed reporting and a review cycle"
-        de: "Ziele, die die geschäftliche Auswirkung widerspiegeln, messbar und erreichbar sind – mit vereinbartem Reporting und Überprüfungsrhythmus"
-        correct: true
-      - en: "The strictest possible targets for every service, so that the business is always protected, whatever the cost to IT"
-        de: "Die strengstmöglichen Ziele für jeden Service, damit das Geschäft stets geschützt ist – egal, was es die IT kostet"
-        correct: false
-      - en: "Targets copied from another company's SLA, because they have already been proven to work in practice elsewhere"
-        de: "Ziele aus dem SLA eines anderen Unternehmens, weil sie sich anderswo bereits in der Praxis bewährt haben"
-        correct: false
-      - en: "Targets set by IT alone, based on what the team already achieves today, and reported once a year to the department"
-        de: "Ziele, die allein die IT festlegt – orientiert an dem, was das Team heute schon erreicht – und die einmal jährlich der Fachabteilung gemeldet werden"
-        correct: false
-    explanation:
-      en: "Good SLAs balance business needs and cost, use measurable targets and include reporting and regular reviews. Over-ambitious or vague targets both damage trust."
-      de: "Gute SLAs wägen geschäftlichen Bedarf und Kosten ab, nutzen messbare Zielwerte und sehen Reporting und regelmäßige Überprüfung vor. Überzogene wie vage Ziele schaden dem Vertrauen."
-    source: https://en.wikipedia.org/wiki/Service-level_agreement
-  - id: itsm-a-major-incident
-    level: advanced
-    difficulty: 1640
-    type: single
-    stem:
-      en: "A critical service is down for the whole company. What distinguishes good major-incident handling?"
-      de: "Ein kritischer Service ist für das ganze Unternehmen ausgefallen. Was zeichnet ein gutes Vorgehen bei einem schwerwiegenden Incident aus?"
-    options:
-      - en: "A clear incident lead, regular status updates to users and management, focus on restoring service, and a post-incident review afterwards"
-        de: "Eine klare Leitung, regelmäßige Statusmeldungen an Nutzende und Management, Fokus auf die Wiederherstellung und anschließend eine Nachbetrachtung"
-        correct: true
-      - en: "Everyone works on the problem independently without coordination"
-        de: "Alle arbeiten unkoordiniert unabhängig voneinander am Problem"
-        correct: false
-      - en: "No communication until everything works again"
-        de: "Keine Kommunikation, bis alles wieder funktioniert"
-        correct: false
-      - en: "Blaming the team member who made the last change"
-        de: "Dem Teammitglied die Schuld geben, das die letzte Änderung gemacht hat"
-        correct: false
-    explanation:
-      en: "Major incidents need coordination, communication and a focus on restoring service. A post-incident review then asks why it happened despite existing controls and how to prevent recurrence."
-      de: "Schwerwiegende Incidents brauchen Koordination, Kommunikation und den Fokus auf Wiederherstellung. Eine Nachbetrachtung fragt danach, warum es trotz bestehender Kontrollen passiert ist und wie sich eine Wiederholung verhindern lässt."
-    source: https://en.wikipedia.org/wiki/Incident_management_(ITSM)
+- id: itsm-f-service
+  level: foundation
+  difficulty: 900
+  type: single
+  stem:
+    en: Which statement describes thinking in IT services rather than in technology?
+    de: Welche Aussage beschreibt das Denken in IT-Services statt in Technik?
+  options:
+  - en: IT asks what users need to get done, such as sending e-mail, and manages everything behind it.
+    de: Die IT fragt, was Nutzende erledigen müssen, etwa E-Mails senden, und steuert alles dahinter.
+    correct: true
+  - en: IT decides which tools are modern and asks users to adapt their work to those tools.
+    de: Die IT entscheidet, welche Werkzeuge modern sind, und bittet Nutzende, sich daran anzupassen.
+    correct: false
+  - en: IT answers tickets in the order they arrive and avoids talking to users about their goals.
+    de: Die IT beantwortet Tickets in der Eingangsreihenfolge und spricht nicht mit Nutzenden über Ziele.
+    correct: false
+  - en: IT lists every server and licence it owns and reports the number of devices to management.
+    de: Die IT listet jeden Server und jede Lizenz auf, die sie besitzt, und meldet die Gerätezahl.
+    correct: false
+  explanation:
+    en: A service delivers value to users such as 'e-mail' or 'access to the CRM'; technology, people and processes sit behind it. Counting devices or choosing tools describes assets, not a service view.
+    de: Ein Service stiftet Nutzenden Wert, etwa „E-Mail“ oder „Zugang zum CRM“; dahinter stehen Technik, Menschen und Prozesse. Geräte zu zählen oder Werkzeuge zu wählen beschreibt Assets, keine Service-Sicht.
+  source: https://it.utah.edu/itil/itil4.php
+- id: itsm-f-incident-vs-request
+  level: foundation
+  difficulty: 920
+  type: single
+  stem:
+    en: 'Two tickets arrive: (1) ''The VPN has been very slow since this morning'', (2) ''Please give my new colleague a second monitor''. How do you classify them?'
+    de: 'Zwei Tickets gehen ein: (1) „Das VPN ist seit heute Morgen sehr langsam“, (2) „Bitte gib meinem neuen Kollegen einen zweiten Monitor“. Wie ordnest du sie ein?'
+  options:
+  - en: (1) is a service request, (2) is an incident, because the monitor is missing.
+    de: (1) ist eine Serviceanfrage, (2) ist eine Störung, weil der Monitor fehlt.
+    correct: false
+  - en: Both are incidents, because every ticket describes something that is not as the user wants it.
+    de: Beides sind Störungen, weil Tickets etwas beschreiben, das nicht so ist, wie Nutzende es wollen.
+    correct: false
+  - en: Both are service requests, because the service desk always handles them in the same way.
+    de: Beides sind Serviceanfragen, weil der Service Desk sie auf dieselbe Weise bearbeitet.
+    correct: false
+  - en: (1) is an incident, (2) is a service request.
+    de: (1) ist eine Störung, (2) ist eine Serviceanfrage.
+    correct: true
+  explanation:
+    en: 'A slow VPN is an unplanned reduction in service quality: an incident. A second monitor is a routine, standard request. Missing equipment that was never provided is not a disruption of an existing service.'
+    de: 'Ein langsames VPN ist eine ungeplante Minderung der Servicequalität: eine Störung. Ein zweiter Monitor ist eine routinemäßige Standardanfrage. Fehlende, nie bereitgestellte Ausstattung ist keine Unterbrechung eines bestehenden Services.'
+  source: https://uol.de/itdienste/ueber-uns/it-service-management/incident-management
+- id: itsm-f-service-desk
+  level: foundation
+  difficulty: 930
+  type: multi
+  stem:
+    en: Which tasks belong to the service desk as the single point of contact? Select all that apply.
+    de: Welche Aufgaben gehören zum Service Desk als zentrale Anlaufstelle? Wähle alle zutreffenden.
+  options:
+  - en: Keeping users informed about the status of their ticket.
+    de: Nutzende über den Stand ihres Tickets informieren.
+    correct: true
+  - en: Recording incidents and requests and routing them to the right team.
+    de: Störungen und Anfragen erfassen und an das richtige Team weiterleiten.
+    correct: true
+  - en: Signing the contracts with the hardware suppliers on behalf of the company.
+    de: Die Verträge mit den Hardwarelieferanten im Namen des Unternehmens unterschreiben.
+    correct: false
+  - en: Deciding alone which services the business is allowed to run in the future.
+    de: Allein entscheiden, welche Services das Unternehmen künftig betreiben darf.
+    correct: false
+  explanation:
+    en: The desk records, routes, follows up and communicates. Contracting with suppliers and deciding the future service portfolio are management tasks outside the desk's role.
+    de: Der Desk erfasst, leitet weiter, verfolgt nach und kommuniziert. Lieferantenverträge und die Entscheidung über das künftige Serviceportfolio sind Managementaufgaben außerhalb seiner Rolle.
+  source: https://it.utah.edu/itil/itil4.php
+- id: itsm-f-sla
+  level: foundation
+  difficulty: 950
+  type: single
+  stem:
+    en: Which target is a typical service-level target in an SLA?
+    de: Welches Ziel ist ein typisches Service-Level-Ziel in einer SLA?
+  options:
+  - en: Priority-1 incidents are fixed within the agreed number of hours.
+    de: Störungen mit Priorität 1 werden innerhalb der vereinbarten Stundenzahl behoben.
+    correct: true
+  - en: Every technician completes the same number of tickets each working day.
+    de: Jede technische Fachkraft schließt an jedem Arbeitstag dieselbe Zahl an Tickets ab.
+    correct: false
+  - en: Users promise not to open more than two tickets in the same calendar week.
+    de: Nutzende versprechen, in derselben Kalenderwoche nicht mehr als zwei Tickets zu öffnen.
+    correct: false
+  - en: The department buys new laptops from the same supplier for the next five years.
+    de: Die Abteilung kauft die nächsten fünf Jahre neue Laptops beim selben Anbieter.
+    correct: false
+  explanation:
+    en: 'SLA targets describe the service the customer receives: availability, response time, resolution time. Internal quotas and purchasing decisions are not service levels, and limiting users'' tickets would defeat the purpose.'
+    de: 'SLA-Ziele beschreiben den Service, den die Kundschaft erhält: Verfügbarkeit, Reaktionszeit, Lösungszeit. Interne Quoten und Einkaufsentscheidungen sind keine Service-Level, und Ticketgrenzen für Nutzende widersprächen dem Zweck.'
+  source: https://www.ontario.ca/page/go-its-41-enterprise-service-level-management
+- id: itsm-f-sla-review
+  level: foundation
+  difficulty: 1000
+  type: single
+  stem:
+    en: According to the Ontario service level management standard, how are SLA targets set and kept up to date?
+    de: Wie werden SLA-Ziele laut dem Ontario-Standard zum Service-Level-Management gesetzt und aktuell gehalten?
+  options:
+  - en: They are copied from the best provider on the market and never discussed with anyone.
+    de: Sie werden vom besten Anbieter am Markt übernommen und mit niemandem besprochen.
+    correct: false
+  - en: They are fixed by the lowest service desk team and corrected only when a user complains.
+    de: Sie werden vom untersten Service-Desk-Team festgelegt und erst bei einer Beschwerde korrigiert.
+    correct: false
+  - en: They are negotiated with business representatives, monitored, reported and reviewed periodically.
+    de: Sie werden mit Vertretungen des Fachbereichs ausgehandelt, überwacht, berichtet und regelmäßig überprüft.
+    correct: true
+  - en: IT writes them alone from technical limits and publishes them once for all future years.
+    de: Die IT schreibt sie allein aus technischen Grenzen und veröffentlicht sie einmal für die kommenden Jahre.
+    correct: false
+  explanation:
+    en: The standard describes negotiation, agreement, documentation, monitoring, reporting and periodic review with business representatives. One-off, one-sided or copied targets miss the business need and drift out of date.
+    de: Der Standard beschreibt Aushandeln, Vereinbaren, Dokumentieren, Überwachen, Berichten und regelmäßiges Überprüfen mit Vertretungen des Fachbereichs. Einmalige, einseitige oder kopierte Ziele verfehlen den Bedarf und veralten.
+  source: https://www.ontario.ca/page/go-its-41-enterprise-service-level-management
+- id: itsm-p-restore-first
+  level: practitioner
+  difficulty: 1200
+  type: single
+  stem:
+    en: The CRM is unusable. Restarting a service brings it back, but you do not know why it failed. What do you do?
+    de: Das CRM ist unbenutzbar. Ein Neustart eines Dienstes bringt es zurück, du weißt aber nicht, warum es ausfiel. Was tust du?
+  options:
+  - en: Restart the service, close the ticket and treat the next occurrence as a separate new case.
+    de: Den Dienst neu starten, das Ticket schließen und das nächste Auftreten als neuen Fall behandeln.
+    correct: false
+  - en: Ask users to wait one day so the application team can finish a detailed analysis first.
+    de: Die Nutzenden bitten, einen Tag zu warten, damit das Anwendungsteam zuerst die Analyse beendet.
+    correct: false
+  - en: Keep the service down until the root cause is understood, so nothing is hidden by the restart.
+    de: Den Service ausgeschaltet lassen, bis die Ursache verstanden ist, damit der Neustart nichts verdeckt.
+    correct: false
+  - en: Restart the service, inform users, and open a problem record to find the cause.
+    de: Den Dienst neu starten, Nutzende informieren und einen Problemdatensatz zur Ursachensuche anlegen.
+    correct: true
+  explanation:
+    en: Incident management restores service quickly; problem management finds the cause. Leaving the service down punishes users, and closing without a problem record means the cause is never owned.
+    de: Das Incident Management stellt den Service schnell wieder her, das Problem Management sucht die Ursache. Ein ausgeschalteter Service bestraft Nutzende, und ohne Problemdatensatz gehört die Ursache niemandem.
+  source: https://digital-handbook.cabinetoffice.gov.uk/docs/software/technical-incident-management-guidance.html
+- id: itsm-p-problem-record
+  level: practitioner
+  difficulty: 1230
+  type: single
+  stem:
+    en: The printer queue fails every Friday and each time a restart fixes it. What should the service desk do beyond restarting?
+    de: Die Druckwarteschlange fällt jeden Freitag aus, und jedes Mal hilft ein Neustart. Was sollte der Service Desk über den Neustart hinaus tun?
+  options:
+  - en: Wait until the fifth incident, because fewer cases do not justify a deeper investigation.
+    de: Bis zur fünften Störung warten, weil wenige Fälle eine tiefere Untersuchung nicht rechtfertigen.
+    correct: false
+  - en: Train users to restart the queue themselves so they stop opening tickets on Fridays.
+    de: Nutzende schulen, die Warteschlange selbst zu starten, damit sie freitags weniger Tickets öffnen.
+    correct: false
+  - en: Add a note to each ticket that the restart is the standard fix for this printer.
+    de: An die Tickets die Notiz hängen, dass der Neustart die Standardlösung für diesen Drucker ist.
+    correct: false
+  - en: Link the incidents to a problem record so that someone owns the root cause.
+    de: Die Störungen mit einem Problemdatensatz verknüpfen, damit jemand die Ursache verantwortet.
+    correct: true
+  explanation:
+    en: Recurring incidents and used workarounds are the trigger for a problem record. The other options normalise the fault or hide the pattern instead of owning the cause.
+    de: Wiederkehrende Störungen und genutzte Workarounds sind der Auslöser für einen Problemdatensatz. Die anderen Optionen machen den Fehler normal oder verdecken das Muster, statt die Ursache zu verantworten.
+  source: https://digital-handbook.cabinetoffice.gov.uk/docs/software/technical-incident-management-guidance.html
+- id: itsm-p-change
+  level: practitioner
+  difficulty: 1260
+  type: multi
+  stem:
+    en: A switch firmware update is planned for Saturday night. Which items belong in the change request? Select all that apply.
+    de: Für Samstagnacht ist ein Firmware-Update eines Switches geplant. Welche Punkte gehören in den Änderungsantrag? Wähle alle zutreffenden.
+  options:
+  - en: The names of colleagues who are on holiday during the planned change window.
+    de: Die Namen von Kolleginnen und Kollegen, die im geplanten Änderungsfenster im Urlaub sind.
+    correct: false
+  - en: The test result from a comparable device and the affected services.
+    de: Das Testergebnis eines vergleichbaren Geräts und die betroffenen Services.
+    correct: true
+  - en: A back-out plan describing how to return to the previous firmware.
+    de: Ein Rückfallplan, der beschreibt, wie man zur vorherigen Firmware zurückkehrt.
+    correct: true
+  - en: A statement that the change needs no record because it is only a small update.
+    de: Eine Aussage, dass die Änderung keinen Eintrag braucht, weil es nur ein kleines Update ist.
+    correct: false
+  explanation:
+    en: Risk, test result, affected services, timing and a back-out plan make a change decidable and reversible. Unrecorded changes cannot be correlated with later incidents, whatever their size.
+    de: Risiko, Testergebnis, betroffene Services, Zeitpunkt und Rückfallplan machen eine Änderung entscheidbar und umkehrbar. Nicht erfasste Änderungen lassen sich unabhängig von ihrer Größe nicht mit späteren Störungen abgleichen.
+  source: https://it.utah.edu/itil/itil4.php
+- id: itsm-p-sla-gaming
+  level: practitioner
+  difficulty: 1290
+  type: single
+  stem:
+    en: The monthly report shows 98 % of tickets resolved within target, but users complain more. The team pauses tickets while waiting for users and closes after one reply. What is the best next step?
+    de: Der Monatsbericht zeigt 98 % der Tickets im Ziel gelöst, doch die Beschwerden nehmen zu. Das Team pausiert Tickets bei Rückfragen und schließt nach einer Antwort. Was ist der beste nächste Schritt?
+  options:
+  - en: Stop reporting the figure, since a number alone cannot say anything about users at all.
+    de: Die Kennzahl nicht mehr berichten, weil eine Zahl allein wenig über Nutzende aussagen kann.
+    correct: false
+  - en: Check reopened tickets and satisfaction, and change the report so it shows trends and reasons.
+    de: Wiederöffnungen und Zufriedenheit prüfen und den Bericht so ändern, dass er Trends und Gründe zeigt.
+    correct: true
+  - en: Accept the 98 %, because the contract target is met and the report is formally correct.
+    de: Die 98 % akzeptieren, weil das Vertragsziel erreicht ist und der Bericht formal korrekt ist.
+    correct: false
+  - en: Raise the target to 99 % so the team has to work faster on every single ticket.
+    de: Das Ziel auf 99 % anheben, damit das Team das einzelne Ticket schneller bearbeiten muss.
+    correct: false
+  explanation:
+    en: The Ontario standard asks for reports that show trends and reasons for non-compliance. A figure achieved by pausing or early closing hides the user experience; raising the target adds pressure to the same practice.
+    de: Der Ontario-Standard verlangt Berichte mit Trends und Gründen für Nichteinhaltung. Eine Zahl, die durch Pausieren oder frühes Schließen entsteht, verdeckt die Nutzererfahrung; ein höheres Ziel erhöht nur den Druck auf dieselbe Praxis.
+  source: https://www.ontario.ca/page/go-its-41-enterprise-service-level-management
+- id: itsm-p-early-warning
+  level: practitioner
+  difficulty: 1300
+  type: single
+  stem:
+    en: For a service, the team only learns about missed targets in the monthly report. Which improvement matches the Ontario standard?
+    de: Bei einem Service erfährt das Team verfehlte Ziele erst im Monatsbericht. Welche Verbesserung entspricht dem Ontario-Standard?
+  options:
+  - en: Name a service owner and monitor so that a risk of non-compliance triggers a notification.
+    de: Eine verantwortliche Person benennen und so überwachen, dass ein Verletzungsrisiko eine Meldung auslöst.
+    correct: true
+  - en: Move reporting to a yearly cycle so that fewer misses are reported and examined each time.
+    de: Das Berichten auf einen Jahreszyklus verlegen, damit weniger Verfehlungen gemeldet und geprüft werden.
+    correct: false
+  - en: Send the monthly report to a longer list of people so more eyes can see the late results.
+    de: Den Monatsbericht an mehr Personen senden, damit mehr Augen die verspäteten Ergebnisse sehen.
+    correct: false
+  - en: Ask the customer to check the service by hand every morning and report anything unusual.
+    de: Die Kundschaft bitten, den Service jeden Morgen von Hand zu prüfen und Auffälliges zu melden.
+    correct: false
+  explanation:
+    en: The standard asks for one owner per service and for monitoring that notifies when compliance is at risk, so the team can act before the breach. Later or wider reporting does not change when the team learns.
+    de: Der Standard verlangt eine verantwortliche Person je Service und ein Monitoring, das bei gefährdeter Einhaltung benachrichtigt, damit das Team vor der Verletzung handeln kann. Späteres oder breiteres Berichten ändert nichts daran, wann das Team es erfährt.
+  source: https://www.ontario.ca/page/go-its-41-enterprise-service-level-management
+- id: itsm-p-evidence
+  level: practitioner
+  difficulty: 1330
+  type: single
+  stem:
+    en: You propose a new change process. A manager says 'People will just work around it.' Which finding of the literature reviews supports taking this concern seriously?
+    de: 'Du schlägst einen neuen Änderungsprozess vor. Eine Führungskraft sagt: „Die Leute umgehen ihn einfach.“ Welches Ergebnis der Literaturübersichten stützt es, diese Sorge ernst zu nehmen?'
+  options:
+  - en: Reviews show that ITSM processes fail in nearly every organisation within the first year.
+    de: Übersichten zeigen, dass ITSM-Prozesse in fast jeder Organisation im ersten Jahr scheitern.
+    correct: false
+  - en: Resistance to change is the most frequently cited challenge in the review of 47 articles.
+    de: Widerstand gegen Veränderung ist die am häufigsten genannte Herausforderung in der Übersicht von 47 Artikeln.
+    correct: true
+  - en: Reviews show that resistance disappears automatically once a framework is formally adopted.
+    de: Übersichten zeigen, dass Widerstand von selbst verschwindet, sobald ein Rahmenwerk formal eingeführt ist.
+    correct: false
+  - en: Reviews show that tooling is the main success factor and training has a small effect.
+    de: Übersichten zeigen, dass Werkzeuge der Haupterfolgsfaktor sind und Schulung wenig bewirkt.
+    correct: false
+  explanation:
+    en: Serrano et al. (2021) list resistance to change as the most cited of 10 challenges. The other statements are not what the reviews report; Iden and Eikebrokk name competence and training among the success factors.
+    de: Serrano et al. (2021) nennen Widerstand gegen Veränderung als häufigste von 10 Herausforderungen. Die anderen Aussagen geben nicht wieder, was die Übersichten berichten; Iden und Eikebrokk nennen Kompetenz und Schulung unter den Erfolgsfaktoren.
+  source: https://doi.org/10.3390/info12030111
+- id: itsm-a-frameworks
+  level: advanced
+  difficulty: 1500
+  type: single
+  stem:
+    en: A 40-person IT team wants to 'implement ITIL 4 completely, all 34 practices, by year-end'. What is the best advice?
+    de: Ein IT-Team mit 40 Personen will „ITIL 4 vollständig umsetzen, alle 34 Praktiken, bis Jahresende“. Was ist der beste Rat?
+  options:
+  - en: Agree, because partial adoption of a framework is known to produce worse results than none.
+    de: Zustimmen, weil eine teilweise Einführung bekanntermaßen schlechtere Ergebnisse bringt als keine.
+    correct: false
+  - en: Reject ITIL entirely, since a team of this size cannot gain anything from a service framework.
+    de: ITIL ganz ablehnen, da ein Team dieser Größe aus einem Service-Rahmenwerk wenig gewinnen kann.
+    correct: false
+  - en: Hire a certification body first, since the practices cannot be applied without an assessment.
+    de: Zuerst eine Zertifizierungsstelle beauftragen, da die Praktiken ohne Begutachtung nicht anwendbar sind.
+    correct: false
+  - en: 'Start where you are: pick the few practices that address current pain and improve iteratively.'
+    de: 'Dort beginnen, wo ihr steht: die wenigen Praktiken wählen, die aktuelle Probleme lösen, und iterativ verbessern.'
+    correct: true
+  explanation:
+    en: ITIL 4 lists 34 practices but its guiding principles include 'start where you are' and 'progress iteratively with feedback'. Frameworks are references to adapt; ITIL itself is guidance, not a certifiable standard.
+    de: ITIL 4 nennt 34 Praktiken, doch zu den Leitprinzipien gehören „dort beginnen, wo du stehst“ und „iterativ mit Feedback voranschreiten“. Rahmenwerke sind anzupassende Referenzen; ITIL selbst ist eine Anleitung, kein zertifizierbarer Standard.
+  source: https://it.utah.edu/itil/itil4.php
+- id: itsm-a-iso-itil
+  level: advanced
+  difficulty: 1530
+  type: single
+  stem:
+    en: Your customer asks for 'ITIL certification of the organisation'. Which reply is accurate?
+    de: Deine Kundschaft verlangt eine „ITIL-Zertifizierung der Organisation“. Welche Antwort ist zutreffend?
+  options:
+  - en: ISO/IEC 20000-1 is the requirements standard against which a service management system can be certified; ITIL is guidance.
+    de: ISO/IEC 20000-1 ist der Anforderungsstandard, nach dem ein Service-Management-System zertifiziert werden kann; ITIL ist Anleitung.
+    correct: true
+  - en: ITIL and ISO/IEC 20000-1 are two names for the same document, so either one can be certified.
+    de: ITIL und ISO/IEC 20000-1 sind zwei Namen für dasselbe Dokument, daher ist beides zertifizierbar.
+    correct: false
+  - en: Only ISO/IEC 20000-1 can be used by providers; customers and trainers can use neither one.
+    de: ISO/IEC 20000-1 können allein Anbieter nutzen; Kundschaft und Trainierende können weder das eine noch das andere.
+    correct: false
+  - en: Organisations cannot be certified at all; only individual people can pass service exams.
+    de: Organisationen können gar nicht zertifiziert werden; allein einzelne Personen können Prüfungen ablegen.
+    correct: false
+  explanation:
+    en: ISO/IEC 20000-1:2018 is a requirements standard for a service management system, usable by customers, providers, assessors and trainers. ITIL is guidance on ways of working, so the certifiable reference is the standard.
+    de: ISO/IEC 20000-1:2018 ist ein Anforderungsstandard für ein Service-Management-System, nutzbar durch Kundschaft, Anbieter, Begutachtende und Trainierende. ITIL ist Anleitung zur Arbeitsweise; die zertifizierbare Referenz ist der Standard.
+  source: https://www.iso.org/standard/70636.html
+- id: itsm-a-sla-design
+  level: advanced
+  difficulty: 1560
+  type: single
+  stem:
+    en: The payroll system costs the company heavily if it fails at month-end, the intranet news page hardly at all. Both have the same SLA, 8 hours resolution. What is the best redesign?
+    de: Das Lohnsystem kostet das Unternehmen bei Ausfall zum Monatsende viel, die Intranet-Neuigkeitenseite kaum. Beide haben dieselbe SLA, 8 Stunden Lösungszeit. Was ist die beste Neugestaltung?
+  options:
+  - en: Set targets by business impact, tighter for payroll with monitoring, looser for the intranet, and check capacity.
+    de: Ziele nach Geschäftsauswirkung setzen, enger für die Lohnabrechnung mit Monitoring, lockerer fürs Intranet, und die Kapazität prüfen.
+    correct: true
+  - en: Let each team choose its own target without talking to the business, to save negotiation time.
+    de: Das Team sein eigenes Ziel wählen lassen, ohne mit dem Fachbereich zu sprechen, um Verhandlungszeit zu sparen.
+    correct: false
+  - en: Give the intranet the strict target too, so that all services are treated in the same way.
+    de: Dem Intranet auch das strenge Ziel geben, damit die Services auf dieselbe Weise behandelt werden.
+    correct: false
+  - en: Remove the SLA of the payroll system, because a promise could be broken and cause a dispute.
+    de: Die SLA des Lohnsystems streichen, weil ein Versprechen gebrochen werden könnte und Streit verursachte.
+    correct: false
+  explanation:
+    en: The Ontario standard asks for business-driven requirements and targets IT can deliver. A uniform target ignores impact; no agreement or no business involvement removes the point of an SLA.
+    de: Der Ontario-Standard verlangt geschäftsgetriebene Anforderungen und Ziele, die die IT erfüllen kann. Ein einheitliches Ziel ignoriert die Auswirkung; keine Vereinbarung oder keine Beteiligung des Fachbereichs nimmt der SLA den Sinn.
+  source: https://www.ontario.ca/page/go-its-41-enterprise-service-level-management
+- id: itsm-a-breach-analysis
+  level: advanced
+  difficulty: 1590
+  type: single
+  stem:
+    en: In six months the same service breached its target five times, always within two days after a release. What is the most useful conclusion?
+    de: In sechs Monaten verletzte derselbe Service fünfmal sein Ziel, stets innerhalb von zwei Tagen nach einem Release. Was ist die nützlichste Schlussfolgerung?
+  options:
+  - en: Five cases are too few for any decision, so wait for a full year before looking at the data.
+    de: Fünf Fälle sind zu wenige für jede Entscheidung, daher ein volles Jahr warten, bevor man die Daten ansieht.
+    correct: false
+  - en: The pattern points to change quality; review release testing and the back-out approach for this service.
+    de: Das Muster weist auf die Änderungsqualität; Release-Tests und Rückfallvorgehen für diesen Service prüfen.
+    correct: true
+  - en: The service desk is too slow, so agents should receive penalties for every missed deadline.
+    de: Der Service Desk ist zu langsam, daher sollten Mitarbeitende für jede verpasste Frist Strafen erhalten.
+    correct: false
+  - en: The target is simply too tight and should be removed from the agreement without further analysis.
+    de: Das Ziel ist einfach zu eng und sollte ohne weitere Analyse aus der Vereinbarung gestrichen werden.
+    correct: false
+  explanation:
+    en: Grouping breaches by time and cause shows what links them. Pressure on agents invites gaming; removing the target or waiting hides a clear, actionable pattern.
+    de: Das Gruppieren von Verletzungen nach Zeit und Ursache zeigt, was sie verbindet. Druck auf Mitarbeitende lädt zum Tricksen ein; das Streichen des Ziels oder Abwarten verdeckt ein klares, handhabbares Muster.
+  source: https://www.ontario.ca/page/go-its-41-enterprise-service-level-management
+- id: itsm-a-major-incident
+  level: advanced
+  difficulty: 1620
+  type: single
+  stem:
+    en: During a major incident the senior engineers answer every manager's question themselves and fixing slows down. What is the best organisational change?
+    de: Bei einem Major Incident beantworten die leitenden Techniker jede Frage der Führungskräfte selbst, und die Behebung verzögert sich. Was ist die beste organisatorische Änderung?
+  options:
+  - en: Ask managers to stay away from the channel until the incident is closed and reviewed later.
+    de: Führungskräfte bitten, dem Kanal fernzubleiben, bis der Vorfall geschlossen und später ausgewertet ist.
+    correct: false
+  - en: Let every engineer decide alone how to inform stakeholders, as they know the issue best.
+    de: Jede Fachkraft allein entscheiden lassen, wie sie Beteiligte informiert, da sie das Problem am besten kennt.
+    correct: false
+  - en: Name an incident lead and a separate communications role who gives regular updates.
+    de: Eine Einsatzleitung und eine eigene Kommunikationsrolle benennen, die regelmäßig Updates gibt.
+    correct: true
+  - en: Skip the review afterwards, because time spent on blame would only delay the return to work.
+    de: Die Nachbesprechung entfallen lassen, weil Zeit für Schuldzuweisungen nur die Rückkehr zur Arbeit verzögert.
+    correct: false
+  explanation:
+    en: Public and industry incident guides describe a lead, defined roles for communication and technical work, regular updates and a review. Silence frustrates stakeholders; a blameless review is about learning, not blame.
+    de: Öffentliche und industrielle Incident-Leitfäden beschreiben eine Einsatzleitung, definierte Rollen für Kommunikation und Technik, regelmäßige Updates und eine Nachbesprechung. Schweigen frustriert Beteiligte; eine schuldzuweisungsfreie Nachbesprechung dient dem Lernen, nicht der Schuld.
+  source: https://digital-handbook.cabinetoffice.gov.uk/docs/software/technical-incident-management-guidance.html
+- id: itsm-a-evidence
+  level: advanced
+  difficulty: 1580
+  type: single
+  stem:
+    en: A colleague argues that ITSM should be sold to the board mainly as a cost-cutting programme, citing 'research'. Which response fits the reviews?
+    de: Eine Kollegin argumentiert, ITSM solle dem Vorstand vor allem als Kostensenkungsprogramm verkauft werden, unter Berufung auf „die Forschung“. Welche Antwort passt zu den Übersichten?
+  options:
+  - en: The 2013 review found the strongest agreement on service quality and satisfaction; cost ranked low.
+    de: Die Übersicht von 2013 fand die stärkste Einigkeit bei Servicequalität und Zufriedenheit; Kosten lagen weit hinten.
+    correct: true
+  - en: The reviews prove a cost saving of one third in every organisation that adopts ITIL.
+    de: Die Übersichten belegen eine Kosteneinsparung von einem Drittel in jeder Organisation, die ITIL einführt.
+    correct: false
+  - en: The reviews show that satisfaction cannot be measured, so only costs can serve as a case.
+    de: Die Übersichten zeigen, dass Zufriedenheit nicht messbar ist, daher können nur Kosten ein Argument sein.
+    correct: false
+  - en: The reviews say nothing about benefits at all, so any claim is as good as any other.
+    de: Die Übersichten sagen nichts über Nutzen, daher ist jede Behauptung so gut wie jede andere.
+    correct: false
+  explanation:
+    en: 'Iden and Eikebrokk (2013) report consensus on service quality and customer satisfaction, with cost ranking low. Both reviews are literature syntheses, so be modest: the claim of a fixed percentage saving is not in them.'
+    de: 'Iden und Eikebrokk (2013) berichten Einigkeit bei Servicequalität und Kundenzufriedenheit, Kosten lagen weit hinten. Beide sind Literatursynthesen, bleib also bescheiden: Die Behauptung einer festen prozentualen Einsparung steht nicht darin.'
+  source: https://doi.org/10.3390/info12030111

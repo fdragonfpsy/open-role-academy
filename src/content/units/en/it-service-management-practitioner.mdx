@@ -4,75 +4,97 @@ competency: it-service-management
 level: practitioner
 title: "ITSM in practice: restoring service, controlling changes and working with SLAs"
 objectives:
-  - Separate restoring service (incident management) from finding root causes (problem management).
-  - Explain why changes go through a defined change process and what it contains.
-  - Use a service catalogue and SLA reports to set expectations and improve.
+  - "Separate restoring service (incident management) from finding root causes (problem management)."
+  - "Describe what a change request contains and why a back-out plan matters."
+  - "Read SLA reports critically and name common challenges in introducing ITSM."
 minutes: 25
 resources:
+  - ontario-go-its-41-service-level-management
+  - serrano-2021-itsm-literature-review
   - bsi-ops-1-1-3-patch-change
+  - cabinet-office-technical-incident-management
   - wikipedia-incident-management-itsm
   - wikipedia-change-management-itsm
   - wikipedia-itil
 status: ai-draft
 sources:
+  - title: "GO-ITS 41: Enterprise Service Level Management"
+    author: "Government of Ontario"
+    url: https://www.ontario.ca/page/go-its-41-enterprise-service-level-management
+    license: free-access
+    licenseUrl: https://www.ontario.ca/page/copyright-information-c-queens-printer-ontario
+    usage: cited
+  - title: "An IT service management literature review: challenges, benefits, opportunities and implementation practices"
+    author: "Serrano et al., Information (MDPI) 2021"
+    url: https://doi.org/10.3390/info12030111
+    license: CC-BY-4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0/
+    usage: cited
+  - title: "Implementing IT service management: a systematic literature review"
+    author: "Iden & Eikebrokk, International Journal of Information Management 2013 (author copy, partly read)"
+    url: https://uia.brage.unit.no/uia-xmlui/handle/11250/136329
+    license: free-access
+    licenseUrl: https://uia.brage.unit.no/uia-xmlui/handle/11250/136329
+    usage: cited
+  - title: "Technical incident management guidance"
+    author: "Cabinet Office (UK government)"
+    url: https://digital-handbook.cabinetoffice.gov.uk/docs/software/technical-incident-management-guidance.html
+    license: OGL-UK-3.0
+    licenseUrl: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
+    usage: cited
   - title: "Incident management (ITSM)"
-    author: Wikipedia contributors
+    author: "Wikipedia contributors"
     url: https://en.wikipedia.org/wiki/Incident_management_(ITSM)
     license: CC-BY-SA-4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
     usage: cited
   - title: "Change management (ITSM)"
-    author: Wikipedia contributors
+    author: "Wikipedia contributors"
     url: https://en.wikipedia.org/wiki/Change_management_(ITSM)
     license: CC-BY-SA-4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
     usage: cited
-  - title: "Service catalog"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Service_catalog
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
-    usage: cited
-  - title: "Service-level agreement"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Service-level_agreement
+  - title: "ITIL"
+    author: "Wikipedia contributors"
+    url: https://en.wikipedia.org/wiki/ITIL
     license: CC-BY-SA-4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
     usage: cited
 ---
 
-## From handling tickets to managing services
+## Restore first, understand later
 
-At practitioner level you do more than process tickets: you decide how to handle an outage, take part in changes and help the service run better. Three practices are central — incident management, change control and service level management.
+When a service is down, the first job is to **restore it**, not to find out why it broke. That is the core of **incident management**: workarounds, restarts, failovers and rollbacks are all fine if they bring users back to work quickly. Finding the underlying cause is a separate activity, usually called **problem management**: a *problem* is the cause (known or suspected) behind one or more incidents. Mixing the two slows both down: the service stays broken while someone debugs, or the cause is never fixed because the ticket was closed after the workaround.
 
-## Restore first, analyse second
+Practical rules:
 
-The first goal of **incident management** is to **restore normal service operation as quickly as possible** — "normal" meaning within the agreed SLA. If a workaround brings the service back, use it, inform users and document it. Finding and removing the underlying cause is a separate activity, usually called **problem management**: it looks at recurring or severe incidents, analyses root causes and initiates lasting fixes. Mixing the two leads either to long outages ("we must understand everything first") or to the same incident coming back again and again.
+- Record every incident, even small ones; patterns only show up in data.
+- Communicate early and regularly, even if the message is "still working on it".
+- When an incident recurs or a workaround is used, open or link a **problem record** so someone owns the root cause.
+- Close the incident when service is restored and the user confirms; keep the problem open until the cause is fixed.
 
-## Changes need control
+## Changes under control
 
-Many incidents are caused by changes: an update, a new firewall rule, a modified configuration. A **change process** balances speed and risk:
+Many incidents are caused by changes: a patch, a new configuration, a migration. A **change process** reduces that risk without blocking progress. A good change request states what changes, why, who is affected, the risk, the test result, the planned time and a **back-out plan** (how to return to the previous state). Routine, low-risk changes can be pre-approved as standard changes; unusual or risky ones need review before approval. After the change, check that it worked and record the result. Even good processes fail when changes are made but not recorded; then incident analysis has nothing to correlate with.
 
-- describe the change and its purpose;
-- **assess risk and impact** — who and what is affected?
-- **approve** it at the appropriate level (standard changes can be pre-approved);
-- **plan and test**, including a **back-out plan**;
-- implement, then **review** whether it worked.
+## Catalogue, SLA and service owner
 
-Low-risk, frequent changes can follow a lightweight path; risky ones get more scrutiny.
+A **service catalogue** lists the services you offer with a plain description, who can request them and how. It lets users order standard things easily and stops "special" requests from overloading the team. For every service, the Ontario standard asks for a **service owner** and for monitoring that **notifies you when compliance with a target is at risk**, so the team can act before the breach. Reports should show trends and reasons for non-compliance, not only a percentage.
 
-## Service catalogue and SLAs
+Be careful with the numbers. If a target is only met because tickets are paused, closed early or reclassified, the report looks good while users still suffer. Look at the pattern behind a breach: one overloaded team, one recurring fault or a target that was never realistic. The Ontario standard also says targets must be ones IT can deliver; an unrealistic SLA only produces permanent breaches.
 
-A **service catalogue** describes the services IT offers, how to request them and the expected delivery times. It reduces repeated questions and makes standard requests — often self-service — possible.
+## What reviews of the research say
 
-**SLA reports** show whether targets are met. When targets are missed, analyse patterns: Which time of day? Which categories? Which teams? Then agree concrete improvements. Never "improve" reports by adjusting timestamps or priorities — that destroys trust.
+Two literature reviews give an honest picture of introducing ITSM. Iden and Eikebrokk (2013) found in their review of studies that success depends on senior management involvement, competence and training, and communication and culture; typical problems were lack of resources and resistance in the organisation. Serrano and colleagues (2021) reviewed 47 articles, listed 13 benefits and 10 challenges, and report resistance to change as the most frequently cited challenge. The lesson for your daily work: tools are the easy part; explaining the *why*, training people and keeping managers visibly involved decide whether the process is followed.
 
 ## Worked example
 
-After a nightly update, the CRM is slow for everyone. Mia, on duty, rolls back the update using the back-out plan — service is restored in 20 minutes and users are informed. She then opens a problem record. The analysis finds a missing database index; the fixed update is re-scheduled as a planned change with a test on the staging system first.
+The CRM is slow every Monday at 9:00. Three incidents arrive. Mia restores service by restarting a service and tells users. Because it is the third time, she opens a problem record, links the incidents and asks the application team to investigate. They find a scheduled job; moving it needs a change. Mia writes the change request with test result and back-out plan; it is approved and done, and the problem is closed after two quiet Mondays.
 
 ## Key takeaways
 
-- Incident management restores service; problem management removes root causes.
-- Changes: assess, approve, plan with back-out, implement, review.
-- Service catalogues set expectations; SLA reports drive improvement.
+- Incident = restore service; problem = fix the cause. Do not mix them.
+- A recurring incident or a workaround needs a problem record.
+- A change request needs risk, test, time and a back-out plan.
+- Reports should show trends and reasons, not only a percentage; set deliverable targets.
+- Reviews of the research: resistance to change and lack of resources are common challenges.

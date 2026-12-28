@@ -4,37 +4,60 @@ competency: it-service-management
 level: foundation
 title: "IT service management basics: services, the service desk and SLAs"
 objectives:
-  - Explain what it means to manage IT as services for customers.
-  - Distinguish incidents from service requests and describe the role of the service desk.
-  - Name typical targets in a service-level agreement (SLA).
+  - "Explain what it means to manage IT as services for customers."
+  - "Distinguish incidents from service requests and describe the role of the service desk."
+  - "Describe how an SLA is agreed, monitored and reviewed, and name typical targets."
 minutes: 20
 resources:
+  - ontario-go-its-41-service-level-management
+  - utah-itil4-history-principles-practices
+  - uol-incident-management
   - wikipedia-it-service-management
   - wikipedia-service-level-agreement
   - wikipedia-incident-management-itsm
+  - wikipedia-de-it-service-management
+  - wikipedia-de-service-level-agreement
 status: ai-draft
 sources:
+  - title: "GO-ITS 41: Enterprise Service Level Management"
+    author: "Government of Ontario"
+    url: https://www.ontario.ca/page/go-its-41-enterprise-service-level-management
+    license: free-access
+    licenseUrl: https://www.ontario.ca/page/copyright-information-c-queens-printer-ontario
+    usage: cited
+  - title: "ITIL 4 history, guiding principles and best practices"
+    author: "University of Utah IT"
+    url: https://it.utah.edu/itil/itil4.php
+    license: free-access
+    licenseUrl: https://it.utah.edu/
+    usage: cited
+  - title: "Incident management (University of Oldenburg IT services)"
+    author: "Universität Oldenburg"
+    url: https://uol.de/itdienste/ueber-uns/it-service-management/incident-management
+    license: free-access
+    licenseUrl: https://uol.de/
+    usage: cited
+  - title: "ISO/IEC 20000-1:2018 (catalogue page)"
+    author: "ISO"
+    url: https://www.iso.org/standard/70636.html
+    license: free-access
+    licenseUrl: https://www.iso.org/terms-of-use
+    usage: cited
   - title: "IT service management"
-    author: Wikipedia contributors
+    author: "Wikipedia contributors"
     url: https://en.wikipedia.org/wiki/IT_service_management
     license: CC-BY-SA-4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
     usage: cited
-  - title: "Incident management (ITSM)"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Incident_management_(ITSM)
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
-    usage: cited
   - title: "Service-level agreement"
-    author: Wikipedia contributors
+    author: "Wikipedia contributors"
     url: https://en.wikipedia.org/wiki/Service-level_agreement
     license: CC-BY-SA-4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
     usage: cited
-  - title: "Service desk"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Service_desk
+  - title: "Incident management (ITSM)"
+    author: "Wikipedia contributors"
+    url: https://en.wikipedia.org/wiki/Incident_management_(ITSM)
     license: CC-BY-SA-4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
     usage: cited
@@ -42,20 +65,20 @@ sources:
 
 ## Why this matters
 
-Users do not care about servers or licences — they care whether they can work: send e-mails, open the customer database, join a video call. **IT service management (ITSM)** looks at IT from this angle. It is the set of activities to design, deliver, operate and control **IT services** for customers, with a process approach that focuses on customer needs and continual improvement.
+Users do not care about servers or licences. They care whether they can work: send e-mail, open the customer database, join a video call. **IT service management (ITSM)** looks at IT from this angle: the activities to design, deliver, operate and improve **IT services** for customers. There is even an international standard for it, ISO/IEC 20000-1, which sets requirements for a service management system.
 
 ## Services, not just technology
 
-A **service** delivers value to users, for example "e-mail", "laptop workplace" or "access to the CRM". Behind each service there is technology, people and processes. Thinking in services helps IT ask the right questions: Who uses this? What do they need? What happens if it fails?
+A **service** delivers value to users, for example "e-mail", "laptop workplace" or "access to the CRM". Behind each service there is technology, people and processes. Thinking in services helps IT ask: Who uses this? What do they need? What happens if it fails?
 
 ## Incidents and service requests
 
 Two kinds of tickets reach IT every day:
 
-- An **incident** is an unplanned interruption to an IT service or a reduction in its quality — e-mail is down, the VPN is very slow.
-- A **service request** is a planned, routine request — a new laptop, access to a shared folder, a second monitor.
+- An **incident** is an unplanned interruption to a service or a reduction in its quality: e-mail is down, the VPN is very slow.
+- A **service request** is a routine request for something standard: a new laptop, access to a shared folder, a second monitor.
 
-The distinction matters: incidents need fast restoration of service, requests need a reliable, often standardised fulfilment process.
+Incidents need fast restoration of service; requests need a reliable, often standardised fulfilment process. In the ITIL 4 framework both have their own practice, next to the **service desk** practice (according to a University of Utah overview). Your organisation's own definitions apply, and the University of Oldenburg's IT services, for example, publish theirs.
 
 ## The service desk
 
@@ -63,21 +86,21 @@ The **service desk** is the single point of contact between users and IT. It rec
 
 ## Service-level agreements
 
-A **service-level agreement (SLA)** is an agreement between a service provider and its customers about measurable service targets, for example:
+A **service-level agreement (SLA)** is an agreement between a provider and its customers about service targets. The Government of Ontario's service level management standard describes the process as negotiating, agreeing and documenting IT service targets with business representatives, then monitoring and reporting against them and reviewing the agreements periodically. It also asks that agreements use language the receiving party understands and that targets are ones IT can actually deliver. Typical targets:
 
-- **availability** of a service, e.g. during business hours;
-- **response time** — how quickly work on a ticket starts;
-- **resolution time** — by when an incident must be fixed.
+- **availability** of a service, for example during business hours;
+- **response time:** how quickly work on a ticket starts;
+- **resolution time:** by when an incident must be fixed.
 
-SLAs make expectations clear on both sides and give a basis for reporting.
+An SLA makes expectations clear on both sides and gives a basis for reporting.
 
 ## Worked example
 
-On Monday morning, Leon at the service desk receives two tickets: "Cannot print — whole floor affected" and "Need a headset for my new colleague". He records the first as an incident with high priority and informs the floor that the team is working on it. The second becomes a standard service request, fulfilled within the agreed three working days.
+On Monday morning Leon at the service desk receives two tickets: "Cannot print, whole floor affected" and "Need a headset for my new colleague". He records the first as a high-priority incident and tells the floor the team is working on it. The second becomes a standard service request, fulfilled within the agreed three working days.
 
 ## Key takeaways
 
-- ITSM manages IT as services focused on customer needs.
-- Incident = unplanned disruption; service request = planned routine request.
+- ITSM manages IT as services focused on what users need.
+- Incident = unplanned disruption; service request = routine standard request.
 - The service desk is the single point of contact and keeps users informed.
-- SLAs define measurable targets such as availability, response and resolution time.
+- An SLA is negotiated, documented, monitored, reported and reviewed; its targets must be deliverable.
