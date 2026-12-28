@@ -4,75 +4,108 @@ competency: it-service-management
 level: advanced
 title: "Leading IT services: frameworks, SLA design, major incidents and continual improvement"
 objectives:
-  - Use ITSM frameworks such as ITIL and ISO/IEC 20000 as references and adapt them to the organisation.
-  - Negotiate SLAs that reflect business impact and are measurable and affordable.
-  - Lead major incidents and drive continual improvement with data.
+  - "Use ITIL 4 and ISO/IEC 20000-1 as references and explain how they differ."
+  - "Design SLA targets by business impact and analyse breach patterns."
+  - "Organise a major incident and judge claims about ITSM benefits against the evidence."
 minutes: 30
 resources:
-  - bsi-ops-1-1-3-patch-change
+  - iso-iec-20000-1-2018-service-management-system
+  - utah-itil4-history-principles-practices
+  - peoplecert-completes-axelos-acquisition
+  - ontario-go-its-41-service-level-management
+  - serrano-2021-itsm-literature-review
+  - cabinet-office-technical-incident-management
+  - google-sre-incident-management-guide
   - wikipedia-itil
-  - wikipedia-service-level-agreement
-  - wikipedia-de-itil
+  - wikipedia-change-management-itsm
 status: ai-draft
 sources:
-  - title: "IT service management"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/IT_service_management
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
+  - title: "ISO/IEC 20000-1:2018 (catalogue page)"
+    author: "ISO"
+    url: https://www.iso.org/standard/70636.html
+    license: free-access
+    licenseUrl: https://www.iso.org/terms-of-use
+    usage: cited
+  - title: "ITIL 4 history, guiding principles and best practices"
+    author: "University of Utah IT"
+    url: https://it.utah.edu/itil/itil4.php
+    license: free-access
+    licenseUrl: https://it.utah.edu/
+    usage: cited
+  - title: "PeopleCert completes Axelos acquisition"
+    author: "PeopleCert"
+    url: https://www.peoplecert.org/news-and-announcements/2021/peoplecert-completes-axelos-acquisition
+    license: free-access
+    licenseUrl: https://www.peoplecert.org/
+    usage: cited
+  - title: "GO-ITS 41: Enterprise Service Level Management"
+    author: "Government of Ontario"
+    url: https://www.ontario.ca/page/go-its-41-enterprise-service-level-management
+    license: free-access
+    licenseUrl: https://www.ontario.ca/page/copyright-information-c-queens-printer-ontario
+    usage: cited
+  - title: "An IT service management literature review: challenges, benefits, opportunities and implementation practices"
+    author: "Serrano et al., Information (MDPI) 2021"
+    url: https://doi.org/10.3390/info12030111
+    license: CC-BY-4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0/
+    usage: cited
+  - title: "Implementing IT service management: a systematic literature review"
+    author: "Iden & Eikebrokk, International Journal of Information Management 2013 (author copy, partly read)"
+    url: https://uia.brage.unit.no/uia-xmlui/handle/11250/136329
+    license: free-access
+    licenseUrl: https://uia.brage.unit.no/uia-xmlui/handle/11250/136329
+    usage: cited
+  - title: "Technical incident management guidance"
+    author: "Cabinet Office (UK government)"
+    url: https://digital-handbook.cabinetoffice.gov.uk/docs/software/technical-incident-management-guidance.html
+    license: OGL-UK-3.0
+    licenseUrl: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
+    usage: cited
+  - title: "Incident Management Guide (Google SRE)"
+    author: "Google"
+    url: https://sre.google/resources/practices-and-processes/incident-management-guide/
+    license: free-access
+    licenseUrl: https://policies.google.com/terms
     usage: cited
   - title: "ITIL"
-    author: Wikipedia contributors
+    author: "Wikipedia contributors"
     url: https://en.wikipedia.org/wiki/ITIL
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
-    usage: cited
-  - title: "Service-level agreement"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Service-level_agreement
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
-    usage: cited
-  - title: "Incident management (ITSM)"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Incident_management_(ITSM)
     license: CC-BY-SA-4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
     usage: cited
 ---
 
-## From running the desk to shaping the service
+## Frameworks are references, not checklists
 
-At advanced level you are responsible for how IT services are designed and improved — for a service desk, an operations team or a set of services. You balance user expectations, cost and risk, and you represent IT towards business departments.
+At this level you are asked to choose and adapt, not to copy. **ITIL 4** describes a *service value system* with five components: guiding principles, governance, a service value chain, practices and continual improvement. According to a University of Utah overview it also names four dimensions (organizations and people; information and technology; partners and suppliers; value streams and processes), seven guiding principles (for example "focus on value", "start where you are", "progress iteratively with feedback", "keep it simple and practical") and 34 practices. Nobody implements all 34 at full depth; the guiding principle "start where you are" says the opposite. ITIL is managed by Axelos, which PeopleCert acquired in 2021; PeopleCert describes itself as custodian of the frameworks.
 
-## Frameworks as references, not recipes
+**ISO/IEC 20000-1:2018** is different in kind: it is a *requirements standard* for a service management system against which an organisation can be assessed and certified. ITIL is guidance on how to work; the standard says what a system must demonstrate. Many organisations use both, ITIL ideas to design the way of working and the standard to check and certify it. The ISO catalogue page lists customers, providers, conformity assessors and trainers as users. Check the current edition and amendments before quoting the standard.
 
-Several frameworks and standards describe good ITSM practice. **ITIL** is the most widely used framework of ITSM practices; its trademark is owned by PeopleCert. **ISO/IEC 20000** is the international standard for IT service management against which organisations can be certified. Others include COBIT and FitSM. Use them as references: pick the practices that address your real problems and scale them to your organisation. Copying every process unchanged creates bureaucracy without benefit.
+## Designing SLAs by business impact
 
-## Designing SLAs
+The Ontario service level management standard asks that requirements are **business-driven**, that every service is covered by one or more agreements, that a **service owner** is named and that agreements are reviewed periodically. Applied: do not give every service the same target. Rank services by business impact (what stops, who is affected, what it costs per hour), set tighter targets and monitoring where impact is high, and accept looser ones elsewhere. Then test the target against capacity: a 15-minute resolution target that needs 24/7 on-call staff you do not have is a promise you cannot keep.
 
-A good SLA reflects the **business impact** of a service. Payroll may need high availability on a few days a month; a public web shop around the clock. Targets must be **measurable**, **achievable** with the available resources and **affordable** — every extra "nine" of availability costs money. Agree on reporting, regular reviews and what happens when targets are missed. Vague wording or unrealistic targets both damage trust.
+When reports show repeated breaches, analyse before reacting. Group breaches by service, team, time and cause. If the same service fails every month, it is a design or capacity problem (change the service or renegotiate the target); if breaches come in bursts after releases, look at change quality; if one team is always late, look at workload. Penalties and pressure on agents rarely fix any of these, and they invite gaming of the numbers.
 
 ## Major incidents
 
-When a critical service fails for many users, normal ticket handling is not enough. Good **major-incident handling** includes:
+A **major incident** has such a high business impact that normal handling is not enough. Guides from public and industry practice (the UK Cabinet Office technical incident guidance, the Google SRE incident guide) agree on the shape: a clear incident lead, defined roles for communication and technical work, regular status updates and a review afterwards. Rehearse the roles before you need them; during the incident, decide who leads and who talks to stakeholders so engineers can work. Afterwards, hold a blameless review focused on how the system allowed the failure, and feed the results into problem and change management.
 
-- a clear **incident lead** who coordinates;
-- **regular status updates** to users and management, even if there is little news;
-- a strict focus on **restoring service** first;
-- a **post-incident review** afterwards: why did it happen despite existing controls, and what will prevent a recurrence? Keep it blameless so that people share what they know.
+## Continual improvement and the evidence
 
-## Continual improvement
+Improvement needs a list of ideas, an owner, a measure and a follow-up, otherwise it stays a slogan. Use incident data for candidates: a high-volume request like password resets is a good case for self-service, if the reset is verified securely. Measure before and after.
 
-Improvement works best in small, measured cycles: review data such as top incident categories, SLA trends and user feedback; choose a few improvements; implement them; measure the effect. Celebrate removed work — every incident that no longer happens is time won.
+Be modest about what ITSM research proves. Iden and Eikebrokk (2013), reviewing 37 studies, found the strongest agreement on benefits in service quality and customer satisfaction, while cost reduction ranked low; they name senior management involvement, competence and training, and communication and culture as success factors. Serrano and colleagues (2021) report 13 benefits and 10 challenges in 47 articles, with resistance to change most cited. Both are reviews of literature with limits: much of it describes ITIL adoption in particular organisations, and the adoption figures in the earlier review are old. A business case built only on cost savings is therefore weakly supported; one built on service quality and customer satisfaction fits the evidence better.
 
 ## Worked example
 
-Jonas runs IT operations for 600 employees. The top incident category is "password locked". He introduces self-service password reset with multi-factor authentication. Three months later, these tickets have dropped by two thirds, freeing the service desk for complex cases. He reports the result to the business departments together with the updated SLA report.
+A shared ERP goes down at month-end. Nora, the incident lead, declares a major incident, names Ravi for technical work and Elif for stakeholder updates every 30 minutes, and restores service by failing over. Next week the review finds a certificate expired without monitoring. Actions: certificate monitoring (owner: platform team), and the ERP's SLA is raised in priority because month-end is business-critical.
 
 ## Key takeaways
 
-- ITIL and ISO/IEC 20000 are references — adapt, do not copy.
-- SLAs reflect business impact and must be measurable and affordable.
-- Major incidents: one lead, regular updates, restore first, blameless review.
-- Improve in small cycles based on data.
+- Frameworks guide design; ISO/IEC 20000-1 sets certifiable requirements. Adapt, do not copy.
+- Set SLA targets by business impact and capacity; name a service owner.
+- Analyse breach patterns before reacting; avoid pressure that invites gaming.
+- Major incidents need a lead, roles, regular updates and a blameless review.
+- Evidence supports benefits for service quality and satisfaction more than for cost.

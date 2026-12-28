@@ -2,77 +2,100 @@
 id: it-service-management-practitioner
 competency: it-service-management
 level: practitioner
-title: "ITSM in der Praxis: Service wiederherstellen, Änderungen steuern, mit SLAs arbeiten"
+title: "ITSM in der Praxis: Services wiederherstellen, Änderungen steuern und mit SLAs arbeiten"
 objectives:
-  - Die Wiederherstellung des Service (Incident-Management) von der Ursachensuche (Problem-Management) trennen.
-  - Erklären, warum Änderungen einen festgelegten Change-Prozess durchlaufen und was dazugehört.
-  - Servicekatalog und SLA-Berichte nutzen, um Erwartungen zu klären und Verbesserungen anzustoßen.
+  - "Das Wiederherstellen des Services (Incident Management) von der Ursachensuche (Problem Management) trennen."
+  - "Beschreiben, was ein Änderungsantrag enthält und warum ein Rückfallplan wichtig ist."
+  - "SLA-Berichte kritisch lesen und häufige Herausforderungen bei der Einführung von ITSM nennen."
 minutes: 25
 resources:
+  - ontario-go-its-41-service-level-management
+  - serrano-2021-itsm-literature-review
   - bsi-ops-1-1-3-patch-change
-  - wikipedia-de-it-service-management
-  - wikipedia-de-itil
+  - cabinet-office-technical-incident-management
+  - wikipedia-de-incident-management
+  - wikipedia-incident-management-itsm
   - wikipedia-change-management-itsm
+  - wikipedia-de-itil
 status: ai-draft
 sources:
+  - title: "GO-ITS 41: Enterprise Service Level Management"
+    author: "Government of Ontario"
+    url: https://www.ontario.ca/page/go-its-41-enterprise-service-level-management
+    license: free-access
+    licenseUrl: https://www.ontario.ca/page/copyright-information-c-queens-printer-ontario
+    usage: cited
+  - title: "An IT service management literature review: challenges, benefits, opportunities and implementation practices"
+    author: "Serrano et al., Information (MDPI) 2021"
+    url: https://doi.org/10.3390/info12030111
+    license: CC-BY-4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0/
+    usage: cited
+  - title: "Implementing IT service management: a systematic literature review"
+    author: "Iden & Eikebrokk, International Journal of Information Management 2013 (author copy, partly read)"
+    url: https://uia.brage.unit.no/uia-xmlui/handle/11250/136329
+    license: free-access
+    licenseUrl: https://uia.brage.unit.no/uia-xmlui/handle/11250/136329
+    usage: cited
+  - title: "Technical incident management guidance"
+    author: "Cabinet Office (UK government)"
+    url: https://digital-handbook.cabinetoffice.gov.uk/docs/software/technical-incident-management-guidance.html
+    license: OGL-UK-3.0
+    licenseUrl: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
+    usage: cited
   - title: "Incident management (ITSM)"
-    author: Wikipedia contributors
+    author: "Wikipedia contributors"
     url: https://en.wikipedia.org/wiki/Incident_management_(ITSM)
     license: CC-BY-SA-4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
     usage: cited
   - title: "Change management (ITSM)"
-    author: Wikipedia contributors
+    author: "Wikipedia contributors"
     url: https://en.wikipedia.org/wiki/Change_management_(ITSM)
     license: CC-BY-SA-4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
     usage: cited
-  - title: "Service catalog"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Service_catalog
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
-    usage: cited
-  - title: "Service-level agreement"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Service-level_agreement
+  - title: "ITIL"
+    author: "Wikipedia contributors"
+    url: https://en.wikipedia.org/wiki/ITIL
     license: CC-BY-SA-4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
     usage: cited
 ---
 
-## Vom Tickets-Bearbeiten zum Services-Steuern
+## Erst wiederherstellen, dann verstehen
 
-Auf diesem Niveau bearbeitest du nicht nur Tickets: Du entscheidest, wie mit einem Ausfall umgegangen wird, wirkst an Änderungen mit und hilfst, den Service besser zu machen. Drei Praktiken stehen im Mittelpunkt – Incident-Management, Änderungssteuerung und Service-Level-Management.
+Ist ein Service ausgefallen, ist die erste Aufgabe, ihn **wiederherzustellen** und nicht herauszufinden, warum er ausgefallen ist. Das ist der Kern des **Incident Managements**: Workarounds, Neustarts, Failover und Rollbacks sind in Ordnung, wenn sie die Nutzenden schnell wieder arbeitsfähig machen. Die Ursache zu finden ist eine eigene Tätigkeit, meist **Problem Management** genannt: Ein *Problem* ist die (bekannte oder vermutete) Ursache hinter einer oder mehreren Störungen. Beides zu vermischen bremst beides: Der Service bleibt kaputt, während jemand Fehler sucht, oder die Ursache wird nie behoben, weil das Ticket nach dem Workaround geschlossen wurde.
 
-## Erst wiederherstellen, dann analysieren
+Praktische Regeln:
 
-Das erste Ziel des **Incident-Managements** ist, den **normalen Servicebetrieb so schnell wie möglich wiederherzustellen** – „normal“ heißt innerhalb des vereinbarten SLA. Bringt ein Workaround den Service zurück, nutze ihn, informiere die Nutzenden und dokumentiere ihn. Die zugrunde liegende Ursache zu finden und zu beseitigen ist eine eigene Tätigkeit, meist **Problem-Management** genannt: Es betrachtet wiederkehrende oder schwere Störungen, analysiert Ursachen und stößt dauerhafte Lösungen an. Wer beides vermischt, bekommt entweder lange Ausfälle („wir müssen erst alles verstehen“) oder dieselbe Störung immer wieder.
+- Erfasse jede Störung, auch kleine; Muster zeigen sich nur in Daten.
+- Kommuniziere früh und regelmäßig, auch wenn die Nachricht „wir arbeiten noch daran“ lautet.
+- Tritt eine Störung wiederholt auf oder wurde ein Workaround genutzt, lege einen **Problemdatensatz** an oder verknüpfe ihn, damit jemand die Ursache verantwortet.
+- Schließe die Störung, wenn der Service wiederhergestellt ist und die Nutzenden es bestätigen; lass das Problem offen, bis die Ursache behoben ist.
 
-## Änderungen brauchen Steuerung
+## Änderungen unter Kontrolle
 
-Viele Störungen entstehen durch Änderungen: ein Update, eine neue Firewall-Regel, eine geänderte Konfiguration. Ein **Change-Prozess** wägt Tempo und Risiko ab:
+Viele Störungen entstehen durch Änderungen: einen Patch, eine neue Konfiguration, eine Migration. Ein **Änderungsprozess** senkt dieses Risiko, ohne Fortschritt zu blockieren. Ein guter Änderungsantrag nennt, was sich ändert, warum, wer betroffen ist, das Risiko, das Testergebnis, den geplanten Zeitpunkt und einen **Rückfallplan** (wie man zum vorherigen Zustand zurückkehrt). Routinemäßige Änderungen mit geringem Risiko können als Standardänderungen vorab genehmigt werden; ungewöhnliche oder riskante Änderungen werden vor der Genehmigung geprüft. Nach der Änderung prüfst du, ob sie gewirkt hat, und hältst das Ergebnis fest. Auch gute Prozesse scheitern, wenn Änderungen vorgenommen, aber nicht dokumentiert werden; dann hat die Störungsanalyse nichts, womit sie vergleichen kann.
 
-- die Änderung und ihren Zweck beschreiben;
-- **Risiko und Auswirkung bewerten** – wer und was ist betroffen?
-- auf der passenden Ebene **freigeben** (Standardänderungen können vorab freigegeben sein);
-- **planen und testen**, einschließlich eines **Rückfallplans**;
-- umsetzen und danach **prüfen**, ob es funktioniert hat.
+## Katalog, SLA und Serviceverantwortliche
 
-Risikoarme, häufige Änderungen können einen schlanken Weg gehen; riskante bekommen mehr Aufmerksamkeit.
+Ein **Servicekatalog** listet die angebotenen Services mit einfacher Beschreibung, Berechtigten und Bestellweg. So bestellen Nutzende Standardleistungen leicht, und „Sonderwünsche“ überlasten das Team nicht. Für jeden Service verlangt der Standard von Ontario eine **verantwortliche Person (Service Owner)** und ein Monitoring, das **benachrichtigt, wenn die Einhaltung eines Ziels gefährdet ist**, damit das Team handeln kann, bevor es zur Verletzung kommt. Berichte sollten Trends und Gründe für Nichteinhaltung zeigen, nicht nur eine Prozentzahl.
 
-## Servicekatalog und SLAs
+Sei vorsichtig mit den Zahlen. Wird ein Ziel nur eingehalten, weil Tickets pausiert, früh geschlossen oder umklassifiziert werden, sieht der Bericht gut aus, während die Nutzenden weiter leiden. Schau auf das Muster hinter einer Verletzung: ein überlastetes Team, ein wiederkehrender Fehler oder ein Ziel, das nie realistisch war. Der Ontario-Standard verlangt auch, dass die Ziele von der IT erfüllbar sind; eine unrealistische SLA erzeugt nur dauerhafte Verletzungen.
 
-Ein **Servicekatalog** beschreibt die Services der IT, den Weg zur Anfrage und die erwarteten Bereitstellungszeiten. Er verringert wiederkehrende Fragen und ermöglicht standardisierte Anfragen – oft als Self-Service.
+## Was Übersichtsarbeiten zur Forschung sagen
 
-**SLA-Berichte** zeigen, ob Zielwerte erreicht werden. Werden sie verfehlt, analysiere Muster: Welche Tageszeit? Welche Kategorien? Welche Teams? Vereinbare dann konkrete Verbesserungen. „Verbessere“ Berichte nie, indem du Zeitstempel oder Prioritäten anpasst – das zerstört Vertrauen.
+Zwei Literaturübersichten zeichnen ein ehrliches Bild der Einführung von ITSM. Iden und Eikebrokk (2013) fanden in ihrer Übersicht, dass der Erfolg von der Beteiligung des Top-Managements, von Kompetenz und Schulung sowie von Kommunikation und Kultur abhängt; typische Probleme waren fehlende Ressourcen und Widerstand in der Organisation. Serrano und Kolleg:innen (2021) werteten 47 Artikel aus, nannten 13 Vorteile und 10 Herausforderungen und berichten, dass Widerstand gegen Veränderung am häufigsten genannt wurde. Die Lehre für deinen Alltag: Werkzeuge sind der leichte Teil; das Erklären des *Warum*, Schulungen und sichtbar beteiligte Führungskräfte entscheiden, ob der Prozess gelebt wird.
 
-## Beispiel aus der Praxis
+## Beispiel
 
-Nach einem nächtlichen Update ist das CRM für alle langsam. Mia hat Bereitschaft und rollt das Update mithilfe des Rückfallplans zurück – nach 20 Minuten läuft der Service wieder, die Nutzenden sind informiert. Danach legt sie einen Problem-Datensatz an. Die Analyse findet einen fehlenden Datenbankindex; das korrigierte Update wird als geplante Änderung neu eingeplant, mit einem vorherigen Test auf dem Testsystem.
+Das CRM ist jeden Montag um 9:00 Uhr langsam. Drei Störungen gehen ein. Mia stellt den Service durch einen Neustart wieder her und informiert die Nutzenden. Weil es das dritte Mal ist, legt sie einen Problemdatensatz an, verknüpft die Störungen und bittet das Anwendungsteam um Untersuchung. Dieses findet einen geplanten Job; ihn zu verschieben erfordert eine Änderung. Mia schreibt den Änderungsantrag mit Testergebnis und Rückfallplan; er wird genehmigt und umgesetzt, und das Problem wird nach zwei ruhigen Montagen geschlossen.
 
 ## Das Wichtigste in Kürze
 
-- Incident-Management stellt den Service wieder her; Problem-Management beseitigt Ursachen.
-- Änderungen: bewerten, freigeben, mit Rückfallplan planen, umsetzen, prüfen.
-- Servicekataloge klären Erwartungen; SLA-Berichte treiben Verbesserungen.
+- Störung = Service wiederherstellen; Problem = Ursache beheben. Nicht vermischen.
+- Eine wiederkehrende Störung oder ein Workaround braucht einen Problemdatensatz.
+- Ein Änderungsantrag braucht Risiko, Test, Zeitpunkt und Rückfallplan.
+- Berichte sollen Trends und Gründe zeigen, nicht nur eine Prozentzahl; Ziele müssen erfüllbar sein.
+- Übersichtsarbeiten: Widerstand gegen Veränderung und fehlende Ressourcen sind häufige Herausforderungen.

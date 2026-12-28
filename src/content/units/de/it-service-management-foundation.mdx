@@ -4,37 +4,60 @@ competency: it-service-management
 level: foundation
 title: "Grundlagen des IT-Service-Managements: Services, Service Desk und SLAs"
 objectives:
-  - Erklären, was es heißt, IT als Services für Kundinnen und Kunden zu steuern.
-  - Incidents von Service Requests unterscheiden und die Rolle des Service Desks beschreiben.
-  - Typische Zielwerte in einem Service-Level-Agreement (SLA) nennen.
+  - "Erklären, was es heißt, IT als Services für Kundschaft zu steuern."
+  - "Störungen von Serviceanfragen unterscheiden und die Rolle des Service Desks beschreiben."
+  - "Beschreiben, wie eine SLA vereinbart, überwacht und überprüft wird, und typische Ziele nennen."
 minutes: 20
 resources:
+  - ontario-go-its-41-service-level-management
+  - utah-itil4-history-principles-practices
+  - uol-incident-management
   - wikipedia-de-it-service-management
   - wikipedia-de-service-level-agreement
+  - wikipedia-it-service-management
+  - wikipedia-service-level-agreement
   - wikipedia-incident-management-itsm
 status: ai-draft
 sources:
+  - title: "GO-ITS 41: Enterprise Service Level Management"
+    author: "Government of Ontario"
+    url: https://www.ontario.ca/page/go-its-41-enterprise-service-level-management
+    license: free-access
+    licenseUrl: https://www.ontario.ca/page/copyright-information-c-queens-printer-ontario
+    usage: cited
+  - title: "ITIL 4 history, guiding principles and best practices"
+    author: "University of Utah IT"
+    url: https://it.utah.edu/itil/itil4.php
+    license: free-access
+    licenseUrl: https://it.utah.edu/
+    usage: cited
+  - title: "Incident management (University of Oldenburg IT services)"
+    author: "Universität Oldenburg"
+    url: https://uol.de/itdienste/ueber-uns/it-service-management/incident-management
+    license: free-access
+    licenseUrl: https://uol.de/
+    usage: cited
+  - title: "ISO/IEC 20000-1:2018 (catalogue page)"
+    author: "ISO"
+    url: https://www.iso.org/standard/70636.html
+    license: free-access
+    licenseUrl: https://www.iso.org/terms-of-use
+    usage: cited
   - title: "IT service management"
-    author: Wikipedia contributors
+    author: "Wikipedia contributors"
     url: https://en.wikipedia.org/wiki/IT_service_management
     license: CC-BY-SA-4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
     usage: cited
-  - title: "Incident management (ITSM)"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Incident_management_(ITSM)
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
-    usage: cited
   - title: "Service-level agreement"
-    author: Wikipedia contributors
+    author: "Wikipedia contributors"
     url: https://en.wikipedia.org/wiki/Service-level_agreement
     license: CC-BY-SA-4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
     usage: cited
-  - title: "Service desk"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Service_desk
+  - title: "Incident management (ITSM)"
+    author: "Wikipedia contributors"
+    url: https://en.wikipedia.org/wiki/Incident_management_(ITSM)
     license: CC-BY-SA-4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
     usage: cited
@@ -42,42 +65,42 @@ sources:
 
 ## Warum das wichtig ist
 
-Nutzende interessieren sich nicht für Server oder Lizenzen – sie wollen arbeiten können: E-Mails schicken, die Kundendatenbank öffnen, an einer Videokonferenz teilnehmen. **IT-Service-Management (ITSM)** betrachtet IT aus diesem Blickwinkel. Es umfasst die Tätigkeiten, um **IT-Services** für Kundinnen und Kunden zu gestalten, bereitzustellen, zu betreiben und zu steuern – mit einem Prozessansatz, der sich an ihren Bedürfnissen und an kontinuierlicher Verbesserung orientiert.
+Nutzenden sind Server und Lizenzen egal. Sie wollen arbeiten können: E-Mails senden, die Kundendatenbank öffnen, an einem Videocall teilnehmen. **IT-Service-Management (ITSM)** betrachtet IT aus dieser Sicht: die Tätigkeiten, mit denen **IT-Services** für Kundschaft gestaltet, geliefert, betrieben und verbessert werden. Dafür gibt es sogar eine internationale Norm, ISO/IEC 20000-1, die Anforderungen an ein Service-Management-System festlegt.
 
-## Services statt nur Technik
+## Services, nicht nur Technik
 
-Ein **Service** stiftet Nutzen für Anwenderinnen und Anwender, zum Beispiel „E-Mail“, „Laptop-Arbeitsplatz“ oder „Zugang zum CRM“. Hinter jedem Service stehen Technik, Menschen und Prozesse. Das Denken in Services hilft der IT, die richtigen Fragen zu stellen: Wer nutzt das? Was wird gebraucht? Was passiert, wenn es ausfällt?
+Ein **Service** stiftet Nutzenden einen Wert, etwa „E-Mail“, „Laptop-Arbeitsplatz“ oder „Zugang zum CRM“. Hinter jedem Service stehen Technik, Menschen und Prozesse. In Services zu denken hilft der IT zu fragen: Wer nutzt das? Was braucht sie? Was passiert bei einem Ausfall?
 
-## Incidents und Service Requests
+## Störungen und Serviceanfragen
 
-Zwei Arten von Tickets erreichen die IT jeden Tag:
+Zwei Arten von Tickets erreichen die IT täglich:
 
-- Ein **Incident** (Störung) ist eine ungeplante Unterbrechung eines IT-Service oder eine Minderung seiner Qualität – die E-Mail ist ausgefallen, das VPN ist sehr langsam.
-- Ein **Service Request** (Serviceanfrage) ist eine geplante Routineanfrage – ein neuer Laptop, Zugriff auf einen gemeinsamen Ordner, ein zweiter Monitor.
+- Eine **Störung (Incident)** ist eine ungeplante Unterbrechung eines Services oder eine Minderung seiner Qualität: E-Mail ist ausgefallen, das VPN ist sehr langsam.
+- Eine **Serviceanfrage** ist eine Routineanfrage nach etwas Standardisiertem: ein neuer Laptop, Zugriff auf einen Ordner, ein zweiter Monitor.
 
-Die Unterscheidung ist wichtig: Störungen brauchen eine schnelle Wiederherstellung, Anfragen einen verlässlichen, oft standardisierten Ablauf.
+Störungen brauchen eine schnelle Wiederherstellung des Services; Anfragen brauchen einen verlässlichen, oft standardisierten Ablauf. Im Rahmenwerk ITIL 4 haben beide eine eigene Praxis, neben der Praxis **Service Desk** (laut einer Übersicht der University of Utah). Es gelten die Definitionen deiner Organisation; die IT-Dienste der Universität Oldenburg veröffentlichen zum Beispiel ihre.
 
 ## Der Service Desk
 
-Der **Service Desk** ist die zentrale Anlaufstelle zwischen Nutzenden und IT. Er erfasst Störungen und Anfragen, leitet sie an das richtige Team weiter, verfolgt sie und hält die Nutzenden auf dem Laufenden. Ein guter Service Desk ist erreichbar, freundlich und transparent darüber, was als Nächstes passiert.
+Der **Service Desk** ist die zentrale Anlaufstelle zwischen Nutzenden und IT. Er erfasst Störungen und Anfragen, leitet sie an das richtige Team, verfolgt sie nach und hält die Nutzenden auf dem Laufenden. Ein guter Service Desk ist erreichbar, freundlich und transparent darüber, wie es weitergeht.
 
-## Service-Level-Agreements
+## Service-Level-Vereinbarungen
 
-Ein **Service-Level-Agreement (SLA)** ist eine Vereinbarung zwischen einem Serviceanbieter und seinen Kundinnen und Kunden über messbare Servicezielwerte, zum Beispiel:
+Eine **Service-Level-Vereinbarung (SLA)** ist eine Vereinbarung zwischen Anbieter und Kundschaft über Serviceziele. Der Standard der Regierung von Ontario zum Service-Level-Management beschreibt den Prozess als Aushandeln, Vereinbaren und Dokumentieren von IT-Zielen mit Vertretungen des Fachbereichs, danach Überwachen und Berichten gegen diese Ziele und regelmäßiges Überprüfen der Vereinbarungen. Er verlangt außerdem, dass Vereinbarungen in einer Sprache verfasst sind, die die Empfangenden verstehen, und dass die Ziele von der IT tatsächlich erfüllbar sind. Typische Ziele:
 
-- **Verfügbarkeit** eines Service, etwa während der Geschäftszeiten;
-- **Reaktionszeit** – wie schnell die Bearbeitung eines Tickets beginnt;
-- **Lösungszeit** – bis wann eine Störung behoben sein muss.
+- **Verfügbarkeit** eines Services, zum Beispiel zu Geschäftszeiten;
+- **Reaktionszeit:** wie schnell die Arbeit an einem Ticket beginnt;
+- **Lösungszeit:** bis wann eine Störung behoben sein muss.
 
-SLAs machen Erwartungen auf beiden Seiten klar und bilden die Grundlage für Berichte.
+Eine SLA macht Erwartungen auf beiden Seiten klar und liefert eine Grundlage für Berichte.
 
-## Beispiel aus der Praxis
+## Beispiel
 
-Am Montagmorgen erhält Leon am Service Desk zwei Tickets: „Drucken geht nicht – ganze Etage betroffen“ und „Brauche ein Headset für meine neue Kollegin“. Das erste erfasst er als Incident mit hoher Priorität und informiert die Etage, dass das Team daran arbeitet. Das zweite wird ein Standard-Service-Request, der innerhalb der vereinbarten drei Arbeitstage erfüllt wird.
+Am Montagmorgen erhält Leon am Service Desk zwei Tickets: „Kann nicht drucken, ganze Etage betroffen“ und „Brauche ein Headset für meinen neuen Kollegen“. Das erste erfasst er als Störung mit hoher Priorität und sagt der Etage, dass das Team daran arbeitet. Das zweite wird eine Standard-Serviceanfrage, die innerhalb der vereinbarten drei Arbeitstage erfüllt wird.
 
 ## Das Wichtigste in Kürze
 
-- ITSM steuert IT als Services, ausgerichtet an den Bedürfnissen der Kundschaft.
-- Incident = ungeplante Störung; Service Request = geplante Routineanfrage.
+- ITSM steuert IT als Services, ausgerichtet an dem, was Nutzende brauchen.
+- Störung = ungeplante Unterbrechung; Serviceanfrage = Routineanfrage nach etwas Standardisiertem.
 - Der Service Desk ist die zentrale Anlaufstelle und hält Nutzende informiert.
-- SLAs legen messbare Ziele wie Verfügbarkeit, Reaktions- und Lösungszeit fest.
+- Eine SLA wird ausgehandelt, dokumentiert, überwacht, berichtet und überprüft; ihre Ziele müssen erfüllbar sein.
