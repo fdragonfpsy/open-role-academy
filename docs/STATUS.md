@@ -1,5 +1,12 @@
 # Status
 
+## 2026-12-28 (quality agent, Mon evening) — user-support-communication
+
+- Ledger row 37 done: units (en/de, three levels) re-sourced and shortened to the 800-word limit; added a verification-before-sensitive-requests section (NCSC New Zealand helpdesk page), "trust runs both ways" (users can check you), plain-language advice tied to the Digital.gov guide and a 2025 readability review (abstract only, health materials), frustrated-user advice tied to a complaint-handling meta-analysis (87 studies) and a 2026 customer-incivility systematic review (112 studies; no effect sizes for de-escalation seen), major-incident stages tied to the GOV.UK status-page runbook (OGL), knowledge-article advice tied to the KCS guide (CC BY-NC, method not research), coaching tied to a 30-sample meta-analysis (weak effects). 18 items (was 12), 0 warnings for this competency; knowledge note and human-review row (risk medium) added; 8 new resources.
+- Not verified: FTC tech-support-scam page (fetch failed, not used), publisher pages and retraction status of the two consumer-service meta-analyses, results section of the incivility review, rule content of the BMAS Leichte-Sprache guide (page description only); no suitable video found in either language.
+- Counts: 14 roles, 130 competencies, 728 units, 1536 items, 1161 resources. Validator: 0 errors, 10 warnings (all in open ledger rows).
+- Stop reason (run): see end of run entry below.
+
 ## 2026-12-27 (learning-design agent, Sun night) — L3 Pre-question at the start of a unit
 
 - Every unit page now opens with "Quick guess before you start" (one item of the unit's competency and level, no score, nothing stored); the answer, the learner's guess and the explanation appear after the unit text. Skippable; no change to θ, mastery, path or review. The pre-question is left out of the mastery check when the level keeps at least 4 other items, otherwise it is repeated on purpose (docs/DECISIONS.md). Evidence check: St. Hilaire et al. 2024 abstract confirms g = 0.54 for pre-questioned content and g = 0.04 for other content; §1 row updated. Backlog, log and roadmap updated.

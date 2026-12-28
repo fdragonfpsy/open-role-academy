@@ -1,290 +1,434 @@
 competency: user-support-communication
 items:
-  - id: usc-f-open-question
-    level: foundation
-    difficulty: 880
-    type: single
-    stem:
-      en: "A user says: \"My program is broken.\" Which first question best encourages them to describe what happens?"
-      de: "Eine Nutzerin sagt: „Mein Programm ist kaputt.“ Welche erste Frage regt sie am besten an, zu beschreiben, was passiert?"
-    options:
-      - en: "\"What were you trying to do when the problem appeared?\""
-        de: "„Was wolltest du tun, als das Problem auftrat?“"
-        correct: true
-      - en: "\"Did you restart it?\""
-        de: "„Hast du es neu gestartet?“"
-        correct: false
-      - en: "\"Why did you click on something you should not have?\""
-        de: "„Warum hast du auf etwas geklickt, auf das du nicht hättest klicken sollen?“"
-        correct: false
-      - en: "\"Is it the program or the computer, and which version is it, and since when?\""
-        de: "„Liegt es am Programm oder am Computer, welche Version ist es und seit wann?“"
-        correct: false
-    explanation:
-      en: "An open question invites the user to tell what happened in their own words and often reveals details you would not have asked about. A yes/no question closes the conversation, a blaming question puts the user on the defensive, and a stack of questions usually gets only one answer."
-      de: "Eine offene Frage lädt dazu ein, in eigenen Worten zu erzählen, und liefert oft Details, nach denen du nicht gefragt hättest. Eine Ja/Nein-Frage beendet das Gespräch, eine vorwurfsvolle Frage setzt die Person in die Defensive, und mehrere Fragen auf einmal bekommen meist nur eine Antwort."
-    source: https://en.wikipedia.org/wiki/Active_listening
-  - id: usc-f-plain-language
-    level: foundation
-    difficulty: 920
-    type: single
-    stem:
-      en: "Which instruction is best written in plain language for a non-technical user?"
-      de: "Welche Anweisung ist für Nutzende ohne technischen Hintergrund am besten in einfacher Sprache geschrieben?"
-    options:
-      - en: "\"1. Click the Wi-Fi symbol at the bottom right. 2. Choose \"Office\". 3. Type your usual password.\""
-        de: "„1. Klicke unten rechts auf das WLAN-Symbol. 2. Wähle „Office“. 3. Gib dein gewohntes Passwort ein.“"
-        correct: true
-      - en: "\"Re-authenticate against the wireless infrastructure using your domain credentials and the corporate certificate.\""
-        de: "„Authentifiziere dich erneut an der WLAN-Infrastruktur mit deinen Domänenanmeldedaten und dem Unternehmenszertifikat.“"
-        correct: false
-      - en: "\"Wi-Fi problems usually come from choosing the wrong network, so please check the network name more carefully next time.\""
-        de: "„WLAN-Probleme entstehen meist durch die Wahl des falschen Netzwerks, also achte beim nächsten Mal genauer auf den Netzwerknamen.“"
-        correct: false
-      - en: "\"Open the network settings, look for the usual Wi-Fi option and enter whatever the company password is these days.\""
-        de: "„Öffne die Netzwerkeinstellungen, suche die übliche WLAN-Option und gib das Firmenpasswort ein, das gerade gilt.“"
-        correct: false
-    explanation:
-      en: "Plain language uses the user's words, one action per numbered step, and no blame. The jargon version is hard to follow, the blaming version offers no help, and the vague version cannot be acted on."
-      de: "Einfache Sprache nutzt die Wörter der Nutzenden, eine Handlung pro nummeriertem Schritt und keine Schuldzuweisung. Die Jargon-Version ist schwer zu befolgen, die vorwurfsvolle hilft nicht, und die vage Version lässt sich nicht umsetzen."
-    source: https://en.wikipedia.org/wiki/Plain_language
-  - id: usc-f-ticket-update
-    level: foundation
-    difficulty: 980
-    type: multi
-    stem:
-      en: "Which elements belong in a good ticket update to a user?"
-      de: "Welche Elemente gehören in ein gutes Ticket-Update an Nutzende?"
-    options:
-      - en: "What you found or did so far"
-        de: "Was du bisher herausgefunden oder getan hast"
-        correct: true
-      - en: "What it means for the user, for example whether they can keep working"
-        de: "Was es für die Person bedeutet, zum Beispiel ob sie weiterarbeiten kann"
-        correct: true
-      - en: "The next step and an honest time frame"
-        de: "Der nächste Schritt und ein ehrlicher Zeitrahmen"
-        correct: true
-      - en: "Raw system output pasted without explanation"
-        de: "Rohe Systemausgaben ohne Erklärung"
-        correct: false
-    explanation:
-      en: "A good update says where things stand, what it means for the user and what happens next and when. Pasted system output without explanation is hard for most users to understand."
-      de: "Ein gutes Update sagt, wo es steht, was es für die Person bedeutet und wie es wann weitergeht. Eingefügte Systemausgaben ohne Erklärung sind für die meisten Nutzenden schwer verständlich."
-    source: https://en.wikipedia.org/wiki/Customer_support
-  - id: usc-f-restate
-    level: foundation
-    difficulty: 1030
-    type: single
-    stem:
-      en: "A user explains a long, confusing problem. What is the most helpful next step before you start working on it?"
-      de: "Eine Nutzerin schildert ein langes, verworrenes Problem. Was ist der hilfreichste nächste Schritt, bevor du mit der Arbeit beginnst?"
-    options:
-      - en: "Restate the problem in your own words and ask whether you understood it correctly"
-        de: "Das Problem mit eigenen Worten wiedergeben und nachfragen, ob du es richtig verstanden hast"
-        correct: true
-      - en: "Start fixing the first thing that comes to mind while the user keeps explaining, to save everyone's time"
-        de: "Sofort mit dem beginnen, was dir als Erstes einfällt, während die Person weiter erklärt, um allen Zeit zu sparen"
-        correct: false
-      - en: "Ask the user to write everything down again in a shorter form and to send it as a new ticket"
-        de: "Die Person bitten, alles in kürzerer Form noch einmal aufzuschreiben und als neues Ticket zu senden"
-        correct: false
-      - en: "Record the user's wording unchanged in the ticket and pass it on to a specialist team without asking"
-        de: "Den Wortlaut der Person unverändert im Ticket festhalten und ohne Nachfrage an ein Fachteam weitergeben"
-        correct: false
-    explanation:
-      en: "Restating is a core technique of active listening. It shows that you listened and lets the user correct misunderstandings early, before time is spent on the wrong problem."
-      de: "Das Wiedergeben mit eigenen Worten ist eine Kerntechnik des aktiven Zuhörens. Es zeigt, dass du zugehört hast, und lässt Missverständnisse früh korrigieren, bevor Zeit mit dem falschen Problem verloren geht."
-    source: https://en.wikipedia.org/wiki/Active_listening
-  - id: usc-p-remote-consent
-    level: practitioner
-    difficulty: 1180
-    type: single
-    stem:
-      en: "Before you connect to a user's computer with remote desktop software, what should you do?"
-      de: "Was solltest du tun, bevor du dich per Fernwartungssoftware mit dem Computer einer Nutzerin verbindest?"
-    options:
-      - en: "Ask for consent, say what you will do and ask the user to close private content"
-        de: "Um Zustimmung bitten, sagen, was du tun wirst, und die Person bitten, private Inhalte zu schließen"
-        correct: true
-      - en: "Connect right away to save time, since opening the ticket already counts as permission for every action"
-        de: "Sofort verbinden, um Zeit zu sparen, da das Öffnen des Tickets bereits als Erlaubnis für jede Handlung gilt"
-        correct: false
-      - en: "Connect silently while the user is away from the desk, so that nothing interrupts their work or yours"
-        de: "Still verbinden, während die Person nicht am Platz ist, damit weder ihre noch deine Arbeit unterbrochen wird"
-        correct: false
-      - en: "Ask the user to share their password so you can sign in as them and test things exactly as they see them"
-        de: "Die Person um ihr Passwort bitten, um sich als sie anzumelden und Dinge genau so zu testen, wie sie sie sieht"
-        correct: false
-    explanation:
-      en: "Remote access shows you everything on the screen, so it depends on trust. Ask permission, announce what you will do and give the user the chance to close confidential content. Never ask for or use a user's password."
-      de: "Fernzugriff zeigt dir alles auf dem Bildschirm und beruht deshalb auf Vertrauen. Hole Zustimmung ein, kündige an, was du tun wirst, und gib der Person die Möglichkeit, vertrauliche Inhalte zu schließen. Frage nie nach dem Passwort einer Person und nutze es nie."
-    source: https://en.wikipedia.org/wiki/Remote_desktop_software
-  - id: usc-p-phone-steps
-    level: practitioner
-    difficulty: 1220
-    type: single
-    stem:
-      en: "You guide a user by phone through a settings dialog. Which approach works best?"
-      de: "Du leitest eine Nutzerin am Telefon durch einen Einstellungsdialog. Welches Vorgehen funktioniert am besten?"
-    options:
-      - en: "Give one step at a time, name things as they appear on the user's screen and confirm each result"
-        de: "Einen Schritt nach dem anderen geben, Dinge so benennen, wie sie auf dem Bildschirm erscheinen, und jedes Ergebnis bestätigen lassen"
-        correct: true
-      - en: "Read out all ten steps at once so that the call is short and the user can work through them alone"
-        de: "Alle zehn Schritte auf einmal vorlesen, damit der Anruf kurz bleibt und die Person sie allein abarbeiten kann"
-        correct: false
-      - en: "Use the internal names of the menus, since these are the correct ones and avoid any later confusion"
-        de: "Die internen Menübezeichnungen verwenden, da sie die korrekten sind und späteren Verwechslungen vorbeugen"
-        correct: false
-      - en: "Stay silent while the user searches, so as not to distract them, and wait until they say they are done"
-        de: "Schweigen, während die Person sucht, um sie nicht abzulenken, und warten, bis sie sagt, dass sie fertig ist"
-        correct: false
-    explanation:
-      en: "One step at a time with confirmation keeps you and the user looking at the same thing and catches misunderstandings immediately. Using the words on the user's screen avoids confusion."
-      de: "Ein Schritt nach dem anderen mit Rückmeldung sorgt dafür, dass ihr auf dasselbe schaut, und deckt Missverständnisse sofort auf. Die Wörter vom Bildschirm der Person zu nutzen, vermeidet Verwirrung."
-    source: https://en.wikipedia.org/wiki/Remote_desktop_software
-  - id: usc-p-expectations
-    level: practitioner
-    difficulty: 1280
-    type: multi
-    stem:
-      en: "A user asks when their problem will be solved, and you are not sure. Which responses manage expectations well?"
-      de: "Ein Nutzer fragt, wann sein Problem gelöst ist, und du bist unsicher. Welche Antworten steuern die Erwartungen gut?"
-    options:
-      - en: "\"I do not know yet. I will update you by 3 pm at the latest.\""
-        de: "„Das weiß ich noch nicht. Ich melde mich spätestens um 15 Uhr bei dir.“"
-        correct: true
-      - en: "Naming a workaround the user can use in the meantime"
-        de: "Eine Übergangslösung nennen, die der Nutzer in der Zwischenzeit verwenden kann"
-        correct: true
-      - en: "\"It will be done in an hour\", although you have no basis for that"
-        de: "„In einer Stunde ist es erledigt“, obwohl du dafür keine Grundlage hast"
-        correct: false
-      - en: "Saying nothing until you have the solution"
-        de: "Nichts sagen, bis du die Lösung hast"
-        correct: false
-    explanation:
-      en: "Honest uncertainty combined with a named next contact time and a workaround gives the user something to plan with. An unfounded promise that is then missed damages trust more than an honest \"not yet known\", and silence leaves the user guessing."
-      de: "Ehrliche Unsicherheit zusammen mit einem genannten nächsten Kontaktzeitpunkt und einer Übergangslösung gibt dem Nutzer etwas zum Planen. Eine unbegründete Zusage, die dann verfehlt wird, schadet dem Vertrauen mehr als ein ehrliches „noch nicht bekannt“, und Schweigen lässt den Nutzer rätseln."
-    source: https://en.wikipedia.org/wiki/Customer_support
-  - id: usc-p-frustrated
-    level: practitioner
-    difficulty: 1330
-    type: single
-    stem:
-      en: "A user is shouting that IT is useless because the VPN failed before an important meeting. What is the best first response?"
-      de: "Eine Nutzerin schimpft, die IT sei nutzlos, weil das VPN vor einem wichtigen Termin ausgefallen ist. Was ist die beste erste Reaktion?"
-    options:
-      - en: "Let them finish, acknowledge the impact (\"stressful before a meeting\") and say what you will do now"
-        de: "Sie ausreden lassen, die Auswirkung anerkennen („stressig vor einem Termin“) und sagen, was du jetzt tust"
-        correct: true
-      - en: "Explain that the VPN is not your team's responsibility and the user should have reported it earlier"
-        de: "Erklären, dass das VPN nicht in der Verantwortung deines Teams liegt und die Person es früher hätte melden sollen"
-        correct: false
-      - en: "Match their tone and volume firmly, so that they realise you take the matter as seriously as they do"
-        de: "Ihren Ton und ihre Lautstärke bestimmt aufgreifen, damit die Person merkt, dass du die Sache genauso ernst nimmst"
-        correct: false
-      - en: "End the call politely and ask the user to call back when calm, since nothing can be solved in this mood"
-        de: "Das Gespräch höflich beenden und bitten, später ruhiger anzurufen, da sich in dieser Stimmung nichts lösen lässt"
-        correct: false
-    explanation:
-      en: "Upset people usually react to the situation, not to you. Listening, acknowledging the effect and moving to a concrete action de-escalates. Arguing about blame or matching the volume escalates; ending the call is only appropriate if the person becomes abusive and your policy says so."
-      de: "Aufgebrachte Menschen reagieren meist auf die Situation, nicht auf dich. Zuhören, die Auswirkung anerkennen und zu einer konkreten Handlung wechseln, deeskaliert. Streit über Schuld oder gleiche Lautstärke eskaliert; das Gespräch zu beenden ist nur angemessen, wenn die Person beleidigend wird und eure Richtlinie das vorsieht."
-    source: https://en.wikipedia.org/wiki/Conflict_resolution
-  - id: usc-a-escalation
-    level: advanced
-    difficulty: 1520
-    type: multi
-    stem:
-      en: "You escalate a ticket to second-level support. Which items make the hand-over effective?"
-      de: "Du eskalierst ein Ticket an den Second-Level-Support. Welche Angaben machen die Übergabe wirksam?"
-    options:
-      - en: "A short summary of who is affected and what they cannot do"
-        de: "Eine kurze Zusammenfassung, wer betroffen ist und was nicht möglich ist"
-        correct: true
-      - en: "What was tried, with times and results, including what did not help"
-        de: "Was versucht wurde, mit Zeiten und Ergebnissen, auch was nicht geholfen hat"
-        correct: true
-      - en: "What the user has already been told"
-        de: "Was den Nutzenden bereits gesagt wurde"
-        correct: true
-      - en: "Only the words \"please take over\""
-        de: "Nur die Worte „bitte übernehmen“"
-        correct: false
-    explanation:
-      en: "The next person should be able to continue without asking the user again. A summary, the steps already taken and the messages already sent make that possible; a bare request forces them to start over."
-      de: "Die nächste Person soll weiterarbeiten können, ohne die Nutzenden erneut zu fragen. Eine Zusammenfassung, die bisherigen Schritte und die bereits gesendeten Nachrichten ermöglichen das; eine bloße Bitte zwingt zum Neustart."
-    source: https://en.wikipedia.org/wiki/Incident_management_(ITSM)
-  - id: usc-a-major-incident
-    level: advanced
-    difficulty: 1570
-    type: single
-    stem:
-      en: "Email is down company-wide and the cause is still unknown. Which communication approach is best?"
-      de: "Die E-Mail ist unternehmensweit ausgefallen und die Ursache ist noch unbekannt. Welcher Kommunikationsansatz ist am besten?"
-    options:
-      - en: "Send an early message (\"we are aware and investigating\"), announce the next update time and keep to it"
-        de: "Früh eine Meldung senden („wir wissen Bescheid und untersuchen“), den Zeitpunkt des nächsten Updates nennen und ihn einhalten"
-        correct: true
-      - en: "Wait until the cause is confirmed so that you only ever share facts and avoid having to correct a message later"
-        de: "Warten, bis die Ursache bestätigt ist, damit nur Fakten weitergegeben werden und keine Meldung später korrigiert werden muss"
-        correct: false
-      - en: "Name the probable culprit early so that people know where to direct their questions and who should fix it"
-        de: "Den wahrscheinlichen Verursacher früh nennen, damit klar ist, wohin sich Fragen richten und wer es beheben soll"
-        correct: false
-      - en: "Let each service desk agent answer in their own words, so that every user gets a personal and flexible reply"
-        de: "Jede Servicekraft in eigenen Worten antworten lassen, damit alle Nutzenden eine persönliche und flexible Antwort erhalten"
-        correct: false
-    explanation:
-      en: "An early acknowledgement and a fixed update cadence reduce the flood of individual enquiries. Waiting for certainty leaves users uninformed, speculation about causes or blame can be wrong and harmful, and a single source of truth keeps answers consistent."
-      de: "Eine frühe Bestätigung und ein fester Update-Takt verringern die Flut an Einzelanfragen. Auf Gewissheit zu warten lässt Nutzende uninformiert, Spekulationen über Ursachen oder Schuld können falsch und schädlich sein, und eine einzige verlässliche Quelle hält die Antworten einheitlich."
-    source: https://en.wikipedia.org/wiki/Incident_management_(ITSM)
-  - id: usc-a-knowledge-article
-    level: advanced
-    difficulty: 1530
-    type: single
-    stem:
-      en: "Which practice keeps a knowledge base article useful over time?"
-      de: "Welche Praxis hält einen Wissensartikel langfristig nützlich?"
-    options:
-      - en: "Assign an owner and a review date, and write it from the user's symptom and search words"
-        de: "Eine verantwortliche Person und ein Prüfdatum festlegen und den Artikel aus Symptomen und Suchbegriffen der Nutzenden schreiben"
-        correct: true
-      - en: "Write it once in precise technical terms, then lock it so that nobody can introduce errors later"
-        de: "Ihn einmal in präzisen Fachbegriffen schreiben und dann sperren, damit später niemand Fehler einbringen kann"
-        correct: false
-      - en: "Title it with the internal root cause, so that the expert who needs it can find the exact fault quickly"
-        de: "Ihn mit der internen Grundursache betiteln, damit die Fachperson den genauen Fehler schnell findet"
-        correct: false
-      - en: "Keep every old version visible next to the current one, so that users can compare what changed over time"
-        de: "Jede alte Version neben der aktuellen sichtbar lassen, damit Nutzende vergleichen können, was sich geändert hat"
-        correct: false
-    explanation:
-      en: "Users search by what they see, not by the internal cause. Articles go stale when systems change, so an owner and a review date keep them current. Outdated versions left visible mislead readers."
-      de: "Nutzende suchen nach dem, was sie sehen, nicht nach der internen Ursache. Artikel veralten, wenn sich Systeme ändern; eine verantwortliche Person und ein Prüfdatum halten sie aktuell. Sichtbar gelassene veraltete Versionen führen Lesende in die Irre."
-    source: https://en.wikipedia.org/wiki/Knowledge_base
-  - id: usc-a-feedback
-    level: advanced
-    difficulty: 1610
-    type: single
-    stem:
-      en: "Survey comments show that many users \"did not know where to look for news\" during outages. What is the best response from a feedback-loop perspective?"
-      de: "Umfragekommentare zeigen, dass viele Nutzende bei Störungen „nicht wussten, wo sie Neuigkeiten finden“. Was ist aus Sicht einer Feedback-Schleife die beste Reaktion?"
-    options:
-      - en: "Change one thing, such as linking the status page from the sign-in page, and check whether comments improve"
-        de: "Eine Sache ändern, etwa die Statusseite von der Anmeldeseite aus verlinken, und prüfen, ob sich die Kommentare verbessern"
-        correct: true
-      - en: "Ignore it for now, because free-text comments are anecdotal and not measurable, and wait for the next survey score"
-        de: "Vorerst ignorieren, da Freitextkommentare anekdotisch und nicht messbar sind, und den nächsten Umfragewert abwarten"
-        correct: false
-      - en: "Find out which agents the users mean and give them a warning, since the missing information is their failure"
-        de: "Herausfinden, welche Servicekräfte gemeint sind, und sie verwarnen, da die fehlende Information ihr Versäumnis ist"
-        correct: false
-      - en: "Send a long all-staff email explaining where outage news is posted, once, and consider the matter closed"
-        de: "Einmalig eine lange E-Mail an alle senden, die erklärt, wo Störungsmeldungen stehen, und die Sache als erledigt betrachten"
-        correct: false
-    explanation:
-      en: "A feedback loop turns a pattern in comments into a targeted change and then checks the effect. Blaming individuals ignores the systemic gap, and a one-off email without follow-up does not show whether anything improved."
-      de: "Eine Feedback-Schleife macht aus einem Muster in Kommentaren eine gezielte Änderung und prüft danach die Wirkung. Einzelne zu beschuldigen übersieht die systemische Lücke, und eine einmalige Mail ohne Nachverfolgung zeigt nicht, ob sich etwas verbessert hat."
-    source: https://en.wikipedia.org/wiki/Customer_support
+- id: usc-f-open-question
+  level: foundation
+  difficulty: 880
+  type: single
+  stem:
+    en: 'A user says: "My program is broken." Which first question best encourages them to describe what happens?'
+    de: 'Eine Nutzerin sagt: „Mein Programm ist kaputt.“ Welche erste Frage regt sie am besten an, zu beschreiben, was passiert?'
+  options:
+  - en: '"Have you already restarted the program and the computer?"'
+    de: „Hast du das Programm und den Rechner schon neu gestartet?“
+    correct: false
+  - en: '"Which version of the program is it, and which operating system do you use?"'
+    de: „Welche Version des Programms ist es, und welches Betriebssystem nutzt du?“
+    correct: false
+  - en: '"What were you trying to do when the problem appeared?"'
+    de: „Was wolltest du tun, als das Problem auftrat?“
+    correct: true
+  - en: '"Did it work for you before, and since when has it been like this?"'
+    de: „Hat es bei dir früher funktioniert, und seit wann ist es so?“
+    correct: false
+  explanation:
+    en: An open question invites the user to tell what happened in their own words and often reveals details you would not have asked about. The restart question and the version question are closed or technical and can come later; the last one stacks two questions, and a stack usually gets only one answer.
+    de: Eine offene Frage lädt dazu ein, in eigenen Worten zu erzählen, und liefert oft Details, nach denen du nicht gefragt hättest. Die Neustart- und die Versionsfrage sind geschlossen oder technisch und können später kommen; die letzte bündelt zwei Fragen, und auf ein Bündel kommt meist nur eine Antwort.
+  source: https://en.wikipedia.org/wiki/Active_listening
+- id: usc-f-plain-language
+  level: foundation
+  difficulty: 920
+  type: single
+  stem:
+    en: You write instructions for connecting to the office Wi-Fi for colleagues who are not technical. Which version follows plain-language advice best?
+    de: Du schreibst Kolleginnen und Kollegen ohne technischen Hintergrund eine Anleitung zum Verbinden mit dem Büro-WLAN. Welche Version folgt den Regeln für einfache Sprache am besten?
+  options:
+  - en: '"Please re-authenticate to the wireless network with your domain account and the installed certificate."'
+    de: „Bitte authentifiziere dich erneut am drahtlosen Netzwerk mit deinem Domänenkonto und dem installierten Zertifikat.“
+    correct: false
+  - en: '"1. Click the Wi-Fi symbol at the bottom right. 2. Choose Office. 3. Type your usual password."'
+    de: „1. Klicke unten rechts auf das WLAN-Symbol. 2. Wähle Office. 3. Gib dein gewohntes Passwort ein.“
+    correct: true
+  - en: '"Many Wi-Fi problems come from choosing the wrong network, so please read the network name carefully next time."'
+    de: „Viele WLAN-Probleme entstehen durch die Wahl des falschen Netzwerks, lies den Netzwerknamen also beim nächsten Mal sorgfältig.“
+    correct: false
+  - en: '"Open the network settings, find the wireless option and connect to the office network with the right credentials."'
+    de: „Öffne die Netzwerkeinstellungen, suche die Funkoption und verbinde dich mit den richtigen Zugangsdaten mit dem Büronetz.“
+    correct: false
+  explanation:
+    en: Plain-language guidance asks for simple, clear words and one action per step; numbered steps in the user's own words do that. The first version is jargon, the third assigns blame and gives no steps, and the fourth uses several names for the same thing ("wireless option", "office network") and does not say which button to click.
+    de: Leitfäden für einfache Sprache verlangen einfache, klare Wörter und eine Handlung pro Schritt; nummerierte Schritte in den Wörtern der Nutzenden leisten das. Die erste Version ist Fachjargon, die dritte weist Schuld zu und nennt keine Schritte, und die vierte benutzt mehrere Namen für dieselbe Sache („Funkoption“, „Büronetz“) und sagt nicht, worauf man klicken soll.
+  source: https://digital.gov/guides/plain-language/principles/short-simple
+- id: usc-f-ticket-update
+  level: foundation
+  difficulty: 980
+  type: multi
+  stem:
+    en: You finished repairing a colleague's printer connection and now write the ticket update. Which elements belong in it?
+    de: Du hast die Druckerverbindung einer Kollegin repariert und schreibst nun das Ticket-Update. Welche Elemente gehören hinein?
+  options:
+  - en: What you found or did, in a sentence or two
+    de: Was du herausgefunden oder getan hast, in ein bis zwei Sätzen
+    correct: true
+  - en: What it means for the colleague, for example that she can print again
+    de: Was es für die Kollegin bedeutet, zum Beispiel dass sie wieder drucken kann
+    correct: true
+  - en: What happens next and when, for example a check on Friday
+    de: Wie es weitergeht und wann, zum Beispiel eine Kontrolle am Freitag
+    correct: true
+  - en: The full driver log as it came from the system, without explanation
+    de: Das vollständige Treiberprotokoll, so wie es vom System kam, ohne Erklärung
+    correct: false
+  explanation:
+    en: A good update says where things stand, what it means for the user and what happens next and when. Raw system output without explanation is hard for most users to read, so it belongs in the internal notes, if anywhere.
+    de: Ein gutes Update sagt, wo es steht, was es für die Person bedeutet und wie es wann weitergeht. Rohe Systemausgaben ohne Erklärung sind für die meisten Nutzenden schwer zu lesen und gehören, wenn überhaupt, in die internen Notizen.
+  source: https://en.wikipedia.org/wiki/Customer_support
+- id: usc-f-restate
+  level: foundation
+  difficulty: 1030
+  type: single
+  stem:
+    en: A user explains a long, confusing problem over several minutes, jumping between topics. What is the most helpful next step before you start working on it?
+    de: Eine Nutzerin schildert ihr Problem mehrere Minuten lang lang und verworren und springt zwischen Themen. Was hilft als Nächstes am meisten, bevor du mit der Arbeit beginnst?
+  options:
+  - en: Start with the first fix that comes to mind and see whether it helps
+    de: Mit der ersten Lösung beginnen, die dir einfällt, und schauen, ob sie hilft
+    correct: false
+  - en: Ask the user to write everything down again in a ticket form
+    de: Die Nutzerin bitten, alles noch einmal in einem Ticketformular aufzuschreiben
+    correct: false
+  - en: Say which parts of the story are probably not relevant and skip them so that you save time
+    de: Sagen, welche Teile der Geschichte vermutlich nicht wichtig sind, und sie überspringen, damit du Zeit sparst
+    correct: false
+  - en: Sum up in your own words what you understood and ask whether that is right
+    de: In eigenen Worten zusammenfassen, was du verstanden hast, und fragen, ob das stimmt
+    correct: true
+  explanation:
+    en: 'Restating the problem in your own words is a core part of active listening: it shows that you listened and lets the user correct misunderstandings before you spend time on the wrong thing. Starting right away risks fixing the wrong problem, and the other two make the user repeat or feel dismissed.'
+    de: 'Das Problem mit eigenen Worten zusammenzufassen ist ein Kern des aktiven Zuhörens: Es zeigt, dass du zugehört hast, und lässt Missverständnisse klären, bevor du Zeit an das Falsche verschwendest. Sofort loszulegen riskiert, das falsche Problem zu lösen, und die beiden anderen Wege lassen die Person alles wiederholen oder sich abgetan fühlen.'
+  source: https://en.wikipedia.org/wiki/Active_listening
+- id: usc-f-verify-reset
+  level: foundation
+  difficulty: 1000
+  type: single
+  stem:
+    en: A caller says she is head of sales, locked out, has a client meeting in ten minutes and wants her password and second factor reset right now. Your team has a verification procedure. What do you do?
+    de: Eine Anruferin sagt, sie leite den Vertrieb, sei ausgesperrt, habe in zehn Minuten einen Kundentermin und wolle sofort ihr Passwort und ihren zweiten Faktor zurückgesetzt haben. Dein Team hat ein Prüfverfahren. Was tust du?
+  options:
+  - en: Do the reset now because of the time pressure and verify afterwards, once the meeting is over and things have calmed down
+    de: Das Zurücksetzen wegen des Zeitdrucks sofort erledigen und später prüfen, wenn der Termin vorbei ist und sich die Lage beruhigt hat
+    correct: false
+  - en: Reset only the password and leave the second factor as it is, as a compromise
+    de: Nur das Passwort zurücksetzen und den zweiten Faktor unverändert lassen, als Kompromiss
+    correct: false
+  - en: Ask her to read out her old password so that you can be sure who she is
+    de: Sie bitten, ihr altes Passwort vorzulesen, damit du sicher bist, wer sie ist
+    correct: false
+  - en: Say that you need to complete the usual verification first and name the fastest allowed route if she cannot pass it
+    de: Sagen, dass du zuerst die übliche Prüfung abschließen musst, und den schnellsten erlaubten Weg nennen, falls sie sie nicht besteht
+    correct: true
+  explanation:
+    en: Urgency, authority and sympathy are the pretexts that national cyber security centres list for phone attacks on helpdesks, and their advice is clear criteria for what a caller must show plus a defined path for those who cannot. A password reset alone already gives access, so the compromise does not help, and asking for an old password teaches people to say their secrets aloud.
+    de: Dringlichkeit, Autorität und Mitleid sind die Vorwände, die nationale Cybersicherheitszentren für Telefonangriffe auf Helpdesks nennen; empfohlen werden klare Kriterien, was Anrufende nachweisen müssen, und ein festgelegter Weg für alle, die das nicht können. Ein Passwort-Reset allein verschafft schon Zugang, der Kompromiss hilft also nicht, und die Frage nach dem alten Passwort bringt Menschen bei, ihre Geheimnisse laut auszusprechen.
+  source: https://www.ncsc.govt.nz/insights-and-research/insights-reports/quarter-two-cyber-security-insights-2025/attack-on-the-helpdesk/
+- id: usc-p-remote-consent
+  level: practitioner
+  difficulty: 1180
+  type: single
+  stem:
+    en: You want to connect remotely to fix a user's printer settings. On her screen you can see she is writing an e-mail with a confidential attachment. What is the best way to proceed?
+    de: Du willst dich per Fernzugriff verbinden, um die Druckereinstellungen einer Nutzerin zu beheben. Auf ihrem Bildschirm siehst du, dass sie gerade eine E-Mail mit vertraulichem Anhang schreibt. Wie gehst du am besten vor?
+  options:
+  - en: Connect, since she called you for help, and avoid looking at the e-mail window
+    de: Verbinden, da sie dich um Hilfe gebeten hat, und das E-Mail-Fenster nicht anschauen
+    correct: false
+  - en: Ask her to close or save the confidential content, say what you will do, and connect once she agrees
+    de: Sie bitten, die vertraulichen Inhalte zu schließen oder zu speichern, sagen, was du tun wirst, und dich nach ihrer Zustimmung verbinden
+    correct: true
+  - en: Ask her for her password so that you can fix the printer from your own workstation
+    de: Sie nach ihrem Passwort fragen, damit du den Drucker von deinem eigenen Arbeitsplatz aus beheben kannst
+    correct: false
+  - en: Connect and fix it quickly because she is waiting for the printer, and tell her afterwards which settings you changed
+    de: Verbinden und schnell beheben, weil sie auf den Drucker wartet, und ihr danach sagen, welche Einstellungen du geändert hast
+    correct: false
+  explanation:
+    en: Remote access shows everything on the screen, so ask for consent each time, say what you will do and let the user remove confidential content first. The call for help is not consent to everything you could see, and asking for a password is both unnecessary and bad practice.
+    de: Fernzugriff zeigt alles auf dem Bildschirm, also hole jedes Mal die Zustimmung ein, sage, was du tun wirst, und lass die Person zuerst Vertrauliches entfernen. Der Hilferuf ist keine Zustimmung zu allem, was du sehen könntest, und nach einem Passwort zu fragen ist unnötig und schlechte Praxis.
+  source: https://en.wikipedia.org/wiki/Remote_desktop_software
+- id: usc-p-phone-steps
+  level: practitioner
+  difficulty: 1220
+  type: single
+  stem:
+    en: 'You guide a user by phone: "Click the Start button in the lower left corner." She answers: "I do not see anything like that." What do you do next?'
+    de: 'Du leitest eine Nutzerin am Telefon an: „Klicken Sie unten links auf die Start-Schaltfläche.“ Sie antwortet: „Ich sehe nichts dergleichen.“ Was tust du als Nächstes?'
+  options:
+  - en: Repeat the same instruction more slowly and a little louder
+    de: Dieselbe Anweisung langsamer und etwas lauter wiederholen
+    correct: false
+  - en: Ask her to describe what she sees on her screen and then name things the way they appear there
+    de: Sie bitten zu beschreiben, was sie auf ihrem Bildschirm sieht, und Dinge dann so benennen, wie sie dort erscheinen
+    correct: true
+  - en: Tell her to restart the computer first, so that you both begin again from the same starting point and the same screen
+    de: Ihr sagen, sie solle den Rechner zuerst neu starten, damit ihr beide am selben Ausgangspunkt und mit demselben Bildschirm neu beginnt
+    correct: false
+  - en: Continue with the next step and assume that she will find the button later
+    de: Mit dem nächsten Schritt weitermachen und annehmen, dass sie die Schaltfläche später findet
+    correct: false
+  explanation:
+    en: You and the user may be looking at different screens (another version, another layout). Asking what she sees and naming things as they appear there brings you onto the same page before the next step. Repeating, restarting or moving on does not fix the mismatch.
+    de: Du und die Nutzerin seht vielleicht verschiedene Bildschirme (andere Version, anderes Layout). Nachzufragen, was sie sieht, und Dinge so zu benennen, wie sie dort erscheinen, bringt euch auf denselben Stand, bevor der nächste Schritt folgt. Wiederholen, Neustart oder Weitermachen beseitigt den Unterschied nicht.
+  source: https://en.wikipedia.org/wiki/Remote_desktop_software
+- id: usc-p-expectations
+  level: practitioner
+  difficulty: 1280
+  type: multi
+  stem:
+    en: A fix will take about two days because a part must be ordered. Which statements to the user are good expectation management?
+    de: Eine Lösung dauert etwa zwei Tage, weil ein Teil bestellt werden muss. Welche Aussagen gegenüber der Person sind gutes Erwartungsmanagement?
+  options:
+  - en: '"Realistically this takes about two days; I will tell you on Thursday morning where we stand."'
+    de: „Realistisch dauert das etwa zwei Tage; ich sage dir am Donnerstagmorgen, wo wir stehen.“
+    correct: true
+  - en: '"Until then you can use the loan laptop, but it does not have your usual programs installed."'
+    de: „Bis dahin kannst du den Leihlaptop nutzen, aber dort sind deine üblichen Programme nicht installiert.“
+    correct: true
+  - en: '"I cannot recover the file you did not save, but the saved version from Monday is still there."'
+    de: „Die nicht gespeicherte Datei kann ich nicht wiederherstellen, aber die gespeicherte Version von Montag ist noch da.“
+    correct: true
+  - en: '"It will probably be quicker, so please plan on having it tomorrow, even if I cannot promise it."'
+    de: „Es geht wahrscheinlich schneller, plane also mit morgen, auch wenn ich es nicht versprechen kann.“
+    correct: false
+  explanation:
+    en: Good expectation management names what you can and cannot do, a realistic time frame, a workaround and when you will next be in touch. A hopeful guess that you cannot promise sets the user up to be disappointed, and a broken promise costs more trust than an honest longer estimate.
+    de: Gutes Erwartungsmanagement nennt, was du kannst und was nicht, einen realistischen Zeitrahmen, eine Übergangslösung und wann du dich wieder meldest. Eine hoffnungsvolle Schätzung, die du nicht zusagen kannst, setzt die Person der Enttäuschung aus, und ein gebrochenes Versprechen kostet mehr Vertrauen als eine ehrliche längere Angabe.
+  source: https://en.wikipedia.org/wiki/Customer_support
+- id: usc-p-frustrated
+  level: practitioner
+  difficulty: 1330
+  type: single
+  stem:
+    en: 'A user shouts on the phone: his VPN fails and a customer presentation starts in 30 minutes. What is the best first response?'
+    de: 'Ein Nutzer schreit am Telefon: Sein VPN funktioniert nicht, und in 30 Minuten beginnt eine Kundenpräsentation. Was ist die beste erste Reaktion?'
+  options:
+  - en: Explain that the VPN service is run by another network team and that you are not responsible for it
+    de: Erklären, dass der VPN-Dienst von einem anderen Netzwerkteam betrieben wird und du dafür nicht zuständig bist
+    correct: false
+  - en: Ask him to calm down first, because you cannot help while he is shouting
+    de: Ihn bitten, sich zuerst zu beruhigen, da du ihm nicht helfen kannst, solange er schreit
+    correct: false
+  - en: Let him finish, acknowledge the pressure he is under, then say what you will do now and what comes next
+    de: Ihn ausreden lassen, den Druck anerkennen, unter dem er steht, und dann sagen, was du jetzt tust und wie es weitergeht
+    correct: true
+  - en: Start asking technical questions straight away so that no time is lost
+    de: Sofort mit technischen Fragen beginnen, damit keine Zeit verloren geht
+    correct: false
+  explanation:
+    en: Listen, acknowledge the effect, stay calm and move to action is the commonly taught sequence, and a meta-analysis of complaint handling found that how people are treated weighed slightly more for overall satisfaction than the outcome. "Calm down" and pointing to another team tend to escalate; pushing ahead with questions ignores the person.
+    de: Zuhören, die Wirkung anerkennen, ruhig bleiben und ins Handeln kommen ist die üblich gelehrte Abfolge, und eine Metaanalyse zur Beschwerdebearbeitung fand, dass die Behandlung der Person für die Gesamtzufriedenheit etwas stärker zählte als das Ergebnis. „Beruhigen Sie sich“ und der Verweis auf ein anderes Team eskalieren eher; sofort Fragen zu stellen übergeht die Person.
+  source: https://doi.org/10.1177/1094670510387914
+- id: usc-p-reverse-check
+  level: practitioner
+  difficulty: 1250
+  type: single
+  stem:
+    en: Criminals sometimes pose as IT support to get users to reveal codes or install remote tools. Which practice best lets a user check that your call is genuine?
+    de: Kriminelle geben sich manchmal als IT-Support aus, damit Nutzende Codes verraten oder Fernwartungswerkzeuge installieren. Welche Praxis hilft Nutzenden am besten zu prüfen, ob dein Anruf echt ist?
+  options:
+  - en: Prove your role by naming your manager and the projects your team is working on
+    de: Deine Rolle belegen, indem du deine Führungskraft und die Projekte deines Teams nennst
+    correct: false
+  - en: Send a remote-support link by direct message and ask the user to open it quickly because the matter is urgent
+    de: Einen Fernwartungs-Link per Direktnachricht schicken und darum bitten, ihn schnell zu öffnen, weil es eilt
+    correct: false
+  - en: Offer to log in with her password yourself so that she does not have to do anything
+    de: Anbieten, dich selbst mit ihrem Passwort anzumelden, damit sie nichts tun muss
+    correct: false
+  - en: Name a ticket number she can look up herself and say that you never ask for a password or a code
+    de: Eine Ticketnummer nennen, die sie selbst nachschlagen kann, und sagen, dass du nie nach einem Passwort oder Code fragst
+    correct: true
+  explanation:
+    en: A ticket the user can look up in a channel she already knows is something an outsider cannot easily fake, and a clear rule about passwords and codes gives her a test for any later call. Names of managers and projects are often public, so they prove little (public profiles are a known source for attackers); links under time pressure and handing over passwords are what attackers ask for.
+    de: Ein Ticket, das die Person über einen ihr bekannten Kanal selbst nachschlagen kann, lässt sich von Außenstehenden schwer fälschen, und eine klare Regel zu Passwörtern und Codes gibt ihr einen Test für jeden späteren Anruf. Namen von Führungskräften und Projekten sind oft öffentlich und beweisen daher wenig (öffentliche Profile sind eine bekannte Quelle für Angreifende); Links unter Zeitdruck und die Herausgabe von Passwörtern sind genau das, was Angreifende verlangen.
+  source: https://www.ncsc.govt.nz/insights-and-research/insights-reports/quarter-two-cyber-security-insights-2025/attack-on-the-helpdesk/
+- id: usc-p-evidence
+  level: practitioner
+  difficulty: 1320
+  type: single
+  stem:
+    en: You draft your team's guide for abusive callers. A colleague wants to write "Studies prove that this de-escalation script stops abuse." What can you honestly say, based on the 2026 systematic review of 112 customer-incivility studies?
+    de: 'Du entwirfst den Leitfaden deines Teams für beleidigende Anrufende. Ein Kollege will schreiben: „Studien belegen, dass dieses Deeskalations-Skript Beleidigungen stoppt.“ Was kannst du auf Grundlage des systematischen Reviews von 2026 mit 112 Studien zu Kundenunhöflichkeit ehrlich sagen?'
+  options:
+  - en: The review names de-escalation training among possible strategies and links repeated rudeness to burnout, but the parts checked give no effect sizes, so present the script as practice, not as proof
+    de: Der Review nennt Deeskalationstraining als mögliche Strategie und bringt wiederholte Unhöflichkeit mit Burnout in Verbindung, aber in den geprüften Teilen stehen keine Effektstärken, also stelle das Skript als Praxis dar, nicht als Beleg
+    correct: true
+  - en: The review shows that scripts reduce abuse by about half, so the sentence can stay as it is
+    de: Der Review zeigt, dass Skripte Beleidigungen etwa halbieren, der Satz kann also so bleiben
+    correct: false
+  - en: The review found that de-escalation does not work, so the guide should not mention it
+    de: Der Review fand, dass Deeskalation nicht wirkt, der Leitfaden sollte sie also nicht erwähnen
+    correct: false
+  - en: The review is about online platforms only, so it says nothing about phone support
+    de: Der Review betrifft nur Online-Plattformen und sagt daher nichts über Support am Telefon
+    correct: false
+  explanation:
+    en: The review describes incivility, links repeated exposure to exhaustion and turnover, and lists de-escalation training, moderation and policies as strategies, but the text we checked gives no effect sizes for them. Overstating this ("prove", "by half") would invent a number; saying it does not work or does not apply would also go beyond what was read.
+    de: Der Review beschreibt Unhöflichkeit, bringt wiederholte Belastung mit Erschöpfung und Fluktuation in Verbindung und nennt Deeskalationstraining, Moderation und Regeln als Strategien, aber der geprüfte Text enthält dazu keine Effektstärken. Zu übertreiben („belegen“, „halbieren“) würde eine Zahl erfinden; zu sagen, es wirke nicht oder gelte nicht, ginge ebenfalls über das Gelesene hinaus.
+  source: https://doi.org/10.1111/ijcs.70180
+- id: usc-a-escalation
+  level: advanced
+  difficulty: 1520
+  type: single
+  stem:
+    en: Four draft hand-over notes for the same escalation are below. Which one lets the next engineer continue without calling the user again?
+    de: Unten stehen vier Entwürfe einer Übergabenotiz für dieselbe Eskalation. Welcher lässt die nächste Technikerin weiterarbeiten, ohne die Nutzenden erneut anzurufen?
+  options:
+  - en: '"Posting invoices fails with error 0x80 since Tuesday''s patch. I restarted the client, cleared the cache and checked permissions, and I have talked to the user at length. Please take over and find the root cause."'
+    de: „Das Buchen von Rechnungen scheitert seit dem Patch am Dienstag mit Fehler 0x80. Ich habe den Client neu gestartet, den Cache geleert, die Rechte geprüft und lange mit der Nutzerin gesprochen. Bitte übernimm und finde die Grundursache.“
+    correct: false
+  - en: '"Twelve finance users cannot post invoices since 9:05 and month-end close is Friday. Error 0x80 began after Tuesday''s patch; restart, cache clearing and a permission check did not help. The user was told we will update by 14:00. I need a decision on rolling back the patch by 13:00."'
+    de: „Zwölf Finanz-Nutzende können seit 9:05 Uhr keine Rechnungen buchen, und der Monatsabschluss ist am Freitag. Der Fehler 0x80 begann nach dem Patch am Dienstag; Neustart, Cache leeren und Rechteprüfung halfen nicht. Der Nutzerin wurde ein Update bis 14:00 Uhr zugesagt. Ich brauche bis 13:00 Uhr eine Entscheidung über das Zurückrollen des Patches.“
+    correct: true
+  - en: '"Twelve finance users cannot post invoices and the manager is pressing, with month-end close on Friday. Nothing has worked so far, so I am escalating to you as the senior engineer."'
+    de: „Zwölf Finanz-Nutzende können keine Rechnungen buchen und die Leitung drängt, am Freitag ist Monatsabschluss. Bisher hat nichts geholfen, deshalb eskaliere ich an dich als Senior.“
+    correct: false
+  - en: '"Finance cannot post invoices. I told them it is a vendor bug, which the vendor may confirm later. Please sort it out before they call again."'
+    de: „Die Finanzabteilung kann keine Rechnungen buchen. Ich habe gesagt, es sei ein Herstellerfehler, was der Hersteller später vielleicht bestätigt. Bitte kläre das, bevor sie wieder anrufen.“
+    correct: false
+  explanation:
+    en: A hand-over needs impact and urgency, what was observed and tried with results, what the user has been told and what you need by when. The first note has the technical history but no impact, user message or deadline; the third has impact but no evidence of what was tried; the fourth passes on an unconfirmed cause the user was already given.
+    de: Eine Übergabe braucht Auswirkung und Dringlichkeit, was beobachtet und mit welchem Ergebnis versucht wurde, was den Nutzenden gesagt wurde und was du bis wann brauchst. Die erste Notiz hat die technische Vorgeschichte, aber keine Auswirkung, Nutzernachricht oder Frist; die dritte hat die Auswirkung, aber keine Angabe, was versucht wurde; die vierte gibt eine unbestätigte Ursache weiter, die der Person schon genannt wurde.
+  source: https://en.wikipedia.org/wiki/Customer_support
+- id: usc-a-major-incident
+  level: advanced
+  difficulty: 1570
+  type: single
+  stem:
+    en: At 8:25 e-mail has been down for 15 minutes for the whole company. You are communications lead; the cause and the fix time are unknown. What do you post first?
+    de: Um 8:25 Uhr ist die E-Mail seit 15 Minuten im ganzen Unternehmen ausgefallen. Du bist Kommunikationsleitung; Ursache und Behebungszeit sind unbekannt. Was veröffentlichst du zuerst?
+  options:
+  - en: Nothing yet, because a message without a cause would only cause speculation
+    de: Noch nichts, weil eine Nachricht ohne Ursache nur Spekulation auslösen würde
+    correct: false
+  - en: '"Email is down for everyone. We are investigating. Please use the phone or chat for urgent matters. Next update at 9:00."'
+    de: „E-Mail ist für alle ausgefallen. Wir analysieren die Ursache. Bitte nutzt für Dringendes Telefon oder Chat. Nächstes Update um 9:00 Uhr.“
+    correct: true
+  - en: '"The outage is probably a network fault in the data centre; we will confirm the cause soon."'
+    de: „Der Ausfall ist wahrscheinlich ein Netzwerkfehler im Rechenzentrum; wir bestätigen die Ursache bald.“
+    correct: false
+  - en: A detailed technical status for all staff every five minutes until the problem is solved
+    de: Alle fünf Minuten einen detaillierten technischen Stand an alle Beschäftigten, bis das Problem gelöst ist
+    correct: false
+  explanation:
+    en: Say what is affected, that you are investigating, what users can do meanwhile and when the next update comes, even without a cause. Staying silent leaves people guessing and calling the service desk; an unconfirmed cause may have to be taken back; a flood of technical detail is not what most users need.
+    de: Nenne, was betroffen ist, dass ihr analysiert, was Nutzende inzwischen tun können und wann das nächste Update kommt, auch ohne Ursache. Schweigen lässt Menschen rätseln und den Service Desk anrufen; eine unbestätigte Ursache muss vielleicht zurückgenommen werden; eine Flut technischer Details brauchen die meisten Nutzenden nicht.
+  source: https://docs.publishing.service.gov.uk/manual/post-a-statuspage-message.html
+- id: usc-a-status-stage
+  level: advanced
+  difficulty: 1500
+  type: single
+  stem:
+    en: Your team has deployed a fix for an outage and is watching whether errors stop. Users may still see errors for a few minutes. Which status-page stage and wording fit?
+    de: Dein Team hat eine Behebung eingespielt und beobachtet, ob die Fehler aufhören. Nutzende sehen vielleicht noch einige Minuten Fehler. Welche Stufe der Statusseite und welche Formulierung passen?
+  options:
+  - en: 'Resolved: the fix is deployed, so close the incident and tell users that everything is back to normal'
+    de: 'Resolved: Die Behebung ist eingespielt, also den Vorfall schließen und sagen, dass alles wieder normal ist'
+    correct: false
+  - en: 'Investigating: tell users that the team is still diagnosing the problem and will update when the cause is known'
+    de: 'Investigating: sagen, dass das Team das Problem noch analysiert und sich meldet, sobald die Ursache bekannt ist'
+    correct: false
+  - en: 'Identified: describe the problem in simple terms and give an estimated time to fix'
+    de: 'Identified: das Problem in einfachen Worten beschreiben und eine geschätzte Behebungszeit nennen'
+    correct: false
+  - en: 'Monitoring: say that a fix is in place and being watched, and whether users may still see errors for a while'
+    de: 'Monitoring: sagen, dass die Behebung eingespielt ist und beobachtet wird, und ob noch Fehler auftreten können'
+    correct: true
+  explanation:
+    en: 'The GOV.UK runbook uses four stages: investigating, identified (problem known, estimated time to fix), monitoring (fix in place and watched, state any delay before it shows) and resolved (fixed, back to normal, incident closed). Closing too early breaks trust if errors return; the other stages describe earlier moments. The runbook states it may be out of date, and your own organisation may use other stage names.'
+    de: 'Das GOV.UK-Handbuch kennt vier Stufen: Investigating, Identified (Problem bekannt, geschätzte Behebungszeit), Monitoring (Behebung eingespielt und beobachtet, mögliche Verzögerung bis zur Wirkung nennen) und Resolved (behoben, wieder normal, Vorfall geschlossen). Zu frühes Schließen kostet Vertrauen, wenn die Fehler zurückkehren; die anderen Stufen beschreiben frühere Momente. Das Handbuch weist darauf hin, dass es veraltet sein könnte, und deine Organisation nutzt vielleicht andere Stufennamen.'
+  source: https://docs.publishing.service.gov.uk/manual/post-a-statuspage-message.html
+- id: usc-a-knowledge-article
+  level: advanced
+  difficulty: 1530
+  type: single
+  stem:
+    en: 'Users searching the knowledge base for "cannot save file" do not find your article "Error 0x80070005: ACL inheritance fault". What change helps most?'
+    de: 'Nutzende, die in der Wissensdatenbank nach „Datei kann nicht gespeichert werden“ suchen, finden deinen Artikel „Fehler 0x80070005: ACL-Vererbungsfehler“ nicht. Welche Änderung hilft am meisten?'
+  options:
+  - en: Add more technical detail about the access-control inheritance and the registry settings behind the error
+    de: Mehr technische Details zur Vererbung von Zugriffsrechten und zu den Registry-Einstellungen hinter dem Fehler ergänzen
+    correct: false
+  - en: Retitle it with the symptom in the users' words, put numbered steps first, and add an owner and a review date
+    de: Ihn mit dem Symptom in den Wörtern der Nutzenden neu betiteln, nummerierte Schritte nach vorn setzen und eine verantwortliche Person und ein Prüfdatum ergänzen
+    correct: true
+  - en: Lock the article so that only the author can edit it and nobody makes it worse
+    de: Den Artikel sperren, damit nur die Autorin ihn ändern kann und ihn niemand verschlechtert
+    correct: false
+  - en: Split it into ten short articles, one for each cause of the error code
+    de: Ihn in zehn kurze Artikel aufteilen, einen für jede Ursache des Fehlercodes
+    correct: false
+  explanation:
+    en: Articles are found by the symptom in the user's words, not by the internal cause, and need an owner and a review date to stay correct. Knowledge-centred practice improves articles when they are used, which locking would prevent; more internal detail or splitting by cause makes the article harder to find, not easier.
+    de: Artikel werden über das Symptom in den Wörtern der Nutzenden gefunden, nicht über die interne Ursache, und brauchen eine verantwortliche Person und ein Prüfdatum, um korrekt zu bleiben. Wissenszentrierte Praxis verbessert Artikel bei der Nutzung, was Sperren verhindern würde; mehr interne Details oder eine Aufteilung nach Ursachen machen den Artikel schwerer, nicht leichter auffindbar.
+  source: https://library.serviceinnovation.org/KCS/Knowledge-Centered_Success_Practices_Guide
+- id: usc-a-coaching
+  level: advanced
+  difficulty: 1550
+  type: single
+  stem:
+    en: A user has a presentation in 20 minutes and cannot save files. You could fix it in two minutes and notice a setting that would let her fix it herself next time. What do you do?
+    de: Eine Nutzerin hat in 20 Minuten eine Präsentation und kann keine Dateien speichern. Du könntest es in zwei Minuten beheben und siehst eine Einstellung, mit der sie es nächstes Mal selbst lösen könnte. Was tust du?
+  options:
+  - en: Walk her through the setting step by step so that she learns it now, even though it takes longer
+    de: Sie Schritt für Schritt durch die Einstellung führen, damit sie es jetzt lernt, auch wenn es länger dauert
+    correct: false
+  - en: Fix it for her now, then offer the tip afterwards when she has time
+    de: Es jetzt für sie beheben und den Tipp danach anbieten, wenn sie Zeit hat
+    correct: true
+  - en: Fix it and say nothing, so that she is not burdened with technical details
+    de: Es beheben und nichts sagen, damit sie nicht mit technischen Details belastet wird
+    correct: false
+  - en: Tell her to book a short training first, then fix the problem
+    de: Ihr sagen, sie solle zuerst eine kurze Schulung buchen, und dann das Problem beheben
+    correct: false
+  explanation:
+    en: Coaching works when the user has time and interest; under a deadline, fix first and offer the tip later. Research on customer participation in service recovery (30 samples) found only weak positive effects, so coaching is not a reason to delay urgent help.
+    de: Coaching funktioniert, wenn die Person Zeit und Interesse hat; unter Zeitdruck löst du zuerst und bietest den Tipp später an. Forschung zur Mitwirkung von Kundschaft bei der Behebung von Servicefehlern (30 Stichproben) fand nur schwache positive Effekte, Coaching ist also kein Grund, dringende Hilfe aufzuschieben.
+  source: https://doi.org/10.1007/s11002-018-9470-9
+- id: usc-a-feedback
+  level: advanced
+  difficulty: 1610
+  type: single
+  stem:
+    en: Average satisfaction fell from 4.4 to 4.1 (response rate 12 %). In the same month you introduced new reply templates and a status page. What is the best next step?
+    de: Die durchschnittliche Zufriedenheit sank von 4,4 auf 4,1 (Rücklaufquote 12 %). Im selben Monat habt ihr neue Antwortvorlagen und eine Statusseite eingeführt. Was ist der beste nächste Schritt?
+  options:
+  - en: Read a sample of the written comments, form a hypothesis, change one thing and compare again
+    de: Eine Stichprobe der Freitextkommentare lesen, eine Hypothese bilden, eine Sache ändern und erneut vergleichen
+    correct: true
+  - en: Revert the templates immediately because they are the most visible change and the easiest to undo
+    de: Die Vorlagen sofort zurücknehmen, weil sie die sichtbarste und am leichtesten rückgängig zu machende Änderung sind
+    correct: false
+  - en: Conclude that the status page causes the drop and remove it
+    de: Schlussfolgern, dass die Statusseite den Rückgang verursacht, und sie entfernen
+    correct: false
+  - en: Ignore the drop, because a 12 % response rate is too small to show anything
+    de: Den Rückgang ignorieren, weil eine Rücklaufquote von 12 % zu klein ist, um etwas zu zeigen
+    correct: false
+  explanation:
+    en: Two changes happened at once, so the scores cannot tell you which one mattered, and only some users answered. Comments show what is unclear; change one thing at a time and compare. Reverting or removing on a guess may undo something that helps, and ignoring the drop wastes a signal.
+    de: Zwei Änderungen geschahen gleichzeitig, die Werte sagen also nicht, welche zählte, und nur ein Teil der Nutzenden hat geantwortet. Kommentare zeigen, was unklar ist; ändere eine Sache nach der anderen und vergleiche. Zurücknehmen oder Entfernen auf Verdacht macht vielleicht etwas Nützliches rückgängig, und den Rückgang zu ignorieren verschenkt ein Signal.
+  source: https://en.wikipedia.org/wiki/Customer_support
+- id: usc-a-abuse-policy
+  level: advanced
+  difficulty: 1560
+  type: single
+  stem:
+    en: One user phones the service desk several times a week and insults the agents. Your manager says "they should have thicker skin". What do you propose?
+    de: 'Ein Nutzer ruft mehrmals pro Woche beim Service Desk an und beleidigt die Mitarbeitenden. Deine Leitung sagt: „Die sollen sich ein dickeres Fell zulegen.“ Was schlägst du vor?'
+  options:
+  - en: Train agents in a de-escalation script and expect the problem to disappear
+    de: Die Mitarbeitenden in einem Deeskalations-Skript schulen und erwarten, dass das Problem verschwindet
+    correct: false
+  - en: Route all of his calls to the newest agent, who has the fewest other tickets
+    de: Alle seine Anrufe an die neueste Mitarbeiterin leiten, die die wenigsten anderen Tickets hat
+    correct: false
+  - en: Agree a written policy for abusive contacts with a route to a team lead, and give agents a debrief afterwards
+    de: Eine schriftliche Regel für beleidigende Kontakte mit Weg zur Teamleitung vereinbaren und den Mitarbeitenden danach ein Nachgespräch anbieten
+    correct: true
+  - en: Do nothing, because the company has no evidence that insults harm agents
+    de: Nichts tun, weil das Unternehmen keine Belege hat, dass Beleidigungen den Mitarbeitenden schaden
+    correct: false
+  explanation:
+    en: A 2026 systematic review links repeated customer incivility to exhaustion, burnout and turnover and names organisational policies and training among strategies, without effect sizes in the parts checked. A clear route, a lead who takes over and a debrief protect agents without claiming more than is known; a script alone puts the burden on individuals, and shifting calls to the newest person worsens it.
+    de: Ein systematischer Review von 2026 bringt wiederholte Unhöflichkeit von Kundschaft mit Erschöpfung, Burnout und Fluktuation in Verbindung und nennt organisatorische Regeln und Training als Strategien, in den geprüften Teilen ohne Effektstärken. Ein klarer Weg, eine Teamleitung, die übernimmt, und ein Nachgespräch schützen die Mitarbeitenden, ohne mehr zu behaupten, als bekannt ist; ein Skript allein legt die Last auf Einzelne, und die Anrufe an die neueste Person zu geben verschlimmert sie.
+  source: https://doi.org/10.1111/ijcs.70180

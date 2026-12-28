@@ -4,32 +4,87 @@ competency: user-support-communication
 level: advanced
 title: "Escalations, major-incident communication, coaching users and feedback loops"
 objectives:
-  - Write an escalation that lets the next person continue without asking the user again.
-  - "Plan communication during a major incident: audience, cadence, content and closure."
-  - Coach users toward self-service, maintain knowledge articles and use feedback to improve support.
+  - "Write an escalation that lets the next person continue without asking the user again."
+  - "Plan communication during a major incident: audience, stages, cadence, wording and closure."
+  - "Coach users toward self-service, maintain knowledge articles and use feedback to improve support."
 minutes: 30
 resources:
+  - govuk-post-a-statuspage-message
+  - cabinet-office-technical-incident-management
+  - google-sre-incident-management-guide
+  - kcs-practices-guide
+  - van-vaerenbergh-2018-customer-participation-service-recovery
+  - gelbrich-roschk-2011-complaint-handling-meta-analysis
+  - bhutto-2026-customer-incivility-systematic-review
+  - ncsc-nz-attack-on-the-helpdesk
   - wikipedia-incident-management-itsm
   - wikipedia-de-incident-management
   - wikipedia-knowledge-base
   - wikipedia-service-level-agreement
-  - wikipedia-customer-support
 status: ai-draft
 sources:
+  - title: "Post a message on the status page"
+    author: "GOV.UK developer documentation"
+    url: https://docs.publishing.service.gov.uk/manual/post-a-statuspage-message.html
+    license: OGL-UK-3.0
+    licenseUrl: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
+    usage: cited
+  - title: "Knowledge-Centered Success Practices Guide"
+    author: "Consortium for Service Innovation"
+    url: https://library.serviceinnovation.org/KCS/Knowledge-Centered_Success_Practices_Guide
+    license: CC-BY-NC-4.0
+    licenseUrl: https://creativecommons.org/licenses/by-nc/4.0/
+    usage: cited
+  - title: "Customer participation in service recovery: a meta-analysis"
+    author: "Van Vaerenbergh, Hazee & Costers, Marketing Letters 2018"
+    url: https://doi.org/10.1007/s11002-018-9470-9
+    license: free-access
+    licenseUrl: https://doi.org/10.1007/s11002-018-9470-9
+    usage: cited
+  - title: "A meta-analysis of organizational complaint handling and customer responses"
+    author: "Gelbrich & Roschk, Journal of Service Research 2011"
+    url: https://doi.org/10.1177/1094670510387914
+    license: free-access
+    licenseUrl: https://doi.org/10.1177/1094670510387914
+    usage: cited
+  - title: "Exploring customer incivility in the service sector: a systematic review and roadmap for future research"
+    author: "Bhutto, Dineva, Mero & Karjaluoto, International Journal of Consumer Studies 2026"
+    url: https://doi.org/10.1111/ijcs.70180
+    license: CC-BY-4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0/
+    usage: cited
+  - title: "Focus area: Attack on the helpdesk"
+    author: "NCSC New Zealand"
+    url: https://www.ncsc.govt.nz/insights-and-research/insights-reports/quarter-two-cyber-security-insights-2025/attack-on-the-helpdesk/
+    license: free-access
+    licenseUrl: https://www.ncsc.govt.nz/legal-privacy-and-copyright/
+    usage: cited
+  - title: "Technical incident management guidance"
+    author: "Cabinet Office (UK government)"
+    url: https://digital-handbook.cabinetoffice.gov.uk/docs/software/technical-incident-management-guidance.html
+    license: OGL-UK-3.0
+    licenseUrl: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
+    usage: cited
+  - title: "Incident Management Guide (Google SRE)"
+    author: "Google"
+    url: https://sre.google/resources/practices-and-processes/incident-management-guide/
+    license: free-access
+    licenseUrl: https://policies.google.com/terms
+    usage: cited
   - title: "Incident management (ITSM)"
-    author: Wikipedia contributors
+    author: "Wikipedia contributors"
     url: https://en.wikipedia.org/wiki/Incident_management_(ITSM)
     license: CC-BY-SA-4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
     usage: cited
   - title: "Knowledge base"
-    author: Wikipedia contributors
+    author: "Wikipedia contributors"
     url: https://en.wikipedia.org/wiki/Knowledge_base
     license: CC-BY-SA-4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
     usage: cited
   - title: "Service-level agreement"
-    author: Wikipedia contributors
+    author: "Wikipedia contributors"
     url: https://en.wikipedia.org/wiki/Service-level_agreement
     license: CC-BY-SA-4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
@@ -38,56 +93,55 @@ sources:
 
 ## From one conversation to a communication system
 
-At advanced level you shape how the whole support team communicates: how problems are handed over, how many people are informed at once, and how what you learn flows back into better service.
+At advanced level you shape how the whole team communicates: hand-overs, mass updates and feedback. Much of the research here comes from consumer services, so treat it as a hint.
 
 ## Escalation communication
 
-An escalation passes a ticket to someone with more skill or authority. It fails when the next person has to start over. A good hand-over contains:
+An escalation fails when the next person has to start over. A good hand-over (common practice) contains:
 
-- **Summary in one or two sentences:** who is affected and what is impossible for them now.
-- **Impact and urgency** in business terms, as defined by your priority scheme.
+- **A one-or-two-sentence summary:** who is affected and what is impossible for them now.
+- **Impact and urgency** in business terms, as your priority scheme defines them.
 - **What was observed and tried,** with times and results, including what did not help.
-- **What the user has been told,** so that the next contact does not contradict earlier messages.
-- **What you need,** and by when: a decision, a fix, access rights.
+- **What the user has been told,** so later contacts do not contradict it.
+- **What you need, and by when:** a decision, a fix, access.
 
-Tell the user about the escalation too: who has the ticket now, what that means for timing, and that they do not have to explain everything again. Stay the user's point of contact if that is your team's rule; otherwise say clearly who is.
+Tell the user too who has the ticket now and what that means for timing.
 
 ## Communicating during a major incident
 
-A major incident affects many users or a critical service. In ITSM it is handled with extra priority and coordination. Communication has its own plan:
+A major incident affects many users or a critical service. The UK Cabinet Office incident guidance (for its top two priority levels) and Google's SRE incident guide give communication its own role, a communications lead, so that the people fixing the problem are not also writing the messages. A plan covers:
 
-- **Audiences:** affected users, managers, the service desk, possibly customers. Each needs different detail.
-- **First message early,** even if you only know "we are aware of the problem and are investigating". Silence makes people flood the service desk.
-- **Fixed cadence:** announce when the next update will come and keep to it, even if there is no news.
-- **Content:** what is affected, what users can do meanwhile, what is being done, when the next update comes. Leave out speculation, internal blame and unconfirmed causes.
-- **One source of truth** (a status page or a pinned message) that the service desk also uses, so answers do not differ.
-- **Closure:** announce the restoration, what users should check, and that a review will follow. Share conclusions afterwards in suitable detail.
+- **Stages.** The GOV.UK status-page runbook uses four: investigating (known, being diagnosed), identified (state the problem simply and give an estimated time to fix), monitoring (fix in place and watched; say whether there is a delay before users see it) and resolved. The page warns that it may be out of date.
+- **Wording:** non-technical, no internal acronyms; name the affected application and the fault, and describe what users experience rather than internal components.
+- **Early first message and a fixed cadence:** announce when the next update comes and keep to it, even without news. This is widely recommended; the runbook gives no deadline for the first post.
+- **Content:** what is affected, what users can do meanwhile, when the next update comes; no speculation, blame or unconfirmed causes.
+- **One source of truth** that the service desk also uses, and a **closure** message.
 
-Check the plan against agreed service levels, because commitments about response and resolution times shape what you may promise.
+Keep identity checks during an outage: pressure and urgency are the pretexts that the New Zealand cyber security centre lists for helpdesk attacks, and a flood of calls makes shortcuts tempting. 
 
 ## Coaching users and knowledge articles
 
-Good support makes itself less necessary. Coaching means explaining the why briefly ("this setting saves your files to the cloud, which is why they appear on your other laptop") and letting users do the next step themselves while you watch, instead of doing it for them. Do this when the user has time and interest; during a deadline emergency, fix first and offer the tip afterwards.
+Good support makes itself less necessary. Coaching means explaining the why briefly and letting users do the next step themselves while you watch. A meta-analysis of 30 samples (21 studies, 7,872 people) on customers taking part in fixing a service failure found positive but weak effects on perceived justice, satisfaction and repurchase (corrected correlations of about .19 to .27), weaker when extra compensation was offered and online. So coach when the user has time and interest; under a deadline, fix first and offer the tip afterwards.
 
-A **knowledge base** holds structured information that others can find and reuse. Keep articles useful by:
+A **knowledge base** holds structured information that others can find and reuse. The Knowledge-Centered Success guide (a practitioner method, not research) proposes reusing, improving and capturing knowledge "in the moment" as part of support work. Keep articles useful by:
 
-- writing them from the user's search words and the symptom, not from the internal cause;
-- assigning an owner, a review date and a link to the tickets where they helped;
-- retiring or updating articles when the system changes;
-- keeping them short, with numbered steps and results to expect.
+- writing from the user's search words and the symptom, not the internal cause;
+- giving each an owner, a review date and links to tickets where it helped;
+- improving an article when you use it and it falls short;
+- keeping them short, with numbered steps.
 
 ## Feedback loops
 
-Treat communication as measurable. Short satisfaction questions after closure, the comments users write, reopened tickets and recurring questions all show what is unclear. Review a small sample regularly, look for patterns (the same article that does not help, the same message that causes confusion), change one thing, and see whether the signal improves. Share findings with the team without blaming individuals.
+Treat communication as measurable, but read numbers as questions, not verdicts. Satisfaction scores, comments, reopened tickets and recurring questions show what is unclear; only some users answer, so read the comments behind a score. Review a sample, change one thing and see whether the signal improves. Watch the team too: a 2026 systematic review of 112 studies links repeated customer rudeness to exhaustion and turnover, so abusive contacts need support for the people who handled them.
 
 ## Worked example
 
-On Monday at 8:10 email is unavailable for the whole company. Samir opens a major incident, posts on the status page at 8:20 — "Email is currently unavailable. We are investigating. Next update at 8:50." — and briefs the service desk with the same text. At 8:50 he reports that a cause is not yet confirmed and suggests the web mail workaround, and at 9:30 he announces restoration. Afterwards he adds a knowledge article, "Email outage: what to do", and reads the 30 free-text comments from the satisfaction survey. Many say "I did not know where to look for news" — so he adds the status page link to the sign-in page.
+On Monday at 8:10 email is down company-wide. Samir opens a major incident, names a communications lead and posts at 8:20: "Email is currently unavailable. We are investigating. Next update at 8:50." The service desk gets the same text. At 9:30 it says resolved. During the outage a caller claims to be the finance director and demands a password reset; the agent follows the normal verification. Survey comments later say "I did not know where to look for news", so Samir adds the status page link to the sign-in page.
 
 ## Key takeaways
 
 - A good escalation lets the next person continue without asking the user again.
-- Major incidents: early first message, fixed cadence, one source of truth, a clear closure.
-- Coach when there is time; fix first when there is not.
+- Major incidents: a communications lead, early first message, fixed cadence, plain wording, one source of truth, a clear closure, and verification steps that stay in place.
+- Coach when there is time; the research on user participation shows weak effects.
 - Knowledge articles need an owner, a review date and the user's words.
-- Use feedback to change one thing and check the effect.
+- Change one thing, check the effect, and look after the people who take the abuse.

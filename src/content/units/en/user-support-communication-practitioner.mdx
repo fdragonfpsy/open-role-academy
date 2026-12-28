@@ -5,10 +5,15 @@ level: practitioner
 title: "Guiding users remotely, managing expectations and writing how-tos"
 objectives:
   - Guide a user step by step over the phone or in a remote session, and obtain consent first.
+  - Check who you are talking to before sensitive actions and help users check that you are who you say you are.
   - Set realistic expectations about timing and outcome and keep to what you promise.
-  - Stay calm with frustrated users and de-escalate, and write short how-to instructions.
+  - Stay calm with frustrated users, de-escalate and know when to involve a lead, and write short how-to instructions.
 minutes: 25
 resources:
+  - ncsc-nz-attack-on-the-helpdesk
+  - gelbrich-roschk-2011-complaint-handling-meta-analysis
+  - bhutto-2026-customer-incivility-systematic-review
+  - digital-gov-plain-language-short-simple
   - wikipedia-remote-desktop-software
   - wikipedia-de-fernwartung
   - wikipedia-conflict-resolution
@@ -16,6 +21,30 @@ resources:
   - wikipedia-active-listening
 status: ai-draft
 sources:
+  - title: "Focus area: Attack on the helpdesk"
+    author: "NCSC New Zealand"
+    url: https://www.ncsc.govt.nz/insights-and-research/insights-reports/quarter-two-cyber-security-insights-2025/attack-on-the-helpdesk/
+    license: free-access
+    licenseUrl: https://www.ncsc.govt.nz/legal-privacy-and-copyright/
+    usage: cited
+  - title: "A meta-analysis of organizational complaint handling and customer responses"
+    author: "Gelbrich & Roschk, Journal of Service Research 2011"
+    url: https://doi.org/10.1177/1094670510387914
+    license: free-access
+    licenseUrl: https://doi.org/10.1177/1094670510387914
+    usage: cited
+  - title: "Exploring customer incivility in the service sector: a systematic review and roadmap for future research"
+    author: "Bhutto, Dineva, Mero & Karjaluoto, International Journal of Consumer Studies 2026"
+    url: https://doi.org/10.1111/ijcs.70180
+    license: CC-BY-4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0/
+    usage: cited
+  - title: "Plain Language Guide Series: choose simple, clear words and the active voice"
+    author: "Digital.gov (US General Services Administration)"
+    url: https://digital.gov/guides/plain-language/principles/short-simple
+    license: free-access
+    licenseUrl: https://digital.gov/
+    usage: cited
   - title: "Remote desktop software"
     author: Wikipedia contributors
     url: https://en.wikipedia.org/wiki/Remote_desktop_software
@@ -36,57 +65,48 @@ sources:
     usage: cited
 ---
 
-## From answering to guiding
-
-At practitioner level you handle situations where plain questions and answers are not enough: the user must do something on their own screen, the fix takes time, or the person is already upset. The skill is to stay clear and calm while someone else is doing the work.
-
 ## Guiding users remotely
 
-**Remote desktop software** lets a technician see and, with permission, control another computer over a network. It is often the quickest way to fix a problem, but it requires trust, because you can see everything on the screen.
+**Remote desktop software** lets a technician see and, with permission, control another computer. It is often the quickest fix but requires trust, because you can see everything on the screen. These habits are common practice; your organisation's rules on approved tools, recording and employee data come first.
 
 - **Ask for consent** every time and say what you will do: "May I connect to your screen to check the printer settings? You can end the session at any time."
-- Ask the user to **close private or confidential content** before you connect.
-- **Narrate** what you are doing so the user is not left staring at a moving mouse pointer, and say when you are done.
-- Do only what you said. Do not browse around, and end the session when finished.
-- Follow your organisation's rules on which tools are approved and how sessions are recorded.
+- Ask the user to **close private or confidential content** first.
+- **Narrate** what you do, do only what you said and end the session when finished.
 
-When guiding by phone or chat instead, give **one step at a time** and wait for confirmation: "Click the Start button in the lower left corner. What do you see now?" Name things as they appear on the user's screen, not as you know them. Confirm each result before the next step, and check that you and the user are looking at the same thing.
+By phone or chat, give **one step at a time** and wait for confirmation. Name things as they appear on the user's screen, not as you know them, and check that you both see the same thing.
+
+## Trust runs both ways
+
+**You check the caller.** Criminals phone helpdesks as locked-out staff to get a password reset or a changed second factor. New Zealand's national cyber security centre lists urgency, appeals to authority and sympathy as pretexts and says staff should require adequate verification first, with clear criteria and a defined step for callers who cannot pass. If someone fails the check, you make no exception out of kindness; you follow the fallback route and say calmly what it is.
+
+**The user checks you.** The trick works in reverse: people pose as IT support to make users install remote tools or read out codes. A common practice, not taken from one source, is to make yourself checkable: give a ticket number, contact users only through channels they know, and never ask for a password or one-time code. Say so: "I will never ask you for your password. If anyone does, hang up and call us."
 
 ## Manage expectations
 
-Frustration often comes less from the problem than from not knowing how long it will last. Tell users:
-
-- **What you can do and what you cannot do** (for example, you cannot recover a file that was never saved).
-- **A realistic time frame**, based on the agreed priorities and service levels where they exist, rather than the most optimistic guess.
-- **What they can do meanwhile**, such as a workaround.
-- **When you will next be in touch.** Then do it, even if the news is "still working on it".
-
-A promise you cannot keep is worse than an honest "I do not know yet, I will tell you by 3 pm".
+Frustration often comes less from the problem than from not knowing how long it lasts. Tell users what you can and cannot do, a realistic time frame based on agreed priorities (not the most optimistic guess), what they can do meanwhile, and when you will next be in touch. Then do it, even if the news is "still working on it". An honest "I do not know yet, I will tell you by 3 pm" beats a promise you cannot keep.
 
 ## Frustrated users
 
-An upset person is usually upset about the situation, not about you. A reliable sequence:
+An upset person is usually upset about the situation, not about you. Research is limited but useful. A meta-analysis of complaint handling (87 studies, 28,826 people, mostly consumer services) found that satisfaction over the whole relationship depended slightly more on how the person was treated (courtesy, empathy, explanations) than on the outcome. A 2026 systematic review of 112 studies links repeated customer rudeness to exhaustion, burnout and turnover and names de-escalation training and organisational policies as strategies; the parts we checked give no effect sizes. So these steps are commonly taught practice, not proven procedure:
 
-1. **Listen** without interrupting; let the person finish.
+1. **Listen** without interrupting.
 2. **Acknowledge** the effect: "That sounds frustrating, especially before a deadline."
-3. **Stay calm** in tone and pace; do not match the other person's volume and do not argue about who is to blame.
-4. **Move to action:** say what you will do now and what happens next.
+3. **Stay calm** and do not argue about blame.
+4. **Move to action:** say what you do now and what happens next.
 5. **Know your limits:** if the person is abusive, follow your organisation's policy and involve a team lead.
-
-These steps follow ideas from active listening and from conflict resolution: take the other person's concerns seriously and look for a shared next step rather than winning the exchange.
 
 ## Write a short how-to
 
-When the same question returns, write a how-to. Title it with the user's goal ("Connect to the office printer"), list prerequisites, give numbered steps with one action each, say what the user should see after key steps, and add what to do if it does not work. Test it by following it yourself, ideally by having someone else try.
+When the same question returns, write a how-to: a title with the user's goal ("Connect to the office printer"), prerequisites, numbered one-action steps, what the user should see after key steps, one name per thing, and what to do if it fails. Test it by following it yourself.
 
 ## Worked example
 
-Mr Becker calls: his VPN fails, a customer presentation starts in 30 minutes, and he is angry. Lena first listens, then says: "I understand, with a presentation in 30 minutes that is stressful. I would like to connect to your screen to check the VPN settings — is that okay?" He agrees; she says what she does while she works, finds an expired certificate, renews it and asks him to try. It works. Afterwards she writes a how-to, "What to do when the VPN certificate expires", and links it in the ticket.
+Mr Becker calls: his VPN fails, a presentation starts in 30 minutes, and he is angry. Lena listens, then says: "With a presentation in 30 minutes that is stressful. May I connect to your screen to check the VPN settings?" She first checks his identity with her team's steps and gives the ticket number so he can see she is from IT. She says what she does while she works, finds an expired certificate, renews it, and it works. Afterwards she writes the how-to "What to do when the VPN certificate expires" and links it in the ticket.
 
 ## Key takeaways
 
 - Remote access needs consent, narration and restraint.
-- Step-by-step guidance: one action, one confirmation.
-- Honest time frames and a named next contact moment reduce frustration.
-- Listen, acknowledge, stay calm, move to action.
-- Turn repeated questions into tested, numbered how-tos.
+- Verify callers before password or second-factor changes, and make yourself checkable.
+- One action, one confirmation; honest time frames and a named next contact.
+- Listen, acknowledge, stay calm, move to action; evidence for de-escalation is thin, so treat it as practice.
+- Turn repeated questions into tested how-tos.
