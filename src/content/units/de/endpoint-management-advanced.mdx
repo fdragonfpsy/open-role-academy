@@ -4,34 +4,63 @@ competency: endpoint-management
 level: advanced
 title: "Zentrale Endgeräteverwaltung: Rollout-Ringe, Compliance, Drift und Gerätelebenszyklus"
 objectives:
-  - Erklären, wie zentrale Geräteverwaltung funktioniert und was sie durchsetzen kann und was nicht.
-  - Einen Rollout in Ringen mit klaren Erfolgskriterien und Stoppregel planen.
-  - Regelverstöße und Konfigurationsabweichungen (Drift) erkennen und behandeln.
-  - Den Gerätelebenszyklus bis zur sicheren Ausmusterung einschließlich Datenlöschung planen.
+  - "Erklären, wie zentrale Geräteverwaltung funktioniert und was sie durchsetzen kann und was nicht."
+  - "Einen Rollout in Ringen mit klaren Erfolgskriterien und Stoppregel planen."
+  - "Regelverstöße, Konfigurationsabweichungen (Drift) und nicht patchbare Geräte erkennen und behandeln."
+  - "Den Gerätelebenszyklus bis zur sicheren Ausmusterung einschließlich Datenlöschung nach NIST SP 800-88 Rev. 2 planen."
 minutes: 35
 resources:
+  - microsoft-learn-windows-deployment-plan
+  - nist-sp-800-88r2-media-sanitization
+  - nist-sp-800-40r4-enterprise-patch-management
+  - microsoft-windows-10-end-of-support
+  - dissanayake-2021-software-security-patch-management-review
+  - bsi-it-grundschutz
   - wikipedia-de-mobile-device-management
   - wikipedia-disk-encryption
   - wikipedia-de-patch-software
   - wikipedia-mobile-device-management
-  - bsi-it-grundschutz
 status: ai-draft
 sources:
-  - title: "Mobile Device Management"
-    author: Wikipedia contributors
-    url: https://de.wikipedia.org/wiki/Mobile_Device_Management
+  - title: "Create a deployment plan (Windows update deployment rings)"
+    author: "Microsoft Learn"
+    url: https://learn.microsoft.com/windows/deployment/update/create-deployment-plan
+    license: free-access
+    licenseUrl: https://learn.microsoft.com/en-us/legal/termsofuse
+    usage: cited
+  - title: "NIST SP 800-88 Rev. 2: Guidelines for Media Sanitization (landing page and FAQ)"
+    author: "NIST"
+    url: https://csrc.nist.gov/pubs/sp/800/88/r2/final
+    license: free-access
+    licenseUrl: https://www.nist.gov/oism/copyrights
+    usage: cited
+  - title: "NIST SP 800-40 Rev. 4: Guide to Enterprise Patch Management Planning"
+    author: "Souppaya & Scarfone (NIST)"
+    url: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-40r4.pdf
+    license: free-access
+    licenseUrl: https://www.nist.gov/oism/copyrights
+    usage: cited
+  - title: "Windows 10 support has ended on October 14, 2025"
+    author: "Microsoft"
+    url: https://support.microsoft.com/en-US/Windows/Deployment/updates-lifecycle/windows-10-support-has-ended-on-october-14-2025
+    license: free-access
+    licenseUrl: https://www.microsoft.com/en-us/legal/terms-of-use
+    usage: cited
+  - title: "Mobile device management"
+    author: "Wikipedia contributors"
+    url: https://en.wikipedia.org/wiki/Mobile_device_management
     license: CC-BY-SA-4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
     usage: cited
   - title: "Disk encryption"
-    author: Wikipedia contributors
+    author: "Wikipedia contributors"
     url: https://en.wikipedia.org/wiki/Disk_encryption
     license: CC-BY-SA-4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
     usage: cited
-  - title: "Patch (Software)"
-    author: Wikipedia contributors
-    url: https://de.wikipedia.org/wiki/Patch_(Software)
+  - title: "Patch (computing)"
+    author: "Wikipedia contributors"
+    url: https://en.wikipedia.org/wiki/Patch_(computing)
     license: CC-BY-SA-4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
     usage: cited
@@ -39,40 +68,33 @@ sources:
 
 ## Geräte als Flotte verwalten
 
-Ab mehreren hundert Geräten skaliert Handarbeit nicht mehr, und Ausnahmen häufen sich. **Mobile Device Management (MDM)**, oft Endpoint Management genannt, wenn es auch Laptops umfasst, bezeichnet die zentrale Verwaltung von Geräten: Ein Verwaltungsdienst schickt Einstellungen, Anwendungen und Updates an registrierte Geräte und erhält deren Status. Typische Funktionen sind das Durchsetzen einer Konfiguration, die Verteilung von Software, das Einspielen von Patches sowie das Sperren oder Löschen eines verlorenen Geräts aus der Ferne. Der genaue Funktionsumfang unterscheidet sich zwischen Produkten und Betriebssystemen; gute Administrierende prüfen, was eine Plattform unterstützt, bevor sie dem Unternehmen eine Richtlinie zusagen.
-
-Behandle Konfiguration als **Soll-Zustand**: Du beschreibst, wie ein Gerät aussehen soll, und das System bringt die Geräte dorthin. Diese Beschreibung sollte wie Code versioniert und geprüft werden, damit du weißt, wer was geändert hat, und es rückgängig machen kannst.
+Bei Hunderten Geräten reicht Handarbeit nicht mehr. **Mobile Device Management (MDM)**, bei Laptops oft Endpoint-Management genannt, verwaltet Geräte zentral: Ein Verwaltungsdienst schickt Einstellungen, Anwendungen und Updates an angemeldete Geräte und empfängt deren Status. Typische Funktionen sind das Durchsetzen einer Konfiguration, das Verteilen von Software, das Einspielen von Patches und das Sperren oder Löschen verlorener Geräte aus der Ferne; die genauen Funktionen unterscheiden sich je nach Produkt und Betriebssystem. Behandle Konfiguration als **Soll-Zustand:** Beschreibe, wie ein Gerät aussehen soll, versioniere und prüfe die Beschreibung wie Code und lass das System die Geräte dorthin bringen.
 
 ## Rollout-Ringe
 
-Auch getestete Änderungen können auf echten Geräten scheitern. Ein **ringbasierter Rollout** begrenzt den Schaden:
+Auch getestete Änderungen können auf echten Geräten scheitern. Die Rollout-Hinweise von Microsoft beschreiben eine übliche Struktur aus drei Gruppen: Preview (vor allem IT-Administrierende, die das Update bewerten), Limited (ein Pilot an einer repräsentativen Auswahl von Geräten und Anwendungen im Netz) und Broad (alle anderen, nach einer Stabilisierungsphase). Es gebe keine festen Regeln für die Zahl der Ringe, und jeder Ring brauche Kriterien für den Übergang, etwa Zeit oder Verbreitung. Beschrieben wird auch ein „Red-Button“-Ansatz: Inhalte laufen weiter, bis ein Problem auftritt, dann stoppt eine Administratorin die weitere Verteilung. Ergänze:
 
-1. **Ring 0:** das IT-Team selbst.
-2. **Ring 1:** eine kleine, gemischte Pilotgruppe mit unterschiedlichen Modellen und Rollen.
-3. **Ring 2:** ein größerer Anteil der Nutzenden.
-4. **Ring 3:** alle übrigen.
+- was du zwischen den Ringen misst (Tickets, fehlgeschlagene Installationen, Startprobleme);
+- eine **Stoppregel:** wer den Rollout anhalten darf und wann;
+- kritische Gruppen aus frühen Ringen heraushalten und einen Rückfallplan (die Microsoft-Seite beschreibt keinen Rückbau, plane ihn selbst).
 
-Lege vorab fest, was du zwischen den Ringen misst (zum Beispiel Tickets, fehlgeschlagene Installationen, Startprobleme), wie lange du wartest und welche **Stoppregel** gilt: Wer darf den Rollout anhalten, und wann? Halte geschäftskritische Gruppen aus den frühen Ringen heraus und plane einen Rückweg ein.
+## Compliance, Drift und nicht patchbare Geräte
 
-## Compliance und Drift
+**Compliance** heißt: Ein Gerät erfüllt die Baseline. **Drift** ist die schleichende Abweichung von der Soll-Konfiguration durch manuelle Änderungen, fehlgeschlagene Updates oder lokale Software. Lege fest, was mit nicht konformen Geräten geschieht (erst eine Erinnerung, dann eingeschränkter Zugriff, mit klarer Kommunikation), suche die Ursachen wiederholter Verstöße, die oft auf eine fehlerhafte Regel oder einen fehlerhaften Prozess hinweisen, und lass Ausnahmen auslaufen.
 
-**Compliance** bedeutet, dass ein Gerät die Baseline erfüllt: verschlüsselt, gesperrt, gepatcht, unterstütztes Betriebssystem. **Drift** ist die schleichende Abweichung eines Geräts von der vorgesehenen Konfiguration, zum Beispiel durch manuelle Änderungen, fehlgeschlagene Updates oder lokale Software. Verwaltungswerkzeuge melden die Compliance; deine Aufgabe ist es, darauf zu reagieren:
-
-- Lege fest, was mit nicht konformen Geräten geschieht: zuerst eine Erinnerung, dann eingeschränkter Zugriff auf Unternehmensressourcen, und eine klare Kommunikation an die Nutzenden.
-- Finde die Ursache bei wiederholten Verstößen; oft zeigt sie ein Problem in Richtlinie oder Prozess, nicht bei der Person.
-- Prüfe Ausnahmen regelmäßig und lass sie auslaufen, sonst werden sie zum neuen Normalzustand.
+Manche Geräte lassen sich nicht patchen: Der Hersteller hat den Support beendet, oder die Software würde brechen. Der NIST-Leitfaden behandelt sie als eigene Kategorie mit eigenem Wartungsplan; in der Praxis heißt das Ausgleichsmaßnahmen wie Isolierung, eingeschränkte Nutzung und eine befristete Ausnahme. Windows 10 zeigt die Größenordnung: Microsoft hat den Support am 14. Oktober 2025 beendet, verbleibende Geräte erhalten also keine regulären Sicherheitsupdates, außer sie sind über ein erweitertes Update-Programm abgedeckt.
 
 ## Lebenszyklus und sichere Ausmusterung
 
-Ein Gerät hat einen Lebenszyklus: Planung und Beschaffung, Bereitstellung, Betrieb und Ausmusterung. Plane den Ersatz, bevor der Support endet und Sicherheitsupdates ausbleiben. Bei der Ausmusterung dürfen die Daten das Haus nicht mit dem Gerät verlassen. Die Möglichkeiten hängen vom Speichermedium und der Sensibilität der Daten ab. War das Laufwerk verschlüsselt, macht das Vernichten des Schlüssels die Daten unlesbar; deshalb hilft Verschlüsselung auch am Lebensende. Halte dich aber an die Löschrichtlinie deiner Organisation und an anerkannte Empfehlungen wie die des BSI für sensible Daten. Dokumentiere die Löschung und den Verbleib (Wiederverwendung, Spende, Recycling) in der Inventarliste. Entferne das Gerät aus dem Verwaltungsdienst, damit keine veralteten Einträge bleiben.
+Plane den Ersatz, bevor der Support endet. Bei der Ausmusterung dürfen die Daten das Gerät nicht verlassen. NIST SP 800-88 Rev. 2 (September 2025, löst Rev. 1 von 2014 ab) gliedert die Sanitisierung in **Clear, Purge und Destroy**, gewählt nach der Sensibilität der Daten. Laut dem NIST-FAQ (Juli 2026) ist mehrfaches Überschreiben unnötig, und Schreddern oder Pulverisieren ist für mittlere und hohe Schutzstufen unwirksam, weil moderne Speicher so dicht sind; es verweist auf Normen, die Schmelzen oder Verbrennen zur Zerstörung nennen. Das FAQ nennt auch Bedingungen, unter denen **kryptografisches Löschen** als Purge zählt: Das Verschlüsselungsmodul muss validiert sein (für US-Bundesbehörden), der Algorithmus braucht mindestens 128 Bit Sicherheitsstärke, es dürfen nie sensible Daten im Klartext gespeichert worden sein, bevor die Schlüssel eingerichtet waren, und die Schlüssel müssen endgültig vernichtet werden. Bevorzugt wird die Sanitisierung des ganzen Geräts. Eine Richtlinie sollte Nachweise verlangen, und das FAQ trennt *Verifikation* (lief das Verfahren fehlerfrei?) von *Validierung* (akzeptiert die Organisation das Restrisiko?). Folge der Löschrichtlinie deiner Organisation; bei sensiblen Daten bestimmt sie die Methode.
 
-## Praxisbeispiel
+## Beispiel
 
-Dein Unternehmen führt eine neue Sicherheits-Baseline ein, die Laufwerksverschlüsselung auf allen Laptops verlangt. Du wendest sie zuerst auf Ring 0 an, dann auf einen Pilot mit 30 Geräten aus verschiedenen Abteilungen. Im Pilot lassen sich fünf Laptops wegen einer alten Firmware-Version nicht verschlüsseln. Du pausierst, aktualisierst die Firmware über das Verwaltungswerkzeug und machst weiter. Während des Rollouts zeigt der Compliance-Bericht 12 weiterhin unverschlüsselte Geräte; du stellst fest, dass sie seit Wochen offline waren, und sprichst die Nutzenden an. Drei Monate später werden alte Laptops ausgemustert: Jeder wird gemäß Richtlinie gelöscht, die Löschung protokolliert und der Eintrag aus der Verwaltung entfernt.
+Dein Unternehmen verlangt Festplattenverschlüsselung auf allen Laptops. Du wendest sie auf Ring 0 an, dann auf einen Pilot mit 30 Geräten aus mehreren Abteilungen. Fünf Laptops scheitern wegen alter Firmware; du pausierst, aktualisierst die Firmware und machst weiter. Der Compliance-Bericht zeigt weiter 12 unverschlüsselte Geräte, wochenlang offline; du sprichst die Nutzenden an. Später werden alte Laptops ausgemustert. Bei ihnen wurde die Verschlüsselung im Neuzustand aktiviert, die Richtlinie erlaubt also kryptografisches Löschen mit Schlüsselvernichtung; ein Laptop wurde erst im letzten Jahr verschlüsselt, den löschst du mit einer anderen Methode. Jede Löschung wird protokolliert.
 
 ## Das Wichtigste in Kürze
 
-- Zentrale Verwaltung setzt den Soll-Zustand über die ganze Flotte durch; kenne die Grenzen jeder Plattform.
-- Rolle in Ringen aus, mit messbaren Kriterien, Stoppregel und Rückfallplan.
-- Verfolge die Compliance, untersuche Ursachen von Drift und lass Ausnahmen auslaufen.
-- Plane den gesamten Lebenszyklus und lösche und dokumentiere Geräte bei der Ausmusterung.
+- Zentrale Verwaltung setzt den Soll-Zustand durch; kenne die Grenzen jeder Plattform.
+- Rolle in Ringen aus, mit Kriterien, Stoppregel und einem Rückfallplan, den du selbst entwirfst.
+- Verfolge Compliance und Drift; gib nicht patchbaren Geräten einen Plan mit Ablaufdatum.
+- Mustere mit Clear, Purge oder Destroy aus; kryptografisches Löschen nur unter seinen Bedingungen; bewahre Nachweise auf.

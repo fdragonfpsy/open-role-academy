@@ -1,290 +1,410 @@
 competency: endpoint-management
 items:
-  - id: em-f-os-role
-    level: foundation
-    difficulty: 880
-    type: single
-    stem:
-      en: "What is the main job of an operating system?"
-      de: "Was ist die Hauptaufgabe eines Betriebssystems?"
-    options:
-      - en: "It manages the hardware and provides common services to programs."
-        de: "Es verwaltet die Hardware und stellt Programmen gemeinsame Dienste bereit."
-        correct: true
-      - en: "It protects the device from every kind of malware without any further software."
-        de: "Es schützt das Gerät ohne weitere Software vor jeder Art von Schadprogrammen."
-        correct: false
-      - en: "It connects the device to the internet and stores all of the user's files there."
-        de: "Es verbindet das Gerät mit dem Internet und speichert dort alle Dateien der Nutzenden."
-        correct: false
-      - en: "It provides the programs for office work, such as word processing and e-mail."
-        de: "Es liefert die Programme für die Büroarbeit, etwa Textverarbeitung und E-Mail."
-        correct: false
-    explanation:
-      en: "The operating system starts the device, manages memory, storage and peripherals and offers services that programs use. Security tools and cloud storage are separate software."
-      de: "Das Betriebssystem startet das Gerät, verwaltet Speicher, Datenspeicher und Peripherie und bietet Dienste, die Programme nutzen. Sicherheitswerkzeuge und Cloud-Speicher sind separate Software."
-    source: https://en.wikipedia.org/wiki/Operating_system
-  - id: em-f-trusted-source
-    level: foundation
-    difficulty: 930
-    type: single
-    stem:
-      en: "A user asks you to install a PDF tool they found on a random download website. What is the best first step?"
-      de: "Eine Nutzerin bittet dich, ein PDF-Werkzeug zu installieren, das sie auf einer beliebigen Downloadseite gefunden hat. Was ist der beste erste Schritt?"
-    options:
-      - en: "Check whether the organisation's software catalogue already offers an approved PDF tool."
-        de: "Prüfen, ob der Software-Katalog der Organisation bereits ein freigegebenes PDF-Werkzeug anbietet."
-        correct: true
-      - en: "Install it, because the user needs it quickly."
-        de: "Es installieren, weil die Person es schnell braucht."
-        correct: false
-      - en: "Install it and disable the antivirus so it does not interfere."
-        de: "Es installieren und das Antivirenprogramm ausschalten, damit es nicht stört."
-        correct: false
-      - en: "Tell the user that PDF files cannot be opened on company devices."
-        de: "Der Person sagen, dass PDF-Dateien auf Firmengeräten nicht geöffnet werden können."
-        correct: false
-    explanation:
-      en: "Software should come from trusted sources, and approved tools are usually available in the catalogue. Unknown downloads can contain harmful code, and switching off protection makes it worse."
-      de: "Software sollte aus vertrauenswürdigen Quellen stammen, und freigegebene Werkzeuge gibt es meist im Katalog. Unbekannte Downloads können schädlichen Code enthalten, und das Abschalten des Schutzes verschlimmert es."
-    source: https://en.wikipedia.org/wiki/Operating_system
-  - id: em-f-patch-purpose
-    level: foundation
-    difficulty: 980
-    type: single
-    stem:
-      en: "Why should updates and patches be installed promptly?"
-      de: "Warum sollten Updates und Patches zeitnah installiert werden?"
-    options:
-      - en: "They often close known security gaps that attackers could use."
-        de: "Sie schließen oft bekannte Sicherheitslücken, die Angreifende ausnutzen könnten."
-        correct: true
-      - en: "They always make the device faster."
-        de: "Sie machen das Gerät immer schneller."
-        correct: false
-      - en: "They are only needed once a device is older than three years."
-        de: "Sie sind erst nötig, wenn ein Gerät älter als drei Jahre ist."
-        correct: false
-      - en: "They remove the need for passwords."
-        de: "Sie machen Passwörter überflüssig."
-        correct: false
-    explanation:
-      en: "A patch fixes errors and security gaps. Gaps that are already known and fixed are easy targets on unpatched devices. Patches do not guarantee speed and do not replace passwords."
-      de: "Ein Patch behebt Fehler und Sicherheitslücken. Bekannte und bereits behobene Lücken sind auf ungepatchten Geräten leichte Ziele. Patches garantieren keine Geschwindigkeit und ersetzen keine Passwörter."
-    source: https://en.wikipedia.org/wiki/Patch_(computing)
-  - id: em-f-peripheral-check
-    level: foundation
-    difficulty: 1030
-    type: single
-    stem:
-      en: "A user's external monitor shows nothing after connecting it to the docking station. Which check comes first?"
-      de: "Der externe Monitor einer Nutzerin bleibt nach dem Anschluss an die Dockingstation schwarz. Welche Prüfung kommt zuerst?"
-    options:
-      - en: "Check that the cable is seated, the monitor is on and the right input is selected."
-        de: "Prüfen, ob das Kabel fest steckt, der Monitor eingeschaltet und der richtige Eingang gewählt ist."
-        correct: true
-      - en: "Reinstall the operating system, because display problems usually come from corrupted system files."
-        de: "Das Betriebssystem neu installieren, weil Anzeigeprobleme meist von beschädigten Systemdateien kommen."
-        correct: false
-      - en: "Order a new docking station, since a dock that shows nothing is most likely defective."
-        de: "Eine neue Dockingstation bestellen, da eine Dockingstation ohne Bild meist defekt ist."
-        correct: false
-      - en: "Update the graphics driver first, because an outdated driver is the usual cause of such faults."
-        de: "Zuerst den Grafiktreiber aktualisieren, weil ein veralteter Treiber die übliche Ursache solcher Fehler ist."
-        correct: false
-    explanation:
-      en: "Start with the simple and cheap checks: cable, power and input selection, then whether the operating system detects the display. Drastic steps come only after simple causes are ruled out."
-      de: "Beginne mit einfachen und günstigen Prüfungen: Kabel, Stromversorgung und Eingangswahl, danach, ob das Betriebssystem den Bildschirm erkennt. Drastische Schritte kommen erst, wenn einfache Ursachen ausgeschlossen sind."
-    source: https://en.wikipedia.org/wiki/Operating_system
-  - id: em-p-patch-cycle-order
-    level: practitioner
-    difficulty: 1180
-    type: single
-    stem:
-      en: "Which order describes a sensible patch cycle?"
-      de: "Welche Reihenfolge beschreibt einen sinnvollen Patch-Zyklus?"
-    options:
-      - en: "Collect, assess, test on a small group, deploy, verify."
-        de: "Sammeln, bewerten, an kleiner Gruppe testen, verteilen, prüfen."
-        correct: true
-      - en: "Deploy to everyone, then test, then assess."
-        de: "An alle verteilen, dann testen, dann bewerten."
-        correct: false
-      - en: "Verify, deploy, collect, test."
-        de: "Prüfen, verteilen, sammeln, testen."
-        correct: false
-      - en: "Wait until users complain, then deploy."
-        de: "Warten, bis sich Nutzende beschweren, dann verteilen."
-        correct: false
-    explanation:
-      en: "Testing on a small group before deployment limits the damage of a faulty patch, and verification afterwards finds devices that missed it. Reacting only to complaints leaves known gaps open."
-      de: "Ein Test an einer kleinen Gruppe vor der Verteilung begrenzt den Schaden eines fehlerhaften Patches, und die Prüfung danach findet Geräte, die ihn verpasst haben. Nur auf Beschwerden zu reagieren lässt bekannte Lücken offen."
-    source: https://en.wikipedia.org/wiki/Patch_(computing)
-  - id: em-p-image-benefit
-    level: practitioner
-    difficulty: 1220
-    type: single
-    stem:
-      en: "What is the main benefit of a standard image for new devices?"
-      de: "Was ist der Hauptvorteil eines Standard-Images für neue Geräte?"
-    options:
-      - en: "Devices start with identical, agreed settings and software, and setup is fast."
-        de: "Geräte starten mit identischen, vereinbarten Einstellungen und Software, und die Einrichtung geht schnell."
-        correct: true
-      - en: "The image never needs maintenance, because every device keeps the same state for its whole life."
-        de: "Das Image braucht keine Pflege, weil jedes Gerät seinen Zustand über die gesamte Lebensdauer behält."
-        correct: false
-      - en: "Each user gets a fully individual setup, because the image adapts itself to personal preferences."
-        de: "Jede Person erhält ein vollständig individuelles Setup, weil sich das Image an persönliche Vorlieben anpasst."
-        correct: false
-      - en: "It replaces regular patching, because everything installed from the image is automatically current."
-        de: "Es ersetzt das regelmäßige Patchen, weil alles, was aus dem Image installiert wird, automatisch aktuell ist."
-        correct: false
-    explanation:
-      en: "An image gives consistency and speed. It must be kept current, otherwise new devices start with outdated software, and patching is still needed afterwards."
-      de: "Ein Image bringt Einheitlichkeit und Tempo. Es muss aktuell gehalten werden, sonst starten neue Geräte mit veralteter Software, und Patchen bleibt danach nötig."
-    source: https://en.wikipedia.org/wiki/Mobile_device_management
-  - id: em-p-baseline-admin
-    level: practitioner
-    difficulty: 1280
-    type: single
-    stem:
-      en: "Why do security baselines usually limit administrator rights for everyday work?"
-      de: "Warum schränken Sicherheits-Baselines Administratorrechte für die tägliche Arbeit meist ein?"
-    options:
-      - en: "Malware running under an administrator account can do far more damage."
-        de: "Schadsoftware, die unter einem Administratorkonto läuft, kann viel mehr Schaden anrichten."
-        correct: true
-      - en: "Administrator accounts cannot be used for email and web browsing, so the baseline blocks them."
-        de: "Administratorkonten können nicht für E-Mail und Surfen genutzt werden, daher sperrt die Baseline sie."
-        correct: false
-      - en: "Standard accounts sign in faster and use less memory, which improves performance on older devices."
-        de: "Standardkonten melden sich schneller an und brauchen weniger Speicher, was ältere Geräte beschleunigt."
-        correct: false
-      - en: "Disk encryption can only be enabled by standard accounts, so administrators must be restricted first."
-        de: "Die Laufwerksverschlüsselung kann nur von Standardkonten aktiviert werden, daher müssen Administrierende zuerst eingeschränkt werden."
-        correct: false
-    explanation:
-      en: "Working with a standard account limits what a mistake or malicious program can change. Administrator rights are used only for tasks that need them."
-      de: "Mit einem Standardkonto ist begrenzt, was ein Fehler oder ein schädliches Programm ändern kann. Administratorrechte werden nur für Aufgaben genutzt, die sie brauchen."
-    source: https://en.wikipedia.org/wiki/Disk_encryption
-  - id: em-p-offboarding
-    level: practitioner
-    difficulty: 1330
-    type: single
-    stem:
-      en: "An employee leaves the company and returns the laptop. Which set of steps is most appropriate?"
-      de: "Ein Mitarbeiter verlässt das Unternehmen und gibt den Laptop zurück. Welche Schritte sind am passendsten?"
-    options:
-      - en: "Record the return, secure company data, disable accounts, wipe the device and update the asset list."
-        de: "Die Rückgabe erfassen, Firmendaten sichern, Konten sperren, das Gerät löschen und die Asset-Liste aktualisieren."
-        correct: true
-      - en: "Hand it to the next new colleague unchanged to save time, since the data of the former user is harmless."
-        de: "Es unverändert an die nächste neue Kollegin weitergeben, um Zeit zu sparen, da die Daten der früheren Person harmlos sind."
-        correct: false
-      - en: "Store it in a cupboard until a replacement is needed and only then decide what to do with it and its data."
-        de: "Es im Schrank lagern, bis Ersatz gebraucht wird, und erst dann über Gerät und Daten entscheiden."
-        correct: false
-      - en: "Delete the user's files and desktop icons and keep the device in use with the existing settings and accounts."
-        de: "Dateien und Desktop-Symbole der Person löschen und das Gerät mit den bestehenden Einstellungen und Konten weiterverwenden."
-        correct: false
-    explanation:
-      en: "Offboarding must be traceable and protect data: the previous user's data and access must not carry over, and the asset list must always show where a device is."
-      de: "Offboarding muss nachvollziehbar sein und Daten schützen: Daten und Zugänge der bisherigen Person dürfen nicht übernommen werden, und die Inventarliste muss immer zeigen, wo ein Gerät ist."
-    source: https://en.wikipedia.org/wiki/Disk_encryption
-  - id: em-a-ring-rollout
-    level: advanced
-    difficulty: 1520
-    type: single
-    stem:
-      en: "Why is a configuration change rolled out in rings instead of to all devices at once?"
-      de: "Warum wird eine Konfigurationsänderung in Ringen statt auf alle Geräte gleichzeitig ausgerollt?"
-    options:
-      - en: "A problem is found on a small group first, which limits the damage and allows a stop."
-        de: "Ein Problem zeigt sich zuerst an einer kleinen Gruppe, was den Schaden begrenzt und einen Stopp erlaubt."
-        correct: true
-      - en: "Rings make the change install faster, because each ring downloads it in parallel to the others."
-        de: "Ringe lassen die Änderung schneller installieren, weil jeder Ring sie parallel zu den anderen herunterlädt."
-        correct: false
-      - en: "Rings remove the need for testing, because later rings automatically copy the result of the first ring."
-        de: "Ringe machen Tests überflüssig, weil spätere Ringe das Ergebnis des ersten Rings automatisch übernehmen."
-        correct: false
-      - en: "Only the first ring needs monitoring, because devices in later rings are certain to behave in the same way."
-        de: "Nur der erste Ring muss überwacht werden, weil sich Geräte in späteren Ringen sicher gleich verhalten."
-        correct: false
-    explanation:
-      en: "Rings reduce the number of users affected by an unexpected failure. They work only with measurements between rings and a stop rule; they do not replace testing."
-      de: "Ringe verringern die Zahl der Nutzenden, die von einem unerwarteten Fehler betroffen sind. Sie wirken nur mit Messwerten zwischen den Ringen und einer Stoppregel; Tests ersetzen sie nicht."
-    source: https://en.wikipedia.org/wiki/Mobile_device_management
-  - id: em-a-drift
-    level: advanced
-    difficulty: 1570
-    type: single
-    stem:
-      en: "What is configuration drift?"
-      de: "Was ist Konfigurationsdrift?"
-    options:
-      - en: "The gradual divergence of a device from its intended configuration, for example through manual changes."
-        de: "Die schleichende Abweichung eines Geräts von der vorgesehenen Konfiguration, zum Beispiel durch manuelle Änderungen."
-        correct: true
-      - en: "The slow loss of performance of a device as its storage fills up and its hardware ages over several years."
-        de: "Der schleichende Leistungsverlust eines Geräts, wenn sich der Speicher füllt und die Hardware über Jahre altert."
-        correct: false
-      - en: "The movement of a device between offices or networks, which leaves its management record out of date."
-        de: "Der Wechsel eines Geräts zwischen Büros oder Netzen, wodurch sein Verwaltungseintrag veraltet."
-        correct: false
-      - en: "A patch that is installed twice because the deployment tool reports an incorrect status for the device."
-        de: "Ein Patch, der doppelt installiert wird, weil das Verteilwerkzeug einen falschen Status des Geräts meldet."
-        correct: false
-    explanation:
-      en: "Drift means the actual state no longer matches the desired state. It is detected through compliance reports and corrected by re-applying the configuration and fixing the cause."
-      de: "Drift bedeutet, dass der tatsächliche Zustand nicht mehr dem Soll-Zustand entspricht. Man erkennt sie über Compliance-Berichte und behebt sie durch erneutes Anwenden der Konfiguration und Beseitigen der Ursache."
-    source: https://en.wikipedia.org/wiki/Mobile_device_management
-  - id: em-a-noncompliance
-    level: advanced
-    difficulty: 1530
-    type: single
-    stem:
-      en: "Several devices repeatedly fall out of compliance with the baseline. What is the best reaction?"
-      de: "Mehrere Geräte fallen wiederholt aus der Compliance der Baseline. Was ist die beste Reaktion?"
-    options:
-      - en: "Investigate the cause, which may be in the policy or process, and talk with the affected users."
-        de: "Die Ursache untersuchen, die auch in Richtlinie oder Prozess liegen kann, und mit den betroffenen Nutzenden sprechen."
-        correct: true
-      - en: "Grant permanent exceptions for all of them, because repeated deviations show the baseline is unrealistic."
-        de: "Allen dauerhafte Ausnahmen gewähren, da wiederholte Abweichungen zeigen, dass die Baseline unrealistisch ist."
-        correct: false
-      - en: "Treat it as purely informational and wait, because compliance reports only matter before an audit."
-        de: "Es als rein informativ behandeln und abwarten, da Compliance-Berichte nur vor einem Audit zählen."
-        correct: false
-      - en: "Block the affected devices from the network at once and let the users contact the service desk themselves."
-        de: "Die betroffenen Geräte sofort vom Netz sperren und die Nutzenden selbst den Service Desk kontaktieren lassen."
-        correct: false
-    explanation:
-      en: "Repeated non-compliance often points to a flaw in the policy or process, for example devices that are offline for long periods. Permanent exceptions or dropping the baseline make the fleet less secure."
-      de: "Wiederholte Nichtkonformität weist oft auf einen Mangel in Richtlinie oder Prozess hin, zum Beispiel Geräte, die lange offline sind. Dauerhafte Ausnahmen oder das Streichen der Baseline machen die Flotte unsicherer."
-    source: https://en.wikipedia.org/wiki/Mobile_device_management
-  - id: em-a-retirement
-    level: advanced
-    difficulty: 1610
-    type: single
-    stem:
-      en: "Which approach fits the secure retirement of a laptop with an encrypted drive?"
-      de: "Welches Vorgehen passt zur sicheren Ausmusterung eines Laptops mit verschlüsseltem Laufwerk?"
-    options:
-      - en: "Follow the data-erasure policy, wipe or destroy the key, record it and remove the device from management and assets."
-        de: "Die Löschrichtlinie befolgen, den Schlüssel löschen oder zerstören, dies dokumentieren und das Gerät aus Verwaltung und Asset-Liste entfernen."
-        correct: true
-      - en: "Donate it unchanged, since the drive is encrypted anyway and the data cannot be read by anyone else later."
-        de: "Es unverändert spenden, da das Laufwerk ohnehin verschlüsselt ist und die Daten später niemand lesen kann."
-        correct: false
-      - en: "Delete only the user profile and reinstall the operating system, then pass the device on to a new owner."
-        de: "Nur das Benutzerprofil löschen, das Betriebssystem neu installieren und das Gerät an neue Besitzende weitergeben."
-        correct: false
-      - en: "Keep the device enrolled indefinitely so that it stays visible in the management console and in reports."
-        de: "Das Gerät unbegrenzt eingebunden lassen, damit es in der Verwaltungskonsole und in Berichten sichtbar bleibt."
-        correct: false
-    explanation:
-      en: "Encryption helps, since destroying the key makes data unreadable, but the process still needs a policy, documentation and cleanup of management and inventory entries. Deleting a profile does not wipe a device."
-      de: "Verschlüsselung hilft, denn das Vernichten des Schlüssels macht Daten unlesbar, aber der Prozess braucht trotzdem Richtlinie, Dokumentation und Bereinigung der Einträge in Verwaltung und Inventar. Das Löschen eines Profils löscht kein Gerät."
-    source: https://en.wikipedia.org/wiki/Disk_encryption
+- id: em-f-os-role
+  level: foundation
+  difficulty: 880
+  type: single
+  stem:
+    en: A colleague asks you to send "the instructions for installing the printer". Why should you first ask which operating system and version her laptop runs?
+    de: Eine Kollegin bittet dich um „die Anleitung zum Installieren des Druckers“. Warum solltest du zuerst fragen, welches Betriebssystem in welcher Version auf ihrem Laptop läuft?
+  options:
+  - en: Because the steps, the available software and the security updates depend on the operating system and its version
+    de: Weil die Schritte, die verfügbare Software und die Sicherheitsupdates vom Betriebssystem und seiner Version abhängen
+    correct: true
+  - en: Because the operating system decides how fast the printer can print and how many pages it can hold
+    de: Weil das Betriebssystem bestimmt, wie schnell der Drucker druckt und wie viele Seiten er fassen kann
+    correct: false
+  - en: Because every operating system uses a different cable for the printer and the cable must be ordered
+    de: Weil jedes Betriebssystem ein anderes Kabel für den Drucker nutzt und das Kabel bestellt werden muss
+    correct: false
+  - en: Because the operating system is only relevant for phones and tablets, not for laptops, so you want to rule it out
+    de: Weil das Betriebssystem nur für Smartphones und Tablets eine Rolle spielt, nicht für Laptops, und du es ausschließen willst
+    correct: false
+  explanation:
+    en: The operating system manages the hardware and offers services to programs, so the exact steps, drivers, available software and security updates depend on it. It does not set print speed, printers do not need a different cable per system, and laptops have operating systems like phones do.
+    de: Das Betriebssystem verwaltet die Hardware und bietet Programmen Dienste, daher hängen genaue Schritte, Treiber, verfügbare Software und Sicherheitsupdates davon ab. Es bestimmt weder die Druckgeschwindigkeit noch braucht jedes System ein anderes Kabel, und auch Laptops haben ein Betriebssystem wie Smartphones.
+  source: https://en.wikipedia.org/wiki/Operating_system
+- id: em-f-trusted-source
+  level: foundation
+  difficulty: 920
+  type: single
+  stem:
+    en: A user needs a PDF tool today and sends you a link to a free download page she found by searching. Your organisation has a software catalogue. What do you do?
+    de: Eine Nutzerin braucht heute ein PDF-Werkzeug und schickt dir den Link zu einer kostenlosen Download-Seite, die sie über die Suche gefunden hat. Deine Organisation hat einen Software-Katalog. Was tust du?
+  options:
+  - en: Install the program from that page, since it is free and a lot of people seem to use it
+    de: Das Programm von dieser Seite installieren, da es kostenlos ist und anscheinend viele es nutzen
+    correct: false
+  - en: Install the program from the organisation's catalogue or, if it is missing, from the vendor's official site after checking the licence
+    de: Das Programm aus dem Katalog der Organisation installieren oder, falls es fehlt, von der offiziellen Seite des Herstellers nach Prüfung der Lizenz
+    correct: true
+  - en: Ask a colleague to copy the installer onto a USB stick, because a file from a colleague is safe
+    de: Eine Kollegin bitten, den Installer auf einen USB-Stick zu kopieren, weil eine Datei von einer Kollegin sicher ist
+    correct: false
+  - en: Tell her to install it herself and to switch off the virus protection first so that nothing blocks the setup, then to report back if anything looks odd afterwards
+    de: Ihr sagen, sie solle es selbst installieren und vorher den Virenschutz ausschalten, damit nichts die Einrichtung blockiert, und sich danach zu melden, falls etwas seltsam wirkt
+    correct: false
+  explanation:
+    en: Software should come from a trusted source, either your own catalogue or the vendor, with the licence checked. Download pages found through a search, copied installers and switched-off protection all open the door to unwanted or harmful code.
+    de: Software sollte aus einer vertrauenswürdigen Quelle kommen, dem eigenen Katalog oder vom Hersteller, mit geprüfter Lizenz. Über die Suche gefundene Download-Seiten, kopierte Installer und abgeschalteter Schutz öffnen die Tür für unerwünschten oder schädlichen Code.
+  source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-40r4.pdf
+- id: em-f-patch-purpose
+  level: foundation
+  difficulty: 960
+  type: multi
+  stem:
+    en: Your organisation rolls out a security update that needs a restart. Which statements about patches and the rollout are correct?
+    de: Deine Organisation rollt ein Sicherheitsupdate aus, das einen Neustart braucht. Welche Aussagen zu Patches und zum Rollout stimmen?
+  options:
+  - en: A patch changes a program to fix errors or close security gaps
+    de: Ein Patch ändert ein Programm, um Fehler zu beheben oder Sicherheitslücken zu schließen
+    correct: true
+  - en: Patching is preventive maintenance and can remove a vulnerability completely, without removing functions
+    de: Patchen ist vorbeugende Wartung und kann eine Schwachstelle vollständig beseitigen, ohne Funktionen zu entfernen
+    correct: true
+  - en: You tell users about the restart and ask them to save their work first
+    de: Du sagst den Nutzenden Bescheid über den Neustart und bittest sie, vorher ihre Arbeit zu speichern
+    correct: true
+  - en: Updates never change how a program behaves, so no announcement is needed
+    de: Updates ändern nie, wie sich ein Programm verhält, daher ist keine Ankündigung nötig
+    correct: false
+  explanation:
+    en: Patches fix errors and close gaps; NIST calls enterprise patching preventive maintenance and notes that patching and upgrading are the only risk responses that remove a vulnerability completely without removing functionality. Because updates can change behaviour and need restarts, users should be told and asked to save their work.
+    de: Patches beheben Fehler und schließen Lücken; NIST nennt das Patchen in Unternehmen vorbeugende Wartung und hält fest, dass Patchen und Aktualisieren die einzigen Risikoreaktionen sind, die eine Schwachstelle vollständig beseitigen, ohne Funktionen zu entfernen. Weil Updates das Verhalten ändern und Neustarts brauchen können, sollten Nutzende informiert werden und ihre Arbeit speichern.
+  source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-40r4.pdf
+- id: em-f-end-of-support
+  level: foundation
+  difficulty: 1000
+  type: single
+  stem:
+    en: While setting up a laptop for a returning employee you see it still runs Windows 10. What should you do?
+    de: Beim Einrichten eines Laptops für einen zurückkehrenden Mitarbeiter siehst du, dass er noch Windows 10 nutzt. Was solltest du tun?
+  options:
+  - en: Nothing special, because the laptop keeps working and updates will arrive as before
+    de: Nichts Besonderes, denn der Laptop läuft weiter und Updates kommen wie bisher
+    correct: false
+  - en: Report that this version no longer receives regular security updates and ask which upgrade or replacement route applies
+    de: Melden, dass diese Version keine regulären Sicherheitsupdates mehr erhält, und fragen, welcher Upgrade- oder Ersatzweg gilt
+    correct: true
+  - en: Download updates from third-party websites to make up for the missing official ones
+    de: Updates von Websites Dritter herunterladen, um die fehlenden offiziellen auszugleichen
+    correct: false
+  - en: Switch off the firewall so that the old system does not run into compatibility problems with the newer office programs and printers
+    de: Die Firewall ausschalten, damit das alte System keine Kompatibilitätsprobleme mit den neueren Büroprogrammen und Druckern bekommt
+    correct: false
+  explanation:
+    en: 'Microsoft ended support for Windows 10 on 14 October 2025: no technical assistance, feature updates or security updates, although the software keeps running (a consumer extended-updates programme runs until 12 October 2027). An unsupported device is a risk to flag; unofficial downloads and a disabled firewall make it worse.'
+    de: 'Microsoft hat den Support für Windows 10 am 14. Oktober 2025 beendet: keine technische Unterstützung, keine Funktionsupdates und keine Sicherheitsupdates, obwohl die Software weiterläuft (ein erweitertes Programm für Privatkunden läuft bis zum 12. Oktober 2027). Ein nicht unterstütztes Gerät ist ein Risiko, das du melden solltest; inoffizielle Downloads und eine abgeschaltete Firewall verschlimmern es.'
+  source: https://support.microsoft.com/en-US/Windows/Deployment/updates-lifecycle/windows-10-support-has-ended-on-october-14-2025
+- id: em-f-peripheral-check
+  level: foundation
+  difficulty: 1040
+  type: single
+  stem:
+    en: A new second monitor stays black. Which check should come first?
+    de: Ein neuer zweiter Monitor bleibt schwarz. Welche Prüfung kommt zuerst?
+  options:
+  - en: Reinstall the operating system so that the display settings start from zero
+    de: Das Betriebssystem neu installieren, damit die Anzeigeeinstellungen bei null beginnen
+    correct: false
+  - en: Order a different monitor in case this one is defective from the factory
+    de: Einen anderen Monitor bestellen, falls dieser ab Werk defekt ist
+    correct: false
+  - en: Check that the cable is seated, the monitor is powered and switched on, and the operating system lists it
+    de: Prüfen, ob das Kabel fest sitzt, der Monitor Strom hat und eingeschaltet ist und das Betriebssystem ihn auflistet
+    correct: true
+  - en: Replace the graphics driver with a version from a download site that promises better results
+    de: Den Grafiktreiber durch eine Version von einer Download-Seite ersetzen, die bessere Ergebnisse verspricht
+    correct: false
+  explanation:
+    en: 'Start with the simple, cheap checks: cable, power and whether the system detects the device. Reinstalling, replacing hardware or installing drivers from unknown sites are drastic steps for later, and the last one is also a security risk.'
+    de: 'Beginne mit den einfachen, günstigen Prüfungen: Kabel, Strom und ob das System das Gerät erkennt. Neuinstallation, Hardware-Tausch oder Treiber von unbekannten Seiten sind drastische Schritte für später, und der letzte ist zudem ein Sicherheitsrisiko.'
+  source: https://en.wikipedia.org/wiki/Operating_system
+- id: em-p-patch-cycle-order
+  level: practitioner
+  difficulty: 1200
+  type: single
+  stem:
+    en: A vendor publishes a security update for the 400 laptops you manage. Which order of work is best?
+    de: Ein Hersteller veröffentlicht ein Sicherheitsupdate für die 400 Laptops, die du verwaltest. Welche Reihenfolge ist am besten?
+  options:
+  - en: Deploy to all 400 at once, then assess whether it is relevant and test on whoever reports problems
+    de: An alle 400 gleichzeitig ausrollen, dann bewerten, ob es relevant ist, und bei denen testen, die Probleme melden
+    correct: false
+  - en: Test on the IT team, deploy to everyone, assess the risk afterwards and verify only if users complain
+    de: Beim IT-Team testen, an alle ausrollen, das Risiko danach bewerten und nur kontrollieren, wenn Nutzende sich beschweren
+    correct: false
+  - en: Assess relevance and exploitation, test on a small group, deploy at an agreed time, then verify which devices still miss it
+    de: Relevanz und Ausnutzung bewerten, an einer kleinen Gruppe testen, zum vereinbarten Zeitpunkt ausrollen und dann kontrollieren, welche Geräte ihn noch nicht haben
+    correct: true
+  - en: Wait three months so that other companies find the faulty patches first, then deploy
+    de: Drei Monate warten, damit andere Unternehmen die fehlerhaften Patches zuerst finden, und dann ausrollen
+    correct: false
+  explanation:
+    en: A sound routine assesses the patch (is it relevant, is the vulnerability exploited?), tests on a small group, deploys at an agreed time and verifies the result, as NIST's prepare, implement and verify steps describe. Skipping tests or checks risks breakage or unpatched devices, and waiting months leaves known gaps open.
+    de: Eine solide Routine bewertet den Patch (relevant, wird die Schwachstelle ausgenutzt?), testet an einer kleinen Gruppe, rollt zum vereinbarten Zeitpunkt aus und kontrolliert das Ergebnis, wie es die NIST-Schritte Vorbereiten, Einspielen und Prüfen beschreiben. Wer Tests oder Kontrolle auslässt, riskiert Ausfälle oder ungepatchte Geräte, und monatelanges Warten lässt bekannte Lücken offen.
+  source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-40r4.pdf
+- id: em-p-kev-prioritise
+  level: practitioner
+  difficulty: 1300
+  type: single
+  stem:
+    en: On the same Tuesday you receive update A, for a vulnerability with a high severity score and no known exploitation, and update B, for a browser vulnerability that is in CISA's known-exploited catalogue. What do you do first?
+    de: Am selben Dienstag erhältst du Update A für eine Schwachstelle mit hohem Schweregrad ohne bekannte Ausnutzung und Update B für eine Browser-Schwachstelle, die im Katalog bekannter ausgenutzter Schwachstellen der CISA steht. Was tust du zuerst?
+  options:
+  - en: Update A, because a high severity score always means a higher risk than a vulnerability that is merely being exploited by some attackers somewhere
+    de: Update A, weil ein hoher Schweregrad immer ein höheres Risiko bedeutet als eine Schwachstelle, die nur von irgendwelchen Angreifern irgendwo ausgenutzt wird
+    correct: false
+  - en: Update B on a fast track, because the catalogue lists vulnerabilities with reliable evidence of exploitation; update A follows the normal cycle
+    de: Update B auf dem schnellen Weg, weil der Katalog Schwachstellen mit verlässlichen Belegen für Ausnutzung listet; Update A folgt dem normalen Zyklus
+    correct: true
+  - en: Neither, until a vendor confirms in writing that your devices are affected by exploitation attempts
+    de: Keines von beiden, bis der Hersteller schriftlich bestätigt, dass deine Geräte von Angriffsversuchen betroffen sind
+    correct: false
+  - en: Both on the same day to all devices without testing, because the catalogue obliges every company to patch at once
+    de: Beide am selben Tag ohne Test auf alle Geräte, weil der Katalog jedes Unternehmen verpflichtet, sofort zu patchen
+    correct: false
+  explanation:
+    en: Known exploitation is a strong reason to move faster; CISA only lists vulnerabilities with reliable evidence of exploitation. BOD 22-01 sets a two-week default for US federal agencies, and it does not bind your company, so you still test and decide. A score alone does not say whether anyone attacks the flaw.
+    de: Bekannte Ausnutzung ist ein starker Grund, schneller zu handeln; die CISA listet nur Schwachstellen mit verlässlichen Belegen für Ausnutzung. BOD 22-01 setzt für US-Bundesbehörden eine Standardfrist von zwei Wochen und bindet dein Unternehmen nicht, du testest und entscheidest also weiterhin. Ein Wert allein sagt nicht, ob jemand die Lücke angreift.
+  source: https://www.cisa.gov/binding-operational-directive-22-01
+- id: em-p-image-benefit
+  level: practitioner
+  difficulty: 1230
+  type: single
+  stem:
+    en: Your standard image was last updated eight months ago. Each new laptop now needs two hours of updates after the first start. What is the best change?
+    de: Dein Standard-Image wurde zuletzt vor acht Monaten aktualisiert. Jeder neue Laptop braucht nun nach dem ersten Start zwei Stunden für Updates. Was ist die beste Änderung?
+  options:
+  - en: Rebuild the image on a fixed schedule and after major updates, and keep it minimal so that it fits many roles
+    de: Das Image nach festem Plan und nach größeren Updates neu bauen und schlank halten, damit es zu vielen Rollen passt
+    correct: true
+  - en: Stop using the image and set up every laptop by hand so that each one is current
+    de: Das Image nicht mehr nutzen und jeden Laptop von Hand einrichten, damit jeder aktuell ist
+    correct: false
+  - en: Add all software that any role might ever need so that no installation is needed later
+    de: Alle Software aufnehmen, die irgendeine Rolle je braucht, damit später nichts mehr installiert werden muss
+    correct: false
+  - en: Keep the image as it is and ask users to wait, because updates after the first start are normal
+    de: Das Image lassen, wie es ist, und die Nutzenden bitten zu warten, weil Updates nach dem ersten Start normal sind
+    correct: false
+  explanation:
+    en: A standard image saves time only while it is current; a schedule keeps the starting point close to the present, and a minimal image fits many roles. Manual setup loses consistency, a bloated image goes stale faster, and accepting two hours of waiting wastes the point of an image.
+    de: Ein Standard-Image spart nur Zeit, solange es aktuell ist; ein Plan hält den Ausgangspunkt nah an der Gegenwart, und ein schlankes Image passt zu vielen Rollen. Handarbeit verliert die Einheitlichkeit, ein überladenes Image veraltet schneller, und zwei Stunden Wartezeit zu akzeptieren verfehlt den Sinn eines Images.
+  source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-40r4.pdf
+- id: em-p-baseline-admin
+  level: practitioner
+  difficulty: 1270
+  type: single
+  stem:
+    en: A designer asks for local administrator rights because she wants to install a plug-in for her graphics program. What is the best answer?
+    de: Eine Designerin bittet um lokale Administratorrechte, weil sie ein Plug-in für ihr Grafikprogramm installieren will. Was ist die beste Antwort?
+  options:
+  - en: Give her permanent admin rights, as designers need flexibility, she is an experienced user and she promised to be careful with what she installs
+    de: Ihr dauerhafte Admin-Rechte geben, da Designer Flexibilität brauchen, sie erfahren ist und versprochen hat, bei dem, was sie installiert, vorsichtig zu sein
+    correct: false
+  - en: Refuse and tell her that plug-ins are not allowed on company devices
+    de: Ablehnen und ihr sagen, dass Plug-ins auf Firmengeräten nicht erlaubt sind
+    correct: false
+  - en: Ask her to install it on her private laptop and send the result by e-mail
+    de: Sie bitten, es auf ihrem privaten Laptop zu installieren und das Ergebnis per E-Mail zu schicken
+    correct: false
+  - en: Keep her standard account, check the plug-in and licence, and install it from the catalogue or through an approved elevation process
+    de: Ihr Standardkonto belassen, Plug-in und Lizenz prüfen und es aus dem Katalog oder über ein freigegebenes Verfahren zur Rechteerhöhung installieren
+    correct: true
+  explanation:
+    en: A baseline keeps users on standard accounts because malware running with administrator rights can do far more damage. The need is real, so give a controlled route (catalogue or approved elevation) rather than a flat refusal, permanent rights or a workaround on private devices.
+    de: Eine Baseline hält Nutzende auf Standardkonten, weil Schadsoftware mit Administratorrechten weit mehr Schaden anrichten kann. Der Bedarf ist echt, biete also einen kontrollierten Weg (Katalog oder freigegebene Rechteerhöhung) statt einer pauschalen Ablehnung, Dauerrechten oder einer Umgehung auf privaten Geräten.
+  source: https://en.wikipedia.org/wiki/Disk_encryption
+- id: em-p-offboarding
+  level: practitioner
+  difficulty: 1330
+  type: single
+  stem:
+    en: A laptop comes back from an employee who left today. Which sequence fits good offboarding?
+    de: Ein Laptop kommt von einem Mitarbeiter zurück, der heute ausgeschieden ist. Welche Abfolge entspricht gutem Offboarding?
+  options:
+  - en: Record the return, secure the organisation's data and disable accounts as agreed, wipe the device, update the asset list and prepare it for reuse
+    de: Rückgabe erfassen, Daten der Organisation sichern und Konten wie vereinbart sperren, das Gerät löschen, die Inventarliste aktualisieren und es für die Wiederverwendung vorbereiten
+    correct: true
+  - en: Hand the laptop to the next new employee as it is, because the old user's files do no harm and the setup would only cost time that the team does not have
+    de: Den Laptop unverändert an den nächsten neuen Mitarbeiter geben, weil die Dateien des alten Nutzers nicht schaden und die Einrichtung nur Zeit kostet, die das Team nicht hat
+    correct: false
+  - en: Wipe it immediately, then check with the manager whether any project data was on it
+    de: Sofort löschen und danach bei der Führungskraft fragen, ob Projektdaten darauf waren
+    correct: false
+  - en: Put it in a cupboard and update the asset list in the next quarterly review
+    de: Ihn in einen Schrank legen und die Inventarliste bei der nächsten Quartalsprüfung aktualisieren
+    correct: false
+  explanation:
+    en: Organisational data must be secured before the wipe, accounts handled as agreed, and the asset list updated at once so ownership is always known. Wiping first loses data nobody has secured, and reuse without a wipe or a delayed list leaves old data and unclear ownership.
+    de: Daten der Organisation müssen vor dem Löschen gesichert, Konten wie vereinbart behandelt und die Inventarliste sofort aktualisiert werden, damit der Besitz immer bekannt ist. Zuerst zu löschen vernichtet Daten, die niemand gesichert hat, und Wiederverwendung ohne Löschung oder eine verspätete Liste lässt alte Daten und unklaren Besitz zurück.
+  source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-40r4.pdf
+- id: em-a-ring-rollout
+  level: advanced
+  difficulty: 1520
+  type: single
+  stem:
+    en: In ring 1 of a 40-device pilot, 3 devices of one laptop model fail to boot after the update. The plan says to move to ring 2 tomorrow. What do you do?
+    de: In Ring 1 eines Pilots mit 40 Geräten starten 3 Geräte eines Laptop-Modells nach dem Update nicht mehr. Der Plan sieht den Wechsel zu Ring 2 morgen vor. Was tust du?
+  options:
+  - en: Move on to ring 2, because 3 of 40 is less than 10 % and the rest of the pilot looks fine, so the schedule announced to the departments should not slip
+    de: Zu Ring 2 übergehen, weil 3 von 40 weniger als 10 % sind und der Rest des Piloten unauffällig ist, der den Abteilungen angekündigte Zeitplan also nicht rutschen soll
+    correct: false
+  - en: Pause the rollout under the stop rule, analyse the affected model, and continue only when the cause is fixed or that model is excluded
+    de: Den Rollout nach der Stoppregel anhalten, das betroffene Modell analysieren und erst weitermachen, wenn die Ursache behoben oder das Modell ausgenommen ist
+    correct: true
+  - en: Roll back all 40 pilot devices and cancel the update for the whole company
+    de: Alle 40 Pilotgeräte zurückrollen und das Update für das ganze Unternehmen absagen
+    correct: false
+  - en: Move on to ring 2 but warn those users that three laptops had boot problems
+    de: Zu Ring 2 übergehen, aber diese Nutzenden warnen, dass drei Laptops Startprobleme hatten
+    correct: false
+  explanation:
+    en: Rings exist to find problems that tests missed, and the criteria for moving on should decide, with a stop rule that someone may use. A failure tied to one model is exactly what a pilot should reveal; moving on spreads it, and cancelling everything over one model is also an overreaction. Microsoft's guidance describes criteria between rings and a way to stop distribution.
+    de: Ringe sollen Probleme finden, die Tests übersehen haben, und die Kriterien für den Übergang sollen entscheiden, mit einer Stoppregel, die jemand nutzen darf. Ein Fehler, der an ein Modell gebunden ist, ist genau das, was ein Pilot zeigen soll; weiterzumachen verbreitet ihn, und alles wegen eines Modells abzusagen wäre ebenfalls übertrieben. Die Hinweise von Microsoft beschreiben Kriterien zwischen den Ringen und einen Weg, die Verteilung zu stoppen.
+  source: https://learn.microsoft.com/windows/deployment/update/create-deployment-plan
+- id: em-a-drift
+  level: advanced
+  difficulty: 1560
+  type: single
+  stem:
+    en: The compliance report shows 12 devices without disk encryption. All 12 have been offline for weeks. What is the most sensible approach?
+    de: Der Compliance-Bericht zeigt 12 Geräte ohne Laufwerksverschlüsselung. Alle 12 sind seit Wochen offline. Was ist das sinnvollste Vorgehen?
+  options:
+  - en: Ignore them, since offline devices cannot be attacked over the network
+    de: Sie ignorieren, da Geräte offline nicht über das Netz angegriffen werden können
+    correct: false
+  - en: Contact the users, bring the devices online, enforce the setting and record the reason for the delay, so that you see whether the cause is the process
+    de: Die Nutzenden kontaktieren, die Geräte online bringen, die Einstellung durchsetzen und den Grund der Verzögerung festhalten, um zu sehen, ob der Prozess die Ursache ist
+    correct: true
+  - en: Block the users' accounts at once without a message and wait for them to call the service desk, which shows that they still use the devices
+    de: Die Konten der Nutzenden sofort ohne Mitteilung sperren und abwarten, bis sie beim Service Desk anrufen, was zeigt, dass sie die Geräte noch nutzen
+    correct: false
+  - en: Remove the encryption requirement for these devices so that the report turns green
+    de: Die Verschlüsselungsanforderung für diese Geräte aufheben, damit der Bericht grün wird
+    correct: false
+  explanation:
+    en: Offline devices still hold data, and a lost laptop does not need a network attack to expose it. Reach the users, enforce the setting and use the cause to improve the process; blocking without notice or loosening the policy only hides the gap.
+    de: Offline-Geräte enthalten weiterhin Daten, und ein verlorener Laptop braucht keinen Netzangriff, um sie preiszugeben. Sprich die Nutzenden an, setze die Einstellung durch und nutze die Ursache, um den Prozess zu verbessern; Sperren ohne Mitteilung oder eine gelockerte Vorgabe verdecken die Lücke nur.
+  source: https://en.wikipedia.org/wiki/Mobile_device_management
+- id: em-a-unpatchable
+  level: advanced
+  difficulty: 1580
+  type: single
+  stem:
+    en: A lab computer controls a measuring device whose software only runs on an operating system that no longer receives updates. Replacement is planned in 14 months. What is the best interim plan?
+    de: Ein Laborrechner steuert ein Messgerät, dessen Software nur auf einem Betriebssystem läuft, das keine Updates mehr erhält. Der Ersatz ist in 14 Monaten geplant. Was ist die beste Übergangslösung?
+  options:
+  - en: Accept the risk without further action, because the replacement is already planned and the lab network is small and rarely used by outsiders
+    de: Das Risiko ohne weitere Maßnahmen akzeptieren, weil der Ersatz schon geplant ist und das Labornetz klein ist und selten von Fremden genutzt wird
+    correct: false
+  - en: Install unofficial patches from a community forum so that it counts as up to date
+    de: Inoffizielle Patches aus einem Community-Forum installieren, damit es als aktuell gilt
+    correct: false
+  - en: Switch the computer off for the 14 months and do the measurements by hand
+    de: Den Rechner für die 14 Monate abschalten und die Messungen von Hand durchführen
+    correct: false
+  - en: 'Treat it as an unpatchable asset: isolate it from the network, limit who uses it, record a dated exception and review it regularly'
+    de: 'Ihn als nicht patchbares Gerät behandeln: vom Netz isolieren, die Nutzung einschränken, eine befristete Ausnahme erfassen und regelmäßig prüfen'
+    correct: true
+  explanation:
+    en: NIST's patch guide treats unpatchable assets as their own category with their own maintenance plan; compensating measures and a time-limited exception keep the risk visible and bounded. Doing nothing, unofficial patches or stopping the work do not manage it.
+    de: Der NIST-Patch-Leitfaden behandelt nicht patchbare Geräte als eigene Kategorie mit eigenem Wartungsplan; Ausgleichsmaßnahmen und eine befristete Ausnahme halten das Risiko sichtbar und begrenzt. Nichtstun, inoffizielle Patches oder ein Arbeitsstopp steuern es nicht.
+  source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-40r4.pdf
+- id: em-a-retire-ce
+  level: advanced
+  difficulty: 1600
+  type: single
+  stem:
+    en: Laptops are retired after three years. Disk encryption was enabled at first setup, with keys stored in the management system. The policy asks for the cheapest purge that fits NIST SP 800-88 Rev. 2. Which approach fits, if the other conditions hold?
+    de: Laptops werden nach drei Jahren ausgemustert. Die Laufwerksverschlüsselung war bei der Ersteinrichtung aktiviert, die Schlüssel liegen im Verwaltungssystem. Die Richtlinie verlangt das günstigste Purge nach NIST SP 800-88 Rev. 2. Welcher Ansatz passt, wenn die übrigen Bedingungen erfüllt sind?
+  options:
+  - en: 'Cryptographic erase: permanently destroy all copies of the keys, using a strong algorithm and a validated module, and log it'
+    de: 'Kryptografisches Löschen: alle Kopien der Schlüssel endgültig vernichten, mit starkem Algorithmus und validiertem Modul, und es protokollieren'
+    correct: true
+  - en: Overwrite each drive seven times with a legacy scheme, because NIST requires multiple passes, and check a sample afterwards with a recovery tool
+    de: Jedes Laufwerk siebenmal mit einem alten Verfahren überschreiben, weil NIST mehrere Durchgänge verlangt, und danach stichprobenartig mit einem Wiederherstellungsprogramm prüfen
+    correct: false
+  - en: Delete the user's files and empty the recycle bin, then hand the laptops to a charity
+    de: Die Dateien der Nutzenden löschen, den Papierkorb leeren und die Laptops einer Hilfsorganisation geben
+    correct: false
+  - en: Format the drive quickly and rely on the lock screen password to keep data safe
+    de: Das Laufwerk schnell formatieren und sich auf das Sperrbildschirm-Passwort verlassen, um Daten zu schützen
+    correct: false
+  explanation:
+    en: NIST's FAQ accepts cryptographic erase as a purge when the encryption was in place before sensitive data was stored, the strength is at least 128-bit, the module is validated (for US federal agencies) and the keys are permanently destroyed. It calls multi-pass overwriting unnecessary, and deleting files or quick formatting does not make data infeasible to recover.
+    de: Das NIST-FAQ akzeptiert kryptografisches Löschen als Purge, wenn die Verschlüsselung vor dem Speichern sensibler Daten bestand, die Stärke mindestens 128 Bit beträgt, das Modul validiert ist (für US-Bundesbehörden) und die Schlüssel endgültig vernichtet werden. Mehrfaches Überschreiben nennt es unnötig, und Dateien löschen oder schnell formatieren macht eine Wiederherstellung nicht aussichtslos.
+  source: https://csrc.nist.gov/pubs/sp/800/88/r2/final
+- id: em-a-retire-plaintext
+  level: advanced
+  difficulty: 1620
+  type: single
+  stem:
+    en: One retired laptop was only encrypted last year, after two years of unencrypted use. The policy would allow cryptographic erase for the others. What is correct for this one?
+    de: Ein ausgemusterter Laptop wurde erst im letzten Jahr verschlüsselt, nach zwei Jahren ohne Verschlüsselung. Die Richtlinie würde bei den anderen kryptografisches Löschen erlauben. Was gilt für diesen?
+  options:
+  - en: Cryptographic erase is enough, because the keys are destroyed and the drive is encrypted now
+    de: Kryptografisches Löschen genügt, weil die Schlüssel vernichtet werden und das Laufwerk jetzt verschlüsselt ist
+    correct: false
+  - en: Cryptographic erase is enough if you also empty the recycle bin and run a quick format afterwards
+    de: Kryptografisches Löschen genügt, wenn du zusätzlich den Papierkorb leerst und danach schnell formatierst
+    correct: false
+  - en: Use another purge or destroy method, because data may have been stored in plaintext before the keys were set up
+    de: Eine andere Purge- oder Destroy-Methode nutzen, weil vor der Einrichtung der Schlüssel Daten im Klartext gespeichert gewesen sein können
+    correct: true
+  - en: No sanitisation is needed, because the laptop has been encrypted for a year and nobody will look
+    de: Keine Sanitisierung nötig, weil der Laptop seit einem Jahr verschlüsselt ist und niemand nachsehen wird
+    correct: false
+  explanation:
+    en: One of NIST's conditions for cryptographic erase is that no sensitive data was ever stored in plaintext before the keys were established. Encrypting in place does not guarantee that old plaintext blocks are gone, so another method is needed; a quick format or an assumption that nobody will look does not close the gap.
+    de: Eine der NIST-Bedingungen für kryptografisches Löschen lautet, dass nie sensible Daten im Klartext gespeichert waren, bevor die Schlüssel eingerichtet wurden. Nachträgliches Verschlüsseln garantiert nicht, dass alte Klartextblöcke weg sind, daher braucht es eine andere Methode; schnelles Formatieren oder die Annahme, dass niemand nachsieht, schließt die Lücke nicht.
+  source: https://csrc.nist.gov/pubs/sp/800/88/r2/final
+- id: em-a-shred
+  level: advanced
+  difficulty: 1550
+  type: single
+  stem:
+    en: A colleague suggests running old SSDs through an office shredder "to be safe" before disposal. The drives held confidential data. What is the best response, based on NIST's 2026 FAQ?
+    de: Ein Kollege schlägt vor, alte SSDs vor der Entsorgung durch einen Büroschredder zu schicken, „um sicherzugehen“. Auf den Laufwerken lagen vertrauliche Daten. Was ist die beste Antwort nach dem NIST-FAQ von 2026?
+  options:
+  - en: Agree, because shredding is the most reliable destroy method for every kind of storage, it is quick to do in the office and leaves visible proof
+    de: Zustimmen, weil Schreddern für jede Art von Speicher die zuverlässigste Zerstörungsmethode ist, im Büro schnell geht und sichtbaren Beweis liefert
+    correct: false
+  - en: Agree, but shred each drive twice so that the pieces are small enough
+    de: Zustimmen, aber jedes Laufwerk zweimal schreddern, damit die Stücke klein genug sind
+    correct: false
+  - en: 'Disagree: shredding is ineffective for medium and high categories on dense modern media; use a purge or a destroy method listed in standards'
+    de: 'Widersprechen: Schreddern ist für mittlere und hohe Kategorien bei dichten modernen Medien unwirksam; nutze ein Purge oder eine in Normen genannte Zerstörung'
+    correct: true
+  - en: Disagree, because destruction is never allowed and every drive must be overwritten
+    de: Widersprechen, weil Zerstörung nie erlaubt ist und jedes Laufwerk überschrieben werden muss
+    correct: false
+  explanation:
+    en: The FAQ says shredding and pulverising are ineffective for medium and high categories because of data density, and points to melting or incineration as destruction listed in standards. Destruction is allowed, so the last answer is wrong; shredding twice does not fix the density problem.
+    de: Das FAQ sagt, dass Schreddern und Pulverisieren für mittlere und hohe Kategorien wegen der Datendichte unwirksam sind, und verweist auf Schmelzen oder Verbrennen als in Normen genannte Zerstörung. Zerstörung ist erlaubt, die letzte Antwort ist also falsch; zweimaliges Schreddern löst das Dichteproblem nicht.
+  source: https://csrc.nist.gov/pubs/sp/800/88/r2/final
+- id: em-a-patch-evidence
+  level: advanced
+  difficulty: 1540
+  type: single
+  stem:
+    en: 'A manager says: "Patching is purely a technical problem, so buying a better tool will fix our delays." What does a 2021 review of 72 studies say, and how strong is that evidence?'
+    de: 'Eine Führungskraft sagt: „Patchen ist ein rein technisches Problem, ein besseres Werkzeug löst unsere Verzögerungen.“ Was sagt ein Review von 2021 über 72 Studien, und wie belastbar ist das?'
+  options:
+  - en: It lists 14 socio-technical challenges, such as weak collaboration and communication, and notes that only 20.8 % of solutions were rigorously evaluated in industry; it is an older preprint, so use it as a hint
+    de: Er nennt 14 sozio-technische Herausforderungen, etwa schwache Zusammenarbeit und Kommunikation, und stellt fest, dass nur 20,8 % der Lösungen in der Praxis streng evaluiert wurden; es ist ein älterer Preprint, nimm ihn als Hinweis
+    correct: true
+  - en: It proves that tools are irrelevant and that only training helps
+    de: Er beweist, dass Werkzeuge unwichtig sind und nur Schulung hilft
+    correct: false
+  - en: It shows that patch delays are caused by vendors in all cases, so internal processes need no change
+    de: Er zeigt, dass Patch-Verzögerungen in allen Fällen von Herstellern verursacht werden, interne Prozesse also nicht geändert werden müssen
+    correct: false
+  - en: It confirms that automated testing is standard and that manual testing has disappeared
+    de: Er bestätigt, dass automatisiertes Testen Standard ist und manuelles Testen verschwunden ist
+    correct: false
+  explanation:
+    en: The review reports 14 socio-technical challenges, that patch testing is mostly manual and that practitioners often delay or refuse patches, so people and processes matter alongside tools. It does not prove tools irrelevant, blame vendors alone or find automated testing standard, and as a 2021 preprint of studies up to 2020 it is a hint, not a verdict.
+    de: Der Review berichtet 14 sozio-technische Herausforderungen, dass Patch-Tests meist manuell laufen und Praktiker Patches oft verzögern oder ablehnen; Menschen und Prozesse zählen also neben Werkzeugen. Er beweist nicht, dass Werkzeuge unwichtig sind, gibt nicht allein den Herstellern die Schuld und findet automatisiertes Testen nicht als Standard; als Preprint von 2021 über Studien bis 2020 ist er ein Hinweis, kein Urteil.
+  source: https://arxiv.org/abs/2012.00544

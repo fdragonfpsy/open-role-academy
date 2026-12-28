@@ -4,25 +4,40 @@ competency: endpoint-management
 level: foundation
 title: "Setting up a workplace device: operating system, software, updates and peripherals"
 objectives:
-  - Explain what an operating system does and name the common ones on the desktop and on phones.
-  - Install and update software from trusted sources and explain why updates matter.
-  - Work through a device setup checklist and connect common peripherals.
+  - "Explain what an operating system does and name the common ones on the desktop and on phones."
+  - "Install and update software from trusted sources and explain why updates matter."
+  - "Recognise when an operating system version is no longer supported."
+  - "Work through a device setup checklist and connect common peripherals."
 minutes: 25
 resources:
+  - microsoft-windows-10-end-of-support
+  - nist-sp-800-40r4-enterprise-patch-management
   - wikipedia-operating-system
   - wikipedia-patch-computing
   - wikipedia-de-betriebssystem
   - wikipedia-de-patch-software
 status: ai-draft
 sources:
+  - title: "Windows 10 support has ended on October 14, 2025"
+    author: "Microsoft"
+    url: https://support.microsoft.com/en-US/Windows/Deployment/updates-lifecycle/windows-10-support-has-ended-on-october-14-2025
+    license: free-access
+    licenseUrl: https://www.microsoft.com/en-us/legal/terms-of-use
+    usage: cited
+  - title: "NIST SP 800-40 Rev. 4: Guide to Enterprise Patch Management Planning"
+    author: "Souppaya & Scarfone (NIST)"
+    url: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-40r4.pdf
+    license: free-access
+    licenseUrl: https://www.nist.gov/oism/copyrights
+    usage: cited
   - title: "Operating system"
-    author: Wikipedia contributors
+    author: "Wikipedia contributors"
     url: https://en.wikipedia.org/wiki/Operating_system
     license: CC-BY-SA-4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
     usage: cited
   - title: "Patch (computing)"
-    author: Wikipedia contributors
+    author: "Wikipedia contributors"
     url: https://en.wikipedia.org/wiki/Patch_(computing)
     license: CC-BY-SA-4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
@@ -31,43 +46,43 @@ sources:
 
 ## Why this matters
 
-Almost every support request involves a device: a laptop that will not start, a printer that is not found, a program that needs an update. A new colleague who gets a working device on day one starts productively; one who waits two days does not. Knowing how a device is built up, and setting it up in a repeatable way, is a core skill of IT support.
+Almost every support request involves a device: a laptop that will not start, a printer that is not found, a program that needs an update. A new colleague with a working device on day one starts productively. Setting devices up in a repeatable way is a core skill of IT support.
 
 ## The operating system
 
-An **operating system** is the software that manages the hardware of a device and provides common services to programs. It starts the device, manages memory and storage, controls access to peripherals and shows the user interface. Programs do not talk to the hardware directly; they ask the operating system. Common examples are Windows, macOS and Linux on computers, and Android and iOS on phones and tablets. As support staff you should know which operating system and which version a device runs, because instructions, available software and security updates depend on it.
+An **operating system** is the software that manages the hardware of a device and provides common services to programs: it starts the device, manages memory and storage, controls access to peripherals and shows the user interface. Common examples are Windows, macOS and Linux on computers, and Android and iOS on phones and tablets. Know which operating system and version a device runs, because instructions, software and security updates depend on it.
+
+Versions also **run out of support**. Windows 10 reached end of support on 14 October 2025: Microsoft no longer provides technical assistance, feature updates or security updates for it. The software keeps running, and Microsoft's page names a consumer extended-updates programme that protects a device until 12 October 2027 (business terms differ; check the vendor). A device that still runs an unsupported version is a risk to flag, not a harmless detail.
 
 ## Installing and updating software
 
-- Install only from **trusted sources**: your organisation's software catalogue or the vendor's official site. Software from random download pages can contain unwanted or harmful code.
-- Check that you are allowed to install it and that the licence covers the use. Many programs are paid or limited to certain uses.
-- Note the version you install, so you can find it again later.
+- Install only from **trusted sources**: your organisation's software catalogue or the vendor's official site. Random download pages can carry unwanted or harmful code.
+- Check that you may install it and that the licence covers the use.
+- Note the version you install.
 
-A **patch** is a change to a program that fixes errors, closes security gaps or improves it. Applying updates promptly is one of the simplest and most effective protections, because attackers often use gaps that are already known and fixed. Updates can also change behaviour, so tell users when a restart is needed and ask them to save their work first.
+A **patch** changes a program to fix errors or close security gaps. NIST's guide on enterprise patch management calls it preventive maintenance and states that patching and upgrading are the only risk responses that can completely eliminate a vulnerability without removing functionality. It also says that the authenticity and integrity of patches should be confirmed before use, preferably automatically, which is another reason to get them from the vendor's channel. Updates can change behaviour, so tell users when a restart is needed and ask them to save their work first.
 
 ## A device setup checklist
 
-A checklist makes setup repeatable and prevents forgotten steps:
-
-1. Unpack and check the device and its accessories; note the asset or serial number.
+1. Unpack and check the device and accessories; note the asset or serial number.
 2. Install operating system updates.
-3. Create the user account as agreed; do not share one account between people.
+3. Create the user account as agreed; never share one account between people.
 4. Install the standard software.
-5. Connect to the network and the printer; check that mail and shared folders work.
-6. Check that security settings are on (see the next levels).
+5. Connect to the network and printer; check mail and shared folders.
+6. Check that security settings are on.
 7. Let the user test with their own tasks and hand over with a short explanation.
 
 ## Peripherals
 
-Peripherals are devices connected to the computer: monitor, keyboard, mouse, headset, docking station, printer. When something does not work, check the simple things first: is the cable seated, is the device switched on, does the operating system list it, is the right device selected as default in the settings? A driver is the small piece of software that lets the operating system use a specific device; many common devices work without a separate installation.
+Monitor, keyboard, headset, docking station and printer are **peripherals**. When one does not work, check the simple things first: is the cable seated, is it switched on, does the operating system list it, is the right device selected as default? A **driver** is the small piece of software that lets the operating system use a specific device; many common devices work without a separate installation.
 
 ## Worked example
 
-A new employee, Mr Kaya, starts on Monday. You unpack the laptop, note the serial number in the asset list, run the operating system updates, create his account and install the standard software from the catalogue. You connect the docking station with two monitors, test sound on the headset and print a test page. Finally you let him sign in himself and open his mailbox. Everything is ticked on the checklist, so a colleague could repeat it identically.
+A new employee, Mr Kaya, starts on Monday. You note the laptop's serial number in the asset list, run the operating system updates, create his account and install the standard software from the catalogue. You connect the docking station with two monitors, test the headset and print a test page. He signs in himself and opens his mailbox. Everything is ticked on the checklist, so a colleague could repeat it identically.
 
 ## Key takeaways
 
-- The operating system manages hardware and provides services to programs; know the version of each device.
-- Install software only from trusted sources and keep it updated; patches close known gaps.
-- Use a checklist for every device setup.
-- For peripherals check cable, power, detection by the system and default selection first.
+- The operating system manages hardware and serves programs; know each device's version.
+- Versions run out of support; an unsupported device gets no security updates and must be flagged.
+- Install software only from trusted sources and keep it updated.
+- Use a checklist for every setup; for peripherals check cable, power, detection and default first.

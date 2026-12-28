@@ -4,33 +4,62 @@ competency: endpoint-management
 level: advanced
 title: "Central endpoint management: rollout rings, compliance, drift and device lifecycle"
 objectives:
-  - Explain how central device management works and what it can and cannot enforce.
-  - Plan a rollout in rings with clear success criteria and a stop rule.
-  - Detect and handle non-compliance and configuration drift.
-  - Plan the device lifecycle up to secure retirement, including data wiping.
+  - "Explain how central device management works and what it can and cannot enforce."
+  - "Plan a rollout in rings with clear success criteria and a stop rule."
+  - "Detect and handle non-compliance, configuration drift and devices that cannot be patched."
+  - "Plan the device lifecycle up to secure retirement, including data wiping under NIST SP 800-88 Rev. 2."
 minutes: 35
 resources:
+  - microsoft-learn-windows-deployment-plan
+  - nist-sp-800-88r2-media-sanitization
+  - nist-sp-800-40r4-enterprise-patch-management
+  - microsoft-windows-10-end-of-support
+  - dissanayake-2021-software-security-patch-management-review
+  - bsi-it-grundschutz
   - wikipedia-mobile-device-management
   - wikipedia-disk-encryption
   - wikipedia-patch-computing
   - wikipedia-de-mobile-device-management
-  - bsi-it-grundschutz
 status: ai-draft
 sources:
+  - title: "Create a deployment plan (Windows update deployment rings)"
+    author: "Microsoft Learn"
+    url: https://learn.microsoft.com/windows/deployment/update/create-deployment-plan
+    license: free-access
+    licenseUrl: https://learn.microsoft.com/en-us/legal/termsofuse
+    usage: cited
+  - title: "NIST SP 800-88 Rev. 2: Guidelines for Media Sanitization (landing page and FAQ)"
+    author: "NIST"
+    url: https://csrc.nist.gov/pubs/sp/800/88/r2/final
+    license: free-access
+    licenseUrl: https://www.nist.gov/oism/copyrights
+    usage: cited
+  - title: "NIST SP 800-40 Rev. 4: Guide to Enterprise Patch Management Planning"
+    author: "Souppaya & Scarfone (NIST)"
+    url: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-40r4.pdf
+    license: free-access
+    licenseUrl: https://www.nist.gov/oism/copyrights
+    usage: cited
+  - title: "Windows 10 support has ended on October 14, 2025"
+    author: "Microsoft"
+    url: https://support.microsoft.com/en-US/Windows/Deployment/updates-lifecycle/windows-10-support-has-ended-on-october-14-2025
+    license: free-access
+    licenseUrl: https://www.microsoft.com/en-us/legal/terms-of-use
+    usage: cited
   - title: "Mobile device management"
-    author: Wikipedia contributors
+    author: "Wikipedia contributors"
     url: https://en.wikipedia.org/wiki/Mobile_device_management
     license: CC-BY-SA-4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
     usage: cited
   - title: "Disk encryption"
-    author: Wikipedia contributors
+    author: "Wikipedia contributors"
     url: https://en.wikipedia.org/wiki/Disk_encryption
     license: CC-BY-SA-4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
     usage: cited
   - title: "Patch (computing)"
-    author: Wikipedia contributors
+    author: "Wikipedia contributors"
     url: https://en.wikipedia.org/wiki/Patch_(computing)
     license: CC-BY-SA-4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
@@ -39,40 +68,33 @@ sources:
 
 ## Managing devices as a fleet
 
-Once there are hundreds of devices, manual work no longer scales and exceptions multiply. **Mobile device management (MDM)**, often called endpoint management when it also covers laptops, is the approach of administering devices centrally: a management service sends settings, applications and updates to enrolled devices and receives their status. Typical capabilities are enforcing a configuration, distributing software, installing patches, and remotely locking or wiping a lost device. The exact functions differ between products and operating systems; a good administrator checks what a given platform supports before promising a policy to the business.
-
-Treat configuration as **desired state**: you describe what a device should look like, and the system brings devices there. That description should be versioned and reviewed like code, so you know who changed what and can undo it.
+With hundreds of devices, manual work no longer scales. **Mobile device management (MDM)**, often called endpoint management when it also covers laptops, administers devices centrally: a management service sends settings, applications and updates to enrolled devices and receives their status. Typical functions are enforcing a configuration, distributing software, installing patches and remotely locking or wiping a lost device; the exact functions differ between products and operating systems. Treat configuration as **desired state**: describe what a device should look like, version and review that description like code, and let the system bring devices there.
 
 ## Rollout rings
 
-Even tested changes can fail on real devices. A **ring-based rollout** limits the damage:
+Even tested changes can fail on real devices. Microsoft's deployment guidance describes a common structure of three groups: preview (mainly IT administrators evaluating the update), limited (a pilot on a representative sample of devices and applications across the network) and broad (everyone else, after a stabilisation period). It says there are no definite rules for how many rings to use, and that each ring needs criteria for moving on, such as time or adoption. It also describes a "red button" approach: content keeps flowing until an issue appears, and an administrator stops further distribution. Add to that:
 
-1. **Ring 0:** the IT team itself.
-2. **Ring 1:** a small, varied pilot group, including different models and roles.
-3. **Ring 2:** a larger share of users.
-4. **Ring 3:** everyone else.
+- what you measure between rings (tickets, failed installations, boot problems);
+- a **stop rule:** who may halt the rollout, and when;
+- critical groups kept out of early rings, and a rollback plan (the Microsoft page does not describe rollback, so plan it yourself).
 
-Define up front what you measure between rings (for example support tickets, failed installations, boot problems), how long you wait, and a **stop rule**: who may halt the rollout and when. Keep business-critical groups out of the early rings, and plan a rollback.
+## Compliance, drift and devices you cannot patch
 
-## Compliance and drift
+**Compliance** means a device meets the baseline. **Drift** is the slow divergence from the intended configuration through manual changes, failed updates or local software. Decide what happens to non-compliant devices (a reminder first, then limited access, with clear communication), look for causes of repeated non-compliance, which often point to a flawed policy or process, and let exceptions expire.
 
-**Compliance** means a device meets the baseline: encrypted, locked, patched, supported operating system. **Drift** is the slow divergence of a device from its intended configuration, for example through manual changes, failed updates or local software. Management tools report compliance; your job is to act on it:
-
-- Decide what happens to non-compliant devices: a reminder first, then limited access to company resources, and clear communication to the user.
-- Find the cause of repeated non-compliance; it often shows a problem in the policy or the process, not in the user.
-- Review exceptions regularly and let them expire, otherwise they become the new normal.
+Some devices cannot be patched: the vendor has ended support, or the software would break. NIST's patch guide treats these as their own category with their own maintenance plan, which in practice means compensating measures such as isolation, restricted use and a dated exception. Windows 10 shows the scale of the problem: Microsoft ended its support on 14 October 2025, so remaining devices get no regular security updates unless covered by an extended-updates programme.
 
 ## Lifecycle and secure retirement
 
-A device has a lifecycle: planning and purchase, deployment, operation, and retirement. Plan replacement before support ends and security updates stop. At retirement the data must not leave with the device. Options depend on the storage and the sensitivity of the data. If the drive was encrypted, destroying or discarding the encryption key makes the data unreadable, which is the reason encryption helps at end of life too, but follow your organisation's data-erasure policy and recognised guidance such as the BSI for sensitive data. Record the wipe and the final destination (reuse, donation, recycling) in the asset list. Remove the device from the management service, so no stale entries remain.
+Plan replacement before support ends. At retirement the data must not leave with the device. NIST SP 800-88 Rev. 2 (September 2025, replacing Rev. 1 of 2014) organises sanitisation into **clear, purge and destroy**, chosen by how sensitive the data is. According to NIST's FAQ (July 2026), multi-pass overwriting is unnecessary, and shredding or pulverising is ineffective for medium and high categories because modern storage is so dense; it points to standards that list melting or incineration for destruction. The FAQ also gives conditions for **cryptographic erase** to count as a purge: the encryption module must be validated (for US federal agencies), the algorithm needs at least 128-bit security strength, no sensitive data may ever have been stored in plaintext before the keys were set up, and the keys must be permanently destroyed. Sanitising the whole device is preferred. A policy should require evidence, and the FAQ separates *verification* (did the technique run without errors?) from *validation* (does the organisation accept the residual risk?). Follow your organisation's erasure policy; for sensitive data the policy decides the method.
 
 ## Worked example
 
-Your company introduces a new security baseline that requires disk encryption on all laptops. You first apply it to ring 0, then to a pilot of 30 devices across departments. In the pilot, five laptops fail to encrypt because of an old firmware version. You pause, update the firmware via the management tool, and continue. During rollout, the compliance report shows 12 devices still not encrypted; you find that they have been offline for weeks and contact their users. Three months later, old laptops are retired: each is wiped according to the policy, the wipe is logged, and its entry is removed from management.
+Your company requires disk encryption on all laptops. You apply it to ring 0, then to a 30-device pilot across departments. Five laptops fail because of old firmware; you pause, update the firmware and continue. The compliance report still shows 12 unencrypted devices, offline for weeks; you contact their users. Later, old laptops are retired. Encryption was enabled when they were new, so the policy allows cryptographic erase with key destruction; one laptop was encrypted only last year, so you purge it by another method. Each wipe is logged.
 
 ## Key takeaways
 
-- Central management enforces desired state across the fleet; know the limits of each platform.
-- Roll out in rings with measurable criteria, a stop rule and a rollback plan.
-- Track compliance, investigate drift causes and make exceptions expire.
-- Plan the whole lifecycle, and wipe and document devices at retirement.
+- Central management enforces desired state; know each platform's limits.
+- Roll out in rings with criteria, a stop rule and a rollback plan you design yourself.
+- Track compliance and drift; give unpatchable devices a plan with an expiry date.
+- Retire devices by clear, purge or destroy; cryptographic erase only under its conditions; keep evidence.
