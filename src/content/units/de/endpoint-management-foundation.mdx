@@ -4,26 +4,41 @@ competency: endpoint-management
 level: foundation
 title: "Einen Arbeitsplatz-Rechner einrichten: Betriebssystem, Software, Updates und Peripherie"
 objectives:
-  - Erklären, was ein Betriebssystem tut, und gängige Betriebssysteme für Computer und Smartphones nennen.
-  - Software aus vertrauenswürdigen Quellen installieren und aktualisieren und erklären, warum Updates wichtig sind.
-  - Eine Checkliste zur Geräteeinrichtung abarbeiten und gängige Peripherie anschließen.
+  - "Erklären, was ein Betriebssystem tut, und gängige Betriebssysteme für Computer und Smartphones nennen."
+  - "Software aus vertrauenswürdigen Quellen installieren und aktualisieren und erklären, warum Updates wichtig sind."
+  - "Erkennen, wenn eine Betriebssystem-Version nicht mehr unterstützt wird."
+  - "Eine Checkliste zur Geräteeinrichtung abarbeiten und gängige Peripherie anschließen."
 minutes: 25
 resources:
+  - microsoft-windows-10-end-of-support
+  - nist-sp-800-40r4-enterprise-patch-management
   - wikipedia-de-betriebssystem
   - wikipedia-de-patch-software
   - wikipedia-operating-system
   - wikipedia-patch-computing
 status: ai-draft
 sources:
-  - title: "Betriebssystem"
-    author: Wikipedia contributors
-    url: https://de.wikipedia.org/wiki/Betriebssystem
+  - title: "Windows 10 support has ended on October 14, 2025"
+    author: "Microsoft"
+    url: https://support.microsoft.com/en-US/Windows/Deployment/updates-lifecycle/windows-10-support-has-ended-on-october-14-2025
+    license: free-access
+    licenseUrl: https://www.microsoft.com/en-us/legal/terms-of-use
+    usage: cited
+  - title: "NIST SP 800-40 Rev. 4: Guide to Enterprise Patch Management Planning"
+    author: "Souppaya & Scarfone (NIST)"
+    url: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-40r4.pdf
+    license: free-access
+    licenseUrl: https://www.nist.gov/oism/copyrights
+    usage: cited
+  - title: "Operating system"
+    author: "Wikipedia contributors"
+    url: https://en.wikipedia.org/wiki/Operating_system
     license: CC-BY-SA-4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
     usage: cited
-  - title: "Patch (Software)"
-    author: Wikipedia contributors
-    url: https://de.wikipedia.org/wiki/Patch_(Software)
+  - title: "Patch (computing)"
+    author: "Wikipedia contributors"
+    url: https://en.wikipedia.org/wiki/Patch_(computing)
     license: CC-BY-SA-4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
     usage: cited
@@ -31,43 +46,43 @@ sources:
 
 ## Warum das wichtig ist
 
-Fast jede Supportanfrage hat mit einem Gerät zu tun: ein Laptop startet nicht, ein Drucker wird nicht gefunden, ein Programm braucht ein Update. Wer als neue Mitarbeitende am ersten Tag ein funktionierendes Gerät bekommt, kann sofort loslegen; wer zwei Tage wartet, nicht. Zu wissen, wie ein Gerät aufgebaut ist, und es nachvollziehbar einzurichten, gehört zu den Kernfähigkeiten im IT-Support.
+Fast jede Support-Anfrage betrifft ein Gerät: ein Laptop, der nicht startet, ein Drucker, der nicht gefunden wird, ein Programm, das ein Update braucht. Wer am ersten Tag ein funktionierendes Gerät bekommt, startet produktiv. Geräte wiederholbar einzurichten ist eine Kernfähigkeit im IT-Support.
 
 ## Das Betriebssystem
 
-Ein **Betriebssystem** ist die Software, die die Hardware eines Geräts verwaltet und Programmen gemeinsame Dienste bereitstellt. Es startet das Gerät, verwaltet Arbeitsspeicher und Datenspeicher, steuert den Zugriff auf Peripherie und zeigt die Benutzeroberfläche an. Programme sprechen nicht direkt mit der Hardware, sondern fragen das Betriebssystem. Bekannte Beispiele sind Windows, macOS und Linux auf Computern sowie Android und iOS auf Smartphones und Tablets. Im Support solltest du wissen, welches Betriebssystem in welcher Version auf einem Gerät läuft, denn Anleitungen, verfügbare Software und Sicherheitsupdates hängen davon ab.
+Ein **Betriebssystem** ist die Software, die die Hardware eines Geräts verwaltet und Programmen gemeinsame Dienste bietet: Es startet das Gerät, verwaltet Speicher, steuert den Zugriff auf Peripherie und zeigt die Benutzeroberfläche. Gängige Beispiele sind Windows, macOS und Linux auf Computern sowie Android und iOS auf Smartphones und Tablets. Wisse, welches Betriebssystem in welcher Version läuft, denn Anleitungen, Software und Sicherheitsupdates hängen davon ab.
+
+Versionen **laufen auch aus dem Support**. Windows 10 hat am 14. Oktober 2025 das Ende des Supports erreicht: Microsoft liefert dafür keine technische Unterstützung, keine Funktionsupdates und keine Sicherheitsupdates mehr. Die Software läuft weiter, und Microsofts Seite nennt ein erweitertes Update-Programm für Privatkunden, das ein Gerät bis zum 12. Oktober 2027 schützt (für Unternehmen gelten andere Bedingungen; prüfe beim Hersteller). Ein Gerät mit nicht mehr unterstützter Version ist ein Risiko, das du melden solltest, kein harmloses Detail.
 
 ## Software installieren und aktualisieren
 
-- Installiere nur aus **vertrauenswürdigen Quellen**: dem Software-Katalog deiner Organisation oder der offiziellen Seite des Herstellers. Software von beliebigen Downloadseiten kann unerwünschten oder schädlichen Code enthalten.
-- Prüfe, ob die Installation erlaubt ist und die Lizenz die Nutzung abdeckt. Viele Programme sind kostenpflichtig oder nur für bestimmte Zwecke freigegeben.
-- Notiere die installierte Version, damit du sie später wiederfindest.
+- Installiere nur aus **vertrauenswürdigen Quellen**: dem Software-Katalog deiner Organisation oder der offiziellen Seite des Herstellers. Beliebige Download-Seiten können unerwünschten oder schädlichen Code enthalten.
+- Prüfe, ob du installieren darfst und ob die Lizenz die Nutzung abdeckt.
+- Notiere die installierte Version.
 
-Ein **Patch** ist eine Änderung an einem Programm, die Fehler behebt, Sicherheitslücken schließt oder es verbessert. Updates zeitnah einzuspielen ist eine der einfachsten und wirksamsten Schutzmaßnahmen, denn Angreifende nutzen oft Lücken, die bereits bekannt und behoben sind. Updates können auch das Verhalten ändern: Sag den Nutzenden Bescheid, wenn ein Neustart nötig ist, und bitte sie, vorher ihre Arbeit zu speichern.
+Ein **Patch** ändert ein Programm, um Fehler zu beheben oder Sicherheitslücken zu schließen. Der NIST-Leitfaden zum Patch-Management in Unternehmen nennt es vorbeugende Wartung und hält fest, dass Patchen und Aktualisieren die einzigen Risikoreaktionen sind, die eine Schwachstelle vollständig beseitigen können, ohne Funktionen zu entfernen. Er sagt außerdem, dass Echtheit und Integrität von Patches vor der Nutzung bestätigt werden sollten, möglichst automatisch; auch deshalb holst du sie über den Kanal des Herstellers. Updates können das Verhalten ändern: Sage Bescheid, wenn ein Neustart nötig ist, und bitte darum, vorher die Arbeit zu speichern.
 
 ## Eine Checkliste zur Geräteeinrichtung
 
-Eine Checkliste macht die Einrichtung wiederholbar und verhindert vergessene Schritte:
-
 1. Gerät und Zubehör auspacken und prüfen; Inventar- oder Seriennummer notieren.
-2. Updates des Betriebssystems installieren.
-3. Benutzerkonto wie vereinbart anlegen; kein Konto zwischen mehreren Personen teilen.
+2. Betriebssystem-Updates installieren.
+3. Benutzerkonto wie vereinbart anlegen; ein Konto nie von mehreren Personen nutzen lassen.
 4. Standardsoftware installieren.
-5. Mit Netzwerk und Drucker verbinden; prüfen, ob E-Mail und Freigaben funktionieren.
-6. Prüfen, dass Sicherheitseinstellungen aktiv sind (siehe die nächsten Stufen).
-7. Die Person mit eigenen Aufgaben testen lassen und mit einer kurzen Erklärung übergeben.
+5. Mit Netzwerk und Drucker verbinden; E-Mail und Gruppenlaufwerke prüfen.
+6. Prüfen, dass die Sicherheitseinstellungen aktiv sind.
+7. Die Person mit eigenen Aufgaben testen lassen und mit kurzer Erklärung übergeben.
 
 ## Peripherie
 
-Peripherie sind Geräte, die an den Computer angeschlossen werden: Monitor, Tastatur, Maus, Headset, Dockingstation, Drucker. Wenn etwas nicht funktioniert, prüfe zuerst das Einfache: Sitzt das Kabel, ist das Gerät eingeschaltet, listet das Betriebssystem es auf, ist in den Einstellungen das richtige Gerät als Standard gewählt? Ein Treiber ist die kleine Software, mit der das Betriebssystem ein bestimmtes Gerät nutzen kann; viele gängige Geräte funktionieren ohne separate Installation.
+Monitor, Tastatur, Headset, Dockingstation und Drucker sind **Peripheriegeräte**. Funktioniert eines nicht, prüfe zuerst das Einfache: Sitzt das Kabel, ist es eingeschaltet, listet das Betriebssystem es auf, ist das richtige Gerät als Standard gewählt? Ein **Treiber** ist die kleine Software, mit der das Betriebssystem ein bestimmtes Gerät nutzen kann; viele gängige Geräte funktionieren ohne gesonderte Installation.
 
-## Praxisbeispiel
+## Beispiel
 
-Herr Kaya beginnt am Montag. Du packst den Laptop aus, trägst die Seriennummer in die Inventarliste ein, spielst die Updates des Betriebssystems ein, legst sein Konto an und installierst die Standardsoftware aus dem Katalog. Du schließt die Dockingstation mit zwei Monitoren an, testest den Ton am Headset und druckst eine Testseite. Zum Schluss lässt du ihn sich selbst anmelden und sein Postfach öffnen. Alles ist auf der Checkliste abgehakt, sodass eine Kollegin es genauso wiederholen könnte.
+Ein neuer Mitarbeiter, Herr Kaya, beginnt am Montag. Du trägst die Seriennummer des Laptops in die Inventarliste ein, spielst die Betriebssystem-Updates ein, legst sein Konto an und installierst die Standardsoftware aus dem Katalog. Du schließt die Dockingstation mit zwei Monitoren an, testest das Headset und druckst eine Testseite. Er meldet sich selbst an und öffnet sein Postfach. Alles ist auf der Checkliste abgehakt, ein Kollege könnte es identisch wiederholen.
 
 ## Das Wichtigste in Kürze
 
-- Das Betriebssystem verwaltet die Hardware und stellt Programmen Dienste bereit; kenne die Version jedes Geräts.
-- Installiere Software nur aus vertrauenswürdigen Quellen und halte sie aktuell; Patches schließen bekannte Lücken.
-- Nutze für jede Geräteeinrichtung eine Checkliste.
-- Prüfe bei Peripherie zuerst Kabel, Strom, Erkennung durch das System und die Standardauswahl.
+- Das Betriebssystem verwaltet die Hardware und bedient Programme; kenne die Version jedes Geräts.
+- Versionen laufen aus dem Support; ein nicht unterstütztes Gerät bekommt keine Sicherheitsupdates und muss gemeldet werden.
+- Installiere Software nur aus vertrauenswürdigen Quellen und halte sie aktuell.
+- Nutze für jede Einrichtung eine Checkliste; bei Peripherie zuerst Kabel, Strom, Erkennung und Standard prüfen.

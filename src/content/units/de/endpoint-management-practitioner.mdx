@@ -4,81 +4,116 @@ competency: endpoint-management
 level: practitioner
 title: "Patch-Zyklen, Standard-Images, Sicherheitsvorgaben und Geräte-Onboarding"
 objectives:
-  - Einen regelmäßigen Patch-Zyklus mit Test, Terminplanung und Kontrolle durchführen.
-  - Erklären, warum Standard-Images und Sicherheitsvorgaben Geräte einheitlicher und sicherer machen.
-  - Die grundlegenden Einstellungen anwenden (Laufwerksverschlüsselung, Bildschirmsperre, eingeschränkte Administratorrechte).
-  - Onboarding und Offboarding von Geräten nachvollziehbar durchführen.
+  - "Einen regelmäßigen Patch-Zyklus mit Test, Terminplanung und Kontrolle durchführen und ausgenutzte Schwachstellen vorrangig behandeln."
+  - "Erklären, warum Standard-Images und Sicherheitsvorgaben Geräte einheitlicher und sicherer machen."
+  - "Die grundlegenden Einstellungen anwenden (Laufwerksverschlüsselung, Bildschirmsperre, eingeschränkte Administratorrechte)."
+  - "Onboarding und Offboarding von Geräten nachvollziehbar durchführen."
 minutes: 30
 resources:
+  - nist-sp-800-40r4-enterprise-patch-management
+  - cisa-bod-22-01-known-exploited-vulnerabilities
+  - dissanayake-2021-software-security-patch-management-review
+  - bsi-ops-1-1-3-patch-change
+  - bsi-sys-2-1-client
   - wikipedia-de-patch-software
   - wikipedia-disk-encryption
   - wikipedia-de-mobile-device-management
-  - bsi-it-grundschutz
   - wikipedia-patch-computing
+  - bsi-it-grundschutz
 status: ai-draft
 sources:
-  - title: "Patch (Software)"
-    author: Wikipedia contributors
-    url: https://de.wikipedia.org/wiki/Patch_(Software)
+  - title: "NIST SP 800-40 Rev. 4: Guide to Enterprise Patch Management Planning"
+    author: "Souppaya & Scarfone (NIST)"
+    url: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-40r4.pdf
+    license: free-access
+    licenseUrl: https://www.nist.gov/oism/copyrights
+    usage: cited
+  - title: "BOD 22-01: Reducing the Significant Risk of Known Exploited Vulnerabilities"
+    author: "CISA"
+    url: https://www.cisa.gov/binding-operational-directive-22-01
+    license: free-access
+    licenseUrl: https://www.cisa.gov/
+    usage: cited
+  - title: "Software security patch management: a systematic literature review of challenges, approaches, tools and practices (preprint)"
+    author: "Dissanayake, Jayatilaka, Zahedi & Babar, arXiv 2012.00544 v3 (2021)"
+    url: https://arxiv.org/abs/2012.00544
+    license: free-access
+    licenseUrl: https://arxiv.org/abs/2012.00544
+    usage: cited
+  - title: "OPS.1.1.3 Patch- und Änderungsmanagement (named only)"
+    author: "BSI"
+    url: https://www.bsi.bund.de/SharedDocs/Downloads/DE/BSI/Grundschutz/IT-GS-Kompendium_Einzel_PDFs_2023/04_OPS_Betrieb/OPS_1_1_3_Patch_und_Aenderungsmanagement_Edition_2023.pdf?__blob=publicationFile&v=3
+    license: free-access
+    licenseUrl: https://www.bsi.bund.de/DE/Service/Impressum/impressum_node.html
+    usage: cited
+  - title: "SYS.2.1 Allgemeiner Client (named only)"
+    author: "BSI"
+    url: https://www.bsi.bund.de/SharedDocs/Downloads/DE/BSI/Grundschutz/IT-GS-Kompendium_Einzel_PDFs_2023/07_SYS_IT_Systeme/SYS_2_1_Allgemeiner_Client_Edition_2023.pdf?__blob=publicationFile&v=3
+    license: free-access
+    licenseUrl: https://www.bsi.bund.de/DE/Service/Impressum/impressum_node.html
+    usage: cited
+  - title: "Patch (computing)"
+    author: "Wikipedia contributors"
+    url: https://en.wikipedia.org/wiki/Patch_(computing)
     license: CC-BY-SA-4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
     usage: cited
   - title: "Disk encryption"
-    author: Wikipedia contributors
+    author: "Wikipedia contributors"
     url: https://en.wikipedia.org/wiki/Disk_encryption
     license: CC-BY-SA-4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
     usage: cited
-  - title: "Mobile Device Management"
-    author: Wikipedia contributors
-    url: https://de.wikipedia.org/wiki/Mobile_Device_Management
+  - title: "Mobile device management"
+    author: "Wikipedia contributors"
+    url: https://en.wikipedia.org/wiki/Mobile_device_management
     license: CC-BY-SA-4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
     usage: cited
 ---
 
-## Von einzelnen Geräten zur Routine
-
-Auf Grundlagen-Niveau richtest du ein Gerät sorgfältig ein. Auf diesem Niveau ist das Ziel, dass *jedes* Gerät mit wenig Handarbeit gleich eingerichtet und gepflegt wird. Einheitlichkeit macht Fehler leichter auffindbar und Sicherheit leichter zusicherbar.
-
 ## Patch-Zyklen
 
-Patchen funktioniert am besten als Routine statt als Reaktion. Ein einfacher Zyklus:
+Auf Praktiker-Niveau soll *jedes* Gerät gleich gewartet werden, mit wenig Handarbeit. Der NIST-Leitfaden zum Patch-Management in Unternehmen (SP 800-40 Rev. 4, 2022) beschreibt einen Lebenszyklus aus Kennen (Inventar), Planen und Ausführen; Ausführen heißt vorbereiten, einspielen, prüfen und überwachen. Zum Vorbereiten gehören Priorisieren, Terminplanung, die Prüfung von Echtheit und Integrität des Patches und das Testen. Eine einfache Routine:
 
-1. **Sammeln:** herausfinden, welche Updates für Betriebssystem und Anwendungen verfügbar sind.
-2. **Bewerten:** Ist der Patch sicherheitsrelevant? Wird die Schwachstelle bereits ausgenutzt? Dringende Patches werden schneller behandelt.
-3. **Testen:** den Patch zuerst auf einer kleinen Gruppe von Geräten ausprobieren, damit ein fehlerhafter Patch nicht das ganze Unternehmen lahmlegt.
-4. **Verteilen:** zu einem vereinbarten Zeitpunkt ausrollen und die Nutzenden über Neustarts informieren.
-5. **Prüfen:** kontrollieren, ob die Geräte den Patch tatsächlich haben; Geräte, die offline waren und ihn noch nicht haben, melden.
+1. **Sammeln:** Welche Updates gibt es für Betriebssystem und Anwendungen?
+2. **Bewerten:** Ist der Patch sicherheitsrelevant, und wird die Schwachstelle schon ausgenutzt?
+3. **Testen** zuerst an einer kleinen Gruppe, damit ein fehlerhafter Patch nicht das Unternehmen lahmlegt.
+4. **Ausrollen** zum vereinbarten Zeitpunkt mit Hinweis auf den Neustart.
+5. **Kontrollieren,** ob die Geräte den Patch wirklich haben; Geräte nachfassen, die offline waren.
 
-Ein **Patch** kann auch Probleme verursachen, plane daher einen Rückweg ein: Du solltest wissen, wie man ihn deinstalliert oder das Gerät wiederherstellt.
+Der Leitfaden ordnet Geräte außerdem Gruppen zu und gibt jeder einen Wartungsplan; sein Inhaltsverzeichnis nennt Routine-Patching, Notfall-Patching, Notfall-Gegenmaßnahmen, nicht patchbare Geräte und Ausnahmen. Halte einen Rückweg bereit: Wisse, wie ein Patch deinstalliert oder das Gerät wiederhergestellt wird.
+
+**Priorisiere nach Ausnutzung, nicht nur nach Schweregrad.** Die US-Behörde CISA führt einen Katalog bekannter ausgenutzter Schwachstellen (KEV); ein Eintrag braucht eine CVE-Kennung, klare Hinweise zur Behebung und verlässliche Belege für die Ausnutzung. Für US-Bundesbehörden setzt ihre Anweisung BOD 22-01 Standardfristen von zwei Wochen für Schwachstellen mit CVE ab 2021 und sechs Monaten für ältere. Sie bindet dein Unternehmen nicht, zeigt aber eine nachvollziehbare Regel: Ausgenutztes zuerst.
+
+Was sagt die Forschung dazu, warum Patchen schwer ist? Ein Preprint von 2021, der 72 Studien (2002 bis März 2020) auswertet, nennt 14 sozio-technische Herausforderungen, darunter mangelnde Zusammenarbeit und Kommunikation der Beteiligten. Er berichtet, dass Patch-Tests meist manuell laufen, dass Praktiker Patches oft verzögern oder ablehnen und dass nur 20,8 % der vorgeschlagenen Lösungen in der Praxis streng evaluiert wurden. Nimm das als vorläufige Evidenz: Es ist ein Preprint und etwa fünf Jahre alt.
 
 ## Standard-Images
 
-Ein **Standard-Image** ist eine vorbereitete Kopie eines Betriebssystems mit den vereinbarten Einstellungen und Programmen, die auf neue Geräte geschrieben wird. Vorteile: Geräte starten identisch, die Einrichtung geht schnell, und der Support weiß, was ihn erwartet. Das Image muss aktuell gehalten werden, sonst starten alle neuen Geräte mit veralteter Software. Viele Organisationen halten das Image schlank und installieren weitere Software danach, damit ein Image für viele Rollen passt.
+Ein **Standard-Image** ist eine vorbereitete Kopie eines Betriebssystems mit vereinbarten Einstellungen und Software, die auf neue Geräte geschrieben wird. Geräte starten identisch, die Einrichtung ist schnell und der Support weiß, was ihn erwartet. Halte das Image aktuell, sonst startet jedes neue Gerät veraltet, und halte es schlank, damit ein Image für viele Rollen passt.
 
 ## Sicherheitsvorgaben (Baseline)
 
-Eine **Sicherheits-Baseline** ist ein festgelegter Mindestsatz an Einstellungen, den jedes Gerät haben muss. Typische Punkte:
+Eine **Security Baseline** ist der Mindestsatz an Einstellungen, den jedes Gerät haben muss:
 
-- **Laufwerksverschlüsselung:** Der Inhalt des Laufwerks ist verschlüsselt, sodass ein verlorener oder gestohlener Laptop keine Daten preisgibt. Bewahre Wiederherstellungsschlüssel sicher und getrennt vom Gerät auf.
-- **Bildschirmsperre:** Das Gerät sperrt sich nach kurzer Inaktivität automatisch und verlangt zum Entsperren ein Passwort oder Ähnliches.
-- **Eingeschränkte Administratorrechte:** Nutzende arbeiten mit einem Standardkonto. Administratorrechte werden nur bei Bedarf genutzt, denn Schadsoftware, die unter einem Administratorkonto läuft, kann viel mehr Schaden anrichten.
+- **Laufwerksverschlüsselung,** damit ein verlorener Laptop keine Daten preisgibt; Wiederherstellungsschlüssel sicher und getrennt vom Gerät aufbewahren.
+- **Bildschirmsperre** nach kurzer Leerlaufzeit.
+- **Eingeschränkte Admin-Rechte:** Nutzende arbeiten mit einem Standardkonto; Schadsoftware mit Administratorrechten kann weit mehr Schaden anrichten.
 - Aktuelles Betriebssystem, aktive Firewall und Schutz vor Schadsoftware.
 
-Öffentliche Leitfäden wie der BSI IT-Grundschutz können als Referenz dienen, was in die Baseline gehört.
+Die Bausteine SYS.2.1 (Allgemeiner Client) und OPS.1.1.3 (Patch- und Änderungsmanagement) des BSI-IT-Grundschutzes sind öffentliche Referenzen dafür, was aufzunehmen ist; ihr Text wurde für diese Lerneinheit nicht erneut gelesen.
 
 ## Onboarding und Offboarding
 
-**Onboarding:** Das Gerät wird in der Inventarliste erfasst, aus dem Standard-Image eingerichtet, einer namentlichen Person zugeordnet und mit einer kurzen Einführung übergeben. **Offboarding:** Wenn jemand das Unternehmen verlässt oder die Rolle wechselt, wird das Gerät eingesammelt, werden die Konten wie mit dem zuständigen Team vereinbart gesperrt, werden Daten der Organisation gesichert, und das Gerät wird gelöscht und für die Wiederverwendung vorbereitet oder ausgemustert. In beiden Fällen wird die Inventarliste aktualisiert, sodass du immer weißt, wer welches Gerät hat.
+**Onboarding:** Gerät in der Inventarliste erfassen, aus dem Standard-Image einrichten, einer namentlichen Person zuweisen und mit kurzer Einführung übergeben. **Offboarding:** Gerät einsammeln, Konten wie mit dem zuständigen Team vereinbart sperren, Daten der Organisation sichern, das Gerät löschen und für Wiederverwendung oder Ausmusterung vorbereiten. Aktualisiere jedes Mal die Inventarliste.
 
-## Praxisbeispiel
+## Beispiel
 
-Der Patchday bringt mehrere Updates. Du stufst ein Sicherheitsupdate als dringend ein, installierst es zuerst auf zehn Testgeräten des IT-Teams und beobachtest zwei Tage lang, ob Probleme auftreten. Dann verteilst du es abends an alle, mit Hinweis auf den Neustart. Eine Woche später zeigt dein Bericht 96 gepatchte Geräte und vier fehlende; du sprichst deren Nutzende an. In derselben Woche kommt der Laptop einer ausgeschiedenen Kollegin zurück: Du vermerkst die Rückgabe, löschst ihn, installierst das Standard-Image neu und markierst ihn als verfügbar.
+Am Patch Tuesday erscheinen mehrere Updates. Eines schließt eine Schwachstelle, die im KEV-Katalog steht; du stufst es als dringend ein, installierst es auf zehn Geräten des IT-Teams und beobachtest zwei Tage lang. Dann rollst du es abends mit Neustart-Hinweis aus. Eine Woche später zeigt dein Bericht 96 gepatchte Geräte und vier fehlende; du sprichst die Nutzenden an. In derselben Woche kommt ein Laptop einer ausgeschiedenen Kollegin zurück: Du erfasst ihn, löschst ihn, spielst das Standard-Image ein und markierst ihn als verfügbar.
 
 ## Das Wichtigste in Kürze
 
-- Patchen ist eine Routine: sammeln, bewerten, testen, verteilen, prüfen.
-- Standard-Images liefern identische, schnell vorbereitete Geräte; halte sie aktuell.
-- Eine Baseline legt Mindesteinstellungen fest: Verschlüsselung, Bildschirmsperre, Standardkonten, Updates.
-- On- und Offboarding müssen dokumentiert werden, damit die Gerätezuordnung immer bekannt ist.
+- Patchen ist Routine: sammeln, bewerten, testen, ausrollen, kontrollieren; Ausgenutztes zuerst.
+- Die Forschung zeigt, dass die Schwierigkeiten teils menschlich sind (Kommunikation, Verzögerung, manuelle Tests).
+- Standard-Images liefern identische Geräte; halte sie aktuell.
+- Eine Baseline legt Mindesteinstellungen fest; dokumentiere On- und Offboarding.

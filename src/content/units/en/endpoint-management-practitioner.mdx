@@ -4,12 +4,17 @@ competency: endpoint-management
 level: practitioner
 title: "Patch cycles, standard images, security baselines and device onboarding"
 objectives:
-  - Run a regular patch cycle with testing, scheduling and verification.
-  - Explain why standard images and a security baseline make devices consistent and safer.
-  - Apply the basic baseline settings (disk encryption, screen lock, limited admin rights).
-  - Handle onboarding and offboarding of devices in a traceable way.
+  - "Run a regular patch cycle with testing, scheduling and verification, and prioritise exploited vulnerabilities."
+  - "Explain why standard images and a security baseline make devices consistent and safer."
+  - "Apply the basic baseline settings (disk encryption, screen lock, limited admin rights)."
+  - "Handle onboarding and offboarding of devices in a traceable way."
 minutes: 30
 resources:
+  - nist-sp-800-40r4-enterprise-patch-management
+  - cisa-bod-22-01-known-exploited-vulnerabilities
+  - dissanayake-2021-software-security-patch-management-review
+  - bsi-ops-1-1-3-patch-change
+  - bsi-sys-2-1-client
   - wikipedia-patch-computing
   - wikipedia-disk-encryption
   - wikipedia-mobile-device-management
@@ -17,68 +22,98 @@ resources:
   - bsi-it-grundschutz
 status: ai-draft
 sources:
+  - title: "NIST SP 800-40 Rev. 4: Guide to Enterprise Patch Management Planning"
+    author: "Souppaya & Scarfone (NIST)"
+    url: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-40r4.pdf
+    license: free-access
+    licenseUrl: https://www.nist.gov/oism/copyrights
+    usage: cited
+  - title: "BOD 22-01: Reducing the Significant Risk of Known Exploited Vulnerabilities"
+    author: "CISA"
+    url: https://www.cisa.gov/binding-operational-directive-22-01
+    license: free-access
+    licenseUrl: https://www.cisa.gov/
+    usage: cited
+  - title: "Software security patch management: a systematic literature review of challenges, approaches, tools and practices (preprint)"
+    author: "Dissanayake, Jayatilaka, Zahedi & Babar, arXiv 2012.00544 v3 (2021)"
+    url: https://arxiv.org/abs/2012.00544
+    license: free-access
+    licenseUrl: https://arxiv.org/abs/2012.00544
+    usage: cited
+  - title: "OPS.1.1.3 Patch- und Änderungsmanagement (named only)"
+    author: "BSI"
+    url: https://www.bsi.bund.de/SharedDocs/Downloads/DE/BSI/Grundschutz/IT-GS-Kompendium_Einzel_PDFs_2023/04_OPS_Betrieb/OPS_1_1_3_Patch_und_Aenderungsmanagement_Edition_2023.pdf?__blob=publicationFile&v=3
+    license: free-access
+    licenseUrl: https://www.bsi.bund.de/DE/Service/Impressum/impressum_node.html
+    usage: cited
+  - title: "SYS.2.1 Allgemeiner Client (named only)"
+    author: "BSI"
+    url: https://www.bsi.bund.de/SharedDocs/Downloads/DE/BSI/Grundschutz/IT-GS-Kompendium_Einzel_PDFs_2023/07_SYS_IT_Systeme/SYS_2_1_Allgemeiner_Client_Edition_2023.pdf?__blob=publicationFile&v=3
+    license: free-access
+    licenseUrl: https://www.bsi.bund.de/DE/Service/Impressum/impressum_node.html
+    usage: cited
   - title: "Patch (computing)"
-    author: Wikipedia contributors
+    author: "Wikipedia contributors"
     url: https://en.wikipedia.org/wiki/Patch_(computing)
     license: CC-BY-SA-4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
     usage: cited
   - title: "Disk encryption"
-    author: Wikipedia contributors
+    author: "Wikipedia contributors"
     url: https://en.wikipedia.org/wiki/Disk_encryption
     license: CC-BY-SA-4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
     usage: cited
   - title: "Mobile device management"
-    author: Wikipedia contributors
+    author: "Wikipedia contributors"
     url: https://en.wikipedia.org/wiki/Mobile_device_management
     license: CC-BY-SA-4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
     usage: cited
 ---
 
-## From single devices to a routine
-
-At foundation level you set up one device carefully. At practitioner level the goal is that *every* device is set up and maintained the same way, with little manual effort. Consistency makes problems easier to find and security easier to guarantee.
-
 ## Patch cycles
 
-Patching works best as a routine rather than a reaction. A simple cycle:
+At practitioner level the goal is that *every* device is maintained the same way, with little manual effort. NIST's enterprise patch management guide (SP 800-40 Rev. 4, 2022) describes a life cycle of knowing (inventory), planning and executing, where executing means prepare, implement, verify and monitor. Preparing includes prioritising, scheduling, checking the authenticity and integrity of the patch and testing it. A simple routine:
 
-1. **Collect:** find out which updates are available for the operating system and applications.
-2. **Assess:** is the patch security-relevant? Is the vulnerability already being exploited? Urgent ones are handled faster.
-3. **Test:** try the patch on a small group of devices first, so that a faulty patch does not stop the whole company.
-4. **Deploy:** roll out at an agreed time and tell users about restarts.
-5. **Verify:** check that devices actually have the patch; report devices that were offline and still missing it.
+1. **Collect:** which updates exist for the operating system and applications?
+2. **Assess:** is the patch security-relevant, and is the vulnerability already exploited?
+3. **Test** on a small group first, so that a faulty patch does not stop the company.
+4. **Deploy** at an agreed time with a restart notice.
+5. **Verify** that devices really have the patch; chase devices that were offline.
 
-A **patch** can also cause problems, so keep a way back: know how to uninstall it or restore the device.
+The guide also groups assets and gives each group a maintenance plan; its table of contents names routine patching, emergency patching, emergency mitigation, unpatchable assets and exceptions. Keep a way back: know how to uninstall a patch or restore the device.
+
+**Prioritise by exploitation, not only by severity score.** The US agency CISA keeps a catalogue of known exploited vulnerabilities (KEV); an entry needs a CVE identifier, clear remediation guidance and reliable evidence of exploitation. For US federal agencies its directive BOD 22-01 sets default deadlines of two weeks for vulnerabilities with a CVE assigned from 2021 and six months for older ones. It does not bind your company, but it shows a transparent rule: exploited first.
+
+What does research say about why patching is hard? A 2021 preprint reviewing 72 studies (2002 to March 2020) lists 14 socio-technical challenges, including poor collaboration and communication between the people involved. It reports that patch testing is mostly manual, that practitioners often delay or refuse patches, and that only 20.8 % of the proposed solutions were rigorously evaluated in industry. Treat it as emerging evidence: it is a preprint and about five years old.
 
 ## Standard images
 
-A **standard image** is a prepared copy of an operating system with the agreed settings and software, which is written onto new devices. Advantages: devices start identical, setup is fast, and support knows what to expect. The image must be kept current, otherwise every new device starts with outdated software. Many organisations also keep the image minimal and install additional software afterwards, so that one image fits many roles.
+A **standard image** is a prepared copy of an operating system with the agreed settings and software, written onto new devices. Devices start identical, setup is fast and support knows what to expect. Keep the image current, otherwise every new device starts outdated, and keep it minimal so that one image fits many roles.
 
 ## Security baseline
 
-A **security baseline** is a defined minimum set of settings that every device must have. Typical entries:
+A **security baseline** is the minimum set of settings every device must have:
 
-- **Disk encryption**: the content of the drive is encrypted, so that a lost or stolen laptop does not expose its data. Store recovery keys safely, separate from the device.
-- **Screen lock**: the device locks automatically after a short idle time and requires a password or similar to unlock.
-- **Limited admin rights**: users work with a standard account. Administrator rights are used only when needed, because malware that runs under an administrator account can do far more damage.
-- Up-to-date operating system, active firewall and protection against malicious software.
+- **Disk encryption**, so a lost laptop does not expose its data; store recovery keys safely, apart from the device.
+- **Screen lock** after a short idle time.
+- **Limited admin rights:** users work with a standard account; malware that runs with administrator rights can do far more damage.
+- Current operating system, active firewall and protection against malicious software.
 
-Public guidance such as the BSI IT-Grundschutz can serve as a reference for what to include.
+The German BSI IT-Grundschutz building blocks SYS.2.1 (general client) and OPS.1.1.3 (patch and change management) are public references for what to include; their text was not re-read for this unit.
 
 ## Onboarding and offboarding
 
-**Onboarding:** the device is registered in the asset list, set up from the standard image, assigned to a named user, and handed over with a short introduction. **Offboarding:** when someone leaves or changes role, the device is collected, the accounts are disabled as agreed with the responsible team, data that belongs to the organisation is secured, and the device is wiped and prepared for reuse or retired. In both cases the asset list is updated, so you always know who has which device.
+**Onboarding:** register the device in the asset list, set it up from the standard image, assign it to a named user and hand it over with a short introduction. **Offboarding:** collect the device, disable accounts as agreed with the responsible team, secure organisational data, wipe the device and prepare it for reuse or retirement. Update the asset list each time.
 
 ## Worked example
 
-Patch Tuesday brings several updates. You mark one security update as urgent, install it first on ten test devices of the IT team, and check for problems over two days. Then you deploy it to everyone in the evening, with a restart notice. A week later your report shows 96 devices patched and four missing; you contact their users. In the same week, a laptop returns from a departed colleague: you note it as returned, wipe it, reinstall the standard image and mark it as available.
+Patch Tuesday brings several updates. One security update fixes a vulnerability that is in the KEV catalogue, so you mark it urgent, install it on ten IT-team devices and watch for problems for two days. Then you deploy it in the evening with a restart notice. A week later your report shows 96 devices patched and four missing; you contact their users. In the same week a laptop returns from a departed colleague: you record it, wipe it, reinstall the standard image and mark it available.
 
 ## Key takeaways
 
-- Patching is a routine: collect, assess, test, deploy, verify.
-- Standard images give identical, quickly prepared devices; keep them current.
-- A baseline sets minimum settings: encryption, screen lock, standard accounts, updates.
-- On- and offboarding must be recorded so that device ownership is always known.
+- Patching is a routine: collect, assess, test, deploy, verify; exploited vulnerabilities go first.
+- Research shows the hard parts are partly human (communication, delays, manual testing).
+- Standard images give identical devices; keep them current.
+- A baseline sets minimum settings; record on- and offboarding.
