@@ -1,0 +1,14 @@
+id: rfc-3927-ipv4-link-local
+url: "https://rfc-editor.org/rfc/rfc3927.html"
+title: "RFC 3927: Dynamic Configuration of IPv4 Link-Local Addresses (May 2005)"
+provider: IETF (RFC Editor)
+language: en
+format: article
+minutes: 25
+license: free-access
+licenseUrl: "https://rfc-editor.org/rfc/rfc3927.html"
+licenseVerifiedOn: '2026-12-29'
+mode: link
+competencies: [networking-fundamentals]
+levels: [practitioner, advanced]
+note: "Cheshire, Aboba, Guttman, Standards Track. About 40k of 90k characters read verbatim. Prefix 169.254/16; the first and last 256 addresses are reserved, hosts choose from 169.254.1.0 to 169.254.254.255; used when no other configuration mechanism is available; 169.254/16 addresses should not be handed out by a DHCP server; routers must not forward them (summary only). The DHCP-failure fallback in Appendix A and the default-gateway rule were not confirmed. Copyright The Internet Society (2005). Link only."

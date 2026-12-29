@@ -2,43 +2,78 @@
 id: networking-fundamentals-practitioner
 competency: networking-fundamentals
 level: practitioner
-title: "Subnetze, Gateways, DNS-Fehlersuche, VPN, Firewalls und Ports, VLANs und WLAN-Probleme"
+title: "Subnetze, Gateways, private Bereiche, DNS-Fehlersuche, VPN, Firewall-Regeln und Ports, VLANs und WLAN-Probleme"
 objectives:
-  - Subnetze und das Standardgateway erklären und beurteilen, ob zwei Geräte im selben Subnetz liegen.
-  - Probleme bei der Namensauflösung getrennt von Verbindungsproblemen untersuchen.
+  - Subnetzblöcke berechnen und beurteilen, ob zwei Geräte im selben Subnetz liegen.
+  - Private (RFC 1918) und selbst vergebene (169.254) Adressen erkennen und wissen, was sie verraten.
+  - Namensauflösung getrennt von Konnektivität untersuchen, auch bei zwischengespeicherten DNS-Antworten.
   - Beschreiben, was ein VPN leistet und was nicht.
-  - Firewalls und Ports erklären und warum ein Dienst unerreichbar sein kann, obwohl das Netz funktioniert.
-  - Die Idee von VLANs beschreiben und gängige WLAN-Probleme eingrenzen.
+  - Firewall-Regeln in ihrer Reihenfolge lesen, Ports erklären und VLAN- und WLAN-Probleme eingrenzen.
 minutes: 30
 resources:
   - wikipedia-de-ip-adresse
   - wikipedia-de-domain-name-system
   - wikipedia-de-osi-modell
+  - tib-video-netzwerkgrundlagen-ethernet-ip
   - wikipedia-subnetwork
   - wikipedia-virtual-private-network
   - wikipedia-firewall-computing
+  - rfc-1918-private-address-space
+  - rfc-3927-ipv4-link-local
+  - ncsc-network-security-fundamentals
+  - bsi-net-1-1-network-architecture
 status: ai-draft
 sources:
+  - title: "RFC 1918: Address Allocation for Private Internets"
+    author: "Y. Rekhter et al. (IETF)"
+    url: https://www.rfc-editor.org/rfc/rfc1918
+    license: free-access
+    licenseUrl: https://www.rfc-editor.org/rfc/rfc1918
+    usage: cited
+  - title: "RFC 3927: Dynamic Configuration of IPv4 Link-Local Addresses"
+    author: "S. Cheshire, B. Aboba, E. Guttman (IETF)"
+    url: https://rfc-editor.org/rfc/rfc3927.html
+    license: free-access
+    licenseUrl: https://rfc-editor.org/rfc/rfc3927.html
+    usage: cited
+  - title: "RFC 1034: Domain Names - Concepts and Facilities"
+    author: "P. Mockapetris (IETF)"
+    url: https://rfc-editor.org/rfc/rfc1034.html
+    license: free-access
+    licenseUrl: https://rfc-editor.org/rfc/rfc1034.html
+    usage: cited
+  - title: "Network security fundamentals"
+    author: "NCSC (UK)"
+    url: https://www.ncsc.gov.uk/guidance/network-security-fundamentals
+    license: free-access
+    licenseUrl: https://www.ncsc.gov.uk/section/about-this-website/terms-conditions
+    usage: cited
+  - title: "NIST SP 800-77 Rev. 1: Guide to IPsec VPNs"
+    author: "Barker, Dang, Frankel, Scarfone, Wouters (NIST)"
+    url: https://csrc.nist.gov/pubs/sp/800/77/r1/final
+    license: free-access
+    licenseUrl: https://www.nist.gov/oism/copyrights
+    usage: cited
   - title: "Subnetwork"
-    author: Wikipedia contributors
+    author: "Wikipedia contributors"
     url: https://en.wikipedia.org/wiki/Subnetwork
     license: CC-BY-SA-4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
     usage: cited
   - title: "Domain Name System"
-    author: Wikipedia contributors
+    author: "Wikipedia contributors"
     url: https://en.wikipedia.org/wiki/Domain_Name_System
     license: CC-BY-SA-4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
     usage: cited
   - title: "Virtual private network"
-    author: Wikipedia contributors
+    author: "Wikipedia contributors"
     url: https://en.wikipedia.org/wiki/Virtual_private_network
     license: CC-BY-SA-4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
     usage: cited
   - title: "Firewall (computing)"
-    author: Wikipedia contributors
+    author: "Wikipedia contributors"
     url: https://en.wikipedia.org/wiki/Firewall_(computing)
     license: CC-BY-SA-4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
@@ -47,39 +82,44 @@ sources:
 
 ## Warum das wichtig ist
 
-Auf Fortgeschrittenen-Niveau wird erwartet, dass du über "Neustart" hinausgehst und einen Fehler einer Ebene zuordnest: Adressierung, Namensauflösung, Filterung oder Funk. Eine saubere Diagnose spart dir und dem Team, das das Ticket übernimmt, Zeit.
+Auf Fortgeschrittenen-Niveau wird erwartet, dass du über "Neustart" hinausgehst und einen Fehler einer Ebene zuordnest: Adressierung, Namensauflösung, Filterung oder Funk.
 
-## Subnetze und das Standardgateway
+## Subnetze, Masken und das Standardgateway
 
-Ein **Subnetz** ist ein logischer Teil eines größeren IP-Netzes. Geräte im selben Subnetz erreichen sich direkt; für alles außerhalb senden sie den Verkehr an das **Standardgateway**, meist einen Router. Ein Subnetz wird durch einen Adressbereich und eine **Subnetzmaske** (oder Präfixlänge wie /24) beschrieben. Hat ein Gerät die falsche Maske oder das falsche Gateway, erreicht es womöglich einige Geräte, andere nicht, ein typisches "halb funktioniert"-Symptom. Zwei Geräte mit **derselben IP-Adresse** verursachen bei beiden sporadische Störungen.
+Ein **Subnetz** ist ein logischer Teil eines größeren IP-Netzes. Geräte im selben Subnetz erreichen sich direkt; für alles außerhalb senden sie den Verkehr an das **Standardgateway**, meist einen Router. Ein Subnetz wird durch einen Adressbereich und eine **Präfixlänge** wie /24 beschrieben (gleichbedeutend mit der Maske 255.255.255.0).
+
+Übe die Rechnung. Ein /26 umfasst 64 Adressen und teilt ein /24 in vier Blöcke: .0 bis .63, .64 bis .127, .128 bis .191 und .192 bis .255. Die erste Adresse eines Blocks bezeichnet das Netz, die letzte ist die Broadcast-Adresse, es bleiben 62 für Geräte. Zwei Geräte liegen nur im selben Subnetz, wenn sie in denselben Block fallen: Bei der Maske /26 tun 192.168.10.130 und 192.168.10.200 das nicht.
+
+Eine falsche Maske oder ein falsches Gateway erzeugt das typische "halb funktioniert"-Symptom: Manche Ziele antworten, andere nicht. Zwei Geräte mit **derselben IP-Adresse** verursachen bei beiden sporadische Störungen.
+
+## Private Bereiche und selbst vergebene Adressen
+
+Drei Bereiche sind für die private Nutzung reserviert (RFC 1918): 10.0.0.0/8, 172.16.0.0/12 (das sind 172.16.0.0 bis 172.31.255.255) und 192.168.0.0/16. Jeder darf sie ohne Abstimmung mit einer Vergabestelle nutzen, deshalb können zwei Firmen beide 192.168.1.0/24 verwenden. Achte auf den Rand: 172.32.x.x ist nicht privat. Adressen in 169.254.0.0/16 sind anders: Ein Gerät wählt sie selbst, wenn kein anderer Konfigurationsweg verfügbar ist (RFC 3927), und sie sind nur für die lokale Verbindung gedacht. Siehst du 169.254.x.x auf einem Client, ist die DHCP-Antwort nicht angekommen: Prüfe den DHCP-Dienst, den Weg dorthin und ob sein Adresspool aufgebraucht ist.
 
 ## DNS-Fehlersuche
 
-Trenne die Fragen: Erreicht das Gerät eine Adresse **per Nummer**, und löst es **Namen** auf? Funktioniert ein Ping auf eine IP-Adresse, der Website-Name aber nicht, schau auf DNS: Welchen DNS-Server nutzt der Client, ist er erreichbar, existiert der Eintrag, steckt eine alte Antwort im Zwischenspeicher? Werkzeuge wie nslookup oder dig zeigen, was ein DNS-Server liefert. Bedenke, dass ein geänderter Eintrag Zeit braucht, bis er alle Zwischenspeicher erreicht.
+Trenne die Fragen: Erreicht das Gerät eine Adresse **per Nummer**, und löst es **Namen** auf? Funktioniert ein Ping auf eine IP-Adresse, der Name aber nicht, schau auf DNS: Welchen DNS-Server nutzt der Client, ist er erreichbar, existiert der Eintrag, steckt eine alte Antwort im Zwischenspeicher? Werkzeuge wie nslookup oder dig zeigen, was ein DNS-Server liefert. Ein geänderter Eintrag erreicht nicht alle sofort: Die TTL ist die Zeit, die ein Eintrag höchstens zwischengespeichert werden darf (RFC 1034). Ein Resolver, der die alte Antwort um 09:50 mit einer TTL von einer Stunde gespeichert hat, darf sie bis etwa 10:50 weiter ausliefern.
 
 ## VPN
 
-Ein **virtuelles privates Netzwerk (VPN)** baut einen verschlüsselten Tunnel zwischen einem Gerät und einem anderen Netz auf, etwa dem Firmennetz, sodass Mitarbeitende im Homeoffice interne Ressourcen über das öffentliche Internet nutzen können. Es schützt den Verkehr auf dem Weg, macht aber ein kompromittiertes Gerät nicht sicher und ersetzt keine Anmeldekontrollen. Typische Probleme sind falsche Zugangsdaten, blockierte Verbindungen und interne Namen, die über den Tunnel nicht aufgelöst werden.
+Ein **virtuelles privates Netzwerk (VPN)** stellt eine geschützte Verbindung zwischen Geräten oder Netzen her (NIST SP 800-77 beschreibt das für IPsec), damit Mitarbeitende im Homeoffice interne Ressourcen über das öffentliche Internet nutzen können. Es schützt den Verkehr auf dem Weg, macht aber ein kompromittiertes Gerät nicht sicher und braucht Pflege: Laut NCSC müssen VPN-Software und -Geräte über ihren gesamten Lebenszyklus aktuell gehalten werden, sonst bieten sie Angreifenden einen Einstieg. Antwortet ein interner Server durch den Tunnel auf die IP-Adresse, aber nicht auf den Namen, fragt der Client vermutlich nicht den internen DNS-Server (gängige Praxis, das zuerst zu prüfen).
 
-## Firewalls und Ports
+## Firewalls, Regeln und Ports
 
-Eine **Firewall** erlaubt oder blockiert Verkehr nach Regeln, zum Beispiel nach Adresse, Protokoll und **Port**. Ein Port ist eine Nummer, die einen Dienst auf einem Host kennzeichnet, sodass eine Adresse gleichzeitig Web und Mail anbieten kann. Ist ein Dienst unerreichbar, obwohl Ping funktioniert, kann eine Regel den Port blockieren. Ändere Regeln nur im vereinbarten Änderungsprozess und teste gezielt einen Port, statt "alles" zu öffnen.
+Eine **Firewall** erlaubt oder blockiert Verkehr nach Regeln, zum Beispiel nach Adresse, Protokoll und **Port**, einer Nummer, die einen Dienst auf einem Host kennzeichnet. Regeln werden von oben abgearbeitet, und die erste passende gewinnt; das NCSC empfiehlt, nur das Nötigste zu erlauben und mit einer abschließenden Regel "alles verbieten" zu enden, weil Listen "bekannt schlechten" Verkehrs erhebliche Grenzen haben. Die Reihenfolge zählt also: Eine breite Erlaubnisregel über einer spezifischen Verbotsregel macht die Verbotsregel wirkungslos. Ist ein Dienst unerreichbar, obwohl Ping funktioniert, kann eine Regel seinen Port blockieren. Ändere Regeln nur im vereinbarten Änderungsprozess und teste gezielt den Port, statt "alles" zu öffnen.
 
-## VLANs
+## VLANs und WLAN
 
-Ein **VLAN** teilt eine physische Switch-Infrastruktur in mehrere getrennte logische Netze, zum Beispiel für Mitarbeitende, Gäste und Drucker. Es hält Broadcast-Verkehr getrennt und ist die Grundlage, um für verschiedene Gruppen unterschiedliche Regeln anzuwenden. Verkehr zwischen VLANs muss über einen Router oder eine Firewall laufen.
-
-## WLAN-Probleme
-
-Häufige Ursachen: schwaches Signal durch Entfernung oder Wände, viele Geräte an einem Access Point, Störungen durch Nachbarnetze oder andere Geräte und Roaming-Probleme, bei denen ein Gerät an einem entfernten Access Point hängen bleibt. Prüfe die Signalstärke dort, wo die Person sitzt, teste mit einem zweiten Gerät und vergleiche mit einer Kabelverbindung.
+Ein **VLAN** teilt eine Switch-Infrastruktur in mehrere logische Netze, zum Beispiel für Mitarbeitende, Gäste und Drucker; Verkehr dazwischen muss über einen Router oder eine Firewall laufen (gängige Praxis). Typische WLAN-Ursachen sind schwaches Signal, viele Geräte an einem Access Point, Störungen und Geräte, die an einem entfernten Access Point hängen.
 
 ## Praxisbeispiel
 
-Ein neuer Drucker im Finanzbüro ist für Laptops nicht erreichbar, aber ein Ping auf seine Adresse klappt aus dem IT-Raum. Du vergleichst die Adressen: Der Drucker hängt versehentlich im Gäste-VLAN, das die Firewall-Regeln vom Mitarbeitenden-Netz trennen. Du öffnest die Firewall nicht. Du stellst einen Änderungsantrag, den Port des Druckers in das Mitarbeitenden-VLAN zu verschieben, testest nach der Änderung und dokumentierst sie.
+Ein neuer Drucker im Finanzbüro ist für Laptops nicht erreichbar, aber ein Ping aus dem IT-Raum klappt. Du findest den Drucker versehentlich im Gäste-VLAN, und eine Regel verbietet Verkehr vom Gäste- ins Mitarbeitenden-Netz. Du öffnest die Firewall nicht. Du stellst einen Änderungsantrag, den Port des Druckers ins Mitarbeitenden-VLAN zu verschieben, testest danach und dokumentierst es.
 
 ## Kernpunkte
 
 - Subnetz, Maske und Gateway entscheiden, wer direkt erreichbar ist.
-- Erst per Nummer, dann per Name testen, um DNS einzugrenzen.
-- Ein VPN schützt den Verkehr unterwegs, nicht das Gerät selbst.
-- Firewalls filtern nach Regeln und Ports; VLANs trennen logische Netze.
+- 172.16.0.0 bis 172.31.255.255 ist privat; 169.254.x.x ist ein Warnzeichen für DHCP.
+- Teste erst per Nummer, dann per Name; DNS-Antworten bleiben bis zum Ende der TTL im Zwischenspeicher.
+- Ein VPN schützt den Verkehr auf dem Weg, nicht das Gerät.
+- Firewall-Regeln werden von oben gelesen: spezifisch vor breit, am Ende "alles verbieten".
