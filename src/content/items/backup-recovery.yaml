@@ -1,290 +1,410 @@
 competency: backup-recovery
 items:
-  - id: bk-f-why
-    level: foundation
-    difficulty: 900
-    type: single
-    stem:
-      en: "What is a backup?"
-      de: "Was ist eine Datensicherung?"
-    options:
-      - en: "A separate additional copy of data that can be used to restore it"
-        de: "Eine getrennte zusätzliche Kopie von Daten, mit der sie wiederhergestellt werden können"
-        correct: true
-      - en: "A second name for the original file, kept in the same folder so that it can be found quickly"
-        de: "Ein zweiter Name für die Originaldatei, der im selben Ordner liegt, damit sie schnell gefunden wird"
-        correct: false
-      - en: "A password that protects a folder against unauthorised access and can be reset by the administrator"
-        de: "Ein Passwort, das einen Ordner vor unbefugtem Zugriff schützt und von der Administration zurückgesetzt werden kann"
-        correct: false
-      - en: "A faster way to open large files, based on a copy that is kept in the computer's working memory"
-        de: "Ein schnellerer Weg, große Dateien zu öffnen, der auf einer Kopie im Arbeitsspeicher des Computers beruht"
-        correct: false
-    explanation:
-      en: "A backup is a separate copy kept so that data can be restored after loss, error or attack."
-      de: "Eine Sicherung ist eine getrennt aufbewahrte Kopie, damit Daten nach Verlust, Fehler oder Angriff wiederhergestellt werden können."
-    source: https://en.wikipedia.org/wiki/Backup
-  - id: bk-f-types
-    level: foundation
-    difficulty: 950
-    type: single
-    stem:
-      en: "Which backup type copies only what changed since the last full backup?"
-      de: "Welche Sicherungsart kopiert nur, was sich seit der letzten Vollsicherung geändert hat?"
-    options:
-      - en: "Differential backup, which copies everything changed since the last full backup"
-        de: "Differenzielle Sicherung, die alles seit der letzten Vollsicherung Geänderte kopiert"
-        correct: true
-      - en: "Full backup, which copies everything that is selected for the backup every time"
-        de: "Vollsicherung, die jedes Mal alles Ausgewählte kopiert"
-        correct: false
-      - en: "Incremental backup, which always copies everything again"
-        de: "Inkrementelle Sicherung, die immer alles erneut kopiert"
-        correct: false
-      - en: "Mirror backup, which copies only what changed since the previous backup of any type"
-        de: "Spiegelsicherung, die nur kopiert, was sich seit der vorherigen Sicherung beliebigen Typs geändert hat"
-        correct: false
-    explanation:
-      en: "A differential backup contains the changes since the last full backup, so a restore needs the last full backup plus the latest differential one. An incremental backup contains the changes since the last backup of any kind."
-      de: "Eine differenzielle Sicherung enthält die Änderungen seit der letzten Vollsicherung; für die Wiederherstellung genügen die letzte Vollsicherung und die neueste differenzielle Sicherung. Eine inkrementelle Sicherung enthält die Änderungen seit der letzten Sicherung beliebiger Art."
-    source: https://en.wikipedia.org/wiki/Backup
-  - id: bk-f-321
-    level: foundation
-    difficulty: 1000
-    type: single
-    stem:
-      en: "What does the 3-2-1 idea say?"
-      de: "Was besagt die 3-2-1-Idee?"
-    options:
-      - en: "Three copies of the data, on two kinds of storage, with one copy offsite"
-        de: "Drei Kopien der Daten, auf zwei Arten von Speicher, davon eine Kopie extern"
-        correct: true
-      - en: "Three passwords, two users, one administrator"
-        de: "Drei Passwörter, zwei Nutzende, eine Administration"
-        correct: false
-      - en: "Three backups per year, two per month, one per week"
-        de: "Drei Sicherungen pro Jahr, zwei pro Monat, eine pro Woche"
-        correct: false
-      - en: "Three servers in one room, two switches, one router"
-        de: "Drei Server in einem Raum, zwei Switches, ein Router"
-        correct: false
-    explanation:
-      en: "The rule of thumb spreads copies across media and locations so that no single event destroys all of them."
-      de: "Die Faustregel verteilt Kopien auf Medien und Orte, damit kein einzelnes Ereignis alle zerstören kann."
-    source: https://en.wikipedia.org/wiki/Backup
-  - id: bk-f-raid
-    level: foundation
-    difficulty: 1050
-    type: single
-    stem:
-      en: "A file server uses RAID. A user deletes an important folder by mistake. What does this mean for backups?"
-      de: "Ein Dateiserver nutzt RAID. Jemand löscht versehentlich einen wichtigen Ordner. Was bedeutet das für die Datensicherung?"
-    options:
-      - en: "RAID is not a backup: a deletion applies to all disks, so a real backup is needed to restore the folder"
-        de: "RAID ist kein Backup: Das Löschen gilt für alle Platten, daher braucht man eine echte Sicherung, um den Ordner wiederherzustellen"
-        correct: true
-      - en: "RAID automatically restores the folder from another disk, because the disks keep copies of old states"
-        de: "RAID stellt den Ordner automatisch von einer anderen Platte wieder her, weil die Platten ältere Stände vorhalten"
-        correct: false
-      - en: "RAID makes backups unnecessary on any server, because it already protects against every kind of loss"
-        de: "RAID macht Backups auf jedem Server überflüssig, weil es bereits vor jeder Art von Verlust schützt"
-        correct: false
-      - en: "The folder cannot be restored under any circumstances, since the deletion was made by an authorised user"
-        de: "Der Ordner kann unter keinen Umständen wiederhergestellt werden, da die Löschung von einer berechtigten Person stammt"
-        correct: false
-    explanation:
-      en: "RAID keeps a system available when a disk fails, but it copies deletions and overwrites to every disk. A separate backup is the protection against mistakes and attacks."
-      de: "RAID hält ein System bei einem Plattenausfall verfügbar, überträgt aber Löschungen und Überschreibungen auf alle Platten. Schutz vor Fehlern und Angriffen bietet eine getrennte Sicherung."
-    source: https://en.wikipedia.org/wiki/Redundant_array_of_independent_disks
-  - id: bk-p-rpo
-    level: practitioner
-    difficulty: 1190
-    type: single
-    stem:
-      en: "The business accepts losing at most four hours of data. Which term describes this, and what does it imply?"
-      de: "Das Unternehmen akzeptiert höchstens vier Stunden Datenverlust. Welcher Begriff beschreibt das, und was folgt daraus?"
-    options:
-      - en: "RPO of four hours; backups must run at least every four hours"
-        de: "RPO von vier Stunden; Sicherungen müssen mindestens alle vier Stunden laufen"
-        correct: true
-      - en: "RTO of four hours; backups must run once a week, because the RTO sets how often data is copied"
-        de: "RTO von vier Stunden; Backups müssen einmal pro Woche laufen, weil der RTO bestimmt, wie oft Daten kopiert werden"
-        correct: false
-      - en: "RPO of four hours; one nightly backup is enough, since the data is only lost when a disk fails"
-        de: "RPO von vier Stunden; ein nächtliches Backup genügt, da Daten nur bei einem Festplattenausfall verloren gehen"
-        correct: false
-      - en: "RTO of four hours; the data may be lost completely, as only the time to restore the service counts"
-        de: "RTO von vier Stunden; die Daten dürfen komplett verloren gehen, da nur die Wiederherstellungszeit des Dienstes zählt"
-        correct: false
-    explanation:
-      en: "The recovery point objective is the maximum acceptable data loss measured in time. It sets the minimum backup frequency. The RTO is about how long a service may be down."
-      de: "Das Recovery Point Objective ist der maximal akzeptable Datenverlust, gemessen in Zeit. Es legt die Mindesthäufigkeit der Sicherung fest. Das RTO betrifft, wie lange ein Dienst ausfallen darf."
-    source: https://en.wikipedia.org/wiki/Recovery_point_objective
-  - id: bk-p-monitor
-    level: practitioner
-    difficulty: 1240
-    type: single
-    stem:
-      en: "Which monitoring practice best prevents backups from failing unnoticed?"
-      de: "Welche Überwachungspraxis verhindert am besten, dass Sicherungen unbemerkt fehlschlagen?"
-    options:
-      - en: "Check each job result and unusual data sizes, and turn failures into alerts or tickets with an owner"
-        de: "Jedes Job-Ergebnis und ungewöhnliche Datenmengen prüfen und Fehler in Alarme oder Tickets mit Verantwortlichen überführen"
-        correct: true
-      - en: "Assume it works as long as nobody complains, because users notice quickly when data goes missing"
-        de: "Davon ausgehen, dass es funktioniert, solange sich niemand beschwert, weil Nutzende fehlende Daten schnell bemerken"
-        correct: false
-      - en: "Check the backup software only once a year, in a full audit that also covers the storage hardware"
-        de: "Die Backup-Software nur einmal jährlich prüfen, in einem vollständigen Audit, das auch die Speicherhardware umfasst"
-        correct: false
-      - en: "Turn off all warnings to reduce noise, and rely on the vendor's default reports being sent weekly"
-        de: "Alle Warnungen abschalten, um Rauschen zu verringern, und sich auf die wöchentlichen Standardberichte des Herstellers verlassen"
-        correct: false
-    explanation:
-      en: "Silent failures are the typical risk. Results, size changes and free space should be checked, and failures must reach a person who is responsible."
-      de: "Stille Fehler sind das typische Risiko. Ergebnisse, Größenänderungen und freier Speicher sollten geprüft werden, und Fehler müssen eine zuständige Person erreichen."
-    source: https://en.wikipedia.org/wiki/Backup
-  - id: bk-p-encrypt
-    level: practitioner
-    difficulty: 1290
-    type: single
-    stem:
-      en: "You encrypt an offsite backup. What must you also make sure of?"
-      de: "Du verschlüsselst eine externe Sicherung. Worauf musst du außerdem achten?"
-    options:
-      - en: "The encryption keys are stored separately and are themselves recoverable"
-        de: "Die Schlüssel werden getrennt aufbewahrt und sind selbst wiederherstellbar"
-        correct: true
-      - en: "The key is stored in a file on the same backup, so that it is always available when it is needed"
-        de: "Der Schlüssel liegt in einer Datei auf demselben Backup, damit er im Bedarfsfall immer verfügbar ist"
-        correct: false
-      - en: "The key is shared with all employees, so that anyone can restore data when the administrator is away"
-        de: "Der Schlüssel wird mit allen Beschäftigten geteilt, damit jede Person wiederherstellen kann, wenn die Administration fehlt"
-        correct: false
-      - en: "Nothing further; a lost key can always be recreated from the encrypted backup data by the software"
-        de: "Nichts weiter; ein verlorener Schlüssel lässt sich aus den verschlüsselten Backup-Daten stets durch die Software neu erzeugen"
-        correct: false
-    explanation:
-      en: "Encryption protects lost or leaked copies, but a backup whose key is lost cannot be restored, and a key stored next to the backup offers little protection."
-      de: "Verschlüsselung schützt verlorene oder abgeflossene Kopien, aber eine Sicherung mit verlorenem Schlüssel lässt sich nicht zurückspielen, und ein Schlüssel neben der Sicherung schützt kaum."
-    source: https://en.wikipedia.org/wiki/Backup
-  - id: bk-p-request
-    level: practitioner
-    difficulty: 1340
-    type: single
-    stem:
-      en: "A user asks you to recover a folder that was deleted last week. What is the best approach?"
-      de: "Ein Nutzer bittet dich, einen letzte Woche gelöschten Ordner wiederherzustellen. Was ist das beste Vorgehen?"
-    options:
-      - en: "Verify identity and permission, restore to a separate location, let the user check, then record it"
-        de: "Identität und Berechtigung prüfen, an einen separaten Ort wiederherstellen, die Person prüfen lassen und es dokumentieren"
-        correct: true
-      - en: "Restore over the current folder immediately without asking, since the user clearly needs the data back"
-        de: "Sofort über den aktuellen Ordner zurückspielen, ohne nachzufragen, da die Person die Daten offensichtlich braucht"
-        correct: false
-      - en: "Refuse, because backups are meant for disaster recovery and are never used for single folders"
-        de: "Ablehnen, weil Backups für die Notfallwiederherstellung gedacht sind und nie für einzelne Ordner genutzt werden"
-        correct: false
-      - en: "Send the whole backup file to the user, so that they can search for the folder and copy it themselves"
-        de: "Die gesamte Sicherungsdatei an die Person schicken, damit sie den Ordner selbst suchen und kopieren kann"
-        correct: false
-    explanation:
-      en: "Restoring to a separate location first avoids overwriting newer data and lets the user confirm the right version. Identity and permission checks protect other people's data."
-      de: "Die Wiederherstellung an einen separaten Ort vermeidet das Überschreiben neuerer Daten und lässt die Person die richtige Version bestätigen. Prüfungen von Identität und Berechtigung schützen die Daten anderer."
-    source: https://en.wikipedia.org/wiki/Backup
-  - id: bk-a-priority
-    level: advanced
-    difficulty: 1520
-    type: single
-    stem:
-      en: "How should the recovery order of systems be decided in a disaster recovery plan?"
-      de: "Wie sollte die Reihenfolge der Wiederherstellung von Systemen in einem Disaster-Recovery-Plan festgelegt werden?"
-    options:
-      - en: "By business impact and technical dependencies, agreed with management"
-        de: "Nach Geschäftsauswirkung und technischen Abhängigkeiten, abgestimmt mit der Leitung"
-        correct: true
-      - en: "By the size of each system, starting with the largest, because it takes the longest to restore"
-        de: "Nach der Größe der Systeme, beginnend mit dem größten, weil es am längsten zur Wiederherstellung braucht"
-        correct: false
-      - en: "By the age of each system, starting with the oldest, because old systems are the most likely to fail again"
-        de: "Nach dem Alter der Systeme, beginnend mit dem ältesten, weil alte Systeme am ehesten erneut ausfallen"
-        correct: false
-      - en: "By the order in which users report problems, so that the loudest complaints are handled first"
-        de: "Nach der Reihenfolge der Problemmeldungen, damit die lautesten Beschwerden zuerst bearbeitet werden"
-        correct: false
-    explanation:
-      en: "A business impact analysis shows which systems matter most, and dependencies such as directory service, database and network decide what must come up first."
-      de: "Eine Business-Impact-Analyse zeigt, welche Systeme am wichtigsten sind, und Abhängigkeiten wie Verzeichnisdienst, Datenbank und Netzwerk bestimmen, was zuerst laufen muss."
-    source: https://en.wikipedia.org/wiki/Disaster_recovery
-  - id: bk-a-immutable
-    level: advanced
-    difficulty: 1580
-    type: single
-    stem:
-      en: "Which measure best protects backups against attackers who try to delete them after breaking in?"
-      de: "Welche Maßnahme schützt Sicherungen am besten vor Angreifenden, die sie nach einem Einbruch löschen wollen?"
-    options:
-      - en: "Immutable or offline copies with separate credentials for the backup system"
-        de: "Unveränderliche oder Offline-Kopien mit getrennten Zugangsdaten für das Sicherungssystem"
-        correct: true
-      - en: "Keeping the backup share mounted permanently on all servers, so that backups run without delay"
-        de: "Die Backup-Freigabe dauerhaft auf allen Servern eingebunden lassen, damit Sicherungen ohne Verzögerung laufen"
-        correct: false
-      - en: "Using the same administrator password as in production, so that staff manage only one credential"
-        de: "Dasselbe Administratorpasswort wie in der Produktion verwenden, damit das Personal nur eine Zugangsdatenkombination pflegt"
-        correct: false
-      - en: "Storing the only backup on the production storage, so that recovery is fast when it is needed"
-        de: "Das einzige Backup auf dem Produktivspeicher ablegen, damit die Wiederherstellung im Ernstfall schnell geht"
-        correct: false
-    explanation:
-      en: "Attackers who control production access often look for backups. Copies that cannot be changed or reached, and separate credentials, keep at least one clean copy available."
-      de: "Angreifende mit Zugriff auf die Produktion suchen oft nach Sicherungen. Kopien, die nicht änderbar oder erreichbar sind, und getrennte Zugangsdaten halten mindestens eine saubere Kopie verfügbar."
-    source: https://en.wikipedia.org/wiki/Disaster_recovery
-  - id: bk-a-exercise
-    level: advanced
-    difficulty: 1550
-    type: single
-    stem:
-      en: "A recovery exercise took longer than the agreed RTO and a runbook step was unclear. What is the right conclusion?"
-      de: "Eine Wiederherstellungsübung dauerte länger als das vereinbarte RTO, und ein Schritt im Runbook war unklar. Was ist die richtige Schlussfolgerung?"
-    options:
-      - en: "Record the findings, fix the runbook and method, and discuss the RTO with the owner"
-        de: "Feststellungen dokumentieren, Runbook und Verfahren verbessern und das RTO mit der Verantwortlichen besprechen"
-        correct: true
-      - en: "Ignore it, since the exercise was only a test and real incidents will be handled with more focus"
-        de: "Ignorieren, da die Übung nur ein Test war und echte Vorfälle mit mehr Konzentration bearbeitet werden"
-        correct: false
-      - en: "Change the documented RTO silently to match the result, so the plan agrees with what was measured"
-        de: "Den dokumentierten RTO stillschweigend an das Ergebnis anpassen, damit der Plan zum Gemessenen passt"
-        correct: false
-      - en: "Stop further exercises until the runbook is rewritten, since they only show problems and cost time"
-        de: "Weitere Übungen aussetzen, bis das Runbook neu geschrieben ist, da sie nur Probleme zeigen und Zeit kosten"
-        correct: false
-    explanation:
-      en: "The purpose of an exercise is to find gaps. Results feed back into runbooks, methods and, openly agreed with the owner, into the targets."
-      de: "Zweck einer Übung ist, Lücken zu finden. Die Ergebnisse fließen in Runbooks, Verfahren und, offen mit den Verantwortlichen abgestimmt, in die Ziele ein."
-    source: https://en.wikipedia.org/wiki/Disaster_recovery
-  - id: bk-a-gdpr
-    level: advanced
-    difficulty: 1620
-    type: single
-    stem:
-      en: "In the EU, backups containing personal data are kept. Which statement is most appropriate?"
-      de: "In der EU werden Sicherungen mit personenbezogenen Daten aufbewahrt. Welche Aussage passt am besten?"
-    options:
-      - en: "Retention should be defined, documented and limited to what is needed, with encryption and access control"
-        de: "Die Aufbewahrung sollte festgelegt, dokumentiert und auf das Nötige begrenzt sein – mit Verschlüsselung und Zugriffskontrolle"
-        correct: true
-      - en: "Backups are outside data protection rules, because they are technical copies and not the live records"
-        de: "Backups liegen außerhalb der Datenschutzregeln, weil sie technische Kopien und nicht die Echtdaten sind"
-        correct: false
-      - en: "Backups should be kept forever, just in case, because deleting any copy could harm the business"
-        de: "Backups sollten für alle Fälle ewig aufbewahrt werden, weil das Löschen einer Kopie dem Geschäft schaden könnte"
-        correct: false
-      - en: "Backups need no further protection if they are offsite, because the location already secures them"
-        de: "Backups brauchen keinen weiteren Schutz, wenn sie extern liegen, weil der Standort sie bereits sichert"
-        correct: false
-    explanation:
-      en: "Under the GDPR, principles such as storage limitation and security of processing also apply to backups. Details depend on the case, so involve the data protection officer. This item is about the EU context."
-      de: "Nach der DSGVO gelten Grundsätze wie Speicherbegrenzung und Sicherheit der Verarbeitung auch für Sicherungen. Die Einzelheiten hängen vom Fall ab, beziehe daher die Datenschutzbeauftragten ein. Diese Aufgabe betrifft den EU-Kontext."
-    source: https://en.wikipedia.org/wiki/Backup
+- id: bk-f-sets
+  level: foundation
+  difficulty: 950
+  type: single
+  stem:
+    en: A full backup runs on Sunday and incremental backups run every night from Monday. On Thursday morning you must restore the state of Wednesday night. How many backup sets do you need?
+    de: Sonntags läuft eine Vollsicherung, und ab Montag läuft jede Nacht eine inkrementelle Sicherung. Am Donnerstagmorgen musst du den Stand von Mittwochnacht wiederherstellen. Wie viele Sicherungssätze brauchst du?
+  options:
+  - en: "One: the full backup contains everything, so the later sets are not needed."
+    de: "Eine: Die Vollsicherung enthält alles, die späteren Sätze werden nicht gebraucht."
+    correct: false
+  - en: "Four: the Sunday full backup plus the incrementals of Monday to Wednesday."
+    de: "Vier: die Vollsicherung vom Sonntag plus die inkrementellen von Montag bis Mittwoch."
+    correct: true
+  - en: "Two: the Sunday full backup and the incremental of Wednesday night."
+    de: "Zwei: die Vollsicherung vom Sonntag und die inkrementelle von Mittwochnacht."
+    correct: false
+  - en: "Seven: every set since the last full backup, including those from Thursday."
+    de: "Sieben: jeder Satz seit der letzten Vollsicherung, auch die vom Donnerstag."
+    correct: false
+  explanation:
+    en: "An incremental backup holds only what changed since the previous backup, so the restore needs the full backup plus every incremental up to the wanted point: Sunday, Monday, Tuesday and Wednesday. With differential backups two sets would be enough, which is the trade-off against their growing size."
+    de: "Eine inkrementelle Sicherung enthält nur, was sich seit der vorigen Sicherung geändert hat, die Wiederherstellung braucht also die Vollsicherung plus jede inkrementelle bis zum gewünschten Zeitpunkt: Sonntag, Montag, Dienstag und Mittwoch. Mit differenziellen Sicherungen genügten zwei Sätze, das ist der Ausgleich gegen deren wachsende Größe."
+  source: https://en.wikipedia.org/wiki/Backup
+- id: bk-f-raid
+  level: foundation
+  difficulty: 1000
+  type: single
+  stem:
+    en: A file server stores its data on two mirrored disks (RAID 1). A user deletes an important folder by mistake. What does the mirror do?
+    de: Ein Dateiserver speichert seine Daten auf zwei gespiegelten Platten (RAID 1). Eine Nutzerin löscht versehentlich einen wichtigen Ordner. Was bewirkt die Spiegelung?
+  options:
+  - en: It keeps the folder on the second disk, so it can simply be copied back from there.
+    de: Sie behält den Ordner auf der zweiten Platte, sodass er sich von dort einfach zurückkopieren lässt.
+    correct: false
+  - en: It moves the folder to a hidden area of the first disk, from where the system restores it.
+    de: Sie verschiebt den Ordner in einen verborgenen Bereich der ersten Platte, von wo das System ihn wiederherstellt.
+    correct: false
+  - en: It asks the user to confirm the deletion, which gives enough time to cancel the step.
+    de: Sie fragt die Nutzerin nach einer Bestätigung der Löschung, was genug Zeit zum Abbrechen gibt.
+    correct: false
+  - en: It deletes the folder on both disks, so a separate backup is needed to get it back.
+    de: Sie löscht den Ordner auf beiden Platten, also braucht es eine getrennte Sicherung, um ihn zurückzubekommen.
+    correct: true
+  explanation:
+    en: RAID keeps a system running when a disk fails, but it copies every change, including deletions, overwriting and encryption by malware, to all disks. A backup is a separate, earlier copy.
+    de: RAID hält ein System bei einem Plattenausfall am Laufen, überträgt aber jede Änderung, auch Löschen, Überschreiben und Verschlüsselung durch Schadsoftware, auf alle Platten. Eine Sicherung ist eine getrennte, frühere Kopie.
+  source: https://en.wikipedia.org/wiki/RAID
+- id: bk-f-321
+  level: foundation
+  difficulty: 1050
+  type: single
+  stem:
+    en: A small office keeps its data on a server, a copy on a second disk in the same server, and a copy on a USB drive on the same desk. Which part of the 3-2-1 idea is still missing?
+    de: Ein kleines Büro hält seine Daten auf einem Server, eine Kopie auf einer zweiten Platte im selben Server und eine Kopie auf einer USB-Platte auf demselben Schreibtisch. Welcher Teil der 3-2-1-Idee fehlt noch?
+  options:
+  - en: One copy kept at another location, which a fire or theft in the office cannot reach.
+    de: Eine Kopie an einem anderen Ort, die ein Brand oder Diebstahl im Büro nicht erreichen kann.
+    correct: true
+  - en: A fourth copy on a further disk in the server, so that three copies are kept on every device.
+    de: Eine vierte Kopie auf einer weiteren Platte im Server, damit auf jedem Gerät drei Kopien liegen.
+    correct: false
+  - en: A faster server, because the idea requires that the copy is made in under an hour.
+    de: Ein schnellerer Server, weil die Idee verlangt, dass die Kopie in unter einer Stunde entsteht.
+    correct: false
+  - en: A password on the USB drive, because the idea counts only encrypted copies as a copy.
+    de: Ein Passwort auf der USB-Platte, weil die Idee nur verschlüsselte Kopien als Kopie zählt.
+    correct: false
+  explanation:
+    en: The NCSC states 3-2-1 as at least three copies, on two devices, one offsite. The office has three copies on several devices, but all in one place, so one fire or break-in could destroy them. Encryption is good practice but is not part of the rule.
+    de: Das NCSC formuliert 3-2-1 als mindestens drei Kopien auf zwei Geräten, eine davon an einem anderen Ort. Das Büro hat drei Kopien auf mehreren Geräten, aber alle an einem Ort, ein Brand oder Einbruch könnte sie alle zerstören. Verschlüsselung ist gute Praxis, aber nicht Teil der Regel.
+  source: https://www.ncsc.gov.uk/blog-post/offline-backups-in-an-online-world
+- id: bk-f-laptop
+  level: foundation
+  difficulty: 1000
+  type: single
+  stem:
+    en: While scoping the backup you find that the sales team keeps its price lists only in a Downloads folder on each laptop. What is the best next step?
+    de: Beim Festlegen des Sicherungsumfangs stellst du fest, dass das Vertriebsteam seine Preislisten nur im Downloads-Ordner der jeweiligen Laptops hält. Was ist der beste nächste Schritt?
+  options:
+  - en: Leave them as they are, because Downloads folders are temporary files that are rebuilt after a restore.
+    de: Sie belassen, weil Downloads-Ordner temporäre Dateien sind, die nach einer Wiederherstellung neu entstehen.
+    correct: false
+  - en: Back up the whole laptops in the same way as the file server, without asking anyone first.
+    de: Die ganzen Laptops wie den Dateiserver sichern, ohne vorher jemanden zu fragen.
+    correct: false
+  - en: Ask the data owner about the lists and move them to a location that is backed up.
+    de: Die Datenverantwortlichen nach den Listen fragen und sie an einen gesicherten Ort verschieben.
+    correct: true
+  - en: Tell the team to copy the lists to a USB stick and keep it in the laptop bag.
+    de: Dem Team sagen, die Listen auf einen USB-Stick zu kopieren und in der Laptoptasche aufzubewahren.
+    correct: false
+  explanation:
+    en: Data that exists only on one device is at risk, and the business decides what it cannot do without. The data owner confirms what matters, and moving it to a backed-up location solves the problem at the source. A stick in the laptop bag fails together with the laptop.
+    de: Daten, die nur auf einem Gerät liegen, sind gefährdet, und das Unternehmen entscheidet, ohne was es nicht arbeiten kann. Die Datenverantwortlichen bestätigen, was wichtig ist, und das Verschieben an einen gesicherten Ort löst das Problem an der Wurzel. Ein Stick in der Laptoptasche fällt mit dem Laptop aus.
+  source: https://www.ihk-muenchen.de/ihk/Digitalisierung/IT-Sicherheit/IHK-Muenchen-Merkblatt_Datensicherung-20210419.pdf
+- id: bk-f-proof
+  level: foundation
+  difficulty: 1050
+  type: single
+  stem:
+    en: The backup dashboard has shown green "success" for two years. A user asks for a lost file, and you realise that nobody ever restored anything. What gives real proof that the backup works?
+    de: Das Sicherungs-Dashboard zeigt seit zwei Jahren grünen "Erfolg". Eine Nutzerin fragt nach einer verlorenen Datei, und dir fällt auf, dass nie jemand etwas zurückgespielt hat. Was beweist wirklich, dass die Sicherung funktioniert?
+  options:
+  - en: More green reports, because every further success increases the chance that the data is intact.
+    de: Weitere grüne Berichte, weil jeder weitere Erfolg die Chance erhöht, dass die Daten intakt sind.
+    correct: false
+  - en: A larger backup disk, because a backup that is half empty is more likely to be damaged.
+    de: Eine größere Sicherungsplatte, weil eine halb leere Sicherung eher beschädigt ist.
+    correct: false
+  - en: "A test restore: take a file or system back and check that it opens and is complete."
+    de: "Ein Wiederherstellungstest: eine Datei oder ein System zurückholen und prüfen, ob es sich öffnet und vollständig ist."
+    correct: true
+  - en: A longer retention period, because older copies are checked by the backup software.
+    de: Eine längere Aufbewahrungsdauer, weil ältere Kopien von der Sicherungssoftware geprüft werden.
+    correct: false
+  explanation:
+    en: A status report only says that a job finished. The job may have saved the wrong folder or produced unreadable media. NCSC and IHK both advise regular tests, and a restore is the test that matters.
+    de: Ein Statusbericht sagt nur, dass ein Job fertig wurde. Der Job kann den falschen Ordner gesichert oder unlesbare Medien erzeugt haben. NCSC und IHK raten beide zu regelmäßigen Tests, und die Wiederherstellung ist der Test, der zählt.
+  source: https://www.ncsc.gov.uk/blog-post/offline-backups-in-an-online-world
+- id: bk-p-rpo
+  level: practitioner
+  difficulty: 1200
+  type: single
+  stem:
+    en: The owner of an order database accepts losing at most two hours of entries. Today a backup runs once a night at 02:00. Which change meets the RPO?
+    de: Die Verantwortliche einer Auftragsdatenbank akzeptiert höchstens zwei Stunden Datenverlust. Heute läuft einmal nachts um 02:00 eine Sicherung. Welche Änderung erfüllt den RPO?
+  options:
+  - en: Back up or ship transaction logs at least every two hours.
+    de: Mindestens alle zwei Stunden sichern oder Transaktionsprotokolle weiterleiten.
+    correct: true
+  - en: Keep the nightly backup, but extend its retention from 30 to 90 days.
+    de: Die nächtliche Sicherung behalten, aber die Aufbewahrung von 30 auf 90 Tage verlängern.
+    correct: false
+  - en: Keep the nightly backup, but test a restore every month and record the time.
+    de: Die nächtliche Sicherung behalten, aber monatlich eine Wiederherstellung testen und die Zeit festhalten.
+    correct: false
+  - en: Encrypt the nightly backup, so that its content is protected for the whole day.
+    de: Die nächtliche Sicherung verschlüsseln, damit ihr Inhalt den ganzen Tag geschützt ist.
+    correct: false
+  explanation:
+    en: In the worst case everything since the last successful backup is lost, so the interval must not exceed the RPO. Retention, restore tests and encryption are useful but do not shorten the window of possible loss.
+    de: Im ungünstigsten Fall geht alles seit der letzten erfolgreichen Sicherung verloren, das Intervall darf den RPO also nicht überschreiten. Aufbewahrung, Wiederherstellungstests und Verschlüsselung sind nützlich, verkürzen aber das Zeitfenster möglichen Verlusts nicht.
+  source: https://en.wikipedia.org/wiki/Recovery_point_objective
+- id: bk-p-rto-calc
+  level: practitioner
+  difficulty: 1250
+  type: single
+  stem:
+    en: A file server holds 3 TB. The only backup copy is on a disk that delivers 250 MB/s when restoring, and the agreed RTO is two hours. What follows?
+    de: Ein Dateiserver hält 3 TB. Die einzige Sicherungskopie liegt auf einer Platte, die beim Zurückspielen 250 MB/s liefert, und der vereinbarte RTO beträgt zwei Stunden. Was folgt daraus?
+  options:
+  - en: The restore needs about 33 minutes, so the RTO is met with a large margin.
+    de: Die Wiederherstellung braucht etwa 33 Minuten, der RTO wird also mit großem Abstand eingehalten.
+    correct: false
+  - en: The restore needs about 1 hour 20 minutes, so the RTO is met if nothing else goes wrong.
+    de: Die Wiederherstellung braucht etwa 1 Stunde 20 Minuten, der RTO wird also eingehalten, wenn sonst nichts schiefgeht.
+    correct: false
+  - en: The restore needs about 12 hours, so the RTO fails and the backup cannot be used at all for this service.
+    de: Die Wiederherstellung braucht etwa 12 Stunden, der RTO wird verfehlt, und die Sicherung ist für diesen Dienst gar nicht nutzbar.
+    correct: false
+  - en: About 3 hours 20 minutes, so the RTO fails; use a faster or local copy or change the target.
+    de: Etwa 3 Stunden 20 Minuten, der RTO wird verfehlt; schnellere oder lokale Kopie nutzen oder das Ziel ändern.
+    correct: true
+  explanation:
+    en: 3 TB is about 3,000,000 MB; at 250 MB/s this is 12,000 seconds, that is 3 hours 20 minutes, before checks and start-up. The method, not the frequency, is the problem here, so either the copy must be faster or closer, or the owner must accept a longer RTO.
+    de: "3 TB sind etwa 3.000.000 MB; bei 250 MB/s sind das 12.000 Sekunden, also 3 Stunden 20 Minuten, noch ohne Prüfungen und Start. Das Problem ist hier das Verfahren, nicht die Häufigkeit: Entweder muss die Kopie schneller oder näher sein, oder die Verantwortliche muss einen längeren RTO akzeptieren."
+  source: https://en.wikipedia.org/wiki/Recovery_point_objective
+- id: bk-p-retention
+  level: practitioner
+  difficulty: 1300
+  type: single
+  stem:
+    en: A backup job keeps the last 10 backups. Malware slowly corrupts files; during the incident someone starts 12 manual backup runs within a day. What is the problem, and what does the NCSC advise instead?
+    de: Ein Sicherungsjob behält die letzten 10 Sicherungen. Schadsoftware beschädigt langsam Dateien; während des Vorfalls startet jemand innerhalb eines Tages 12 manuelle Sicherungsläufe. Was ist das Problem, und was rät das NCSC stattdessen?
+  options:
+  - en: Nothing; the last 10 runs are always enough, because older copies are usually less valuable to the business.
+    de: Nichts; die letzten 10 Läufe genügen immer, weil ältere Kopien für das Unternehmen meist weniger wert sind.
+    correct: false
+  - en: Good copies are pushed out; keep backups for a fixed period with a version history.
+    de: Gute Kopien werden verdrängt; für einen festen Zeitraum mit Versionshistorie behalten.
+    correct: true
+  - en: The disk fills up; delete the manual runs and limit the job to five copies.
+    de: Die Platte läuft voll; die manuellen Läufe löschen und den Job auf fünf Kopien begrenzen.
+    correct: false
+  - en: The runs are too frequent; forbid manual backups and rely on the nightly job.
+    de: Die Läufe sind zu häufig; manuelle Sicherungen verbieten und sich auf den nächtlichen Job verlassen.
+    correct: false
+  explanation:
+    en: With a count-based rule, extra runs of already damaged data overwrite the older, good copies. The NCSC advises keeping backups for a fixed period rather than a fixed number and retaining a version history, so that earlier states stay restorable. Forbidding manual runs does not protect against an attacker or an error.
+    de: Bei einer zahlenbasierten Regel überschreiben zusätzliche Läufe bereits beschädigter Daten die älteren, guten Kopien. Das NCSC rät, Sicherungen für einen festen Zeitraum statt einer festen Anzahl zu behalten und eine Versionshistorie zu führen, damit frühere Stände wiederherstellbar bleiben. Manuelle Läufe zu verbieten, schützt weder vor Angreifenden noch vor Fehlern.
+  source: https://www.ncsc.gov.uk/collection/ransomware-resistant-backups/principles-for-ransomware-resistant-on-premises-backups
+- id: bk-p-offline
+  level: practitioner
+  difficulty: 1350
+  type: single
+  stem:
+    en: Backups go to two network storage devices that both accept the same domain administrator account. Ransomware operators gain domain admin rights. Which weakness matters most, and what is the fix?
+    de: Sicherungen gehen auf zwei Netzwerkspeicher, die beide dasselbe Domänenadministrationskonto akzeptieren. Ransomware-Betreiber erlangen Domänenadministrationsrechte. Welche Schwäche wiegt am schwersten, und was ist die Lösung?
+  options:
+  - en: There are only two copies; adding a third copy on a third network storage device solves the problem.
+    de: Es gibt nur zwei Kopien; eine dritte Kopie auf einem dritten Netzwerkspeichergerät löst das Problem im Kern.
+    correct: false
+  - en: The devices are too slow; faster storage lets the backup finish before the attackers arrive.
+    de: Die Geräte sind zu langsam; schnellerer Speicher lässt die Sicherung fertig werden, bevor Angreifende kommen.
+    correct: false
+  - en: One credential reaches both copies; use separate backup credentials with MFA and keep one copy offline.
+    de: Ein Zugang erreicht beide Kopien; getrennte Sicherungs-Zugangsdaten mit MFA nutzen, eine Kopie offline halten.
+    correct: true
+  - en: The backups are not compressed; compression makes ransomware unable to read the files.
+    de: Die Sicherungen sind nicht komprimiert; Komprimierung macht die Dateien für Ransomware unlesbar.
+    correct: false
+  explanation:
+    en: The NCSC asks for backup administration with separate credentials and MFA for requests to alter or destroy data, and both NCSC and CISA recommend offline copies. A third copy behind the same credential would be encrypted or deleted in the same attack.
+    de: Das NCSC verlangt eine Sicherungsadministration mit getrennten Zugangsdaten und MFA für Anfragen, Daten zu ändern oder zu zerstören, und NCSC wie CISA empfehlen Offline-Kopien. Eine dritte Kopie hinter denselben Zugangsdaten würde im selben Angriff verschlüsselt oder gelöscht.
+  source: https://www.ncsc.gov.uk/collection/ransomware-resistant-backups/principles-for-ransomware-resistant-on-premises-backups
+- id: bk-p-key
+  level: practitioner
+  difficulty: 1250
+  type: single
+  stem:
+    en: Backups are encrypted, and the key is stored only on the backup server. A fire destroys the server room, and the offsite backup copies survive. What is the situation?
+    de: Sicherungen sind verschlüsselt, und der Schlüssel liegt nur auf dem Sicherungsserver. Ein Brand zerstört den Serverraum, die externen Sicherungskopien bleiben erhalten. Wie ist die Lage?
+  options:
+  - en: The copies cannot be restored without the key; keys need their own safe, recoverable storage.
+    de: Ohne Schlüssel lassen sich die Kopien nicht zurückspielen; Schlüssel brauchen eine eigene sichere Ablage.
+    correct: true
+  - en: The copies can be restored, because the backup software rebuilds the key from the data.
+    de: Die Kopien lassen sich zurückspielen, weil die Sicherungssoftware den Schlüssel aus den Daten neu aufbaut.
+    correct: false
+  - en: The copies can be restored after the vendor has been asked to unlock them remotely.
+    de: Die Kopien lassen sich zurückspielen, nachdem der Hersteller sie aus der Ferne entsperrt hat.
+    correct: false
+  - en: The copies are useful only for the files created after the fire, because the earlier ones are locked.
+    de: Die Kopien nützen nur für Dateien, die nach dem Brand entstanden, weil die früheren gesperrt sind.
+    correct: false
+  explanation:
+    en: Encryption protects a lost copy, but without the key the data cannot be decrypted. The NCSC lists key management as a principle for backups, and the key must be kept apart from the backup and itself be recoverable. Test that you can restore with a key from its separate storage.
+    de: Verschlüsselung schützt eine verlorene Kopie, aber ohne den Schlüssel lassen sich die Daten nicht entschlüsseln. Das NCSC nennt die Schlüsselverwaltung als Prinzip für Sicherungen; der Schlüssel muss getrennt von der Sicherung aufbewahrt werden und selbst wiederherstellbar sein. Teste, dass du mit einem Schlüssel aus der getrennten Ablage zurückspielen kannst.
+  source: https://www.ncsc.gov.uk/collection/ransomware-resistant-backups/principles-for-ransomware-resistant-on-premises-backups
+- id: bk-p-monitor
+  level: practitioner
+  difficulty: 1300
+  type: single
+  stem:
+    en: For six nights a backup job has ended "completed with warnings", and the backed-up data volume has dropped by 60 percent. Operations say that the dashboard is not red. What do you do?
+    de: Seit sechs Nächten endet ein Sicherungsjob mit "abgeschlossen mit Warnungen", und die gesicherte Datenmenge ist um 60 Prozent gefallen. Der Betrieb sagt, das Dashboard sei nicht rot. Was tust du?
+  options:
+  - en: Wait for the job to turn red, because warnings are normal and the volume changes with the workload.
+    de: Abwarten, bis der Job rot wird, weil Warnungen normal sind und sich die Menge mit der Auslastung ändert.
+    correct: false
+  - en: "Treat it as a failure: check the job selection and permissions, test a restore and open a ticket."
+    de: "Es als Fehler behandeln: Auswahl und Berechtigungen des Jobs prüfen, eine Wiederherstellung testen und ein Ticket anlegen."
+    correct: true
+  - en: Delete the oldest backups, because a smaller volume shows that the job has too many copies.
+    de: Die ältesten Sicherungen löschen, weil eine kleinere Menge zeigt, dass der Job zu viele Kopien hat.
+    correct: false
+  - en: Increase the backup window, because warnings are always caused by a job that is too short.
+    de: Das Sicherungsfenster verlängern, weil Warnungen immer von einem zu kurzen Job herrühren.
+    correct: false
+  explanation:
+    en: A sudden drop in volume and repeated warnings can mean that folders are skipped, for example after a permission or path change. A backup that is not monitored fails unnoticed, so someone owns the alert, checks the cause and proves the result with a test restore.
+    de: Ein plötzlicher Mengenrückgang und wiederholte Warnungen können bedeuten, dass Ordner übersprungen werden, etwa nach einer Berechtigungs- oder Pfadänderung. Eine nicht überwachte Sicherung scheitert unbemerkt, deshalb besitzt jemand den Alarm, prüft die Ursache und belegt das Ergebnis mit einer Testwiederherstellung.
+  source: https://www.ihk-muenchen.de/ihk/Digitalisierung/IT-Sicherheit/IHK-Muenchen-Merkblatt_Datensicherung-20210419.pdf
+- id: bk-a-order
+  level: advanced
+  difficulty: 1500
+  type: single
+  stem:
+    en: After a site outage, the web shop earns the most money. It needs the database platform, which needs the directory service and the network. Which restore order is the best plan?
+    de: Nach einem Standortausfall bringt der Webshop das meiste Geld. Er braucht die Datenbankplattform, diese braucht den Verzeichnisdienst und das Netz. Welche Wiederherstellungsreihenfolge ist der beste Plan?
+  options:
+  - en: The shop first, because it matters most, then the database, directory and network.
+    de: Zuerst der Shop, weil er am wichtigsten ist, dann Datenbank, Verzeichnis und Netz.
+    correct: false
+  - en: The database first, then the shop, then the network and the directory in parallel.
+    de: Zuerst die Datenbank, dann der Shop, dann Netz und Verzeichnis parallel.
+    correct: false
+  - en: The file server first, because it is the largest, then the shop and the database.
+    de: Zuerst der Dateiserver, weil er der größte ist, dann Shop und Datenbank.
+    correct: false
+  - en: Network and directory, then the database, then the shop.
+    de: Netz und Verzeichnis, dann die Datenbank, dann der Shop.
+    correct: true
+  explanation:
+    en: "The order follows dependencies and business priority together: the shop is the goal, but it cannot start before the services it depends on. Restoring the most important system first fails if its prerequisites are missing, which is why dependencies are mapped in advance."
+    de: "Die Reihenfolge folgt Abhängigkeiten und Geschäftspriorität zusammen: Der Shop ist das Ziel, kann aber nicht vor den Diensten starten, von denen er abhängt. Das wichtigste System zuerst wiederherzustellen, scheitert, wenn seine Voraussetzungen fehlen, deshalb werden Abhängigkeiten vorab erfasst."
+  source: https://en.wikipedia.org/wiki/Recovery_point_objective
+- id: bk-a-immutable
+  level: advanced
+  difficulty: 1550
+  type: single
+  stem:
+    en: A vendor sells cloud storage with immutable backups and says that no other backup is needed any more. How do you assess this?
+    de: Ein Hersteller verkauft Cloud-Speicher mit unveränderlichen Sicherungen und sagt, weitere Sicherungen seien nicht mehr nötig. Wie bewertest du das?
+  options:
+  - en: The claim is right, because immutable data cannot be affected by ransomware in any way.
+    de: Die Aussage stimmt, weil unveränderliche Daten von Ransomware in keiner Weise betroffen sein können.
+    correct: false
+  - en: The claim is right, if the vendor has a security certificate, because that replaces testing.
+    de: Die Aussage stimmt, wenn der Hersteller ein Sicherheitszertifikat hat, weil das Tests ersetzt.
+    correct: false
+  - en: It is one layer; CISA advises caution, and an offline copy stays advisable.
+    de: Es ist eine Schicht; CISA rät zur Vorsicht, und eine Offline-Kopie bleibt ratsam.
+    correct: true
+  - en: The claim is wrong, because immutable storage is slower than tape and so can never meet an RTO.
+    de: Die Aussage ist falsch, weil unveränderlicher Speicher langsamer als Band ist und deshalb nie einen RTO erfüllen kann.
+    correct: false
+  explanation:
+    en: NCSC principle 3 asks for resilience to destructive actions, for example write-once storage. CISA calls immutable storage useful but advises using it with caution, because misconfiguration can be costly and it may not meet some compliance rules. It protects data from change, not from a wrong policy, lost keys or a failed restore, so tested restores and an offline copy remain.
+    de: NCSC-Prinzip 3 verlangt Widerstandsfähigkeit gegen zerstörerische Aktionen, zum Beispiel einmal beschreibbaren Speicher. CISA nennt unveränderlichen Speicher nützlich, rät aber zur Vorsicht, weil eine Fehlkonfiguration teuer werden kann und er manche Compliance-Regeln nicht erfüllt. Er schützt Daten vor Änderung, nicht vor falscher Richtlinie, verlorenen Schlüsseln oder gescheiterter Wiederherstellung, getestete Wiederherstellungen und eine Offline-Kopie bleiben also nötig.
+  source: https://www.cisa.gov/stopransomware/ransomware-guide
+- id: bk-a-clean
+  level: advanced
+  difficulty: 1600
+  type: single
+  stem:
+    en: After a ransomware attack, management wants the ERP restored from last night's backup within the hour. Logs suggest the attackers had access for two weeks. What is the best approach?
+    de: Nach einem Ransomware-Angriff will die Leitung das ERP noch innerhalb einer Stunde aus der Sicherung der letzten Nacht zurückspielen. Logs deuten darauf hin, dass die Angreifenden zwei Wochen Zugang hatten. Was ist der beste Weg?
+  options:
+  - en: Restore last night's backup into production at once; speed matters most and the attackers are gone now.
+    de: Die Sicherung der letzten Nacht sofort in die Produktion zurückspielen; Tempo zählt am meisten, und die Angreifenden sind jetzt weg.
+    correct: false
+  - en: Restore in isolation, scan the backup, close the attackers' access and pick a clean point before going live.
+    de: Isoliert zurückspielen, Sicherung prüfen, Zugang der Angreifenden schließen und sauberen Stand wählen, dann live gehen.
+    correct: true
+  - en: Pay the ransom first, because a decryption key is always faster than any restore from a backup.
+    de: Zuerst das Lösegeld zahlen, weil ein Entschlüsselungsschlüssel stets schneller ist als jede Wiederherstellung aus einer Sicherung.
+    correct: false
+  - en: Wait a month before restoring, so that the attackers lose interest and stop their activity.
+    de: Einen Monat mit der Wiederherstellung warten, damit die Angreifenden das Interesse verlieren und aufhören.
+    correct: false
+  explanation:
+    en: If access lasted two weeks, last night's backup may already contain malware or backdoors. The NCSC advises scanning backups for malware before restoring, and the cause and the attackers' access must be closed, or the environment is hit again. A restore into an isolated network lets you check before production sees it; the choice of restore point is a business decision about data loss.
+    de: Wenn der Zugang zwei Wochen dauerte, kann schon die Sicherung der letzten Nacht Schadsoftware oder Hintertüren enthalten. Das NCSC rät, Sicherungen vor dem Zurückspielen auf Schadsoftware zu prüfen, und Ursache und Zugang der Angreifenden müssen geschlossen werden, sonst trifft es die Umgebung erneut. Eine Wiederherstellung in ein isoliertes Netz erlaubt die Prüfung, bevor die Produktion sie sieht; die Wahl des Wiederherstellungspunkts ist eine geschäftliche Entscheidung über Datenverlust.
+  source: https://www.ncsc.gov.uk/guidance/mitigating-malware-and-ransomware-attacks
+- id: bk-a-erasure
+  level: advanced
+  difficulty: 1580
+  type: single
+  stem:
+    en: A customer's erasure request is approved. Her data is deleted from live systems, but backups are kept for 90 days. Which approach is the most defensible?
+    de: Der Löschantrag einer Kundin wird bewilligt. Ihre Daten werden aus den Livesystemen gelöscht, aber Sicherungen werden 90 Tage behalten. Welcher Ansatz ist am besten vertretbar?
+  options:
+  - en: Document the retention, restrict access, let copies expire, re-apply the request after a restore and involve the DPO.
+    de: Aufbewahrung dokumentieren, Zugriff beschränken, Kopien auslaufen lassen, Antrag nach Wiederherstellung erneut anwenden, DSB einbeziehen.
+    correct: true
+  - en: Destroy all backups of the last 90 days at once, because erasure always has to include every copy.
+    de: Alle Sicherungen der letzten 90 Tage sofort vernichten, weil Löschung stets jede Kopie einschließen muss.
+    correct: false
+  - en: Ignore backups completely, since the GDPR does not apply to copies that are not in active use.
+    de: Sicherungen ganz ignorieren, da die DSGVO für Kopien, die nicht aktiv genutzt werden, nicht gilt.
+    correct: false
+  - en: Restore each backup, delete the entry and write the backup again, every time a request arrives.
+    de: Jede Sicherung zurückspielen, den Eintrag löschen und die Sicherung neu schreiben, bei jedem Antrag.
+    correct: false
+  explanation:
+    en: "How erasure applies to backups is unsettled: the EDPB's 2026 report on the right to erasure noted inconsistent practices and difficulties with retention periods and deletion in backups, and said further guidance may be considered. A documented, short retention, restricted access and re-applying the erasure after a restore are common practice; the data protection officer decides the details. Art. 32(1)(c) GDPR still expects data to be restorable."
+    de: "Wie Löschung für Sicherungen gilt, ist ungeklärt: Der Bericht 2026 des EDSA zum Recht auf Löschung stellte uneinheitliche Praktiken und Schwierigkeiten bei Aufbewahrungsfristen und Löschung in Sicherungen fest und sagte, weitere Leitlinien könnten erwogen werden. Eine dokumentierte, kurze Aufbewahrung, beschränkter Zugriff und die erneute Anwendung der Löschung nach einer Wiederherstellung sind gängige Praxis; die Datenschutzbeauftragten entscheiden über die Einzelheiten. Art. 32 Abs. 1 Buchst. c DSGVO erwartet weiterhin wiederherstellbare Daten."
+  source: https://www.edpb.europa.eu/system/files/2026-02/edpb_cef-report_2025_right-to-erasure_en.pdf
+- id: bk-a-exercise
+  level: advanced
+  difficulty: 1550
+  type: single
+  stem:
+    en: In a recovery exercise the directory restore takes 9 hours against an RTO of 4, and a runbook step refers to a password nobody can find. What is the best response?
+    de: In einer Wiederherstellungsübung dauert die Wiederherstellung des Verzeichnisses 9 Stunden bei einem RTO von 4, und ein Runbook-Schritt verweist auf ein Passwort, das niemand findet. Was ist die beste Reaktion?
+  options:
+  - en: Change the measured time in the report to 4 hours, because the exercise was only a rehearsal.
+    de: Die gemessene Zeit im Bericht auf 4 Stunden ändern, weil die Übung nur eine Probe war.
+    correct: false
+  - en: Consider the exercise a success, because the directory was restored in the end and no data was lost.
+    de: Die Übung als Erfolg werten, weil das Verzeichnis am Ende wiederhergestellt wurde und keine Daten fehlten.
+    correct: false
+  - en: Stop all exercises, since they show that the plan does not work and cause unrest.
+    de: Alle Übungen einstellen, da sie zeigen, dass der Plan nicht funktioniert, und Unruhe erzeugen.
+    correct: false
+  - en: Log both as findings, fix the runbook, have the owner change the target or method, and re-test.
+    de: Beides als Befund festhalten, Runbook korrigieren, Ziel oder Verfahren ändern lassen, erneut testen.
+    correct: true
+  explanation:
+    en: The purpose of an exercise is to find gaps before a real disaster. Measured times are compared with the RTO; a gap is closed by changing the target (a business decision) or the method, and the fixes are tracked and tested again. Adjusting numbers hides the problem.
+    de: Der Zweck einer Übung ist, Lücken vor einem echten Desaster zu finden. Gemessene Zeiten werden mit dem RTO verglichen; eine Lücke schließt man, indem man das Ziel (eine geschäftliche Entscheidung) oder das Verfahren ändert, und die Korrekturen werden verfolgt und erneut getestet. Zahlen anzupassen, verdeckt das Problem.
+  source: https://arxiv.org/pdf/2605.16167.pdf
+- id: bk-a-overtrust
+  level: advanced
+  difficulty: 1620
+  type: single
+  stem:
+    en: A plant's dashboard shows that all backups of its servers and machine controllers are valid. After a ransomware attack the plant is still down for days. Which lesson fits a 2026 review preprint on factory recovery?
+    de: Das Dashboard eines Werks zeigt, dass alle Sicherungen seiner Server und Maschinensteuerungen gültig sind. Nach einem Ransomware-Angriff steht das Werk trotzdem tagelang still. Welche Lehre passt zu einem Review-Preprint von 2026 zur Wiederherstellung in Fabriken?
+  options:
+  - en: Backups are useless in factories, so money should go only to prevention.
+    de: Sicherungen sind in Fabriken nutzlos, das Geld sollte nur in Vorbeugung fließen.
+    correct: false
+  - en: The dashboard should be made greener, because green status already proves a successful recovery.
+    de: Das Dashboard sollte grüner werden, weil grüner Status schon eine erfolgreiche Wiederherstellung beweist.
+    correct: false
+  - en: Valid backups are not recovered production; test the end-to-end recovery of a minimal viable set of systems.
+    de: Gültige Sicherungen sind noch keine wiederhergestellte Produktion; die durchgängige Wiederherstellung einer minimal tragfähigen Menge von Systemen testen.
+    correct: true
+  - en: The backups should be moved to a bigger disk, because recovery time depends only on disk size.
+    de: Die Sicherungen sollten auf eine größere Platte, weil die Wiederherstellungszeit nur von der Plattengröße abhängt.
+    correct: false
+  explanation:
+    en: The preprint (a multivocal review of manufacturing recovery; only part was read) names backup over-trust as a failure mode and argues for restoring production capability, not only data. The practical lesson, to rehearse a whole recovery in the right order and with the people needed, applies beyond factories, but the paper is a preprint and not measured evidence.
+    de: Der Preprint (ein Multivocal-Review zur Wiederherstellung in der Fertigung; nur ein Teil wurde gelesen) nennt Übervertrauen in Sicherungen als Fehlermodus und plädiert dafür, die Produktionsfähigkeit wiederherzustellen, nicht nur Daten. Die praktische Lehre, eine ganze Wiederherstellung in der richtigen Reihenfolge und mit den nötigen Personen zu proben, gilt über Fabriken hinaus, aber das Paper ist ein Preprint und kein gemessener Beleg.
+  source: https://arxiv.org/pdf/2605.16167.pdf

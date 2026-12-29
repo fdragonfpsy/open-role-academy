@@ -1,5 +1,11 @@
 # Status
 
+## 2026-12-29 (quality agent, Tue evening) — backup-recovery
+
+- Ledger row 41 done: units (en/de, three levels) re-sourced on the NCSC backup principles and guidance, the CISA #StopRansomware guide, GDPR Art. 32(1)(c) and the EDPB 2026 erasure report; 3-2-1 with its limit against ransomware, RPO/RTO arithmetic, retention by period, separate credentials, offline and immutable copies (one layer, with caution), scanning and clean restore, erasure in backups as an open question, a hedged preprint on "backup over-trust". 17 items rewritten as scenarios or calculations (0 validator warnings). New: 9 resources (3 NCSC, CISA, EDPB report, a CC BY practice guide, IHK leaflet, a German TIB video, one preprint), knowledge note, human-review entry.
+- Not verified: the NCSC cloud principles, the CISA response/restore part (summary only), the EDPB backup section (summary only), the Chiu preprint beyond ~40k characters, the Puls guide beyond ~40k characters, the TIB video itself (page only), GDPR Art. 32 wording on EUR-Lex (read on gdpr-info.eu), BSI CON.3 (not re-read); the Belgian CCB immutable-backups PDF was not used (TLP:AMBER marking, no licence); no English video found.
+- Counts: 14 roles, 130 competencies, 728 units, 1557 items, 1190 resources. Validator: 0 errors, 10 warnings (all in open ledger rows).
+
 ## 2026-12-29 (quality agent, Tue evening) — networking-fundamentals
 
 - Ledger row 40 done: units (en/de, three levels) re-sourced and Wikipedia-only sourcing replaced; private ranges (RFC 1918), 169.254 self-assigned addresses (RFC 3927) and DNS cache lifetime (RFC 1034 TTL) added with worked calculations; firewall rule order, deny-all and allow lists tied to the NCSC page; zero trust rebuilt on NIST SP 800-207 (principles, not a product; hybrid; incremental) with the limits of a 2025 review preprint; availability arithmetic, DNS cut-over and address-overlap planning, packet-capture minimisation. 18 items rewritten as scenarios or calculations (0 validator warnings). New: 9 resources (7 official or standards pages, 1 preprint, 1 German video from the TIB AV-Portal, 1 MDN page), knowledge note, human-review entry.

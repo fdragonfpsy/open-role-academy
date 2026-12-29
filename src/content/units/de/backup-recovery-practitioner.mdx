@@ -2,29 +2,64 @@
 id: backup-recovery-practitioner
 competency: backup-recovery
 level: practitioner
-title: "Sicherungen betreiben: RPO und RTO, Aufbewahrung, Planung und Überwachung, Wiederherstellungstests, externe Kopien und Verschlüsselung"
+title: "Sicherungen betreiben: RPO und RTO mit Rechnungen, Aufbewahrung und Versionen, Überwachung, Wiederherstellungstests, geschützte und Offline-Kopien, Verschlüsselung"
 objectives:
-  - RPO und RTO erklären und aus einem RPO eine Sicherungshäufigkeit ableiten.
-  - Eine Aufbewahrungsdauer festlegen und die Abwägungen erklären.
-  - Sicherungen planen und ihre Ergebnisse überwachen.
-  - Regelmäßige Wiederherstellungstests planen und dokumentieren.
-  - Cloud- und externe Speicherung abwägen und Sicherungen durch Verschlüsselung schützen.
-  - Anfragen von Nutzenden zur Wiederherstellung gelöschter oder überschriebener Daten bearbeiten.
+  - Aus einem RPO das Sicherungsintervall ableiten und prüfen, ob eine Wiederherstellung einen RTO einhalten kann.
+  - Aufbewahrung nach Zeitraum mit Versionshistorie festlegen und die Abwägungen erklären.
+  - Sicherungsjobs überwachen und Wiederherstellungstests planen, messen und dokumentieren.
+  - Sicherungen mit Offline-Kopie, getrennten Zugangsdaten, Verschlüsselung und sicheren Schlüsseln schützen.
+  - Wünsche von Nutzenden nach Wiederherstellung gelöschter oder überschriebener Daten bearbeiten.
 minutes: 30
 resources:
+  - puls-2024-best-practice-datensicherung
+  - ihk-muenchen-merkblatt-datensicherung
+  - bsi-con-3-backup-concept
   - wikipedia-de-datensicherung
   - wikipedia-backup
   - wikipedia-recovery-point-objective
+  - ncsc-ransomware-resistant-backups-on-premises
+  - ncsc-mitigating-malware-ransomware
+  - cisa-stopransomware-guide
 status: ai-draft
 sources:
-  - title: "Datensicherung"
-    author: Wikipedia contributors
-    url: https://de.wikipedia.org/wiki/Datensicherung
+  - title: "Principles for ransomware-resistant on-premises backups"
+    author: "NCSC (UK)"
+    url: https://www.ncsc.gov.uk/collection/ransomware-resistant-backups/principles-for-ransomware-resistant-on-premises-backups
+    license: free-access
+    licenseUrl: https://www.ncsc.gov.uk/section/about-this-website/terms-conditions
+    usage: cited
+  - title: "Mitigating malware and ransomware attacks"
+    author: "NCSC (UK)"
+    url: https://www.ncsc.gov.uk/guidance/mitigating-malware-and-ransomware-attacks
+    license: free-access
+    licenseUrl: https://www.ncsc.gov.uk/section/about-this-website/terms-conditions
+    usage: cited
+  - title: "#StopRansomware Guide"
+    author: "CISA and partners (US)"
+    url: https://www.cisa.gov/stopransomware/ransomware-guide
+    license: free-access
+    licenseUrl: https://www.cisa.gov/stopransomware/ransomware-guide
+    usage: cited
+  - title: "Datensicherung: Grundsätzliches zum Sichern von Daten"
+    author: "IHK für München und Oberbayern"
+    url: https://www.ihk-muenchen.de/ihk/Digitalisierung/IT-Sicherheit/IHK-Muenchen-Merkblatt_Datensicherung-20210419.pdf
+    license: free-access
+    licenseUrl: https://www.ihk-muenchen.de/ihk/Digitalisierung/IT-Sicherheit/IHK-Muenchen-Merkblatt_Datensicherung-20210419.pdf
+    usage: cited
+  - title: "Regulation (EU) 2016/679 (General Data Protection Regulation)"
+    author: "European Union"
+    url: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679
+    license: free-access
+    licenseUrl: https://eur-lex.europa.eu/content/legal-notice/legal-notice.html
+    usage: cited
+  - title: "Backup"
+    author: "Wikipedia contributors"
+    url: https://en.wikipedia.org/wiki/Backup
     license: CC-BY-SA-4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
     usage: cited
   - title: "Recovery point objective"
-    author: Wikipedia contributors
+    author: "Wikipedia contributors"
     url: https://en.wikipedia.org/wiki/Recovery_point_objective
     license: CC-BY-SA-4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
@@ -33,48 +68,44 @@ sources:
 
 ## Warum das wichtig ist
 
-Auf Fortgeschrittenen-Niveau stellst du nicht mehr nur auf Anfrage eine Datei wieder her, sondern betreibst den Sicherungsdienst. Das heißt: Du klärst, was geschützt wird, wie oft, wie lange, woran du erkennst, dass es funktioniert, und wie schnell alles wieder verfügbar ist. Diese Entscheidungen sollten sich am Bedarf des Unternehmens orientieren, nicht an den Standardwerten des Sicherungsprogramms.
+Auf Fortgeschrittenen-Niveau betreibst du den Sicherungsdienst. Das heißt: vereinbaren, was geschützt wird, wie oft, wie lange, woran du erkennst, dass es funktioniert, und wie schnell alles zurückkommt. Diese Entscheidungen folgen dem Bedarf des Unternehmens, nicht den Voreinstellungen des Sicherungswerkzeugs.
 
 ## RPO und RTO
 
-- **Recovery Point Objective (RPO):** der maximale Datenverlust, gemessen in Zeit, den das Unternehmen akzeptiert. Ein RPO von einem Tag bedeutet: Alles seit der letzten nächtlichen Sicherung zu verlieren ist tragbar. Das ist es nicht, wenn sich die Daten stündlich ändern und niemand sie neu erfassen kann.
-- **Recovery Time Objective (RTO):** die maximale Zeit, die ein Dienst ausfallen darf, bevor er wiederhergestellt ist.
+- **Recovery Point Objective (RPO):** der höchste Datenverlust, gemessen in Zeit, den das Unternehmen akzeptiert.
+- **Recovery Time Objective (RTO):** die längste Zeit, die ein Dienst ausfallen darf.
 
-Das RPO bestimmt die **Sicherungshäufigkeit**: Sicherungen müssen mindestens so oft laufen, wie das RPO es erlaubt. Das RTO beeinflusst das **Verfahren**: Terabytes aus einem entfernten Archiv zurückzuholen dauert länger als aus einer lokalen Kopie. Beide Werte legst du mit den Dienstverantwortlichen fest, die IT rät sie nicht.
+Der RPO legt das **Sicherungsintervall** fest: Im ungünstigsten Fall geht alles seit der letzten erfolgreichen Sicherung verloren, das Intervall darf den RPO also nicht überschreiten. Ein RPO von einer Stunde braucht mindestens stündliche Sicherungen oder das Weiterleiten von Transaktionsprotokollen; eine nächtliche Sicherung bedeutet im ungünstigsten Fall rund 24 Stunden Verlust. Der RTO begrenzt das **Verfahren**: 2 TB mit 200 MB/s zurückzuspielen dauert etwa 10.000 Sekunden, fast drei Stunden, noch ohne Prüfungen; ein RTO von zwei Stunden ist aus dieser Quelle nicht zu halten. Beides wird mit den Dienstverantwortlichen vereinbart.
 
-## Aufbewahrung
+## Aufbewahrung und Versionen
 
-**Aufbewahrung** (Retention) bedeutet, wie lange Sicherungskopien behalten werden. Kurze Aufbewahrung spart Platz, aber ein spät bemerkter Fehler lässt sich dann nicht mehr rückgängig machen. Lange Aufbewahrung kostet Speicher und kann mit Regeln zur Löschung personenbezogener Daten kollidieren. Üblich ist, viele aktuelle und weniger ältere Kopien zu behalten. Halte die Aufbewahrungsdauer pro Datenart schriftlich fest und prüfe sie mit den Datenverantwortlichen.
+**Aufbewahrung** ist die Dauer, für die Kopien behalten werden. Kurze Aufbewahrung heißt: Ein spät bemerkter Fehler lässt sich nicht mehr rückgängig machen; lange Aufbewahrung kostet Platz und berührt den DSGVO-Grundsatz der Speicherbegrenzung (Art. 5 Abs. 1 Buchst. e). Das NCSC rät, Sicherungen für einen festen Zeitraum statt einer festen Anzahl aufzubewahren und eine Versionshistorie zu führen, damit viele schnelle Sicherungen bereits beschädigter Daten die guten nicht verdrängen. Halte die Aufbewahrung je Datenart schriftlich fest.
 
-## Planung und Überwachung
+## Überwachung und Wiederherstellungstests
 
-Lass Sicherungen außerhalb der Hauptarbeitszeit laufen, vermeide überlappende Jobs, die um dieselben Ressourcen konkurrieren, und dokumentiere den Zeitplan. Eine nicht überwachte Sicherung schlägt irgendwann unbemerkt fehl. Prüfe mindestens:
+Eine nicht überwachte Sicherung scheitert irgendwann unbemerkt. Prüfe, ob jeder Job lief und ohne Warnungen endete, ob die Datenmenge auffällig klein oder groß ist, ob Speicherplatz bleibt und ob Fehler Tickets erzeugen, die jemand besitzt. Teste Wiederherstellungen nach Plan (NCSC, CISA): einzelne Dateien oft, ein ganzes System von Zeit zu Zeit, an einem Testort. CISA nennt Verfügbarkeit und Integrität der Sicherungen als das, was zu testen ist. Halte fest, was zurückgespielt wurde, wie lange es dauerte und was schiefging; die gemessene Zeit zeigt, ob der RTO realistisch ist.
 
-1. Ist jeder Job gelaufen und mit Erfolg statt mit Warnungen beendet worden?
-2. Hat sich die Datenmenge auffällig verändert, deutlich kleiner oder größer als üblich?
-3. Ist auf dem Ziel genug Speicherplatz frei?
-4. Werden Fehler zu Tickets oder Alarmen, für die jemand zuständig ist?
+## Die Sicherungen selbst schützen
 
-## Wiederherstellungstests
+Ransomware sucht oft zuerst nach Sicherungen. Die NCSC-Prinzipien für Sicherungen im eigenen Rechenzentrum verlangen: Isolierbarkeit der Sicherungslösung, Updates, Widerstandsfähigkeit gegen zerstörerische Aktionen (zum Beispiel einmal beschreibbarer Speicher), Wiederherstellung aus früheren Versionen, Schlüsselverwaltung und Alarme bei bedeutenden Änderungen. In der Praxis:
 
-Plane Wiederherstellungstests nach festem Zeitplan: einzelne Dateien und von Zeit zu Zeit ein komplettes System, an einen Testort. Halte fest, was wiederhergestellt wurde, wie lange es dauerte, wer es durchgeführt hat und welche Probleme auftraten. Die gemessene Dauer zeigt, ob das RTO realistisch ist.
+- **Offline- oder getrennte Kopie.** NCSC und CISA empfehlen Offline-Sicherungen; zwei Kopien auf einem Wechseldatenträger oder mehrere Kopien in einem Cloud-Dienst genügen nicht.
+- **Getrennte Zugangsdaten.** Administrationskonten der Sicherung unterscheiden sich von normalen Administrationskonten, mit MFA für Anfragen, Daten zu ändern oder zu zerstören.
+- **Verschlüsselung und Schlüssel.** Verschlüssele Sicherungen (CISA, IHK) und halte die Schlüssel sicher und wiederherstellbar: Ohne Schlüssel lässt sich eine Sicherung nicht zurückspielen.
+- **Cloud und externer Standort.** Beachte Bandbreite, Wiederherstellungsgeschwindigkeit und Kosten und prüfe, wo die Daten liegen (das IHK-Merkblatt nennt für personenbezogene Daten die EU).
 
-## Externe Kopien, Cloud und Verschlüsselung
+## Wiederherstellungswünsche von Nutzenden
 
-Eine externe Kopie, in einem anderen Gebäude oder bei einem Cloud-Dienst, schützt vor Ereignissen, die den ganzen Standort betreffen. Wenn Daten dein Haus verlassen, bedenke Bandbreite, Wiederherstellungsgeschwindigkeit, Kosten und wer Zugriff hat. **Verschlüssele Sicherungen**, damit ein verlorener Datenträger oder eine abgeflossene Kopie die Daten nicht preisgibt. Bewahre die Schlüssel getrennt von den Sicherungen auf und stelle sicher, dass sie selbst wiederherstellbar sind; eine verschlüsselte Sicherung mit verlorenem Schlüssel lässt sich nicht zurückspielen. Wenn personenbezogene Daten betroffen sind, prüfe die Datenschutzanforderungen für den Speicherort (siehe Hinweis zu EU/Deutschland in der Experten-Einheit).
-
-## Wiederherstellungsanfragen von Nutzenden
-
-Prüfe Identität und Berechtigung der anfragenden Person, erfasse den genauen Pfad, den Zeitpunkt vor dem Verlust und den gewünschten Zielort. Stelle zuerst an einen separaten Ort wieder her, lass die Person prüfen und lege die Daten erst dann zurück. Dokumentiere Anfrage und Ergebnis im Ticket.
+Prüfe Identität und Berechtigung, erfasse den genauen Pfad und den Zeitpunkt vor dem Verlust, stelle zuerst an einem getrennten Ort wieder her, lass die Person prüfen und spiele erst dann zurück. Halte Anfrage und Ergebnis im Ticket fest.
 
 ## Praxisbeispiel
 
-Die Buchhaltungsdatenbank des Finanzteams ändert sich den ganzen Tag, und die Verantwortliche sagt, dass der Verlust von mehr als einer Stunde Buchungen ein Problem wäre. Das ergibt ein RPO von einer Stunde, eine nächtliche Sicherung reicht also nicht. Du schlägst häufige Sicherungen der Transaktionsdaten plus eine nächtliche Vollsicherung vor, ein mit der Verantwortlichen vereinbartes RTO von wenigen Stunden und einen monatlichen Wiederherstellungstest in einer Testumgebung. Nach dem ersten Test stellst du fest, dass die Wiederherstellung länger als das vereinbarte RTO dauerte, und sprichst das an: Entweder ändert sich das Ziel oder das Verfahren muss schneller werden.
+Die Buchhaltungsdatenbank des Finanzteams ändert sich den ganzen Tag, und die Verantwortliche sagt, mehr als eine Stunde Buchungen zu verlieren sei ein Problem. Das ergibt einen RPO von einer Stunde, eine nächtliche Sicherung genügt also nicht: Du schlägst häufige Sicherungen der Transaktionsprotokolle plus eine nächtliche Vollsicherung vor, einen mit der Verantwortlichen vereinbarten RTO und einen monatlichen Wiederherstellungstest. Der erste Test zeigt fünf Stunden Wiederherstellungszeit bei einem vereinbarten RTO von drei. Du sprichst es mit der Verantwortlichen an: Entweder ändert sich das Ziel, oder das Verfahren muss schneller werden.
 
-## Wichtigste Erkenntnisse
+## Kernpunkte
 
-- Das RPO bestimmt, wie oft gesichert wird; das RTO beeinflusst, wie wiederhergestellt wird.
-- Aufbewahrung pro Datenart mit den Datenverantwortlichen festlegen und dokumentieren.
-- Nicht überwachte Sicherungen scheitern unbemerkt; überwache Ergebnis, Größe und Speicherplatz.
-- Teste Wiederherstellungen regelmäßig und miss die Zeit.
-- Verschlüssele Sicherungen, schütze die Schlüssel und prüfe die Identität, bevor du Nutzerdaten wiederherstellst.
+- Das Sicherungsintervall darf den RPO nicht überschreiten; Datenmenge und Tempo begrenzen den RTO.
+- Nach Zeitraum mit Versionshistorie aufbewahren und die Aufbewahrung je Datenart dokumentieren.
+- Jobs überwachen, Wiederherstellungen testen und die Zeit messen.
+- Eine Offline-Kopie, getrennte Zugangsdaten und sichere Schlüssel vorhalten.
+- Vor dem Zurückspielen von Nutzendendaten die Identität prüfen.

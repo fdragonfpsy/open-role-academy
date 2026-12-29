@@ -1,0 +1,35 @@
+# backup-recovery — knowledge note
+Last research: 2026-12-29 · next refresh: 2027-03-29 (fast field: ransomware defence and data protection; re-check NCSC cloud principles, EDPB guidance on erasure in backups, CISA guide date)
+
+## Key findings (newest first)
+- EDPB, "2025 Coordinated Enforcement Action: Implementation of the right to erasure by controllers", adopted 10 Feb 2026. First ~40k of ~90k characters verbatim (executive summary, sections 1 to 3, start of 4.2.1). Verbatim: authorities noted inconsistent practices and difficulties in determining retention periods and deleting personal data in back-ups; they may consider further guidance on how controllers should deal with erasure in back-ups and what "without undue delay" means there. Section 4.2.6 (backups, pp. 20-22) was only a model summary (no backup procedures in many controllers; deletion when the backup is overwritten; widely varying retention; "might not always be advisable to modify or delete information from back-ups"; track erasure requests and apply them to restored systems where possible): the units use only the verbatim points, plus "log erasure requests so they can be applied again after a restore" as common practice. No reuse line seen. Used in: advanced, item bk-a-erasure.
+- Chiu, "From Backup Restoration to Minimum Viable Factory Recovery" (arXiv:2605.16167, 2026 inferred from the ID and April 2026 access dates; no DOI or licence on the page; DOI form is arXiv's standard). PRISMA-guided multivocal review and conceptual synthesis in manufacturing: nine recovery failure modes, among them FM02 "backup over-trust"; goal is restoring production capability, not only backups. First ~40k of ~107k characters verbatim; the rest by model summary; no counts quoted in the units. Preprint, manufacturing context. Used in: advanced, items bk-a-exercise (context), bk-a-overtrust.
+- NCSC "Principles for ransomware-resistant on-premises backups" (v1.0, 22 Nov 2024, read in full): six principles (isolate the backup solution; update it; resilient to destructive actions, WORM; restoration from an earlier backup possible, retention by period not count, version history; robust key management; alerts on significant changes or privileged actions); separate admin accounts and credentials; MFA for requests to alter or destroy data; regular testing. The cloud principles page was not read. Used in: practitioner, advanced, items bk-p-retention, bk-p-offline, bk-p-key, bk-a-immutable.
+- Puls, Niemann, Meyer (Hochschule Hannover, DOI 10.25968/opus-3095, year 2024 by filename): practice guide, CC BY 4.0, images excluded. First ~40k of ~66k characters read: backup types, 3-2-1, generations, media, restore tests, malware check of backups. Pull backups and immutable storage points only by summary and not used. Not peer reviewed. Used as a linked resource only.
+
+## Official sources
+- NCSC "Mitigating malware and ransomware attacks" (v3.0, published 13 Feb 2020, reviewed 9 Sep 2021): offline backups kept separate, ideally offsite; two copies on one removable drive or several copies in one cloud service are not enough; backup administration from privileged workstations; MFA not on the device used to administer backups; previous versions protected from immediate deletion; regular tests; scan backups for malware before restoring. Older than the 2024 principles.
+- NCSC blog "Offline backups in an online world" (13 Aug 2019): 3-2-1 as at least 3 copies, on 2 devices, 1 offsite; it "does not require any backup location to be offline"; cloud backups disconnected when not in use; regular tests.
+- CISA #StopRansomware Guide (web version; the full PDF is dated Sep 2023): about 40k of 61k characters verbatim. Maintain offline, encrypted backups and regularly test availability and integrity; many variants try to find and delete or encrypt accessible backups; immutable storage "with caution" (compliance criteria, misconfiguration cost); golden images and templates kept offline. The restore-order and "find precursor malware" statements came from the model summary and are not in the units.
+- GDPR Art. 32(1)(c): the ability to restore availability of and access to personal data in a timely manner after a physical or technical incident (wording read on gdpr-info.eu, not on EUR-Lex; the units link the EUR-Lex text). Art. 5(1)(e) and Art. 17 from earlier slices.
+- IHK München Merkblatt "Datensicherung" (19 Apr 2021, read in full): separate personal data from the system, regular full backups, external drive plus encrypted online backup, label and test media for readability, store apart from the original, encrypt, check EU location of cloud storage. No statement on the number of copies or on restore tests beyond readability.
+- BSI CON.3 Datensicherungskonzept (Edition 2023): linked from an earlier run, not re-read; the search did not return the PDF, so it is not cited. A BSI consumer backup page was blocked by the fetch proxy.
+- Kept as extras: Wikipedia articles on backup, RAID, disaster recovery, recovery point objective.
+
+## Videos checked
+- de: "Datenspeicherung: Sicher ist sicher" (Universität Duisburg-Essen / ORCA.nrw, TIB AV-Portal, 2024, CC BY 4.0, DOI 10.5446/68609). Page and abstract read, video not watched, length not shown (estimated 5 minutes): consequences of sudden data loss, orderly storage, the 3-2-1 rule. Research-data context; attached to foundation only.
+- en: none checked. Not added.
+
+## Not verified / dropped
+- Centre for Cybersecurity Belgium "Immutable Backups" (PDF): read in full, but marked TLP:AMBER, placeholder date on the cover, no licence: not cited or linked. Its useful points (cloud immutability is not truly offline; vendor immutability can be circumvented with admin rights) are therefore not in the units; the units use NCSC principle 3 and CISA instead.
+- NIST SP 1800-25/1800-26 news page: no backup content; the guides were not opened. NIST SP 800-34 not searched.
+- ICO right-to-erasure page (UK): fetch failed.
+- Legal question of erasure in backups: left open on purpose; no deadline for backup deletion is stated.
+- RAID, backup types, RPO/RTO definitions: Wikipedia and common practice; arithmetic examples are the author's own (the 3 TB / 250 MB/s calculation assumes the stated throughput is sustained).
+
+## Open questions for a human expert
+- Confirm Art. 32(1)(c) wording against EUR-Lex, and check whether newer EDPB guidance on backups and erasure exists.
+- Check the NCSC cloud backup principles (not read) and whether a German BSI source (CON.3, Edition 2023) should be added with its text re-read.
+- Decide whether the CISA response checklist (find precursor malware, restore critical systems first) should be added after reading it in full.
+- Confirm that "keep backups for a fixed period, not a fixed number" is stated by NCSC as read (principle 4) and fits the company's retention rules.
+- Review the Chiu preprint for peer-reviewed publication and the PRISMA counts; the units use it only as a prompt to rehearse whole recoveries.
