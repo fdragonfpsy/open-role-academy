@@ -2,30 +2,57 @@
 id: change-asset-management-foundation
 competency: change-asset-management
 level: foundation
-title: "Kontrollierte Änderungen und ein bekannter Bestand: Antrag, Freigabe, Umsetzung, Nachbetrachtung und der Lebenszyklus von Assets"
+title: "Warum Änderungen Kontrolle brauchen und was ein Inventar ist: Änderungsablauf, Asset-Datensätze, Etiketten und Lebenszyklus"
 objectives:
-  - Erklären, warum Änderungen an IT-Systemen kontrolliert werden müssen.
-  - Den grundlegenden Change-Ablauf vom Antrag bis zur Nachbetrachtung beschreiben.
-  - Erklären, was ein Asset-Inventar erfasst und warum es wichtig ist.
-  - Asset-Tags und einen eindeutigen Datensatz pro Gerät verwenden.
-  - Die Phasen eines einfachen Asset-Lebenszyklus nennen.
+  - Erklären, warum Änderungen beantragt, genehmigt, umgesetzt und geprüft werden.
+  - Erklären, dass die Kontrolle zum Risiko passen soll.
+  - Beschreiben, was ein einfaches Bestandsverzeichnis erfasst und warum es stimmen muss.
+  - Den Zweck eines Inventaraufklebers erklären.
+  - Den Lebenszyklus von der Beschaffung bis zur Ausmusterung beschreiben, einschließlich der Datenentfernung.
 minutes: 25
 resources:
-  - wikipedia-de-change-management-itil
-  - wikipedia-de-it-service-management
   - wikipedia-change-management-itsm
   - wikipedia-it-asset-management
+  - wikipedia-de-change-management-itil
+  - wikipedia-de-lizenzmanagement
+  - cis-control-1-enterprise-assets
+  - dora-streamlining-change-approval
+  - nist-sp-800-88r2-media-sanitization
 status: ai-draft
 sources:
-  - title: "Change Management (ITIL)"
-    author: Wikipedia contributors
-    url: https://de.wikipedia.org/wiki/Change_Management_(ITIL)
+  - title: "CIS Critical Security Control 1: Inventory and Control of Enterprise Assets"
+    author: "Center for Internet Security"
+    url: https://cisecurity.org/controls/inventory-and-control-of-hardware-assets/
+    license: free-access
+    licenseUrl: https://cisecurity.org/controls/inventory-and-control-of-hardware-assets/
+    usage: cited
+  - title: "Streamlining change approval"
+    author: "DORA (Google)"
+    url: https://dora.dev/capabilities/streamlining-change-approval/
+    license: CC-BY-4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0/
+    usage: cited
+  - title: "NIST SP 800-128: Guide for Security-Focused Configuration Management of Information Systems"
+    author: "Johnson, Dempsey, Ross, Gupta, Bailey (NIST)"
+    url: https://csrc.nist.gov/pubs/sp/800/128/upd1/final
+    license: free-access
+    licenseUrl: https://www.nist.gov/oism/copyrights
+    usage: cited
+  - title: "NIST SP 800-88 Rev. 2: Guidelines for Media Sanitization"
+    author: "NIST"
+    url: https://csrc.nist.gov/pubs/sp/800/88/r2/final
+    license: free-access
+    licenseUrl: https://www.nist.gov/oism/copyrights
+    usage: cited
+  - title: "Change management (ITSM)"
+    author: "Wikipedia contributors"
+    url: https://en.wikipedia.org/wiki/Change_management_(ITSM)
     license: CC-BY-SA-4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
     usage: cited
-  - title: "IT-Service-Management"
-    author: Wikipedia contributors
-    url: https://de.wikipedia.org/wiki/IT-Service-Management
+  - title: "IT asset management"
+    author: "Wikipedia contributors"
+    url: https://en.wikipedia.org/wiki/IT_asset_management
     license: CC-BY-SA-4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
     usage: cited
@@ -33,51 +60,51 @@ sources:
 
 ## Warum das wichtig ist
 
-Die meisten IT-Ausfälle entstehen nicht, weil Hardware von selbst kaputtgeht, sondern weil jemand etwas geändert hat: eine Einstellung, ein Update, ein neues Gerät im Netzwerk. Weiß niemand, was wann und von wem geändert wurde, dauert die Ursachensuche viel länger. **Change-Kontrolle** bedeutet: Änderungen werden beantragt, von einer zweiten Person geprüft, terminiert und dokumentiert. **Asset-Management** beantwortet eine zweite Grundfrage: Was besitzen wir, wer hat es und wo ist es?
+Jede Änderung an einem laufenden IT-Dienst kann ihn stören: eine Einstellung, ein Update, ein neues Gerät im Netz. Weiß niemand, was wann und von wem geändert wurde, dauert die Ursachensuche länger. **Änderungssteuerung (Change Control)** heißt, dass Änderungen beantragt, von jemand anderem angesehen, geplant und dokumentiert werden. Das **Asset-Management** beantwortet eine zweite Grundfrage: Was besitzen wir, wer hat es, und wo ist es? CIS Control 1 nennt als Ziel, die schützenswerten Assets zu kennen und nicht autorisierte oder nicht verwaltete finden zu können.
 
-## Warum Änderungen kontrolliert werden müssen
+## Warum Änderungen Kontrolle brauchen
 
-Eine unkontrollierte Änderung kann einen Dienst für viele Menschen stören, mit einer anderen gleichzeitigen Änderung kollidieren und hinterlässt keine Spur. Eine kontrollierte Änderung hat einen Grund, eine verantwortliche Person, einen Plan und einen Eintrag. Das ist keine Bürokratie um ihrer selbst willen: Es schützt die Nutzenden und auch dich, denn du kannst zeigen, was vereinbart war.
+Eine unkontrollierte Änderung kann einen Dienst für viele stören, mit einer gleichzeitigen anderen Änderung kollidieren und hinterlässt keine Spur. Eine kontrollierte Änderung hat einen Grund, eine verantwortliche Person, einen Plan und eine Dokumentation. Das ist keine Bürokratie um ihrer selbst willen: Es schützt Nutzende und auch dich, weil du zeigen kannst, was vereinbart war. Die Kontrolle sollte zum Risiko passen. Die DORA-Forschung zur Softwarebereitstellung fand keinen Hinweis, dass stärkere externe Genehmigung mit weniger fehlgeschlagenen Änderungen einhergeht, und dass Peer-Review plus automatisiertes Testen besser wirkt als die Freigabe durch ein fernes Gremium. Deine Organisation kann trotzdem einen formalen Schritt verlangen; halte ihn ein und bitte für routinemäßige Arbeit mit geringem Risiko um einen leichteren Weg.
 
-## Der grundlegende Change-Ablauf
+## Der grundlegende Änderungsablauf
 
 1. **Antrag:** Jemand beschreibt, was sich ändern soll und warum.
-2. **Freigabe:** Eine Person mit der passenden Befugnis prüft den Antrag und sagt Ja, Nein oder „noch nicht". Bei riskanten Änderungen sollte nicht allein die antragstellende Person freigeben.
-3. **Umsetzung:** Die Änderung wird wie geplant zum vereinbarten Zeitpunkt durchgeführt, jeder Schritt wird notiert.
-4. **Nachbetrachtung:** Nach der Änderung prüfst du, ob sie funktioniert und nichts anderes kaputtgegangen ist, und schließt den Eintrag mit den Erkenntnissen ab.
+2. **Genehmigen:** Eine Person mit der nötigen Befugnis prüft den Antrag und sagt ja, nein oder "noch nicht". Die antragstellende Person sollte bei einer riskanten Änderung nicht allein genehmigen.
+3. **Umsetzen:** Die Änderung wird wie geplant zum vereinbarten Zeitpunkt durchgeführt, und jeder Schritt wird notiert.
+4. **Prüfen:** Du prüfst, ob sie funktioniert hat und nichts anderes ausgefallen ist, und schließt den Eintrag mit dem Gelernten.
 
-Organisationen verwenden unterschiedliche Namen und Werkzeuge für diese Schritte. Die Ideen sind allgemein in den Wikipedia-Artikeln zum Change Management im IT-Service-Management beschrieben.
+Namen und Werkzeuge unterscheiden sich je nach Organisation (gängige Praxis); NIST SP 800-128 beschreibt einen ähnlichen Ablauf für sicherheitsrelevante Konfigurationsänderungen.
 
-## Grundlagen des Asset-Inventars
+## Grundlagen des Bestandsverzeichnisses
 
-Ein **Asset** ist etwas von Wert, um das sich die IT kümmert: ein Laptop, ein Server, ein Telefon, eine Software-Lizenz. Ein **Inventar** ist die Liste dieser Assets. Erfasse zu jedem Asset mindestens:
+Ein **Asset** ist etwas von Wert, um das sich die IT kümmert: ein Laptop, ein Server, ein Telefon, eine Softwarelizenz. Ein **Bestandsverzeichnis (Inventar)** ist die Liste dieser Assets. Erfasse zu jedem mindestens:
 
 - **Was:** Typ, Modell, Seriennummer.
 - **Wer:** die nutzende oder verantwortliche Person.
-- **Wo:** Standort oder „im Lager".
+- **Wo:** Standort oder "im Lager".
 - **Status:** zum Beispiel in Nutzung, auf Lager, in Reparatur, ausgemustert.
 
-Ein Inventar ist nur nützlich, wenn es stimmt. Aktualisiere es jedes Mal, wenn ein Gerät ausgegeben, versetzt, repariert oder zurückgegeben wird.
+Ein Inventar ist nur nützlich, wenn es stimmt. Aktualisiere es, wenn ein Gerät ausgegeben, bewegt, repariert oder zurückgegeben wird, und suche nach Geräten, die im Netz sind, aber in der Liste fehlen.
 
-## Asset-Tags
+## Inventaraufkleber
 
-Ein **Asset-Tag** ist eine eindeutige Kennzeichnung, oft ein Aufkleber mit Nummer oder Barcode, der am Gerät befestigt ist und zu genau einem Datensatz im Inventar passt. Verwende ein Tag pro Gerät und vergib Nummern nie doppelt. Mit dem Tag findet jede Person den richtigen Datensatz in Sekunden, auch wenn sich der Name der nutzenden Person ändert.
+Ein **Inventaraufkleber (Asset-Tag)** ist ein eindeutiges Etikett, oft ein Aufkleber mit Nummer oder Barcode, am Gerät angebracht und genau einem Datensatz zugeordnet. Nutze ein Etikett pro Gerät und vergib keine Nummer doppelt. Das Etikett führt jeden in Sekunden zum richtigen Datensatz, auch wenn die nutzende Person wechselt.
 
 ## Ein einfacher Lebenszyklus
 
-- **Beschaffen:** Der Artikel wird beantragt, freigegeben und gekauft.
-- **Bereitstellen:** Er wird konfiguriert, mit Tag versehen, erfasst und an eine nutzende Person übergeben.
-- **Betreiben:** Updates, Reparaturen und Umzüge werden dokumentiert.
-- **Ausmustern:** Daten werden gelöscht, das Gerät wird außer Betrieb genommen und entsorgt oder recycelt, der Datensatz wird mit Datum abgeschlossen.
+- **Beschaffen:** Der Gegenstand wird beantragt, genehmigt und gekauft.
+- **Bereitstellen:** Er wird eingerichtet, etikettiert, erfasst und an eine Person übergeben.
+- **Betreiben:** Updates, Reparaturen und Umzüge werden festgehalten.
+- **Ausmustern:** Daten werden nach den Regeln der Organisation entfernt (NIST SP 800-88 beschreibt Verfahren zum Löschen, Bereinigen oder Zerstören von Datenträgern), das Gerät wird außer Betrieb genommen, entsorgt oder recycelt, und der Datensatz wird mit Datum geschlossen.
 
 ## Praxisbeispiel
 
-Eine Kollegin bittet um einen zweiten Monitor. Du legst im Ticketsystem einen Antrag an, die Teamleitung gibt ihn frei. Du nimmst einen Monitor aus dem Lager, trägst sein Asset-Tag im Ticket ein und änderst seinen Datensatz von „auf Lager" auf „in Nutzung" mit Name und Arbeitsplatz. Später bittest du die Kollegin, die Funktion zu bestätigen, und schließt das Ticket. Wenn sie Monate später das Unternehmen verlässt, zeigt dir das Tag sofort, welchen Monitor du einsammeln und wieder ins Lager legen musst.
+Eine Person bittet um einen zweiten Monitor. Du legst im Ticketsystem einen Antrag an, und die Teamleitung genehmigt ihn. Du nimmst einen Monitor aus dem Lager, trägst sein Etikett im Ticket ein und änderst seinen Datensatz von "auf Lager" auf "in Nutzung" mit Namen und Arbeitsplatz. Später bittest du die Person zu bestätigen, dass er funktioniert, und schließt das Ticket. Verlässt die Person das Unternehmen, sagt dir das Etikett, welchen Monitor du einsammelst und wieder einlagerst.
 
-## Wichtigste Erkenntnisse
+## Kernpunkte
 
-- Kontrollierte Änderungen haben Antrag, Freigabe, Umsetzung und Nachbetrachtung, alles dokumentiert.
-- Kontrolle schützt Nutzende vor vermeidbaren Ausfällen und liefert eine Spur für die Fehlersuche.
-- Ein Inventar erfasst, was ein Asset ist, wer es hat, wo es ist und welchen Status es hat.
-- Ein eindeutiges Tag pro Gerät verbindet das physische Gerät mit seinem Datensatz.
-- Der Lebenszyklus lautet beschaffen, bereitstellen, betreiben, ausmustern; aktualisiere den Datensatz in jeder Phase.
+- Kontrollierte Änderungen haben Antrag, Genehmigung, Umsetzung und Prüfung, alles dokumentiert.
+- Kontrolle sollte zum Risiko passen; mehr Genehmigungsstufen bedeuten nicht von selbst weniger Fehler.
+- Ein Inventar erfasst, was ein Asset ist, wer es hat, wo es ist und welchen Status es hat, und es muss richtig geführt werden.
+- Ein eindeutiges Etikett pro Gerät verbindet den physischen Gegenstand mit seinem Datensatz.
+- Der Lebenszyklus lautet beschaffen, bereitstellen, betreiben, ausmustern; aktualisiere den Datensatz und entferne am Ende die Daten.

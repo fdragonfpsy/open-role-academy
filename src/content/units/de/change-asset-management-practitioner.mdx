@@ -2,37 +2,81 @@
 id: change-asset-management-practitioner
 competency: change-asset-management
 level: practitioner
-title: "Change-Arten, Risikobewertung, Rückfallpläne, Wartungsfenster, CMDB-Grundlagen und Lizenzverfolgung"
+title: "Änderungstypen, Risikobewertung, Rückfall und Canary, Wartungsfenster, CMDB-Grundlagen und Softwarelizenzen verfolgen"
 objectives:
-  - Standard-, normale und Notfalländerungen in allgemeinen Begriffen unterscheiden.
-  - Risiko und Auswirkung einer Änderung bewerten.
-  - Einen Rückfallplan schreiben und ein geeignetes Wartungsfenster wählen.
-  - Erklären, was eine CMDB speichert und wie Konfigurationselemente zusammenhängen.
-  - Software-Lizenzen mit der tatsächlichen Nutzung abgleichen.
+  - Zwischen Standard-, normalen und Notfalländerungen wählen und Routinearbeit zu Standardänderungen machen.
+  - Auswirkung und Wahrscheinlichkeit schriftlich bewerten und Abhängigkeiten aufnehmen.
+  - Einen Rückfallplan vorbereiten und Änderungen klein halten.
+  - Eine CMDB nutzen, um betroffene Dienste zu finden, und ihre Daten richtig halten.
+  - Softwarelizenzen mit der Nutzung abgleichen und Verlängerungen planen.
 minutes: 30
 resources:
+  - wikipedia-change-management-itsm
+  - wikipedia-configuration-management-database
+  - wikipedia-software-license
   - wikipedia-de-change-management-itil
   - wikipedia-de-configuration-management-database
   - wikipedia-de-lizenzmanagement
-  - wikipedia-configuration-management-database
-  - wikipedia-software-license
+  - dora-streamlining-change-approval
+  - kapel-2026-learning-from-change
+  - google-sre-twenty-years-lessons
+  - gsa-software-licensing-management-draft-guidance
+  - qld-software-asset-management-policy
+  - cis-control-1-enterprise-assets
+  - bsi-ops-1-1-3-patch-change
 status: ai-draft
 sources:
-  - title: "Change Management (ITIL)"
-    author: Wikipedia contributors
-    url: https://de.wikipedia.org/wiki/Change_Management_(ITIL)
+  - title: "Streamlining change approval"
+    author: "DORA (Google)"
+    url: https://dora.dev/capabilities/streamlining-change-approval/
+    license: CC-BY-4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0/
+    usage: cited
+  - title: "Learning from Change: Predictive Models for Incident Prevention in a Regulated IT Environment"
+    author: "Kapel, Lennartz, Cruz, Spinellis, van Deursen"
+    url: https://arxiv.org/html/2604.13462
+    license: CC-BY-4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0/
+    usage: cited
+  - title: "Lessons Learned from Twenty Years of Site Reliability Engineering"
+    author: "Google SRE"
+    url: https://sre.google/resources/practices-and-processes/twenty-years-of-sre-lessons-learned/
+    license: free-access
+    licenseUrl: https://sre.google/resources/practices-and-processes/twenty-years-of-sre-lessons-learned/
+    usage: cited
+  - title: "Draft Guidance on Software Licensing Management"
+    author: "US General Services Administration"
+    url: https://www.gsa.gov/system/files/Software%20License%20Management%20and%20Tracking%20Draft%20Guidance_for%20Congress_508.pdf
+    license: free-access
+    licenseUrl: https://www.gsa.gov/system/files/Software%20License%20Management%20and%20Tracking%20Draft%20Guidance_for%20Congress_508.pdf
+    usage: cited
+  - title: "Software asset management policy"
+    author: "Queensland Government"
+    url: https://forgov.qld.gov.au/information-and-communication-technology/qgea-policies-standards-and-guidelines/software-asset-management-policy
+    license: CC-BY-4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0/
+    usage: cited
+  - title: "CIS Critical Security Control 1: Inventory and Control of Enterprise Assets"
+    author: "Center for Internet Security"
+    url: https://cisecurity.org/controls/inventory-and-control-of-hardware-assets/
+    license: free-access
+    licenseUrl: https://cisecurity.org/controls/inventory-and-control-of-hardware-assets/
+    usage: cited
+  - title: "Change management (ITSM)"
+    author: "Wikipedia contributors"
+    url: https://en.wikipedia.org/wiki/Change_management_(ITSM)
     license: CC-BY-SA-4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
     usage: cited
-  - title: "Configuration Management Database"
-    author: Wikipedia contributors
-    url: https://de.wikipedia.org/wiki/Configuration_Management_Database
+  - title: "Configuration management database"
+    author: "Wikipedia contributors"
+    url: https://en.wikipedia.org/wiki/Configuration_management_database
     license: CC-BY-SA-4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
     usage: cited
-  - title: "Lizenzmanagement"
-    author: Wikipedia contributors
-    url: https://de.wikipedia.org/wiki/Lizenzmanagement
+  - title: "Software license"
+    author: "Wikipedia contributors"
+    url: https://en.wikipedia.org/wiki/Software_license
     license: CC-BY-SA-4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
     usage: cited
@@ -40,45 +84,46 @@ sources:
 
 ## Warum das wichtig ist
 
-Wenn du selbstständig arbeitest, entscheidest du, wie viel Prozess eine Änderung braucht. Zu wenig, und ein kleiner Fehler legt einen Dienst lahm. Zu viel, und Menschen umgehen den Prozess. Diese Einheit gibt dir Werkzeuge, den Aufwand am Risiko auszurichten, und die Unterlagen, die Änderungen stützen: die Konfigurationsdatenbank und die Lizenzübersicht.
+Wenn du selbstständig arbeitest, entscheidest du, wie viel Prozess eine Änderung braucht. Zu wenig, und ein kleiner Fehler legt einen Dienst lahm. Zu viel, und Leute umgehen den Prozess. Diese Einheit hilft dir, den Aufwand ans Risiko anzupassen und die Aufzeichnungen zu führen, die Änderungen stützen: die Konfigurationsdatenbank und die Lizenzübersicht.
 
-## Change-Arten
+## Änderungstypen
 
-Viele Organisationen ordnen Änderungen drei allgemeinen Arten zu. Namen und Details unterscheiden sich je nach Organisation und Werkzeug.
+Viele Organisationen teilen Änderungen in drei allgemeine Typen ein; Namen und Einzelheiten variieren.
 
-- **Standardänderung:** geringes Risiko, gut verstanden und wiederholbar, mit vorab vereinbartem Verfahren, zum Beispiel die Installation einer freigegebenen Anwendung auf einem Laptop. Sie kann vorab genehmigt und dann nur dokumentiert werden.
-- **Normale Änderung:** braucht vor der Terminierung eine individuelle Bewertung und Freigabe, zum Beispiel der Austausch eines Switches.
-- **Notfalländerung:** dringend nötig, um einen Dienst wiederherzustellen oder eine ernste Sicherheitslücke zu schließen. Sie wird auf einem schnelleren Weg freigegeben, muss aber trotzdem dokumentiert und anschließend überprüft werden.
+- **Standardänderung:** geringes Risiko, gut verstanden und wiederholbar, mit einem vorab vereinbarten Verfahren, zum Beispiel die Installation einer freigegebenen Anwendung. Sie wird vorab genehmigt und dann dokumentiert.
+- **Normale Änderung:** braucht vor der Terminierung eine individuelle Bewertung und Genehmigung, zum Beispiel der Austausch eines Switches.
+- **Notfalländerung:** dringend nötig, um einen Dienst wiederherzustellen oder eine ernste Sicherheitslücke zu schließen. Sie geht einen schnelleren Weg, wird aber dokumentiert und danach geprüft.
+
+Routinearbeit in den Standardtyp zu verlagern, ist der Weg, nicht alles über denselben schweren Pfad zu schicken. Die DORA-Forschung zur Softwarebereitstellung fand, dass externe Genehmigungsgremien nicht mit weniger fehlgeschlagenen Änderungen einhergingen, und empfiehlt Peer-Review, automatisiertes Testen und das Markieren risikoreicher Änderungen, wobei das Gremium eine engere Rolle behält. Das ist Forschung zur Softwareauslieferung, bei Hardware- oder Netzänderungen also ein Denkanstoß, keine Regel.
 
 ## Risiko- und Auswirkungsbewertung
 
-Stelle zwei Fragen. **Auswirkung:** Wer und was ist betroffen, wenn es schiefgeht, und wie lange? **Wahrscheinlichkeit:** Wie wahrscheinlich ist ein Problem, wenn man bedenkt, wie oft wir das schon gemacht und wie gut wir es getestet haben? Eine Änderung an einem gemeinsam genutzten System wie Authentifizierung oder Netzwerk hat größere Auswirkungen als eine an einem einzelnen Laptop. Schreibe die Bewertung auf und nenne Abhängigkeiten: Welche Dienste brauchen dieses System?
+Stelle zwei Fragen. **Auswirkung:** Wenn es schiefgeht, wer und was ist betroffen, und wie lange? **Wahrscheinlichkeit:** Wie wahrscheinlich ist ein Problem, bei dem, was wir schon oft getan und gut getestet haben? Eine Änderung an einem gemeinsam genutzten System wie Anmeldung oder Netz hat größere Auswirkungen als eine an einem einzelnen Laptop. Schreibe die Bewertung auf und liste die Abhängigkeiten. Nimm das Ergebnis als Urteilshilfe: In den Daten einer Bank waren etwa 2,4 Prozent von 175.000 Änderungen mit einem schweren Vorfall verbunden (Kapel et al. 2026), die meisten Änderungen sind also unproblematisch, und es geht darum, die wenigen anderen zu finden.
 
-## Rückfallpläne
+## Rückfall und Canary
 
-Ein **Rückfallplan** (Rollback-Plan) beschreibt, wie man in den vorherigen funktionierenden Zustand zurückkehrt, wenn die Änderung scheitert. Er nennt den Auslöser (zum Beispiel „wenn der Test in Schritt 5 fehlschlägt"), die Schritte, die verantwortliche Person und die Dauer. Bereite ihn vor der Änderung vor: Erstelle eine Sicherung oder einen Snapshot, behalte die alte Version der Software oder Konfiguration und prüfe, ob der Rückweg möglich ist. Manche Änderungen lassen sich nicht rückgängig machen; benenne das im Antrag und bitte um eine sorgfältigere Prüfung.
+Ein **Rückfallplan** sagt, wie man zum vorherigen funktionierenden Zustand zurückkehrt: der Auslöser ("wenn der Test in Schritt 5 scheitert"), die Schritte, die verantwortliche Person und die Dauer. Bereite ihn vor der Änderung vor: Sicherung oder Snapshot anlegen, die alte Version behalten und prüfen, dass der Rückfall möglich ist. Manche Änderungen sind nicht umkehrbar; sage das und bitte um eine sorgfältigere Prüfung. Ändere wo möglich zuerst einen kleinen Teil: Googles SRE-Team rät, alle Änderungen als Canary auszurollen, und beschreibt eine Konfigurationsänderung, die einen Dienst 13 Minuten lahmlegte und die ein schrittweises Ausrollen hätte eindämmen können.
 
-## Wartungsfenster
+## Wartungsfenster und Konflikte
 
-Ein **Wartungsfenster** ist ein vereinbarter Zeitraum, in dem geplante Arbeiten einen Dienst unterbrechen dürfen. Wähle eine Zeit, in der möglichst wenige Menschen betroffen sind, kündige sie rechtzeitig an und plane genug Zeit für Tests und einen möglichen Rückfall ein. Prüfe, dass zur selben Zeit keine andere Änderung geplant ist.
+Ein **Wartungsfenster** ist eine vereinbarte Zeit für geplante Unterbrechungen. Wähle eine Zeit, zu der wenige betroffen sind, kündige sie an, lass Zeit für Tests und Rückfall und prüfe den Änderungskalender, damit keine andere Änderung dieselben Systeme berührt.
 
 ## CMDB-Grundlagen
 
-Eine **Configuration Management Database (CMDB)** speichert **Konfigurationselemente (CIs)** wie Server, Anwendungen und Dienste mit ihren Attributen und den **Beziehungen** zwischen ihnen: Eine Anwendung läuft auf einem Server, ein Dienst hängt von einer Datenbank ab. Mit diesen Beziehungen beantwortest du die Auswirkungsfrage schnell: Welche Dienste sind betroffen, wenn dieser Server geändert wird?
+Eine **Configuration Management Database (CMDB)** speichert **Konfigurationselemente (CIs)** wie Server, Anwendungen und Dienste mit ihren Attributen und den **Beziehungen** zwischen ihnen: Eine Anwendung läuft auf einem Server, ein Dienst hängt von einer Datenbank ab. Mit diesen Beziehungen beantwortest du die Auswirkungsfrage schnell. Eine CMDB ist nur so gut wie ihre Daten: Halte wenige Attribute richtig und mit Verantwortlichen statt vieler, die niemand pflegt, und vergleiche sie mit Erkennungsdaten (CIS Control 1: nicht verwaltete Assets finden).
 
-## Verfolgung von Software-Lizenzen
+## Softwarelizenzen verfolgen
 
-Software-Lizenzen haben Bedingungen: wie viele Nutzende oder Geräte, welche Art der Nutzung, wie lange. Führe eine Übersicht darüber, was ihr besitzt (Lizenzart, Menge, Laufzeit, Verlängerungsdatum, Ablageort des Kaufnachweises), und gleiche sie mit dem ab, was tatsächlich installiert oder in Nutzung ist. Ungenutzte Lizenzen kannst du zurückgeben; fehlende sind ein Compliance-Risiko. Lies die Lizenzbedingungen jedes Produkts, statt sie anzunehmen, denn die Modelle unterscheiden sich.
+Lizenzen haben Bedingungen: wie viele Nutzende oder Geräte, welche Art der Nutzung, wie lange. Erfasse, was du besitzt (Typ, Menge, Laufzeit, Verlängerungsdatum, Kaufbeleg), und gleiche es mit dem ab, was installiert oder genutzt wird; der Entwurf der US-Behörde GSA nennt diesen Abgleich einen Kernbestandteil der Lizenzprüfung, und die Richtlinie der Regierung von Queensland verlangt von Behörden Register und Messwerkzeuge. Ungenutzte Lizenzen lassen sich zurückholen und bündeln; fehlende sind ein Compliance-Risiko. Der GSA-Entwurf schlägt eine Prüfung der Verlängerung mindestens drei Monate vor Ablauf vor. Lies die Bedingungen jedes Produkts, denn die Modelle unterscheiden sich.
 
 ## Praxisbeispiel
 
-Du planst ein Upgrade des Datenbankservers hinter der Rechnungsanwendung. Du stufst es als normale Änderung ein und legst einen Antrag an. In der CMDB siehst du, dass zwei weitere Anwendungen den Server nutzen, und führst deren Verantwortliche als Betroffene auf. Du planst ein Wartungsfenster am Sonntagmorgen, erstellst vorher einen Snapshot und schreibst den Rückfallplan: Schlägt der Anwendungstest fehl, wird der Snapshot zurückgespielt, was die zuvor gemessene Zeit dauert. Die freigebende Person bittet um das Einverständnis der Verantwortlichen, du kündigst das Fenster an, führst das Upgrade durch, testest und aktualisierst den CMDB-Eintrag mit der neuen Version.
+Du planst ein Upgrade des Datenbankservers hinter der Rechnungsanwendung. Es ist eine normale Änderung. In der CMDB siehst du, dass zwei weitere Anwendungen den Server nutzen, also listest du deren Verantwortliche. Du planst ein Fenster am Sonntagmorgen, legst einen Snapshot an und schreibst den Rückfallplan: Scheitert der Anwendungstest, wird der Snapshot zurückgespielt, was die Zeit braucht, die du vorher gemessen hast. Nachdem die genehmigende Person die Zustimmung der Verantwortlichen hat, kündigst du das Fenster an, führst das Upgrade durch, testest und aktualisierst den CMDB-Eintrag.
 
-## Wichtigste Erkenntnisse
+## Kernpunkte
 
-- Standard-, normale und Notfalländerungen brauchen unterschiedlich viel Prozess, aber alle werden dokumentiert.
-- Bewerte Auswirkung und Wahrscheinlichkeit schriftlich und nenne Abhängigkeiten.
-- Ein Rückfallplan hat Auslöser, Schritte, verantwortliche Person und Zeitschätzung und entsteht vor der Änderung.
-- Wähle und kündige ein Wartungsfenster an, das Kollisionen vermeidet.
-- Eine CMDB erfasst Konfigurationselemente und ihre Beziehungen und macht Auswirkungen sichtbar.
-- Gleiche vorhandene Lizenzen mit genutzten ab und lies die Lizenzbedingungen.
+- Standard-, normale und Notfalländerungen brauchen unterschiedlich viel Prozess, werden aber alle dokumentiert.
+- Auswirkung und Wahrscheinlichkeit schriftlich bewerten, Abhängigkeiten aufnehmen und einen Rückfall vorbereiten.
+- Änderungen klein halten, wo möglich als Canary ausrollen und Peer-Review und Tests nutzen.
+- Die CMDB klein, richtig und mit Verantwortlichen halten.
+- Lizenzen mit der Nutzung abgleichen, ungenutzte zurückholen und Verlängerungen früh prüfen.

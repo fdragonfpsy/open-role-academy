@@ -2,37 +2,88 @@
 id: change-asset-management-advanced
 competency: change-asset-management
 level: advanced
-title: "Steuerung und Prüfungsbereitschaft: Freigabegremien, Change-Kalender, Nachbetrachtung, Lebenszykluskosten und CMDB-Datenqualität"
+title: "Genehmigungssteuerung und Evidenz, Risikobewertung, Änderungskalender und Ausrollen, Nachbetrachtung, Lebenszykluskosten, Prüfungsbereitschaft und CMDB-Qualität"
 objectives:
-  - Eine Freigabesteuerung gestalten, die zum Risiko passt.
-  - Mit einem Change-Kalender Konflikte finden und lösen.
-  - Eine Nachbetrachtung durchführen, die zu Verbesserungen führt.
-  - Kosten und Compliance über den Asset-Lebenszyklus berücksichtigen.
-  - Sich auf Audits vorbereiten und CMDB-Daten korrekt halten.
+  - Genehmigungssteuerung entwerfen, die zum Risiko passt, und an der Evidenz prüfen.
+  - Risikobewertungen mit Blick auf die Grundrate nutzen und Ergebnisse verfolgen.
+  - Änderungskalender, Konflikte und schrittweises Ausrollen steuern.
+  - Nachbetrachtungen ohne Schuldzuweisung durchführen und Lehren zurückspeisen.
+  - Prüfungsnachweise vorbereiten und CMDB-, Inventar- und Lizenzdaten richtig halten.
 minutes: 35
 resources:
-  - wikipedia-de-change-management-itil
+  - wikipedia-change-management-itsm
+  - wikipedia-configuration-management-database
   - wikipedia-de-configuration-management-database
-  - wikipedia-de-lizenzmanagement
+  - wikipedia-de-change-management-itil
   - wikipedia-release-management
-  - wikipedia-it-asset-management
+  - dora-streamlining-change-approval
+  - kapel-2026-learning-from-change
+  - google-sre-twenty-years-lessons
+  - nist-sp-800-128-security-focused-configuration-management
+  - gsa-software-licensing-management-draft-guidance
+  - qld-software-asset-management-policy
+  - nist-sp-800-88r2-media-sanitization
+  - bsi-ops-1-1-3-patch-change
+  - bsi-it-grundschutz
 status: ai-draft
 sources:
-  - title: "Change Management (ITIL)"
-    author: Wikipedia contributors
-    url: https://de.wikipedia.org/wiki/Change_Management_(ITIL)
+  - title: "Streamlining change approval"
+    author: "DORA (Google)"
+    url: https://dora.dev/capabilities/streamlining-change-approval/
+    license: CC-BY-4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0/
+    usage: cited
+  - title: "Learning from Change: Predictive Models for Incident Prevention in a Regulated IT Environment"
+    author: "Kapel, Lennartz, Cruz, Spinellis, van Deursen"
+    url: https://arxiv.org/html/2604.13462
+    license: CC-BY-4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0/
+    usage: cited
+  - title: "Lessons Learned from Twenty Years of Site Reliability Engineering"
+    author: "Google SRE"
+    url: https://sre.google/resources/practices-and-processes/twenty-years-of-sre-lessons-learned/
+    license: free-access
+    licenseUrl: https://sre.google/resources/practices-and-processes/twenty-years-of-sre-lessons-learned/
+    usage: cited
+  - title: "NIST SP 800-128: Guide for Security-Focused Configuration Management of Information Systems"
+    author: "Johnson, Dempsey, Ross, Gupta, Bailey (NIST)"
+    url: https://csrc.nist.gov/pubs/sp/800/128/upd1/final
+    license: free-access
+    licenseUrl: https://www.nist.gov/oism/copyrights
+    usage: cited
+  - title: "Draft Guidance on Software Licensing Management"
+    author: "US General Services Administration"
+    url: https://www.gsa.gov/system/files/Software%20License%20Management%20and%20Tracking%20Draft%20Guidance_for%20Congress_508.pdf
+    license: free-access
+    licenseUrl: https://www.gsa.gov/system/files/Software%20License%20Management%20and%20Tracking%20Draft%20Guidance_for%20Congress_508.pdf
+    usage: cited
+  - title: "Software asset management policy"
+    author: "Queensland Government"
+    url: https://forgov.qld.gov.au/information-and-communication-technology/qgea-policies-standards-and-guidelines/software-asset-management-policy
+    license: CC-BY-4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0/
+    usage: cited
+  - title: "CIS Critical Security Control 1: Inventory and Control of Enterprise Assets"
+    author: "Center for Internet Security"
+    url: https://cisecurity.org/controls/inventory-and-control-of-hardware-assets/
+    license: free-access
+    licenseUrl: https://cisecurity.org/controls/inventory-and-control-of-hardware-assets/
+    usage: cited
+  - title: "NIST SP 800-88 Rev. 2: Guidelines for Media Sanitization"
+    author: "NIST"
+    url: https://csrc.nist.gov/pubs/sp/800/88/r2/final
+    license: free-access
+    licenseUrl: https://www.nist.gov/oism/copyrights
+    usage: cited
+  - title: "Change management (ITSM)"
+    author: "Wikipedia contributors"
+    url: https://en.wikipedia.org/wiki/Change_management_(ITSM)
     license: CC-BY-SA-4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
     usage: cited
-  - title: "Configuration Management Database"
-    author: Wikipedia contributors
-    url: https://de.wikipedia.org/wiki/Configuration_Management_Database
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
-    usage: cited
-  - title: "Lizenzmanagement"
-    author: Wikipedia contributors
-    url: https://de.wikipedia.org/wiki/Lizenzmanagement
+  - title: "Configuration management database"
+    author: "Wikipedia contributors"
+    url: https://en.wikipedia.org/wiki/Configuration_management_database
     license: CC-BY-SA-4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
     usage: cited
@@ -40,41 +91,42 @@ sources:
 
 ## Warum das wichtig ist
 
-Auf dieser Stufe bist du dafür verantwortlich, wie Change- und Asset-Prozesse für ein ganzes Team oder eine Organisation funktionieren. Die Aufgabe: sie verhältnismäßig halten, streng genug, um Schaden zu verhindern und Prüfende zufriedenzustellen, und leicht genug, damit Menschen sie nutzen. Die folgenden Ideen sind allgemein beschrieben; die Wikipedia-Artikel zum Change Management zeigen, wie Rahmenwerke sie benennen.
+Auf Experten-Niveau gestaltest du die Änderungs- und Asset-Prozesse: wer was genehmigt, wie Konflikte vermieden werden, wie die Organisation aus Fehlern lernt und ob die Aufzeichnungen einer Prüfung standhalten. Das Ziel sind weniger fehlgeschlagene Änderungen und richtige Aufzeichnungen zu Kosten, die zum Risiko passen.
 
-## Freigabesteuerung
+## Genehmigungssteuerung und ihre Evidenz
 
-Passe die freigebende Stelle dem Risiko an. Vorab genehmigte Standardänderungen brauchen keine Sitzung. Normale Änderungen gehen an eine Person oder Gruppe mit Befugnis und Wissen, sie zu beurteilen. Ein **Change Advisory Board (CAB)** ist eine verbreitete Form: Vertretungen aus Betrieb, Sicherheit, Fachbereichen und weiteren Bereichen prüfen bedeutende Änderungen. Halte es klein und vorbereitet, gib ihm vorab vollständige Informationen und lass es sich auf Änderungen mit hohem Risiko konzentrieren. Lege fest, wer Notfalländerungen freigeben darf, und stelle sicher, dass sie anschließend überprüft werden. Trenne Aufgaben, wo möglich, sodass die antragstellende Person einer Änderung mit hohem Risiko nicht allein freigibt.
+Ein Change Advisory Board (CAB) oder ein ähnliches Gremium koordiniert, löst Konflikte und entscheidet über geschäftliche Abwägungen. Als Tor für jede Änderung ist es fragwürdig. Die DORA-Seite (aktualisiert Okt. 2025) sagt, externe Genehmigung durch Gremien oder Führungskräfte wirke sich negativ auf die Leistung der Softwarebereitstellung aus, und es habe sich kein Beleg gefunden, dass formale externe Prüfung mit niedrigeren Fehlerraten bei Änderungen einhergeht; als Erklärung wird angeboten, dass schwere Genehmigung zu größeren, selteneren Releases führt, die mehr Risiko tragen. Empfohlen werden Peer-Review mit Tests, Automatisierung und Überwachung sowie laufende Analysen, die risikoreiche Änderungen markieren. Die Evidenz stammt aus der Softwarebereitstellung (der State-of-DevOps-Bericht 2019; die Seite nennt keine Zahlen), prüfe die Idee also an den eigenen Änderungsdaten, bevor du umbaust.
 
-## Change-Kalender und Konflikte
+Ein praktischer Entwurf: vorab genehmigte Standardänderungen; Peer-Review und automatische Prüfungen für routinemäßige normale Änderungen; Gremienprüfung nur für Änderungen mit großer Auswirkung oder ungewöhnliche; ein schneller, dokumentierter Weg für Notfälle. Wo Funktionstrennung verlangt ist, darf die Autorin einer Änderung nicht die einzige Genehmigende sein.
 
-Ein **Change-Kalender** zeigt alle geplanten Änderungen, Wartungsfenster und Sperrzeiten, etwa den Monatsabschluss oder ein wichtiges Geschäftsereignis. Prüfe vor der Freigabe auf Konflikte: zwei Änderungen am selben System, Änderungen an voneinander abhängigen Systemen oder Arbeiten, die dieselben Personen brauchen. Löse Konflikte, indem du Änderungen verschiebst oder bündelst, nicht indem du hoffst. Das Release-Management, das im Wikipedia-Artikel beschrieben ist, bündelt zusammengehörige Änderungen zu geplanten Releases.
+## Risikobewertung
 
-## Nachbetrachtung
+Regelbasierte Bewertungen sind üblich. In einer Studie von 2026 bei der Bank ING wurden 175.000 abgeschlossene Änderungstickets eines Jahres mit Vorfällen der Prioritäten 1 und 2 verknüpft; etwa 2,4 Prozent waren vorfallauslösend. Modelle des maschinellen Lernens wurden mit der regelbasierten Bewertung der Bank verglichen; der Ergebnisteil wurde für diese Einheit nicht gelesen, deshalb wird keine Leistungszahl genannt. Die Lehre für dich ist die Grundrate: Verursachen nur wenige von hundert Änderungen Vorfälle, lohnt sich eine Bewertung nur, wenn sie den Prüfaufwand auf diese wenigen lenkt, ohne das Team mit Fehlalarmen zu überschwemmen. Verfolge das Ergebnis jeder Änderung (fehlgeschlagen, Vorfall ausgelöst, zurückgerollt), um jede Bewertung an der Wirklichkeit zu prüfen.
 
-Halte nach einer bedeutenden Änderung eine kurze Auswertung: Wurde das Ziel erreicht, gab es einen Incident, hat der Rückfallplan funktioniert, falls er genutzt wurde, hat die Zeitschätzung gestimmt, was machen wir künftig anders? Halte die Ergebnisse im Change-Eintrag fest und mache aus Erkenntnissen konkrete Verbesserungen, zum Beispiel eine neue Standardänderung oder eine bessere Checkliste. Werte insbesondere gescheiterte und Notfalländerungen aus, und zwar ohne Schuldzuweisung.
+## Änderungskalender, Konflikte und Ausrollen
 
-## Lebenszykluskosten und Compliance von Assets
+Führe einen Änderungskalender. Konflikte sind Änderungen, die dasselbe System berühren, voneinander abhängen oder in eine Sperrzeit fallen. Prüfe sie vor der Genehmigung. Rolle schrittweise aus: Googles SRE-Erfahrung nennt Lehren wie alle Änderungen als Canary auszurollen, einen Knopf zu haben, der zurücksetzt, was den schlechten Zustand ausgelöst hat, und dass häufige, getestete Rollouts weniger Überraschungen bringen als seltene große.
 
-Die Gesamtkosten umfassen mehr als den Kaufpreis: Support, Wartung, Lizenzen, Strom, Ersatz und sichere Entsorgung. Nutze Lebenszyklusdaten, um Erneuerungen zu planen und Assets auszumustern, bevor sie ein Risiko werden. Compliance umfasst Lizenzbedingungen, Datenlöschung bei der Ausmusterung und Vorgaben, die deine Organisation einhalten muss, zum Beispiel zum Datenschutz in der EU. Beziehe die zuständigen Fachleute ein; werte rechtliche Fragen nicht allein aus.
+## Nachbetrachtung der Umsetzung
 
-## Prüfungsbereitschaft
+Betrachte fehlgeschlagene, zurückgerollte und Notfalländerungen ohne Schuldzuweisung: Was war der Plan, was geschah, was haben wir gelernt, welche Kontrolle hätte es gefangen? Speise die Ergebnisse in Standardänderungs-Definitionen, Checklisten und die Risikobewertung zurück.
 
-Prüfende verlangen Nachweise: dass Änderungen vor der Umsetzung freigegeben wurden, dass die freigebende Person befugt war, dass Tests und Ergebnisse dokumentiert sind und dass Lizenzen zur Nutzung passen. Prüfungsbereit sein heißt: Diese Unterlagen entstehen als Nebenprodukt der normalen Arbeit, sind auffindbar und konsistent. Ziehe regelmäßig Stichproben in deinen eigenen Unterlagen und schließe Lücken.
+## Asset-Lebenszyklus, Kosten und Compliance
 
-## CMDB-Datenqualität
+Die Gesamtkosten umfassen Kauf, Support, Lizenzen, Energie, Verwaltung und Ausmusterung. Das Zurückholen ungenutzter Lizenzen spart Geld: Gehören 120 Lizenzen dem Unternehmen und 134 Geräte haben die Software, beträgt die Lücke 14 Lizenzen; waren aber 18 der Installationen seit Monaten ungenutzt, schließt das Zurückholen sie. Der GSA-Entwurf rät, Verlängerungen mindestens drei Monate vor Ablauf zu prüfen und ungenutzte Lizenzen neu zuzuweisen; die Richtlinie von Queensland verlangt von Behörden, sie zu verfolgen, zu bündeln und zu übertragen. Mustere Assets mit dokumentierter Datenentfernung aus (NIST SP 800-88).
 
-Eine falsche CMDB ist schlimmer als keine, weil Menschen ihr vertrauen. Lege fest, welche CIs und Attribute du brauchst, und nicht mehr. Benenne für jeden Datenbestand eine verantwortliche Person, aktualisiere Einträge über den Change-Prozess und nutze automatische Erkennung oder Abgleich, wo verfügbar, um die CMDB mit der Realität zu vergleichen. Miss die Qualität, zum Beispiel den Anteil der Einträge mit verantwortlicher Person, und behebe systematische Ursachen statt einzelner Einträge.
+## Prüfungsbereitschaft und CMDB-Qualität
+
+Prüfende fragen nach Belegen, dass Änderungen vor der Umsetzung genehmigt wurden, dass Notfalländerungen geprüft wurden, dass das Inventar der Wirklichkeit entspricht und dass Lizenzen den Berechtigungen entsprechen. Ziehe regelmäßig Stichproben aus den eigenen Aufzeichnungen. CIS Control 1 erwartet, dass du nicht autorisierte oder nicht verwaltete Assets findest, vergleiche also Erkennungsergebnisse mit dem Inventar. Lege für die CMDB fest: Verantwortliche je CI-Klasse, Pflichtattribute, die führende Quelle und wie oft geprüft wird; NIST SP 800-128 beschreibt Basiskonfigurationen, die sich nur über die Änderungssteuerung ändern (nur teilweise gelesen).
 
 ## Praxisbeispiel
 
-Vor einem Audit ziehst du eine Stichprobe von zehn aktuellen Änderungen. Bei zweien wurde die Freigabe nach der Arbeit eingetragen, bei einer fehlt der Rückfallplan. Du stellst fest, dass das Ticketformular das Speichern ohne freigebende Person erlaubte. Du passt das Formular an, ergänzt ein Pflichtfeld, besprichst die drei Fälle mit den Verantwortlichen und hältst die Erkenntnisse fest. Zugleich vergleichst du die Lizenzübersicht mit den Erkennungsdaten und findest ungenutzte Lizenzen, die du bei der Verlängerung zurückgeben kannst. Für das Audit bereitest du eine kurze Beschreibung des Prozesses und der Stichprobenergebnisse vor.
+Im letzten Quartal scheiterten 4 von 60 normalen Änderungen (6,7 Prozent), und 2 der 4 liefen in einem Patch-Fenster eines anderen Teams. Du ergänzt im Kalender eine Konfliktprüfung, verlagerst routinemäßige Firmware-Updates mit einer Peer-Review-Checkliste in den Standardtyp und behältst einen Gremientermin nur für Änderungen mit großer Auswirkung. Ein Erkennungslauf findet 37 Geräte, die nicht im Inventar stehen; du verfolgst sie zurück, erfasst oder entfernst sie und machst den Lauf zu einer monatlichen Prüfung. Für die nächste Prüfung bereitest du eine Stichprobe von 15 Änderungen mit Genehmigungen, Tests und Rückfällen vor.
 
-## Wichtigste Erkenntnisse
+## Kernpunkte
 
-- Passe den Freigabeaufwand dem Risiko an; halte das Beratungsgremium klein, informiert und fokussiert.
-- Ein Change-Kalender zeigt Konflikte und Sperrzeiten vor der Freigabe.
-- Nachbetrachtungen machen aus Erfahrung Prozessverbesserungen.
-- Lebenszykluskosten und Compliance gehen über den Kaufpreis hinaus.
-- Prüfungsbereitschaft heißt: Nachweise entstehen in der normalen Arbeit.
-- CMDB-Qualität braucht definierten Umfang, Verantwortliche, Aktualisierung über Changes und regelmäßigen Abgleich mit der Realität.
+- Genehmigung ans Risiko anpassen; die Evidenz stützt keine schweren externen Tore für jede Änderung.
+- Bewertungen nur nutzen, wenn sie an den eigenen Daten den Zufall schlagen; Ergebnisse verfolgen.
+- Konflikte mit einem Kalender vermeiden und in kleinen Schritten ausrollen.
+- Fehler ohne Schuldzuweisung nachbetrachten und die Lehren zurückspeisen.
+- Lizenzen und Erkennungsdaten regelmäßig abgleichen, damit die Aufzeichnungen eine Prüfung überstehen.

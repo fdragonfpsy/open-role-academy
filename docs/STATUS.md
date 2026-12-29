@@ -1,5 +1,12 @@
 # Status
 
+## 2026-12-29 (quality agent, Tue evening) — change-asset-management
+
+- Ledger row 42 done: units (en/de, three levels) rewritten with the unsourced "most outages come from changes" claim removed; change control fitted to risk using DORA's finding of no evidence that external approval lowers failure rates (software-delivery scope stated), standard/normal/emergency types, impact and likelihood, rollback and canary (Google SRE), CMDB relationships and data quality, licence reconciliation (GSA draft, Queensland policy), sanitisation before retirement (NIST SP 800-88), a hedged base-rate example from one bank's change data (Kapel et al. 2026). 18 items rewritten as scenarios or calculations (0 validator warnings). New: 7 resources (DORA, NIST SP 800-128, Kapel paper, Google SRE, GSA draft, Queensland policy, CIS Control 1), knowledge note, human-review entry.
+- Not verified: NIST SP 800-128 and CIS safeguards 1.1 to 1.5 (partial or summary only), the Kapel results section (not read), NIST SP 800-88 beyond the FAQ, the GSA draft beyond about two thirds; Queensland page metadata lists a passed expiry date; no video searched.
+- Counts: 14 roles, 130 competencies, 728 units, 1563 items, 1197 resources. Validator: 0 errors, 10 warnings (all in open ledger rows).
+- Stop reason: three competencies done this run (rows 40, 41, 42), the per-run maximum of CLAUDE.md section 14.
+
 ## 2026-12-29 (quality agent, Tue evening) — backup-recovery
 
 - Ledger row 41 done: units (en/de, three levels) re-sourced on the NCSC backup principles and guidance, the CISA #StopRansomware guide, GDPR Art. 32(1)(c) and the EDPB 2026 erasure report; 3-2-1 with its limit against ransomware, RPO/RTO arithmetic, retention by period, separate credentials, offline and immutable copies (one layer, with caution), scanning and clean restore, erasure in backups as an open question, a hedged preprint on "backup over-trust". 17 items rewritten as scenarios or calculations (0 validator warnings). New: 9 resources (3 NCSC, CISA, EDPB report, a CC BY practice guide, IHK leaflet, a German TIB video, one preprint), knowledge note, human-review entry.
