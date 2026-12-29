@@ -2,29 +2,71 @@
 id: backup-recovery-advanced
 competency: backup-recovery
 level: advanced
-title: "Disaster Recovery: Geschäftsauswirkungen, unveränderliche und Offline-Kopien, Runbooks, Übungen und Aufbewahrung nach DSGVO"
+title: "Disaster Recovery: Geschäftsauswirkung und Abhängigkeiten, Runbooks, Sicherungen gegen Ransomware verteidigen, Übungen, Sicherungen und Datenschutz"
 objectives:
-  - Systeme für die Wiederherstellung nach Geschäftsauswirkung und Abhängigkeiten priorisieren.
-  - Einen Disaster-Recovery-Plan mit dokumentierten Runbooks erstellen.
-  - Sicherungen mit unveränderlichen, Offline- oder getrennten Kopien gegen Ransomware schützen.
-  - Wiederherstellungsübungen planen und auswerten.
-  - Datenschutzaspekte der Aufbewahrung von Sicherungen in der EU und in Deutschland berücksichtigen.
+  - Die Wiederherstellung nach Geschäftsauswirkung und Abhängigkeiten priorisieren.
+  - Einen DR-Plan und Runbooks schreiben, denen andere folgen können.
+  - Sicherungen mit mehreren Schichten gegen Ransomware verteidigen und vor dem Zurückspielen prüfen.
+  - Wiederherstellungsübungen planen und gegen den RTO bewerten.
+  - Aufbewahrung und Löschung in Sicherungen mit Dokumentation und den richtigen Fachleuten behandeln (EU/Deutschland).
 minutes: 35
 resources:
-  - wikipedia-de-disaster-recovery
   - wikipedia-disaster-recovery
+  - wikipedia-de-disaster-recovery
   - wikipedia-recovery-point-objective
-  - bsi-it-grundschutz
+  - bsi-con-3-backup-concept
+  - ncsc-ransomware-resistant-backups-on-premises
+  - ncsc-mitigating-malware-ransomware
+  - cisa-stopransomware-guide
+  - edpb-2025-cef-right-to-erasure-report
+  - chiu-2026-ransomware-recovery-manufacturing
+  - eurlex-gdpr-regulation-2016-679
 status: ai-draft
 sources:
-  - title: "Disaster Recovery"
-    author: Wikipedia contributors
-    url: https://de.wikipedia.org/wiki/Disaster_Recovery
+  - title: "Principles for ransomware-resistant on-premises backups"
+    author: "NCSC (UK)"
+    url: https://www.ncsc.gov.uk/collection/ransomware-resistant-backups/principles-for-ransomware-resistant-on-premises-backups
+    license: free-access
+    licenseUrl: https://www.ncsc.gov.uk/section/about-this-website/terms-conditions
+    usage: cited
+  - title: "Mitigating malware and ransomware attacks"
+    author: "NCSC (UK)"
+    url: https://www.ncsc.gov.uk/guidance/mitigating-malware-and-ransomware-attacks
+    license: free-access
+    licenseUrl: https://www.ncsc.gov.uk/section/about-this-website/terms-conditions
+    usage: cited
+  - title: "#StopRansomware Guide"
+    author: "CISA and partners (US)"
+    url: https://www.cisa.gov/stopransomware/ransomware-guide
+    license: free-access
+    licenseUrl: https://www.cisa.gov/stopransomware/ransomware-guide
+    usage: cited
+  - title: "2025 Coordinated Enforcement Action: Implementation of the right to erasure by controllers"
+    author: "EDPB"
+    url: https://www.edpb.europa.eu/system/files/2026-02/edpb_cef-report_2025_right-to-erasure_en.pdf
+    license: free-access
+    licenseUrl: https://www.edpb.europa.eu/system/files/2026-02/edpb_cef-report_2025_right-to-erasure_en.pdf
+    usage: cited
+  - title: "Regulation (EU) 2016/679 (General Data Protection Regulation)"
+    author: "European Union"
+    url: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679
+    license: free-access
+    licenseUrl: https://eur-lex.europa.eu/content/legal-notice/legal-notice.html
+    usage: cited
+  - title: "From Backup Restoration to Minimum Viable Factory Recovery"
+    author: "Chiu (arXiv preprint)"
+    url: https://arxiv.org/pdf/2605.16167.pdf
+    license: free-access
+    licenseUrl: https://arxiv.org/pdf/2605.16167.pdf
+    usage: cited
+  - title: "Disaster recovery"
+    author: "Wikipedia contributors"
+    url: https://en.wikipedia.org/wiki/Disaster_recovery
     license: CC-BY-SA-4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
     usage: cited
   - title: "Recovery point objective"
-    author: Wikipedia contributors
+    author: "Wikipedia contributors"
     url: https://en.wikipedia.org/wiki/Recovery_point_objective
     license: CC-BY-SA-4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
@@ -33,43 +75,40 @@ sources:
 
 ## Warum das wichtig ist
 
-Eine einzelne Datei wiederherzustellen ist Routine. Eine ganze Organisation nach einem Brand, einem Ausfall des Speichersystems oder einem Ransomware-Angriff wiederherzustellen, ist eine andere Aufgabe: Viele Systeme sind gleichzeitig aus, die Menschen stehen unter Druck, und die Reihenfolge der Wiederherstellung ist entscheidend. **Disaster Recovery (DR)** ist die Vorbereitung genau auf diese Lage: Entscheidungen, Dokumente und getestete Abläufe, die vor dem Ernstfall entstehen.
+Eine einzelne Datei wiederherzustellen ist Routine. Eine Organisation nach einem Brand, einem Speicherausfall oder einem Ransomware-Angriff wiederherzustellen, ist eine andere Aufgabe: Viele Systeme sind gleichzeitig down, die Menschen stehen unter Druck, und die Reihenfolge zählt. **Disaster Recovery (DR)** ist die Vorbereitung, die vorher geschieht: Entscheidungen, Dokumente und erprobte Verfahren.
 
 ## Nach Geschäftsauswirkung priorisieren
 
-Du kannst nicht alles gleichzeitig wiederherstellen. Beginne mit einer **Business-Impact-Analyse**: Frage für jedes System, was das Unternehmen pro Stunde oder Tag Ausfall verliert, welche Prozesse davon abhängen und welche RPO und RTO vertretbar sind. Erfasse dann die **Abhängigkeiten**: Eine Anwendung braucht vielleicht Datenbank, Verzeichnisdienst, DNS und Netzwerk, bevor sie starten kann. Die Reihenfolge der Wiederherstellung folgt diesen Abhängigkeiten und der geschäftlichen Priorität, zum Beispiel zuerst Identitäten und Netzwerk, dann die wichtigsten Anwendungen. Stimme die Prioritäten mit der Leitung ab; sie sind geschäftliche, nicht nur technische Entscheidungen.
+Du kannst nicht alles gleichzeitig wiederherstellen. Frage für jedes System, was eine Stunde oder ein Tag Ausfall das Unternehmen kostet, welche Prozesse davon abhängen und welche RPO und RTO akzeptabel sind (eine Business-Impact-Analyse). Erfasse dann die **Abhängigkeiten**: Eine Anwendung braucht womöglich Datenbank, Verzeichnisdienst, DNS und Netz, bevor sie starten kann. Die Reihenfolge folgt Abhängigkeiten und Geschäftspriorität, zum Beispiel zuerst Netz und Identität, dann die Datenbanken, dann die wichtigsten Anwendungen (gängige Praxis, mit der Leitung abgestimmt).
 
-## Der Disaster-Recovery-Plan und Runbooks
+## Der DR-Plan und Runbooks
 
-Ein DR-Plan legt Geltungsbereich, Rollen, Kontakte, Kriterien für die Ausrufung eines Notfalls, Wiederherstellungsprioritäten und Kommunikation fest. **Runbooks** sind die Schritt-für-Schritt-Anleitungen für einzelne Systeme: wo die Sicherungen liegen, wie man darankommt, in welcher Reihenfolge wiederhergestellt wird, wie der Erfolg geprüft wird und wer abnimmt. Schreibe sie so, dass jemand, der das System nicht aufgebaut hat, ihnen folgen kann, und bewahre Kopien, auch der Kontaktlisten, dort auf, wo du sie erreichst, wenn die Hauptsysteme ausgefallen sind. Aktualisiere sie nach Änderungen und nach jeder Übung.
+Ein DR-Plan nennt Geltungsbereich, Rollen, Kontakte, die Kriterien für die Ausrufung des Katastrophenfalls, Prioritäten und Kommunikation. **Runbooks** sind Schritt-für-Schritt-Anleitungen je System: wo die Sicherungen liegen, in welcher Reihenfolge wiederhergestellt wird, wie der Erfolg geprüft wird und wer freigibt. Schreibe sie so, dass jemand, der das System nicht gebaut hat, ihnen folgen kann, und halte Kopien dort bereit, wo du sie erreichst, wenn die Hauptsysteme ausgefallen sind.
 
-## Ransomware und Sicherungen
+## Ransomware: die Sicherungen verteidigen
 
-Angreifende, die Produktivdaten verschlüsseln, versuchen oft auch, Sicherungen zu finden und zu zerstören. Schütze sie mit mehreren Schichten:
+Angreifende, die Produktivdaten verschlüsseln, versuchen oft auch, Sicherungen zu finden und zu zerstören (CISA). Die NCSC-Prinzipien liefern eine Checkliste: die Sicherungslösung isolieren, aktuell halten, Sicherungen widerstandsfähig gegen zerstörerische Aktionen machen (einmal beschreibbarer Speicher), frühere Versionen auch dann wiederherstellbar halten, wenn spätere beschädigt sind, Schlüssel verwalten und bei bedeutenden Änderungen oder privilegierten Aktionen alarmieren. Nutze getrennte Zugangsdaten für die Sicherung.
 
-- **Offline-Kopien** oder physisch getrennte Kopien, die nicht dauerhaft aus dem Netz erreichbar sind.
-- **Unveränderliche Kopien**, die für einen festgelegten Zeitraum nicht geändert oder gelöscht werden können, auch nicht von Administrierenden.
-- **Getrennte Zugangsdaten** für das Sicherungssystem, mit starker Authentifizierung und ohne gemeinsam genutzte Admin-Konten.
-- **Überwachung** auf ungewöhnliche Löschungen oder Änderungen an Sicherungsjobs.
+Unveränderlicher Speicher ist nützlich, aber kein Allheilmittel: CISA rät zur Vorsicht, weil er manche Compliance-Anforderungen nicht erfüllt und eine Fehlkonfiguration teuer werden kann. Cloud-Unveränderlichkeit ist zudem nicht dasselbe wie offline, halte also auch eine getrennte Kopie vor. Vor dem Zurückspielen rät das NCSC, Sicherungen auf Schadsoftware zu prüfen, und Ursache und Zugang der Angreifenden sollten verstanden und geschlossen sein (gängige Praxis); sonst spielst du das Problem zurück.
 
-Bevor du nach einem Angriff wiederherstellst, stelle sicher, dass die Ursache verstanden ist und die Angreifenden draußen sind; sonst können wiederhergestellte Systeme erneut verschlüsselt werden, oder eine Sicherung enthält die Schadsoftware bereits.
+**Übervertrauen in Sicherungen.** Ein Preprint von 2026, ein Multivocal-Review zur Ransomware-Wiederherstellung in der Fertigung, nennt "backup over-trust" als einen von neun Fehlermodi und argumentiert, das Ziel sei, die Produktionsfähigkeit wiederherzustellen, nicht nur Sicherungen. Nur ein Teil des Papers wurde gelesen, es betrifft Fabriken und ist ein Preprint: Nimm es als Anstoß, ganze Wiederherstellungen zu testen, nicht als gemessenen Beleg für Büros.
 
 ## Übungen
 
-Ein Plan, der nie geübt wurde, ist ungetestet. Führe Übungen unterschiedlicher Tiefe durch: ein Durchgehen des Plans am Tisch, die Wiederherstellung ausgewählter Systeme in einer isolierten Umgebung und gelegentlich ein größeres Szenario. Miss die tatsächlichen Wiederherstellungszeiten gegen die RTO, halte fest, was in den Runbooks fehlte, und verfolge die Verbesserungen.
+Ein Plan, der nie geübt wurde, ist ungetestet. Führe Übungen unterschiedlicher Tiefe durch: einen Durchgang auf dem Papier, die Wiederherstellung ausgewählter Systeme in einem isolierten Netz, gelegentlich ein größeres Szenario. Miss die Wiederherstellungszeiten gegen die RTO, notiere, was den Runbooks fehlte, und verfolge die Verbesserungen.
 
-## Aufbewahrung und Datenschutz (EU/Deutschland)
+## Sicherungen und Datenschutz (EU/Deutschland)
 
-Sicherungen enthalten oft personenbezogene Daten. In der EU gilt die DSGVO mit Grundsätzen wie Speicherbegrenzung und Sicherheit der Verarbeitung. Allgemein heißt das: Lege fest und dokumentiere, wie lange Sicherungen aufbewahrt werden, bewahre sie nicht länger als nötig auf, schütze sie mit angemessenen technischen Maßnahmen wie Verschlüsselung und Zugriffskontrolle und überlege, wie mit einem Löschverlangen umgegangen wird, wenn die Daten noch in älteren Sicherungen liegen. Die Einzelheiten hängen von deiner Situation ab, beziehe daher die Datenschutzbeauftragten oder Rechtsberatung ein; diese Einheit bietet Orientierung, keine Rechtsberatung.
+Sicherungen enthalten oft personenbezogene Daten, die DSGVO gilt also. Art. 32 Abs. 1 Buchst. c nennt die Fähigkeit, die Verfügbarkeit der personenbezogenen Daten und den Zugang zu ihnen nach einem Zwischenfall rasch wiederherzustellen, als eine der zu erwägenden Maßnahmen, was getestete Sicherungen stützt. Art. 5 Abs. 1 Buchst. e begrenzt die Speicherung, und Art. 17 gibt ein Recht auf Löschung. Wie beides bei Sicherungen zusammenkommt, ist nicht geklärt: Der EDSA stellte in seinem Bericht 2026 zum Recht auf Löschung uneinheitliche Praktiken und Schwierigkeiten bei Aufbewahrungsfristen und Löschung in Sicherungen fest und sagte, er könne weitere Leitlinien erwägen. Also: Lege die Aufbewahrung von Sicherungen fest und dokumentiere sie, schütze Sicherungen durch Verschlüsselung und Zugriffskontrolle, protokolliere Löschanträge, damit sie nach einer Wiederherstellung erneut angewendet werden können (gängige Praxis), und beziehe die Datenschutzbeauftragten ein. Das ist Orientierung, keine Rechtsberatung.
 
 ## Praxisbeispiel
 
-Ein Unternehmen betreibt ein ERP-System, einen Dateiserver, einen E-Mail-Dienst und einen Webshop. Die Auswirkungsanalyse zeigt: Webshop und ERP sind am wichtigsten, beide hängen aber von der Datenbankplattform, dem Verzeichnisdienst und dem Netzwerk ab. Der DR-Plan stellt daher zuerst Netzwerk und Verzeichnisdienst wieder her, dann die Datenbank, dann ERP und Shop, dann den Dateiserver. Dir fällt auf, dass die einzige Sicherungskopie des Verzeichnisdienstes auf demselben Speicher liegt wie seine Produktivdaten; du ergänzt eine Offline-Kopie und eine unveränderliche Kopie des Sicherungsarchivs. In der ersten Übung stellst du Verzeichnisdienst und ERP-Datenbank in einem isolierten Netz wieder her. Es dauert länger als das Ziel, und ein Schritt im Runbook verweist auf ein Passwort, das niemand findet. Du behebst beides und hältst es als Feststellungen fest.
+Ein Unternehmen betreibt ERP, Dateiserver, E-Mail und Webshop. Die Auswirkungsanalyse stuft Shop und ERP am höchsten ein, aber beide brauchen die Datenbankplattform, das Verzeichnis und das Netz. Der Plan stellt zuerst Netz und Verzeichnis wieder her, dann die Datenbank, dann ERP und Shop, dann den Dateiserver. Du findest die einzige Sicherung des Verzeichnisses auf demselben Speicher wie die Produktion, also ergänzt du eine Offline- und eine unveränderliche Kopie und getrennte Zugangsdaten für die Sicherung. In der ersten Übung dauert die Wiederherstellung länger als das Ziel, und ein Runbook-Schritt verweist auf ein Passwort, das niemand findet. Du behebst beides und protokollierst es.
 
-## Wichtigste Erkenntnisse
+## Kernpunkte
 
-- Die Reihenfolge der Wiederherstellung folgt Geschäftsauswirkung und technischen Abhängigkeiten.
-- Ein DR-Plan und Runbooks ermöglichen die Wiederherstellung auch für Personen, die das System nicht aufgebaut haben.
-- Unveränderliche, Offline- und getrennte Sicherungen schützen vor Angriffen auf die Sicherungen selbst.
-- Regelmäßig üben, gegen das RTO messen und die Feststellungen beheben.
-- Aufbewahrung von Sicherungen ist auch ein Datenschutzthema; dokumentiere sie und beziehe Fachleute ein.
+- Die Wiederherstellungsreihenfolge folgt Geschäftsauswirkung und Abhängigkeiten.
+- Runbooks machen Wiederherstellung auch für Personen möglich, die das System nicht gebaut haben.
+- Offline-, unveränderliche und getrennte Sicherungen schützen gegen Angreifende; keine allein genügt.
+- Sicherungen nach einem Angriff vor dem Zurückspielen prüfen.
+- Aufbewahrung und Löschung bei Sicherungen sind offene Datenschutzfragen: dokumentieren und Fachleute einbeziehen.

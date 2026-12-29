@@ -2,29 +2,71 @@
 id: backup-recovery-advanced
 competency: backup-recovery
 level: advanced
-title: "Disaster recovery: business impact, immutable and offline copies, runbooks, exercises and retention under GDPR"
+title: "Disaster recovery: business impact and dependencies, runbooks, defending backups against ransomware, exercises, backups and data protection"
 objectives:
-  - Prioritise systems for recovery by business impact and dependencies.
-  - Write a disaster recovery plan with documented runbooks.
-  - Protect backups against ransomware with immutable, offline or separated copies.
-  - Plan and evaluate recovery exercises.
-  - Consider data protection aspects of backup retention in the EU and Germany.
+  - Prioritise recovery by business impact and dependencies.
+  - Write a DR plan and runbooks that others can follow.
+  - Defend backups against ransomware with several layers and verify them before restoring.
+  - Plan and evaluate recovery exercises against the RTO.
+  - Handle retention and erasure in backups with documentation and the right experts (EU/Germany).
 minutes: 35
 resources:
   - wikipedia-disaster-recovery
-  - wikipedia-recovery-point-objective
   - wikipedia-de-disaster-recovery
-  - bsi-it-grundschutz
+  - wikipedia-recovery-point-objective
+  - bsi-con-3-backup-concept
+  - ncsc-ransomware-resistant-backups-on-premises
+  - ncsc-mitigating-malware-ransomware
+  - cisa-stopransomware-guide
+  - edpb-2025-cef-right-to-erasure-report
+  - chiu-2026-ransomware-recovery-manufacturing
+  - eurlex-gdpr-regulation-2016-679
 status: ai-draft
 sources:
+  - title: "Principles for ransomware-resistant on-premises backups"
+    author: "NCSC (UK)"
+    url: https://www.ncsc.gov.uk/collection/ransomware-resistant-backups/principles-for-ransomware-resistant-on-premises-backups
+    license: free-access
+    licenseUrl: https://www.ncsc.gov.uk/section/about-this-website/terms-conditions
+    usage: cited
+  - title: "Mitigating malware and ransomware attacks"
+    author: "NCSC (UK)"
+    url: https://www.ncsc.gov.uk/guidance/mitigating-malware-and-ransomware-attacks
+    license: free-access
+    licenseUrl: https://www.ncsc.gov.uk/section/about-this-website/terms-conditions
+    usage: cited
+  - title: "#StopRansomware Guide"
+    author: "CISA and partners (US)"
+    url: https://www.cisa.gov/stopransomware/ransomware-guide
+    license: free-access
+    licenseUrl: https://www.cisa.gov/stopransomware/ransomware-guide
+    usage: cited
+  - title: "2025 Coordinated Enforcement Action: Implementation of the right to erasure by controllers"
+    author: "EDPB"
+    url: https://www.edpb.europa.eu/system/files/2026-02/edpb_cef-report_2025_right-to-erasure_en.pdf
+    license: free-access
+    licenseUrl: https://www.edpb.europa.eu/system/files/2026-02/edpb_cef-report_2025_right-to-erasure_en.pdf
+    usage: cited
+  - title: "Regulation (EU) 2016/679 (General Data Protection Regulation)"
+    author: "European Union"
+    url: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679
+    license: free-access
+    licenseUrl: https://eur-lex.europa.eu/content/legal-notice/legal-notice.html
+    usage: cited
+  - title: "From Backup Restoration to Minimum Viable Factory Recovery"
+    author: "Chiu (arXiv preprint)"
+    url: https://arxiv.org/pdf/2605.16167.pdf
+    license: free-access
+    licenseUrl: https://arxiv.org/pdf/2605.16167.pdf
+    usage: cited
   - title: "Disaster recovery"
-    author: Wikipedia contributors
+    author: "Wikipedia contributors"
     url: https://en.wikipedia.org/wiki/Disaster_recovery
     license: CC-BY-SA-4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
     usage: cited
   - title: "Recovery point objective"
-    author: Wikipedia contributors
+    author: "Wikipedia contributors"
     url: https://en.wikipedia.org/wiki/Recovery_point_objective
     license: CC-BY-SA-4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
@@ -33,43 +75,40 @@ sources:
 
 ## Why this matters
 
-Restoring one file is routine. Restoring a whole organisation after a fire, a failed storage system or a ransomware attack is a different task: many systems are down at once, people are under pressure, and the order of recovery matters. **Disaster recovery (DR)** is the preparation for exactly that situation: decisions, documents and tested procedures made before the disaster.
+Restoring one file is routine. Restoring an organisation after a fire, a failed storage system or a ransomware attack is a different task: many systems are down at once, people are under pressure and the order of recovery matters. **Disaster recovery (DR)** is the preparation made before it happens: decisions, documents and tested procedures.
 
 ## Prioritise by business impact
 
-You cannot restore everything at the same moment. Start with a **business impact analysis**: for each system, ask what the business loses per hour or day of outage, which processes depend on it, and what the acceptable RPO and RTO are. Then map **dependencies**: an application may need a database, directory service, DNS and network before it can start. The recovery order follows these dependencies and the business priority, for example identity and network first, then the applications that matter most. Agree the priorities with management; they are business decisions, not only technical ones.
+You cannot restore everything at once. For each system ask what an hour or a day of outage costs the business, which processes depend on it and what RPO and RTO are acceptable (a business impact analysis). Then map **dependencies**: an application may need a database, a directory service, DNS and the network before it can start. The order follows dependencies and business priority, for example network and identity first, then the databases, then the applications that matter most (common practice, agreed with management).
 
-## The disaster recovery plan and runbooks
+## The DR plan and runbooks
 
-A DR plan states scope, roles, contacts, decision criteria for declaring a disaster, recovery priorities and communication. **Runbooks** are the step-by-step procedures for individual systems: where the backups are, how to reach them, in what order to restore, how to verify success, and who signs off. Write them so that someone who did not build the system could follow them, and keep copies where you can reach them when the main systems are down, including contact lists. Update them after changes and after every exercise.
+A DR plan states scope, roles, contacts, the criteria for declaring a disaster, priorities and communication. **Runbooks** are step-by-step procedures per system: where the backups are, in what order to restore, how to verify success, who signs off. Write them so that someone who did not build the system can follow them, and keep copies where you can reach them when the main systems are down.
 
-## Ransomware and backups
+## Ransomware: defending the backups
 
-Attackers who encrypt production data often also try to find and destroy backups. Protect them with several layers:
+Attackers who encrypt production data often try to find and destroy backups too (CISA). The NCSC principles give a checklist: isolate the backup solution, keep it updated, make backups resilient to destructive actions (write-once storage), keep earlier versions restorable even if later ones are corrupted, manage keys, and raise alerts on significant changes or privileged actions. Use separate backup credentials.
 
-- **Offline or air-gapped copies** that are not permanently reachable from the network.
-- **Immutable copies** that cannot be changed or deleted for a set period, even by administrators.
-- **Separated credentials** for the backup system, with strong authentication and no shared admin accounts.
-- **Monitoring** for unusual deletions or changes to backup jobs.
+Immutable storage is useful but no cure-all: CISA advises using it with caution, because it may not meet some compliance requirements and a misconfiguration can be costly. Cloud immutability is also not the same as offline, so keep a disconnected copy as well. Before restoring, the NCSC says to scan backups for malware, and the cause and the attackers' access should be understood and closed (common practice); otherwise you restore the problem.
 
-Before restoring after an attack, make sure the cause is understood and the attackers are out; otherwise restored systems can be encrypted again, or a backup may already contain the malware.
+**Backup over-trust.** A 2026 preprint, a multivocal review of ransomware recovery in manufacturing, names "backup over-trust" as one of nine failure modes and argues that the goal is to restore production capability, not only to restore backups. Only part of the paper was read, it concerns factories, and it is a preprint: use it as a prompt to test whole recoveries, not as measured evidence for offices.
 
 ## Exercises
 
-A plan that has never been practised is untested. Run exercises of different depth: a walkthrough of the plan on paper, a restore of selected systems into an isolated environment, and occasionally a larger scenario. Measure actual recovery times against the RTOs, note what was missing from the runbooks, and track the improvements.
+A plan that has never been practised is untested. Run exercises of different depth: a walk-through, a restore of selected systems into an isolated network, occasionally a larger scenario. Measure recovery times against the RTOs, note what the runbooks lacked and track the fixes.
 
-## Retention and data protection (EU/Germany)
+## Backups and data protection (EU/Germany)
 
-Backups often contain personal data. In the EU the GDPR applies, with principles such as storage limitation and security of processing. In general terms this means: define and document how long backups are kept, do not keep them longer than needed, protect them with appropriate technical measures such as encryption and access control, and consider how a deletion request is handled when the data still exists in older backups. The details depend on your situation, so involve the data protection officer or legal advisers; this unit gives orientation, not legal advice.
+Backups often hold personal data, so the GDPR applies. Art. 32(1)(c) lists the ability to restore the availability of and access to personal data in a timely manner after an incident as one of the measures to consider, which supports tested backups. Art. 5(1)(e) limits storage, and Art. 17 gives a right to erasure. How these meet in backups is not settled: in its 2026 report on the right to erasure, the EDPB noted inconsistent practices and difficulties with retention periods and deletion in backups, and said it may consider further guidance. So: define and document the backup retention, protect backups with encryption and access control, log erasure requests so that they can be applied again after a restore (common practice), and involve the data protection officer. This is orientation, not legal advice.
 
 ## Worked example
 
-A company has an ERP system, a file server, an e-mail service and a web shop. The impact analysis shows that the web shop and ERP matter most, but both depend on the database platform, the directory service and the network. The DR plan therefore restores network and directory first, then the database, then the ERP and shop, then the file server. You find that the only backup copy of the directory service is on the same storage as its production data, so you add an offline copy and an immutable copy of the backup repository. In the first exercise you restore the directory and the ERP database in an isolated network. The restore takes longer than the target, and one runbook step refers to a password that nobody can find. You fix both and log them as findings.
+A company runs ERP, a file server, e-mail and a web shop. The impact analysis ranks the shop and ERP highest, but both need the database platform, the directory and the network. The plan restores network and directory first, then the database, then ERP and shop, then the file server. You find the only backup of the directory on the same storage as production, so you add an offline and an immutable copy and separate backup credentials. In the first exercise the restore takes longer than the target, and one runbook step refers to a password nobody can find. You fix both and log them.
 
 ## Key takeaways
 
-- Recovery order follows business impact and technical dependencies.
-- A DR plan and runbooks make recovery possible for people who did not build the system.
-- Immutable, offline and separated backups defend against attackers who target backups.
-- Exercise regularly, measure against the RTO, and fix the findings.
-- Backup retention is also a data protection topic; document it and involve the experts.
+- Recovery order follows business impact and dependencies.
+- Runbooks make recovery possible for people who did not build the system.
+- Offline, immutable and separated backups defend against attackers; none alone is enough.
+- Scan and verify backups before restoring after an attack.
+- Backup retention and erasure are open data protection questions: document and involve the experts.

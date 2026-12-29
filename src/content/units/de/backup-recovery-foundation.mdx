@@ -5,27 +5,48 @@ level: foundation
 title: "Warum wir sichern: Sicherungsarten, die 3-2-1-Idee, was gesichert wird und warum erst die Wiederherstellung zählt"
 objectives:
   - Erklären, warum Datensicherungen nötig sind, und typische Ursachen für Datenverlust nennen.
-  - Vollsicherung, inkrementelle und differenzielle Sicherung unterscheiden.
-  - Die 3-2-1-Idee für das Aufbewahren von Kopien beschreiben.
+  - Voll-, inkrementelle und differenzielle Sicherung unterscheiden und die für eine Wiederherstellung nötigen Sätze zählen.
+  - Die 3-2-1-Idee und ihre Grenze gegen Ransomware beschreiben.
   - Entscheiden, was gesichert werden muss und was nicht.
   - Erklären, warum RAID keine Datensicherung ist und warum erst eine erfolgreiche Wiederherstellung beweist, dass eine Sicherung funktioniert.
 minutes: 25
 resources:
   - wikipedia-de-datensicherung
+  - ihk-muenchen-merkblatt-datensicherung
+  - tib-video-datenspeicherung-sicher-ist-sicher
   - wikipedia-de-raid
   - wikipedia-backup
   - wikipedia-raid
+  - ncsc-offline-backups-online-world
 status: ai-draft
 sources:
-  - title: "Datensicherung"
-    author: Wikipedia contributors
-    url: https://de.wikipedia.org/wiki/Datensicherung
+  - title: "Offline backups in an online world"
+    author: "NCSC (UK)"
+    url: https://www.ncsc.gov.uk/blog-post/offline-backups-in-an-online-world
+    license: free-access
+    licenseUrl: https://www.ncsc.gov.uk/section/about-this-website/terms-conditions
+    usage: cited
+  - title: "Mitigating malware and ransomware attacks"
+    author: "NCSC (UK)"
+    url: https://www.ncsc.gov.uk/guidance/mitigating-malware-and-ransomware-attacks
+    license: free-access
+    licenseUrl: https://www.ncsc.gov.uk/section/about-this-website/terms-conditions
+    usage: cited
+  - title: "Datensicherung: Grundsätzliches zum Sichern von Daten"
+    author: "IHK für München und Oberbayern"
+    url: https://www.ihk-muenchen.de/ihk/Digitalisierung/IT-Sicherheit/IHK-Muenchen-Merkblatt_Datensicherung-20210419.pdf
+    license: free-access
+    licenseUrl: https://www.ihk-muenchen.de/ihk/Digitalisierung/IT-Sicherheit/IHK-Muenchen-Merkblatt_Datensicherung-20210419.pdf
+    usage: cited
+  - title: "Backup"
+    author: "Wikipedia contributors"
+    url: https://en.wikipedia.org/wiki/Backup
     license: CC-BY-SA-4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
     usage: cited
   - title: "RAID"
-    author: Wikipedia contributors
-    url: https://de.wikipedia.org/wiki/RAID
+    author: "Wikipedia contributors"
+    url: https://en.wikipedia.org/wiki/RAID
     license: CC-BY-SA-4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
     usage: cited
@@ -33,48 +54,48 @@ sources:
 
 ## Warum das wichtig ist
 
-Jeden Tag gehen Daten verloren: Ein Laptop fällt herunter, eine Festplatte fällt aus, jemand löscht den falschen Ordner, ein Update geht schief oder Schadsoftware verschlüsselt Dateien. Eine **Datensicherung** (Backup) ist eine zusätzliche, getrennt aufbewahrte Kopie von Daten, mit der du sie nach einem solchen Ereignis **wiederherstellen** kannst. Ohne funktionierende Sicherung kann ein einzelner Vorfall Tage an Arbeit oder nicht wiederherstellbare Daten kosten.
+Daten gehen täglich verloren: Ein Laptop fällt herunter, eine Platte fällt aus, jemand löscht den falschen Ordner, ein Update geht schief, oder Schadsoftware verschlüsselt Dateien. Eine **Datensicherung** ist eine zusätzliche, getrennt aufbewahrte Kopie der Daten, damit sie nach einem solchen Ereignis **wiederhergestellt** werden können. Ohne funktionierende Sicherung kann ein einziger Vorfall Tage an Arbeit kosten oder Daten, die sich nie wieder erzeugen lassen.
 
 ## Typische Ursachen für Datenverlust
 
 - Hardwaredefekt, Diebstahl oder Verlust eines Geräts.
 - Menschliche Fehler, etwa versehentliches Löschen oder Überschreiben.
-- Softwarefehler und missglückte Updates.
+- Softwarefehler und fehlgeschlagene Updates.
 - Schadsoftware, auch Ransomware, die Dateien verschlüsselt.
 - Brand, Wasserschaden oder Stromprobleme am Standort.
 
 ## Sicherungsarten
 
-- **Vollsicherung:** kopiert alles, was ausgewählt ist. Die Wiederherstellung ist einfach, aber Zeit- und Platzbedarf sind am größten.
-- **Inkrementelle Sicherung:** kopiert nur, was sich seit der letzten Sicherung beliebiger Art geändert hat. Schnell und klein, aber für die Wiederherstellung brauchst du die letzte Vollsicherung plus alle inkrementellen Sicherungen danach.
-- **Differenzielle Sicherung:** kopiert, was sich seit der letzten Vollsicherung geändert hat. Sie wächst mit der Zeit, aber für die Wiederherstellung genügen die letzte Vollsicherung und die neueste differenzielle Sicherung.
+- **Vollsicherung:** kopiert alles, was ausgewählt ist. Einfach wiederherzustellen, braucht aber am meisten Zeit und Platz.
+- **Inkrementelle Sicherung:** kopiert nur, was sich seit der letzten Sicherung jeder Art geändert hat. Schnell und klein, aber eine Wiederherstellung braucht die letzte Vollsicherung plus jede inkrementelle danach.
+- **Differenzielle Sicherung:** kopiert, was sich seit der letzten Vollsicherung geändert hat. Sie wächst mit der Zeit, aber eine Wiederherstellung braucht nur die letzte Vollsicherung plus die neueste differenzielle.
 
-Oft werden sie kombiniert, zum Beispiel einmal pro Woche eine Vollsicherung und dazwischen inkrementelle Sicherungen.
+Bei einer Vollsicherung am Sonntag und inkrementellen von Montag bis Samstag braucht die Wiederherstellung des Samstagsstands sieben Sicherungssätze. Mit differenziellen sind es zwei.
 
 ## Die 3-2-1-Idee
 
-Eine weit verbreitete Faustregel: **drei** Kopien deiner Daten, auf **zwei** verschiedenen Arten von Speichermedien, davon **eine** Kopie an einem anderen Ort (extern). Die Idee: Kein einzelnes Ereignis, etwa ein Brand, ein Plattendefekt oder ein Fehler, soll alle Kopien zerstören können.
+Eine weit verbreitete Faustregel, die das britische NCSC so formuliert: mindestens **drei** Kopien auf **zwei** Geräten, davon **eine** an einem anderen Ort. Kein einzelnes Ereignis, etwa ein Brand, ein Plattenausfall oder ein Fehler, soll alle Kopien zerstören. Bewahre Sicherungsmedien getrennt von den Originalen auf, wie es das Merkblatt der IHK München empfiehlt. Das NCSC weist selbst darauf hin, dass 3-2-1 nicht verlangt, dass eine Kopie offline ist: Ransomware, die eine verbundene Sicherung erreicht, kann auch sie verschlüsseln, deshalb sollte mindestens eine Kopie getrennt oder anderweitig geschützt sein (siehe die Einheit auf Fortgeschrittenen-Niveau).
 
-## Was wird gesichert?
+## Was gesichert wird
 
-Sichere, was schwer oder gar nicht neu zu erstellen ist: Dokumente, Datenbanken, Konfigurationsdateien, Postfächer und Daten auf Dateiservern. Programme, die sich neu installieren lassen, und temporäre Dateien sind meist weniger wichtig. Wenn du unsicher bist, frag die Datenverantwortlichen, ohne was das Unternehmen nicht arbeiten kann. Vergiss nicht Daten, die nur auf Laptops oder im "Downloads"-Ordner liegen.
+Sichere, was schwer oder gar nicht neu zu erzeugen ist: Dokumente, Datenbanken, Konfigurationsdateien, Postfächer und Daten auf Dateiservern. Programme, die sich neu installieren lassen, und temporäre Dateien sind weniger wichtig. Wenn du unsicher bist, frag die Datenverantwortlichen, ohne was das Unternehmen nicht arbeiten kann. Vergiss nicht Daten, die nur auf Laptops oder im "Downloads"-Ordner liegen.
 
 ## RAID ist keine Datensicherung
 
-**RAID** fasst mehrere Festplatten zusammen, damit das System weiterläuft, wenn eine Platte ausfällt. Das hilft nur bei Hardwaredefekten. Wird eine Datei gelöscht, überschrieben oder von Schadsoftware verschlüsselt, macht RAID das auf allen Platten brav mit. Eine Sicherung ist eine getrennte, ältere Kopie; RAID dient der Verfügbarkeit, nicht dem Schutz vor Fehlern oder Angriffen.
+**RAID** fasst mehrere Platten zusammen, damit das System bei einem Plattenausfall weiterläuft. Das hilft nur bei Hardwaredefekten. Wird eine Datei gelöscht, überschrieben oder von Schadsoftware verschlüsselt, tut RAID das auf jeder Platte. Eine Sicherung ist eine getrennte, frühere Kopie.
 
-## Eine Sicherung ohne Wiederherstellung ist nur eine Hoffnung
+## Eine Sicherung, die du nie zurückgespielt hast, ist eine Hoffnung
 
-Sicherungen können unbemerkt fehlschlagen: Der Job lief nicht, der falsche Ordner war ausgewählt, das Medium ist beschädigt. Den einzigen echten Beweis liefert eine **Wiederherstellung**: Hol eine Datei oder ein System aus der Sicherung zurück und prüfe, ob es sich öffnen lässt und vollständig ist.
+Sicherungen können unbemerkt scheitern: Der Job lief nicht, der falsche Ordner war ausgewählt, das Medium ist beschädigt. Sowohl das NCSC als auch das IHK-Merkblatt raten, Sicherungen regelmäßig zu testen. Der einzige echte Beweis ist eine **Wiederherstellung**: Hole eine Datei oder ein System zurück und prüfe, ob es sich öffnen lässt und vollständig ist.
 
 ## Praxisbeispiel
 
-Eine Kollegin überschreibt die Budget-Tabelle mit einer alten Version und merkt es erst zwei Tage später. Du prüfst den Sicherungsplan: Nachts läuft eine Sicherung, und der Dateiserver hält mehrere frühere Versionen vor. Du stellst die Version vor dem Fehler in einen separaten Ordner wieder her, lässt dir von der Kollegin bestätigen, dass es die richtige ist, und ersetzt erst dann die Datei. Du dokumentierst die Anfrage im Ticket und vermerkst auch, dass die Wiederherstellung geklappt hat, ein nützlicher Hinweis darauf, dass die Sicherung gesund ist.
+Ein Kollege überschreibt die Budget-Tabelle mit einer alten Version und merkt es zwei Tage später. Nachts läuft eine Sicherung, und der Dateiserver hält mehrere frühere Versionen vor. Du stellst die Version vor dem Fehler in einen separaten Ordner wieder her, lässt den Kollegen sie bestätigen und ersetzt erst dann die Datei. Du notierst die Anfrage im Ticket und dass die Wiederherstellung geklappt hat, ein Beleg dafür, dass die Sicherung gesund ist.
 
-## Wichtigste Erkenntnisse
+## Kernpunkte
 
-- Eine Sicherung ist eine getrennte Kopie, mit der sich Daten nach Verlust, Fehler oder Angriff wiederherstellen lassen.
-- Voll, inkrementell und differenziell tauschen Zeit und Platz gegen Aufwand bei der Wiederherstellung.
-- 3-2-1: drei Kopien, zwei Medienarten, eine extern.
-- RAID hält ein System nach einem Plattenausfall am Laufen, ist aber keine Datensicherung.
+- Eine Sicherung ist eine getrennte Kopie, mit der du Daten nach Verlust, Fehler oder Angriff wiederherstellst.
+- Voll-, inkrementelle und differenzielle Sicherung wägen Tempo und Platz gegen den Wiederherstellungsaufwand ab.
+- 3-2-1: drei Kopien, zwei Geräte, eine woanders, und eine Kopie außerhalb der Reichweite von Angreifenden.
+- RAID hält ein System nach einem Plattenausfall am Laufen, ist aber keine Sicherung.
 - Nur eine erfolgreiche Wiederherstellung beweist, dass eine Sicherung funktioniert.
