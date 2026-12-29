@@ -1,290 +1,434 @@
 competency: change-asset-management
 items:
-  - id: cam-f-why
-    level: foundation
-    difficulty: 900
-    type: single
-    stem:
-      en: "Why should changes to IT systems be controlled?"
-      de: "Warum sollten Änderungen an IT-Systemen kontrolliert werden?"
-    options:
-      - en: "To reduce avoidable outages and keep a record of what was changed"
-        de: "Um vermeidbare Ausfälle zu verringern und festzuhalten, was geändert wurde"
-        correct: true
-      - en: "To make sure that changes are made only by managers, so that technical staff never touch live systems"
-        de: "Um sicherzustellen, dass nur Führungskräfte Änderungen vornehmen, sodass technisches Personal nie an Livesystemen arbeitet"
-        correct: false
-      - en: "To give the requester sole authority over every change, because they know best what they need"
-        de: "Um der anfragenden Person die alleinige Entscheidung über jede Änderung zu geben, weil sie am besten weiß, was sie braucht"
-        correct: false
-      - en: "To avoid having to test anything, since an approved change is considered safe by definition"
-        de: "Um nichts testen zu müssen, da eine genehmigte Änderung per Definition als sicher gilt"
-        correct: false
-    explanation:
-      en: "Control means changes are reviewed, planned and recorded, which prevents many outages and makes troubleshooting faster."
-      de: "Kontrolle bedeutet, dass Änderungen geprüft, geplant und dokumentiert werden; das verhindert viele Ausfälle und beschleunigt die Fehlersuche."
-    source: https://en.wikipedia.org/wiki/Change_management_(ITSM)
-  - id: cam-f-flow
-    level: foundation
-    difficulty: 950
-    type: single
-    stem:
-      en: "Which order describes the basic change flow?"
-      de: "Welche Reihenfolge beschreibt den grundlegenden Change-Ablauf?"
-    options:
-      - en: "Request, approve, implement, review"
-        de: "Antrag, Freigabe, Umsetzung, Nachbetrachtung"
-        correct: true
-      - en: "Implement, request, review, approve"
-        de: "Umsetzung, Antrag, Nachbetrachtung, Freigabe"
-        correct: false
-      - en: "Approve, review, request, implement"
-        de: "Freigabe, Nachbetrachtung, Antrag, Umsetzung"
-        correct: false
-      - en: "Review, implement, approve, request"
-        de: "Nachbetrachtung, Umsetzung, Freigabe, Antrag"
-        correct: false
-    explanation:
-      en: "A change is first requested, then approved, then implemented as planned and finally reviewed."
-      de: "Eine Änderung wird zuerst beantragt, dann freigegeben, danach wie geplant umgesetzt und zuletzt nachbetrachtet."
-    source: https://en.wikipedia.org/wiki/Change_management_(ITSM)
-  - id: cam-f-inventory
-    level: foundation
-    difficulty: 1000
-    type: single
-    stem:
-      en: "Which set of details belongs in a basic asset inventory record?"
-      de: "Welche Angaben gehören in einen grundlegenden Inventardatensatz?"
-    options:
-      - en: "Type and serial number, user or owner, location, status"
-        de: "Typ und Seriennummer, nutzende oder verantwortliche Person, Standort, Status"
-        correct: true
-      - en: "Only the purchase price"
-        de: "Nur der Kaufpreis"
-        correct: false
-      - en: "Only the colour of the device"
-        de: "Nur die Farbe des Geräts"
-        correct: false
-      - en: "Only the name of the supplier's sales contact"
-        de: "Nur der Name der Vertriebskontaktperson des Lieferunternehmens"
-        correct: false
-    explanation:
-      en: "A useful record says what the asset is, who has it, where it is and what state it is in."
-      de: "Ein nützlicher Datensatz sagt, was das Asset ist, wer es hat, wo es ist und in welchem Zustand es sich befindet."
-    source: https://en.wikipedia.org/wiki/IT_asset_management
-  - id: cam-f-lifecycle
-    level: foundation
-    difficulty: 1050
-    type: single
-    stem:
-      en: "What should happen to a device's record when the device is retired?"
-      de: "Was sollte mit dem Datensatz eines Geräts passieren, wenn es ausgemustert wird?"
-    options:
-      - en: "It is updated and closed with the date, after data has been wiped"
-        de: "Er wird aktualisiert und mit Datum abgeschlossen, nachdem die Daten gelöscht wurden"
-        correct: true
-      - en: "It is deleted without a trace, so that the inventory only ever lists devices that are in use today"
-        de: "Er wird spurlos gelöscht, damit das Inventar nur Geräte aufführt, die heute im Einsatz sind"
-        correct: false
-      - en: "It stays as 'in use' so that the count of devices in the inventory still looks right for the audit"
-        de: "Er bleibt auf „in Nutzung“, damit die Anzahl der Geräte im Inventar für die Prüfung weiter stimmt"
-        correct: false
-      - en: "It is handed on with the tag number to the next new device, which saves the cost of new labels"
-        de: "Er wird samt Inventarnummer an das nächste neue Gerät weitergegeben, was die Kosten neuer Etiketten spart"
-        correct: false
-    explanation:
-      en: "Retirement is a lifecycle step: wipe data, take the device out of use and close the record with the date. Tag numbers should never be reused."
-      de: "Die Ausmusterung ist ein Lebenszyklusschritt: Daten löschen, Gerät außer Betrieb nehmen und den Datensatz mit Datum abschließen. Tag-Nummern sollten nie wiederverwendet werden."
-    source: https://en.wikipedia.org/wiki/IT_asset_management
-  - id: cam-p-types
-    level: practitioner
-    difficulty: 1190
-    type: single
-    stem:
-      en: "What characterises a standard change in general terms?"
-      de: "Was kennzeichnet eine Standardänderung in allgemeinen Begriffen?"
-    options:
-      - en: "Low risk, repeatable, with a pre-agreed procedure"
-        de: "Geringes Risiko, wiederholbar, mit vorab vereinbartem Verfahren"
-        correct: true
-      - en: "It always needs a full board meeting, because even a routine change must be approved in person"
-        de: "Sie braucht immer eine volle Gremiensitzung, weil auch eine Routineänderung persönlich genehmigt werden muss"
-        correct: false
-      - en: "It is never recorded, because routine work is considered part of normal operations and not a change"
-        de: "Sie wird nie erfasst, weil Routinearbeit als normaler Betrieb und nicht als Änderung gilt"
-        correct: false
-      - en: "It is used only while a service is down, to restore operation as fast as possible with no approval"
-        de: "Sie wird nur bei ausgefallenem Service genutzt, um den Betrieb ohne Freigabe schnellstmöglich wiederherzustellen"
-        correct: false
-    explanation:
-      en: "Standard changes are well understood and can be approved in advance; they are still recorded."
-      de: "Standardänderungen sind gut verstanden und können vorab genehmigt werden; sie werden trotzdem dokumentiert."
-    source: https://en.wikipedia.org/wiki/Change_management_(ITSM)
-  - id: cam-p-risk
-    level: practitioner
-    difficulty: 1240
-    type: single
-    stem:
-      en: "Which change should receive the more careful impact assessment?"
-      de: "Welche Änderung sollte sorgfältiger auf ihre Auswirkungen bewertet werden?"
-    options:
-      - en: "A change to the authentication service that many applications depend on"
-        de: "Eine Änderung am Authentifizierungsdienst, von dem viele Anwendungen abhängen"
-        correct: true
-      - en: "A new wallpaper on one test laptop, because users will notice it immediately on their screens"
-        de: "Ein neues Hintergrundbild auf einem Testlaptop, weil Nutzende es sofort auf ihrem Bildschirm bemerken"
-        correct: false
-      - en: "Renaming a single unused test file, because file changes can never be undone once they are saved"
-        de: "Das Umbenennen einer einzelnen ungenutzten Testdatei, weil Dateiänderungen nach dem Speichern nie rückgängig gemacht werden können"
-        correct: false
-      - en: "Both equally, since all changes have the same impact on the services that depend on the systems"
-        de: "Beide gleich, da alle Änderungen dieselben Auswirkungen auf die abhängigen Services haben"
-        correct: false
-    explanation:
-      en: "Impact depends on who and what depends on the system; shared services have a wider impact."
-      de: "Die Auswirkung hängt davon ab, wer und was vom System abhängt; gemeinsam genutzte Dienste haben eine größere Reichweite."
-    source: https://en.wikipedia.org/wiki/Change_management_(ITSM)
-  - id: cam-p-rollback
-    level: practitioner
-    difficulty: 1290
-    type: single
-    stem:
-      en: "What belongs in a good rollback plan?"
-      de: "Was gehört in einen guten Rückfallplan?"
-    options:
-      - en: "A trigger, the steps, an owner and an estimated duration, prepared before the change"
-        de: "Ein Auslöser, die Schritte, eine verantwortliche Person und eine geschätzte Dauer – vor der Änderung vorbereitet"
-        correct: true
-      - en: "Only a short note that the team will decide on the day how to react if something goes wrong"
-        de: "Nur ein kurzer Vermerk, dass das Team am Tag selbst entscheidet, wie es reagiert, falls etwas schiefgeht"
-        correct: false
-      - en: "A plan written after the change has failed, based on what the team remembers about the old state"
-        de: "Ein Plan, der nach dem Scheitern der Änderung geschrieben wird, auf Basis dessen, was das Team vom alten Zustand weiß"
-        correct: false
-      - en: "A list of the users who are affected, so that they can be asked to repeat their work after the change"
-        de: "Eine Liste der betroffenen Nutzenden, damit sie nach der Änderung gebeten werden können, ihre Arbeit zu wiederholen"
-        correct: false
-    explanation:
-      en: "A rollback plan must be ready and checked in advance, otherwise it cannot help when something fails."
-      de: "Ein Rückfallplan muss vorab bereit und geprüft sein, sonst hilft er nicht, wenn etwas schiefgeht."
-    source: https://en.wikipedia.org/wiki/Change_management_(ITSM)
-  - id: cam-p-cmdb
-    level: practitioner
-    difficulty: 1340
-    type: single
-    stem:
-      en: "What is the main benefit of recording relationships between configuration items in a CMDB?"
-      de: "Was ist der Hauptnutzen der Erfassung von Beziehungen zwischen Konfigurationselementen in einer CMDB?"
-    options:
-      - en: "It shows which services are affected when one item is changed"
-        de: "Sie zeigt, welche Dienste betroffen sind, wenn ein Element geändert wird"
-        correct: true
-      - en: "It makes devices faster"
-        de: "Sie macht Geräte schneller"
-        correct: false
-      - en: "It replaces the need for approval"
-        de: "Sie ersetzt die Notwendigkeit einer Freigabe"
-        correct: false
-      - en: "It automatically buys new licences"
-        de: "Sie kauft automatisch neue Lizenzen"
-        correct: false
-    explanation:
-      en: "Relationships such as 'application runs on server' make the impact of a change visible."
-      de: "Beziehungen wie 'Anwendung läuft auf Server' machen die Auswirkung einer Änderung sichtbar."
-    source: https://en.wikipedia.org/wiki/Configuration_management_database
-  - id: cam-a-governance
-    level: advanced
-    difficulty: 1520
-    type: single
-    stem:
-      en: "How should approval effort be matched to risk?"
-      de: "Wie sollte der Freigabeaufwand dem Risiko angepasst werden?"
-    options:
-      - en: "Pre-approved standard changes need no meeting; high-risk changes get a prepared review by those with authority"
-        de: "Vorab genehmigte Standardänderungen brauchen keine Sitzung; Hochrisiko-Änderungen erhalten eine vorbereitete Prüfung durch Befugte und Fachkundige"
-        correct: true
-      - en: "Every change, however small, goes to the same large board, so that all decisions are made consistently"
-        de: "Jede Änderung, auch die kleinste, geht an dasselbe große Gremium, damit alle Entscheidungen einheitlich getroffen werden"
-        correct: false
-      - en: "Changes are reviewed only after they were made, so that approval never delays urgent technical work"
-        de: "Änderungen werden nur nachträglich geprüft, damit die Freigabe dringende technische Arbeit nie verzögert"
-        correct: false
-      - en: "Only the requester approves, always, because the requester carries the business responsibility for the outcome"
-        de: "Es genehmigt immer nur die anfragende Person, weil sie die fachliche Verantwortung für das Ergebnis trägt"
-        correct: false
-    explanation:
-      en: "Proportionate governance saves effort on routine work and focuses review where harm could be greatest."
-      de: "Verhältnismäßige Steuerung spart Aufwand bei Routinearbeit und konzentriert die Prüfung dort, wo der Schaden am größten sein könnte."
-    source: https://en.wikipedia.org/wiki/Change_management_(ITSM)
-  - id: cam-a-calendar
-    level: advanced
-    difficulty: 1580
-    type: single
-    stem:
-      en: "What is a change calendar mainly used for?"
-      de: "Wofür wird ein Change-Kalender hauptsächlich genutzt?"
-    options:
-      - en: "Spotting conflicts between planned changes, maintenance windows and freeze periods"
-        de: "Konflikte zwischen geplanten Änderungen, Wartungsfenstern und Sperrzeiten zu erkennen"
-        correct: true
-      - en: "Recording birthdays of the team"
-        de: "Geburtstage des Teams zu erfassen"
-        correct: false
-      - en: "Replacing the rollback plan"
-        de: "Den Rückfallplan zu ersetzen"
-        correct: false
-      - en: "Counting licences"
-        de: "Lizenzen zu zählen"
-        correct: false
-    explanation:
-      en: "Seeing all planned work in one place lets you move or combine changes before they collide."
-      de: "Alle geplante Arbeit an einem Ort zu sehen, erlaubt es, Änderungen zu verschieben oder zu bündeln, bevor sie kollidieren."
-    source: https://en.wikipedia.org/wiki/Release_management
-  - id: cam-a-pir
-    level: advanced
-    difficulty: 1550
-    type: single
-    stem:
-      en: "What is the best outcome of a post-implementation review of a failed change?"
-      de: "Was ist das beste Ergebnis einer Nachbetrachtung einer gescheiterten Änderung?"
-    options:
-      - en: "Concrete, recorded improvements to the process, found without blaming individuals"
-        de: "Konkrete, dokumentierte Verbesserungen am Prozess, ohne Einzelnen die Schuld zu geben"
-        correct: true
-      - en: "A clear name of the person who made the error, so that they receive targeted training and supervision"
-        de: "Der Name der Person, die den Fehler gemacht hat, damit sie gezielte Schulung und Aufsicht erhält"
-        correct: false
-      - en: "A short summary that leaves out the failure, so that the change record stays clean for later audits"
-        de: "Eine kurze Zusammenfassung ohne das Scheitern, damit der Änderungsdatensatz für spätere Audits sauber bleibt"
-        correct: false
-      - en: "A decision to skip such reviews in the future, because they cost time and the change is already over"
-        de: "Die Entscheidung, solche Reviews künftig auszulassen, weil sie Zeit kosten und die Änderung schon vorbei ist"
-        correct: false
-    explanation:
-      en: "Reviews exist to learn: findings become improvements such as a better checklist or a new standard change."
-      de: "Nachbetrachtungen dienen dem Lernen: Erkenntnisse werden zu Verbesserungen wie einer besseren Checkliste oder einer neuen Standardänderung."
-    source: https://en.wikipedia.org/wiki/Change_management_(ITSM)
-  - id: cam-a-quality
-    level: advanced
-    difficulty: 1620
-    type: single
-    stem:
-      en: "Which measure best keeps CMDB data accurate over time?"
-      de: "Welche Maßnahme hält CMDB-Daten langfristig am besten korrekt?"
-    options:
-      - en: "Named data owners, updates through the change process and regular comparison with discovered reality"
-        de: "Benannte Datenverantwortliche, Aktualisierung über den Änderungsprozess und regelmäßiger Abgleich mit der automatisch erkannten Realität"
-        correct: true
-      - en: "Recording as many attributes as possible for every item, so that no question can ever go unanswered"
-        de: "So viele Attribute wie möglich für jedes Objekt erfassen, damit keine Frage je unbeantwortet bleibt"
-        correct: false
-      - en: "Loading the data once from a trusted source and then relying on the original import for the future"
-        de: "Die Daten einmal aus einer vertrauenswürdigen Quelle laden und sich künftig auf den ursprünglichen Import verlassen"
-        correct: false
-      - en: "Letting every team edit any record freely at any time, so that the data is always as current as possible"
-        de: "Jedem Team erlauben, jederzeit jeden Eintrag frei zu bearbeiten, damit die Daten stets so aktuell wie möglich sind"
-        correct: false
-    explanation:
-      en: "Accuracy comes from defined scope, ownership, updating as part of changes, and checking against reality."
-      de: "Genauigkeit entsteht durch definierten Umfang, Verantwortlichkeit, Aktualisierung als Teil von Changes und Abgleich mit der Realität."
-    source: https://en.wikipedia.org/wiki/Configuration_management_database
+- id: cam-f-flow
+  level: foundation
+  difficulty: 900
+  type: single
+  stem:
+    en: Which order describes a basic controlled change?
+    de: Welche Reihenfolge beschreibt eine grundlegende kontrollierte Änderung?
+  options:
+  - en: Implementation, request, approval, review of the result
+    de: Umsetzung, Antrag, Genehmigung, Prüfung des Ergebnisses
+    correct: false
+  - en: Approval, implementation, review, request for the next change
+    de: Genehmigung, Umsetzung, Prüfung, Antrag für die nächste Änderung
+    correct: false
+  - en: Request, approval, implementation, review of the result
+    de: Antrag, Genehmigung, Umsetzung, Prüfung des Ergebnisses
+    correct: true
+  - en: Request, implementation, approval, closing without a review
+    de: Antrag, Umsetzung, Genehmigung, Abschluss ohne Prüfung
+    correct: false
+  explanation:
+    en: A change starts with a request, is approved before it is carried out, and is reviewed afterwards to confirm that it worked and nothing else broke. Approving after the work has been done defeats the purpose of control.
+    de: Eine Änderung beginnt mit einem Antrag, wird vor der Durchführung genehmigt und danach geprüft, ob sie funktioniert hat und nichts anderes ausgefallen ist. Eine Genehmigung nach der Arbeit verfehlt den Zweck der Kontrolle.
+  source: https://en.wikipedia.org/wiki/Change_management_(ITSM)
+- id: cam-f-record
+  level: foundation
+  difficulty: 950
+  type: single
+  stem:
+    en: A help desk colleague finds a laptop in a cupboard and wants to know whose it is and whether it is in use. Which details in the inventory record would answer this?
+    de: Ein Kollege vom Helpdesk findet einen Laptop im Schrank und möchte wissen, wem er gehört und ob er in Nutzung ist. Welche Angaben im Inventareintrag würden das beantworten?
+  options:
+  - en: Asset tag or serial number, responsible user, location and status
+    de: Inventarnummer oder Seriennummer, verantwortliche Person, Standort und Status
+    correct: true
+  - en: Purchase price, supplier name, invoice number and the colour of the case
+    de: Kaufpreis, Lieferantenname, Rechnungsnummer und die Farbe des Gehäuses
+    correct: false
+  - en: Screen size, keyboard layout, battery capacity and the date of the last update
+    de: Bildschirmgröße, Tastaturlayout, Akkukapazität und das Datum des letzten Updates
+    correct: false
+  - en: Warranty length, delivery date, packaging size and the name of the buyer
+    de: Garantiedauer, Lieferdatum, Verpackungsgröße und der Name der kaufenden Person
+    correct: false
+  explanation:
+    en: An inventory answers what an asset is, who has it, where it is and what state it is in. Prices, colours or packaging details may be useful elsewhere, but they do not tell you who is responsible or whether the device is in use.
+    de: Ein Inventar beantwortet, was ein Asset ist, wer es hat, wo es ist und in welchem Zustand. Preise, Farben oder Verpackungsangaben können anderswo nützlich sein, sagen aber nicht, wer verantwortlich ist oder ob das Gerät genutzt wird.
+  source: https://en.wikipedia.org/wiki/IT_asset_management
+- id: cam-f-tag
+  level: foundation
+  difficulty: 950
+  type: single
+  stem:
+    en: A new monitor arrives and the team wants to put the sticker number of a monitor that was scrapped last year on it, because that number is free again. Why is this a poor idea?
+    de: Ein neuer Monitor kommt an, und das Team will ihm die Aufkleber-Nummer eines im Vorjahr verschrotteten Monitors geben, weil die Nummer wieder frei ist. Warum ist das keine gute Idee?
+  options:
+  - en: Numbers from scrapped devices bring bad luck and the warranty of the new monitor would be void
+    de: Nummern ausgemusterter Geräte bringen Pech, und die Garantie des neuen Monitors würde erlöschen
+    correct: false
+  - en: Stickers can be placed on a device only once, so a new monitor needs a bar code from the manufacturer
+    de: Aufkleber lassen sich nur einmal anbringen, daher braucht ein neuer Monitor einen Barcode vom Hersteller
+    correct: false
+  - en: The old number is still valid for tax purposes, and the finance team would have to approve the reuse
+    de: Die alte Nummer gilt steuerlich weiter, und die Finanzabteilung müsste die Wiederverwendung genehmigen
+    correct: false
+  - en: The number would point to two devices over time, so history, ownership and audit trail get mixed up
+    de: Die Nummer würde im Lauf der Zeit auf zwei Geräte zeigen, sodass Verlauf, Zuständigkeit und Nachweise durcheinandergeraten
+    correct: true
+  explanation:
+    en: A tag links one physical item to one record. Reusing a number makes it unclear which device an old ticket or purchase belongs to. Use a new number and close the old record with the retirement date.
+    de: Ein Etikett verbindet einen physischen Gegenstand mit einem Datensatz. Bei Wiederverwendung ist unklar, zu welchem Gerät ein altes Ticket oder ein Kauf gehört. Vergib eine neue Nummer und schließe den alten Datensatz mit dem Ausmusterungsdatum.
+  source: https://en.wikipedia.org/wiki/IT_asset_management
+- id: cam-f-retire
+  level: foundation
+  difficulty: 1000
+  type: single
+  stem:
+    en: A leaver returns a laptop that the company wants to donate. What must happen before the laptop leaves the company?
+    de: Eine ausscheidende Person gibt einen Laptop zurück, den das Unternehmen spenden will. Was muss geschehen, bevor der Laptop das Unternehmen verlässt?
+  options:
+  - en: The user account is deleted and the laptop is given away; the stored files are gone with the account
+    de: Das Benutzerkonto wird gelöscht und der Laptop weitergegeben; die gespeicherten Dateien verschwinden mit dem Konto
+    correct: false
+  - en: Data is removed with a method that fits the media and its sensitivity, and the record is updated
+    de: Die Daten werden mit einem zu Datenträger und Sensibilität passenden Verfahren entfernt, und der Datensatz wird aktualisiert
+    correct: true
+  - en: The asset tag is peeled off so nobody can trace the laptop, and the inventory entry is left as in use
+    de: Das Etikett wird abgezogen, damit niemand den Laptop zurückverfolgen kann, und der Inventareintrag bleibt auf in Nutzung
+    correct: false
+  - en: The laptop is switched off and kept for a month; after that the data is considered unreadable
+    de: Der Laptop wird ausgeschaltet und einen Monat aufbewahrt; danach gelten die Daten als unlesbar
+    correct: false
+  explanation:
+    en: Deleting an account does not reliably remove data from storage. NIST SP 800-88 describes sanitisation methods (clear, purge, destroy) chosen by media type and sensitivity. Update the record so that the inventory shows the device as retired or donated.
+    de: Das Löschen eines Kontos entfernt Daten nicht zuverlässig vom Speicher. NIST SP 800-88 beschreibt Verfahren zur Datenträgerbereinigung (Löschen, Bereinigen, Zerstören), die nach Medientyp und Sensibilität gewählt werden. Aktualisiere den Datensatz, damit das Inventar das Gerät als ausgemustert oder gespendet zeigt.
+  source: https://csrc.nist.gov/pubs/sp/800/88/r2/final
+- id: cam-f-control-fit
+  level: foundation
+  difficulty: 1050
+  type: single
+  stem:
+    en: A colleague says that every change must go to a committee, because only external approval prevents failed changes. What does DORA's research on software delivery say about this?
+    de: Ein Kollege sagt, jede Änderung müsse zu einem Gremium, weil nur externe Genehmigung fehlgeschlagene Änderungen verhindere. Was sagt die DORA-Forschung zur Softwarebereitstellung dazu?
+  options:
+  - en: It showed that committees cut failure rates and that every change should therefore wait for the next scheduled meeting
+    de: Sie zeigte, dass Gremien die Fehlerrate senken und jede Änderung deshalb auf die nächste Sitzung warten sollte
+    correct: false
+  - en: It found no evidence that external review lowers change failure rates; it recommends peer review plus automation
+    de: Sie fand keinen Beleg, dass externe Prüfung die Fehlerrate senkt, und empfiehlt Peer-Review plus Automatisierung
+    correct: true
+  - en: It showed that review of any kind makes changes worse, so teams should deploy without checks or tests
+    de: Sie zeigte, dass Prüfungen jeder Art Änderungen verschlechtern, sodass Teams ohne Kontrollen oder Tests ausrollen sollten
+    correct: false
+  - en: It found that approval by senior managers is the best predictor of a stable service in all industries
+    de: Sie fand, dass die Genehmigung durch Führungskräfte in allen Branchen der beste Indikator für einen stabilen Dienst ist
+    correct: false
+  explanation:
+    en: DORA reports a negative effect of external approval on delivery performance and no evidence that it lowers failure rates. It recommends peer review supported by automated testing and monitoring. The research is about software delivery, so apply it with care to hardware or network work.
+    de: DORA berichtet von einem negativen Effekt externer Genehmigung auf die Bereitstellungsleistung und von keinem Beleg für niedrigere Fehlerraten. Empfohlen wird Peer-Review mit automatisiertem Testen und Überwachung. Die Forschung betrifft Softwarebereitstellung, bei Hardware- oder Netzarbeit also mit Vorsicht anwenden.
+  source: https://dora.dev/capabilities/streamlining-change-approval/
+- id: cam-p-types
+  level: practitioner
+  difficulty: 1150
+  type: single
+  stem:
+    en: Every month you install an approved PDF reader on new laptops using a documented procedure that has never caused problems. How should this be handled?
+    de: Jeden Monat installierst du auf neuen Laptops ein freigegebenes PDF-Programm nach einem dokumentierten Verfahren, das nie Probleme gemacht hat. Wie sollte das behandelt werden?
+  options:
+  - en: As an emergency change, so that the installation is never delayed by a board
+    de: Als Notfalländerung, damit die Installation nie durch ein Gremium verzögert wird
+    correct: false
+  - en: As a normal change that goes to the board each time with a fresh risk assessment
+    de: Als normale Änderung, die jedes Mal mit neuer Risikobewertung vor das Gremium geht
+    correct: false
+  - en: As routine work that needs no record, because the procedure is already documented
+    de: Als Routinearbeit ohne Dokumentation, weil das Verfahren ohnehin beschrieben ist
+    correct: false
+  - en: As a pre-approved standard change that is recorded each time
+    de: Als vorab genehmigte Standardänderung, die jedes Mal dokumentiert wird
+    correct: true
+  explanation:
+    en: "Low-risk, repeatable work with an agreed procedure fits the standard type: approval is given once in advance and each run is still recorded. Using the emergency route for routine work abuses it, and a full normal review each time wastes effort."
+    de: "Risikoarme, wiederholbare Arbeit mit vereinbartem Verfahren passt zum Standardtyp: Die Genehmigung wird einmal vorab erteilt, und jede Durchführung wird trotzdem dokumentiert. Der Notfallweg für Routinearbeit ist Missbrauch, und eine volle normale Prüfung jedes Mal verschwendet Aufwand."
+  source: https://en.wikipedia.org/wiki/Change_management_(ITSM)
+- id: cam-p-risk
+  level: practitioner
+  difficulty: 1200
+  type: single
+  stem:
+    en: Change X updates the firmware of one printer, a task done 50 times with the same tested steps. Change Y is the first upgrade of a core switch that connects 300 users, with no test environment. How should the two be treated?
+    de: Änderung X aktualisiert die Firmware eines Druckers, eine Aufgabe, die 50-mal mit denselben getesteten Schritten erledigt wurde. Änderung Y ist das erste Upgrade eines Kernswitches, an dem 300 Nutzende hängen, ohne Testumgebung. Wie sollten beide behandelt werden?
+  options:
+  - en: X as a standard change; Y as a normal change with impact analysis, a rollback plan and a quiet window
+    de: X als Standardänderung; Y als normale Änderung mit Auswirkungsanalyse, Rückfallplan und ruhigem Zeitfenster
+    correct: true
+  - en: Both as normal changes with the same checks, because a printer and a switch are both network devices in the end
+    de: Beide als normale Änderungen mit denselben Prüfungen, weil Drucker und Switch beide Netzgeräte sind, die gleich zu behandeln sind
+    correct: false
+  - en: Y as a standard change, since core switches are managed by experts who rarely make mistakes
+    de: Y als Standardänderung, da Kernswitches von Fachleuten betreut werden, die selten Fehler machen
+    correct: false
+  - en: X as an emergency change to save time; Y can wait for the next meeting without further analysis
+    de: X als Notfalländerung, um Zeit zu sparen; Y kann ohne weitere Analyse auf die nächste Sitzung warten
+    correct: false
+  explanation:
+    en: Impact (300 users, shared infrastructure) and likelihood (first time, untested) are both high for Y, so it needs a documented assessment, a rollback and a suitable window. X is repeatable and low impact, which is what the standard type is for.
+    de: Auswirkung (300 Nutzende, gemeinsame Infrastruktur) und Wahrscheinlichkeit (erstmalig, ungetestet) sind bei Y hoch, daher braucht es eine dokumentierte Bewertung, einen Rückfall und ein passendes Fenster. X ist wiederholbar und hat geringe Auswirkung, wofür der Standardtyp gedacht ist.
+  source: https://en.wikipedia.org/wiki/Change_management_(ITSM)
+- id: cam-p-rollback
+  level: practitioner
+  difficulty: 1250
+  type: single
+  stem:
+    en: Which rollback plan for an application upgrade is the most useful?
+    de: Welcher Rückfallplan für ein Anwendungs-Upgrade ist am brauchbarsten?
+  options:
+  - en: If something goes wrong during the night, the team will look at the problem and decide what to do
+    de: Geht in der Nacht etwas schief, schaut sich das Team das Problem an und entscheidet, was zu tun ist
+    correct: false
+  - en: The vendor's support line will be called if the upgrade does not work as expected after the window
+    de: Funktioniert das Upgrade nach dem Fenster nicht wie erwartet, wird die Support-Hotline des Herstellers angerufen
+    correct: false
+  - en: If the test in step 5 fails, Ana restores the 21:00 snapshot; the restore was timed at 20 minutes
+    de: "Scheitert der Test in Schritt 5, spielt Ana den Snapshot von 21:00 zurück; Dauer gemessen: 20 Minuten"
+    correct: true
+  - en: A backup exists somewhere on the file server, and one of the administrators knows where to find it
+    de: Irgendwo auf dem Dateiserver liegt eine Sicherung, und einer der Administratoren weiß, wo sie zu finden ist
+    correct: false
+  explanation:
+    en: A usable rollback plan names the trigger, the steps, the owner and the time needed, and it has been tested. The other options postpone the decision or rely on people knowing things at the worst moment.
+    de: Ein brauchbarer Rückfallplan nennt Auslöser, Schritte, verantwortliche Person und benötigte Zeit und wurde getestet. Die anderen Optionen verschieben die Entscheidung oder verlassen sich darauf, dass Leute im schlechtesten Moment Bescheid wissen.
+  source: https://sre.google/resources/practices-and-processes/twenty-years-of-sre-lessons-learned/
+- id: cam-p-cmdb
+  level: practitioner
+  difficulty: 1250
+  type: single
+  stem:
+    en: The CMDB shows that the invoicing app and the time-tracking app both run on server S1, and the payroll app runs on S2. You plan to restart S1. Whom must you inform?
+    de: Die CMDB zeigt, dass die Rechnungs-App und die Zeiterfassung beide auf Server S1 laufen und die Lohn-App auf S2. Du planst, S1 neu zu starten. Wen musst du informieren?
+  options:
+  - en: The owners of all three apps, because any restart might affect the others
+    de: Die Verantwortlichen aller drei Apps, weil jeder Neustart die anderen betreffen könnte
+    correct: false
+  - en: The owner of the payroll app, since payroll is the most sensitive application
+    de: Die Verantwortlichen der Lohn-App, weil Lohn die sensibelste Anwendung ist
+    correct: false
+  - en: Nobody, since a restart is quick and the apps start again by themselves
+    de: Niemanden, da ein Neustart schnell geht und die Apps von selbst wieder starten
+    correct: false
+  - en: The owners and users of the invoicing and time-tracking apps
+    de: Die Verantwortlichen und Nutzenden der Rechnungs- und der Zeiterfassungs-App
+    correct: true
+  explanation:
+    en: The relationships in the CMDB show which services depend on S1. Inform those owners and plan around them. Notifying everyone creates noise, and the payroll app is not affected by S1. This only works if the CMDB data is accurate, so check it against reality.
+    de: Die Beziehungen in der CMDB zeigen, welche Dienste von S1 abhängen. Informiere deren Verantwortliche und plane mit ihnen. Alle zu benachrichtigen erzeugt Rauschen, und die Lohn-App ist von S1 nicht betroffen. Das klappt nur bei richtigen CMDB-Daten, prüfe sie also an der Wirklichkeit.
+  source: https://en.wikipedia.org/wiki/Configuration_management_database
+- id: cam-p-licence
+  level: practitioner
+  difficulty: 1300
+  type: single
+  stem:
+    en: You own 120 licences for a design tool. The software is installed on 134 devices, and 18 of the installations have not been used for 90 days. What is the best next step?
+    de: Du besitzt 120 Lizenzen für ein Designprogramm. Die Software ist auf 134 Geräten installiert, und 18 Installationen wurden seit 90 Tagen nicht genutzt. Was ist der beste nächste Schritt?
+  options:
+  - en: Buy 14 more licences at once, so that all 134 installations are covered without anyone losing access
+    de: Sofort 14 weitere Lizenzen kaufen, damit alle 134 Installationen abgedeckt sind und niemand den Zugang verliert
+    correct: false
+  - en: Reclaim the 18 unused installations, leaving 116 in use against 120 licences, and check the terms
+    de: Die 18 ungenutzten Installationen zurückholen, sodass 116 gegen 120 Lizenzen stehen, und die Bedingungen prüfen
+    correct: true
+  - en: Do nothing, because a shortfall of 14 licences is small and vendors rarely check their customers
+    de: Nichts tun, da eine Lücke von 14 Lizenzen klein ist und Hersteller ihre Kunden selten prüfen
+    correct: false
+  - en: Remove the software from 14 devices chosen at random until the numbers match the licences owned
+    de: Die Software auf 14 zufällig gewählten Geräten entfernen, bis die Zahlen zu den Lizenzen passen
+    correct: false
+  explanation:
+    en: Reconciling usage with entitlement is the core of licence management; unused licences should be reclaimed before buying more. 134 minus 18 is 116, below the 120 owned. Random removal could hit active users and ignores the real usage data.
+    de: Der Abgleich von Nutzung und Berechtigung ist der Kern des Lizenzmanagements; ungenutzte Lizenzen sollten zurückgeholt werden, bevor mehr gekauft wird. 134 minus 18 sind 116, unter den 120 vorhandenen. Zufälliges Entfernen könnte aktive Nutzende treffen und ignoriert die echten Nutzungsdaten.
+  source: https://www.gsa.gov/system/files/Software%20License%20Management%20and%20Tracking%20Draft%20Guidance_for%20Congress_508.pdf
+- id: cam-p-canary
+  level: practitioner
+  difficulty: 1350
+  type: single
+  stem:
+    en: You must change a configuration setting on 200 servers. What is the safest rollout based on the practice Google's SRE team describes?
+    de: Du musst eine Konfigurationseinstellung auf 200 Servern ändern. Welches Ausrollen ist nach der von Googles SRE-Team beschriebenen Praxis am sichersten?
+  options:
+  - en: Change a small group first, watch the results, then widen in steps with a way to revert ready
+    de: Zuerst eine kleine Gruppe ändern, beobachten und dann schrittweise ausweiten, mit bereitem Weg zurück
+    correct: true
+  - en: Change all 200 servers in one go during the quiet night, so that the exposure time is short
+    de: Alle 200 Server in einem Zug in der ruhigen Nacht ändern, damit die Dauer der Gefährdung kurz ist
+    correct: false
+  - en: Change the servers on Friday evening, so that any problem is found over the weekend by staff on call
+    de: Die Server am Freitagabend ändern, damit ein Problem am Wochenende vom Bereitschaftsdienst gefunden wird
+    correct: false
+  - en: Test on a laptop only and then change all servers, since a laptop shows the same behaviour as the servers
+    de: Nur auf einem Laptop testen und dann alle Server ändern, da ein Laptop dasselbe Verhalten zeigt wie die Server
+    correct: false
+  explanation:
+    en: Canarying limits the number of users and systems that a bad change can hit and gives time to react. A quiet night does not reduce the blast radius if everything changes at once.
+    de: Ein Canary-Vorgehen begrenzt, wie viele Nutzende und Systeme eine schlechte Änderung treffen kann, und gibt Zeit zu reagieren. Eine ruhige Nacht verkleinert den Schadensradius nicht, wenn alles auf einmal geändert wird.
+  source: https://sre.google/resources/practices-and-processes/twenty-years-of-sre-lessons-learned/
+- id: cam-a-governance
+  level: advanced
+  difficulty: 1500
+  type: single
+  stem:
+    en: A board reviews all 200 monthly changes. Lead time is long and the failure rate has not fallen. Which redesign is best supported by the evidence and keeps control?
+    de: Ein Gremium prüft alle 200 monatlichen Änderungen. Die Durchlaufzeit ist lang, und die Fehlerrate ist nicht gesunken. Welcher Umbau ist durch die Evidenz am besten gestützt und erhält die Kontrolle?
+  options:
+  - en: Add a second board that reviews the decisions of the first, so that each change is checked twice
+    de: Ein zweites Gremium einführen, das die Entscheidungen des ersten prüft, sodass jede Änderung doppelt geprüft wird
+    correct: false
+  - en: Shorten each board slot to five minutes, so that all 200 changes still pass through the same approval step
+    de: Jeden Gremientermin auf fünf Minuten kürzen, sodass alle 200 Änderungen weiter denselben Genehmigungsschritt durchlaufen
+    correct: false
+  - en: Pre-approve standard changes, use peer review and automated checks for routine ones, and keep the board for high-impact changes while tracking failure rates
+    de: Standardänderungen vorab genehmigen, Peer-Review und automatische Prüfungen für Routinefälle nutzen, das Gremium für Änderungen mit großer Auswirkung behalten und die Fehlerraten verfolgen
+    correct: true
+  - en: Abolish all review and let engineers decide alone, since the failure rate did not fall under the current process
+    de: Jede Prüfung abschaffen und die Technik allein entscheiden lassen, da die Fehlerrate unter dem aktuellen Prozess nicht gesunken ist
+    correct: false
+  explanation:
+    en: DORA found no evidence that external approval lowers failure rates and recommends peer review with automation plus risk flagging. Removing all review loses control and a five-minute slot only hides the problem. Tracking outcomes lets you check whether the new design works for you.
+    de: DORA fand keinen Beleg, dass externe Genehmigung die Fehlerrate senkt, und empfiehlt Peer-Review mit Automatisierung plus Risikomarkierung. Jede Prüfung abzuschaffen verliert die Kontrolle, und ein Fünf-Minuten-Termin versteckt das Problem nur. Das Verfolgen der Ergebnisse zeigt, ob der neue Entwurf bei dir funktioniert.
+  source: https://dora.dev/capabilities/streamlining-change-approval/
+- id: cam-a-baserate
+  level: advanced
+  difficulty: 1550
+  type: single
+  stem:
+    en: Assume that about 2.4 % of 1,000 changes cause an incident (24 changes). A risk score flags 100 changes as high risk and 12 of them are the incident-causing ones. Which statement is correct?
+    de: Angenommen, etwa 2,4 % von 1.000 Änderungen lösen einen Vorfall aus (24 Änderungen). Eine Risikobewertung markiert 100 Änderungen als riskant, und 12 davon sind die vorfallauslösenden. Welche Aussage stimmt?
+  options:
+  - en: The score is useless, because most flagged changes are fine and the review effort is therefore wasted
+    de: Die Bewertung ist nutzlos, weil die meisten markierten Änderungen in Ordnung sind und der Prüfaufwand daher verschwendet ist
+    correct: false
+  - en: Reviewing 10 % of the changes covers half of the risky ones, but 88 of the 100 flagged are false alarms
+    de: Die Prüfung von 10 % der Änderungen deckt die Hälfte der riskanten ab, aber 88 der 100 markierten sind Fehlalarme
+    correct: true
+  - en: The score finds 88 % of the risky changes, because 88 of the 100 flagged changes are classified correctly
+    de: Die Bewertung findet 88 % der riskanten Änderungen, weil 88 der 100 markierten Änderungen richtig eingestuft sind
+    correct: false
+  - en: Half of the flagged changes cause incidents, since the score catches half of the 24 risky changes
+    de: Die Hälfte der markierten Änderungen löst Vorfälle aus, da die Bewertung die Hälfte der 24 riskanten Änderungen findet
+    correct: false
+  explanation:
+    en: 12 of 24 means half of the incident-causing changes are caught while only 10 % of the changes are reviewed. Of the 100 flagged, 12 are risky and 88 are not. Whether that is worth it depends on review cost and incident cost, which is why outcomes must be tracked. The 2.4 % comes from one bank's data (Kapel et al. 2026) and may differ in your organisation.
+    de: 12 von 24 heißt, die Hälfte der vorfallauslösenden Änderungen wird gefunden, während nur 10 % der Änderungen geprüft werden. Von den 100 markierten sind 12 riskant und 88 nicht. Ob sich das lohnt, hängt von Prüf- und Vorfallkosten ab, deshalb müssen Ergebnisse verfolgt werden. Die 2,4 % stammen aus den Daten einer Bank (Kapel et al. 2026) und können in deiner Organisation abweichen.
+  source: https://arxiv.org/html/2604.13462
+- id: cam-a-failrate
+  level: advanced
+  difficulty: 1550
+  type: single
+  stem:
+    en: Last quarter 4 of 60 normal changes failed (6.7 %). Two of the four ran in a window that another team used for patching the same systems. What is the best first response?
+    de: Im letzten Quartal scheiterten 4 von 60 normalen Änderungen (6,7 %). Zwei der vier liefen in einem Fenster, das ein anderes Team zum Patchen derselben Systeme nutzte. Was ist die beste erste Reaktion?
+  options:
+  - en: Send all normal changes to the board, since a failure rate above zero shows that approval is too weak
+    de: Alle normalen Änderungen vor das Gremium schicken, da eine Fehlerrate über null zeigt, dass die Genehmigung zu schwach ist
+    correct: false
+  - en: Stop normal changes for a quarter until the team has found out why four changes failed in sixty
+    de: Normale Änderungen für ein Quartal stoppen, bis das Team herausgefunden hat, warum vier von sechzig scheiterten
+    correct: false
+  - en: Conclude that half of all changes fail in shared windows, and ban patching and changes in the same week
+    de: Schließen, dass die Hälfte aller Änderungen in gemeinsamen Fenstern scheitert, und Patchen und Änderungen in derselben Woche verbieten
+    correct: false
+  - en: Add a conflict check to the change calendar and keep measuring, because half of the failures share one cause
+    de: Im Änderungskalender eine Konfliktprüfung ergänzen und weiter messen, da die Hälfte der Fehlschläge eine gemeinsame Ursache hat
+    correct: true
+  explanation:
+    en: "The data point to a concrete, fixable cause: overlapping windows. A calendar conflict check addresses it directly, and continued measurement shows whether the failure rate drops. Four failures are too few to conclude much more, and more approval does not address overlap."
+    de: "Die Daten weisen auf eine konkrete, behebbare Ursache: überlappende Fenster. Eine Konfliktprüfung im Kalender greift sie direkt auf, und weiteres Messen zeigt, ob die Fehlerrate sinkt. Vier Fehlschläge sind zu wenig für weitergehende Schlüsse, und mehr Genehmigung löst keine Überlappung."
+  source: https://en.wikipedia.org/wiki/Change_management_(ITSM)
+- id: cam-a-calendar
+  level: advanced
+  difficulty: 1500
+  type: single
+  stem:
+    en: "Two changes were approved separately: a firmware update on switch SW1 and a VLAN change on SW1, both for Saturday 22:00. Each has its own rollback plan. What is the best action?"
+    de: "Zwei Änderungen wurden getrennt genehmigt: ein Firmware-Update auf Switch SW1 und eine VLAN-Änderung auf SW1, beide für Samstag 22:00 Uhr. Jede hat einen eigenen Rückfallplan. Was ist die beste Maßnahme?"
+  options:
+  - en: Run both at once, since each change was approved and each team has its own rollback plan for its part
+    de: Beide gleichzeitig durchführen, da jede Änderung genehmigt ist und jedes Team einen Rückfallplan für seinen Teil hat
+    correct: false
+  - en: Cancel both changes for the quarter, because two changes on one device are not allowed in any case
+    de: Beide Änderungen für das Quartal absagen, weil zwei Änderungen an einem Gerät in keinem Fall erlaubt sind
+    correct: false
+  - en: "Treat it as a conflict: schedule them one after the other or merge them under one plan with a joint test and rollback"
+    de: "Als Konflikt behandeln: nacheinander terminieren oder unter einem Plan mit gemeinsamem Test und Rückfall zusammenführen"
+    correct: true
+  - en: Let the teams agree on the day, and record the result in the tickets after the work has been done
+    de: Die Teams den Ablauf am Tag selbst absprechen lassen und das Ergebnis erst nach der Arbeit in den Tickets festhalten
+    correct: false
+  explanation:
+    en: Two changes on one device can hide each other's effects and their rollbacks can collide. The calendar check should catch this before the window; the fix is to separate or combine them with one plan. Approval of each alone does not cover the interaction.
+    de: Zwei Änderungen an einem Gerät können ihre Wirkungen gegenseitig verdecken, und ihre Rückfälle können kollidieren. Die Kalenderprüfung sollte das vor dem Fenster fangen; die Lösung ist, sie zu trennen oder mit einem Plan zu verbinden. Die Genehmigung jeder einzelnen deckt das Zusammenspiel nicht ab.
+  source: https://en.wikipedia.org/wiki/Change_management_(ITSM)
+- id: cam-a-pir
+  level: advanced
+  difficulty: 1500
+  type: single
+  stem:
+    en: An emergency change restored a service at 02:00. What is the most valuable follow-up?
+    de: Eine Notfalländerung stellte um 02:00 Uhr einen Dienst wieder her. Was ist die wertvollste Nachbereitung?
+  options:
+  - en: A blameless review of plan, actions and outcome, with changes to checklists or standard changes where a control would have caught it
+    de: Eine Nachbetrachtung ohne Schuldzuweisung zu Plan, Maßnahmen und Ergebnis, mit Anpassungen an Checklisten oder Standardänderungen, wo eine Kontrolle es gefangen hätte
+    correct: true
+  - en: Naming the engineer who made the fix and noting the error in their file so it will not happen again
+    de: Den Techniker nennen, der die Korrektur gemacht hat, und den Fehler in seiner Akte vermerken, damit es nicht wieder passiert
+    correct: false
+  - en: Closing the ticket, because the service is running again and emergency changes need no further review
+    de: Das Ticket schließen, weil der Dienst wieder läuft und Notfalländerungen keine weitere Prüfung brauchen
+    correct: false
+  - en: Moving the fix into the standard change catalogue, so that the next emergency can skip the approval
+    de: Die Korrektur in den Standardänderungskatalog verschieben, damit der nächste Notfall die Genehmigung überspringen kann
+    correct: false
+  explanation:
+    en: Emergency changes bypass normal approval, so they must be reviewed afterwards. A blameless review finds causes and missing controls; blaming people discourages reporting. Making a one-off fix a standard change without assessment would skip the control that standard changes depend on.
+    de: Notfalländerungen umgehen die normale Genehmigung, deshalb müssen sie nachträglich geprüft werden. Eine Nachbetrachtung ohne Schuldzuweisung findet Ursachen und fehlende Kontrollen; Schuldzuweisung hemmt das Melden. Eine einmalige Korrektur ohne Bewertung zum Standard zu machen, würde die Kontrolle überspringen, von der Standardänderungen abhängen.
+  source: https://en.wikipedia.org/wiki/Change_management_(ITSM)
+- id: cam-a-audit
+  level: advanced
+  difficulty: 1550
+  type: single
+  stem:
+    en: Before a vendor audit you have 300 licences. A scan finds 340 installations, and 25 of the scanned devices are not in the inventory. What is the sensible order of work?
+    de: Vor einem Herstellerprüfung hast du 300 Lizenzen. Ein Scan findet 340 Installationen, und 25 der gescannten Geräte stehen nicht im Inventar. Was ist die sinnvolle Reihenfolge?
+  options:
+  - en: Buy 40 licences straight away, because the scan shows 340 installations against 300 licences owned
+    de: Sofort 40 Lizenzen kaufen, weil der Scan 340 Installationen gegen 300 vorhandene Lizenzen zeigt
+    correct: false
+  - en: Trace and record the 25 unknown devices, compare installations with entitlements, reclaim unused ones, then buy what is still missing
+    de: Die 25 unbekannten Geräte nachverfolgen und erfassen, Installationen mit Berechtigungen abgleichen, ungenutzte zurückholen und dann kaufen, was noch fehlt
+    correct: true
+  - en: Remove the 25 unknown devices from the network and uninstall the software, so that the count drops to 315
+    de: Die 25 unbekannten Geräte vom Netz nehmen und die Software deinstallieren, sodass die Zahl auf 315 sinkt
+    correct: false
+  - en: Wait for the vendor's findings, since the audit result will state exactly what the gap is and what to buy
+    de: Auf die Ergebnisse des Herstellers warten, da das Prüfergebnis genau nennt, wie groß die Lücke ist und was zu kaufen ist
+    correct: false
+  explanation:
+    en: Unknown devices mean the inventory is incomplete, so any count is unreliable until they are explained. Reconcile first, reclaim unused licences, and buy only what remains. Deleting evidence or waiting passively are both weaker positions in an audit.
+    de: Unbekannte Geräte bedeuten ein unvollständiges Inventar, jede Zahl ist also unsicher, bis sie geklärt sind. Gleiche zuerst ab, hole Ungenutztes zurück und kaufe nur, was bleibt. Beweise zu entfernen oder passiv zu warten sind in einer Prüfung beides schwächere Positionen.
+  source: https://cisecurity.org/controls/inventory-and-control-of-hardware-assets/
+- id: cam-a-cmdb
+  level: advanced
+  difficulty: 1600
+  type: single
+  stem:
+    en: An audit sample shows that 40 % of CMDB records are out of date, and staff no longer trust it. Which improvement is most likely to help?
+    de: Eine Prüfstichprobe zeigt, dass 40 % der CMDB-Einträge veraltet sind und das Personal ihr nicht mehr traut. Welche Verbesserung hilft am wahrscheinlichsten?
+  options:
+  - en: Add many more attributes to every record, so that the CMDB becomes complete and therefore trusted again
+    de: Viele weitere Attribute zu jedem Eintrag ergänzen, damit die CMDB vollständig und dadurch wieder vertrauenswürdig wird
+    correct: false
+  - en: Update all records by hand once a year during a project week, and leave the process unchanged afterwards
+    de: Alle Einträge einmal jährlich in einer Projektwoche von Hand aktualisieren und den Prozess danach unverändert lassen
+    correct: false
+  - en: Reduce to a few required attributes with named owners, compare with discovery data on a schedule and measure accuracy
+    de: Auf wenige Pflichtattribute mit benannten Verantwortlichen reduzieren, regelmäßig mit Erkennungsdaten abgleichen und die Genauigkeit messen
+    correct: true
+  - en: Stop using the CMDB for impact analysis and rely on the memory of experienced administrators instead
+    de: Die CMDB nicht mehr für Auswirkungsanalysen nutzen und stattdessen auf das Gedächtnis erfahrener Administratoren setzen
+    correct: false
+  explanation:
+    en: A CMDB degrades when attributes have no owner and no automatic check. A smaller, owned and verified data set is more accurate and cheaper to keep than a large one. One-off clean-ups decay again, and memory does not scale or survive staff changes.
+    de: Eine CMDB verfällt, wenn Attribute keine Verantwortlichen und keine automatische Prüfung haben. Ein kleinerer, verantworteter und geprüfter Datenbestand ist genauer und billiger zu halten als ein großer. Einmalige Aufräumaktionen verfallen wieder, und Erinnerung skaliert nicht und überlebt keinen Personalwechsel.
+  source: https://en.wikipedia.org/wiki/Configuration_management_database

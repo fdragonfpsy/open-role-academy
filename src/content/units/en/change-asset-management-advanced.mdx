@@ -2,36 +2,87 @@
 id: change-asset-management-advanced
 competency: change-asset-management
 level: advanced
-title: "Governance and audit readiness: approval bodies, change calendars, post-implementation review, lifecycle cost and CMDB data quality"
+title: "Approval governance and evidence, risk scoring, change calendar and rollout, reviews, asset lifecycle cost, audit readiness and CMDB quality"
 objectives:
-  - Design approval governance that matches risk.
-  - Use a change calendar to find and resolve conflicts.
-  - Run a post-implementation review that leads to improvements.
-  - Consider cost and compliance across the asset lifecycle.
-  - Prepare for audits and keep CMDB data accurate.
+  - Design approval governance that fits risk and check it against evidence.
+  - Use risk scores with the base rate in mind and track outcomes.
+  - Manage a change calendar, conflicts and gradual rollouts.
+  - Run blameless post-implementation reviews and feed lessons back.
+  - Prepare audit evidence and keep CMDB, inventory and licence data accurate.
 minutes: 35
 resources:
   - wikipedia-change-management-itsm
-  - wikipedia-release-management
-  - wikipedia-it-asset-management
   - wikipedia-configuration-management-database
-  - wikipedia-de-lizenzmanagement
+  - wikipedia-de-configuration-management-database
+  - wikipedia-de-change-management-itil
+  - wikipedia-release-management
+  - dora-streamlining-change-approval
+  - kapel-2026-learning-from-change
+  - google-sre-twenty-years-lessons
+  - nist-sp-800-128-security-focused-configuration-management
+  - gsa-software-licensing-management-draft-guidance
+  - qld-software-asset-management-policy
+  - nist-sp-800-88r2-media-sanitization
+  - bsi-ops-1-1-3-patch-change
+  - bsi-it-grundschutz
 status: ai-draft
 sources:
+  - title: "Streamlining change approval"
+    author: "DORA (Google)"
+    url: https://dora.dev/capabilities/streamlining-change-approval/
+    license: CC-BY-4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0/
+    usage: cited
+  - title: "Learning from Change: Predictive Models for Incident Prevention in a Regulated IT Environment"
+    author: "Kapel, Lennartz, Cruz, Spinellis, van Deursen"
+    url: https://arxiv.org/html/2604.13462
+    license: CC-BY-4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0/
+    usage: cited
+  - title: "Lessons Learned from Twenty Years of Site Reliability Engineering"
+    author: "Google SRE"
+    url: https://sre.google/resources/practices-and-processes/twenty-years-of-sre-lessons-learned/
+    license: free-access
+    licenseUrl: https://sre.google/resources/practices-and-processes/twenty-years-of-sre-lessons-learned/
+    usage: cited
+  - title: "NIST SP 800-128: Guide for Security-Focused Configuration Management of Information Systems"
+    author: "Johnson, Dempsey, Ross, Gupta, Bailey (NIST)"
+    url: https://csrc.nist.gov/pubs/sp/800/128/upd1/final
+    license: free-access
+    licenseUrl: https://www.nist.gov/oism/copyrights
+    usage: cited
+  - title: "Draft Guidance on Software Licensing Management"
+    author: "US General Services Administration"
+    url: https://www.gsa.gov/system/files/Software%20License%20Management%20and%20Tracking%20Draft%20Guidance_for%20Congress_508.pdf
+    license: free-access
+    licenseUrl: https://www.gsa.gov/system/files/Software%20License%20Management%20and%20Tracking%20Draft%20Guidance_for%20Congress_508.pdf
+    usage: cited
+  - title: "Software asset management policy"
+    author: "Queensland Government"
+    url: https://forgov.qld.gov.au/information-and-communication-technology/qgea-policies-standards-and-guidelines/software-asset-management-policy
+    license: CC-BY-4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0/
+    usage: cited
+  - title: "CIS Critical Security Control 1: Inventory and Control of Enterprise Assets"
+    author: "Center for Internet Security"
+    url: https://cisecurity.org/controls/inventory-and-control-of-hardware-assets/
+    license: free-access
+    licenseUrl: https://cisecurity.org/controls/inventory-and-control-of-hardware-assets/
+    usage: cited
+  - title: "NIST SP 800-88 Rev. 2: Guidelines for Media Sanitization"
+    author: "NIST"
+    url: https://csrc.nist.gov/pubs/sp/800/88/r2/final
+    license: free-access
+    licenseUrl: https://www.nist.gov/oism/copyrights
+    usage: cited
   - title: "Change management (ITSM)"
-    author: Wikipedia contributors
+    author: "Wikipedia contributors"
     url: https://en.wikipedia.org/wiki/Change_management_(ITSM)
     license: CC-BY-SA-4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
     usage: cited
-  - title: "IT asset management"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/IT_asset_management
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
-    usage: cited
   - title: "Configuration management database"
-    author: Wikipedia contributors
+    author: "Wikipedia contributors"
     url: https://en.wikipedia.org/wiki/Configuration_management_database
     license: CC-BY-SA-4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
@@ -40,41 +91,42 @@ sources:
 
 ## Why this matters
 
-At this level you are responsible for how change and asset processes work for a whole team or organisation. The task is to keep them proportionate: strict enough to prevent harm and to satisfy auditors, light enough that people use them. The ideas below are described generally; the Wikipedia articles on ITSM change management show how frameworks name them.
+At the advanced level you design the change and asset processes: who approves what, how conflicts are avoided, how the organisation learns from failures, and whether the records would stand up to an audit. The aim is fewer failed changes and accurate records at a cost that fits the risk.
 
-## Approval governance
+## Approval governance and its evidence
 
-Match the approver to the risk. Pre-approved standard changes need no meeting. Normal changes go to a person or group with the authority and the knowledge to judge them. A **change advisory board (CAB)** is one common form: representatives from operations, security, the business and others who review significant changes. Keep it small and prepared, give it complete information in advance, and let it focus on high-risk changes. Define who may approve emergency changes and make sure they are reviewed afterwards. Separate duties where possible so that the person who requests a high-risk change is not its only approver.
+A change advisory board (CAB) or similar body coordinates, resolves conflicts and decides business trade-offs. As a gate for every change it is questionable. DORA's capability page (updated Oct 2025) says that external approval by boards or senior managers has a negative effect on software delivery performance and that no evidence was found that formal external review goes with lower change failure rates; the explanation offered is that heavy approval leads to larger, less frequent releases, which carry more risk. It recommends peer review supported by testing, automation and monitoring, and ongoing analysis that flags high-risk changes. The evidence is from software delivery (the 2019 State of DevOps report), so test the idea on your own change records before restructuring.
 
-## Change calendars and conflicts
+A practical design: pre-approved standard changes; peer review and automated checks for routine normal changes; board review only for high-impact or unusual changes; a fast, recorded route for emergencies. Where separation of duties is required, the author must not be the only approver.
 
-A **change calendar** shows all planned changes, maintenance windows and freeze periods, such as month-end closing or a major business event. Before approval, check for conflicts: two changes to the same system, changes to systems that depend on each other, or work that needs the same people. Resolve conflicts by moving or combining changes, not by hoping. Release management, described in the Wikipedia article, bundles related changes into planned releases.
+## Risk scoring
+
+Rule-based scores are common. In a 2026 study at the bank ING, 175,000 closed change tickets over one year were linked to priority 1 and 2 incidents; about 2.4 percent were incident-inducing. Machine-learning models were compared with the bank's rule-based scoring; the results section was not read for this unit, so no performance figure is quoted. The lesson for you is the base rate: if only a few in a hundred changes cause incidents, a score is worth using only if it directs review effort to those few without drowning the team in false alarms. Track the outcome of every change (failed, caused an incident, rolled back) so that you can check any score against reality.
+
+## Change calendar, conflicts and rollout
+
+Keep one change calendar. Conflicts are changes that touch the same system, depend on each other or fall in a blackout period. Check them before approval. Roll out gradually: Google's SRE experience reports lessons such as canarying all changes, having a button that reverts whatever triggered the bad state, and that frequent, tested rollouts bring fewer surprises than rare large ones.
 
 ## Post-implementation review
 
-After a significant change, hold a short review: did it achieve its goal, was there an incident, did the rollback plan work if used, did the time estimate hold, what should we do differently? Record results in the change record and turn findings into concrete improvements, for example a new standard change or a better checklist. Review failed and emergency changes in particular, in a blameless way.
+Review failed, rolled-back and emergency changes without blame: what was the plan, what happened, what did we learn, which control would have caught it? Feed the results back into standard-change definitions, checklists and the risk score.
 
-## Asset lifecycle cost and compliance
+## Asset lifecycle, cost and compliance
 
-Total cost includes more than the purchase price: support, maintenance, licences, power, replacement and secure disposal. Use lifecycle data to plan renewals and to retire assets before they become a risk. Compliance covers licence terms, data deletion at retirement, and rules your organisation must follow, for example on data protection in the EU. Involve the responsible specialists; do not interpret legal questions alone.
+Total cost covers purchase, support, licences, energy, administration and retirement. Reclaiming unused licences saves money: if 120 licences are owned and 134 devices have the software, the gap is 14 licences, but if 18 of the installations were unused for months, reclaiming them closes it. The US GSA draft guidance suggests reviewing renewals at least three months before expiry and reassigning unused licences; Queensland's policy asks agencies to track, pool and transfer them. Retire assets with documented data removal (NIST SP 800-88).
 
-## Audit readiness
+## Audit readiness and CMDB quality
 
-Auditors ask for evidence: that changes were approved before implementation, that the approver was authorised, that tests and results are recorded, and that licences match use. Being audit-ready means these records exist as a by-product of normal work, are findable and are consistent. Sample your own records regularly and correct gaps.
-
-## CMDB data quality
-
-A CMDB that is wrong is worse than none, because people trust it. Define which CIs and attributes you need and no more. Name an owner for each data set, update records through the change process, and use automatic discovery or reconciliation where available to compare the CMDB with reality. Measure quality, for example the share of records with an owner, and fix systematic causes rather than single entries.
+An auditor will ask for evidence that changes were approved before implementation, that emergency changes were reviewed, that the inventory matches reality and that licences match entitlements. Sample your own records regularly. CIS Control 1 expects you to find unauthorised or unmanaged assets, so compare discovery results with the inventory. For the CMDB, define the owner of each CI class, the required attributes, the source of truth and how often it is checked; NIST SP 800-128 describes baseline configurations that change only through change control (read only in part).
 
 ## Worked example
 
-Before an audit you sample ten recent changes. In two, the approval was recorded after the work, and in one the rollback plan is missing. You find that the ticket form allowed saving without an approver. You adjust the form, add a mandatory field, review the three cases with their owners and write up the lessons. At the same time you compare the licence overview with discovery data and find unused licences you can reclaim at renewal. For the audit you prepare a short description of the process and the sample results.
+Last quarter 4 of 60 normal changes failed (6.7 percent) and 2 of the 4 were run during a patch window of another team. You add a conflict check to the calendar, move routine firmware updates to the standard type with a peer-review checklist, and keep a board slot only for high-impact changes. A discovery scan finds 37 devices not in the inventory; you trace them, record or remove them, and make the scan a monthly check. For the next audit you prepare a sample of 15 changes with approvals, tests and rollbacks.
 
 ## Key takeaways
 
-- Match approval effort to risk; keep the advisory body small, informed and focused.
-- A change calendar reveals conflicts and freeze periods before approval.
-- Post-implementation reviews turn experience into process improvements.
-- Lifecycle cost and compliance go beyond the purchase price.
-- Audit readiness means evidence is created during normal work.
-- CMDB quality needs defined scope, owners, update through change and regular comparison with reality.
+- Fit approval to risk; the evidence does not support heavy external gates for every change.
+- Use scores only if they beat chance on your own data; track outcomes.
+- Avoid conflicts with one calendar and roll out in small steps.
+- Review failures without blame and feed the lessons back.
+- Reconcile licences and discovery data regularly, so that records survive an audit.
