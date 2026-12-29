@@ -1,290 +1,434 @@
 competency: networking-fundamentals
 items:
-  - id: nf-f-switch-router
-    level: foundation
-    difficulty: 900
-    type: single
-    stem:
-      en: "What is the main job of a router in an office network?"
-      de: "Was ist die Hauptaufgabe eines Routers in einem Büronetzwerk?"
-    options:
-      - en: "It connects different networks, for example the office LAN and the internet."
-        de: "Er verbindet verschiedene Netze, zum Beispiel das Büro-LAN und das Internet."
-        correct: true
-      - en: "It translates every file that is sent into a format that the receiving device can open."
-        de: "Es übersetzt jede gesendete Datei in ein Format, das das empfangende Gerät öffnen kann."
-        correct: false
-      - en: "It stores the passwords of all users and checks them whenever someone signs in to a computer."
-        de: "Es speichert die Passwörter aller Nutzenden und prüft sie, wenn sich jemand an einem Computer anmeldet."
-        correct: false
-      - en: "It gives every device on the local network its own name, so that IP addresses are no longer needed."
-        de: "Es gibt jedem Gerät im lokalen Netz einen eigenen Namen, sodass IP-Adressen nicht mehr nötig sind."
-        correct: false
-    explanation:
-      en: "A switch connects devices inside one network, an access point adds radio access, and a router connects separate networks. Small devices often combine all three roles."
-      de: "Ein Switch verbindet Geräte innerhalb eines Netzes, ein Access Point ergänzt den Funkzugang, und ein Router verbindet getrennte Netze. Kleine Geräte vereinen oft alle drei Rollen."
-    source: https://en.wikipedia.org/wiki/IP_address
-  - id: nf-f-dhcp
-    level: foundation
-    difficulty: 950
-    type: single
-    stem:
-      en: "What does DHCP do for a device that joins the network?"
-      de: "Was leistet DHCP für ein Gerät, das dem Netz beitritt?"
-    options:
-      - en: "It automatically assigns an IP address and related settings."
-        de: "Es weist automatisch eine IP-Adresse und zugehörige Einstellungen zu."
-        correct: true
-      - en: "It encrypts all traffic of the device so that nobody on the network can read what is sent."
-        de: "Es verschlüsselt den gesamten Datenverkehr des Geräts, sodass niemand im Netz mitlesen kann."
-        correct: false
-      - en: "It blocks websites that are not work related, based on a list kept by the network team."
-        de: "Es sperrt nicht arbeitsbezogene Websites anhand einer Liste, die das Netzwerkteam pflegt."
-        correct: false
-      - en: "It translates the names of websites into addresses, so that the user can type names in the browser."
-        de: "Es übersetzt die Namen von Websites in Adressen, damit Nutzende im Browser Namen eingeben können."
-        correct: false
-    explanation:
-      en: "DHCP hands out addresses and settings such as gateway and DNS server so that nobody has to configure each device by hand."
-      de: "DHCP vergibt Adressen und Einstellungen wie Gateway und DNS-Server, damit niemand jedes Gerät von Hand einrichten muss."
-    source: https://en.wikipedia.org/wiki/IP_address
-  - id: nf-f-dns
-    level: foundation
-    difficulty: 1000
-    type: single
-    stem:
-      en: "A website does not open by its name, but it opens when you type its IP address. Which service is the most likely cause?"
-      de: "Eine Website öffnet sich nicht über ihren Namen, aber über ihre IP-Adresse. Welcher Dienst ist die wahrscheinlichste Ursache?"
-    options:
-      - en: "DNS, which translates names into IP addresses."
-        de: "DNS, das Namen in IP-Adressen übersetzt."
-        correct: true
-      - en: "The power supply of the switch."
-        de: "Das Netzteil des Switches."
-        correct: false
-      - en: "The monitor settings."
-        de: "Die Monitor-Einstellungen."
-        correct: false
-      - en: "The keyboard layout."
-        de: "Das Tastaturlayout."
-        correct: false
-    explanation:
-      en: "If the address works, the connection is fine. The missing step is the translation of the name, which is the job of DNS."
-      de: "Funktioniert die Adresse, ist die Verbindung in Ordnung. Es fehlt die Übersetzung des Namens, und die ist Aufgabe von DNS."
-    source: https://en.wikipedia.org/wiki/Domain_Name_System
-  - id: nf-f-first-check
-    level: foundation
-    difficulty: 1050
-    type: single
-    stem:
-      en: "One user reports no network. Which first step helps most to find out whether the problem is local to that device?"
-      de: "Eine Person meldet kein Netzwerk. Welcher erste Schritt hilft am meisten herauszufinden, ob das Problem nur dieses Gerät betrifft?"
-    options:
-      - en: "Check whether other devices nearby can connect."
-        de: "Prüfen, ob andere Geräte in der Nähe eine Verbindung haben."
-        correct: true
-      - en: "Reinstall the operating system."
-        de: "Das Betriebssystem neu installieren."
-        correct: false
-      - en: "Replace the router at once."
-        de: "Sofort den Router austauschen."
-        correct: false
-      - en: "Ask the user to try again tomorrow."
-        de: "Die Person bitten, es morgen erneut zu versuchen."
-        correct: false
-    explanation:
-      en: "Comparing with other devices separates a single-device fault from a problem with the access point, switch or uplink, before you change anything."
-      de: "Der Vergleich mit anderen Geräten trennt einen Einzelgerätefehler von einem Problem mit Access Point, Switch oder Anbindung, bevor du etwas veränderst."
-    source: https://en.wikipedia.org/wiki/IP_address
-  - id: nf-p-gateway
-    level: practitioner
-    difficulty: 1190
-    type: single
-    stem:
-      en: "A laptop can reach printers in its own subnet but nothing in other networks. Which setting is the most likely cause?"
-      de: "Ein Laptop erreicht Drucker im eigenen Subnetz, aber nichts in anderen Netzen. Welche Einstellung ist die wahrscheinlichste Ursache?"
-    options:
-      - en: "A wrong or missing default gateway."
-        de: "Ein falsches oder fehlendes Standardgateway."
-        correct: true
-      - en: "A hostname that is too long, so the laptop cannot be addressed from other networks."
-        de: "Ein zu langer Hostname, sodass der Laptop aus anderen Netzen nicht angesprochen werden kann."
-        correct: false
-      - en: "A DNS server that is slow to answer, so that remote names take a long time to resolve."
-        de: "Ein DNS-Server, der langsam antwortet, sodass entfernte Namen lange zur Auflösung brauchen."
-        correct: false
-      - en: "An outdated driver for the wireless adapter, which only allows connections to nearby devices."
-        de: "Ein veralteter Treiber des WLAN-Adapters, der nur Verbindungen zu nahen Geräten zulässt."
-        correct: false
-    explanation:
-      en: "Traffic to other networks is sent to the default gateway. Without a correct one, only the local subnet is reachable."
-      de: "Verkehr in andere Netze geht an das Standardgateway. Ohne ein korrektes ist nur das lokale Subnetz erreichbar."
-    source: https://en.wikipedia.org/wiki/Subnetwork
-  - id: nf-p-dns-ip
-    level: practitioner
-    difficulty: 1240
-    type: single
-    stem:
-      en: "Ping to an IP address works, ping to the matching name fails. What is the best next step?"
-      de: "Ping auf eine IP-Adresse klappt, Ping auf den passenden Namen schlägt fehl. Was ist der beste nächste Schritt?"
-    options:
-      - en: "Check which DNS server the client uses and test name resolution, for example with nslookup."
-        de: "Prüfen, welchen DNS-Server der Client nutzt, und die Namensauflösung testen, z. B. mit nslookup."
-        correct: true
-      - en: "Replace the network cable, because a cable fault typically lets only some kinds of requests fail."
-        de: "Das Netzwerkkabel ersetzen, weil ein Kabelfehler typischerweise nur bestimmte Anfragen scheitern lässt."
-        correct: false
-      - en: "Change the subnet mask of the client, since a wrong mask lets name lookups fail but pings succeed."
-        de: "Die Subnetzmaske des Clients ändern, da eine falsche Maske Namensabfragen scheitern, Pings aber gelingen lässt."
-        correct: false
-      - en: "Disable the firewall on all servers, so that the name-based request is no longer blocked anywhere."
-        de: "Die Firewall auf allen Servern abschalten, damit die namensbasierte Anfrage nirgends mehr blockiert wird."
-        correct: false
-    explanation:
-      en: "Reaching the address by number shows that the path works. The fault lies in name resolution, so test DNS directly."
-      de: "Dass die Adresse per Nummer erreichbar ist, zeigt, dass der Weg funktioniert. Der Fehler liegt in der Namensauflösung, also teste DNS direkt."
-    source: https://en.wikipedia.org/wiki/Domain_Name_System
-  - id: nf-p-vpn
-    level: practitioner
-    difficulty: 1290
-    type: single
-    stem:
-      en: "What does a VPN protect, and what does it not do?"
-      de: "Was schützt ein VPN, und was leistet es nicht?"
-    options:
-      - en: "It protects traffic in transit with an encrypted tunnel, but does not make an infected device safe."
-        de: "Es schützt Daten auf dem Transportweg durch einen verschlüsselten Tunnel, macht ein infiziertes Gerät aber nicht sicher."
-        correct: true
-      - en: "It removes malware from the device, because all traffic is scanned before it enters the tunnel."
-        de: "Es entfernt Schadsoftware vom Gerät, weil der gesamte Datenverkehr vor dem Tunnel geprüft wird."
-        correct: false
-      - en: "It makes sign-in with a password unnecessary, because the tunnel already proves who the user is."
-        de: "Es macht die Anmeldung mit Passwort überflüssig, weil der Tunnel bereits belegt, wer die Person ist."
-        correct: false
-      - en: "It guarantees that every website reached through the tunnel is trustworthy and free of harmful content."
-        de: "Es garantiert, dass jede über den Tunnel erreichte Website vertrauenswürdig und frei von schädlichen Inhalten ist."
-        correct: false
-    explanation:
-      en: "A VPN secures the connection between the device and the target network. The state of the device and the sign-in controls still matter."
-      de: "Ein VPN sichert die Verbindung zwischen Gerät und Zielnetz. Der Zustand des Geräts und die Anmeldekontrollen bleiben wichtig."
-    source: https://en.wikipedia.org/wiki/Virtual_private_network
-  - id: nf-p-port
-    level: practitioner
-    difficulty: 1340
-    type: single
-    stem:
-      en: "A server answers ping, but its web service cannot be reached from the staff network. What is a plausible cause?"
-      de: "Ein Server antwortet auf Ping, sein Webdienst ist aber aus dem Mitarbeitenden-Netz nicht erreichbar. Was ist eine plausible Ursache?"
-    options:
-      - en: "A firewall rule blocks the service's port, or the service is not running."
-        de: "Eine Firewall-Regel blockiert den Port des Dienstes, oder der Dienst läuft nicht."
-        correct: true
-      - en: "Ping can never work while a server is online, so the result shows the server is already faulty."
-        de: "Ping kann bei einem laufenden Server nie funktionieren, daher zeigt das Ergebnis einen Serverfehler."
-        correct: false
-      - en: "The server has no IP address, so it cannot be reached by any kind of request from the staff network."
-        de: "Der Server hat keine IP-Adresse, daher ist er aus dem Mitarbeiternetz mit keiner Anfrage erreichbar."
-        correct: false
-      - en: "The network cable of the server is unplugged, which would stop the web service but not the ping."
-        de: "Das Netzwerkkabel des Servers ist gezogen, was den Webdienst, aber nicht den Ping stoppen würde."
-        correct: false
-    explanation:
-      en: "Ping shows the host is reachable. A service is reached through a port, so a blocking rule or a stopped service explains the symptom."
-      de: "Ping zeigt, dass der Host erreichbar ist. Ein Dienst wird über einen Port erreicht, daher erklären eine blockierende Regel oder ein gestoppter Dienst das Symptom."
-    source: https://en.wikipedia.org/wiki/Firewall_(computing)
-  - id: nf-a-segmentation
-    level: advanced
-    difficulty: 1520
-    type: single
-    stem:
-      en: "What is the main security benefit of network segmentation?"
-      de: "Was ist der wichtigste Sicherheitsvorteil der Netzwerksegmentierung?"
-    options:
-      - en: "A compromise in one zone is limited by rules between the zones."
-        de: "Eine Kompromittierung in einer Zone wird durch Regeln zwischen den Zonen begrenzt."
-        correct: true
-      - en: "It removes the need for patching, because separated zones cannot be reached by outside attackers."
-        de: "Es macht Patchen überflüssig, weil getrennte Zonen für Angreifende von außen nicht erreichbar sind."
-        correct: false
-      - en: "It makes all traffic faster in every case, because each zone has its own bandwidth and fewer devices."
-        de: "Es beschleunigt jeden Datenverkehr, weil jede Zone eigene Bandbreite und weniger Geräte hat."
-        correct: false
-      - en: "It prevents any device from being attacked, because zones are invisible from the other zones."
-        de: "Es verhindert, dass irgendein Gerät angegriffen wird, weil Zonen für andere Zonen unsichtbar sind."
-        correct: false
-    explanation:
-      en: "Segmentation does not stop attacks, but it limits lateral movement. Patching and other controls remain necessary."
-      de: "Segmentierung stoppt keine Angriffe, begrenzt aber die seitliche Ausbreitung. Patchen und andere Maßnahmen bleiben nötig."
-    source: https://en.wikipedia.org/wiki/Subnetwork
-  - id: nf-a-zerotrust
-    level: advanced
-    difficulty: 1580
-    type: single
-    stem:
-      en: "Which statement best describes the idea of zero trust?"
-      de: "Welche Aussage beschreibt die Idee von Zero Trust am besten?"
-    options:
-      - en: "Access is decided per request from identity, device state and context, not from network location."
-        de: "Zugriff wird pro Anfrage anhand von Identität, Gerätezustand und Kontext entschieden, nicht anhand des Netzstandorts."
-        correct: true
-      - en: "Everything inside the office network is trusted automatically, while all outside access is verified."
-        de: "Alles im Büronetz wird automatisch vertraut, während jeder Zugriff von außen geprüft wird."
-        correct: false
-      - en: "Nobody may use the network until each user has signed a policy that confirms they are trustworthy."
-        de: "Niemand darf das Netz nutzen, bevor jede Person eine Richtlinie unterschrieben hat, die ihre Vertrauenswürdigkeit bestätigt."
-        correct: false
-      - en: "A strong firewall at the border is sufficient, as long as it is configured and monitored carefully."
-        de: "Eine starke Firewall am Netzrand genügt, solange sie sorgfältig konfiguriert und überwacht wird."
-        correct: false
-    explanation:
-      en: "Zero trust removes implicit trust based on location and checks each request, while giving only the access that is needed."
-      de: "Zero Trust entfernt das implizite Vertrauen aufgrund des Standorts und prüft jede Anfrage, bei Zugriff nur im nötigen Umfang."
-    source: https://en.wikipedia.org/wiki/Firewall_(computing)
-  - id: nf-a-spof
-    level: advanced
-    difficulty: 1550
-    type: single
-    stem:
-      en: "A site has one internet uplink. How should the risk be handled?"
-      de: "Ein Standort hat nur eine Internetanbindung. Wie sollte das Risiko behandelt werden?"
-    options:
-      - en: "Identify it as a single point of failure, weigh a second path against business impact, and test failover."
-        de: "Es als Single Point of Failure erkennen, einen zweiten Pfad gegen die geschäftlichen Auswirkungen abwägen und den Failover testen."
-        correct: true
-      - en: "Buy a second uplink from the same provider at once, because redundancy is always worth its cost."
-        de: "Sofort einen zweiten Anschluss beim selben Anbieter kaufen, weil sich Redundanz immer lohnt."
-        correct: false
-      - en: "Accept the risk permanently, because the provider's contract already covers any outage of the uplink."
-        de: "Das Risiko dauerhaft akzeptieren, weil der Vertrag mit dem Anbieter jeden Ausfall des Anschlusses abdeckt."
-        correct: false
-      - en: "Add a backup uplink and document it, but skip failover tests so that production is never disturbed."
-        de: "Einen Ersatzanschluss einrichten und dokumentieren, aber Failover-Tests auslassen, damit der Betrieb nie gestört wird."
-        correct: false
-    explanation:
-      en: "Redundancy costs money and adds complexity, so it is justified by impact, and untested failover cannot be relied on."
-      de: "Redundanz kostet Geld und erhöht die Komplexität, wird also durch die Auswirkungen begründet, und ungetestetes Failover ist nicht verlässlich."
-    source: https://en.wikipedia.org/wiki/OSI_model
-  - id: nf-a-change
-    level: advanced
-    difficulty: 1620
-    type: single
-    stem:
-      en: "Which preparation is most important before changing a firewall rule set in production?"
-      de: "Welche Vorbereitung ist vor der Änderung eines Firewall-Regelsatzes im Betrieb am wichtigsten?"
-    options:
-      - en: "Know the dependent systems, define verification steps and have a tested rollback plan."
-        de: "Die abhängigen Systeme kennen, Prüfschritte festlegen und einen getesteten Rückfallplan haben."
-        correct: true
-      - en: "Apply the change quietly outside working hours, so that no user notices anything and nobody panics."
-        de: "Die Änderung unauffällig außerhalb der Arbeitszeit durchführen, damit niemand etwas bemerkt und keine Panik entsteht."
-        correct: false
-      - en: "Delete the old documentation first, so that nobody follows outdated rules after the change is done."
-        de: "Zuerst die alte Dokumentation löschen, damit nach der Änderung niemand veralteten Regeln folgt."
-        correct: false
-      - en: "Bundle several unrelated rule changes into one window, so that the risk of disruption is taken only once."
-        de: "Mehrere unabhängige Regeländerungen in einem Zeitfenster bündeln, damit das Störungsrisiko nur einmal eingegangen wird."
-        correct: false
-    explanation:
-      en: "Impact analysis, verification and rollback keep a faulty change from becoming a long outage."
-      de: "Auswirkungsanalyse, Prüfung und Rückfall verhindern, dass eine fehlerhafte Änderung zu einem langen Ausfall wird."
-    source: https://en.wikipedia.org/wiki/Firewall_(computing)
+- id: nf-f-router
+  level: foundation
+  difficulty: 900
+  type: single
+  stem:
+    en: An office has 30 PCs connected through switches. Which device connects this office network to the internet?
+    de: Ein Büro hat 30 PCs, die über Switches verbunden sind. Welches Gerät verbindet dieses Büronetz mit dem Internet?
+  options:
+  - en: A second switch, which passes frames between the PCs and the provider.
+    de: Ein zweiter Switch, der Datenrahmen zwischen den PCs und dem Anbieter weitergibt.
+    correct: false
+  - en: The access point, which turns the wired network into a Wi-Fi network.
+    de: Der Access Point, der das Kabelnetz in ein WLAN verwandelt.
+    correct: false
+  - en: The router, which links the office network to another network.
+    de: Der Router, der das Büronetz mit einem anderen Netz verbindet.
+    correct: true
+  - en: The DHCP service, which assigns every PC an address for the day.
+    de: Der DHCP-Dienst, der jedem PC für den Tag eine Adresse zuweist.
+    correct: false
+  explanation:
+    en: A router connects separate networks, here the office LAN and the internet. Switches connect devices inside one network, an access point adds radio access, and DHCP assigns addresses but does not carry traffic between networks. In small offices one box often does several of these jobs.
+    de: Ein Router verbindet getrennte Netze, hier das Büro-LAN und das Internet. Switches verbinden Geräte innerhalb eines Netzes, ein Access Point ergänzt den Funkzugang, und DHCP vergibt Adressen, transportiert aber keinen Verkehr zwischen Netzen. In kleinen Büros übernimmt oft ein Gerät mehrere dieser Aufgaben.
+  source: https://developer.mozilla.org/de/docs/Learn_web_development/Howto/Web_mechanics/How_does_the_Internet_work
+- id: nf-f-169
+  level: foundation
+  difficulty: 1000
+  type: single
+  stem:
+    en: A laptop shows "connected, no internet" and its address is 169.254.37.12, while colleagues on the same Wi-Fi work. What does the address most likely tell you?
+    de: Ein Laptop zeigt "verbunden, kein Internet" und hat die Adresse 169.254.37.12, während Kolleginnen und Kollegen im selben WLAN arbeiten. Was verrät die Adresse am wahrscheinlichsten?
+  options:
+  - en: The laptop chose the address itself because no DHCP answer reached it.
+    de: Der Laptop hat sich die Adresse selbst gewählt, weil keine DHCP-Antwort bei ihm ankam.
+    correct: true
+  - en: The office router has failed, so every device in the building has lost its address.
+    de: Der Büro-Router ist ausgefallen, deshalb haben alle Geräte im Gebäude ihre Adresse verloren.
+    correct: false
+  - en: The website names cannot be translated, because the DNS server has no record for them.
+    de: Die Website-Namen lassen sich nicht übersetzen, weil der DNS-Server keinen Eintrag dafür hat.
+    correct: false
+  - en: The laptop received a public address from the internet provider that the firewall blocks.
+    de: Der Laptop hat vom Internetanbieter eine öffentliche Adresse erhalten, die die Firewall blockiert.
+    correct: false
+  explanation:
+    en: Addresses in 169.254.0.0/16 are chosen by a device itself when no other configuration mechanism is available (RFC 3927). Since colleagues work, the router and DNS are not the first suspects; the laptop never got an address from DHCP. Reconnecting, or checking the path to the DHCP service, is the next step.
+    de: Adressen in 169.254.0.0/16 wählt ein Gerät selbst, wenn kein anderer Konfigurationsweg verfügbar ist (RFC 3927). Da die anderen arbeiten, sind Router und DNS nicht die ersten Verdächtigen; der Laptop hat von DHCP nie eine Adresse bekommen. Als Nächstes erneut verbinden oder den Weg zum DHCP-Dienst prüfen.
+  source: https://rfc-editor.org/rfc/rfc3927.html
+- id: nf-f-dns
+  level: foundation
+  difficulty: 1000
+  type: single
+  stem:
+    en: A website does not open by its name, but it opens when you type its IP address in the browser. Which service is the most likely cause?
+    de: Eine Website öffnet sich nicht über ihren Namen, aber über ihre IP-Adresse im Browser. Welcher Dienst ist die wahrscheinlichste Ursache?
+  options:
+  - en: DHCP, which hands out the laptop's own address and settings.
+    de: DHCP, das dem Laptop seine eigene Adresse und Einstellungen zuteilt.
+    correct: false
+  - en: The switch, which forwards frames between the cables.
+    de: Der Switch, der Datenrahmen zwischen den Kabeln weiterleitet.
+    correct: false
+  - en: The access point, which provides the radio connection.
+    de: Der Access Point, der die Funkverbindung bereitstellt.
+    correct: false
+  - en: DNS, which translates names into IP addresses.
+    de: DNS, das Namen in IP-Adressen übersetzt.
+    correct: true
+  explanation:
+    en: If the network can reach the server by number, the physical connection and addressing work. What fails is turning the name into a number, which is the job of DNS.
+    de: Wenn das Netz den Server über die Nummer erreicht, funktionieren Verbindung und Adressierung. Es scheitert die Umwandlung des Namens in eine Nummer, und das ist die Aufgabe von DNS.
+  source: https://rfc-editor.org/rfc/rfc1034.html
+- id: nf-f-room
+  level: foundation
+  difficulty: 1050
+  type: single
+  stem:
+    en: Five people in one meeting room lose their network connection at the same moment. People in other rooms are not affected. Where do you look first?
+    de: Fünf Personen in einem Besprechungsraum verlieren gleichzeitig die Netzverbindung. Personen in anderen Räumen sind nicht betroffen. Wo suchst du zuerst?
+  options:
+  - en: At the five laptops, one after the other, because each has its own fault.
+    de: Bei den fünf Laptops, einem nach dem anderen, weil jedes einen eigenen Fehler hat.
+    correct: false
+  - en: At the switch or access point that serves the room.
+    de: Beim Switch oder Access Point, der den Raum versorgt.
+    correct: true
+  - en: At the internet provider, because the whole connection to the outside has failed.
+    de: Beim Internetanbieter, weil die gesamte Verbindung nach außen ausgefallen ist.
+    correct: false
+  - en: At the website the group was using, because it has stopped answering.
+    de: Bei der Website, die die Gruppe nutzte, weil sie nicht mehr antwortet.
+    correct: false
+  explanation:
+    en: A fault that affects several devices in one place and nobody elsewhere points to the shared piece of equipment for that place. A provider fault would hit everyone, and five identical laptop faults at the same moment are unlikely. Comparing who is affected is the cheapest first check.
+    de: Ein Fehler, der mehrere Geräte an einem Ort und niemanden sonst trifft, deutet auf die gemeinsam genutzte Technik dieses Ortes. Ein Providerfehler träfe alle, und fünf gleiche Laptop-Fehler im selben Moment sind unwahrscheinlich. Der Vergleich, wer betroffen ist, ist die günstigste erste Prüfung.
+  source: https://developer.mozilla.org/de/docs/Learn_web_development/Howto/Web_mechanics/How_does_the_Internet_work
+- id: nf-f-ping-chain
+  level: foundation
+  difficulty: 1050
+  type: single
+  stem:
+    en: From a laptop, a ping to the office router gets an answer, but a ping to an address on the internet and a ping to a website name get none. What does this suggest?
+    de: Von einem Laptop bekommt ein Ping an den Büro-Router eine Antwort, aber ein Ping an eine Adresse im Internet und ein Ping an einen Website-Namen bekommen keine. Was deutet das an?
+  options:
+  - en: The laptop's Wi-Fi card is defective, because it cannot communicate with any other device.
+    de: Die WLAN-Karte des Laptops ist defekt, weil sie mit keinem anderen Gerät kommunizieren kann.
+    correct: false
+  - en: The break lies between the router and the internet, for example at the uplink or in the router's own settings.
+    de: Die Unterbrechung liegt zwischen Router und Internet, zum Beispiel an der Anbindung oder in den Einstellungen des Routers.
+    correct: true
+  - en: The laptop has no address, because DHCP did not answer when the laptop joined the network.
+    de: Der Laptop hat keine Adresse, weil DHCP beim Beitritt zum Netz nicht geantwortet hat.
+    correct: false
+  - en: The website's owner has deleted the DNS record, so the name no longer exists anywhere.
+    de: Die Betreiber der Website haben den DNS-Eintrag gelöscht, sodass der Name nirgends mehr existiert.
+    correct: false
+  explanation:
+    en: The answer from the router shows that the laptop has an address and a working link to the local network. The failure starts beyond the router. A name test fails too, but with an unreachable internet address you cannot separate DNS from the uplink yet. Remember that some devices do not answer ping at all, so silence is a hint, not proof.
+    de: Die Antwort des Routers zeigt, dass der Laptop eine Adresse und eine funktionierende Verbindung ins lokale Netz hat. Der Fehler beginnt hinter dem Router. Der Namenstest scheitert ebenfalls, aber bei unerreichbarer Internetadresse lässt sich DNS noch nicht von der Anbindung trennen. Manche Geräte antworten gar nicht auf Ping, Schweigen ist also ein Hinweis, kein Beweis.
+  source: https://rfc-editor.org/rfc/rfc3927.html
+- id: nf-p-subnet
+  level: practitioner
+  difficulty: 1200
+  type: single
+  stem:
+    en: A laptop has the address 192.168.10.130/26 and a printer has 192.168.10.200/26. Are they in the same subnet?
+    de: Ein Laptop hat die Adresse 192.168.10.130/26 und ein Drucker 192.168.10.200/26. Liegen sie im selben Subnetz?
+  options:
+  - en: "Yes: both addresses start with 192.168.10, so they belong to the same network."
+    de: "Ja: Beide Adressen beginnen mit 192.168.10, sie gehören also zum selben Netz."
+    correct: false
+  - en: "Yes: a /26 covers .0 to .255, so every address in the range is reachable directly."
+    de: "Ja: Ein /26 deckt .0 bis .255 ab, jede Adresse des Bereichs ist also direkt erreichbar."
+    correct: false
+  - en: "No: the printer's address .200 is the broadcast address of the laptop's block."
+    de: "Nein: Die Adresse .200 des Druckers ist die Broadcast-Adresse des Blocks des Laptops."
+    correct: false
+  - en: "No: the laptop is in the block .128 to .191, the printer in .192 to .255."
+    de: "Nein: Der Laptop liegt im Block .128 bis .191, der Drucker in .192 bis .255."
+    correct: true
+  explanation:
+    en: "A /26 has 64 addresses, so the /24 splits into four blocks of 64: .0-.63, .64-.127, .128-.191 and .192-.255. The laptop is in the third block and the printer in the fourth, so traffic between them has to go through a router. The broadcast address of the laptop's block would be .191, not .200."
+    de: "Ein /26 hat 64 Adressen, das /24 teilt sich also in vier Blöcke zu 64: .0-.63, .64-.127, .128-.191 und .192-.255. Der Laptop liegt im dritten, der Drucker im vierten Block, der Verkehr muss also über einen Router. Die Broadcast-Adresse im Block des Laptops wäre .191, nicht .200."
+  source: https://www.rfc-editor.org/rfc/rfc1918
+- id: nf-p-private
+  level: practitioner
+  difficulty: 1250
+  type: single
+  stem:
+    en: A colleague wants to set up an internal test network and asks which of these addresses is in a private range under RFC 1918. Which one is?
+    de: Eine Kollegin will ein internes Testnetz einrichten und fragt, welche dieser Adressen in einem privaten Bereich nach RFC 1918 liegt. Welche ist es?
+  options:
+  - en: 172.20.4.9
+    de: 172.20.4.9
+    correct: true
+  - en: 172.32.4.9
+    de: 172.32.4.9
+    correct: false
+  - en: 169.254.4.9
+    de: 169.254.4.9
+    correct: false
+  - en: 192.169.4.9
+    de: 192.169.4.9
+    correct: false
+  explanation:
+    en: The private block 172.16.0.0/12 runs from 172.16.0.0 to 172.31.255.255, so 172.20.4.9 is private. 172.32.x.x lies just outside it, 169.254.x.x is the self-assigned link-local range (RFC 3927) and 192.169.x.x is not 192.168.x.x.
+    de: Der private Block 172.16.0.0/12 reicht von 172.16.0.0 bis 172.31.255.255, 172.20.4.9 ist also privat. 172.32.x.x liegt knapp außerhalb, 169.254.x.x ist der selbst vergebene Link-Local-Bereich (RFC 3927), und 192.169.x.x ist nicht 192.168.x.x.
+  source: https://www.rfc-editor.org/rfc/rfc1918
+- id: nf-p-dns-ttl
+  level: practitioner
+  difficulty: 1300
+  type: single
+  stem:
+    en: At 10:00 you change a DNS record to a new server address. Its TTL is one hour. A resolver cached the old answer at 09:50. Until when may it keep giving the old address?
+    de: Um 10:00 änderst du einen DNS-Eintrag auf eine neue Serveradresse. Seine TTL beträgt eine Stunde. Ein Resolver hat die alte Antwort um 09:50 gespeichert. Bis wann darf er die alte Adresse weiter ausliefern?
+  options:
+  - en: Until 10:00, because the change immediately removes the old answer everywhere.
+    de: Bis 10:00, weil die Änderung die alte Antwort sofort überall entfernt.
+    correct: false
+  - en: Until about 11:00, because the hour starts from the moment of the change.
+    de: Bis etwa 11:00, weil die Stunde ab dem Zeitpunkt der Änderung läuft.
+    correct: false
+  - en: Until about 10:50, when the cached copy reaches its time limit.
+    de: Bis etwa 10:50, wenn die gespeicherte Kopie ihr Zeitlimit erreicht.
+    correct: true
+  - en: Until midnight, because resolvers refresh their copy only once a day.
+    de: Bis Mitternacht, weil Resolver ihre Kopie nur einmal am Tag erneuern.
+    correct: false
+  explanation:
+    en: The TTL is a time limit on how long a record may be kept in a cache (RFC 1034). It counts from when the resolver stored the answer, so a copy from 09:50 may live until about 10:50. Different resolvers cached at different times, which is why a change reaches users gradually.
+    de: Die TTL ist ein Zeitlimit dafür, wie lange ein Eintrag zwischengespeichert werden darf (RFC 1034). Sie läuft ab dem Moment, in dem der Resolver die Antwort gespeichert hat, eine Kopie von 09:50 darf also bis etwa 10:50 leben. Verschiedene Resolver haben zu verschiedenen Zeiten gespeichert, deshalb erreicht eine Änderung die Nutzenden nach und nach.
+  source: https://rfc-editor.org/rfc/rfc1034.html
+- id: nf-p-fw-order
+  level: practitioner
+  difficulty: 1350
+  type: single
+  stem:
+    en: "A firewall has these rules, read from the top: 1) allow any to the web server on port 443, 2) deny guest network to the web server, 3) deny everything else. A guest device opens the web server on port 443. What happens, and what is the fix?"
+    de: "Eine Firewall hat diese Regeln, von oben gelesen: 1) alle zum Webserver auf Port 443 erlauben, 2) Gästenetz zum Webserver verbieten, 3) alles andere verbieten. Ein Gästegerät ruft den Webserver auf Port 443 auf. Was passiert, und was ist die Lösung?"
+  options:
+  - en: It is blocked by rule 2, because a deny rule always beats an allow rule.
+    de: Es wird durch Regel 2 blockiert, weil eine Verbotsregel eine Erlaubnisregel überstimmt.
+    correct: false
+  - en: It is blocked by rule 3, because guest traffic is not mentioned in rule 1.
+    de: Es wird durch Regel 3 blockiert, weil Gästeverkehr in Regel 1 nicht erwähnt wird.
+    correct: false
+  - en: It is allowed, and the fix is to delete rule 3 so that the order no longer matters.
+    de: Es wird erlaubt, und die Lösung ist, Regel 3 zu löschen, damit die Reihenfolge keine Rolle mehr spielt.
+    correct: false
+  - en: It is allowed by rule 1; the guest deny rule must move above the broad allow rule.
+    de: Es wird durch Regel 1 erlaubt; die Verbotsregel für Gäste muss über die breite Erlaubnisregel.
+    correct: true
+  explanation:
+    en: "Rules are processed from the top and the first match wins, so rule 1 matches the guest traffic before rule 2 is looked at. The specific deny has to come before the broad allow. Deleting the final deny-all would make things worse: the NCSC recommends allowing the minimum necessary and ending with a deny-all rule."
+    de: "Regeln werden von oben abgearbeitet, und die erste passende gewinnt, Regel 1 greift also für den Gästeverkehr, bevor Regel 2 angesehen wird. Das spezifische Verbot muss vor der breiten Erlaubnis stehen. Die abschließende Regel zu löschen, wäre schlimmer: Das NCSC empfiehlt, nur das Nötigste zu erlauben und mit einer Regel \"alles verbieten\" zu enden."
+  source: https://www.ncsc.gov.uk/guidance/network-security-fundamentals
+- id: nf-p-vpn-name
+  level: practitioner
+  difficulty: 1350
+  type: single
+  stem:
+    en: A remote employee is connected through the VPN. She can open the internal file server by its IP address, but not by its name. What is the most likely cause?
+    de: Eine Mitarbeiterin im Homeoffice ist per VPN verbunden. Sie erreicht den internen Dateiserver über seine IP-Adresse, aber nicht über seinen Namen. Was ist die wahrscheinlichste Ursache?
+  options:
+  - en: The VPN tunnel is not working, so no traffic reaches the company network.
+    de: Der VPN-Tunnel funktioniert nicht, sodass kein Verkehr das Firmennetz erreicht.
+    correct: false
+  - en: Her laptop is not asking the internal DNS server for internal names.
+    de: Ihr Laptop fragt den internen DNS-Server nicht nach internen Namen.
+    correct: true
+  - en: The file server has no IP address, because DHCP has not assigned one yet.
+    de: Der Dateiserver hat keine IP-Adresse, weil DHCP ihm noch keine zugewiesen hat.
+    correct: false
+  - en: The firewall blocks port 443, so every request to the server is dropped.
+    de: Die Firewall blockiert Port 443, sodass jede Anfrage an den Server verworfen wird.
+    correct: false
+  explanation:
+    en: Reaching the server by number proves that the tunnel, addressing and filtering work for that connection. What fails is name resolution, and a common reason is that the client still uses a home or public DNS server that does not know internal names. Check which DNS server the client uses over the tunnel.
+    de: Der Zugriff per Nummer beweist, dass Tunnel, Adressierung und Filterung für diese Verbindung funktionieren. Es scheitert die Namensauflösung, und ein häufiger Grund ist, dass der Client weiter einen privaten oder öffentlichen DNS-Server nutzt, der interne Namen nicht kennt. Prüfe, welchen DNS-Server der Client über den Tunnel nutzt.
+  source: https://rfc-editor.org/rfc/rfc1034.html
+- id: nf-p-duplicate-ip
+  level: practitioner
+  difficulty: 1300
+  type: single
+  stem:
+    en: "Two PCs in the finance office lose their connection in turns: when one works, the other drops, and a few minutes later it reverses. What should you check first?"
+    de: "Zwei PCs im Finanzbüro verlieren abwechselnd die Verbindung: Läuft der eine, fällt der andere aus, und nach einigen Minuten kehrt es sich um. Was prüfst du zuerst?"
+  options:
+  - en: Whether both PCs have been configured with the same IP address.
+    de: Ob beide PCs mit derselben IP-Adresse eingerichtet wurden.
+    correct: true
+  - en: Whether the switch has run out of ports, because that blocks the second device.
+    de: Ob dem Switch die Ports ausgegangen sind, weil das das zweite Gerät blockiert.
+    correct: false
+  - en: Whether the DNS record of the finance server has a very low time limit.
+    de: Ob der DNS-Eintrag des Finanzservers ein sehr kurzes Zeitlimit hat.
+    correct: false
+  - en: Whether the VPN software is installed on both PCs at the same time.
+    de: Ob auf beiden PCs gleichzeitig die VPN-Software installiert ist.
+    correct: false
+  explanation:
+    en: "Two devices with the same IP address disturb each other: the traffic goes to whichever claims the address at that moment, which produces the alternating pattern. Typical causes are a manual address inside the DHCP pool or a copied configuration. Both PCs are physically connected, so a port shortage would not alternate."
+    de: "Zwei Geräte mit derselben IP-Adresse stören sich gegenseitig: Der Verkehr geht an das Gerät, das die Adresse gerade für sich beansprucht, daraus entsteht das Wechselmuster. Typische Ursachen sind eine manuelle Adresse im DHCP-Bereich oder eine kopierte Konfiguration. Beide PCs sind physisch verbunden, ein Portmangel würde nicht abwechseln."
+  source: https://developer.mozilla.org/de/docs/Learn_web_development/Howto/Web_mechanics/How_does_the_Internet_work
+- id: nf-a-zt-product
+  level: advanced
+  difficulty: 1500
+  type: single
+  stem:
+    en: A vendor offers a "zero trust platform" and promises that the company will be zero trust after installation. How should you assess this against NIST SP 800-207?
+    de: Ein Hersteller bietet eine "Zero-Trust-Plattform" an und verspricht, dass das Unternehmen nach der Installation Zero Trust sei. Wie bewertest du das gegen NIST SP 800-207?
+  options:
+  - en: The claim is correct, because zero trust is defined as a single architecture that one platform implements.
+    de: Die Aussage stimmt, weil Zero Trust als einzelne Architektur definiert ist, die eine Plattform umsetzt.
+    correct: false
+  - en: The claim is correct once the old perimeter firewall has been removed, because location no longer matters.
+    de: Die Aussage stimmt, sobald die alte Perimeter-Firewall entfernt ist, weil der Standort keine Rolle mehr spielt.
+    correct: false
+  - en: Zero trust is a set of principles; a product can support them, but adoption is gradual and usually hybrid.
+    de: Zero Trust ist eine Sammlung von Prinzipien; ein Produkt kann sie unterstützen, aber die Einführung geschieht schrittweise und meist hybrid.
+    correct: true
+  - en: The claim is wrong, because zero trust applies only to cloud services and not to office networks.
+    de: Die Aussage ist falsch, weil Zero Trust nur für Cloud-Dienste gilt und nicht für Büronetze.
+    correct: false
+  explanation:
+    en: NIST describes zero trust as a set of guiding principles, not a single architecture, and expects most enterprises to run a hybrid of zero trust and perimeter-based protection and to introduce the principles incrementally. Removing the perimeter in one step is not what the document advises, and nothing in it limits zero trust to the cloud.
+    de: NIST beschreibt Zero Trust als Sammlung von Leitprinzipien, nicht als einzelne Architektur, und erwartet, dass die meisten Unternehmen Zero Trust und perimeterbasierten Schutz mischen und die Prinzipien schrittweise einführen. Den Perimeter in einem Schritt zu entfernen, rät das Dokument nicht, und nichts darin beschränkt Zero Trust auf die Cloud.
+  source: https://nvlpubs.nist.gov/nistpubs/specialpublications/NIST.SP.800-207.pdf
+- id: nf-a-availability
+  level: advanced
+  difficulty: 1550
+  type: single
+  stem:
+    en: A site has two internet links, each available 99 % of the time. Failures are independent and failover works. What is the availability of the pair, and what could make the real value much lower?
+    de: Ein Standort hat zwei Internetleitungen, jede zu 99 % verfügbar. Die Ausfälle sind unabhängig, und der Failover funktioniert. Wie hoch ist die Verfügbarkeit des Paares, und was könnte den echten Wert deutlich senken?
+  options:
+  - en: 99.98 %; for example a second provider, which adds a further point of failure.
+    de: 99,98 %; zum Beispiel ein zweiter Anbieter, der eine weitere Ausfallstelle hinzufügt.
+    correct: false
+  - en: 99.99 %; for example a shared duct or provider, which makes the failures dependent.
+    de: 99,99 %; zum Beispiel ein gemeinsamer Kabelkanal oder Anbieter, der die Ausfälle abhängig macht.
+    correct: true
+  - en: 98 %; for example a second link, which doubles the chance that something fails.
+    de: 98 %; zum Beispiel eine zweite Leitung, die die Ausfallchance verdoppelt.
+    correct: false
+  - en: 100 %; for example nothing, because two links cannot fail at the same time.
+    de: 100 %; zum Beispiel nichts, weil zwei Leitungen nicht gleichzeitig ausfallen können.
+    correct: false
+  explanation:
+    en: "Both are down at once with probability 0.01 × 0.01 = 0.0001, so the pair is available 99.99 % of the time. This holds only for independent failures: links in the same duct, from the same provider or behind the same router are not independent, and an untested failover can fail as well."
+    de: "Beide sind gleichzeitig mit der Wahrscheinlichkeit 0,01 × 0,01 = 0,0001 ausgefallen, das Paar ist also zu 99,99 % verfügbar. Das gilt nur bei unabhängigen Ausfällen: Leitungen im selben Kanal, vom selben Anbieter oder hinter demselben Router sind nicht unabhängig, und auch ein ungetesteter Failover kann scheitern."
+  source: https://www.ncsc.gov.uk/guidance/network-security-fundamentals
+- id: nf-a-dns-cutover
+  level: advanced
+  difficulty: 1580
+  type: single
+  stem:
+    en: A service will move to a new server address on Saturday at 22:00. Its DNS record has a TTL of 24 hours. You want few users to reach the old server after the move. When do you lower the TTL?
+    de: Ein Dienst zieht am Samstag um 22:00 auf eine neue Serveradresse um. Sein DNS-Eintrag hat eine TTL von 24 Stunden. Nach dem Umzug sollen möglichst wenige Nutzende den alten Server erreichen. Wann senkst du die TTL?
+  options:
+  - en: On Saturday at 21:55, five minutes before the switch, so the change is as close as possible.
+    de: Am Samstag um 21:55, fünf Minuten vor dem Umschalten, damit die Änderung möglichst nah am Umzug liegt.
+    correct: false
+  - en: On Saturday at 22:00 together with the address change, because both records are then new.
+    de: Am Samstag um 22:00 zusammen mit der Adressänderung, weil dann beide Einträge neu sind.
+    correct: false
+  - en: Not at all, because a TTL only has an effect on records that point to a mail server.
+    de: Gar nicht, weil eine TTL nur bei Einträgen wirkt, die auf einen Mailserver zeigen.
+    correct: false
+  - en: By Friday 22:00 at the latest, then switch on Saturday and raise the TTL again later.
+    de: Spätestens am Freitag um 22:00, dann am Samstag umschalten und die TTL später wieder erhöhen.
+    correct: true
+  explanation:
+    en: Caches may hold the old record for up to its old TTL (RFC 1034). A resolver that cached the 24-hour record at 21:55 on Saturday keeps it until Sunday evening. Lowering the TTL one full old TTL period ahead makes sure that all copies with the long limit have expired when you switch.
+    de: Zwischenspeicher dürfen den alten Eintrag bis zu seiner alten TTL behalten (RFC 1034). Ein Resolver, der den 24-Stunden-Eintrag am Samstag um 21:55 gespeichert hat, behält ihn bis Sonntagabend. Wer die TTL eine volle alte TTL-Dauer vorher senkt, stellt sicher, dass beim Umschalten alle Kopien mit dem langen Limit abgelaufen sind.
+  source: https://rfc-editor.org/rfc/rfc1034.html
+- id: nf-a-overlap
+  level: advanced
+  difficulty: 1560
+  type: single
+  stem:
+    en: After a merger, the head office and the acquired site both use 192.168.1.0/24 internally. Management wants a routed connection between them by next week. What is the core problem and the best approach?
+    de: Nach einer Fusion nutzen Zentrale und übernommener Standort intern beide 192.168.1.0/24. Die Leitung will bis nächste Woche eine geroutete Verbindung. Was ist das Kernproblem, und was ist der beste Weg?
+  options:
+  - en: Private ranges must be unique worldwide, so both sites must apply for new ranges at a registry.
+    de: Private Bereiche müssen weltweit eindeutig sein, deshalb müssen beide Standorte bei einer Vergabestelle neue beantragen.
+    correct: false
+  - en: Nothing; routers decide per packet which site is meant, so identical ranges can be joined directly.
+    de: Nichts; Router entscheiden pro Paket, welcher Standort gemeint ist, daher lassen sich gleiche Bereiche direkt verbinden.
+    correct: false
+  - en: The ranges overlap; renumber one site, or translate addresses as a stopgap, before routing between them.
+    de: Die Bereiche überlappen sich; einen Standort neu nummerieren oder übergangsweise Adressen übersetzen, bevor dazwischen geroutet wird.
+    correct: true
+  - en: The VPN encrypts the traffic, so the overlap is hidden and addresses are no longer a problem.
+    de: Das VPN verschlüsselt den Verkehr, die Überlappung ist dadurch verdeckt, und Adressen sind kein Problem mehr.
+    correct: false
+  explanation:
+    en: RFC 1918 lets everybody use the private ranges without coordination, so overlaps between independent networks are common. A router needs one unambiguous network per address range; the clean fix is renumbering one site, and address translation can bridge the time until then. Encryption does not remove the ambiguity.
+    de: RFC 1918 erlaubt allen die Nutzung der privaten Bereiche ohne Abstimmung, Überlappungen zwischen unabhängigen Netzen sind daher häufig. Ein Router braucht pro Adressbereich ein eindeutiges Netz; die saubere Lösung ist, einen Standort neu zu nummerieren, und Adressübersetzung kann die Zeit bis dahin überbrücken. Verschlüsselung beseitigt die Mehrdeutigkeit nicht.
+  source: https://www.rfc-editor.org/rfc/rfc1918
+- id: nf-a-allowlist
+  level: advanced
+  difficulty: 1520
+  type: single
+  stem:
+    en: "You must separate the guest Wi-Fi from the staff network. Option A: block a list of known risky services between them. Option B: allow only the required flows between them and end with deny-all. Which do you choose, and what is the trade-off?"
+    de: "Du sollst das Gäste-WLAN vom Mitarbeitenden-Netz trennen. Variante A: eine Liste bekannter riskanter Dienste zwischen ihnen sperren. Variante B: nur die nötigen Verbindungen erlauben und mit \"alles verbieten\" enden. Was wählst du, und was ist der Preis?"
+  options:
+  - en: B; it follows least privilege, but you must find and document the required flows first.
+    de: B; es folgt dem Prinzip der minimalen Rechte, aber du musst die nötigen Verbindungen zuerst ermitteln und dokumentieren.
+    correct: true
+  - en: A; it is quicker to set up, and a block list covers new services without further work.
+    de: A; es ist schneller eingerichtet, und eine Sperrliste deckt neue Dienste ohne weiteren Aufwand ab.
+    correct: false
+  - en: A; a block list is easier to explain, so it is the safer option for the staff network.
+    de: A; eine Sperrliste ist leichter zu erklären und daher für das Mitarbeitenden-Netz die sicherere Variante.
+    correct: false
+  - en: B; it removes the need for monitoring, because only permitted traffic can ever occur.
+    de: B; es macht Überwachung überflüssig, weil nur erlaubter Verkehr überhaupt vorkommen kann.
+    correct: false
+  explanation:
+    en: "The NCSC notes that allow lists support least privilege and that deny lists have significant limitations: whatever is not on the list passes. The cost of allow-only rules is the up-front work of learning what is really needed. Monitoring stays necessary, since permitted flows can be misused."
+    de: "Das NCSC hält fest, dass Erlaubnislisten das Prinzip der minimalen Rechte stützen und Verbotslisten erhebliche Grenzen haben: Was nicht auf der Liste steht, kommt durch. Der Preis reiner Erlaubnisregeln ist der Vorab-Aufwand herauszufinden, was wirklich nötig ist. Überwachung bleibt nötig, weil erlaubte Verbindungen missbraucht werden können."
+  source: https://www.ncsc.gov.uk/guidance/network-security-fundamentals
+- id: nf-a-capture
+  level: advanced
+  difficulty: 1560
+  type: single
+  stem:
+    en: A file transfer between a finance server and a workstation fails intermittently. You are allowed to capture traffic on that segment. Which plan best balances diagnosis and data protection?
+    de: Eine Dateiübertragung zwischen einem Finanzserver und einem Arbeitsplatz scheitert sporadisch. Du darfst auf diesem Segment Verkehr mitschneiden. Welcher Plan verbindet Diagnose und Datenschutz am besten?
+  options:
+  - en: Capture the whole segment for a week, so no occurrence of the fault is missed, and keep the file for later.
+    de: Das ganze Segment eine Woche lang mitschneiden, damit kein Auftreten des Fehlers fehlt, und die Datei für später behalten.
+    correct: false
+  - en: Capture only these two hosts and the port in question, for a short window; store the file protected and delete it after the analysis.
+    de: Nur diese beiden Hosts und den betroffenen Port für ein kurzes Fenster mitschneiden; die Datei geschützt speichern und nach der Analyse löschen.
+    correct: true
+  - en: Capture nothing, and rely on the server's average load figures, because captures always contain personal data.
+    de: Nichts mitschneiden und sich auf die durchschnittliche Serverlast verlassen, weil Mitschnitte stets personenbezogene Daten enthalten.
+    correct: false
+  - en: Capture the two hosts, then email the file to the software vendor unchanged for a second opinion.
+    de: Die beiden Hosts mitschneiden und die Datei unverändert dem Softwarehersteller als Zweitmeinung mailen.
+    correct: false
+  explanation:
+    en: "Packets can contain personal or confidential data, so the capture is limited to what the diagnosis needs: filtered by host and port, short, stored protected and deleted afterwards (data minimisation, Art. 5(1)(c) GDPR). Refusing to capture at all gives up a useful tool, and sending raw captures to third parties adds a new disclosure."
+    de: "Pakete können personenbezogene oder vertrauliche Daten enthalten, deshalb beschränkt sich der Mitschnitt auf das, was die Diagnose braucht: gefiltert nach Host und Port, kurz, geschützt gespeichert und danach gelöscht (Datenminimierung, Art. 5 Abs. 1 Buchst. c DSGVO). Ganz auf Mitschnitte zu verzichten, gibt ein nützliches Werkzeug auf, und unveränderte Mitschnitte an Dritte zu schicken, schafft eine weitere Offenlegung."
+  source: https://www.ncsc.gov.uk/guidance/network-security-fundamentals
+- id: nf-a-evidence
+  level: advanced
+  difficulty: 1600
+  type: single
+  stem:
+    en: A 2025 systematic-review preprint of zero trust studies reports that many proposals were validated only in simulations or prototypes. How should this shape your plan for a mid-sized company?
+    de: Ein Systematic-Review-Preprint von 2025 zu Zero-Trust-Studien berichtet, dass viele Vorschläge nur in Simulationen oder Prototypen geprüft wurden. Wie sollte das deinen Plan für ein mittelgroßes Unternehmen prägen?
+  options:
+  - en: Wait until field studies prove the approach, and keep the current perimeter design unchanged until then.
+    de: Warten, bis Feldstudien den Ansatz belegen, und bis dahin den bisherigen Perimeter-Entwurf unverändert lassen.
+    correct: false
+  - en: Treat the review as proof that zero trust fails, and drop identity and device checks from the plan.
+    de: Den Review als Beleg nehmen, dass Zero Trust scheitert, und Identitäts- und Gerätechecks aus dem Plan streichen.
+    correct: false
+  - en: Pilot on one high-value system, measure the effect and the effort, and extend step by step.
+    de: Auf einem wertvollen System pilotieren, Wirkung und Aufwand messen und schrittweise erweitern.
+    correct: true
+  - en: Roll the design out everywhere at once, because simulations already show that it works.
+    de: Den Entwurf sofort überall einführen, weil Simulationen bereits zeigen, dass er funktioniert.
+    correct: false
+  explanation:
+    en: Limited field evidence is a reason to test locally and learn, not to wait or to give up. NIST also advises incremental adoption. The review is a preprint and only part of it was read for this item, so use it as a caution, not as a measured effect.
+    de: Begrenzte Feldevidenz ist ein Grund, lokal zu testen und zu lernen, nicht zu warten oder aufzugeben. Auch NIST rät zur schrittweisen Einführung. Der Review ist ein Preprint, und für diese Aufgabe wurde nur ein Teil gelesen; nimm ihn als Warnung, nicht als gemessenen Effekt.
+  source: https://arxiv.org/html/2503.11659v2

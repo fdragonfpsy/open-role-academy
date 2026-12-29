@@ -2,37 +2,80 @@
 id: networking-fundamentals-advanced
 competency: networking-fundamentals
 level: advanced
-title: "Segmentierung und Zero Trust, Monitoring und Paketanalyse, Redundanz, Dokumentation und Änderungsauswirkungen"
+title: "Segmentierung und Zero Trust, Überwachung und Paketanalyse, Redundanz, DNS- und Adressänderungen, Dokumentation und Änderungsauswirkung"
 objectives:
-  - Netzwerksegmentierung entwerfen und die Idee von Zero Trust erklären.
-  - Monitoring und Paketanalyse beschreiben und sagen, wann welches geeignet ist.
-  - Single Points of Failure erkennen und Redundanz vorschlagen.
-  - Netzwerkdokumentation aktuell halten und für Auswirkungsanalysen nutzen.
-  - Auswirkungen und Rückfallplan einer Netzwerkänderung bewerten.
+  - Netzwerksegmentierung mit reinen Erlaubnisregeln entwerfen und Zero Trust als Prinzipien, nicht als Produkt erklären.
+  - Überwachung und Paketanalyse beschreiben und wann welche passt, einschließlich der Grenzen des Datenschutzes.
+  - Single Points of Failure erkennen und die Wirkung unabhängiger Redundanz berechnen.
+  - DNS- und Adressänderungen rund um Zwischenspeicherzeiten und Adressüberlappung planen.
+  - Auswirkung und Rückfall einer Netzwerkänderung bewerten und die Dokumentation aktuell halten.
 minutes: 35
 resources:
-  - wikipedia-de-osi-modell
   - wikipedia-subnetwork
   - wikipedia-firewall-computing
   - wikipedia-osi-model
+  - wikipedia-de-osi-modell
   - bsi-it-grundschutz
+  - bsi-net-1-1-network-architecture
+  - nist-sp-800-207-zero-trust-architecture
+  - ncsc-network-security-fundamentals
+  - nist-sp-800-77r1-ipsec-vpns
+  - rfc-1034-domain-names-concepts
+  - rfc-1918-private-address-space
+  - gambo-almulhem-2025-zero-trust-slr
 status: ai-draft
 sources:
+  - title: "NIST SP 800-207: Zero Trust Architecture"
+    author: "Rose, Borchert, Mitchell, Connelly (NIST)"
+    url: https://nvlpubs.nist.gov/nistpubs/specialpublications/NIST.SP.800-207.pdf
+    license: free-access
+    licenseUrl: https://www.nist.gov/oism/copyrights
+    usage: cited
+  - title: "Network security fundamentals"
+    author: "NCSC (UK)"
+    url: https://www.ncsc.gov.uk/guidance/network-security-fundamentals
+    license: free-access
+    licenseUrl: https://www.ncsc.gov.uk/section/about-this-website/terms-conditions
+    usage: cited
+  - title: "RFC 1034: Domain Names - Concepts and Facilities"
+    author: "P. Mockapetris (IETF)"
+    url: https://rfc-editor.org/rfc/rfc1034.html
+    license: free-access
+    licenseUrl: https://rfc-editor.org/rfc/rfc1034.html
+    usage: cited
+  - title: "RFC 1918: Address Allocation for Private Internets"
+    author: "Y. Rekhter et al. (IETF)"
+    url: https://www.rfc-editor.org/rfc/rfc1918
+    license: free-access
+    licenseUrl: https://www.rfc-editor.org/rfc/rfc1918
+    usage: cited
+  - title: "NIST SP 800-77 Rev. 1: Guide to IPsec VPNs"
+    author: "Barker, Dang, Frankel, Scarfone, Wouters (NIST)"
+    url: https://csrc.nist.gov/pubs/sp/800/77/r1/final
+    license: free-access
+    licenseUrl: https://www.nist.gov/oism/copyrights
+    usage: cited
+  - title: "Zero Trust Architecture: A Systematic Literature Review"
+    author: "Gambo & Almulhem (arXiv preprint)"
+    url: https://arxiv.org/html/2503.11659v2
+    license: CC-BY-4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0/
+    usage: cited
   - title: "Subnetwork"
-    author: Wikipedia contributors
+    author: "Wikipedia contributors"
     url: https://en.wikipedia.org/wiki/Subnetwork
     license: CC-BY-SA-4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
     usage: cited
   - title: "Firewall (computing)"
-    author: Wikipedia contributors
+    author: "Wikipedia contributors"
     url: https://en.wikipedia.org/wiki/Firewall_(computing)
     license: CC-BY-SA-4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
     usage: cited
-  - title: "OSI-Modell"
-    author: Wikipedia contributors
-    url: https://de.wikipedia.org/wiki/OSI-Modell
+  - title: "OSI model"
+    author: "Wikipedia contributors"
+    url: https://en.wikipedia.org/wiki/OSI_model
     license: CC-BY-SA-4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
     usage: cited
@@ -40,38 +83,47 @@ sources:
 
 ## Warum das wichtig ist
 
-Auf Experten-Niveau gestaltest du, wie das Netz gebaut und verändert wird, nicht nur, wie es repariert wird. Entscheidungen über Segmente, Redundanz und Dokumentation bestimmen, wie weit sich ein Fehler oder ein Angriff ausbreiten kann und wie schnell das Team sich erholt.
+Auf dem Experten-Niveau gestaltest du, wie das Netz gebaut und geändert wird, nicht nur, wie es repariert wird. Entscheidungen über Segmente, Redundanz, DNS und Dokumentation bestimmen, wie weit sich ein Fehler oder Angriff ausbreiten kann und wie schnell sich das Team erholt.
 
-## Segmentierung und Zero Trust
+## Segmentierung, Default Deny und Zero Trust
 
-**Segmentierung** teilt das Netz in Zonen mit kontrollierten Übergängen, zum Beispiel Mitarbeitende, Server, Gäste, Gebäudetechnik. Wird eine Zone kompromittiert, begrenzen Regeln zwischen den Zonen, wie weit sich Angreifende bewegen können. Die Idee von **Zero Trust** geht weiter: "Innerhalb" des Netzes zu sein reicht nicht für Vertrauen. Jede Anfrage wird anhand von Identität, Gerätezustand und Kontext geprüft, und der Zugriff wird auf das Nötige beschränkt. In der Praxis ergänzen sich Segmentierung und starke Identitätskontrollen. Beginne mit den wertvollsten und am stärksten exponierten Systemen, statt alles auf einmal umzubauen.
+**Segmentierung** teilt das Netz in Zonen mit kontrollierten Wegen dazwischen, zum Beispiel Mitarbeitende, Server, Gäste, Drucker und Gebäudetechnik. Das NCSC nennt drei Vorteile: Kompromittierung und Störung werden für Angreifende schwerer, die Auswirkungen sind kleiner, und bösartige Aktivität lässt sich leichter erkennen. Regeln zwischen Zonen folgen der Logik jedes Firewall-Regelsatzes: von oben lesen, die erste passende Regel gewinnt, nur erlauben, was nötig ist, mit "alles verbieten" abschließen. Eine Erlaubnisliste stützt das Prinzip der minimalen Rechte; eine Verbotsliste bekannter schlechter Verkehre hat erhebliche Grenzen (NCSC). Verwaltungsschnittstellen verdienen ein eigenes geschütztes Segment.
 
-## Monitoring und Paketanalyse
+**Zero Trust** ist nach NIST SP 800-207 eine Sammlung von Leitprinzipien, keine einzelne Architektur und kein Produkt. Die Kernaussage: Der Netzwerkstandort allein begründet kein Vertrauen; über den Zugriff entscheidet pro Anfrage eine Richtlinie anhand der Identität der Person und des Gerätezustands, und die Zone mit implizitem Vertrauen soll so klein wie möglich sein. NIST erwartet, dass die meisten Unternehmen Zero Trust und Perimeterschutz mischen, und rät, die Prinzipien schrittweise einzuführen. In der Praxis: mit den wertvollsten und am stärksten exponierten Systemen beginnen, Segmentierung mit starker Identitäts- und Gerätekontrolle kombinieren und "Zero Trust in der Box" skeptisch begegnen.
 
-**Monitoring** beobachtet Verfügbarkeit und Leistung über die Zeit: Ist eine Leitung aktiv, wie stark ist sie ausgelastet, wie lange dauern Antworten? Es zeigt Trends und alarmiert, bevor sich Nutzende melden. **Paketanalyse** zeichnet den tatsächlichen Verkehr auf und untersucht ihn; sie ist ein Detailwerkzeug, um ein konkretes Problem zu verstehen, etwa ein Protokoll, das beim Verbindungsaufbau scheitert. Da Pakete personenbezogene oder vertrauliche Daten enthalten können, zeichne nur auf, was nötig ist, nur wo es erlaubt ist, und beachte die Datenschutzregeln. Das Schichtenmodell OSI hilft zu entscheiden, auf welcher Ebene du suchst.
+Wie belastbar ist die Evidenz? Ein systematischer Review als Preprint von 2025 (drei Datenbanken, Suche 2016 bis 2025) berichtet, dass viele Vorschläge nur in Simulationen oder Prototypen geprüft wurden, und nennt Hürden wie Altsysteme, Kosten und Personal, Nutzungserlebnis, Skalierbarkeit und Compliance. Für diese Einheit wurde nur ein Teil des Papers gelesen. Nimm es als Grund zu pilotieren und zu messen, nicht als Beleg, dass irgendein Entwurf funktioniert.
 
-## Redundanz
+## Überwachung und Paketanalyse
 
-Ein **Single Point of Failure** ist eine Komponente, bei deren Ausfall ein Dienst stoppt: ein Router, eine Anbindung, ein Switch, ein DNS-Server. Redundanz ergänzt einen zweiten Weg oder ein zweites Gerät, sodass der Dienst weiterläuft. Sie muss getestet werden, denn ungetestetes Failover funktioniert im Ernstfall oft nicht. Redundanz erhöht zudem die Komplexität; wäge sie gegen die geschäftlichen Folgen eines Ausfalls ab und stimme das Ziel mit den Service-Verantwortlichen ab.
+**Überwachung** beobachtet Verfügbarkeit und Leistung über die Zeit und alarmiert, bevor sich Nutzende melden; das NCSC verlangt, dass du weißt, wonach du suchst, dass die nötigen Logs existieren und sinnvoll ausgewertet werden. Die **Paketanalyse** prüft tatsächlichen Verkehr und eignet sich für ein konkretes Problem, etwa ein Protokoll, das beim Aufbau scheitert. Pakete können personenbezogene oder vertrauliche Daten enthalten, deshalb erfasst du nur das Nötige, nur mit Befugnis, gefiltert nach Host und Port, kurz, geschützt gespeichert und danach gelöscht (Datenminimierung, Art. 5 Abs. 1 Buchst. c DSGVO).
 
-## Dokumentation und Änderungsauswirkungen
+## Redundanz und Verfügbarkeit
 
-Aktuelle Dokumentation, etwa Netzpläne, Adressplan, VLAN-Listen und Zweck der Firewall-Regeln, macht aus "ich glaube, das läuft dort durch" Fakten. Frage bei jeder Änderung:
+Ein **Single Point of Failure** ist eine Komponente, deren Ausfall einen Dienst stoppt: ein Router, eine Anbindung, ein DNS-Server. Ein zweiter Weg hilft nur, wenn er unabhängig ausfällt und der Failover getestet ist. Sind zwei Leitungen je zu 99 % verfügbar und fallen unabhängig aus, sind beide mit der Wahrscheinlichkeit 0,01 × 0,01 = 0,0001 gleichzeitig down, das Paar ist also zu 99,99 % verfügbar. Leitungen im selben Kanal oder beim selben Anbieter sind nicht unabhängig, der echte Wert ist deutlich niedriger. Wäge Redundanz gegen die geschäftlichen Folgen ab und vereinbare das Ziel mit den Dienstverantwortlichen.
+
+## DNS- und Adressänderungen
+
+Ein DNS-Eintrag darf so lange in Zwischenspeichern bleiben, wie seine TTL es erlaubt (RFC 1034). Soll ein Dienst zu einem festen Zeitpunkt auf eine neue Adresse umziehen, senke die TTL mindestens eine alte TTL-Dauer vorher, schalte um und erhöhe sie danach wieder. Weil alle die privaten Bereiche nach RFC 1918 ohne Abstimmung nutzen dürfen, überlappen sich zwei Netze, die nach einer Fusion verbunden werden müssen, oft; nummeriere eines neu oder übersetze Adressen, bevor dazwischen geroutet wird.
+
+## Dokumentation und Änderungsauswirkung
+
+Aktuelle Pläne, Adressübersichten, VLAN-Listen und der Zweck jeder Firewall-Regel machen aus "ich glaube, es läuft dort durch" Fakten. Frag bei jeder Änderung:
 
 1. Welche Systeme, Segmente und Nutzenden hängen vom geänderten Teil ab?
 2. Welche Wirkung erwarten wir, und wie prüfen wir sie?
-3. Wie sieht der Rückfall aus, und wann entscheiden wir, ihn zu nutzen?
+3. Wie sieht der Rückfall aus, und wann entscheiden wir uns dafür?
 4. Wer muss informiert werden, und wann ist das Wartungsfenster?
 
-Aktualisiere danach die Dokumentation in derselben Änderung. Veraltete Pläne sind ein eigenes Risiko.
+Aktualisiere die Dokumentation in derselben Änderung.
 
 ## Praxisbeispiel
 
-Der Standort hat eine Internetanbindung und einen zentralen Switch. Eine geplante Änderung ersetzt einen Firewall-Regelsatz. Du schaust in die Dokumentation und stellst fest, dass das Gäste-WLAN und ein Gebäudeleitsystem ein Segment teilen, was nicht beabsichtigt ist. Du schlägst vor, es in zwei Segmente mit Default-Deny-Regeln dazwischen zu trennen. Für die Änderung listest du betroffene Dienste auf, planst ein Abendfenster, sicherst die vorherige Konfiguration für den Rückfall und legst Testschritte fest. Danach aktualisierst du den Plan und hältst fest, dass die einzelne Anbindung ein akzeptiertes Risiko bleibt, bis das Budget für eine zweite Leitung vereinbart ist.
+Der Standort hat eine Anbindung und einen zentralen Switch. Eine geplante Änderung ersetzt einen Firewall-Regelsatz. Die Dokumentation zeigt, dass Gäste-WLAN und ein Gebäudeleitsystem ein Segment teilen. Du schlägst zwei Segmente mit reinen Erlaubnisregeln und einer abschließenden Regel "alles verbieten" vor sowie ein eigenes Segment für Verwaltungsschnittstellen. Du listest die betroffenen Dienste, planst ein Abendfenster, sicherst die alte Konfiguration für den Rückfall und legst Testschritte fest. Danach aktualisierst du den Plan und hältst die einzelne Anbindung als akzeptiertes Risiko fest, bis eine zweite, unabhängige Leitung finanziert ist.
 
 ## Kernpunkte
 
-- Segmentierung begrenzt die Ausbreitung; Zero Trust heißt: kein Vertrauen allein aus dem Standort.
-- Monitoring zeigt Trends; Paketanalyse erklärt konkrete Fehler und erfordert Sorgfalt mit Daten.
-- Single Points of Failure finden und Ausfallpfade testen.
-- Änderungsanalyse braucht Dokumentation, Verifikation und einen Rückfallplan.
+- Regeln zwischen Zonen sind Erlaubnislisten mit "alles verbieten" am Ende.
+- Zero Trust ist eine Sammlung von Prinzipien zur schrittweisen Einführung, kein Produkt.
+- Redundanz hilft nur, wenn Ausfälle unabhängig sind und der Failover getestet ist.
+- Plane DNS-Änderungen um die TTL herum und prüfe Adressbereiche auf Überlappung.
+- Paketmitschnitte brauchen Befugnis und Datenminimierung.

@@ -5,26 +5,53 @@ level: foundation
 title: "Wie Netzwerke Geräte verbinden: LAN, Internet, IP-Adressen, DNS und erste Verbindungsprüfungen"
 objectives:
   - LAN, WAN und Internet unterscheiden und die Rolle von Router, Switch und Access Point benennen.
-  - Erklären, was eine IP-Adresse ist und was DHCP tut.
+  - Erklären, was eine IP-Adresse ist, was DHCP tut und was eine Adresse mit 169.254 verrät.
   - In einfachen Worten beschreiben, was DNS tut.
   - WLAN- und Kabelverbindungen vergleichen.
-  - Eine erste Verbindungsprüfung mit Link-LEDs, Ping und der Frage "Wer ist noch betroffen?" durchführen.
+  - Eine erste Verbindungsprüfung mit Link-LEDs, Adresse, Ping und der Frage "Wer ist noch betroffen?" durchführen.
 minutes: 25
 resources:
+  - mdn-de-how-the-internet-works
   - wikipedia-de-ip-adresse
   - wikipedia-de-domain-name-system
   - wikipedia-ip-address
   - wikipedia-domain-name-system
+  - rfc-1918-private-address-space
+  - rfc-3927-ipv4-link-local
 status: ai-draft
 sources:
+  - title: "Wie funktioniert das Internet?"
+    author: "MDN Web Docs"
+    url: https://developer.mozilla.org/de/docs/Learn_web_development/Howto/Web_mechanics/How_does_the_Internet_work
+    license: free-access
+    licenseUrl: https://developer.mozilla.org/de/docs/Learn_web_development/Howto/Web_mechanics/How_does_the_Internet_work
+    usage: cited
+  - title: "RFC 1918: Address Allocation for Private Internets"
+    author: "Y. Rekhter et al. (IETF)"
+    url: https://www.rfc-editor.org/rfc/rfc1918
+    license: free-access
+    licenseUrl: https://www.rfc-editor.org/rfc/rfc1918
+    usage: cited
+  - title: "RFC 3927: Dynamic Configuration of IPv4 Link-Local Addresses"
+    author: "S. Cheshire, B. Aboba, E. Guttman (IETF)"
+    url: https://rfc-editor.org/rfc/rfc3927.html
+    license: free-access
+    licenseUrl: https://rfc-editor.org/rfc/rfc3927.html
+    usage: cited
+  - title: "RFC 1034: Domain Names - Concepts and Facilities"
+    author: "P. Mockapetris (IETF)"
+    url: https://rfc-editor.org/rfc/rfc1034.html
+    license: free-access
+    licenseUrl: https://rfc-editor.org/rfc/rfc1034.html
+    usage: cited
   - title: "IP-Adresse"
-    author: Wikipedia contributors
+    author: "Wikipedia contributors"
     url: https://de.wikipedia.org/wiki/IP-Adresse
     license: CC-BY-SA-4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
     usage: cited
   - title: "Domain Name System"
-    author: Wikipedia contributors
+    author: "Wikipedia contributors"
     url: https://de.wikipedia.org/wiki/Domain_Name_System
     license: CC-BY-SA-4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
@@ -33,42 +60,48 @@ sources:
 
 ## Warum das wichtig ist
 
-Fast jedes Arbeitsmittel braucht ein Netzwerk: E-Mail, gemeinsame Dateien, Videocalls, Webanwendungen und Drucker. Wenn "das Internet down ist", können Menschen nicht arbeiten, und die erste Meldung landet beim IT-Support. Wenn du die Grundbausteine verstehst, erkennst du schnell, ob ein Problem ein Gerät, einen Raum oder den ganzen Standort betrifft.
+Fast jedes Arbeitsmittel braucht ein Netzwerk: E-Mail, Dateiablagen, Videokonferenzen, Webanwendungen und Drucker. Wenn "das Internet weg ist", kann niemand arbeiten, und die erste Meldung landet beim IT-Support. Wenn du die Grundbausteine kennst, erkennst du schnell, ob ein Problem ein Gerät, einen Raum oder den ganzen Standort betrifft.
 
 ## Die Bausteine
 
-- **LAN (lokales Netzwerk):** die Geräte in einem Gebäude oder Büro, die direkt miteinander kommunizieren.
-- **WAN (Weitverkehrsnetz):** ein Netzwerk, das Standorte über größere Entfernungen verbindet. Das **Internet** ist der weltweite Verbund von Netzen, der viele davon verbindet.
-- **Switch:** verbindet Geräte per Kabel im LAN und leitet Daten an den richtigen Anschluss weiter.
+- **LAN (lokales Netz):** die Geräte in einem Gebäude oder Büro, die direkt miteinander sprechen.
+- **WAN (Weitverkehrsnetz):** ein Netz, das Standorte über größere Entfernungen verbindet. Das **Internet** ist das weltweite Netz der Netze, das viele davon verbindet.
+- **Switch:** verbindet Geräte per Kabel im LAN und leitet Daten an den richtigen Port weiter.
 - **Access Point:** verbindet Geräte per Funk (WLAN) mit dem kabelgebundenen LAN.
-- **Router:** verbindet unterschiedliche Netze, zum Beispiel das Büro-LAN mit dem Internet. In kleinen Büros vereint oft ein Gerät Router, Switch und Access Point.
+- **Router:** verbindet verschiedene Netze, zum Beispiel das Büro-LAN mit dem Internet. In kleinen Büros vereint oft ein Gerät Router, Switch und Access Point.
 
 ## IP-Adressen und DHCP
 
-Jedes Gerät in einem IP-Netz braucht eine **IP-Adresse**, eine Nummer, die es identifiziert, damit Daten zugestellt werden können. Adressen im lokalen Netz werden meist automatisch per **DHCP** (Dynamic Host Configuration Protocol) vergeben. Tritt ein Laptop dem Netz bei, fragt er nach einer Adresse, und der DHCP-Dienst antwortet mit einer, zusammen mit weiteren Einstellungen wie Gateway und DNS-Server. Funktioniert DHCP nicht, hat ein Gerät unter Umständen keine brauchbare Adresse und zeigt "verbunden, kein Internet".
+Jedes Gerät in einem IP-Netz braucht eine **IP-Adresse**, damit Daten zugestellt werden können. Ein gutes Bild, das auch die MDN-Einführung für Einsteigende nutzt, ist die Straßenadresse: Sie sagt dem Netz, wohin geliefert wird. Büros vergeben Adressen meist automatisch per **DHCP** (Dynamic Host Configuration Protocol): Ein Laptop, der dem Netz beitritt, fragt nach einer Adresse, und der DHCP-Dienst antwortet mit einer, zusammen mit Einstellungen wie Gateway und DNS-Server.
+
+Zwei Arten von Adressen solltest du erkennen:
+
+- **Private Adressen.** Unternehmen dürfen die Bereiche 10.0.0.0 bis 10.255.255.255, 172.16.0.0 bis 172.31.255.255 und 192.168.0.0 bis 192.168.255.255 in ihrem eigenen Netz nutzen, ohne eine Vergabestelle zu fragen (RFC 1918). Private Adressen sind nicht dafür gedacht, direkt im öffentlichen Internet verwendet zu werden, deshalb nutzen viele Firmen intern dieselben Bereiche.
+- **Selbst vergebene Adressen mit 169.254.** Gibt es keine andere Möglichkeit, eine Adresse einzurichten, kann ein Gerät sich eine solche Adresse wählen, nur für die lokale Verbindung (RFC 3927). Zeigt ein Laptop 169.254.x.x, hat er von DHCP keine Adresse bekommen. Das ist der typische Hinweis hinter "verbunden, kein Internet".
 
 ## DNS in einfachen Worten
 
-Menschen nutzen Namen wie die Domain einer Website, Computer nutzen Zahlen. Das **Domain Name System (DNS)** ist wie ein Telefonbuch, das den Namen in eine IP-Adresse übersetzt. Fällt DNS aus, lässt sich eine Website womöglich nicht über den Namen öffnen, obwohl das Netzwerk selbst funktioniert.
+Menschen nutzen Namen wie die Domain einer Website, Computer nutzen Zahlen. Das **Domain Name System (DNS)** übersetzt den Namen in eine IP-Adresse, wie ein Telefonbuch. DNS-Antworten dürfen für eine begrenzte Zeit zwischengespeichert werden (die "Gültigkeitsdauer", englisch "time to live", RFC 1034). Fällt DNS aus, öffnet sich eine Website womöglich nicht über ihren Namen, obwohl das Netz selbst funktioniert.
 
 ## WLAN oder Kabel?
 
-Ein Kabel ist meist schneller und stabiler und leidet nicht unter Wänden oder Nachbarnetzen. WLAN ist bequem und für mobile Geräte nötig, aber seine Qualität hängt von Entfernung, Hindernissen und Störungen ab. Für einen Arbeitsplatz, an dem ein Videocall nicht abbrechen darf, ist ein Kabel eine gute Wahl.
+Ein Kabel ist meist schneller und stabiler und leidet nicht unter Wänden oder Nachbarnetzen. WLAN ist bequem und für mobile Geräte nötig, aber seine Qualität hängt von Entfernung, Hindernissen und Störungen ab. Für einen Platz, an dem eine Videokonferenz nicht abbrechen darf, ist ein Kabel eine gute Wahl (gängige Praxis).
 
 ## Erste Verbindungsprüfungen
 
-1. **Schau auf die Link-LEDs** am Anschluss oder auf das Netzwerksymbol: Gibt es eine physische Verbindung?
-2. **Frage, wer noch betroffen ist.** Ein Gerät deutet auf dieses Gerät oder sein Kabel, mehrere Geräte in einem Raum auf einen Switch oder Access Point, alle auf den Router oder den Internetanschluss.
-3. **Nutze Ping.** Das Werkzeug Ping sendet eine kleine Testnachricht und meldet, ob eine Antwort zurückkommt. Pinge zuerst den Router, dann eine Adresse im Internet, dann einen Website-Namen. Wo die Kette abreißt, zeigt dir, wo du suchen musst.
-4. **Starte nur gezielt neu** und halte im Ticket fest, was du geändert hast.
+1. **Schau auf die Link-LEDs** am Port oder auf das Netzwerksymbol: Gibt es eine physische Verbindung?
+2. **Frag, wer noch betroffen ist.** Ein Gerät deutet auf das Gerät oder sein Kabel. Mehrere Geräte in einem Raum deuten auf den Switch oder Access Point, der den Raum versorgt. Alle deuten auf den Router oder den Internetanschluss.
+3. **Prüfe die Adresse.** Beginnt sie mit 169.254, ist keine DHCP-Antwort angekommen.
+4. **Nutze Ping Schritt für Schritt.** Pinge zuerst den Router, dann eine Adresse im Internet, dann einen Website-Namen. Wo die Kette abbricht, zeigt dir, wo du suchen musst. Eine fehlende Antwort ist ein starker Hinweis, aber kein Beweis: Manche Geräte und Firewalls sind so eingestellt, dass sie auf Ping nicht antworten.
+5. **Starte nur mit Absicht neu** und notiere im Ticket, was du geändert hast.
 
 ## Praxisbeispiel
 
-Eine Kollegin sagt: "Kein Internet." Ihr Laptop zeigt WLAN verbunden. Du fragst einen Kollegen am Nachbartisch: Sein Laptop funktioniert. Es ist also nicht das ganze Büro. Du pingst vom Laptop der Kollegin den Router: keine Antwort. Du prüfst ihre IP-Adresse: Sie liegt in einem ungewöhnlichen, selbst zugewiesenen Bereich statt im üblichen Büro-Bereich, was darauf hindeutet, dass sie nie eine Adresse per DHCP erhalten hat. Nachdem sie sich neu mit dem WLAN verbunden hat, bekommt sie eine Adresse, und alles funktioniert. Du dokumentierst Symptom, Prüfungen und Lösung.
+Eine Kollegin meldet: "Kein Internet." Ihr Laptop zeigt WLAN verbunden. Der Laptop ihres Nachbarn funktioniert, es ist also nicht das ganze Büro. Du pingst von ihrem Laptop den Router: keine Antwort. Ihre Adresse beginnt mit 169.254, sie hat also nie eine Adresse von DHCP erhalten. Nachdem sie sich neu mit dem WLAN verbunden hat, bekommt sie eine Adresse aus dem Büro-Bereich, und alles funktioniert. Du dokumentierst Symptom, Prüfungen und Lösung. Wäre ihre Adresse in Ordnung gewesen, hättest du mit der Ping-Kette weitergemacht: Router, Internetadresse, Name.
 
 ## Kernpunkte
 
 - LAN ist lokal, WAN verbindet Standorte, das Internet verbindet Netze weltweit.
-- Switch, Access Point und Router haben unterschiedliche Aufgaben, auch wenn ein Gerät alle drei übernimmt.
-- DHCP verteilt Adressen, DNS übersetzt Namen in Adressen.
-- Prüfe LEDs, vergleiche mit anderen Geräten und pinge Schritt für Schritt.
+- Switch, Access Point und Router haben unterschiedliche Aufgaben, auch wenn ein Gerät alle drei erledigt.
+- DHCP vergibt Adressen; 169.254.x.x heißt: keine DHCP-Antwort angekommen. DNS übersetzt Namen in Adressen.
+- Prüfe Lichter, vergleiche mit anderen Geräten und pinge Schritt für Schritt, und denke daran: Schweigen ist ein Hinweis, kein Beweis.

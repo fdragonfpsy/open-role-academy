@@ -1,5 +1,12 @@
 # Status
 
+## 2026-12-29 (quality agent, Tue evening) — networking-fundamentals
+
+- Ledger row 40 done: units (en/de, three levels) re-sourced and Wikipedia-only sourcing replaced; private ranges (RFC 1918), 169.254 self-assigned addresses (RFC 3927) and DNS cache lifetime (RFC 1034 TTL) added with worked calculations; firewall rule order, deny-all and allow lists tied to the NCSC page; zero trust rebuilt on NIST SP 800-207 (principles, not a product; hybrid; incremental) with the limits of a 2025 review preprint; availability arithmetic, DNS cut-over and address-overlap planning, packet-capture minimisation. 18 items rewritten as scenarios or calculations (0 validator warnings). New: 9 resources (7 official or standards pages, 1 preprint, 1 German video from the TIB AV-Portal, 1 MDN page), knowledge note, human-review entry.
+- Not verified: NIST SP 800-207 after the first quarter, RFC 3927 and RFC 1034 beyond the first third, the NIST SP 800-77 and SP 800-41 bodies (landing pages only; the SP 800-41 PDF could not be opened), the preprint beyond its method section (study count not stated), the TIB video itself (page only), the licence of the MDN page and of the NCSC page; no English video found; PMC10892953 and the ASD segmentation page could not be opened.
+- Counts: 14 roles, 130 competencies, 728 units, 1552 items, 1181 resources. Validator: 0 errors, 10 warnings (all in open ledger rows).
+- Stop reason (run): see the end of the run below.
+
 ## 2026-12-28 (quality agent, Mon evening) — it-service-management
 
 - Ledger row 39 done: units (en/de, three levels) re-sourced and Wikipedia narration removed; SLA content tied to the Ontario GO-ITS 41 standard, ITIL 4 structure from a University of Utah summary, ISO/IEC 20000-1 described from the catalogue page, PeopleCert wording corrected to "custodian", an evidence section on two ITSM literature reviews (47 and 37 studies), problem-vs-incident and change-request practice, major-incident roles, SLA breach analysis. 16 items (was 12), 0 warnings for this competency; knowledge note and human-review row (risk medium) added; 5 new resources.

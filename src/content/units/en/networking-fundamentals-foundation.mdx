@@ -5,26 +5,53 @@ level: foundation
 title: "How networks connect devices: LAN, internet, IP addresses, DNS and first connectivity checks"
 objectives:
   - Distinguish LAN, WAN and the internet, and name the role of router, switch and access point.
-  - Explain what an IP address is and what DHCP does.
+  - Explain what an IP address is, what DHCP does, and what a 169.254 address tells you.
   - Describe in plain terms what DNS does.
   - Compare Wi-Fi and cable connections.
-  - Run a first connectivity check using link lights, ping and the question "who else is affected?".
+  - Run a first connectivity check using link lights, the address, ping and the question "who else is affected?".
 minutes: 25
 resources:
   - wikipedia-ip-address
   - wikipedia-domain-name-system
   - wikipedia-de-ip-adresse
   - wikipedia-de-domain-name-system
+  - mdn-de-how-the-internet-works
+  - rfc-1918-private-address-space
+  - rfc-3927-ipv4-link-local
 status: ai-draft
 sources:
+  - title: "Wie funktioniert das Internet?"
+    author: "MDN Web Docs"
+    url: https://developer.mozilla.org/de/docs/Learn_web_development/Howto/Web_mechanics/How_does_the_Internet_work
+    license: free-access
+    licenseUrl: https://developer.mozilla.org/de/docs/Learn_web_development/Howto/Web_mechanics/How_does_the_Internet_work
+    usage: cited
+  - title: "RFC 1918: Address Allocation for Private Internets"
+    author: "Y. Rekhter et al. (IETF)"
+    url: https://www.rfc-editor.org/rfc/rfc1918
+    license: free-access
+    licenseUrl: https://www.rfc-editor.org/rfc/rfc1918
+    usage: cited
+  - title: "RFC 3927: Dynamic Configuration of IPv4 Link-Local Addresses"
+    author: "S. Cheshire, B. Aboba, E. Guttman (IETF)"
+    url: https://rfc-editor.org/rfc/rfc3927.html
+    license: free-access
+    licenseUrl: https://rfc-editor.org/rfc/rfc3927.html
+    usage: cited
+  - title: "RFC 1034: Domain Names - Concepts and Facilities"
+    author: "P. Mockapetris (IETF)"
+    url: https://rfc-editor.org/rfc/rfc1034.html
+    license: free-access
+    licenseUrl: https://rfc-editor.org/rfc/rfc1034.html
+    usage: cited
   - title: "IP address"
-    author: Wikipedia contributors
+    author: "Wikipedia contributors"
     url: https://en.wikipedia.org/wiki/IP_address
     license: CC-BY-SA-4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
     usage: cited
   - title: "Domain Name System"
-    author: Wikipedia contributors
+    author: "Wikipedia contributors"
     url: https://en.wikipedia.org/wiki/Domain_Name_System
     license: CC-BY-SA-4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
@@ -45,30 +72,36 @@ Almost every tool at work needs a network: email, shared files, video calls, web
 
 ## IP addresses and DHCP
 
-Every device on an IP network needs an **IP address**, a number that identifies it so that data can be delivered. Addresses on the local network are usually handed out automatically by **DHCP** (Dynamic Host Configuration Protocol). When a laptop joins the network, it asks for an address and the DHCP service answers with one, together with other settings such as the gateway and DNS server. If DHCP does not work, a device may end up with no usable address and show "connected, no internet".
+Every device on an IP network needs an **IP address** so that data can be delivered to it. A good picture, used in the MDN introduction for beginners, is a street address: it tells the network where to deliver. Offices usually hand out addresses automatically with **DHCP** (Dynamic Host Configuration Protocol): a laptop that joins asks for an address, and the DHCP service answers with one, together with settings such as the gateway and the DNS server.
+
+Two kinds of address are worth recognising:
+
+- **Private addresses.** Companies may use the ranges 10.0.0.0 to 10.255.255.255, 172.16.0.0 to 172.31.255.255 and 192.168.0.0 to 192.168.255.255 inside their own network without asking any registry (RFC 1918). Private addresses are not meant to be used directly on the public internet, so many companies use the same ranges internally.
+- **Self-assigned addresses starting with 169.254.** If no other way of configuring an address is available, a device can pick one of these for the local link only (RFC 3927). If a laptop shows 169.254.x.x, it did not get an address from DHCP. That is the typical clue behind "connected, no internet".
 
 ## DNS in plain terms
 
-People use names such as a website's domain, computers use numbers. The **Domain Name System (DNS)** is like a phone book that translates the name into an IP address. If DNS fails, a website may not open by name even though the network itself works.
+People use names such as a website's domain, computers use numbers. The **Domain Name System (DNS)** translates the name into an IP address, like a phone book. DNS answers can be kept in a cache for a limited time (the "time to live", RFC 1034). If DNS fails, a website may not open by name although the network itself works.
 
 ## Wi-Fi or cable?
 
-Cable is usually faster and more stable and does not suffer from walls or neighbouring networks. Wi-Fi is convenient and needed for mobile devices, but its quality depends on distance, obstacles and interference. For a desk where a video call must not drop, a cable is a good choice.
+Cable is usually faster and more stable and does not suffer from walls or neighbouring networks. Wi-Fi is convenient and needed for mobile devices, but its quality depends on distance, obstacles and interference. For a desk where a video call must not drop, a cable is a good choice (common practice).
 
 ## First connectivity checks
 
 1. **Look at the link lights** on the port or the network icon: is there a physical connection?
-2. **Ask who else is affected.** One device points to that device or its cable, several devices in a room point to a switch or access point, everyone points to the router or the internet connection.
-3. **Use ping.** The ping tool sends a small test message and reports whether an answer comes back. Ping the router first, then an address on the internet, then a website name. Where the chain breaks tells you where to look.
-4. **Restart only with purpose,** and note what you changed in the ticket.
+2. **Ask who else is affected.** One device points to that device or its cable. Several devices in one room point to the switch or access point that serves the room. Everybody points to the router or the internet connection.
+3. **Check the address.** An address starting with 169.254 means no DHCP answer arrived.
+4. **Use ping step by step.** Ping the router first, then an address on the internet, then a website name. Where the chain breaks tells you where to look. A missing answer is a strong hint, not a proof: some devices and firewalls are set not to answer ping.
+5. **Restart only with purpose,** and note what you changed in the ticket.
 
 ## Worked example
 
-A colleague says: "No internet." Her laptop shows Wi-Fi connected. You ask a neighbour: his laptop works. So it is not the whole office. You ping the router from her laptop: no answer. You check her IP address: it starts with a strange self-assigned range instead of the usual office range, which suggests that she never received an address from DHCP. After she reconnects to the Wi-Fi, she receives an address and everything works. You record the symptom, the checks and the fix.
+A colleague says: "No internet." Her laptop shows Wi-Fi connected. A neighbour's laptop works, so it is not the whole office. You ping the router from her laptop: no answer. Her address starts with 169.254, so she never received an address from DHCP. After she reconnects to the Wi-Fi she receives an address from the office range and everything works. You record the symptom, the checks and the fix. Had her address been fine, you would have continued with the ping chain: router, internet address, name.
 
 ## Key takeaways
 
 - LAN is local, WAN spans locations, the internet connects networks worldwide.
 - Switches, access points and routers have different jobs, even if one box does all three.
-- DHCP hands out addresses, DNS translates names into addresses.
-- Check lights, compare with other devices, and ping step by step.
+- DHCP hands out addresses; 169.254.x.x means no DHCP answer arrived. DNS translates names into addresses.
+- Check lights, compare with other devices, and ping step by step, knowing that silence is a hint and not proof.
