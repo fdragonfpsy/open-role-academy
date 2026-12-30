@@ -2,87 +2,102 @@
 id: accounts-payable-foundation
 competency: accounts-payable
 level: foundation
-title: "Grundlagen der Kreditorenbuchhaltung: Vom Rechnungseingang zur Zahlung, Rechnungsinhalt, formelle und sachliche Prüfung, Kontierung und Fälligkeit"
+title: "Grundlagen der Kreditorenbuchhaltung: Vom Rechnungseingang zur Zahlung, Pflichtangaben in Deutschland, formelle und sachliche Prüfung, Kontierung, Fälligkeit und Verzug"
 objectives:
   - "Die Schritte vom Eingang einer Lieferantenrechnung bis zur Zahlung beschreiben."
-  - "Typische Angaben einer Rechnung nennen und erklären, warum gesetzliche Pflichtangaben je nach Land abweichen."
+  - "Die Pflichtangaben einer deutschen Unternehmerrechnung (§ 14 Abs. 4 UStG) nennen und ihre Bedeutung erklären."
   - "Die formelle von der sachlichen Rechnungsprüfung unterscheiden."
-  - "Die Kontierung einer Rechnung und die Bedeutung des Fälligkeitsdatums erklären."
-  - "Eine Eingangsrechnung und ihre Zahlung als einfache Buchungssätze erfassen."
+  - "Die Kontierung erklären und Rechnung und Zahlung als Buchungssätze erfassen."
+  - "Erklären, wann verspätete Zahlung einen unternehmerischen Schuldner in Verzug bringt und was dann geschuldet ist (Deutschland)."
 minutes: 25
 resources:
+  - gesetze-ustg-14
+  - gesetze-ustg-15
+  - gesetze-bgb-286
+  - gesetze-bgb-288
   - openstax-fin-accounting-current-liabilities
-  - wikipedia-de-kreditorenbuchhaltung
-  - wikipedia-de-rechnung
   - wikipedia-accounts-payable
+  - wikipedia-de-kreditorenbuchhaltung
+  - wikipedia-invoice
 status: ai-draft
 sources:
-  - title: "Accounts payable"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Accounts_payable
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
+  - title: "Umsatzsteuergesetz (UStG), § 14 Ausstellung von Rechnungen"
+    author: "Bundesministerium der Justiz"
+    url: https://www.gesetze-im-internet.de/ustg_1980/__14.html
+    license: free-access
+    licenseUrl: https://www.gesetze-im-internet.de/ustg_1980/__14.html
     usage: cited
-  - title: "Kreditorenbuchhaltung"
-    author: Wikipedia contributors
-    url: https://de.wikipedia.org/wiki/Kreditorenbuchhaltung
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/deed.de
+  - title: "Umsatzsteuergesetz (UStG), § 15 Vorsteuerabzug"
+    author: "Bundesministerium der Justiz"
+    url: https://www.gesetze-im-internet.de/ustg_1980/__15.html
+    license: free-access
+    licenseUrl: https://www.gesetze-im-internet.de/ustg_1980/__15.html
     usage: cited
-  - title: "Rechnung"
-    author: Wikipedia contributors
-    url: https://de.wikipedia.org/wiki/Rechnung
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/deed.de
+  - title: "Bürgerliches Gesetzbuch (BGB), § 286 Verzug des Schuldners"
+    author: "Bundesministerium der Justiz"
+    url: https://www.gesetze-im-internet.de/bgb/__286.html
+    license: free-access
+    licenseUrl: https://www.gesetze-im-internet.de/bgb/__286.html
+    usage: cited
+  - title: "Bürgerliches Gesetzbuch (BGB), § 288 Verzugszinsen und sonstiger Verzugsschaden"
+    author: "Bundesministerium der Justiz"
+    url: https://www.gesetze-im-internet.de/bgb/__288.html
+    license: free-access
+    licenseUrl: https://www.gesetze-im-internet.de/bgb/__288.html
+    usage: cited
+  - title: "Principles of Accounting, Volume 1, 12.2 Analyze, Journalize, and Report Current Liabilities"
+    author: "Franklin, Graybeal, Cooper (OpenStax)"
+    url: https://openstax.org/books/principles-financial-accounting/pages/12-2-analyze-journalize-and-report-current-liabilities
+    license: CC-BY-NC-SA-4.0
+    licenseUrl: https://creativecommons.org/licenses/by-nc-sa/4.0/
     usage: cited
 ---
 
 ## Warum das wichtig ist
 
-Verbindlichkeiten aus Lieferungen und Leistungen sind Geld, das ein Unternehmen seinen Lieferant*innen schuldet; sie stehen als Schulden in der Bilanz. Die Kreditorenbuchhaltung sorgt dafür, dass jede Eingangsrechnung geprüft, freigegeben, gebucht und korrekt sowie pünktlich bezahlt wird. Wer zu früh zahlt, bindet kein Geld mehr, das das Unternehmen nutzen könnte. Wer zu spät zahlt, verärgert Lieferant*innen oder muss Zinsen zahlen. Und wer falsch zahlt, bekommt das Geld nur mühsam zurück.
+Jede Lieferantenrechnung ist eine Forderung gegen dein Unternehmen. Die Kreditorenbuchhaltung sorgt dafür, dass der richtige Lieferant den richtigen Betrag einmal und pünktlich bekommt und dass der Beleg das nachweist. Zu spät zahlen kostet Zinsen und Vertrauen, doppelt zahlen kostet Geld, an Betrüger zahlen kostet alles.
 
-## Der Ablauf von der Rechnung zur Zahlung
+## Vom Rechnungseingang zur Zahlung
 
-Ein typischer Einkauf läuft so: Eine Abteilung braucht etwas, eine Bestellung geht an den Lieferanten, die Ware oder Leistung wird geliefert und geprüft, die Rechnung trifft ein, wird zur Freigabe weitergeleitet, gebucht und schließlich bezahlt. Die Kreditorenbuchhaltung betreut den hinteren Teil dieser Kette. In einem ERP- oder Buchhaltungssystem hat jede*r Lieferant*in einen **Kreditorenstammsatz** mit Name, Anschrift und Bankverbindung. So wird jede Rechnung dem richtigen Lieferanten zugeordnet.
+1. **Erfassen:** Rechnung (Post, E-Mail oder E-Rechnung) mit Eingangsdatum festhalten.
+2. **Formelle Prüfung:** Ist die Rechnung als Dokument vollständig und plausibel?
+3. **Sachliche Prüfung:** Haben wir das bestellt und erhalten, zu diesem Preis?
+4. **Kontieren:** Konten, Steuerschlüssel und Kostenstelle wählen.
+5. **Freigeben** durch die Person mit Budgetverantwortung.
+6. **Buchen** als Verbindlichkeit und zum Fälligkeitstermin **zahlen**.
+7. **Ablegen** zusammen mit der Buchung (Aufbewahrungsfristen: siehe Einheit Buchhaltung).
 
-## Was eine Rechnung enthält
+## Was eine deutsche Rechnung enthalten muss
 
-Eine Rechnung ist ein Dokument, mit dem eine Lieferung oder sonstige Leistung abgerechnet wird. Sie führt Waren oder Leistungen auf, meist mit Mengen und Preisen, und häufig die Zahlungsbedingungen. Die Rechnung muss es dem Zahlungspflichtigen ermöglichen, die Forderung nachzuprüfen. Zusätzlich verlangen viele Länder bestimmte Angaben, etwa für die Umsatzsteuer. Diese Pflichtangaben unterscheiden sich je nach Land: Rechnungen müssen die gesetzlich vorgeschriebenen Angaben enthalten, prüfe die Regeln deines Landes und die Vorgaben deines Unternehmens. Entscheidend ist nicht die Überschrift des Dokuments, sondern dass es eine Lieferung oder Leistung abrechnet.
+Für Rechnungen zwischen Unternehmen in Deutschland listet § 14 Abs. 4 UStG zehn Pflichtangaben. Die wichtigsten sind vollständiger Name und Anschrift von Leistendem und Empfänger, Steuernummer oder USt-IdNr. des Leistenden, Ausstellungsdatum, eine einmalige fortlaufende Rechnungsnummer, Menge und Art der Lieferung bzw. Umfang der Leistung, der Leistungszeitpunkt, das Entgelt nach Steuersätzen (und eine vereinbarte Minderung) sowie Steuersatz und Steuerbetrag oder der Hinweis auf eine Steuerbefreiung. Andere Länder haben eigene Listen. Die Vorsteuer lässt sich nur auf Grundlage einer ordnungsgemäßen Rechnung abziehen (§ 15 UStG); eine fehlerhafte Rechnung ist also mehr als ein Formproblem.
 
-## Zwei Prüfungen: formell und sachlich
+## Formelle und sachliche Prüfung
 
-- **Formelle Prüfung**: Ist die Rechnung äußerlich vollständig und korrekt? Ist sie an unser Unternehmen gerichtet, ist der Lieferant erkennbar, sind Datum, Rechnungsnummer, Leistungsbeschreibung, Beträge und Steuer angegeben, und sind die vorgeschriebenen Angaben vorhanden?
-- **Sachliche Prüfung**: Stimmt der Inhalt? Haben wir das bestellt, haben wir es erhalten, passt der Preis zur Vereinbarung, stimmt die Menge?
+Die **formelle Prüfung** fragt, ob die Pflichtangaben vorhanden und stimmig sind: Namen, USt-IdNr., eine bisher nicht gesehene Nummer, richtiges Datum, korrekt berechnete Steuer. Die **sachliche Prüfung** fragt, ob der Inhalt stimmt: Es gibt eine Bestellung, Ware oder Leistung ist angekommen, Preis und Menge passen zu Bestellung oder Vertrag. Eine formal perfekte Rechnung über nie gelieferte Ware wird nicht bezahlt.
 
-Beide Prüfungen sind nötig. Eine formal einwandfreie Rechnung über etwas, das nie geliefert wurde, ist trotzdem nicht zahlbar.
+## Kontierung und Buchung
 
-## Kontierung und Fälligkeit
+**Kontieren** heißt festlegen, auf welches Aufwands- oder Bestandskonto, mit welchem Steuerschlüssel und auf welche Kostenstelle die Rechnung gehört. Ein Einkauf über 1.000 netto plus 19 % Umsatzsteuer wird in zwei Schritten gebucht:
 
-**Kontierung** heißt: festlegen, auf welche Konten die Rechnung gebucht wird, zum Beispiel auf welches Aufwandskonto und welche Kostenstelle, gemäß Kontenplan. Die Rechnung wird als offene Verbindlichkeit gegenüber dem Lieferanten erfasst. Das **Fälligkeitsdatum** ergibt sich aus den Zahlungsbedingungen auf der Rechnung oder im Vertrag. Wird es verpasst, drohen Mahnungen und je nach Land Verzugszinsen. In Deutschland regelt das Bürgerliche Gesetzbuch (BGB) die Voraussetzungen des Zahlungsverzugs; für die Praxis gilt die Zahlungsrichtlinie deines Unternehmens.
-
-## Beispiel
-
-Nur zur Veranschaulichung; die Beträge sind erfunden. Ein Unternehmen erhält eine Rechnung über Druckerpapier: netto 100, Umsatzsteuer 19 (ein für das Beispiel gewählter Satz; verwende im Einzelfall den tatsächlichen Satz), brutto 119. Buchung der Rechnung:
-
-| Konto | Soll | Haben |
+| Schritt | Soll | Haben |
 |---|---|---|
-| Bürobedarf (Aufwand) | 100 | |
-| Vorsteuer (Forderung ans Finanzamt) | 19 | |
-| Verbindlichkeiten aus Lieferungen und Leistungen | | 119 |
+| Rechnung gebucht | Aufwand 1.000; Vorsteuer 190 | Verbindlichkeiten aus Lieferungen und Leistungen 1.190 |
+| Zahlung | Verbindlichkeiten 1.190 | Bank 1.190 |
 
-Bei Zahlung vom Bankkonto:
+Das Habenkonto der Verbindlichkeit bleibt in den Büchern, bis du zahlst.
 
-| Konto | Soll | Haben |
-|---|---|---|
-| Verbindlichkeiten aus Lieferungen und Leistungen | 119 | |
-| Bank | | 119 |
+## Fälligkeit und Verzug
 
-Die Verbindlichkeit ist ausgeglichen und das Geld hat das Bankkonto verlassen. Wie die Vorsteuer behandelt wird, hängt vom Land und der steuerlichen Stellung des Unternehmens ab.
+Vertrag oder Rechnung legen die Fälligkeit fest. Wer in Deutschland eine Geldforderung nicht innerhalb von 30 Tagen nach Fälligkeit und Zugang der Rechnung bezahlt, kommt spätestens dann in Verzug (§ 286 Abs. 3 BGB; gegenüber Verbrauchern nur, wenn die Rechnung darauf hingewiesen hat). Ist kein Verbraucher beteiligt, kann der Gläubiger dann Zinsen von neun Prozentpunkten über dem Basiszinssatz und eine Pauschale von 40 Euro verlangen (§ 288 Abs. 2 und 5 BGB). Verträge können andere Fristen vorsehen; arbeite deshalb immer mit der tatsächlichen Fälligkeit.
 
-## Das Wichtigste in Kürze
+## Durchgerechnetes Beispiel
 
-- Verbindlichkeiten aus Lieferungen und Leistungen sind Schulden gegenüber Lieferant*innen und stehen in der Bilanz.
-- Der Ablauf: Bestellung, Wareneingang, Rechnung, Freigabe, Buchung, Zahlung.
-- Formelle Prüfung: Ist die Rechnung vollständig? Sachliche Prüfung: Stimmt sie, wurde bestellt und geliefert?
-- Gesetzliche Pflichtangaben auf Rechnungen hängen vom Land ab; prüfe die lokalen Regeln.
-- Die Kontierung ordnet die Rechnung Konten zu; die Fälligkeit ergibt sich aus den Zahlungsbedingungen.
+Alle Beträge erfunden. Die Büro GmbH erhält Rechnung 2026-118 der Print KG über 1.000 netto plus 190 Umsatzsteuer, zusammen 1.190, zahlbar in 14 Tagen. Die formelle Prüfung ist in Ordnung. Die sachliche Prüfung vergleicht mit der Bestellung (1.000 Flyer) und dem Lieferschein (800 geliefert). Die Rechnung wird **nicht** zur vollen Zahlung freigegeben: Die Sachbearbeitung bittet die Print KG um eine korrigierte Rechnung oder eine Gutschrift für die 200 fehlenden Flyer und dokumentiert die Rückfrage. Gebucht und bezahlt wird nur der vereinbarte Betrag.
+
+## Wichtigste Punkte
+
+- Die Kreditorenbuchhaltung macht aus einer Lieferantenrechnung eine geprüfte Verbindlichkeit und eine pünktliche Zahlung.
+- Erst die Form prüfen, dann den Inhalt; das eine ersetzt das andere nicht.
+- Deutsche Rechnungen brauchen die Angaben nach § 14 Abs. 4 UStG; der Vorsteuerabzug hängt davon ab.
+- Jede Rechnung auf das richtige Konto, den richtigen Steuerschlüssel und die richtige Kostenstelle kontieren.
+- Verspätete Zahlung kann in Deutschland Verzugszinsen und eine Pauschale von 40 Euro auslösen.

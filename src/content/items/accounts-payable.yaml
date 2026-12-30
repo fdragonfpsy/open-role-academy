@@ -8,283 +8,433 @@ items:
       en: "What is accounts payable?"
       de: "Was sind Verbindlichkeiten aus Lieferungen und Leistungen (Kreditorenbuchhaltung)?"
     options:
-      - en: "Money owed by the business to its suppliers, shown as a liability"
-        de: "Geld, das das Unternehmen seinen Lieferanten schuldet, ausgewiesen als Schuld"
+      - en: "Money the business owes its suppliers, shown as a liability"
+        de: "Geld, das das Unternehmen Lieferanten schuldet, als Schuld"
         correct: true
-      - en: "Money customers owe to the business for goods already delivered, shown as an asset"
-        de: "Geld, das Kunden dem Unternehmen für bereits gelieferte Waren schulden, ausgewiesen als Vermögenswert"
+      - en: "Money customers owe the business, shown as an asset"
+        de: "Geld, das Kunden dem Unternehmen schulden, als Vermögen"
         correct: false
-      - en: "Cash held in the company bank account"
-        de: "Bargeld auf dem Bankkonto des Unternehmens"
+      - en: "Cash held in the company's bank account today"
+        de: "Guthaben, das heute auf dem Bankkonto des Unternehmens liegt"
         correct: false
-      - en: "The company's profit for the year"
-        de: "Der Jahresgewinn des Unternehmens"
+      - en: "The profit the company made during the year"
+        de: "Der Gewinn, den das Unternehmen im Geschäftsjahr erzielt hat"
         correct: false
     explanation:
-      en: "Accounts payable is money owed to suppliers and appears as a liability on the balance sheet. Money owed by customers is accounts receivable."
-      de: "Verbindlichkeiten aus Lieferungen und Leistungen sind Schulden gegenüber Lieferanten und stehen als Schuld in der Bilanz. Geld, das Kunden schulden, sind Forderungen."
-    source: https://en.wikipedia.org/wiki/Accounts_payable
-  - id: ap-f-checks
+      en: "Accounts payable is money owed to suppliers and is a liability. Money owed by customers is accounts receivable."
+      de: "Verbindlichkeiten aus Lieferungen und Leistungen sind Schulden gegenüber Lieferanten. Was Kunden schulden, sind Forderungen."
+    source: https://openstax.org/books/principles-financial-accounting/pages/12-2-analyze-journalize-and-report-current-liabilities
+  - id: ap-f-factual
     level: foundation
     difficulty: 950
     type: single
     stem:
-      en: "What is the difference between the formal and the factual check of an invoice?"
-      de: "Was unterscheidet die formelle von der sachlichen Rechnungsprüfung?"
+      en: "An invoice has every required detail and correct VAT, but the delivery note shows only half of the invoiced goods arrived. Which check does it fail?"
+      de: "Eine Rechnung enthält alle Pflichtangaben und korrekte Umsatzsteuer, doch laut Lieferschein kam nur die Hälfte der berechneten Ware an. Welche Prüfung besteht sie nicht?"
     options:
-      - en: "Formal: complete and correct on its face; factual: content right, ordered and received"
-        de: "Formell: äußerlich vollständig und korrekt; sachlich: Inhalt stimmt, wurde bestellt und geliefert"
+      - en: "The formal check"
+        de: "Die formelle Prüfung"
+        correct: false
+      - en: "The VAT calculation check"
+        de: "Die Prüfung der Steuerberechnung"
+        correct: false
+      - en: "The factual check"
+        de: "Die sachliche Prüfung"
         correct: true
-      - en: "Formal is done by the supplier, factual by the bank"
-        de: "Die formelle Prüfung macht der Lieferant, die sachliche die Bank"
-        correct: false
-      - en: "Formal checks the payment date and terms; factual checks the supplier's bank details and the total"
-        de: "Formell werden Zahlungsdatum und -bedingungen geprüft; sachlich die Bankverbindung des Lieferanten und die Summe"
-        correct: false
-      - en: "There is no difference; both mean checking the total"
-        de: "Es gibt keinen Unterschied; beides bedeutet, die Summe zu prüfen"
+      - en: "The check of the invoice number"
+        de: "Die Prüfung der Rechnungsnummer"
         correct: false
     explanation:
-      en: "The formal check looks at completeness and correct presentation; the factual check asks whether we ordered and received what is billed and at the agreed price."
-      de: "Die formelle Prüfung betrifft Vollständigkeit und korrekte Darstellung; die sachliche Prüfung fragt, ob das Abgerechnete bestellt, geliefert und zum vereinbarten Preis berechnet wurde."
-    source: https://en.wikipedia.org/wiki/Invoice
-  - id: ap-f-flow
+      en: "The formal check looks at the document; the factual check compares it with order and delivery. Here the document is fine but the content does not match what arrived."
+      de: "Die formelle Prüfung betrachtet das Dokument, die sachliche vergleicht es mit Bestellung und Lieferung. Hier ist das Dokument in Ordnung, der Inhalt passt aber nicht zu dem, was ankam."
+    source: https://www.gesetze-im-internet.de/ustg_1980/__14.html
+  - id: ap-f-booking
     level: foundation
     difficulty: 1000
     type: single
     stem:
-      en: "Which sequence describes the usual purchase-to-pay flow?"
-      de: "Welche Reihenfolge beschreibt den üblichen Ablauf vom Einkauf bis zur Zahlung?"
+      en: "A supplier invoice shows 2,000 net plus 19 % VAT (380), 2,380 in total. Which entry records it?"
+      de: "Eine Lieferantenrechnung weist 2.000 netto plus 19 % Umsatzsteuer (380) aus, zusammen 2.380. Welche Buchung erfasst sie?"
     options:
-      - en: "Order, goods receipt, invoice, approval, recording, payment"
-        de: "Bestellung, Wareneingang, Rechnung, Freigabe, Buchung, Zahlung"
+      - en: "Debit accounts payable 2,380; credit expense 2,000 and input VAT 380"
+        de: "Soll Verbindlichkeiten 2.380; Haben Aufwand 2.000 und Vorsteuer 380"
+        correct: false
+      - en: "Debit expense 2,380; credit bank 2,380"
+        de: "Soll Aufwand 2.380; Haben Bank 2.380"
+        correct: false
+      - en: "Debit expense 2,000 and input VAT 380; credit accounts payable 2,380"
+        de: "Soll Aufwand 2.000 und Vorsteuer 380; Haben Verbindlichkeiten 2.380"
         correct: true
-      - en: "Payment, invoice, order, goods receipt"
-        de: "Zahlung, Rechnung, Bestellung, Wareneingang"
-        correct: false
-      - en: "Invoice, payment, order, approval"
-        de: "Rechnung, Zahlung, Bestellung, Freigabe"
-        correct: false
-      - en: "Recording, order, payment, invoice"
-        de: "Buchung, Bestellung, Zahlung, Rechnung"
+      - en: "Debit input VAT 2,380; credit accounts payable 2,380"
+        de: "Soll Vorsteuer 2.380; Haben Verbindlichkeiten 2.380"
         correct: false
     explanation:
-      en: "A purchase starts with the order; goods arrive and are checked; the invoice is approved and recorded before it is paid."
-      de: "Ein Einkauf beginnt mit der Bestellung; die Ware kommt an und wird geprüft; die Rechnung wird freigegeben und gebucht, bevor sie bezahlt wird."
-    source: https://en.wikipedia.org/wiki/Accounts_payable
-  - id: ap-f-booking
+      en: "Expense and input VAT increase on the debit side, the liability to the supplier on the credit side. The bank account is touched only when you pay."
+      de: "Aufwand und Vorsteuer stehen im Soll, die Schuld gegenüber dem Lieferanten im Haben. Das Bankkonto wird erst bei der Zahlung berührt."
+    source: https://openstax.org/books/principles-financial-accounting/pages/12-2-analyze-journalize-and-report-current-liabilities
+  - id: ap-f-payment
     level: foundation
     difficulty: 1050
     type: single
     stem:
-      en: "A supplier invoice of 119 (net 100, VAT 19) for office supplies is recorded. Which entry is correct (illustration, VAT rate invented)?"
-      de: "Eine Lieferantenrechnung über 119 (netto 100, Umsatzsteuer 19) für Büromaterial wird gebucht. Welche Buchung ist richtig (Beispiel, Steuersatz erfunden)?"
+      en: "The invoice from the previous question is now paid from the bank account. Which entry records the payment?"
+      de: "Die Rechnung aus der vorigen Frage wird jetzt vom Bankkonto bezahlt. Welche Buchung erfasst die Zahlung?"
     options:
-      - en: "Debit office supplies 100 and input VAT 19; credit payables 119"
-        de: "Soll Bürobedarf 100 und Vorsteuer 19; Haben Verbindlichkeiten 119"
+      - en: "Debit bank; credit accounts payable"
+        de: "Soll Bank; Haben Verbindlichkeiten"
+        correct: false
+      - en: "Debit expense; credit bank"
+        de: "Soll Aufwand; Haben Bank"
+        correct: false
+      - en: "Debit accounts payable; credit bank"
+        de: "Soll Verbindlichkeiten; Haben Bank"
         correct: true
-      - en: "Debit accounts payable 119, credit bank 119"
-        de: "Soll Verbindlichkeiten 119, Haben Bank 119"
-        correct: false
-      - en: "Debit bank 119, credit office supplies 119"
-        de: "Soll Bank 119, Haben Bürobedarf 119"
-        correct: false
-      - en: "Debit office supplies 119 and input VAT 19, credit accounts payable 138"
-        de: "Soll Bürobedarf 119 und Vorsteuer 19, Haben Verbindlichkeiten 138"
+      - en: "Debit input VAT; credit bank"
+        de: "Soll Vorsteuer; Haben Bank"
         correct: false
     explanation:
-      en: "Recording the invoice creates the expense, the input VAT and the liability. The debit total (119) equals the credit total (119). Paying the invoice later debits accounts payable and credits bank."
-      de: "Die Rechnungsbuchung erfasst Aufwand, Vorsteuer und Verbindlichkeit. Soll (119) und Haben (119) sind gleich. Die spätere Zahlung belastet die Verbindlichkeit im Soll und die Bank im Haben."
-    source: https://en.wikipedia.org/wiki/Accounts_payable
+      en: "Paying clears the liability (debit) and reduces the bank balance (credit). The expense was already recorded when the invoice was booked."
+      de: "Die Zahlung löst die Verbindlichkeit auf (Soll) und mindert das Bankguthaben (Haben). Der Aufwand wurde schon bei der Rechnungsbuchung erfasst."
+    source: https://openstax.org/books/principles-financial-accounting/pages/12-2-analyze-journalize-and-report-current-liabilities
+  - id: ap-f-default
+    level: foundation
+    difficulty: 1000
+    type: single
+    stem:
+      en: "In Germany, a company receives an invoice from another business, with no consumer involved. The due date passes and 30 days go by without payment. What follows under § 286 (3) BGB?"
+      de: "Ein Unternehmen in Deutschland erhält die Rechnung eines anderen Unternehmens, ohne Verbraucherbeteiligung. Die Fälligkeit verstreicht und 30 Tage vergehen ohne Zahlung. Was folgt nach § 286 Abs. 3 BGB?"
+    options:
+      - en: "The debtor is in default at the latest now"
+        de: "Der Schuldner ist spätestens jetzt im Verzug"
+        correct: true
+      - en: "Default requires a court order first"
+        de: "Verzug setzt zuvor einen Gerichtsbeschluss voraus"
+        correct: false
+      - en: "Default begins after a written reminder from a lawyer"
+        de: "Verzug beginnt nach einer schriftlichen Mahnung durch einen Anwalt"
+        correct: false
+      - en: "Default begins after 90 days"
+        de: "Verzug beginnt nach 90 Tagen"
+        correct: false
+    explanation:
+      en: "For money claims, the debtor is in default at the latest 30 days after due date and receipt of the invoice (for consumers only if the invoice pointed this out). No court order or lawyer is needed."
+      de: "Bei Geldforderungen kommt der Schuldner spätestens 30 Tage nach Fälligkeit und Zugang der Rechnung in Verzug (gegenüber Verbrauchern nur bei entsprechendem Hinweis). Gerichtsbeschluss oder Anwalt sind nicht nötig."
+    source: https://www.gesetze-im-internet.de/bgb/__286.html
+  - id: ap-f-details
+    level: foundation
+    difficulty: 1050
+    type: multi
+    stem:
+      en: "Which of these are required details of an invoice between businesses in Germany under § 14 (4) UStG? Select all that apply."
+      de: "Welche dieser Angaben sind Pflichtangaben einer Rechnung zwischen Unternehmen in Deutschland nach § 14 Abs. 4 UStG? Wähle alle zutreffenden aus."
+    options:
+      - en: "A unique consecutive invoice number"
+        de: "Eine einmalige fortlaufende Rechnungsnummer"
+        correct: true
+      - en: "The recipient's signature"
+        de: "Die Unterschrift des Empfängers"
+        correct: false
+      - en: "The date of the supply or service"
+        de: "Der Zeitpunkt der Lieferung oder Leistung"
+        correct: true
+      - en: "The supplier's bank account"
+        de: "Die Bankverbindung des Lieferanten"
+        correct: false
+      - en: "The tax rate and tax amount, or an exemption note"
+        de: "Steuersatz und Steuerbetrag oder ein Hinweis auf die Steuerbefreiung"
+        correct: true
+      - en: "The payment term in days"
+        de: "Das Zahlungsziel in Tagen"
+        correct: false
+    explanation:
+      en: "The list names invoice number, supply date, and tax rate and amount (or exemption note), among others. A signature, bank account and payment term are not on it, though they are common in practice."
+      de: "Die Liste nennt unter anderem Rechnungsnummer, Leistungszeitpunkt sowie Steuersatz und Steuerbetrag (oder Befreiungshinweis). Unterschrift, Bankverbindung und Zahlungsziel stehen nicht darauf, sind aber in der Praxis üblich."
+    source: https://www.gesetze-im-internet.de/ustg_1980/__14.html
   - id: ap-p-threeway
     level: practitioner
-    difficulty: 1190
+    difficulty: 1200
     type: single
     stem:
-      en: "In a three-way match, which documents are compared?"
-      de: "Welche Dokumente werden beim Drei-Wege-Abgleich verglichen?"
+      en: "A purchase order is for 50 units. The goods receipt shows 45 units. The invoice bills 50 units at the ordered price. Which comparison flags the problem?"
+      de: "Die Bestellung lautet auf 50 Stück. Der Wareneingang zeigt 45 Stück. Die Rechnung berechnet 50 Stück zum bestellten Preis. Welcher Vergleich deckt das Problem auf?"
     options:
-      - en: "Invoice, purchase order and goods receipt (packing slip)"
-        de: "Rechnung, Bestellung und Wareneingang (Lieferschein)"
+      - en: "Invoice price against order price"
+        de: "Rechnungspreis gegen Bestellpreis"
+        correct: false
+      - en: "Invoice quantity against goods receipt"
+        de: "Rechnungsmenge gegen Wareneingang"
         correct: true
-      - en: "Invoice, bank statement and payroll list"
-        de: "Rechnung, Kontoauszug und Gehaltsliste"
+      - en: "Invoice date against order date"
+        de: "Rechnungsdatum gegen Bestelldatum"
         correct: false
-      - en: "Invoice, contract and tax return"
-        de: "Rechnung, Vertrag und Steuererklärung"
-        correct: false
-      - en: "Invoice, reminder and credit note"
-        de: "Rechnung, Mahnung und Gutschrift"
+      - en: "Supplier name against the vendor master"
+        de: "Lieferantenname gegen Lieferantenstamm"
         correct: false
     explanation:
-      en: "The three-way match compares what was ordered, what arrived and what was billed. Two-way matching compares only invoice and purchase order."
-      de: "Der Drei-Wege-Abgleich vergleicht Bestelltes, Geliefertes und Berechnetes. Der Zwei-Wege-Abgleich vergleicht nur Rechnung und Bestellung."
-    source: https://en.wikipedia.org/wiki/Accounts_payable
-  - id: ap-p-four-eyes
+      en: "Price and quantity agree with the order, so two-way matching passes. Only the goods receipt shows that 5 units were billed but not delivered."
+      de: "Preis und Menge passen zur Bestellung, der Zwei-Wege-Abgleich besteht also. Erst der Wareneingang zeigt, dass 5 Stück berechnet, aber nicht geliefert wurden."
+    source: https://learn.microsoft.com/en-us/dynamics365/finance/accounts-payable/three-way-matching-policies
+  - id: ap-p-skonto-calc
     level: practitioner
-    difficulty: 1240
+    difficulty: 1250
     type: single
     stem:
-      en: "What does the four-eyes principle mean in invoice approval?"
-      de: "Was bedeutet das Vier-Augen-Prinzip bei der Rechnungsfreigabe?"
+      en: "Terms are 1 % cash discount within 10 days, net 30 days. Paying on day 10 instead of day 30 is equivalent to roughly what annual rate (simple interest)?"
+      de: "Die Konditionen lauten 1 % Skonto innerhalb von 10 Tagen, netto 30 Tage. Zahlung am Tag 10 statt am Tag 30 entspricht ungefähr welchem Jahreszins (einfache Verzinsung)?"
     options:
-      - en: "A step is completed only when at least two people agree, reducing errors and misuse"
-        de: "Ein Schritt wird nur abgeschlossen, wenn mindestens zwei Personen zustimmen, was Fehler und Missbrauch senkt"
+      - en: "About 1 %"
+        de: "Etwa 1 %"
+        correct: false
+      - en: "About 6 %"
+        de: "Etwa 6 %"
+        correct: false
+      - en: "About 18 %"
+        de: "Etwa 18 %"
         correct: true
-      - en: "Every invoice is read twice by the same person, so that typing errors are caught before payment"
-        de: "Jede Rechnung wird von derselben Person zweimal gelesen, damit Tippfehler vor der Zahlung auffallen"
-        correct: false
-      - en: "Only invoices with two line items need approval"
-        de: "Nur Rechnungen mit zwei Positionen müssen freigegeben werden"
-        correct: false
-      - en: "The supplier must sign every invoice twice"
-        de: "Der Lieferant muss jede Rechnung zweimal unterschreiben"
+      - en: "About 36 %"
+        de: "Etwa 36 %"
         correct: false
     explanation:
-      en: "The principle is a preventive control: at least two people must agree before a step is completed. The aim is to reduce errors and misuse."
-      de: "Das Prinzip ist eine vorbeugende Kontrolle: Mindestens zwei Personen müssen zustimmen, bevor ein Schritt abgeschlossen wird. Ziel ist, Fehler und Missbrauch zu verringern."
-    source: https://de.wikipedia.org/wiki/Vier-Augen-Prinzip
-  - id: ap-p-skonto
+      en: "You save 1 of 100, which is 1 / 99 = 1.01 % of the amount paid, for paying 20 days earlier. 1.01 % x 365 / 20 is about 18.4 % a year."
+      de: "Du sparst 1 von 100, das sind 1 / 99 = 1,01 % des gezahlten Betrags, für 20 Tage früheres Zahlen. 1,01 % x 365 / 20 sind rund 18,4 % im Jahr."
+    source: https://openstax.org/books/principles-financial-accounting/pages/12-2-analyze-journalize-and-report-current-liabilities
+  - id: ap-p-skonto-decide
     level: practitioner
-    difficulty: 1290
+    difficulty: 1300
     type: single
     stem:
-      en: "Terms: 14 days 2 % Skonto, 30 days net. The invoice is paid on day 20 and 2 % is deducted. What is the risk?"
-      de: "Bedingung: 14 Tage 2 % Skonto, 30 Tage netto. Die Rechnung wird an Tag 20 bezahlt und 2 % werden abgezogen. Was ist das Risiko?"
+      en: "A company uses an overdraft at 9 % a year. A supplier offers 2 % within 10 days, net 30 (about 37 % a year). The company has to borrow to pay early. What is the better decision?"
+      de: "Ein Unternehmen nutzt einen Überziehungskredit zu 9 % im Jahr. Ein Lieferant bietet 2 % innerhalb von 10 Tagen, netto 30 (etwa 37 % im Jahr). Das Unternehmen muss sich zum frühen Zahlen Geld leihen. Was ist die bessere Entscheidung?"
     options:
-      - en: "The supplier can reclaim the deducted amount because the Skonto period has expired"
-        de: "Der Lieferant kann den abgezogenen Betrag zurückfordern, weil die Skontofrist abgelaufen ist"
+      - en: "Pay on day 30 because the overdraft is costly"
+        de: "Am Tag 30 zahlen, weil der Überziehungskredit teuer ist"
+        correct: false
+      - en: "Pay on day 10 and take the discount"
+        de: "Am Tag 10 zahlen und das Skonto nutzen"
         correct: true
-      - en: "None; Skonto applies until the net due date, because the invoice is still within its payment term"
-        de: "Keines; Skonto gilt bis zum Nettotermin, da die Rechnung noch innerhalb des Zahlungsziels liegt"
+      - en: "Pay on day 10 without the discount"
+        de: "Am Tag 10 zahlen, ohne das Skonto abzuziehen"
         correct: false
-      - en: "The invoice becomes void"
-        de: "Die Rechnung wird ungültig"
-        correct: false
-      - en: "The bank rejects the payment automatically"
-        de: "Die Bank lehnt die Zahlung automatisch ab"
+      - en: "Pay on day 45 to save more interest"
+        de: "Am Tag 45 zahlen, um mehr Zinsen zu sparen"
         correct: false
     explanation:
-      en: "After the Skonto period the full amount is due. Deducting Skonto too late is an improper discount that the supplier can claim back."
-      de: "Nach Ablauf der Skontofrist ist der volle Betrag fällig. Ein zu spät abgezogenes Skonto ist ein unberechtigter Abzug, den der Lieferant zurückfordern kann."
-    source: https://de.wikipedia.org/wiki/Skonto
+      en: "Borrowing at 9 % to earn about 37 % is a clear gain. Paying on day 45 is after the due date, loses the discount and risks default (§ 286 BGB)."
+      de: "Mit 9 % leihen, um rund 37 % zu verdienen, lohnt sich deutlich. Zahlung am Tag 45 liegt nach der Fälligkeit, verliert das Skonto und riskiert Verzug (§ 286 BGB)."
+    source: https://openstax.org/books/principles-financial-accounting/pages/12-2-analyze-journalize-and-report-current-liabilities
   - id: ap-p-dispute
     level: practitioner
-    difficulty: 1340
+    difficulty: 1250
     type: single
     stem:
-      en: "An invoice bills 100 items but only 90 were received. What is the best action?"
-      de: "Eine Rechnung weist 100 Stück aus, geliefert wurden aber nur 90. Was ist die beste Vorgehensweise?"
+      en: "A supplier invoices 1,190, but 10 % of the goods arrived damaged. What is the best next step?"
+      de: "Ein Lieferant berechnet 1.190, aber 10 % der Ware kam beschädigt an. Was ist der beste nächste Schritt?"
     options:
-      - en: "Block the invoice, document the difference and request a credit note or corrected invoice"
-        de: "Rechnung sperren, die Abweichung dokumentieren und eine Gutschrift oder korrigierte Rechnung anfordern"
+      - en: "Pay in full and ask for a refund later"
+        de: "Alles bezahlen und später um Erstattung bitten"
+        correct: false
+      - en: "Document the damage and ask for a credit note"
+        de: "Schaden dokumentieren, Gutschrift anfordern"
         correct: true
-      - en: "Pay the full amount now and reclaim the 10 missing items from the supplier later through a credit note"
-        de: "Den vollen Betrag jetzt zahlen und die 10 fehlenden Stück später über eine Gutschrift vom Lieferanten zurückholen"
+      - en: "Send the invoice back without comment"
+        de: "Die Rechnung ohne Begründung zurückschicken"
         correct: false
-      - en: "Delete the invoice from the system"
-        de: "Die Rechnung im System löschen"
-        correct: false
-      - en: "Pay 90 percent without telling anyone"
-        de: "Stillschweigend 90 Prozent zahlen"
+      - en: "Book the damage as an ordinary expense"
+        de: "Den Schaden als normalen Aufwand verbuchen"
         correct: false
     explanation:
-      en: "A disputed invoice should be blocked and documented, and the difference cleared with the supplier through a credit note or correction. The open balance is then reduced."
-      de: "Eine strittige Rechnung wird gesperrt und dokumentiert; die Differenz wird mit dem Lieferanten per Gutschrift oder Korrektur geklärt. Danach sinkt der offene Saldo."
-    source: https://en.wikipedia.org/wiki/Invoice
+      en: "Document the problem, tell the supplier and have the invoice reduced by a credit note or replaced by a corrected one. Paying first loses your leverage, and silence leaves the supplier unaware."
+      de: "Dokumentiere den Mangel, informiere den Lieferanten und lass die Rechnung durch eine Gutschrift mindern oder durch eine korrigierte ersetzen. Vorab zahlen nimmt dir Druckmittel, Schweigen lässt den Lieferanten im Unklaren."
+    source: https://www.gesetze-im-internet.de/ustg_1980/__14.html
+  - id: ap-p-foureyes
+    level: practitioner
+    difficulty: 1300
+    type: single
+    stem:
+      en: "A clerk enters supplier invoices, creates the payment batch and releases it without anyone else seeing it. What is the main weakness?"
+      de: "Eine Sachbearbeitung erfasst Lieferantenrechnungen, erstellt den Zahlungsstapel und gibt ihn frei, ohne dass jemand anderes ihn sieht. Was ist die Hauptschwäche?"
+    options:
+      - en: "One person can push a false invoice to payment"
+        de: "Eine Person bringt eine falsche Rechnung bis zur Zahlung"
+        correct: true
+      - en: "The payment run will take much longer"
+        de: "Der Zahlungslauf dauert deutlich länger"
+        correct: false
+      - en: "Cash discount deadlines will be missed"
+        de: "Skontofristen werden häufiger verpasst"
+        correct: false
+      - en: "Input VAT will be booked two times"
+        de: "Die Vorsteuer wird doppelt verbucht"
+        correct: false
+    explanation:
+      en: "With no second person in the chain, a fake or wrong invoice faces no independent check. A second person authorising payments, as the NCA advises for high-value payments, closes the gap."
+      de: "Ohne zweite Person in der Kette trifft eine falsche oder erfundene Rechnung auf keine unabhängige Prüfung. Eine zweite Person, die Zahlungen autorisiert, wie es die NCA für hohe Beträge rät, schließt die Lücke."
+    source: https://www.nationalcrimeagency.gov.uk/who-we-are/publications/787-invoice-fraud-infosheet/file
+  - id: ap-p-interest
+    level: practitioner
+    difficulty: 1350
+    type: single
+    stem:
+      en: "Assume a base rate of 2.0 %. A business customer owes 1,190 and is 60 days in default. Using 9 points above the base rate, simple interest over 365 days, plus the lump sum of § 288 (5) BGB, what can the supplier claim in total?"
+      de: "Angenommen sei ein Basiszinssatz von 2,0 %. Ein Geschäftskunde schuldet 1.190 und ist 60 Tage im Verzug. Wie viel kann der Lieferant insgesamt verlangen, bei neun Punkten über dem Basiszinssatz, einfachen Zinsen über 365 Tage und der Pauschale nach § 288 Abs. 5 BGB?"
+    options:
+      - en: "About 57.60"
+        de: "Etwa 57,60"
+        correct: false
+      - en: "About 61.52"
+        de: "Etwa 61,52"
+        correct: true
+      - en: "About 21.52"
+        de: "Etwa 21,52"
+        correct: false
+      - en: "About 170.90"
+        de: "Etwa 170,90"
+        correct: false
+    explanation:
+      en: "Rate 2 + 9 = 11 %. Interest: 1,190 x 0.11 x 60 / 365 = 21.52. Add the 40 euro lump sum: 61.52. 57.60 uses 9 % without the base rate, 21.52 omits the lump sum, 170.90 uses a full year."
+      de: "Satz 2 + 9 = 11 %. Zinsen: 1.190 x 0,11 x 60 / 365 = 21,52. Dazu die Pauschale von 40 Euro: 61,52. 57,60 rechnet mit 9 % ohne Basiszinssatz, 21,52 lässt die Pauschale weg, 170,90 nimmt ein ganzes Jahr."
+    source: https://www.gesetze-im-internet.de/bgb/__288.html
   - id: ap-a-callback
     level: advanced
     difficulty: 1500
     type: single
     stem:
-      en: "An email asks you to pay an open invoice to a new bank account and says it is urgent. What should you do first?"
-      de: "Eine E-Mail bittet dich, eine offene Rechnung auf ein neues Bankkonto zu zahlen, und nennt es dringend. Was tust du zuerst?"
+      en: "An email from a regular supplier asks you to pay a 48,000 invoice, due in three days, to a new bank account and lists a phone number for questions. What is the best way to verify?"
+      de: "Eine E-Mail eines regelmäßigen Lieferanten bittet, eine Rechnung über 48.000, fällig in drei Tagen, auf ein neues Bankkonto zu zahlen, und nennt eine Telefonnummer für Rückfragen. Wie prüfst du am besten?"
     options:
-      - en: "Verify by calling a known contact at a number from the supplier master record, and document it"
-        de: "Per Rückruf bei einer bekannten Kontaktperson unter einer Nummer aus dem Stammsatz prüfen und dokumentieren"
+      - en: "Call the number in the email and ask for the change in writing"
+        de: "Die Nummer aus der E-Mail anrufen und die Änderung schriftlich erbitten"
+        correct: false
+      - en: "Reply to the email and ask the sender to confirm the change"
+        de: "Auf die E-Mail antworten und die Änderung bestätigen lassen"
+        correct: false
+      - en: "Check that the sender's domain looks like the supplier's"
+        de: "Prüfen, ob die Absenderdomain wie die des Lieferanten aussieht"
+        correct: false
+      - en: "Call a number from your vendor master data or past contract"
+        de: "Eine Nummer aus Stammdaten oder früherem Vertrag anrufen"
         correct: true
-      - en: "Reply to the email and ask the sender to confirm in writing that the bank account change is genuine"
-        de: "Auf die E-Mail antworten und den Absender bitten, die Änderung der Bankverbindung schriftlich zu bestätigen"
-        correct: false
-      - en: "Call the number in the email signature"
-        de: "Die Nummer aus der E-Mail-Signatur anrufen"
-        correct: false
-      - en: "Pay quickly to avoid a late fee and check afterwards"
-        de: "Schnell zahlen, um Verzug zu vermeiden, und später prüfen"
-        correct: false
     explanation:
-      en: "Email senders can be forged, so confirm through an independent channel you already trust. A number from the email itself could lead to the fraudster."
-      de: "E-Mail-Absender lassen sich fälschen, deshalb bestätigst du über einen unabhängigen, bereits vertrauten Kanal. Eine Nummer aus der E-Mail selbst kann zum Betrüger führen."
-    source: https://en.wikipedia.org/wiki/Email_spoofing
+      en: "Europol and the NCA advise using contact details you already hold, not those in the request. A reply or a call to the number in the email reaches the fraudster, and a domain can look right and still be wrong."
+      de: "Europol und die NCA raten, schon vorhandene Kontaktdaten zu nutzen, nicht die aus der Anfrage. Antwort oder Anruf an die Nummer der E-Mail erreicht den Betrüger, und eine Domain kann richtig aussehen und trotzdem falsch sein."
+    source: https://www.europol.europa.eu/sites/default/files/documents/6_invoice_fraud.pdf
   - id: ap-a-sod
     level: advanced
     difficulty: 1550
     type: single
     stem:
-      en: "Which setup best follows segregation of duties in accounts payable?"
-      de: "Welche Aufteilung entspricht der Funktionstrennung in der Kreditorenbuchhaltung am besten?"
+      en: "A three-person finance team cannot split approving, receiving and paying. Which compensating control adds the most protection at low cost?"
+      de: "Ein Finanzteam aus drei Personen kann Freigabe, Wareneingang und Zahlung nicht trennen. Welche ausgleichende Kontrolle schützt bei geringen Kosten am meisten?"
     options:
-      - en: "Different people maintain supplier master data, enter invoices and release payments"
-        de: "Verschiedene Personen pflegen Lieferantenstammdaten, erfassen Rechnungen und geben Zahlungen frei"
+      - en: "The owner checks monthly payments to new or changed vendors"
+        de: "Die Inhaberin prüft monatlich Zahlungen an neue oder geänderte Lieferanten"
         correct: true
-      - en: "One experienced person does everything, which avoids hand-over mistakes and speeds up payment runs"
-        de: "Eine erfahrene Person macht alles, das vermeidet Übergabefehler und beschleunigt Zahlläufe"
+      - en: "A higher approval limit for the clerk who pays bills"
+        de: "Eine höhere Freigabegrenze für die Person, die zahlt"
         correct: false
-      - en: "The same person creates suppliers and releases their payments"
-        de: "Dieselbe Person legt Lieferanten an und gibt deren Zahlungen frei"
+      - en: "A second password for the same clerk as well"
+        de: "Ein zweites Passwort für dieselbe Sachbearbeitung"
         correct: false
-      - en: "The controller may pay alone because of seniority"
-        de: "Die Leitung darf wegen ihres Ranges allein zahlen"
+      - en: "Two-way matching instead of three-way matching"
+        de: "Zwei-Wege-Abgleich statt Drei-Wege-Abgleich"
         correct: false
     explanation:
-      en: "Segregation of duties spreads authorisation, record keeping and payment across people so that no one can both create and pay a fake supplier alone."
-      de: "Funktionstrennung verteilt Genehmigung, Buchführung und Zahlung auf mehrere Personen, damit niemand allein einen falschen Lieferanten anlegen und bezahlen kann."
-    source: https://en.wikipedia.org/wiki/Separation_of_duties
+      en: "The Washington State Auditor suggests independent review where roles cannot be split. A look at changed and new vendors targets the main fake-vendor risk. The other options add no independence or remove a check."
+      de: "Der Rechnungshof Washington empfiehlt eine unabhängige Durchsicht, wo sich Rollen nicht trennen lassen. Der Blick auf neue und geänderte Lieferanten zielt auf das Hauptrisiko erfundener Lieferanten. Die übrigen Optionen schaffen keine Unabhängigkeit oder entfernen eine Prüfung."
+    source: https://sao.wa.gov/node/637
+  - id: ap-a-pattern
+    level: advanced
+    difficulty: 1600
+    type: single
+    stem:
+      en: "A review finds vendor Beta Services has the same address as an employee. It sent five invoices of 9,900 in a month; the approval limit is 10,000. What is the best interpretation and next step?"
+      de: "Eine Prüfung ergibt: Der Lieferant Beta Services hat dieselbe Anschrift wie ein Mitarbeiter. Er stellte in einem Monat fünf Rechnungen über 9.900, die Freigabegrenze liegt bei 10.000. Was ist die beste Deutung und der nächste Schritt?"
+    options:
+      - en: "Normal, because each invoice is below the limit"
+        de: "Normal, denn jede Rechnung liegt unter der Grenze"
+        correct: false
+      - en: "Delete the vendor from the master data at once"
+        de: "Den Lieferanten sofort aus den Stammdaten löschen"
+        correct: false
+      - en: "Raise the limit so fewer invoices need approval"
+        de: "Die Grenze anheben, damit weniger Rechnungen freigegeben werden müssen"
+        correct: false
+      - en: "Possible fake vendor; hold payments, verify it exists"
+        de: "Möglicherweise erfunden; Zahlungen anhalten, Existenz prüfen"
+        correct: true
+    explanation:
+      en: "A shared staff address and repeated amounts just under the limit match the red flags the Washington State Auditor lists. Deleting the vendor would destroy evidence; verification comes first."
+      de: "Eine Anschrift wie die eines Mitarbeiters und wiederholte Beträge knapp unter der Grenze passen zu den Warnzeichen des Rechnungshofs Washington. Löschen des Lieferanten würde Beweise vernichten; erst kommt die Prüfung."
+    source: https://sao.wa.gov/node/637
+  - id: ap-a-acfe
+    level: advanced
+    difficulty: 1550
+    type: single
+    stem:
+      en: "A manager reads that billing schemes were 21 % of the cases in the ACFE 2026 report and concludes that one in five companies suffers billing fraud. What is the flaw?"
+      de: "Eine Führungskraft liest, Rechnungsbetrug machte im ACFE-Bericht 2026 21 % der Fälle aus, und schließt, jedes fünfte Unternehmen sei von Rechnungsbetrug betroffen. Was ist der Fehler?"
+    options:
+      - en: "The 21 % are a share of cases, not of companies"
+        de: "Die 21 % sind ein Fallanteil, kein Unternehmensanteil"
+        correct: true
+      - en: "The report gives no share for billing schemes at all"
+        de: "Der Bericht nennt keinen Anteil für Rechnungsbetrug"
+        correct: false
+      - en: "The report covers only companies with fewer than ten staff"
+        de: "Der Bericht erfasst nur Unternehmen mit weniger als zehn Beschäftigten"
+        correct: false
+      - en: "Billing fraud counts only in the year of the report"
+        de: "Rechnungsbetrug zählt nur im Jahr des Berichts"
+        correct: false
+    explanation:
+      en: "The report analyses reported cases of occupational fraud. A share of cases says how common billing schemes are among those cases, not how many companies are affected."
+      de: "Der Bericht wertet gemeldete Fälle von Wirtschaftskriminalität im Unternehmen aus. Ein Fallanteil sagt, wie häufig Rechnungsbetrug unter diesen Fällen ist, nicht, wie viele Unternehmen betroffen sind."
+    source: https://mn.gov/mmb-stat/documents/internal-control/fraud-awareness-week/2026-ACFE-report-to-the-nations.pdf
   - id: ap-a-accrual
     level: advanced
-    difficulty: 1580
+    difficulty: 1500
     type: single
     stem:
-      en: "At month end, goods worth 5,000 (illustration) have arrived but no invoice has. What is the correct treatment?"
-      de: "Zum Monatsende sind Waren im Wert von 5.000 (Beispiel) angekommen, aber es gibt keine Rechnung. Was ist richtig?"
+      en: "On 31 December goods worth about 5,000 are in the warehouse, but the supplier's invoice arrives on 10 January. How should accounts payable treat them in the December books?"
+      de: "Am 31. Dezember liegt Ware im Wert von etwa 5.000 im Lager, die Rechnung des Lieferanten kommt aber erst am 10. Januar. Wie behandelt die Kreditorenbuchhaltung sie in den Büchern für Dezember?"
     options:
-      - en: "Book an accrual for 5,000 based on the goods receipt and reverse it when the invoice arrives"
-        de: "Eine Abgrenzung über 5.000 anhand des Wareneingangs buchen und bei Rechnungseingang auflösen"
+      - en: "Record goods and a liability of about 5,000"
+        de: "Ware und Verbindlichkeit von rund 5.000 erfassen"
         correct: true
-      - en: "Wait until the invoice arrives next month, because an expense is only recorded once an invoice exists"
-        de: "Warten, bis die Rechnung im nächsten Monat eintrifft, weil Aufwand erst mit vorliegender Rechnung gebucht wird"
+      - en: "Book nothing until the invoice arrives in January"
+        de: "Nichts buchen, bis die Rechnung im Januar eintrifft"
         correct: false
-      - en: "Pay the supplier 5,000 without an invoice"
-        de: "Dem Lieferanten 5.000 ohne Rechnung zahlen"
+      - en: "Book an expense only on the day the payment is made"
+        de: "Aufwand erst am Tag der Zahlung buchen"
         correct: false
-      - en: "Book the expense twice to be safe"
-        de: "Den Aufwand zur Sicherheit doppelt buchen"
+      - en: "Book the goods as a customer receivable"
+        de: "Die Ware als Forderung gegen Kunden buchen"
         correct: false
     explanation:
-      en: "Expense and obligation exist once the goods are received, so they are accrued. The accrual is reversed when the invoice is booked to avoid counting twice."
-      de: "Aufwand und Verpflichtung bestehen mit dem Wareneingang, deshalb wird abgegrenzt. Bei Rechnungsbuchung wird die Abgrenzung aufgelöst, damit nichts doppelt erfasst wird."
-    source: https://en.wikipedia.org/wiki/Accounts_payable
+      en: "On an accrual basis the company owes money for goods it received, even without an invoice. Booking it in December keeps the period correct; the accrual is cleared when the invoice is booked."
+      de: "Nach dem Periodenprinzip schuldet das Unternehmen Geld für erhaltene Ware, auch ohne Rechnung. Die Buchung im Dezember hält die Periode richtig; die Abgrenzung wird mit der Rechnungsbuchung aufgelöst."
+    source: https://openstax.org/books/principles-financial-accounting/pages/12-2-analyze-journalize-and-report-current-liabilities
   - id: ap-a-einvoice
     level: advanced
-    difficulty: 1620
+    difficulty: 1550
     type: single
     stem:
-      en: "Which statement about e-invoicing is accurate (Germany, check current rules)?"
-      de: "Welche Aussage zur E-Rechnung stimmt (Deutschland, aktuelle Regeln prüfen)?"
+      en: "In 2026 a German supplier emails a plain PDF invoice to a business customer. Under § 14 (1) UStG, which statement is correct?"
+      de: "Ein deutscher Lieferant mailt 2026 einem Geschäftskunden eine einfache PDF-Rechnung. Welche Aussage nach § 14 Abs. 1 UStG stimmt?"
     options:
-      - en: "An e-invoice is issued, sent and received in a structured, software-processable format"
-        de: "Eine E-Rechnung wird in einem strukturierten, maschinenlesbaren Format ausgestellt, übermittelt und empfangen"
+      - en: "It is an e-invoice because it was sent by email"
+        de: "Sie ist eine E-Rechnung, weil sie per E-Mail kam"
+        correct: false
+      - en: "It is an e-invoice because the PDF can be read on a screen"
+        de: "Sie ist eine E-Rechnung, weil das PDF am Bildschirm lesbar ist"
+        correct: false
+      - en: "Not an e-invoice; that needs a structured format"
+        de: "Keine E-Rechnung; dafür braucht es ein strukturiertes Format"
         correct: true
-      - en: "It is any invoice sent electronically, including a PDF by email, as long as the recipient can open it"
-        de: "Sie ist jede elektronisch versandte Rechnung, auch ein PDF per E-Mail, solange der Empfänger sie öffnen kann"
-        correct: false
-      - en: "It removes the need to check invoices"
-        de: "Sie macht die Prüfung von Rechnungen überflüssig"
-        correct: false
-      - en: "It applies only to private consumers"
-        de: "Sie gilt nur für Privatpersonen"
+      - en: "It is not an invoice at all and cannot be booked"
+        de: "Sie ist keine Rechnung und kann nicht gebucht werden"
         correct: false
     explanation:
-      en: "An e-invoice uses a structured electronic format, not just an image. Received e-invoices still have to be checked for validity, and rules differ by country."
-      de: "Eine E-Rechnung nutzt ein strukturiertes elektronisches Format, nicht nur ein Bild. Empfangene E-Rechnungen müssen weiterhin auf Ordnungsmäßigkeit geprüft werden, und die Regeln unterscheiden sich je Land."
-    source: https://de.wikipedia.org/wiki/Elektronische_Rechnung
+      en: "An e-invoice is issued, sent and received in a structured electronic format; a PDF or paper invoice is another kind of invoice. Transition rules may still allow other formats for a time; this item tests only the definition."
+      de: "Eine E-Rechnung wird in einem strukturierten elektronischen Format ausgestellt, übermittelt und empfangen; PDF oder Papier sind eine sonstige Rechnung. Übergangsregeln können andere Formate noch zeitweise zulassen; diese Aufgabe prüft nur die Definition."
+    source: https://www.gesetze-im-internet.de/ustg_1980/__14.html
