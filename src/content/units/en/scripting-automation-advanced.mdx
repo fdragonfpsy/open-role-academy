@@ -2,27 +2,50 @@
 id: scripting-automation-advanced
 competency: scripting-automation
 level: advanced
-title: "Sustainable automation: reusable tooling, documentation, review and testing, least privilege, deciding what to automate and long-term maintenance"
+title: "Sustainable automation: deciding what to automate, reviewing and testing, least privilege and secrets for automation accounts, and maintaining automation over time"
 objectives:
-  - Turn one-off scripts into reusable, documented tools.
-  - Review and test scripts before they go live.
-  - Apply least privilege to automation accounts.
-  - Decide what should and should not be automated.
-  - Plan the maintenance of automation over time.
+  - Decide with a simple calculation and risk check whether a task should be automated.
+  - Review and test scripts at several levels before they go live.
+  - Give automation its own least-privilege identity and handle its secrets, rotation and revocation.
+  - Turn one-off scripts into documented, owned tools.
+  - Plan monitoring and retirement so that automation does not decay unnoticed.
 minutes: 35
 resources:
+  - sre-book-eliminating-toil
+  - owasp-cs-secrets-management
+  - dong-2022-bash-in-the-wild
+  - gnu-bash-reference-manual
+  - ms-learn-everything-about-shouldprocess
+  - bsi-orp-4-identity-permission-management
   - wikipedia-version-control
   - wikipedia-idempotence
-  - wikipedia-cron
   - wikipedia-access-control
   - wikipedia-de-versionsverwaltung
 status: ai-draft
 sources:
-  - title: "Version control"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Version_control
+  - title: "Site Reliability Engineering, chapter 5: Eliminating Toil"
+    author: "Vivek Rau, edited by Betsy Beyer (Google)"
+    url: https://sre.google/sre-book/eliminating-toil/
+    license: CC-BY-NC-ND-4.0
+    licenseUrl: https://creativecommons.org/licenses/by-nc-nd/4.0/
+    usage: cited
+  - title: "Secrets Management Cheat Sheet"
+    author: "OWASP Foundation"
+    url: https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html
     license: CC-BY-SA-4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
+    usage: cited
+  - title: "Bash in the Wild: Language Usage, Code Smells, and Bugs"
+    author: "Dong, Li, Tian, Sun, Godfrey, Nagappan"
+    url: https://cs.uwaterloo.ca/~cnsun/publication/tosem22/tosem22.pdf
+    license: free-access
+    licenseUrl: https://cs.uwaterloo.ca/~cnsun/publication/tosem22/tosem22.pdf
+    usage: cited
+  - title: "IT-Grundschutz-Kompendium, ORP.4 Identitäts- und Berechtigungsmanagement (Edition 2022)"
+    author: "Bundesamt für Sicherheit in der Informationstechnik (BSI)"
+    url: https://www.bsi.bund.de/SharedDocs/Downloads/DE/BSI/Grundschutz/IT-GS-Kompendium_Einzel_PDFs_2022/02_ORP_Organisation_und_Personal/ORP_4_Identitaets_und_Berechtigungsmanagement_Editon_2022.pdf
+    license: free-access
+    licenseUrl: https://www.bsi.bund.de/DE/Service/Nutzungsbedingungen/Nutzungsbedingungen_node.html
     usage: cited
   - title: "Access control"
     author: Wikipedia contributors
@@ -30,59 +53,46 @@ sources:
     license: CC-BY-SA-4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
     usage: cited
-  - title: "Idempotence"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Idempotence
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
-    usage: cited
 ---
 
 ## Why this matters
 
-A single person's useful script becomes a risk once the team depends on it: nobody else understands it, it runs with far too many rights, it breaks silently after a system update, and the author has moved on. At advanced level your job is not only to write automation but to make it **reusable, reviewable, safe and maintainable**.
+One person's useful script becomes a risk once the team depends on it: nobody else understands it, it runs with too many rights and it breaks silently. At advanced level you decide **whether** to build automation and keep it **reviewed, safe and owned**.
 
-## Reusable tooling and documentation
+## Deciding what to automate
 
-- **Small functions, clear names.** Split a long script into functions that each do one thing, so they can be reused and tested separately.
-- **Shared modules.** Put common helpers, such as logging, argument checks and retry logic, in one place that all scripts use instead of copying them.
-- **A short README per tool:** purpose, inputs and parameters, what it changes, required permissions, how to run a dry run, how to read the log, who owns it, and known limits.
-- **Examples.** One working example command tells a reader more than a page of prose.
+Start from the work, not the tool. Google's SRE book calls repetitive operational work "toil": manual, repetitive, automatable, tactical, without lasting value and growing with the service. Starting a script by hand is still hands-on work; the aim is a task that runs and reports on its own. And "it needs judgement" is not automatically a reason to leave a task. The authors warn that a poorly designed system, such as a noisy alert service, should be simplified and rebuilt rather than accepted as skilled manual work. Their 50 percent toil ceiling is one team's rule.
 
-## Code review and testing
+Add a calculation. A task takes 15 minutes three times a week: about 39 hours a year. Building and reviewing the script takes 8 hours, maintenance 2 hours a year: year one costs 10 hours to save 39. At four times a year (1 hour in total) it would never pay off. These figures are illustrative. Then add the risk side: how bad is a mistake, and can it be undone? An irreversible action across many systems needs an approval step or dry-run report, and sometimes the answer is a checklist.
 
-Treat scripts like any other code that changes production. A **second person reviews** every change before it is merged: Does it do what the description says? What happens on bad input or when a step fails? Could it delete or change more than intended? Version control makes this possible by showing exactly what changed.
+## Review and testing
 
-Test at several levels: check small functions with known inputs and expected outputs; run the whole script in a test environment that resembles production; and run it in dry-run mode against real data before the first live run. Keep test cases for bugs you have already fixed so they do not return.
+Treat scripts like any code that changes production. A second person reviews every change: does it do what is described, what happens on bad input, can it change more than intended? Test small functions with known inputs, then the whole script in a production-like test environment. A dry run does not exercise the code that really deletes, so run that branch there too, before the first live run. Keep a test per fixed bug.
 
-## Least privilege for automation accounts
+Run a linter. In a study of 1,352,768 public Bash scripts, only 19.1 percent had no ShellCheck report, and error-proneness correlated moderately with script size. That is correlation in public code, not proof that length causes bugs, but it supports small, testable functions. Review where failure is checked explicitly: `set -e` has documented exceptions.
 
-An automation account should have **only the rights the task needs, on only the systems it touches**, and nothing more. Use one account per purpose rather than one powerful shared account, so that a leak or a bug has limited reach and logs show which automation did what. Prefer short-lived or revocable credentials, keep them out of scripts and repositories, review the account's rights regularly and remove them when the automation is retired. This follows the general ideas of access control and role-based access.
+## Least privilege and secrets for automation accounts
 
-## Deciding what (not) to automate
+Give each automation **its own identity with only the rights the task needs, on only the systems it touches**. One shared administrator account lets a bug or leak reach everything, and the logs cannot say which automation acted. In Germany, BSI IT-Grundschutz module ORP.4 on identity and permission management covers users and also IT components; check its requirements for your audit (not quoted here).
 
-Automation costs time to build, review and maintain. Ask:
+The OWASP secrets cheat sheet gives practices for these accounts' credentials:
 
-- How often does the task run, and how much time does it take by hand?
-- Are the steps stable and rule-based, or do they need judgement?
-- How bad is a mistake, and can it be undone? High-impact, irreversible actions need extra safeguards such as an approval step or a dry-run report.
-- Is the process itself sound? Automating a bad process only produces bad results faster. Fix or simplify first.
-- Is there already a supported tool that does this?
+- Enforce least privilege on secrets; restrict and audit direct human access to production secrets.
+- Prefer short-lived, dynamically issued credentials, which reduce the damage if one is stolen. Check that an expiry set in the vault really expires the credential at the target system; the sheet warns it may not.
+- Rotate by privilege and exposure rather than an arbitrary calendar, automate rotation and trigger it immediately on suspected compromise.
+- Revoke secrets once they are no longer needed, and keep audit logs of who or what requested which secret.
 
-Sometimes the right answer is a checklist, not a script.
+## Documentation and maintenance over time
 
-## Maintaining automation over time
-
-Systems change, so automation decays. Record an **owner** and a backup person for every automation, keep an inventory of what runs where and when, and monitor scheduled runs so that failure is noticed. Review the list regularly: update what still matters, replace what is fragile, and **retire** what nobody needs, including the account and the schedule. Note the versions of the tools and languages a script depends on, and re-test after updates.
+Put shared helpers in one module and give each tool a short README: purpose, inputs, what it changes, permissions, dry run, log, owner and limits. Systems change, so automation decays. Name an **owner** and a deputy, keep an inventory of what runs where and when, and monitor runs so that a failure, or a run that did not happen, is noticed. Review the list regularly: update what matters, replace what is fragile and **retire** what nobody needs, with its account, schedule and secrets. Re-test after tool updates.
 
 ## Worked example
 
-A team has twelve slightly different copies of an "offboarding" script. You merge them into one tool with parameters and a dry-run mode, move the shared logging into a module, and write a half-page README. Each change goes through review in version control. The tool runs under a dedicated account that can disable accounts in one directory group but cannot create or delete them. Because disabling is reversible, you automate it fully; deleting data stays a manual step with an approval. An owner and a deputy are named, a monthly reminder checks the log, and when a platform update changes a command, a test in the test environment fails before production is affected.
+A team has twelve slightly different "offboarding" scripts. You merge them into one tool with parameters, a dry-run mode, shared logging and a half-page README, and every change goes through review. It runs under a dedicated identity that can disable accounts in one directory group but not create or delete them, with a short-lived credential fetched at run time. Disabling is reversible, so you automate it fully; deleting data stays a manual step with approval. Owner and deputy are named, a monthly check reads the run log and credential audit log, and a test fails when a platform update changes a command.
 
 ## Key takeaways
 
-- Make scripts reusable with functions, shared modules and a short README.
-- Review every change and test at several levels, including dry runs.
-- Give each automation its own account with least privilege.
-- Automate stable, rule-based, reversible tasks; keep high-risk steps behind approval.
-- Assign owners, monitor runs and retire automation nobody needs.
+- Decide with numbers and risk: frequency, time saved, build and maintenance cost, reversibility.
+- Review every change, test at several levels, run a linter.
+- One identity per automation, least privilege, short-lived secrets, immediate rotation after suspected compromise.
+- Write a README, name an owner and a deputy, monitor runs and retire what is unused.

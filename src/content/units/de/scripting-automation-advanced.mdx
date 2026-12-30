@@ -2,37 +2,54 @@
 id: scripting-automation-advanced
 competency: scripting-automation
 level: advanced
-title: "Nachhaltige Automatisierung: wiederverwendbare Werkzeuge, Dokumentation, Review und Tests, minimale Rechte, Entscheidung was automatisiert wird und langfristige Pflege"
+title: "Nachhaltige Automatisierung: Entscheiden, was sich lohnt, Review und Tests, minimale Rechte und Geheimnisse für Automatisierungskonten sowie Pflege über die Zeit"
 objectives:
-  - Einmalige Skripte zu wiederverwendbaren, dokumentierten Werkzeugen weiterentwickeln.
-  - Skripte vor dem produktiven Einsatz prüfen lassen und testen.
-  - Das Prinzip der minimalen Rechte auf Automatisierungskonten anwenden.
-  - Entscheiden, was automatisiert werden sollte und was nicht.
-  - Die Pflege von Automatisierung über die Zeit planen.
+  - Mit einer einfachen Rechnung und einer Risikoprüfung entscheiden, ob eine Aufgabe automatisiert werden soll.
+  - Skripte vor dem Produktivbetrieb auf mehreren Ebenen prüfen und testen.
+  - Automatisierung eine eigene Identität mit minimalen Rechten geben und ihre Geheimnisse, Rotation und Sperrung regeln.
+  - Einmalskripte zu dokumentierten Werkzeugen mit klarer Verantwortung machen.
+  - Überwachung und Stilllegung so planen, dass Automatisierung nicht unbemerkt verfällt.
 minutes: 35
 resources:
-  - wikipedia-de-versionsverwaltung
-  - wikipedia-de-rollenbasierte-zugriffskontrolle
-  - wikipedia-de-cron
+  - sre-book-eliminating-toil
+  - owasp-cs-secrets-management
+  - dong-2022-bash-in-the-wild
+  - gnu-bash-reference-manual
+  - ms-learn-everything-about-shouldprocess
+  - bsi-orp-4-identity-permission-management
   - wikipedia-version-control
   - wikipedia-idempotence
+  - wikipedia-access-control
+  - wikipedia-de-versionsverwaltung
 status: ai-draft
 sources:
-  - title: "Versionsverwaltung"
-    author: Wikipedia contributors
-    url: https://de.wikipedia.org/wiki/Versionsverwaltung
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/deed.de
+  - title: "Site Reliability Engineering, chapter 5: Eliminating Toil"
+    author: "Vivek Rau, edited by Betsy Beyer (Google)"
+    url: https://sre.google/sre-book/eliminating-toil/
+    license: CC-BY-NC-ND-4.0
+    licenseUrl: https://creativecommons.org/licenses/by-nc-nd/4.0/
     usage: cited
-  - title: "Rollenbasierte Zugriffskontrolle"
-    author: Wikipedia contributors
-    url: https://de.wikipedia.org/wiki/Rollenbasierte_Zugriffskontrolle
+  - title: "Secrets Management Cheat Sheet"
+    author: "OWASP Foundation"
+    url: https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html
     license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/deed.de
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
     usage: cited
-  - title: "Idempotence"
+  - title: "Bash in the Wild: Language Usage, Code Smells, and Bugs"
+    author: "Dong, Li, Tian, Sun, Godfrey, Nagappan"
+    url: https://cs.uwaterloo.ca/~cnsun/publication/tosem22/tosem22.pdf
+    license: free-access
+    licenseUrl: https://cs.uwaterloo.ca/~cnsun/publication/tosem22/tosem22.pdf
+    usage: cited
+  - title: "IT-Grundschutz-Kompendium, ORP.4 Identitäts- und Berechtigungsmanagement (Edition 2022)"
+    author: "Bundesamt für Sicherheit in der Informationstechnik (BSI)"
+    url: https://www.bsi.bund.de/SharedDocs/Downloads/DE/BSI/Grundschutz/IT-GS-Kompendium_Einzel_PDFs_2022/02_ORP_Organisation_und_Personal/ORP_4_Identitaets_und_Berechtigungsmanagement_Editon_2022.pdf
+    license: free-access
+    licenseUrl: https://www.bsi.bund.de/DE/Service/Nutzungsbedingungen/Nutzungsbedingungen_node.html
+    usage: cited
+  - title: "Access control"
     author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Idempotence
+    url: https://en.wikipedia.org/wiki/Access_control
     license: CC-BY-SA-4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
     usage: cited
@@ -40,49 +57,42 @@ sources:
 
 ## Warum das wichtig ist
 
-Das nützliche Skript einer einzelnen Person wird zum Risiko, sobald das Team davon abhängt: Niemand sonst versteht es, es läuft mit viel zu vielen Rechten, es bricht nach einem Systemupdate unbemerkt und die Autorin oder der Autor ist längst woanders. Auf Expertenniveau besteht deine Aufgabe nicht nur darin, Automatisierung zu schreiben, sondern sie **wiederverwendbar, prüfbar, sicher und wartbar** zu machen.
+Das nützliche Skript einer einzelnen Person wird zum Risiko, sobald das Team davon abhängt: Niemand sonst versteht es, es läuft mit zu vielen Rechten und bricht still. Auf Experten-Niveau entscheidest du, **ob** du Automatisierung baust, und hältst sie **geprüft, sicher und mit klarer Verantwortung**.
 
-## Wiederverwendbare Werkzeuge und Dokumentation
+## Entscheiden, was sich zu automatisieren lohnt
 
-- **Kleine Funktionen, klare Namen.** Teile ein langes Skript in Funktionen, die jeweils eine Sache tun, damit sie wiederverwendet und einzeln getestet werden können.
-- **Gemeinsame Module.** Lege wiederkehrende Hilfen wie Protokollierung, Parameterprüfung und Wiederholungslogik an einer Stelle ab, die alle Skripte nutzen, statt sie zu kopieren.
-- **Eine kurze README je Werkzeug:** Zweck, Eingaben und Parameter, was es verändert, benötigte Berechtigungen, wie man einen Probelauf startet, wie man das Protokoll liest, wer verantwortlich ist und bekannte Grenzen.
-- **Beispiele.** Ein funktionierender Beispielbefehl sagt mehr als eine Seite Fließtext.
+Gehe von der Arbeit aus, nicht vom Werkzeug. Das SRE-Buch von Google nennt wiederkehrende Betriebsarbeit „Toil“: manuell, wiederkehrend, automatisierbar, taktisch, ohne bleibenden Wert und mit dem Dienst mitwachsend. Ein Skript von Hand zu starten ist weiterhin Handarbeit; Ziel ist eine Aufgabe, die von selbst läuft und Bericht erstattet. Und „dafür braucht es Urteilsvermögen“ ist nicht automatisch ein Grund, die Aufgabe liegen zu lassen. Die Autoren warnen, dass ein schlecht gebautes System, etwa ein lauter Alarmdienst, vereinfacht und neu gebaut werden sollte, statt als qualifizierte Handarbeit hingenommen zu werden. Ihre Obergrenze von 50 Prozent Toil ist die Regel eines Teams.
 
-## Code-Review und Tests
+Rechne dazu: Eine Aufgabe dauert 15 Minuten und fällt dreimal pro Woche an, grob 39 Stunden im Jahr. Bau und Review des Skripts kosten 8 Stunden, die Pflege 2 Stunden im Jahr: Im ersten Jahr gibst du 10 Stunden aus und sparst 39. Bei viermal im Jahr (insgesamt 1 Stunde) würde es sich nie lohnen. Die Zahlen sind ein Beispiel. Ergänze dann die Risikoseite: Wie schlimm ist ein Fehler, und lässt er sich rückgängig machen? Eine nicht umkehrbare Aktion über viele Systeme braucht einen Freigabeschritt oder Probelauf-Bericht, und manchmal ist die Antwort eine Checkliste.
 
-Behandle Skripte wie jeden anderen Code, der die Produktion verändert. **Eine zweite Person prüft** jede Änderung, bevor sie übernommen wird: Tut sie, was die Beschreibung sagt? Was passiert bei fehlerhaften Eingaben oder wenn ein Schritt scheitert? Könnte mehr gelöscht oder geändert werden als beabsichtigt? Die Versionsverwaltung macht das möglich, weil sie genau zeigt, was sich geändert hat.
+## Review und Tests
 
-Teste auf mehreren Ebenen: Prüfe kleine Funktionen mit bekannten Eingaben und erwarteten Ergebnissen, lasse das ganze Skript in einer Testumgebung laufen, die der Produktion ähnelt, und führe es vor dem ersten echten Lauf als Probelauf gegen reale Daten aus. Bewahre Testfälle für bereits behobene Fehler auf, damit sie nicht wiederkehren.
+Behandle Skripte wie Produktionscode. Eine zweite Person prüft jede Änderung: Tut sie, was beschrieben ist? Was passiert bei falscher Eingabe? Kann sie mehr ändern als beabsichtigt? Teste kleine Funktionen mit bekannten Eingaben, dann das ganze Skript in einer produktionsähnlichen Testumgebung. Ein Probelauf übt den Code, der wirklich löscht, nicht mit; führe diesen Zweig dort ebenfalls aus, vor dem ersten scharfen Lauf. Behalte je behobenem Fehler einen Test.
 
-## Minimale Rechte für Automatisierungskonten
+Setze einen Linter ein. In einer Studie mit 1.352.768 öffentlichen Bash-Skripten hatten nur 19,1 Prozent keine ShellCheck-Meldung, und die Fehleranfälligkeit hing moderat mit der Skriptgröße zusammen. Das ist eine Korrelation in öffentlichem Code, kein Beweis, dass Länge Fehler verursacht, spricht aber für kleine, testbare Funktionen. Prüfe im Review, wo ein Fehlschlag ausdrücklich abgefangen wird: `set -e` hat dokumentierte Ausnahmen.
 
-Ein Automatisierungskonto sollte **nur die Rechte haben, die die Aufgabe braucht, und nur auf den Systemen, die es berührt**. Nutze ein Konto pro Zweck statt eines mächtigen gemeinsamen Kontos, damit ein Leck oder ein Fehler begrenzte Folgen hat und die Protokolle zeigen, welche Automatisierung was getan hat. Bevorzuge kurzlebige oder widerrufbare Zugangsdaten, halte sie aus Skripten und Repositories heraus, prüfe die Rechte regelmäßig und entferne sie, wenn die Automatisierung außer Betrieb geht. Das folgt den allgemeinen Ideen der Zugriffskontrolle und der rollenbasierten Zugriffskontrolle.
+## Minimale Rechte und Geheimnisse für Automatisierungskonten
 
-## Entscheiden, was automatisiert wird und was nicht
+Gib jeder Automatisierung **eine eigene Identität mit nur den Rechten, die die Aufgabe braucht, und nur auf den berührten Systemen**. Ein gemeinsames Administratorkonto lässt Fehler oder Lecks alles erreichen, und die Protokolle verraten nicht, wer handelte. In Deutschland betrifft der Baustein ORP.4 „Identitäts- und Berechtigungsmanagement“ des BSI-IT-Grundschutzes Benutzer und auch IT-Komponenten; für ein Audit schaust du in seine Anforderungen (hier nicht zitiert).
 
-Automatisierung kostet Zeit beim Bauen, Prüfen und Pflegen. Frage dich:
+Das OWASP-Merkblatt zu Geheimnissen nennt Praktiken für die Zugangsdaten dieser Konten:
 
-- Wie oft läuft die Aufgabe, und wie lange dauert sie von Hand?
-- Sind die Schritte stabil und regelbasiert oder braucht es Urteilsvermögen?
-- Wie schlimm ist ein Fehler, und lässt er sich rückgängig machen? Folgenreiche, nicht umkehrbare Aktionen brauchen zusätzliche Sicherungen wie einen Freigabeschritt oder einen Probelauf-Bericht.
-- Ist der Prozess selbst in Ordnung? Einen schlechten Prozess zu automatisieren liefert nur schneller schlechte Ergebnisse. Vereinfache oder korrigiere zuerst.
-- Gibt es bereits ein unterstütztes Werkzeug dafür?
+- Wende minimale Rechte auf Geheimnisse an; beschränke und prüfe den direkten menschlichen Zugriff auf Produktionsgeheimnisse.
+- Bevorzuge kurzlebige, dynamisch ausgestellte Zugangsdaten, die den Schaden bei einem Diebstahl verkleinern. Prüfe, ob ein im Tresor gesetzter Ablauf die Zugangsdaten auch im Zielsystem ablaufen lässt; das Merkblatt warnt, dass das nicht automatisch so ist.
+- Rotiere nach Rechten und Gefährdung statt nach beliebigem Kalender, automatisiere die Rotation und löse sie bei Verdacht auf Kompromittierung sofort aus.
+- Sperre Geheimnisse, sobald sie nicht mehr gebraucht werden, und protokolliere, wer oder was welches Geheimnis angefordert hat.
 
-Manchmal ist die richtige Antwort eine Checkliste statt eines Skripts.
+## Dokumentation und Pflege über die Zeit
 
-## Automatisierung langfristig pflegen
+Lege gemeinsame Hilfsfunktionen in einem Modul ab und gib jedem Werkzeug eine kurze README: Zweck, Eingaben, was es ändert, Berechtigungen, Probelauf, Protokoll, Verantwortliche und Grenzen. Systeme ändern sich, also verfällt Automatisierung. Benenne eine **verantwortliche Person** und eine Vertretung, führe ein Verzeichnis, was wann und wo läuft, und überwache Läufe, damit ein Fehler oder ein ausgebliebener Lauf auffällt. Gehe die Liste regelmäßig durch: aktualisiere, was wichtig ist, ersetze, was fragil ist, und **lege** still, was niemand braucht, samt Konto, Zeitplan und Geheimnissen. Teste nach Updates der genutzten Werkzeuge erneut.
 
-Systeme ändern sich, deshalb veraltet Automatisierung. Halte für jede Automatisierung eine **verantwortliche Person** und eine Vertretung fest, führe ein Verzeichnis, was wo und wann läuft, und überwache geplante Läufe, damit Fehler auffallen. Gehe die Liste regelmäßig durch: Aktualisiere, was noch wichtig ist, ersetze, was fragil ist, und **schalte ab**, was niemand mehr braucht, samt Konto und Zeitplan. Notiere die Versionen der Werkzeuge und Sprachen, von denen ein Skript abhängt, und teste nach Updates erneut.
+## Beispiel
 
-## Beispiel aus der Praxis
+Ein Team hat zwölf leicht unterschiedliche „Offboarding“-Skripte. Du führst sie zu einem Werkzeug mit Parametern, Probelauf, gemeinsamer Protokollierung und halbseitiger README zusammen, und jede Änderung läuft durch ein Review. Es läuft unter einer eigenen Identität, die Konten in einer Verzeichnisgruppe deaktivieren, aber nicht anlegen oder löschen darf, mit kurzlebigen, zur Laufzeit geholten Zugangsdaten. Deaktivieren ist umkehrbar, also automatisierst du es vollständig; das Löschen von Daten bleibt ein manueller Schritt mit Freigabe. Verantwortliche und Vertretung sind benannt, eine monatliche Kontrolle liest Laufprotokoll und Audit-Protokoll der Zugangsdaten, und ein Test schlägt fehl, wenn ein Plattform-Update einen Befehl ändert.
 
-Ein Team hat zwölf leicht unterschiedliche Kopien eines „Offboarding“-Skripts. Du führst sie zu einem Werkzeug mit Parametern und Probelauf-Modus zusammen, verlegst die gemeinsame Protokollierung in ein Modul und schreibst eine halbe Seite README. Jede Änderung durchläuft ein Review in der Versionsverwaltung. Das Werkzeug läuft unter einem eigenen Konto, das Konten einer Verzeichnisgruppe deaktivieren, aber weder anlegen noch löschen darf. Weil Deaktivieren umkehrbar ist, automatisierst du es vollständig; das Löschen von Daten bleibt ein manueller Schritt mit Freigabe. Eine verantwortliche Person und eine Vertretung sind benannt, eine monatliche Erinnerung prüft das Protokoll, und ändert ein Plattform-Update einen Befehl, schlägt ein Test in der Testumgebung fehl, bevor die Produktion betroffen ist.
+## Das Wichtigste in Kürze
 
-## Wichtige Erkenntnisse
-
-- Mache Skripte mit Funktionen, gemeinsamen Modulen und einer kurzen README wiederverwendbar.
-- Lass jede Änderung prüfen und teste auf mehreren Ebenen, auch mit Probeläufen.
-- Gib jeder Automatisierung ein eigenes Konto mit minimalen Rechten.
-- Automatisiere stabile, regelbasierte, umkehrbare Aufgaben; sichere riskante Schritte durch Freigabe ab.
-- Benenne Verantwortliche, überwache Läufe und schalte nicht mehr benötigte Automatisierung ab.
+- Entscheide mit Zahlen und Risiko: Häufigkeit, gesparte Zeit, Bau- und Pflegeaufwand, Umkehrbarkeit.
+- Prüfe jede Änderung, teste auf mehreren Ebenen, nutze einen Linter.
+- Eine Identität pro Automatisierung, minimale Rechte, kurzlebige Geheimnisse, sofortige Rotation bei Verdacht.
+- Schreibe eine README, benenne Verantwortliche und Vertretung, überwache Läufe und stelle Ungenutztes still.

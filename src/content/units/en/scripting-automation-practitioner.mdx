@@ -2,27 +2,57 @@
 id: scripting-automation-practitioner
 competency: scripting-automation
 level: practitioner
-title: "Reliable scripts: reading and adapting, parameters, error handling and logging, scheduling, idempotence, version control and credentials"
+title: "Reliable scripts: parameters, exit codes and error handling in Bash and PowerShell, logging, dry runs, scheduling, idempotence, version control and credentials"
 objectives:
-  - Read an unfamiliar script and adapt it safely.
-  - Use parameters instead of hard-coded values.
-  - Handle errors and write useful log messages.
+  - Read an unfamiliar script and adapt it safely, one change at a time.
+  - Use parameters and check exit codes; explain what set -e, pipefail and -ErrorAction Stop do and where they stop helping.
+  - Write dry-run and log output that lets someone else judge a run.
   - Schedule a script and explain why it should be idempotent.
-  - Keep scripts under version control and handle credentials safely.
+  - Keep scripts under version control and credentials out of them.
 minutes: 30
 resources:
-  - wikipedia-scripting-language
+  - gnu-bash-reference-manual
+  - ms-learn-about-commonparameters
+  - ms-learn-everything-about-shouldprocess
+  - sre-book-eliminating-toil
+  - owasp-cs-secrets-management
+  - git-scm-pro-git-what-is-git
+  - wikibooks-bash-scripting
   - wikipedia-cron
   - wikipedia-idempotence
   - wikipedia-version-control
   - wikipedia-logging-computing
 status: ai-draft
 sources:
-  - title: "Cron"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Cron
+  - title: "Bash Reference Manual (GNU Bash 5.3)"
+    author: "GNU Project"
+    url: https://www.gnu.org/s/bash/manual/bash.html
+    license: free-access
+    licenseUrl: https://www.gnu.org/s/bash/manual/bash.html
+    usage: cited
+  - title: "about_CommonParameters"
+    author: "Microsoft Learn"
+    url: https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_commonparameters
+    license: free-access
+    licenseUrl: https://learn.microsoft.com/en-us/legal/termsofuse
+    usage: cited
+  - title: "Everything you wanted to know about ShouldProcess"
+    author: "Microsoft Learn (original by Kevin Marquette)"
+    url: https://learn.microsoft.com/powershell/scripting/learn/deep-dives/everything-about-shouldprocess
+    license: free-access
+    licenseUrl: https://learn.microsoft.com/en-us/legal/termsofuse
+    usage: cited
+  - title: "Secrets Management Cheat Sheet"
+    author: "OWASP Foundation"
+    url: https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html
     license: CC-BY-SA-4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
+    usage: cited
+  - title: "Pro Git, 1.3 What is Git?"
+    author: "Git project"
+    url: https://git-scm.com/book/en/v2/Getting-Started-What-is-Git%3F
+    license: free-access
+    licenseUrl: https://git-scm.com/book/en/v2
     usage: cited
   - title: "Idempotence"
     author: Wikipedia contributors
@@ -30,71 +60,69 @@ sources:
     license: CC-BY-SA-4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
     usage: cited
-  - title: "Version control"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Version_control
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
-    usage: cited
 ---
 
 ## Why this matters
 
-A script that works once on your laptop is a start. A script that other people run, that runs at night without you, and that still works in six months must be more careful: it takes its input from outside, tells you when something goes wrong, can be run twice without damage, and is stored where the team can find it.
+A script that worked once on your laptop is a start. One that others run, unattended and for months, must take outside input, report problems, survive a second run and be findable.
 
 ## Reading and adapting scripts
 
-Before you change a script you did not write, read it from top to bottom and answer three questions: what does it take as input, what does it change, and what does it print or log? Run it first in a test environment, then make **one small change at a time** and test after each. Keep the original version so you can go back.
+Before you change a script you did not write, ask what it takes as input, what it changes and what it logs. Run it in a test environment, make **one small change at a time** and keep the original.
 
 ## Parameters instead of hard-coded values
 
-A value written directly into the code, such as a server name or a folder path, has to be edited every time something changes. Turn such values into **parameters** that are given when the script starts, for example `script --target test-server --dry-run`. Give sensible defaults, check that required parameters are present, and document them in a comment at the top.
+A server name or path written into the code must be edited whenever something changes. Make such values **parameters**, for example `script --target test-server --dry-run`, check that required ones are present and describe them at the top of the file.
 
-## Error handling and logging
+## Exit codes and error handling
 
-Things go wrong: a file is missing, a network share is down, a command fails. A script should not carry on as if nothing happened.
+A shell command reports success with exit status 0 and failure with a non-zero value; your script has to look. The GNU Bash manual describes the tools and their limits:
 
-- **Check results.** After an important step, check whether it succeeded. Most shells provide an exit code; zero normally means success.
-- **Stop or handle.** Either stop with a clear message, or handle the problem deliberately (for example retry once, or skip the item and count it as failed).
-- **Log.** Write what the script did, with a time stamp, the item and the result. Log the outcome per item, not only "done". Never log passwords or other secrets.
-- **Return a meaningful exit status** so that a scheduler or a person can see that the run failed.
+- **Pipelines:** the status is that of the last command. With `set -o pipefail` (off by default) it is the last non-zero status, or zero if every command succeeded.
+- **`set -e`** makes the shell exit when a command fails, but the manual lists exceptions: commands in the test of an `if` or a `while`/`until` condition, in an `&&` or `||` list except the last command, in a pipeline except the last one, and commands whose result is inverted with `!`. It is a safety net with holes: check the steps that matter yourself, for example `cp a b || { log "copy failed"; exit 1; }`.
+- **`set -u`** treats an unset variable as an error, so a misspelt name cannot silently expand to nothing, for example in a delete command.
+- **`trap`** runs an action when the shell exits or gets a signal; `trap 'rm -f "$tmp"' EXIT` cleans up however the script ends.
+
+PowerShell separates errors differently. By default (`-ErrorAction Continue`) a command that hits a non-terminating error prints it and the script carries on. `-ErrorAction Stop` turns it into a script-terminating error that `try/catch` can handle; the documentation adds that statement-terminating errors are not affected.
+
+In any shell, stop with a clear message or handle the problem on purpose (retry once, or skip the item and count it as failed), and end with an exit status that shows the failure.
+
+## Dry runs and logs
+
+A script that changes things needs a dry-run mode that prints what it would do. In PowerShell, functions that declare `SupportsShouldProcess` get `-WhatIf` and `-Confirm`, and `ConfirmImpact` decides which calls prompt by default. Log timestamp, item and result for each item, not only "done", and never passwords or tokens.
 
 ## Scheduled tasks
 
-Many systems can start scripts at set times, for example cron on Linux or the Task Scheduler on Windows. Scheduled scripts run without you watching, so logging and error handling matter even more. Run them under a dedicated account, make sure two runs cannot overlap by accident, and decide who is told when a run fails.
+Cron on Linux and the Task Scheduler on Windows start scripts at set times. Nobody watches these runs: use a dedicated account, prevent overlapping runs (for example with a lock) and decide who is told about a failure.
 
 ## Idempotence
 
-A script is **idempotent** if running it twice gives the same result as running it once. "Create folder X" fails or duplicates on the second run; "make sure folder X exists" does not. Idempotent scripts are safe to repeat after a failure or a scheduler glitch. Check the state first, change only what differs, and report "nothing to do" when the target state is already reached.
+A script is **idempotent** if running it twice gives the same result as running it once. "Create folder X" fails or duplicates on the second run; "make sure folder X exists" does not. Check the state first, change only what differs and report "nothing to do" when the target is reached; then a repeat after a glitch is harmless.
 
-## Version control for scripts
+## Version control and credentials
 
-Store scripts in a version control system such as Git. You get a history of who changed what and why, the possibility to return to a working version, and a place for others to review a change before it goes live. Write a short, clear message with every change.
-
-## Handling credentials safely
-
-Credentials do not belong in the script or in the repository. Better options are to prompt at run time, to read from an environment variable set by the scheduler, or to fetch from a secret store that your organisation has approved. Use an account with only the rights the script needs, and rotate a credential immediately if it was ever pasted into a script or chat.
+Keep scripts in Git, which stores the project as a series of snapshots: history, a way back to a working version and a place for review. Credentials belong neither in the script nor in the repository: prompt at run time, read an environment variable set by the scheduler or use an approved store. OWASP says to rotate immediately on suspected compromise, so treat a password ever pasted into a script or chat as compromised.
 
 ## Worked example
 
-A nightly script should remove temporary files older than 30 days from a shared folder.
+A nightly script removes temporary files older than 30 days from a share.
 
 ```
-param folder, days = 30, dry_run = false
-log "start", folder
-if not exists(folder): log "ERROR folder missing"; exit 1
-for each file in folder older than days:
-    if dry_run: log "would delete", file
-    else: delete file; log "deleted", file
-log "done"
+set -u -o pipefail
+folder="$1"; days="${2:-30}"; dry_run="${3:-no}"
+[ -d "$folder" ] || { log "ERROR folder missing: $folder"; exit 1; }
+find "$folder" -type f -mtime +"$days" -print | while read -r f; do
+    if [ "$dry_run" = yes ]; then log "would delete $f"
+    else rm -- "$f" && log "deleted $f" || log "FAILED $f"
+    fi
+done
 ```
 
-You first run it with `dry_run = true`, read the log and check that the right files are listed. You commit it with a message, schedule it under a service account that has write access only to this folder, and check the log the next morning. Running it twice does no harm: the second run simply finds nothing to delete.
+Run it first as a dry run, read the log, commit it, schedule it under a service account that can write only to this share and check the log next morning. A second run finds nothing to delete. The sketch still returns no failure status when a deletion fails; close that gap before relying on it.
 
 ## Key takeaways
 
-- Read what a script takes in, changes and outputs before adapting it, and change one thing at a time.
-- Use parameters, not hard-coded values.
-- Check results, log per item and return a meaningful exit status.
-- Make scripts idempotent so that repeats are safe.
-- Keep scripts in version control and credentials out of them.
+- Read what a script takes in, changes and outputs; change one thing at a time.
+- Check exit codes; `set -e` has documented exceptions, so check important steps yourself.
+- Build a dry run, log per item and return a meaningful exit status.
+- Make scripts idempotent and keep them in version control, with credentials outside.
