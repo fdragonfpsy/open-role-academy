@@ -1,0 +1,17 @@
+id: dong-2022-bash-in-the-wild
+url: "https://cs.uwaterloo.ca/~cnsun/publication/tosem22/tosem22.pdf"
+title: "Bash in the Wild: Language Usage, Code Smells, and Bugs"
+provider: "Dong, Li, Tian, Sun, Godfrey, Nagappan; ACM Transactions on Software Engineering and Methodology (2022)"
+language: en
+format: paper
+doi: 10.1145/3517193
+year: 2022
+studyType: primary-study
+minutes: 45
+license: free-access
+licenseUrl: "https://cs.uwaterloo.ca/~cnsun/publication/tosem22/tosem22.pdf"
+licenseVerifiedOn: '2026-12-30'
+mode: link
+competencies: [scripting-automation]
+levels: [advanced]
+note: "Empirical study of 1,352,768 distinct Bash scripts from 516,659 public GitHub repositories plus 14,387 scripts from the 1,000 most-starred shell repositories; ShellCheck reports (error, warning and info all counted as smells) were absent in only 19.1 percent of the general scripts and 46.5 percent of the top-1K scripts; most common themes quoting, word splitting, arrays, error handling and return values; error-proneness moderately positively correlated with script size. Read verbatim to about the middle (39,892 of 78,000 characters); the bug-commit analysis (200 commits) and the limitations are known only from a summary and are not used. Open copy on the author's university page; ACM holds publication rights, so link only. Public GitHub code only, one linter."

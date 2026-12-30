@@ -2,33 +2,57 @@
 id: scripting-automation-practitioner
 competency: scripting-automation
 level: practitioner
-title: "Verlässliche Skripte: Lesen und Anpassen, Parameter, Fehlerbehandlung und Protokollierung, Zeitplanung, Idempotenz, Versionsverwaltung und Zugangsdaten"
+title: "Zuverlässige Skripte: Parameter, Exit-Codes und Fehlerbehandlung in Bash und PowerShell, Protokollierung, Probeläufe, Zeitplanung, Idempotenz, Versionsverwaltung und Zugangsdaten"
 objectives:
-  - Ein unbekanntes Skript lesen und sicher anpassen.
-  - Parameter statt fest eingebauter Werte verwenden.
-  - Fehler behandeln und aussagekräftige Protokollmeldungen schreiben.
-  - Ein Skript zeitgesteuert ausführen und erklären, warum es idempotent sein sollte.
-  - Skripte unter Versionsverwaltung halten und Zugangsdaten sicher behandeln.
+  - Ein fremdes Skript lesen und sicher anpassen, jeweils eine Änderung auf einmal.
+  - Parameter nutzen und Exit-Codes prüfen; erklären, was set -e, pipefail und -ErrorAction Stop tun und wo sie nicht mehr helfen.
+  - Probelauf- und Protokollausgaben schreiben, anhand derer andere einen Lauf beurteilen können.
+  - Ein Skript zeitgesteuert starten und erklären, warum es idempotent sein sollte.
+  - Skripte unter Versionsverwaltung halten und Zugangsdaten aus ihnen heraushalten.
 minutes: 30
 resources:
-  - wikipedia-de-cron
-  - wikipedia-de-versionsverwaltung
-  - wikipedia-de-logdatei
+  - gnu-bash-reference-manual
+  - ms-learn-about-commonparameters
+  - ms-learn-everything-about-shouldprocess
+  - sre-book-eliminating-toil
+  - owasp-cs-secrets-management
+  - git-scm-pro-git-what-is-git
+  - wikibooks-bash-scripting
+  - wikipedia-cron
   - wikipedia-idempotence
-  - wikipedia-de-skriptsprache
+  - wikipedia-version-control
+  - wikipedia-logging-computing
 status: ai-draft
 sources:
-  - title: "Cron"
-    author: Wikipedia contributors
-    url: https://de.wikipedia.org/wiki/Cron
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/deed.de
+  - title: "Bash Reference Manual (GNU Bash 5.3)"
+    author: "GNU Project"
+    url: https://www.gnu.org/s/bash/manual/bash.html
+    license: free-access
+    licenseUrl: https://www.gnu.org/s/bash/manual/bash.html
     usage: cited
-  - title: "Versionsverwaltung"
-    author: Wikipedia contributors
-    url: https://de.wikipedia.org/wiki/Versionsverwaltung
+  - title: "about_CommonParameters"
+    author: "Microsoft Learn"
+    url: https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_commonparameters
+    license: free-access
+    licenseUrl: https://learn.microsoft.com/en-us/legal/termsofuse
+    usage: cited
+  - title: "Everything you wanted to know about ShouldProcess"
+    author: "Microsoft Learn (original by Kevin Marquette)"
+    url: https://learn.microsoft.com/powershell/scripting/learn/deep-dives/everything-about-shouldprocess
+    license: free-access
+    licenseUrl: https://learn.microsoft.com/en-us/legal/termsofuse
+    usage: cited
+  - title: "Secrets Management Cheat Sheet"
+    author: "OWASP Foundation"
+    url: https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html
     license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/deed.de
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
+    usage: cited
+  - title: "Pro Git, 1.3 What is Git?"
+    author: "Git project"
+    url: https://git-scm.com/book/en/v2/Getting-Started-What-is-Git%3F
+    license: free-access
+    licenseUrl: https://git-scm.com/book/en/v2
     usage: cited
   - title: "Idempotence"
     author: Wikipedia contributors
@@ -40,61 +64,65 @@ sources:
 
 ## Warum das wichtig ist
 
-Ein Skript, das einmal auf deinem Laptop funktioniert, ist ein Anfang. Ein Skript, das andere ausführen, das nachts ohne dich läuft und in sechs Monaten noch funktioniert, muss sorgfältiger gebaut sein: Es bekommt seine Eingaben von außen, meldet, wenn etwas schiefgeht, lässt sich zweimal ausführen, ohne Schaden anzurichten, und liegt dort, wo das Team es findet.
+Ein Skript, das einmal auf deinem Laptop lief, ist ein Anfang. Eines, das andere unbeaufsichtigt und monatelang ausführen, braucht Eingaben von außen, muss Probleme melden, einen zweiten Lauf überstehen und auffindbar sein.
 
 ## Skripte lesen und anpassen
 
-Bevor du ein Skript änderst, das du nicht geschrieben hast, lies es von oben bis unten und beantworte drei Fragen: Was bekommt es als Eingabe, was verändert es, und was gibt es aus oder protokolliert es? Lass es zuerst in einer Testumgebung laufen, ändere dann **immer nur eine Kleinigkeit** und teste nach jedem Schritt. Behalte die Originalfassung, damit du zurückgehen kannst.
+Bevor du ein fremdes Skript änderst, frage, was es als Eingabe nimmt, was es verändert und was es protokolliert. Führe es in einer Testumgebung aus, ändere **jeweils nur eine Kleinigkeit** und behalte das Original.
 
 ## Parameter statt fest eingebauter Werte
 
-Ein Wert, der direkt im Code steht, etwa ein Servername oder ein Ordnerpfad, muss bei jeder Änderung bearbeitet werden. Mache daraus **Parameter**, die beim Start übergeben werden, zum Beispiel `skript --ziel test-server --probelauf`. Lege sinnvolle Standardwerte fest, prüfe, ob Pflichtparameter vorhanden sind, und beschreibe sie in einem Kommentar am Anfang.
+Ein Servername oder Pfad im Code muss bei jeder Änderung bearbeitet werden. Mache solche Werte zu **Parametern**, zum Beispiel `skript --target test-server --dry-run`, prüfe, ob Pflichtparameter vorhanden sind, und beschreibe sie am Anfang der Datei.
 
-## Fehlerbehandlung und Protokollierung
+## Exit-Codes und Fehlerbehandlung
 
-Es geht immer etwas schief: Eine Datei fehlt, ein Netzlaufwerk ist nicht erreichbar, ein Befehl schlägt fehl. Ein Skript darf dann nicht so tun, als wäre nichts passiert.
+Ein Shell-Befehl meldet Erfolg mit Exit-Status 0 und einen Fehler mit einem Wert ungleich null; dein Skript muss hinsehen. Das GNU-Bash-Handbuch beschreibt Werkzeuge und Grenzen:
 
-- **Ergebnisse prüfen.** Prüfe nach wichtigen Schritten, ob sie geklappt haben. Die meisten Shells liefern einen Exit-Code; null bedeutet normalerweise Erfolg.
-- **Anhalten oder gezielt behandeln.** Brich mit einer klaren Meldung ab oder gehe bewusst mit dem Problem um (zum Beispiel einmal wiederholen oder das Objekt überspringen und als fehlgeschlagen zählen).
-- **Protokollieren.** Schreibe auf, was das Skript getan hat: Zeitstempel, Objekt und Ergebnis. Protokolliere das Ergebnis je Objekt, nicht nur „fertig“. Schreibe nie Passwörter oder andere Geheimnisse ins Protokoll.
-- **Einen sinnvollen Exit-Status zurückgeben**, damit ein Planer oder ein Mensch erkennt, dass der Lauf fehlgeschlagen ist.
+- **Pipelines:** Der Status ist der des letzten Befehls. Mit `set -o pipefail` (standardmäßig aus) ist es der letzte Status ungleich null, oder null, wenn alle Befehle erfolgreich waren.
+- **`set -e`** beendet die Shell bei einem fehlschlagenden Befehl, aber das Handbuch nennt Ausnahmen: Befehle im Test eines `if` oder in der Bedingung von `while`/`until`, in einer `&&`- oder `||`-Liste außer dem letzten Befehl, in einer Pipeline außer dem letzten und Befehle, deren Ergebnis mit `!` umgekehrt wird. Es ist ein Sicherheitsnetz mit Löchern: Prüfe wichtige Schritte selbst, zum Beispiel `cp a b || { log "Kopieren fehlgeschlagen"; exit 1; }`.
+- **`set -u`** behandelt eine nicht gesetzte Variable als Fehler, sodass ein falsch geschriebener Name nicht still zu nichts wird, etwa in einem Löschbefehl.
+- **`trap`** führt eine Aktion aus, wenn die Shell endet oder ein Signal erhält; `trap 'rm -f "$tmp"' EXIT` räumt auf, wie auch immer das Skript endet.
+
+PowerShell trennt Fehler anders. Standardmäßig (`-ErrorAction Continue`) gibt ein Befehl bei einem nicht abbrechenden Fehler die Meldung aus, und das Skript läuft weiter. `-ErrorAction Stop` macht daraus einen skriptabbrechenden Fehler, den `try/catch` behandeln kann; anweisungsabbrechende Fehler bleiben laut Dokumentation unberührt.
+
+In jeder Shell gilt: Brich mit klarer Meldung ab oder behandle das Problem bewusst (einmal wiederholen, oder das Element überspringen und als fehlgeschlagen zählen), und beende das Skript mit einem Exit-Status, der den Fehler zeigt.
+
+## Probelauf und Protokoll
+
+Ein Skript, das etwas verändert, braucht einen Probelauf, der ausgibt, was er tun würde. In PowerShell bekommen Funktionen mit `SupportsShouldProcess` `-WhatIf` und `-Confirm`, und `ConfirmImpact` bestimmt, bei welchen Aufrufen standardmäßig nachgefragt wird. Protokolliere Zeitstempel, Element und Ergebnis je Element, nicht nur „fertig“, und nie Passwörter oder Tokens.
 
 ## Zeitgesteuerte Aufgaben
 
-Viele Systeme können Skripte zu festen Zeiten starten, zum Beispiel cron unter Linux oder die Aufgabenplanung unter Windows. Geplante Skripte laufen, ohne dass jemand zuschaut; Protokollierung und Fehlerbehandlung sind deshalb noch wichtiger. Führe sie unter einem eigenen Konto aus, stelle sicher, dass sich zwei Läufe nicht versehentlich überschneiden, und lege fest, wer bei einem Fehler informiert wird.
+Cron unter Linux und die Aufgabenplanung unter Windows starten Skripte zu festen Zeiten. Diese Läufe beobachtet niemand: Nutze ein eigenes Konto, verhindere überlappende Läufe (zum Beispiel mit einer Sperrdatei) und lege fest, wer bei einem Fehler informiert wird.
 
 ## Idempotenz
 
-Ein Skript ist **idempotent**, wenn zweimaliges Ausführen dasselbe Ergebnis hat wie einmaliges. „Lege Ordner X an“ schlägt beim zweiten Lauf fehl oder erzeugt Dubletten; „stelle sicher, dass Ordner X existiert“ nicht. Idempotente Skripte kannst du nach einem Fehler oder einer Panne des Planers gefahrlos wiederholen. Prüfe zuerst den Zustand, ändere nur, was abweicht, und melde „nichts zu tun“, wenn der Zielzustand schon erreicht ist.
+Ein Skript ist **idempotent**, wenn zweimaliges Ausführen dasselbe Ergebnis hat wie einmaliges. „Lege Ordner X an“ schlägt beim zweiten Lauf fehl oder erzeugt Duplikate; „stelle sicher, dass Ordner X existiert“ nicht. Prüfe zuerst den Zustand, ändere nur, was abweicht, und melde „nichts zu tun“, wenn das Ziel erreicht ist; dann ist eine Wiederholung nach einer Störung harmlos.
 
-## Versionsverwaltung für Skripte
+## Versionsverwaltung und Zugangsdaten
 
-Lege Skripte in einem Versionsverwaltungssystem wie Git ab. Du erhältst einen Verlauf, wer was warum geändert hat, die Möglichkeit, zu einer funktionierenden Version zurückzukehren, und einen Ort, an dem andere eine Änderung prüfen können, bevor sie live geht. Schreibe zu jeder Änderung eine kurze, klare Beschreibung.
+Halte Skripte in Git, das das Projekt als Folge von Schnappschüssen speichert: Historie, Weg zurück zu einer funktionierenden Version und ein Ort für Reviews. Zugangsdaten gehören weder ins Skript noch ins Repository: zur Laufzeit abfragen, aus einer vom Planer gesetzten Umgebungsvariable lesen oder aus einem freigegebenen Tresor holen. OWASP verlangt die sofortige Rotation bei Verdacht auf Kompromittierung; behandle ein Passwort, das je in ein Skript oder einen Chat kopiert wurde, als kompromittiert.
 
-## Zugangsdaten sicher behandeln
+## Beispiel
 
-Zugangsdaten gehören weder ins Skript noch ins Repository. Besser ist es, zur Laufzeit abzufragen, aus einer vom Planer gesetzten Umgebungsvariable zu lesen oder aus einem Geheimnisspeicher zu holen, den deine Organisation freigegeben hat. Nutze ein Konto mit genau den Rechten, die das Skript braucht, und tausche Zugangsdaten sofort aus, wenn sie je in ein Skript oder einen Chat kopiert wurden.
-
-## Beispiel aus der Praxis
-
-Ein nächtliches Skript soll temporäre Dateien entfernen, die älter als 30 Tage sind, in einem gemeinsamen Ordner.
+Ein nächtliches Skript löscht temporäre Dateien, die älter als 30 Tage sind, aus einer Freigabe.
 
 ```
-param ordner, tage = 30, probelauf = false
-protokoll "Start", ordner
-wenn nicht existiert(ordner): protokoll "FEHLER Ordner fehlt"; exit 1
-für jede Datei in ordner älter als tage:
-    wenn probelauf: protokoll "würde löschen", datei
-    sonst: lösche datei; protokoll "gelöscht", datei
-protokoll "Fertig"
+set -u -o pipefail
+folder="$1"; days="${2:-30}"; dry_run="${3:-no}"
+[ -d "$folder" ] || { log "ERROR folder missing: $folder"; exit 1; }
+find "$folder" -type f -mtime +"$days" -print | while read -r f; do
+    if [ "$dry_run" = yes ]; then log "would delete $f"
+    else rm -- "$f" && log "deleted $f" || log "FAILED $f"
+    fi
+done
 ```
 
-Du startest zuerst mit `probelauf = true`, liest das Protokoll und prüfst, ob die richtigen Dateien aufgelistet sind. Du legst das Skript mit einer Beschreibung in der Versionsverwaltung ab, planst es unter einem Dienstkonto, das nur in diesem Ordner schreiben darf, und kontrollierst am nächsten Morgen das Protokoll. Ein zweiter Lauf schadet nicht: Er findet einfach nichts mehr zu löschen.
+Starte es zuerst als Probelauf, lies das Protokoll, committe es, plane es unter einem Dienstkonto, das nur in dieser Freigabe schreiben darf, und prüfe am nächsten Morgen das Protokoll. Ein zweiter Lauf findet nichts mehr zu löschen. Die Skizze gibt noch keinen Fehlerstatus zurück, wenn ein Löschen scheitert; schließe diese Lücke, bevor du dich darauf verlässt.
 
-## Wichtige Erkenntnisse
+## Das Wichtigste in Kürze
 
-- Lies vor dem Anpassen, was ein Skript aufnimmt, ändert und ausgibt, und ändere nur eine Sache auf einmal.
-- Nutze Parameter statt fest eingebauter Werte.
-- Prüfe Ergebnisse, protokolliere je Objekt und gib einen sinnvollen Exit-Status zurück.
-- Mache Skripte idempotent, damit Wiederholungen ungefährlich sind.
-- Halte Skripte in der Versionsverwaltung und Zugangsdaten heraus.
+- Lies, was ein Skript aufnimmt, ändert und ausgibt, und ändere dann jeweils nur eine Sache.
+- Prüfe Exit-Codes; `set -e` hat dokumentierte Ausnahmen, prüfe wichtige Schritte also selbst.
+- Baue einen Probelauf, protokolliere je Element und gib einen aussagekräftigen Exit-Status zurück.
+- Mache Skripte idempotent und halte sie in der Versionsverwaltung, Zugangsdaten außerhalb.

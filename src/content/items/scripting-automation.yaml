@@ -1,290 +1,458 @@
 competency: scripting-automation
 items:
-  - id: sa-f-what
-    level: foundation
-    difficulty: 900
-    type: single
-    stem:
-      en: "What is a script?"
-      de: "Was ist ein Skript?"
-    options:
-      - en: "A text file with commands that an interpreter runs one after another"
-        de: "Eine Textdatei mit einer Liste von Befehlen, die ein Interpreter nacheinander ausführt"
-        correct: true
-      - en: "A program that can only be used with a graphical interface, with buttons and menus for every action"
-        de: "Ein Programm, das nur über eine grafische Oberfläche mit Schaltflächen und Menüs für jede Aktion nutzbar ist"
-        correct: false
-      - en: "A hardware device that repeats tasks, such as a robot arm or a printer with an automatic feeder"
-        de: "Ein Hardwaregerät, das Aufgaben wiederholt, etwa ein Roboterarm oder ein Drucker mit automatischem Einzug"
-        correct: false
-      - en: "A saved password or key that a program uses later, so that the user does not have to enter it again"
-        de: "Ein gespeichertes Passwort oder ein Schlüssel, den ein Programm später nutzt, damit niemand ihn erneut eingeben muss"
-        correct: false
-    explanation:
-      en: "A script saves commands you could type by hand so that they run the same way every time."
-      de: "Ein Skript speichert Befehle, die du auch von Hand eintippen könntest, damit sie jedes Mal gleich ablaufen."
-    source: https://en.wikipedia.org/wiki/Scripting_language
-  - id: sa-f-loop
-    level: foundation
-    difficulty: 950
-    type: single
-    stem:
-      en: "Which building block do you use to repeat the same steps for every name in a list?"
-      de: "Welchen Baustein nutzt du, um dieselben Schritte für jeden Namen in einer Liste zu wiederholen?"
-    options:
-      - en: "A condition"
-        de: "Eine Bedingung"
-        correct: false
-      - en: "A loop"
-        de: "Eine Schleife"
-        correct: true
-      - en: "A comment"
-        de: "Einen Kommentar"
-        correct: false
-      - en: "A password"
-        de: "Ein Passwort"
-        correct: false
-    explanation:
-      en: "A loop repeats steps for each item; a condition only decides between alternatives."
-      de: "Eine Schleife wiederholt Schritte für jedes Element; eine Bedingung entscheidet nur zwischen Alternativen."
-    source: https://en.wikipedia.org/wiki/Scripting_language
-  - id: sa-f-test
-    level: foundation
-    difficulty: 1000
-    type: single
-    stem:
-      en: "You received a script that deletes old files. What should you do first?"
-      de: "Du hast ein Skript erhalten, das alte Dateien löscht. Was tust du zuerst?"
-    options:
-      - en: "Run it on a small test sample or in dry-run mode after reading it"
-        de: "Es sofort auf allen echten Daten ausführen, um Zeit zu sparen"
-        correct: false
-      - en: "Run it on all real data to save time, since the script's author would not have shared a faulty tool"
-        de: "Es mit allen echten Daten ausführen, um Zeit zu sparen, da der Autor kein fehlerhaftes Werkzeug weitergegeben hätte"
-        correct: true
-      - en: "Send it to colleagues without reading it, because more people running it will quickly reveal any errors"
-        de: "Es ungelesen an Kolleginnen und Kollegen schicken, weil mehr Ausführende Fehler schnell sichtbar machen"
-        correct: false
-      - en: "Add your admin password to it so it runs without prompts, which avoids interruptions during the deletion"
-        de: "Dein Admin-Passwort eintragen, damit es ohne Rückfragen läuft und die Löschung nicht unterbrochen wird"
-        correct: false
-    explanation:
-      en: "Read the script and test on a safe sample first; a dry run shows what would happen without changing anything."
-      de: "Lies das Skript und teste zuerst an einer sicheren Probe; ein Probelauf zeigt, was passieren würde, ohne etwas zu ändern."
-    source: https://en.wikipedia.org/wiki/Scripting_language
-  - id: sa-f-secret
-    level: foundation
-    difficulty: 1050
-    type: single
-    stem:
-      en: "Where should a password that a script needs be kept?"
-      de: "Wo sollte ein Passwort aufbewahrt werden, das ein Skript benötigt?"
-    options:
-      - en: "Written directly into the script so it is always available"
-        de: "Direkt im Skript, damit es immer verfügbar ist"
-        correct: false
-      - en: "In a comment at the top of the script"
-        de: "In einem Kommentar am Anfang des Skripts"
-        correct: false
-      - en: "Asked for at run time or taken from an approved secret store"
-        de: "Zur Laufzeit abgefragt oder aus einem freigegebenen Geheimnisspeicher geholt"
-        correct: true
-      - en: "In the ticket that describes the task"
-        de: "Im Ticket, das die Aufgabe beschreibt"
-        correct: false
-    explanation:
-      en: "Secrets in scripts spread into copies, chats and backups; request them at run time or use an approved store."
-      de: "Geheimnisse in Skripten verbreiten sich in Kopien, Chats und Backups; frage sie zur Laufzeit ab oder nutze einen freigegebenen Speicher."
-    source: https://en.wikipedia.org/wiki/Scripting_language
-  - id: sa-p-param
-    level: practitioner
-    difficulty: 1190
-    type: single
-    stem:
-      en: "Why use a parameter instead of writing a server name directly into a script?"
-      de: "Warum einen Parameter nutzen, statt einen Servernamen fest ins Skript zu schreiben?"
-    options:
-      - en: "The same script can be used for different targets without editing the code"
-        de: "Parameter machen das Skript schneller"
-        correct: false
-      - en: "Parameters make the script run faster, because the interpreter can skip reading the fixed values"
-        de: "Parameter machen das Skript schneller, weil der Interpreter die festen Werte nicht einlesen muss"
-        correct: true
-      - en: "Parameters remove the need for testing, since the input is always checked by the scripting language"
-        de: "Parameter machen Tests überflüssig, da die Eingabe stets von der Skriptsprache geprüft wird"
-        correct: false
-      - en: "Hard-coded values are not allowed in any scripting language, so the script would not start otherwise"
-        de: "Fest eingetragene Werte sind in keiner Skriptsprache erlaubt, sonst würde das Skript nicht starten"
-        correct: false
-    explanation:
-      en: "Parameters keep values outside the code, which makes scripts reusable and reduces editing mistakes."
-      de: "Parameter halten Werte außerhalb des Codes; das macht Skripte wiederverwendbar und verringert Bearbeitungsfehler."
-    source: https://en.wikipedia.org/wiki/Scripting_language
-  - id: sa-p-error
-    level: practitioner
-    difficulty: 1240
-    type: single
-    stem:
-      en: "A scheduled script copies 100 files and some copies fail. What is the best behaviour?"
-      de: "Ein geplantes Skript kopiert 100 Dateien und einige Kopien schlagen fehl. Was ist das beste Verhalten?"
-    options:
-      - en: "Print \"done\" and exit with a success status"
-        de: "„Fertig“ ausgeben und mit Erfolgsstatus beenden"
-        correct: false
-      - en: "Delete the log so nobody sees the errors"
-        de: "Das Protokoll löschen, damit niemand die Fehler sieht"
-        correct: false
-      - en: "Log each failure with the file name and return a failure status"
-        de: "Jeden Fehler mit Dateinamen protokollieren und einen Fehlerstatus zurückgeben"
-        correct: true
-      - en: "Ignore errors because nobody watches scheduled runs"
-        de: "Fehler ignorieren, weil geplante Läufe niemand beobachtet"
-        correct: false
-    explanation:
-      en: "Unattended runs need per-item logging and an honest exit status so that a failure is noticed."
-      de: "Unbeaufsichtigte Läufe brauchen Protokollierung je Objekt und einen ehrlichen Exit-Status, damit ein Fehler auffällt."
-    source: https://en.wikipedia.org/wiki/Cron
-  - id: sa-p-idem
-    level: practitioner
-    difficulty: 1290
-    type: single
-    stem:
-      en: "What does it mean that a script is idempotent?"
-      de: "Was bedeutet es, dass ein Skript idempotent ist?"
-    options:
-      - en: "It runs only once and then deletes itself"
-        de: "Es läuft nur einmal und löscht sich dann selbst"
-        correct: false
-      - en: "It needs no parameters"
-        de: "Es braucht keine Parameter"
-        correct: false
-      - en: "It is written in a scripting language"
-        de: "Es ist in einer Skriptsprache geschrieben"
-        correct: false
-      - en: "Running it twice gives the same result as running it once"
-        de: "Zweimaliges Ausführen liefert dasselbe Ergebnis wie einmaliges"
-        correct: true
-    explanation:
-      en: "Idempotent scripts can safely be repeated, for example after a failed run, because they only change what differs from the target state."
-      de: "Idempotente Skripte lassen sich gefahrlos wiederholen, etwa nach einem fehlgeschlagenen Lauf, weil sie nur ändern, was vom Zielzustand abweicht."
-    source: https://en.wikipedia.org/wiki/Idempotence
-  - id: sa-p-vcs
-    level: practitioner
-    difficulty: 1340
-    type: single
-    stem:
-      en: "What is a main benefit of keeping scripts in version control?"
-      de: "Was ist ein Hauptvorteil, Skripte in der Versionsverwaltung zu halten?"
-    options:
-      - en: "A history of changes and the ability to return to a working version"
-        de: "Ein Änderungsverlauf und die Möglichkeit, zu einer funktionierenden Version zurückzukehren"
-        correct: true
-      - en: "The scripts no longer need testing, because the system checks every saved version for errors"
-        de: "Die Skripte müssen nicht mehr getestet werden, weil das System jede gespeicherte Version auf Fehler prüft"
-        correct: false
-      - en: "Passwords written in scripts become safe, because the repository is only readable for the team"
-        de: "Passwörter in Skripten werden sicher, weil das Repository nur für das Team lesbar ist"
-        correct: false
-      - en: "The scripts run automatically every night, because the repository schedules each stored script itself"
-        de: "Die Skripte laufen jede Nacht automatisch, weil das Repository jedes gespeicherte Skript selbst einplant"
-        correct: false
-    explanation:
-      en: "Version control records who changed what and why and lets you roll back; it does not replace testing or secure secrets."
-      de: "Versionsverwaltung hält fest, wer was warum geändert hat, und erlaubt das Zurückgehen; sie ersetzt weder Tests noch schützt sie Geheimnisse."
-    source: https://en.wikipedia.org/wiki/Version_control
-  - id: sa-a-least
-    level: advanced
-    difficulty: 1520
-    type: single
-    stem:
-      en: "Which setup best follows least privilege for an automation that disables user accounts in one group?"
-      de: "Welche Einrichtung folgt dem Prinzip der minimalen Rechte am besten für eine Automatisierung, die Benutzerkonten einer Gruppe deaktiviert?"
-    options:
-      - en: "A shared domain administrator account used by all scripts"
-        de: "Ein gemeinsames Domänenadministrator-Konto für alle Skripte"
-        correct: false
-      - en: "The personal account of the script's author"
-        de: "Das persönliche Konto der Autorin oder des Autors des Skripts"
-        correct: false
-      - en: "A dedicated account that can only disable accounts in that group"
-        de: "Ein eigenes Konto, das nur Konten in dieser Gruppe deaktivieren darf"
-        correct: true
-      - en: "An account with read and write access to every system for convenience"
-        de: "Ein Konto mit Lese- und Schreibzugriff auf alle Systeme, der Einfachheit halber"
-        correct: false
-    explanation:
-      en: "A dedicated, narrowly scoped account limits the damage of bugs or leaks and makes logs attributable."
-      de: "Ein eigenes, eng begrenztes Konto begrenzt den Schaden durch Fehler oder Lecks und macht Protokolle zuordenbar."
-    source: https://en.wikipedia.org/wiki/Access_control
-  - id: sa-a-review
-    level: advanced
-    difficulty: 1580
-    type: single
-    stem:
-      en: "What is the main purpose of having a second person review a script change before it goes live?"
-      de: "Was ist der Hauptzweck, eine Skriptänderung vor dem Produktivgang von einer zweiten Person prüfen zu lassen?"
-    options:
-      - en: "To catch mistakes and unintended effects that the author overlooked"
-        de: "Um die Schuld zu verteilen, falls etwas schiefgeht"
-        correct: false
-      - en: "To spread the blame between two people if something goes wrong, so that nobody is held solely responsible"
-        de: "Um die Schuld auf zwei Personen zu verteilen, falls etwas schiefgeht, damit niemand allein verantwortlich ist"
-        correct: true
-      - en: "To make the script run faster, since a second person usually finds shorter ways to write the same logic"
-        de: "Um das Skript zu beschleunigen, da eine zweite Person meist kürzere Wege findet, dieselbe Logik zu schreiben"
-        correct: false
-      - en: "To avoid writing documentation, since a reviewer who understood the code can explain it to others later"
-        de: "Um auf Dokumentation zu verzichten, da eine prüfende Person, die den Code verstanden hat, ihn später erklären kann"
-        correct: false
-    explanation:
-      en: "A fresh pair of eyes finds missing error handling, wrong assumptions and risky side effects before they reach production."
-      de: "Ein frischer Blick findet fehlende Fehlerbehandlung, falsche Annahmen und riskante Nebenwirkungen, bevor sie die Produktion erreichen."
-    source: https://en.wikipedia.org/wiki/Version_control
-  - id: sa-a-decide
-    level: advanced
-    difficulty: 1550
-    type: single
-    stem:
-      en: "Which task is the best candidate for full automation?"
-      de: "Welche Aufgabe eignet sich am besten für vollständige Automatisierung?"
-    options:
-      - en: "Permanently deleting a departed employee's data without any approval"
-        de: "Das endgültige Löschen der Daten ausgeschiedener Mitarbeitender ohne jede Freigabe"
-        correct: false
-      - en: "A rare task that needs a lot of case-by-case judgement"
-        de: "Eine seltene Aufgabe, die viel Einzelfallurteil erfordert"
-        correct: false
-      - en: "A step in a process that nobody understands yet"
-        de: "Ein Schritt in einem Prozess, den noch niemand versteht"
-        correct: false
-      - en: "A frequent, rule-based and reversible task such as a daily report"
-        de: "Eine häufige, regelbasierte und umkehrbare Aufgabe wie ein täglicher Bericht"
-        correct: true
-    explanation:
-      en: "Stable, frequent, low-risk and reversible tasks pay back the automation effort; irreversible or judgement-heavy steps need safeguards or stay manual."
-      de: "Stabile, häufige, risikoarme und umkehrbare Aufgaben rechtfertigen den Automatisierungsaufwand; nicht umkehrbare oder urteilslastige Schritte brauchen Sicherungen oder bleiben manuell."
-    source: https://en.wikipedia.org/wiki/Idempotence
-  - id: sa-a-maintain
-    level: advanced
-    difficulty: 1620
-    type: single
-    stem:
-      en: "A scheduled script written by a colleague who left still runs nightly, but nobody knows what depends on it. What is the best approach?"
-      de: "Ein geplantes Skript einer ausgeschiedenen Kollegin läuft weiter jede Nacht, aber niemand weiß, was davon abhängt. Was ist der beste Ansatz?"
-    options:
-      - en: "Assign an owner, document purpose and permissions, then keep, fix or retire it deliberately"
-        de: "Es sofort löschen, um das Risiko zu beseitigen"
-        correct: false
-      - en: "Delete it immediately to remove the risk, since an unowned script is more dangerous than any outage"
-        de: "Sofort löschen, um das Risiko zu beseitigen, da ein Skript ohne Verantwortliche gefährlicher ist als jeder Ausfall"
-        correct: true
-      - en: "Leave it unchanged forever because it works, and touch it only when it eventually stops running by itself"
-        de: "Für immer unverändert lassen, weil es funktioniert, und erst eingreifen, wenn es von selbst nicht mehr läuft"
-        correct: false
-      - en: "Give its account more rights so that it cannot fail because of missing permissions in the future"
-        de: "Dem zugehörigen Konto mehr Rechte geben, damit es künftig nicht an fehlenden Berechtigungen scheitert"
-        correct: false
-    explanation:
-      en: "Orphaned automation needs an owner and documentation; then you can decide to keep, repair or retire it, including its account and schedule."
-      de: "Verwaiste Automatisierung braucht Verantwortliche und Dokumentation; dann lässt sich entscheiden, sie zu behalten, zu reparieren oder abzuschalten, samt Konto und Zeitplan."
-    source: https://en.wikipedia.org/wiki/Cron
+- id: sa-f-exit
+  level: foundation
+  difficulty: 900
+  type: single
+  stem:
+    en: A Bash command ends with exit status 127. What does this most likely mean?
+    de: Ein Bash-Befehl endet mit dem Exit-Status 127. Was bedeutet das am ehesten?
+  options:
+  - en: The shell could not find the command
+    de: Die Shell konnte den Befehl nicht finden
+    correct: true
+  - en: The command succeeded but printed a warning
+    de: Der Befehl war erfolgreich, hat aber eine Warnung ausgegeben
+    correct: false
+  - en: The command exists but the file is not executable
+    de: Der Befehl existiert, aber die Datei ist nicht ausführbar
+    correct: false
+  - en: A signal from outside stopped the command
+    de: Ein Signal von außen hat den Befehl gestoppt
+    correct: false
+  explanation:
+    en: Zero means success and any other value a failure. 127 is used when the command is not found. 126 is the status for a file that is found but not executable, and 128 plus the signal number is used when a signal ends the command.
+    de: Null bedeutet Erfolg, jeder andere Wert einen Fehler. 127 steht für einen nicht gefundenen Befehl. 126 ist der Status für eine gefundene, aber nicht ausführbare Datei, und 128 plus Signalnummer steht für einen durch ein Signal beendeten Befehl.
+  source: https://www.gnu.org/software/bash/manual/html_node/Exit-Status.html
+- id: sa-f-loop
+  level: foundation
+  difficulty: 900
+  type: single
+  stem:
+    en: A script must apply the same three steps to each of 40 user names in a list. Which building block repeats the steps?
+    de: Ein Skript soll dieselben drei Schritte für jeden von 40 Benutzernamen in einer Liste ausführen. Welcher Baustein wiederholt die Schritte?
+  options:
+  - en: A condition that checks each name
+    de: Eine Bedingung, die jeden Namen prüft
+    correct: false
+  - en: A variable that holds all 40 names
+    de: Eine Variable, die alle 40 Namen enthält
+    correct: false
+  - en: A loop over the list of names
+    de: Eine Schleife über die Namensliste
+    correct: true
+  - en: A comment that lists the three steps
+    de: Ein Kommentar, der die drei Schritte aufführt
+    correct: false
+  explanation:
+    en: A loop repeats steps for each item. The variable can hold the list and a condition can decide what happens to one name, but only the loop does the repeating.
+    de: Eine Schleife wiederholt Schritte für jedes Element. Die Variable kann die Liste halten und eine Bedingung über das Vorgehen bei einem Namen entscheiden, aber nur die Schleife wiederholt.
+  source: https://en.wikibooks.org/wiki/Bash_Shell_Scripting
+- id: sa-f-whatif
+  level: foundation
+  difficulty: 1000
+  type: single
+  stem:
+    en: You want to see what a PowerShell command would do without changing anything. Which switch fits, if the command supports it?
+    de: Du willst sehen, was ein PowerShell-Befehl tun würde, ohne etwas zu ändern. Welcher Schalter passt, wenn der Befehl ihn unterstützt?
+  options:
+  - en: "-Confirm, which asks before it acts"
+    de: "-Confirm, das vor der Ausführung nachfragt"
+    correct: false
+  - en: "-Verbose, which prints more detail while it acts"
+    de: "-Verbose, das bei der Ausführung mehr Details ausgibt"
+    correct: false
+  - en: "-ErrorAction Stop, which ends the run at an error"
+    de: "-ErrorAction Stop, das den Lauf bei einem Fehler beendet"
+    correct: false
+  - en: "-WhatIf, which shows the effect instead of acting"
+    de: "-WhatIf, das die Wirkung zeigt, statt zu handeln"
+    correct: true
+  explanation:
+    en: "-WhatIf describes the effect of the command instead of executing it. -Confirm still carries out the action once you agree, -Verbose only adds detail to a real run and -ErrorAction Stop changes how errors are handled."
+    de: "-WhatIf beschreibt die Wirkung des Befehls, statt ihn auszuführen. -Confirm führt die Aktion nach deiner Zustimmung trotzdem aus, -Verbose ergänzt nur Details bei einem echten Lauf, und -ErrorAction Stop ändert die Fehlerbehandlung."
+  source: https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_commonparameters
+- id: sa-f-quote
+  level: foundation
+  difficulty: 1000
+  type: single
+  stem:
+    en: 'A Bash script runs rm $file, and $file holds the name "old report.txt" (with a space). What is the risk?'
+    de: 'Ein Bash-Skript führt rm $file aus, und $file enthält den Namen "old report.txt" (mit Leerzeichen). Was ist das Risiko?'
+  options:
+  - en: rm receives two names, "old" and "report.txt"
+    de: rm erhält zwei Namen, „old“ und „report.txt“
+    correct: true
+  - en: The command fails with status 127 because of the space
+    de: Der Befehl scheitert wegen des Leerzeichens mit Status 127
+    correct: false
+  - en: The variable is treated as empty and nothing is deleted
+    de: Die Variable gilt als leer, und es wird nichts gelöscht
+    correct: false
+  - en: The shell deletes the file but skips the extension
+    de: Die Shell löscht die Datei, lässt aber die Endung aus
+    correct: false
+  explanation:
+    en: Without quotes the shell splits the value at the space, so rm receives two arguments and may delete other files called old or report.txt. Writing rm "$file" keeps the name together. A large study of Bash scripts found quoting among the most frequent problems.
+    de: Ohne Anführungszeichen teilt die Shell den Wert am Leerzeichen, rm bekommt also zwei Argumente und kann andere Dateien namens old oder report.txt löschen. Mit rm "$file" bleibt der Name zusammen. Eine große Untersuchung von Bash-Skripten fand Anführungszeichen unter den häufigsten Problemen.
+  source: https://cs.uwaterloo.ca/~cnsun/publication/tosem22/tosem22.pdf
+- id: sa-f-secret
+  level: foundation
+  difficulty: 1050
+  type: single
+  stem:
+    en: A script needs a service password. Which approach is best?
+    de: Ein Skript braucht ein Dienstpasswort. Welches Vorgehen ist am besten?
+  options:
+  - en: Write it in a variable at the top of the script
+    de: Es in eine Variable am Anfang des Skripts schreiben
+    correct: false
+  - en: Prompt at run time or use an approved store
+    de: Zur Laufzeit abfragen oder freigegebenen Tresor nutzen
+    correct: true
+  - en: Hide it in a comment next to the line that uses it
+    de: Es in einem Kommentar neben der Zeile verstecken, die es nutzt
+    correct: false
+  - en: Put it in the file name so that it is easy to find
+    de: Es in den Dateinamen schreiben, damit man es leicht findet
+    correct: false
+  explanation:
+    en: A password in the script ends up in copies, chat messages and backups. Prompting at run time or reading from an approved store keeps it out of the file. A comment or a file name is still part of the script.
+    de: Ein Passwort im Skript landet in Kopien, Chats und Backups. Abfrage zur Laufzeit oder ein freigegebener Tresor halten es aus der Datei heraus. Ein Kommentar oder ein Dateiname gehört weiterhin zum Skript.
+  source: https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html
+- id: sa-f-automate
+  level: foundation
+  difficulty: 1050
+  type: single
+  stem:
+    en: Which task is the best candidate for a first script?
+    de: Welche Aufgabe ist der beste Kandidat für ein erstes Skript?
+  options:
+  - en: A yearly review where each case needs a judgement call
+    de: Eine jährliche Prüfung, bei der jeder Fall eine Ermessensentscheidung braucht
+    correct: false
+  - en: A one-time cleanup of a folder that you will never use again
+    de: Eine einmalige Bereinigung eines Ordners, den du nie wieder brauchst
+    correct: false
+  - en: A daily check of 30 devices with fixed steps
+    de: Eine tägliche Prüfung von 30 Geräten mit festen Schritten
+    correct: true
+  - en: A rare case where each customer needs a different approach
+    de: Ein seltener Fall, bei dem jede Kundschaft ein anderes Vorgehen braucht
+    correct: false
+  explanation:
+    en: Frequent, manual, rule-based tasks with a result you can check are the best candidates. A rare task or one that needs judgement costs more to automate than it saves, and a one-off task never repays the effort.
+    de: Häufige, manuelle, regelbasierte Aufgaben mit prüfbarem Ergebnis sind die besten Kandidaten. Eine seltene oder urteilsabhängige Aufgabe kostet in der Automatisierung mehr, als sie spart, und eine einmalige zahlt den Aufwand nie zurück.
+  source: https://sre.google/sre-book/eliminating-toil/
+- id: sa-f-delete
+  level: foundation
+  difficulty: 950
+  type: single
+  stem:
+    en: You received a script that deletes old files. What do you do first?
+    de: Du hast ein Skript erhalten, das alte Dateien löscht. Was tust du zuerst?
+  options:
+  - en: Read it and run it on a small test sample or in dry-run mode
+    de: Es lesen und an einer kleinen Testprobe oder im Probelauf ausführen
+    correct: true
+  - en: Run it on the real data at once to save time
+    de: Es sofort auf den echten Daten ausführen, um Zeit zu sparen
+    correct: false
+  - en: Run it on the real data after you made a backup of the script
+    de: Es auf den echten Daten ausführen, nachdem du das Skript gesichert hast
+    correct: false
+  - en: Run it on the real data but only during the night
+    de: Es auf den echten Daten ausführen, aber nur nachts
+    correct: false
+  explanation:
+    en: You must know what the script does before it touches real data. A backup of the script protects nothing, because the damage happens to the files, and the time of day does not change what gets deleted.
+    de: Du musst wissen, was das Skript tut, bevor es echte Daten anfasst. Eine Sicherung des Skripts schützt nichts, denn der Schaden entsteht an den Dateien, und die Tageszeit ändert nicht, was gelöscht wird.
+  source: https://learn.microsoft.com/powershell/scripting/learn/deep-dives/everything-about-shouldprocess
+- id: sa-p-pipefail
+  level: practitioner
+  difficulty: 1250
+  type: single
+  stem:
+    en: 'In Bash the pipeline "cat missing.txt | sort" is run. cat fails with status 1 because the file does not exist, and sort succeeds. What status does the pipeline return?'
+    de: 'In Bash läuft die Pipeline "cat missing.txt | sort". cat scheitert mit Status 1, weil die Datei fehlt, und sort ist erfolgreich. Welchen Status liefert die Pipeline?'
+  options:
+  - en: Status 1 with the default settings and also with pipefail
+    de: Status 1 mit den Standardeinstellungen und auch mit pipefail
+    correct: false
+  - en: Status 0 with the default settings and also with pipefail
+    de: Status 0 mit den Standardeinstellungen und auch mit pipefail
+    correct: false
+  - en: Status 1 with the default settings and status 0 with pipefail
+    de: Status 1 mit den Standardeinstellungen und Status 0 mit pipefail
+    correct: false
+  - en: Status 0 with the default settings and status 1 with pipefail
+    de: Status 0 mit den Standardeinstellungen und Status 1 mit pipefail
+    correct: true
+  explanation:
+    en: By default the status of a pipeline is the status of its last command, here sort, so the failure of cat is hidden. With set -o pipefail the pipeline returns the last non-zero status, here 1.
+    de: Standardmäßig ist der Status einer Pipeline der ihres letzten Befehls, hier sort, der Fehler von cat bleibt also verborgen. Mit set -o pipefail liefert die Pipeline den letzten Status ungleich null, hier 1.
+  source: https://www.gnu.org/s/bash/manual/bash.html
+- id: sa-p-sete
+  level: practitioner
+  difficulty: 1300
+  type: single
+  stem:
+    en: 'A Bash script starts with set -e. Which failing command does NOT make the script exit?'
+    de: 'Ein Bash-Skript beginnt mit set -e. Welcher fehlschlagende Befehl beendet das Skript NICHT?'
+  options:
+  - en: A copy command on its own line
+    de: Ein Kopierbefehl in einer eigenen Zeile
+    correct: false
+  - en: A grep used as an if test
+    de: Ein grep, das der Test einer if-Anweisung ist
+    correct: true
+  - en: A call to another script on its own line
+    de: Der Aufruf eines anderen Skripts in einer eigenen Zeile
+    correct: false
+  - en: A mkdir command on its own line
+    de: Ein mkdir-Befehl in einer eigenen Zeile
+    correct: false
+  explanation:
+    en: The manual lists exceptions to set -e, among them commands used as the test of an if, in a while or until condition, in an && or || list except the last command, and in a pipeline except the last one. A plain failing command on its own line ends the script. So critical steps still deserve an explicit check.
+    de: Das Handbuch listet Ausnahmen zu set -e auf, darunter Befehle als Test eines if, in der Bedingung von while oder until, in einer &&- oder ||-Liste außer dem letzten Befehl und in einer Pipeline außer dem letzten. Ein einzelner fehlschlagender Befehl in einer eigenen Zeile beendet das Skript. Kritische Schritte brauchen also weiter eine ausdrückliche Prüfung.
+  source: https://www.gnu.org/s/bash/manual/bash.html
+- id: sa-p-erroraction
+  level: practitioner
+  difficulty: 1200
+  type: single
+  stem:
+    en: In PowerShell a command hits a non-terminating error. By default the script prints the error and carries on. You want the error to stop the script so that try/catch can handle it. What do you use?
+    de: In PowerShell stößt ein Befehl auf einen nicht abbrechenden Fehler. Standardmäßig gibt das Skript den Fehler aus und läuft weiter. Du willst, dass der Fehler das Skript stoppt, damit try/catch ihn behandeln kann. Was nutzt du?
+  options:
+  - en: -ErrorAction SilentlyContinue on the command
+    de: "-ErrorAction SilentlyContinue am Befehl"
+    correct: false
+  - en: -ErrorAction Stop on the command
+    de: "-ErrorAction Stop am Befehl"
+    correct: true
+  - en: -WhatIf on the command
+    de: "-WhatIf am Befehl"
+    correct: false
+  - en: -Verbose on the command
+    de: "-Verbose am Befehl"
+    correct: false
+  explanation:
+    en: "-ErrorAction Stop escalates non-terminating errors to script-terminating ones. SilentlyContinue hides the message and goes on, -WhatIf only simulates the command and -Verbose only adds output. The documentation also notes that the parameter does not stop statement-terminating errors."
+    de: "-ErrorAction Stop macht aus nicht abbrechenden Fehlern skriptabbrechende. SilentlyContinue unterdrückt die Meldung und macht weiter, -WhatIf simuliert den Befehl nur, und -Verbose fügt nur Ausgabe hinzu. Die Dokumentation merkt zudem an, dass der Parameter anweisungsabbrechende Fehler nicht stoppt."
+  source: https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_commonparameters
+- id: sa-p-idem
+  level: practitioner
+  difficulty: 1300
+  type: single
+  stem:
+    en: A nightly script is rerun after a scheduler glitch. Which step is idempotent, so the rerun does no harm?
+    de: Ein nächtliches Skript wird nach einer Störung des Planers erneut gestartet. Welcher Schritt ist idempotent, sodass der erneute Lauf nichts beschädigt?
+  options:
+  - en: Add the line "timeout=30" to the end of a config file
+    de: Die Zeile „timeout=30“ ans Ende einer Konfigurationsdatei anhängen
+    correct: false
+  - en: Open a new ticket for every device that fails the check
+    de: Für jedes Gerät, das die Prüfung nicht besteht, ein neues Ticket öffnen
+    correct: false
+  - en: Increase a counter in a status file by one
+    de: Einen Zähler in einer Statusdatei um eins erhöhen
+    correct: false
+  - en: Ensure the line "timeout=30" exists, add if missing
+    de: Zeile „timeout=30“ sicherstellen, nur bei Fehlen ergänzen
+    correct: true
+  explanation:
+    en: An idempotent step reaches the same state whether it runs once or twice, because it checks the state first and changes only what differs. Appending a line, opening a ticket or incrementing a counter each add something new on every run.
+    de: Ein idempotenter Schritt erreicht denselben Zustand, ob er einmal oder zweimal läuft, weil er zuerst den Zustand prüft und nur ändert, was abweicht. Eine Zeile anzuhängen, ein Ticket zu öffnen oder einen Zähler zu erhöhen fügt bei jedem Lauf etwas Neues hinzu.
+  source: https://en.wikipedia.org/wiki/Idempotence
+- id: sa-p-exitstatus
+  level: practitioner
+  difficulty: 1350
+  type: single
+  stem:
+    en: A nightly cleanup script prints "ERROR share not reachable" to its log when the network share is down, then ends normally with exit status 0. What is the main problem?
+    de: Ein nächtliches Aufräumskript schreibt „ERROR share not reachable“ ins Protokoll, wenn die Netzwerkfreigabe nicht erreichbar ist, und endet dann normal mit Exit-Status 0. Was ist das Hauptproblem?
+  options:
+  - en: The scheduler sees success, so nobody is alerted
+    de: Der Planer sieht einen Erfolg, niemand wird alarmiert
+    correct: true
+  - en: The log file will grow too large over the weeks
+    de: Die Protokolldatei wird über die Wochen zu groß
+    correct: false
+  - en: The message should be in the language of the users
+    de: Die Meldung sollte in der Sprache der Nutzenden stehen
+    correct: false
+  - en: The script should have been started by hand instead
+    de: Das Skript hätte besser von Hand gestartet werden sollen
+    correct: false
+  explanation:
+    en: Schedulers and people read the exit status. Status 0 says "success", so the failed run stays invisible until somebody reads the log. A script should return a non-zero status when its job did not get done.
+    de: Planer und Menschen lesen den Exit-Status. Status 0 sagt „Erfolg“, der gescheiterte Lauf bleibt also unsichtbar, bis jemand das Protokoll liest. Ein Skript sollte einen Status ungleich null zurückgeben, wenn seine Aufgabe nicht erledigt wurde.
+  source: https://www.gnu.org/software/bash/manual/html_node/Exit-Status.html
+- id: sa-p-leak
+  level: practitioner
+  difficulty: 1350
+  type: single
+  stem:
+    en: A colleague committed a script containing a service account password and pushed it to the team repository. What is the best first action?
+    de: Eine Kollegin hat ein Skript mit einem Dienstkonto-Passwort committet und in das Team-Repository gepusht. Was ist die beste erste Maßnahme?
+  options:
+  - en: Delete the file in a new commit and keep the password
+    de: Die Datei in einem neuen Commit löschen und das Passwort behalten
+    correct: false
+  - en: Rotate the password, then clean up the repository
+    de: Das Passwort rotieren und danach das Repository bereinigen
+    correct: true
+  - en: Ask the team to ignore the old commit
+    de: Das Team bitten, den alten Commit zu ignorieren
+    correct: false
+  - en: Wait to see whether anyone has cloned the repository
+    de: Abwarten, ob jemand das Repository geklont hat
+    correct: false
+  explanation:
+    en: A secret that was committed stays in the history and in every clone, so treat it as compromised. OWASP says to rotate immediately on suspected compromise. Removing the file later is still needed, but it does not make the old password safe again.
+    de: Ein committetes Geheimnis bleibt in der Historie und in jedem Klon, behandle es also als kompromittiert. OWASP verlangt die sofortige Rotation bei Verdacht auf Kompromittierung. Die Datei später zu entfernen bleibt nötig, macht das alte Passwort aber nicht wieder sicher.
+  source: https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html
+- id: sa-a-breakeven
+  level: advanced
+  difficulty: 1500
+  type: single
+  stem:
+    en: A task takes 30 minutes and occurs 24 times a year. A script costs 8 hours to build and review and about 2 hours a year to maintain. Ignoring risk, when does the script pay for itself?
+    de: Eine Aufgabe dauert 30 Minuten und fällt 24-mal im Jahr an. Ein Skript kostet 8 Stunden für Bau und Review und etwa 2 Stunden im Jahr Pflege. Wann zahlt sich das Skript ohne Berücksichtigung des Risikos aus?
+  options:
+  - en: After about 10 months
+    de: Nach etwa 10 Monaten
+    correct: true
+  - en: After about 16 months
+    de: Nach etwa 16 Monaten
+    correct: false
+  - en: After about 2 years
+    de: Nach etwa 2 Jahren
+    correct: false
+  - en: Not at all, because maintenance takes the savings
+    de: Gar nicht, weil die Pflege die Einsparung aufzehrt
+    correct: false
+  explanation:
+    en: By hand the task takes 24 x 0.5 = 12 hours a year. The script saves those 12 hours and costs 2 hours of maintenance, a net 10 hours a year. The 8 hours of build cost are recovered after 8 / 10 = 0.8 years, about 10 months. The figures are an illustration; add the risk side before you decide.
+    de: Von Hand dauert die Aufgabe 24 x 0,5 = 12 Stunden im Jahr. Das Skript spart diese 12 Stunden und kostet 2 Stunden Pflege, netto 10 Stunden pro Jahr. Die 8 Stunden Bauaufwand sind nach 8 / 10 = 0,8 Jahren eingespielt, also nach etwa 10 Monaten. Die Zahlen sind ein Beispiel; ergänze vor der Entscheidung die Risikoseite.
+  source: https://sre.google/sre-book/eliminating-toil/
+- id: sa-a-leastpriv
+  level: advanced
+  difficulty: 1550
+  type: single
+  stem:
+    en: A script must disable the accounts of departed contractors in one directory group. Which setup best follows least privilege?
+    de: Ein Skript soll die Konten ausgeschiedener Externer in einer Verzeichnisgruppe deaktivieren. Welche Einrichtung folgt am besten dem Prinzip der minimalen Rechte?
+  options:
+  - en: The helpdesk group account, which can reset passwords in the whole directory
+    de: Das Konto der Helpdesk-Gruppe, das im gesamten Verzeichnis Passwörter zurücksetzen darf
+    correct: false
+  - en: The script author's personal admin account, so actions can be traced to a person
+    de: Das persönliche Admin-Konto der Skript-Autorin, damit sich Aktionen einer Person zuordnen lassen
+    correct: false
+  - en: A shared automation account that already holds the rights of all other scripts
+    de: Ein gemeinsames Automatisierungskonto, das schon die Rechte aller anderen Skripte hat
+    correct: false
+  - en: A dedicated account that may disable, not delete, accounts in that group only
+    de: Ein eigenes Konto, das nur in dieser Gruppe Konten deaktivieren, aber nicht löschen darf
+    correct: true
+  explanation:
+    en: Least privilege means only the rights the task needs, on only the systems it touches, and one identity per purpose so that logs show which automation acted. The other setups give much wider reach, and a personal account also breaks when the person leaves.
+    de: "Minimale Rechte heißt: nur die Rechte, die die Aufgabe braucht, nur auf den berührten Systemen, und eine Identität pro Zweck, damit die Protokolle zeigen, welche Automatisierung gehandelt hat. Die anderen Einrichtungen geben viel mehr Reichweite, und ein persönliches Konto fällt zudem aus, wenn die Person geht."
+  source: https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html
+- id: sa-a-ttl
+  level: advanced
+  difficulty: 1600
+  type: single
+  stem:
+    en: A vault issues a database credential with a one-hour lifetime to a backup tool. Three hours later the credential still works at the database. What should the team check first?
+    de: Ein Tresor stellt einem Backup-Werkzeug ein Datenbank-Zugangsdatum mit einer Stunde Lebensdauer aus. Drei Stunden später funktioniert es an der Datenbank noch. Was sollte das Team zuerst prüfen?
+  options:
+  - en: Whether the vault expiry also ends it at the database
+    de: Ob der Ablauf im Tresor auch an der Datenbank greift
+    correct: true
+  - en: Whether restarting the backup tool is enough to revoke the credential
+    de: Ob ein Neustart des Backup-Werkzeugs genügt, um das Zugangsdatum zu sperren
+    correct: false
+  - en: Whether a longer lifetime of 24 hours would avoid the problem
+    de: Ob eine längere Lebensdauer von 24 Stunden das Problem vermeiden würde
+    correct: false
+  - en: Whether rotating the credential once a quarter would be enough
+    de: Ob eine Rotation einmal im Quartal ausreichen würde
+    correct: false
+  explanation:
+    en: The OWASP sheet warns that a lifetime recorded in the vault does not by itself expire the credential at the target system, and that restarting a client does not revoke credentials issued by the backing service. Check the revocation path first; a longer lifetime or a calendar rotation does not address it.
+    de: Das OWASP-Merkblatt warnt, dass eine im Tresor erfasste Lebensdauer das Zugangsdatum im Zielsystem nicht von selbst ablaufen lässt und dass ein Neustart des Clients vom Dienst ausgestellte Zugangsdaten nicht sperrt. Prüfe zuerst den Sperrweg; eine längere Lebensdauer oder eine Rotation nach Kalender löst das nicht.
+  source: https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html
+- id: sa-a-dryrun
+  level: advanced
+  difficulty: 1550
+  type: single
+  stem:
+    en: A script that deletes data on 40 servers has a dry-run mode that prints "would delete". In review, only the dry run was exercised in the test environment. What is the main remaining risk?
+    de: Ein Skript, das Daten auf 40 Servern löscht, hat einen Probelauf, der „would delete“ ausgibt. Im Review wurde in der Testumgebung nur der Probelauf ausgeführt. Was ist das wichtigste verbleibende Risiko?
+  options:
+  - en: The log will show too many lines for the reviewer to read
+    de: Das Protokoll zeigt zu viele Zeilen, als dass der Reviewer sie lesen könnte
+    correct: false
+  - en: The deletion code, with its paths and quoting, has never run
+    de: Der echte Löschzweig mit Pfaden und Anführungszeichen lief nie
+    correct: true
+  - en: The dry run will make the script too slow for a scheduler
+    de: Der Probelauf macht das Skript zu langsam für einen Planer
+    correct: false
+  - en: The script cannot be kept in version control with a dry run
+    de: Das Skript lässt sich mit einem Probelauf nicht in der Versionsverwaltung halten
+    correct: false
+  explanation:
+    en: A dry run tests the selection logic but not the code that really deletes. Path building, quoting or permission errors only show up when that branch runs, so run it for real in a test environment that resembles production before the first live run.
+    de: Ein Probelauf prüft die Auswahllogik, aber nicht den Code, der wirklich löscht. Fehler bei Pfaden, Anführungszeichen oder Berechtigungen zeigen sich erst, wenn dieser Zweig läuft; führe ihn daher in einer produktionsähnlichen Testumgebung echt aus, bevor der erste scharfe Lauf kommt.
+  source: https://learn.microsoft.com/powershell/scripting/learn/deep-dives/everything-about-shouldprocess
+- id: sa-a-orphan
+  level: advanced
+  difficulty: 1600
+  type: single
+  stem:
+    en: A nightly script runs under the personal account of a colleague who left. The account will be disabled next week. What is the best course of action?
+    de: Ein nächtliches Skript läuft unter dem persönlichen Konto eines Kollegen, der das Unternehmen verlassen hat. Das Konto wird nächste Woche deaktiviert. Was ist das beste Vorgehen?
+  options:
+  - en: Disable the account on schedule and fix whatever breaks afterwards
+    de: Das Konto planmäßig deaktivieren und danach beheben, was ausfällt
+    correct: false
+  - en: Name an owner and move the job to a dedicated account
+    de: Verantwortliche benennen und die Aufgabe auf ein eigenes Konto verlegen
+    correct: true
+  - en: Copy the script to a new repository and keep the old account's credentials
+    de: Das Skript in ein neues Repository kopieren und die Zugangsdaten des alten Kontos behalten
+    correct: false
+  - en: Ask the former colleague to keep the account enabled for the script
+    de: Den ehemaligen Kollegen bitten, das Konto für das Skript aktiv zu lassen
+    correct: false
+  explanation:
+    en: Automation needs an owner and its own identity so that it survives staff changes and its rights are limited to the task. Waiting for a failure leaves a gap, and keeping a former employee's credentials alive is a security risk.
+    de: Automatisierung braucht eine verantwortliche Person und eine eigene Identität, damit sie Personalwechsel übersteht und ihre Rechte auf die Aufgabe begrenzt sind. Auf den Ausfall zu warten hinterlässt eine Lücke, und die Zugangsdaten eines Ehemaligen am Leben zu halten ist ein Sicherheitsrisiko.
+  source: https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html
+- id: sa-a-badprocess
+  level: advanced
+  difficulty: 1650
+  type: single
+  stem:
+    en: An alert service sends about 200 alerts a day, of which about 190 need no action. An engineer clears each alert by hand. What is the best next step?
+    de: Ein Alarmdienst sendet etwa 200 Alarme am Tag, von denen etwa 190 keine Maßnahme brauchen. Ein Techniker quittiert jeden Alarm von Hand. Was ist der beste nächste Schritt?
+  options:
+  - en: Write a script that closes every alert automatically
+    de: Ein Skript schreiben, das jeden Alarm automatisch schließt
+    correct: false
+  - en: Simplify the alerting first, then automate what remains
+    de: Zuerst die Alarmierung vereinfachen, dann den Rest automatisieren
+    correct: true
+  - en: Accept it as skilled work because each alert needs judgement
+    de: Es als qualifizierte Arbeit hinnehmen, weil jeder Alarm Urteilsvermögen braucht
+    correct: false
+  - en: Add a second engineer to share the manual clearing
+    de: Eine zweite Person einsetzen, die sich das manuelle Quittieren teilt
+    correct: false
+  explanation:
+    en: A script that closes every alert would also close the 10 that matter. The SRE book warns against treating work as "not toil" just because it needs judgement when the real problem is a poorly designed alert service that should be simplified and rebuilt. Fix the process first, then automate the stable remainder.
+    de: Ein Skript, das jeden Alarm schließt, würde auch die 10 schließen, auf die es ankommt. Das SRE-Buch warnt davor, Arbeit nur deshalb als „kein Toil“ zu sehen, weil sie Urteilsvermögen braucht, wenn das eigentliche Problem ein schlecht gebauter Alarmdienst ist, der vereinfacht und neu gebaut werden sollte. Bringe zuerst den Prozess in Ordnung und automatisiere dann den stabilen Rest.
+  source: https://sre.google/sre-book/eliminating-toil/

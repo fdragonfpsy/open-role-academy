@@ -1,0 +1,14 @@
+id: ms-learn-everything-about-shouldprocess
+url: "https://learn.microsoft.com/powershell/scripting/learn/deep-dives/everything-about-shouldprocess"
+title: "Everything you wanted to know about ShouldProcess (PowerShell, Microsoft Learn)"
+provider: "Microsoft Learn"
+language: en
+format: article
+minutes: 20
+license: free-access
+licenseUrl: "https://learn.microsoft.com/en-us/legal/termsofuse"
+licenseVerifiedOn: '2026-12-30'
+mode: link
+competencies: [scripting-automation]
+levels: [foundation, practitioner, advanced]
+note: "Read in full 2026-12-30 (body says last updated 2026-04-08; article originally by Kevin Marquette). -WhatIf shows what the command would have done instead of making changes; -Confirm asks before acting; both need SupportsShouldProcess in CmdletBinding; ConfirmImpact versus the $ConfirmPreference variable (defaults High and Medium); page warns that script modules do not inherit these preference values. Footer only says Microsoft 2026, no content licence; link only."

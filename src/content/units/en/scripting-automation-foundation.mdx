@@ -2,66 +2,92 @@
 id: scripting-automation-foundation
 competency: scripting-automation
 level: foundation
-title: "Your first scripts: what a script is, command line basics, variables, loops and conditions, and running scripts safely"
+title: "Your first scripts: what a script is, variables, conditions and loops, exit codes, what is worth automating and how to run scripts safely"
 objectives:
   - Explain what a script is and how it differs from typing commands by hand.
-  - Describe variables, conditions and loops in plain terms.
-  - Recognise repetitive tasks that are worth automating.
-  - Test a script on a small, safe sample before using it for real.
-  - Name the basic safety rules for scripts, including never storing secrets in them.
+  - Describe variables, conditions and loops and read an exit code.
+  - Decide whether a task is worth automating.
+  - Test a script on a small sample or with a dry-run switch before using it for real.
+  - Name the basic safety rules for scripts, including keeping secrets out of them.
 minutes: 25
 resources:
+  - ms-learn-everything-about-shouldprocess
+  - ms-learn-about-commonparameters
+  - owasp-cs-secrets-management
+  - git-scm-pro-git-what-is-git
+  - wikibooks-bash-scripting
   - wikipedia-scripting-language
   - wikipedia-de-skriptsprache
   - wikipedia-version-control
   - wikipedia-de-versionsverwaltung
 status: ai-draft
 sources:
-  - title: "Scripting language"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Scripting_language
+  - title: "Bash Reference Manual (GNU Bash 5.3): Exit Status"
+    author: "GNU Project"
+    url: https://www.gnu.org/software/bash/manual/html_node/Exit-Status.html
+    license: free-access
+    licenseUrl: https://www.gnu.org/software/bash/manual/html_node/Exit-Status.html
+    usage: cited
+  - title: "Everything you wanted to know about ShouldProcess"
+    author: "Microsoft Learn (original by Kevin Marquette)"
+    url: https://learn.microsoft.com/powershell/scripting/learn/deep-dives/everything-about-shouldprocess
+    license: free-access
+    licenseUrl: https://learn.microsoft.com/en-us/legal/termsofuse
+    usage: cited
+  - title: "Bash in the Wild: Language Usage, Code Smells, and Bugs"
+    author: "Dong, Li, Tian, Sun, Godfrey, Nagappan"
+    url: https://cs.uwaterloo.ca/~cnsun/publication/tosem22/tosem22.pdf
+    license: free-access
+    licenseUrl: https://cs.uwaterloo.ca/~cnsun/publication/tosem22/tosem22.pdf
+    usage: cited
+  - title: "Secrets Management Cheat Sheet"
+    author: "OWASP Foundation"
+    url: https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html
     license: CC-BY-SA-4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
     usage: cited
-  - title: "Skriptsprache"
-    author: Wikipedia contributors
-    url: https://de.wikipedia.org/wiki/Skriptsprache
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/deed.de
+  - title: "Site Reliability Engineering, chapter 5: Eliminating Toil"
+    author: "Vivek Rau, edited by Betsy Beyer (Google)"
+    url: https://sre.google/sre-book/eliminating-toil/
+    license: CC-BY-NC-ND-4.0
+    licenseUrl: https://creativecommons.org/licenses/by-nc-nd/4.0/
     usage: cited
 ---
 
 ## Why this matters
 
-IT support is full of tasks that repeat: creating the same set of accounts, renaming files, checking whether a list of devices answers, collecting the same information for every ticket. Doing them by hand is slow and mistakes creep in when you are tired. A **script** lets the computer do the repetition for you, the same way every time.
+IT support is full of tasks that repeat: creating the same accounts, renaming files, checking a list of devices, collecting the same information for every ticket. By hand this is slow, and mistakes creep in when you are tired. A **script** lets the computer repeat the steps the same way every time. The same power cuts the other way: a wrong script repeats its mistake on every item, so this unit is as much about running scripts safely as about writing them.
 
 ## What a script is
 
-A script is a text file containing a list of commands that a program, called an interpreter, runs one after another. Anything you can type into the **command line** (also called shell or terminal) you can usually save in a script and run again later. Common languages for administration are Bash on Linux and PowerShell on Windows, but the ideas below are the same in all of them. The Wikipedia articles on scripting languages give a general overview.
+A script is a text file with commands that an interpreter runs one after another. Anything you can type into the **command line** (shell, terminal) you can usually save and run again. Typical administration languages are Bash on Linux and PowerShell on Windows; the ideas here are the same in both.
 
 ## Three building blocks
 
-- **Variable:** a named box that holds a value, for example `name = "laptop-12"`. You use the name instead of repeating the value, so you only change it in one place.
-- **Condition:** a decision. "If the file exists, then copy it, otherwise print a message."
-- **Loop:** repetition. "For each name in this list, do the following steps."
+- **Variable:** a named value, for example `name = "laptop-12"`. Change it in one place instead of ten.
+- **Condition:** a decision: if the file exists, copy it, otherwise print a message.
+- **Loop:** repetition: for each name in this list, do these steps.
 
-Almost every small administration script is built from these three, plus commands that do the real work.
+## Exit codes: how a command says whether it worked
 
-## What is worth automating
+A command that finishes returns a number, its **exit status**. In Bash, zero means success and any non-zero value means failure (GNU Bash manual). Values fall between 0 and 255; for example 127 means the command was not found and 126 that it was found but cannot be executed. A script that never looks at these numbers carries on after a failure as if nothing had happened, which is why the practitioner unit builds on them.
 
-Good candidates are tasks that are **frequent**, **boring**, **rule-based** and easy to check: the same steps, the same order, a clear result. A task you do once a year, or one that needs a lot of judgement, is usually better done by hand.
+## Is it worth automating?
+
+Look at the task, not at your enthusiasm. Google's site reliability engineers describe repetitive operational work with these traits: it is manual, repetitive, could be done by a machine, has no lasting value, and grows in step with the size of the service. A task that matches most of these, and that you do often, is a good candidate. A task you do once a year or that needs real judgement is usually better done by hand or with a checklist. This is one company's team model, not a law, but the questions are useful for anyone.
 
 ## Safety rules
 
-1. **Test first.** Run the script on one test item, or a small copy of the data, before touching many real ones. Many tools offer a "dry run" or "what if" mode that only shows what would happen; use it when it exists.
-2. **Never run a script you do not understand.** A script from a forum or a colleague can delete data or open a hole. Read it, ask what each line does, and try it in a test environment.
-3. **No secrets in scripts.** Passwords and keys written into a script end up in copies, chat messages and backups. Ask for them at run time or use an approved store.
-4. **Be careful with deleting.** Print what would be deleted first, check it, and only then delete.
-5. **Keep a copy.** Save scripts in a shared, backed-up place, ideally under version control (see the practitioner unit).
+1. **Test first.** Run the script on one test item or a small copy of the data. Many tools offer a dry run: PowerShell commands that support it accept `-WhatIf`, which shows what the command would have done instead of doing it, and `-Confirm`, which asks before acting. Not every command supports them, and Bash has no such switch built in, so you add your own: print the command instead of running it.
+2. **Read before you run.** Do not run a script you do not understand. Read it, ask what each line does and try it in a test environment first.
+3. **Quote your variables.** A large study of Bash scripts on GitHub found that quoting and word splitting are among the most frequent problems reported by the ShellCheck checker. An unquoted file name with a space can turn one argument into two, and a delete command then hits the wrong thing.
+4. **Print before you delete.** List what would be deleted, check it, and only then delete.
+5. **No secrets in scripts.** The OWASP cheat sheet on secrets notes that many organisations have secrets hard-coded in plaintext in their source code. A password in a script ends up in copies, chat messages and backups. Ask for it at run time or use an approved store.
+6. **Keep a copy.** Store scripts in a shared, backed-up place, ideally under version control (see the practitioner unit).
 
 ## Worked example
 
-Your team must check 20 new laptops for a missing label in the inventory. By hand you would open 20 records. In pseudo-code:
+Your team must check 20 new laptops for a missing label in the inventory. In pseudo-code:
 
 ```
 for each tag in list_of_tags:
@@ -71,12 +97,12 @@ for each tag in list_of_tags:
         print tag, "MISSING"
 ```
 
-The loop repeats the check, the condition decides what to print, and the list is a variable you can replace next month. You first run it with three tags you know, including one that you know is missing, and see that the output is right. Only then do you run it with all 20. Note that this script only reads and prints; it changes nothing, which makes it a safe first project.
+The loop repeats the check, the condition decides what to print and the list is a variable you can replace next month. First run it with three tags, one of which you know is missing, and check the output. Only then run all 20. This script only reads and prints; it changes nothing, which makes it a safe first project.
 
 ## Key takeaways
 
-- A script is a saved list of commands that runs the same way every time.
-- Variables hold values, conditions decide, loops repeat.
-- Automate tasks that are frequent, boring and rule-based.
-- Test on a small sample first and use dry-run modes when available.
-- Never run scripts you do not understand and never put secrets into them.
+- A script is a saved list of commands that runs the same way every time, including its mistakes.
+- Variables hold values, conditions decide, loops repeat; exit status zero means success.
+- Automate tasks that are frequent, manual, rule-based and easy to check.
+- Test on a small sample, use dry-run switches where they exist, quote variables and print before deleting.
+- Never put secrets into scripts.
