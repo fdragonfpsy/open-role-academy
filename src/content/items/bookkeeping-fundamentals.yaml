@@ -1,290 +1,434 @@
 competency: bookkeeping-fundamentals
 items:
-  - id: bf-f-sides
-    level: foundation
-    difficulty: 900
-    type: single
-    stem:
-      en: "In bookkeeping, what do the words debit and credit refer to?"
-      de: "Was bedeuten die Wörter Soll und Haben in der Buchführung?"
-    options:
-      - en: "The left and the right side of an account"
-        de: "Die linke und die rechte Seite eines Kontos"
-        correct: true
-      - en: "Increases and decreases of the bank balance, as shown on the statement"
-        de: "Zu- und Abnahmen des Kontostands, wie sie auf dem Kontoauszug stehen"
-        correct: false
-      - en: "Money owed to and by the bank card"
-        de: "Geld, das einer Bankkarte geschuldet wird"
-        correct: false
-      - en: "Two kinds of receipts"
-        de: "Zwei Arten von Belegen"
-        correct: false
-    explanation:
-      en: "Debit is the left side and credit the right side of an account. The words are technical and carry no judgement."
-      de: "Soll ist die linke und Haben die rechte Seite eines Kontos. Die Wörter sind Fachbegriffe ohne Wertung."
-    source: https://en.wikipedia.org/wiki/Double-entry_bookkeeping
-  - id: bf-f-double
-    level: foundation
-    difficulty: 950
-    type: single
-    stem:
-      en: "What is the basic rule of double-entry bookkeeping?"
-      de: "Was ist die Grundregel der doppelten Buchführung?"
-    options:
-      - en: "Every transaction is entered once, in the most important account, and the totals are checked at year end"
-        de: "Jeder Geschäftsvorfall wird einmal im wichtigsten Konto erfasst, die Summen werden zum Jahresende geprüft"
-        correct: false
-      - en: "Every transaction is entered in at least two accounts and debits equal credits"
-        de: "Jeder Geschäftsvorfall wird auf mindestens zwei Konten erfasst und Soll und Haben sind gleich"
-        correct: true
-      - en: "Every transaction is entered twice in the same account"
-        de: "Jeder Geschäftsvorfall wird zweimal auf demselben Konto erfasst"
-        correct: false
-      - en: "Every transaction is entered by two people"
-        de: "Jeder Geschäftsvorfall wird von zwei Personen erfasst"
-        correct: false
-    explanation:
-      en: "Double entry means each transaction affects at least two accounts and the debit total equals the credit total."
-      de: "Doppelte Buchführung heißt: Jeder Vorfall berührt mindestens zwei Konten und die Sollsumme entspricht der Habensumme."
-    source: https://en.wikipedia.org/wiki/Double-entry_bookkeeping
-  - id: bf-f-receipt
-    level: foundation
-    difficulty: 1000
-    type: single
-    stem:
-      en: "What is the purpose of a receipt (voucher) in bookkeeping?"
-      de: "Wozu dient ein Beleg in der Buchführung?"
-    options:
-      - en: "It replaces the journal entry"
-        de: "Er ersetzt den Buchungssatz"
-        correct: false
-      - en: "It is optional decoration for the file"
-        de: "Er ist ein optionales Extra für die Ablage"
-        correct: false
-      - en: "It is evidence for the entry, showing who, what, when and how much"
-        de: "Er ist der Nachweis für die Buchung und zeigt, wer, was, wann und wie viel"
-        correct: true
-      - en: "It is only needed for amounts above a company-set limit; smaller ones can be booked without"
-        de: "Er wird nur für Beträge über einer unternehmensinternen Grenze benötigt; kleinere lassen sich ohne buchen"
-        correct: false
-    explanation:
-      en: "The receipt is the document behind the entry. Without evidence, an entry is only a claim."
-      de: "Der Beleg ist das Dokument hinter der Buchung. Ohne Nachweis ist eine Buchung nur eine Behauptung."
-    source: https://en.wikipedia.org/wiki/Double-entry_bookkeeping
-  - id: bf-f-entry
-    level: foundation
-    difficulty: 1050
-    type: single
-    stem:
-      en: "A company pays for printer paper from its bank account. Which entry is correct? (Expense accounts increase on the debit side; the bank account is an asset.)"
-      de: "Ein Unternehmen bezahlt Druckerpapier vom Bankkonto. Welche Buchung ist richtig? (Aufwandskonten nehmen im Soll zu; das Bankkonto ist ein Aktivkonto.)"
-    options:
-      - en: "Debit Bank, credit Office supplies expense"
-        de: "Soll Bank, Haben Büromaterial (Aufwand)"
-        correct: false
-      - en: "Debit Office supplies expense, credit Bank"
-        de: "Soll Büromaterial (Aufwand), Haben Bank"
-        correct: true
-      - en: "Debit Office supplies expense only"
-        de: "Nur Soll Büromaterial (Aufwand)"
-        correct: false
-      - en: "Credit Office supplies expense, credit Bank"
-        de: "Haben Büromaterial (Aufwand), Haben Bank"
-        correct: false
-    explanation:
-      en: "The expense increases (debit) and the bank balance decreases (credit). Both sides are equal."
-      de: "Der Aufwand steigt (Soll) und der Bankbestand sinkt (Haben). Beide Seiten sind gleich."
-    source: https://en.wikipedia.org/wiki/Double-entry_bookkeeping
-  - id: bf-p-coa
-    level: practitioner
-    difficulty: 1190
-    type: single
-    stem:
-      en: "Why does a company use a chart of accounts?"
-      de: "Warum nutzt ein Unternehmen einen Kontenrahmen bzw. Kontenplan?"
-    options:
-      - en: "So similar transactions are booked to the same accounts and reports stay comparable"
-        de: "Damit gleichartige Vorfälle auf dieselben Konten gebucht werden und Auswertungen vergleichbar bleiben"
-        correct: true
-      - en: "To replace receipts, because the account number already describes every transaction in full"
-        de: "Um Belege zu ersetzen, da die Kontonummer jeden Vorfall bereits vollständig beschreibt"
-        correct: false
-      - en: "To replace the trial balance"
-        de: "Um die Saldenliste zu ersetzen"
-        correct: false
-      - en: "To hide small transactions"
-        de: "Um kleine Vorfälle zu verbergen"
-        correct: false
-    explanation:
-      en: "The chart of accounts is the shared structure of the books. Consistent account choice makes reports reliable."
-      de: "Der Kontenplan ist die gemeinsame Struktur der Buchführung. Einheitliche Kontenwahl macht Auswertungen verlässlich."
-    source: https://en.wikipedia.org/wiki/Chart_of_accounts
-  - id: bf-p-tbmiss
-    level: practitioner
-    difficulty: 1240
-    type: single
-    stem:
-      en: "Which error would a balanced trial balance NOT reveal?"
-      de: "Welchen Fehler zeigt eine ausgeglichene Saldenliste NICHT?"
-    options:
-      - en: "A debit amount recorded without any matching credit, for example a forgotten second leg"
-        de: "Ein Sollbetrag ohne passenden Habenbetrag, zum Beispiel ein vergessener zweiter Buchungsteil"
-        correct: false
-      - en: "A purchase booked to the wrong expense account, with correct amounts on both sides"
-        de: "Ein Einkauf auf das falsche Aufwandskonto, bei richtigen Beträgen auf beiden Seiten"
-        correct: true
-      - en: "A typing error in only one side of an entry"
-        de: "Ein Tippfehler nur auf einer Seite einer Buchung"
-        correct: false
-      - en: "An entry with unequal debit and credit amounts"
-        de: "Eine Buchung mit ungleichen Soll- und Habenbeträgen"
-        correct: false
-    explanation:
-      en: "The trial balance checks only that debits equal credits. Wrong accounts, duplicates and omissions stay hidden."
-      de: "Die Saldenliste prüft nur, ob Soll und Haben gleich sind. Falsche Konten, Dubletten und Auslassungen bleiben verborgen."
-    source: https://en.wikipedia.org/wiki/Trial_balance
-  - id: bf-p-accrual
-    level: practitioner
-    difficulty: 1290
-    type: single
-    stem:
-      en: "An invoice for a sale is issued in December and paid in January. On an accrual basis, in which period is the revenue recorded?"
-      de: "Eine Rechnung für einen Verkauf wird im Dezember gestellt und im Januar bezahlt. In welcher Periode wird der Erlös periodengerecht erfasst?"
-    options:
-      - en: "January, when the money arrives"
-        de: "Januar, wenn das Geld eingeht"
-        correct: false
-      - en: "December, when it is earned"
-        de: "Dezember, wenn er entsteht"
-        correct: true
-      - en: "Split evenly between both months"
-        de: "Gleichmäßig auf beide Monate verteilt"
-        correct: false
-      - en: "Neither, until the year ends"
-        de: "In keiner, bis das Jahr endet"
-        correct: false
-    explanation:
-      en: "Accrual basis records revenue when it is earned, regardless of when payment is received."
-      de: "Periodengerecht wird ein Erlös erfasst, wenn er entsteht, unabhängig vom Zahlungseingang."
-    source: https://en.wikipedia.org/wiki/Trial_balance
-  - id: bf-p-correct
-    level: practitioner
-    difficulty: 1340
-    type: single
-    stem:
-      en: "A posted entry used the wrong account. What is the recommended way to fix it?"
-      de: "Eine gebuchte Buchung nutzte das falsche Konto. Wie wird sie am besten korrigiert?"
-    options:
-      - en: "Delete the original entry from the journal"
-        de: "Die ursprüngliche Buchung aus dem Journal löschen"
-        correct: false
-      - en: "Overwrite the wrong account in the original entry so the books show only the correct final result"
-        de: "Das falsche Konto in der ursprünglichen Buchung überschreiben, damit die Bücher nur das richtige Endergebnis zeigen"
-        correct: false
-      - en: "Post a correcting entry that reverses the wrong one and books the right one, with a note"
-        de: "Eine Korrekturbuchung erfassen, die die falsche umkehrt und die richtige bucht, mit Vermerk"
-        correct: true
-      - en: "Leave it and mention it at year end"
-        de: "Es belassen und am Jahresende erwähnen"
-        correct: false
-    explanation:
-      en: "Correcting entries keep the history visible and the audit trail intact."
-      de: "Korrekturbuchungen halten die Historie sichtbar und den Prüfpfad intakt."
-    source: https://en.wikipedia.org/wiki/Double-entry_bookkeeping
-  - id: bf-a-defer
-    level: advanced
-    difficulty: 1520
-    type: single
-    stem:
-      en: "On 1 October a company pays a twelve-month fee in advance; its year ends 31 December. How is the payment treated at year end?"
-      de: "Am 1. Oktober zahlt ein Unternehmen eine Zwölfmonatsgebühr im Voraus; das Geschäftsjahr endet am 31. Dezember. Wie wird die Zahlung zum Jahresende behandelt?"
-    options:
-      - en: "Three months are expense; nine months are carried forward as a prepaid expense"
-        de: "Drei Monate sind Aufwand; neun Monate werden als Rechnungsabgrenzung vorgetragen"
-        correct: true
-      - en: "The whole amount is expense this year, because the cash left the account this year"
-        de: "Der gesamte Betrag ist Aufwand in diesem Jahr, weil das Geld in diesem Jahr abgeflossen ist"
-        correct: false
-      - en: "The whole amount is expense next year"
-        de: "Der gesamte Betrag ist Aufwand im nächsten Jahr"
-        correct: false
-      - en: "Nothing is recorded until the fee is used up"
-        de: "Nichts wird erfasst, bis die Gebühr verbraucht ist"
-        correct: false
-    explanation:
-      en: "Only the part belonging to this period is expense; the rest is a deferral into later periods."
-      de: "Nur der Teil, der zu dieser Periode gehört, ist Aufwand; der Rest wird in spätere Perioden abgegrenzt."
-    source: https://en.wikipedia.org/wiki/Double-entry_bookkeeping
-  - id: bf-a-subledger
-    level: advanced
-    difficulty: 1580
-    type: single
-    stem:
-      en: "The customer sub-ledger total differs from the receivables control account in the general ledger. What is the most sensible first step?"
-      de: "Die Summe des Kundennebenbuchs weicht vom Forderungssammelkonto im Hauptbuch ab. Was ist der sinnvollste erste Schritt?"
-    options:
-      - en: "Adjust the control account to match the sub-ledger, since the sub-ledger holds the detail"
-        de: "Das Sammelkonto an das Nebenbuch angleichen, da das Nebenbuch die Einzelheiten enthält"
-        correct: false
-      - en: "Ignore it if the trial balance is balanced"
-        de: "Es ignorieren, wenn die Saldenliste ausgeglichen ist"
-        correct: false
-      - en: "Delete the sub-ledger"
-        de: "Das Nebenbuch löschen"
-        correct: false
-      - en: "Investigate postings that reached only one of the two, then correct them with entries"
-        de: "Buchungen suchen, die nur eines von beiden erreicht haben, und per Buchung korrigieren"
-        correct: true
-    explanation:
-      en: "A difference signals that a posting went only to the sub-ledger or only to the control account. Find the cause, then correct."
-      de: "Eine Differenz deutet an, dass eine Buchung nur das Nebenbuch oder nur das Sammelkonto erreicht hat. Ursache finden, dann korrigieren."
-    source: https://en.wikipedia.org/wiki/Double-entry_bookkeeping
-  - id: bf-a-audit
-    level: advanced
-    difficulty: 1550
-    type: single
-    stem:
-      en: "Which practice best supports an audit trail?"
-      de: "Welche Praxis unterstützt einen Prüfpfad am besten?"
-    options:
-      - en: "Correcting entries in place so the books stay tidy and readers see only final values, with no clutter"
-        de: "Buchungen direkt korrigieren, damit die Bücher übersichtlich bleiben und nur Endwerte zeigen, ohne Durcheinander"
-        correct: false
-      - en: "Keeping receipts linked to entries and recording who changed what and when, without deleting"
-        de: "Belege mit Buchungen verknüpft halten und festhalten, wer wann was geändert hat, ohne zu löschen"
-        correct: true
-      - en: "Keeping receipts only for large amounts"
-        de: "Belege nur bei hohen Beträgen aufbewahren"
-        correct: false
-      - en: "Sharing one login among the team"
-        de: "Eine gemeinsame Anmeldung für das Team nutzen"
-        correct: false
-    explanation:
-      en: "An audit trail lets a third party follow a transaction from receipt to report. Retention rules differ by country, for example Germany (GoB)."
-      de: "Ein Prüfpfad lässt Dritte einen Vorfall vom Beleg bis zum Bericht verfolgen. Aufbewahrungsregeln unterscheiden sich je Land, zum Beispiel Deutschland (GoB)."
-    source: https://en.wikipedia.org/wiki/Double-entry_bookkeeping
-  - id: bf-a-auto
-    level: advanced
-    difficulty: 1620
-    type: single
-    stem:
-      en: "A team wants to automate account assignment in accounting software with rules. Which approach is best?"
-      de: "Ein Team will die Kontenzuordnung in der Buchhaltungssoftware mit Regeln automatisieren. Welcher Ansatz ist am besten?"
-    options:
-      - en: "Enable all rules at once to save time, and stop reviewing individual postings afterwards"
-        de: "Alle Regeln gleichzeitig aktivieren, um Zeit zu sparen, und Einzelbuchungen danach nicht mehr prüfen"
-        correct: false
-      - en: "Let every user edit rules"
-        de: "Jede:r Nutzer:in darf Regeln ändern"
-        correct: false
-      - en: "Turn off the audit trail to speed things up"
-        de: "Den Prüfpfad abschalten, um zu beschleunigen"
-        correct: false
-      - en: "Document and test rules on a sample, limit who can change them and review exceptions"
-        de: "Regeln dokumentieren und an einer Stichprobe testen, Änderungsrechte begrenzen und Ausnahmen prüfen"
-        correct: true
-    explanation:
-      en: "A wrong rule repeats a wrong booking many times. Documentation, testing, access limits and exception review keep control."
-      de: "Eine falsche Regel wiederholt eine falsche Buchung vielfach. Dokumentation, Tests, Rechtebegrenzung und Ausnahmeprüfung erhalten die Kontrolle."
-    source: https://en.wikipedia.org/wiki/Double-entry_bookkeeping
+- id: bf-f-sides
+  level: foundation
+  difficulty: 900
+  type: single
+  stem:
+    en: Which of these accounts increases with a debit entry?
+    de: Welches dieser Konten nimmt mit einer Sollbuchung zu?
+  options:
+  - en: Sales revenue
+    de: Umsatzerlöse
+    correct: false
+  - en: Bank balance (asset)
+    de: Bankguthaben (Vermögen)
+    correct: true
+  - en: Supplier payable (liability)
+    de: Lieferantenverbindlichkeit (Schuld)
+    correct: false
+  - en: Share capital (equity)
+    de: Stammkapital (Eigenkapital)
+    correct: false
+  explanation:
+    en: Assets and expenses increase with a debit. Revenue, liabilities and share capital increase with a credit.
+    de: Vermögen und Aufwendungen nehmen im Soll zu. Erträge, Schulden und Stammkapital nehmen im Haben zu.
+  source: https://openstax.org/books/principles-financial-accounting/pages/3-5-use-journal-entries-to-record-transactions-and-post-to-t-accounts
+- id: bf-f-entry
+  level: foundation
+  difficulty: 1000
+  type: single
+  stem:
+    en: A company pays 300 rent from its bank account. Which entry is correct?
+    de: Ein Unternehmen zahlt 300 Miete von seinem Bankkonto. Welche Buchung ist richtig?
+  options:
+  - en: Debit Bank 300, credit Rent expense 300
+    de: Soll Bank 300, Haben Mietaufwand 300
+    correct: false
+  - en: Debit Rent expense 300, credit Bank 300
+    de: Soll Mietaufwand 300, Haben Bank 300
+    correct: true
+  - en: Debit Rent expense 300, credit Rent expense 300
+    de: Soll Mietaufwand 300, Haben Mietaufwand 300
+    correct: false
+  - en: Credit Rent expense 300, credit Bank 300
+    de: Haben Mietaufwand 300, Haben Bank 300
+    correct: false
+  explanation:
+    en: The expense increases (debit) and the asset Bank decreases (credit). The reversed entry would mean that the company received rent, and an entry with two credits does not balance.
+    de: Der Aufwand nimmt zu (Soll) und das Vermögenskonto Bank ab (Haben). Die umgekehrte Buchung hieße, das Unternehmen habe Miete erhalten, und eine Buchung mit zwei Habenseiten geht nicht auf.
+  source: https://openstax.org/books/principles-financial-accounting/pages/3-5-use-journal-entries-to-record-transactions-and-post-to-t-accounts
+- id: bf-f-creditsale
+  level: foundation
+  difficulty: 1000
+  type: single
+  stem:
+    en: A customer is invoiced 1,000 and will pay next month. What is booked on the invoice date?
+    de: Ein Kunde erhält eine Rechnung über 1.000 und zahlt im nächsten Monat. Was wird am Rechnungsdatum gebucht?
+  options:
+  - en: Debit Bank 1,000, credit Revenue 1,000
+    de: Soll Bank 1.000, Haben Umsatzerlöse 1.000
+    correct: false
+  - en: Debit Receivable 1,000, credit Bank 1,000
+    de: Soll Forderung 1.000, Haben Bank 1.000
+    correct: false
+  - en: Debit Revenue 1,000, credit Receivable 1,000
+    de: Soll Umsatzerlöse 1.000, Haben Forderung 1.000
+    correct: false
+  - en: Debit Receivable 1,000, credit Revenue 1,000
+    de: Soll Forderung 1.000, Haben Umsatzerlöse 1.000
+    correct: true
+  explanation:
+    en: The company has earned revenue (credit) and now has a claim against the customer, an asset (debit). The bank account moves only when the customer pays.
+    de: Das Unternehmen hat einen Ertrag erzielt (Haben) und besitzt nun eine Forderung gegen den Kunden, also Vermögen (Soll). Das Bankkonto bewegt sich erst bei der Zahlung.
+  source: https://openstax.org/books/principles-financial-accounting/pages/3-5-use-journal-entries-to-record-transactions-and-post-to-t-accounts
+- id: bf-f-receipt
+  level: foundation
+  difficulty: 950
+  type: single
+  stem:
+    en: Why does the rule "no booking without a receipt" exist?
+    de: Warum gibt es die Regel „Keine Buchung ohne Beleg“?
+  options:
+  - en: The receipt shows that a real transaction lies behind the booking
+    de: Der Beleg zeigt, dass der Buchung ein tatsächlicher Vorfall zugrunde liegt
+    correct: true
+  - en: The receipt replaces the journal entry
+    de: Der Beleg ersetzt den Buchungssatz
+    correct: false
+  - en: The receipt makes the trial balance balance
+    de: Der Beleg sorgt dafür, dass die Saldenliste aufgeht
+    correct: false
+  - en: The receipt sets the VAT rate of the booking
+    de: Der Beleg legt den Umsatzsteuersatz der Buchung fest
+    correct: false
+  explanation:
+    en: A booking without evidence is only a claim. The voucher proves the transaction and lets someone else trace the entry; it does not replace the entry, balance the books or set a tax rate.
+    de: Eine Buchung ohne Nachweis ist nur eine Behauptung. Der Beleg belegt den Vorfall und lässt andere die Buchung nachvollziehen; er ersetzt weder die Buchung noch gleicht er die Bücher aus oder legt einen Steuersatz fest.
+  source: https://www.ihk.de/freiburg/unternehmen-beraten/recht-steuern/steuerrecht/aufbewahrung-von-geschaeftsunterlagen-6784604
+- id: bf-f-law
+  level: foundation
+  difficulty: 1050
+  type: single
+  stem:
+    en: Which description fits the books of a German merchant under § 238 HGB?
+    de: Welche Beschreibung passt auf die Bücher eines deutschen Kaufmanns nach § 238 HGB?
+  options:
+  - en: They show only the result at year end
+    de: Sie zeigen nur das Ergebnis zum Jahresende
+    correct: false
+  - en: A knowledgeable third party can follow them within reasonable time
+    de: Ein sachverständiger Dritter kann ihnen in angemessener Zeit folgen
+    correct: true
+  - en: Only the owner needs to understand them
+    de: Nur der Inhaber muss sie verstehen können
+    correct: false
+  - en: They need receipts only for amounts above a limit
+    de: Belege brauchen sie nur bei Beträgen über einer Grenze
+    correct: false
+  explanation:
+    en: § 238 HGB requires books that give a knowledgeable third party an overview of the transactions and the company within reasonable time, with each transaction traceable from origin to processing. It names no receipt threshold.
+    de: § 238 HGB verlangt Bücher, die einem sachverständigen Dritten in angemessener Zeit einen Überblick über Geschäftsvorfälle und Unternehmen geben, wobei jeder Vorfall von der Entstehung bis zur Abwicklung verfolgbar sein muss. Eine Belegschwelle nennt er nicht.
+  source: https://www.gesetze-im-internet.de/hgb/__238.html
+- id: bf-f-cash
+  level: foundation
+  difficulty: 1050
+  type: single
+  stem:
+    en: How often must cash receipts and cash payments be recorded under § 146 (1) AO?
+    de: Wie oft müssen Kasseneinnahmen und Kassenausgaben nach § 146 Abs. 1 AO festgehalten werden?
+  options:
+  - en: Weekly, on the day of the cash count
+    de: Wöchentlich, am Tag der Kassenzählung
+    correct: false
+  - en: Monthly, together with the bank statement
+    de: Monatlich, zusammen mit dem Kontoauszug
+    correct: false
+  - en: Daily
+    de: Täglich
+    correct: true
+  - en: Once a year, at the closing
+    de: Einmal im Jahr, beim Abschluss
+    correct: false
+  explanation:
+    en: The provision says cash receipts and payments are recorded daily. The relief for cash sales to many unknown customers concerns the individual recording of each sale, not the daily record.
+    de: Die Vorschrift verlangt, Kasseneinnahmen und -ausgaben täglich festzuhalten. Die Erleichterung für Barverkäufe an viele unbekannte Kunden betrifft die Einzelaufzeichnung jedes Verkaufs, nicht die tägliche Erfassung.
+  source: https://www.gesetze-im-internet.de/ao_1977/__146.html
+- id: bf-p-tbmiss
+  level: practitioner
+  difficulty: 1250
+  type: single
+  stem:
+    en: A trial balance is perfectly balanced. Which error would it NOT reveal?
+    de: Eine Saldenliste geht genau auf. Welchen Fehler würde sie NICHT zeigen?
+  options:
+  - en: A debit entry whose matching credit was forgotten
+    de: Eine Sollbuchung, deren Gegenbuchung vergessen wurde
+    correct: false
+  - en: A debit of 540 matched by a credit of 450
+    de: Ein Soll von 540 mit einem Haben von 450
+    correct: false
+  - en: A travel cost booked to office supplies expense
+    de: Reisekosten, die auf Büromaterial gebucht wurden
+    correct: true
+  - en: An amount posted to one side only
+    de: Ein Betrag, der nur auf einer Seite gebucht wurde
+    correct: false
+  explanation:
+    en: A wrong account keeps debits and credits equal, so the totals still match. A forgotten counter-entry, a different amount on each side and a one-sided posting all create a difference.
+    de: Ein falsches Konto hält Soll und Haben gleich, die Summen stimmen also weiter. Eine vergessene Gegenbuchung, ein anderer Betrag je Seite und eine einseitige Buchung erzeugen alle eine Differenz.
+  source: https://openstax.org/books/principles-financial-accounting/pages/3-3-define-and-describe-the-initial-steps-in-the-accounting-cycle
+- id: bf-p-vat
+  level: practitioner
+  difficulty: 1200
+  type: single
+  stem:
+    en: Goods cost 200 net; VAT is 19 percent; payment is made from the bank. What amount is credited to Bank?
+    de: Waren kosten 200 netto; die Umsatzsteuer beträgt 19 Prozent; gezahlt wird von der Bank. Welcher Betrag wird auf Bank im Haben gebucht?
+  options:
+  - en: '200'
+    de: '200'
+    correct: false
+  - en: '219'
+    de: '219'
+    correct: false
+  - en: '238'
+    de: '238'
+    correct: true
+  - en: '276'
+    de: '276'
+    correct: false
+  explanation:
+    en: VAT is 200 x 0.19 = 38, so the payment is 238. The entry debits 200 to the expense or goods account and 38 to input VAT and credits 238 to Bank.
+    de: Die Umsatzsteuer beträgt 200 x 0,19 = 38, die Zahlung also 238. Gebucht wird 200 im Soll auf Aufwand oder Waren, 38 im Soll auf Vorsteuer und 238 im Haben auf Bank.
+  source: https://www.gesetze-im-internet.de/ustg_1980/UStG.pdf
+- id: bf-p-storno
+  level: practitioner
+  difficulty: 1300
+  type: single
+  stem:
+    en: An amount of 80 was booked to office supplies instead of travel expense. Which correction fits German rules?
+    de: Ein Betrag von 80 wurde auf Büromaterial statt auf Reisekosten gebucht. Welche Korrektur passt zu den deutschen Regeln?
+  options:
+  - en: Delete the original entry and enter the right one
+    de: Die ursprüngliche Buchung löschen und die richtige eingeben
+    correct: false
+  - en: Overwrite the account in the original entry
+    de: Das Konto in der ursprünglichen Buchung überschreiben
+    correct: false
+  - en: Reverse the original entry and post the right one
+    de: Die ursprüngliche Buchung stornieren und die richtige buchen
+    correct: true
+  - en: Leave it and note it in the annual report
+    de: Es belassen und im Jahresbericht vermerken
+    correct: false
+  explanation:
+    en: An entry may not be changed so that its original content can no longer be determined (§ 239 (3) HGB, § 146 (4) AO). A reversal plus a new entry keeps the history visible.
+    de: Eine Buchung darf nicht so verändert werden, dass ihr ursprünglicher Inhalt nicht mehr feststellbar ist (§ 239 Abs. 3 HGB, § 146 Abs. 4 AO). Storno plus neue Buchung hält die Historie sichtbar.
+  source: https://www.gesetze-im-internet.de/hgb/__239.html
+- id: bf-p-skr
+  level: practitioner
+  difficulty: 1250
+  type: single
+  stem:
+    en: Which statement about the standard charts SKR 03 and SKR 04 is correct?
+    de: Welche Aussage zu den Standardkontenrahmen SKR 03 und SKR 04 stimmt?
+  options:
+  - en: SKR 03 follows business processes, SKR 04 the statutory financial statements
+    de: SKR 03 folgt den Geschäftsprozessen, SKR 04 den gesetzlichen Abschlüssen
+    correct: true
+  - en: SKR 03 follows the financial statements, SKR 04 business processes
+    de: SKR 03 folgt den Abschlüssen, SKR 04 den Geschäftsprozessen
+    correct: false
+  - en: SKR 03 is for sole traders, SKR 04 for limited companies
+    de: SKR 03 ist für Einzelunternehmen, SKR 04 für Kapitalgesellschaften
+    correct: false
+  - en: SKR 03 is used for tax, SKR 04 for commercial reports
+    de: SKR 03 dient der Steuer, SKR 04 den Handelsberichten
+    correct: false
+  explanation:
+    en: DATEV describes SKR 03 as ordered by the processes of the company (Prozessgliederung) and SKR 04 by the structure of the balance sheet and income statement (Abschlussgliederung). Both are templates from which a company drafts its own chart.
+    de: DATEV beschreibt SKR 03 als nach den Abläufen im Unternehmen geordnet (Prozessgliederung) und SKR 04 nach der Gliederung von Bilanz und GuV (Abschlussgliederung). Beide sind Vorlagen, aus denen ein Unternehmen seinen eigenen Plan ableitet.
+  source: https://www.datev.de/web/de/berufsgruppenuebergreifend/ratgeber/rechnungswesen/datev-standard-kontenrahmen
+- id: bf-p-accrual
+  level: practitioner
+  difficulty: 1200
+  type: single
+  stem:
+    en: An invoice is issued on 28 December 2026 and paid on 10 January 2027. The year ends on 31 December. On the accrual basis, which year does the revenue belong to?
+    de: Eine Rechnung wird am 28. Dezember 2026 gestellt und am 10. Januar 2027 bezahlt. Das Jahr endet am 31. Dezember. In welches Jahr gehört der Ertrag bei periodengerechter Erfassung?
+  options:
+  - en: 2027, because the money arrives then
+    de: 2027, weil das Geld dann eingeht
+    correct: false
+  - en: 2026, because it was earned then
+    de: 2026, weil er dann erzielt wurde
+    correct: true
+  - en: Half in each year
+    de: Je zur Hälfte in beide Jahre
+    correct: false
+  - en: The year the customer chooses
+    de: In das Jahr, das der Kunde wählt
+    correct: false
+  explanation:
+    en: The accrual basis counts income when it is earned, whatever the payment date. A cash basis would use 2027.
+    de: Die periodengerechte Erfassung zählt Erträge, wenn sie erzielt werden, unabhängig vom Zahlungstermin. Eine Zahlungsbasis würde 2027 nehmen.
+  source: https://openstax.org/books/principles-financial-accounting/pages/3-3-define-and-describe-the-initial-steps-in-the-accounting-cycle
+- id: bf-p-cycle
+  level: practitioner
+  difficulty: 1250
+  type: single
+  stem:
+    en: Which order describes the first four steps of the accounting cycle?
+    de: Welche Reihenfolge beschreibt die ersten vier Schritte des Buchungskreislaufs?
+  options:
+  - en: Analyse, journal, post to ledger, trial balance
+    de: Analysieren, Journal, ins Hauptbuch übertragen, Saldenliste
+    correct: true
+  - en: Journal, analysis, trial balance, post to ledger
+    de: Journal, Analysieren, Saldenliste, ins Hauptbuch übertragen
+    correct: false
+  - en: Post to ledger, analysis, journal, trial balance
+    de: Ins Hauptbuch übertragen, Analysieren, Journal, Saldenliste
+    correct: false
+  - en: Trial balance, journal, analysis, post to ledger
+    de: Saldenliste, Journal, Analysieren, ins Hauptbuch übertragen
+    correct: false
+  explanation:
+    en: A transaction is first analysed, then recorded in the journal, then posted to the ledger accounts, and the trial balance checks the ledger balances.
+    de: Ein Vorfall wird zuerst analysiert, dann im Journal erfasst, dann auf die Sachkonten übertragen, und die Saldenliste prüft die Kontensalden.
+  source: https://openstax.org/books/principles-financial-accounting/pages/3-3-define-and-describe-the-initial-steps-in-the-accounting-cycle
+- id: bf-a-retention
+  level: advanced
+  difficulty: 1500
+  type: single
+  stem:
+    en: A supplier invoice (a voucher) is dated 15 March 2026 and the company is an ordinary manufacturer. When does the retention period under § 257 HGB end at the earliest?
+    de: Eine Lieferantenrechnung (ein Buchungsbeleg) trägt das Datum 15. März 2026, das Unternehmen ist ein gewöhnlicher Hersteller. Wann endet die Aufbewahrungsfrist nach § 257 HGB frühestens?
+  options:
+  - en: 15 March 2034
+    de: 15. März 2034
+    correct: false
+  - en: 31 December 2034
+    de: 31. Dezember 2034
+    correct: true
+  - en: 31 December 2036
+    de: 31. Dezember 2036
+    correct: false
+  - en: 31 December 2032
+    de: 31. Dezember 2032
+    correct: false
+  explanation:
+    en: 'Vouchers are kept for eight years, and the period starts at the end of the calendar year in which the voucher was created: 31 December 2026 plus eight years is 31 December 2034. Ten years would apply to credit institutions and insurers; tax law can extend the period while an assessment is open.'
+    de: 'Belege werden acht Jahre aufbewahrt, und die Frist beginnt mit dem Schluss des Kalenderjahres, in dem der Beleg entstand: 31. Dezember 2026 plus acht Jahre ergibt den 31. Dezember 2034. Zehn Jahre gälten für Kreditinstitute und Versicherer; das Steuerrecht kann die Frist verlängern, solange eine Festsetzung offen ist.'
+  source: https://www.gesetze-im-internet.de/hgb/__257.html
+- id: bf-a-retention2
+  level: advanced
+  difficulty: 1550
+  type: single
+  stem:
+    en: A company holds (a) annual accounts adopted in 2026, (b) a supplier invoice from 2026 and (c) a copy of an offer letter it sent in 2026. Which list gives the HGB retention years in that order?
+    de: Ein Unternehmen hält (a) einen 2026 festgestellten Jahresabschluss, (b) eine Lieferantenrechnung von 2026 und (c) die Kopie eines 2026 versandten Angebotsbriefs. Welche Liste nennt die Aufbewahrungsjahre nach HGB in dieser Reihenfolge?
+  options:
+  - en: 10, 10 and 6
+    de: 10, 10 und 6
+    correct: false
+  - en: 10, 6 and 6
+    de: 10, 6 und 6
+    correct: false
+  - en: 8, 8 and 6
+    de: 8, 8 und 6
+    correct: false
+  - en: 10, 8 and 6
+    de: 10, 8 und 6
+    correct: true
+  explanation:
+    en: Annual accounts are kept ten years, vouchers such as supplier invoices eight, and copies of sent commercial letters six (§ 257 (4) HGB).
+    de: Jahresabschlüsse werden zehn Jahre aufbewahrt, Belege wie Lieferantenrechnungen acht und Wiedergaben abgesandter Handelsbriefe sechs (§ 257 Abs. 4 HGB).
+  source: https://www.gesetze-im-internet.de/hgb/__257.html
+- id: bf-a-deferral
+  level: advanced
+  difficulty: 1500
+  type: single
+  stem:
+    en: On 1 November a company pays 2,400 for a twelve-month insurance. The year ends on 31 December. What is the prepaid expense at year end?
+    de: Am 1. November zahlt ein Unternehmen 2.400 für eine Versicherung über zwölf Monate. Das Jahr endet am 31. Dezember. Wie hoch ist die aktive Rechnungsabgrenzung zum Jahresende?
+  options:
+  - en: '400'
+    de: '400'
+    correct: false
+  - en: 1,200
+    de: '1.200'
+    correct: false
+  - en: 2,000
+    de: '2.000'
+    correct: true
+  - en: 2,200
+    de: '2.200'
+    correct: false
+  explanation:
+    en: 'Two of twelve months belong to this year: 2,400 / 12 x 2 = 400 is expense. The remaining 2,000 covers next year and is carried as prepaid expense.'
+    de: 'Zwei von zwölf Monaten gehören in dieses Jahr: 2.400 / 12 x 2 = 400 sind Aufwand. Die übrigen 2.000 betreffen das nächste Jahr und werden als aktive Rechnungsabgrenzung geführt.'
+  source: https://openstax.org/books/principles-financial-accounting/pages/3-3-define-and-describe-the-initial-steps-in-the-accounting-cycle
+- id: bf-a-diff
+  level: advanced
+  difficulty: 1550
+  type: single
+  stem:
+    en: Which of these errors would show up as a difference in a trial balance?
+    de: Welcher dieser Fehler würde in einer Saldenliste als Differenz sichtbar?
+  options:
+  - en: The same invoice booked twice, on both sides
+    de: Dieselbe Rechnung zweimal, auf beiden Seiten gebucht
+    correct: false
+  - en: A debit of 630 posted as 360, with the credit correct
+    de: Ein Soll von 630 als 360 gebucht, das Haben stimmt
+    correct: true
+  - en: An expense posted to the wrong expense account
+    de: Ein Aufwand auf das falsche Aufwandskonto gebucht
+    correct: false
+  - en: A transaction left out on both sides
+    de: Ein Vorfall auf beiden Seiten ausgelassen
+    correct: false
+  explanation:
+    en: Transposed digits on one side leave debits and credits unequal; here by 270, a multiple of 9, which is typical of transposed digits. A duplicate, a wrong account and a complete omission keep both sides equal, so only reconciliation or review finds them.
+    de: Vertauschte Ziffern auf einer Seite machen Soll und Haben ungleich; hier um 270, ein Vielfaches von 9, typisch für vertauschte Ziffern. Eine Doppelbuchung, ein falsches Konto und eine vollständige Auslassung halten beide Seiten gleich, sie finden nur Abstimmung oder Prüfung.
+  source: https://openstax.org/books/principles-financial-accounting/pages/3-3-define-and-describe-the-initial-steps-in-the-accounting-cycle
+- id: bf-a-control
+  level: advanced
+  difficulty: 1600
+  type: single
+  stem:
+    en: The receivables control account in the general ledger shows 52,400; the customer sub-ledger totals 51,900. What does the difference of 500 most likely indicate?
+    de: Das Kontrollkonto Forderungen im Hauptbuch zeigt 52.400; das Kundennebenbuch summiert sich auf 51.900. Worauf deutet die Differenz von 500 am ehesten hin?
+  options:
+  - en: A posting that reached only one of the two ledgers
+    de: Eine Buchung, die nur eines der beiden Bücher erreicht hat
+    correct: true
+  - en: A normal rounding difference that can be ignored
+    de: Eine normale Rundungsdifferenz, die man ignorieren kann
+    correct: false
+  - en: A VAT correction that belongs in another account
+    de: Eine Umsatzsteuerkorrektur, die auf ein anderes Konto gehört
+    correct: false
+  - en: A customer who pays later than agreed
+    de: Ein Kunde, der später zahlt als vereinbart
+    correct: false
+  explanation:
+    en: A control account should equal the sub-ledger total. A difference of this size points to a posting made in only one of them, for example a manual entry on the control account; investigate it. Late payment changes neither total.
+    de: Ein Kontrollkonto soll der Summe des Nebenbuchs entsprechen. Eine Differenz dieser Größe deutet auf eine Buchung in nur einem von beiden hin, zum Beispiel eine manuelle Buchung auf dem Kontrollkonto; geh der Sache nach. Späte Zahlung ändert keine der Summen.
+  source: https://openstax.org/books/principles-financial-accounting/pages/3-3-define-and-describe-the-initial-steps-in-the-accounting-cycle
+- id: bf-a-auto
+  level: advanced
+  difficulty: 1650
+  type: single
+  stem:
+    en: A software rule books every invoice from supplier X to office supplies. A review finds that 40 invoices in the last month contained equipment. What is the best response?
+    de: Eine Softwareregel bucht jede Rechnung von Lieferant X auf Büromaterial. Eine Prüfung zeigt, dass 40 Rechnungen des letzten Monats Ausstattung enthielten. Was ist die beste Reaktion?
+  options:
+  - en: Edit the 40 bookings directly to the right account
+    de: Die 40 Buchungen direkt auf das richtige Konto ändern
+    correct: false
+  - en: Reverse and rebook them, fix the rule and review exceptions
+    de: Sie stornieren und neu buchen, die Regel korrigieren und Ausnahmen prüfen
+    correct: true
+  - en: Change the rule for future invoices only
+    de: Die Regel nur für künftige Rechnungen ändern
+    correct: false
+  - en: Switch the rule off and book everything by hand
+    de: Die Regel abschalten und alles von Hand buchen
+    correct: false
+  explanation:
+    en: The old bookings must stay traceable, so correct them by reversal, then fix the rule at its cause and add a review of exceptions. Changing only the future leaves the wrong periods, and a complete switch-off throws away the benefit of automation.
+    de: Die alten Buchungen müssen nachvollziehbar bleiben, also per Storno korrigieren, dann die Regel an der Ursache beheben und eine Prüfung der Ausnahmen ergänzen. Nur die Zukunft zu ändern lässt die falschen Perioden stehen, und ein völliges Abschalten wirft den Nutzen der Automatisierung weg.
+  source: https://www.gesetze-im-internet.de/hgb/__239.html

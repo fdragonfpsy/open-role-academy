@@ -1,5 +1,11 @@
 # Status
 
+## 2026-12-30 (quality agent, Wed evening) — bookkeeping-fundamentals
+
+- Ledger row 44 done: units (en/de, three levels) rewritten on the statute texts (HGB §§ 238, 239, 257; AO § 146), an IHK retention leaflet, the existing IHK GoBD summary, DATEV's SKR page and two OpenStax sections; retention table with a date calculation, reversal rule, VAT split example, accrual/deferral arithmetic, trial-balance limits and control accounts. 18 items (6 per level) rewritten as scenarios or calculations (0 warnings). 7 new resources plus one lecture-video page; knowledge note `docs/knowledge/bookkeeping-fundamentals.md`; human-review row (risk high).
+- Not verified: Stand lines of the statute extracts, § 241a HGB, AO § 147 text, the GoBD letter and its timing rules, UStG § 12 (carried over), the second half of OpenStax 3.5, the Mannheim videos themselves; three candidate papers were read in part and not used (no evidence on bookkeeping effects found).
+- Counts: 14 roles, 130 competencies, 728 units, 1576 items, 1212 resources. Validator: 0 errors, 10 warnings (all in open ledger rows).
+
 ## 2026-12-30 (quality agent, Wed evening) — scripting-automation
 
 - Ledger row 43 done: units (en/de, three levels) rewritten and re-sourced on the GNU Bash manual 5.3 (exit statuses, pipeline status, `set -e` exceptions, pipefail, `set -u`, `trap`), Microsoft Learn PowerShell pages (-WhatIf, -Confirm, -ErrorAction, ShouldProcess), the Google SRE book chapter on toil (link only; the 50 % rule labelled as one team's), the OWASP secrets cheat sheet (least privilege, dynamic credentials, rotation, revocation) and Dong et al. 2022 (ShellCheck results on 1.35 million public Bash scripts). Break-even arithmetic and a shell sketch added; two units shortened to the 800-word limit. 19 items (7 foundation, 6 practitioner, 6 advanced) rewritten as scenarios or calculations; length and absolute-word cues fixed (0 warnings for this competency). 8 new resources; knowledge note `docs/knowledge/scripting-automation.md`; human-review row added.

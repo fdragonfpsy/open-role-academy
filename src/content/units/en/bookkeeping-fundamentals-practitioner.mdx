@@ -2,104 +2,119 @@
 id: bookkeeping-fundamentals-practitioner
 competency: bookkeeping-fundamentals
 level: practitioner
-title: "Working the books: chart of accounts, journal and ledger, trial balance, accrual versus cash basis, VAT concept and correcting entries"
+title: "Working the books: accounting cycle, chart of accounts, journal and ledger, trial balance and its limits, VAT in the entry and correcting entries"
 objectives:
-  - "Explain how a chart of accounts structures the books and why accounts should be chosen consistently."
-  - "Describe the flow from journal to ledger to trial balance."
-  - "Use a trial balance as a check and know what it does not catch."
+  - "Describe the steps from transaction to trial balance and the role of the chart of accounts."
+  - "Use a trial balance as a check and name errors it cannot catch."
   - "Distinguish accrual basis from cash basis."
-  - "Explain the general idea of VAT in bookkeeping (EU) and correct an error with a correcting entry."
+  - "Book a purchase with VAT as net amount, input VAT and payment."
+  - "Correct an error with a reversing entry instead of changing the original."
 minutes: 30
 resources:
-  - wikipedia-double-entry-bookkeeping
+  - openstax-fin-acc-cycle-steps
+  - openstax-fin-acc-journal-entries
+  - datev-standard-kontenrahmen
+  - gesetze-hgb-239
+  - gesetze-ao-146
+  - ihk-muenchen-gobd
+  - gesetze-ustg-text
+  - uni-mannheim-lernvideos-externes-rechnungswesen
   - wikipedia-chart-of-accounts
   - wikipedia-trial-balance
-  - wikipedia-de-doppelte-buchfuehrung
   - wikipedia-de-kontenrahmen
-  - wikipedia-de-buchungssatz
+  - wikipedia-double-entry-bookkeeping
 status: ai-draft
 sources:
-  - title: "Double-entry bookkeeping"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Double-entry_bookkeeping
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
+  - title: "Principles of Accounting, Volume 1, 3.3 Define and describe the initial steps in the accounting cycle"
+    author: "Franklin, Graybeal, Cooper (OpenStax)"
+    url: https://openstax.org/books/principles-financial-accounting/pages/3-3-define-and-describe-the-initial-steps-in-the-accounting-cycle
+    license: CC-BY-NC-SA-4.0
+    licenseUrl: https://creativecommons.org/licenses/by-nc-sa/4.0/
     usage: cited
-  - title: "Chart of accounts"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Chart_of_accounts
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
+  - title: "Kontenrahmen: Begriffserklärung (SKR 03 und SKR 04)"
+    author: "DATEV eG"
+    url: https://www.datev.de/web/de/berufsgruppenuebergreifend/ratgeber/rechnungswesen/datev-standard-kontenrahmen
+    license: free-access
+    licenseUrl: https://www.datev.de/web/de/berufsgruppenuebergreifend/ratgeber/rechnungswesen/datev-standard-kontenrahmen
     usage: cited
-  - title: "Trial balance"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Trial_balance
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
+  - title: "Handelsgesetzbuch (HGB), § 239 Führung der Handelsbücher"
+    author: "Bundesministerium der Justiz"
+    url: https://www.gesetze-im-internet.de/hgb/__239.html
+    license: free-access
+    licenseUrl: https://www.gesetze-im-internet.de/hgb/__239.html
     usage: cited
-  - title: "Doppelte Buchführung"
-    author: Wikipedia contributors
-    url: https://de.wikipedia.org/wiki/Doppelte_Buchführung
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/deed.de
+  - title: "Abgabenordnung (AO), § 146 Ordnungsvorschriften für die Buchführung und für Aufzeichnungen"
+    author: "Bundesministerium der Justiz"
+    url: https://www.gesetze-im-internet.de/ao_1977/__146.html
+    license: free-access
+    licenseUrl: https://www.gesetze-im-internet.de/ao_1977/__146.html
     usage: cited
-  - title: "Kontenrahmen"
-    author: Wikipedia contributors
-    url: https://de.wikipedia.org/wiki/Kontenrahmen
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/deed.de
+  - title: "Grundsätze zur ordnungsmäßigen Führung und Aufbewahrung von Büchern (GoBD)"
+    author: "IHK München und Oberbayern"
+    url: https://www.ihk-muenchen.de/ratgeber/steuern/steuerliche-sonderthemen/finanzverwaltung/grundsaetze-elektronische-buchfuehrung-gobd/
+    license: free-access
+    licenseUrl: https://www.ihk-muenchen.de/ratgeber/steuern/steuerliche-sonderthemen/finanzverwaltung/grundsaetze-elektronische-buchfuehrung-gobd/
     usage: cited
-  - title: "Buchungssatz"
-    author: Wikipedia contributors
-    url: https://de.wikipedia.org/wiki/Buchungssatz
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/deed.de
+  - title: "Umsatzsteuergesetz (UStG), full text"
+    author: "Bundesministerium der Justiz"
+    url: https://www.gesetze-im-internet.de/ustg_1980/UStG.pdf
+    license: free-access
+    licenseUrl: https://www.gesetze-im-internet.de/ustg_1980/UStG.pdf
     usage: cited
 ---
 
 ## Why this matters
 
-Once you can write single entries, the next task is to keep thousands of them consistent. That needs a shared structure for accounts, a clear flow from first record to report, and a habit of checking. It also needs a clean way to fix mistakes.
+Once you can write single entries, the task is to keep thousands of them consistent: a shared structure for accounts, a clear flow from first record to report and a habit of checking. It also needs a clean way to fix mistakes.
 
-## Chart of accounts
+## From transaction to trial balance
 
-The **chart of accounts** is the list of all accounts a company uses, usually grouped by type such as assets, liabilities, equity, revenue and expenses, each with a number. It is the vocabulary of the books: if two colleagues book the same purchase to different accounts, reports become unreliable. Companies tailor their chart to their business. In **Germany**, standard charts are widespread; the German Wikipedia article on the Kontenrahmen names SKR03 and SKR04 as examples that are often used directly. Other countries have their own conventions, so check which chart your company uses before booking.
+An OpenStax textbook lists the accounting cycle in ten steps. The first four are the daily work: identify and analyse the transaction, record it in the journal, post it to the ledger, prepare an unadjusted trial balance. Adjusting entries, the adjusted trial balance, the financial statements and the closing steps follow at the period end (advanced unit). The **journal** lists entries in time order with date, accounts, amounts and a reference to the voucher. The **general ledger** (Hauptbuch) collects the same entries by account. The **trial balance** lists the balance of every ledger account and checks that debit and credit totals are equal.
 
-## Journal, ledger, trial balance
+## The chart of accounts
 
-The **journal** lists entries in the order they happen, with date, accounts, amounts and a reference to the receipt. The **general ledger** (German: Hauptbuch) collects the same entries by account, so you can see everything that happened on "Bank" or "Sales revenue". At the end of a period you can list the balance of every ledger account in a **trial balance**, with a debit column and a credit column. If all entries balanced, the two column totals are equal, and financial statements can then be prepared from the same balances.
+The list of accounts a company uses is its **chart of accounts** (Kontenplan). In Germany it is usually drawn from a template, a **Kontenrahmen**. DATEV, the tax-advisor cooperative, publishes SKR 03 and SKR 04 and calls them the two most widely used standard charts in Germany. SKR 03 orders accounts by the company's processes, SKR 04 by the statutory balance sheet and income statement. Account numbers have at least four digits: the first is the class (0 to 9), then group, subgroup and single account. A company deletes the accounts it does not need and adds its own. Check which chart your company uses before booking; two colleagues booking the same purchase to different accounts make reports unreliable.
 
-A trial balance proves only that debits equal credits. It does **not** catch an entry booked to the wrong account, an entry made twice, or an entry missing on both sides. Treat it as a first check, not as proof of correctness.
+## What a trial balance does not catch
+
+Equal totals prove only that debits equal credits. They do **not** reveal an entry booked to the wrong account, an entry made twice, or a transaction left out completely, since each of these keeps both sides equal. A balanced trial balance is a first check, not proof. Reconciliation with bank statements and supplier statements, and a comparison with the prior period, find what it misses.
 
 ## Accrual basis and cash basis
 
-On a **cash basis**, income and expenses count when money moves. On an **accrual basis**, they count when they are earned or incurred, even if payment comes earlier or later. A sale invoiced in December and paid in January belongs to December on the accrual basis. Which basis applies depends on company type and national rules, so confirm it for your company.
+On a **cash basis**, income and expense count when money moves; on an **accrual basis**, when they are earned or incurred, whatever the payment date. A sale invoiced in December and paid in January belongs to December on the accrual basis. Which basis applies depends on the company and the rules that bind it, so confirm it for yours.
 
-## VAT as a concept (EU)
+## VAT in the entry
 
-In the EU, businesses generally charge value added tax on sales and may reclaim it on purchases, within national rules. In the books this means a purchase is split into the net amount and the VAT amount, and VAT is usually held in separate accounts rather than in expense or revenue. The rates and special cases are set by each member state, so look them up in your country's rules; this course does not state rates.
+A purchase from a VAT-registered supplier is split into the net amount and the VAT, and the VAT goes to its own account. In Germany the standard rate is 19 percent (§ 12 UStG; the tax basics unit covers rates and conditions for deducting the input VAT, so this unit does not repeat them). Example, invented: goods for 100 net plus 19 VAT, paid from the bank.
+
+| Account | Debit | Credit |
+|---|---|---|
+| Expense (or goods) | 100 | |
+| Input VAT | 19 | |
+| Bank | | 119 |
+
+One entry with three lines is a **compound entry**; debits (119) still equal credits (119).
 
 ## Correcting entries
 
-Do not delete or overwrite a posted entry. Instead, post a **correcting entry** that reverses the wrong one and a new entry that records the right one, each with a reference and an explanation. This keeps the history visible. In Germany, orderly bookkeeping also requires that changes remain traceable, see the advanced unit.
+Do not overwrite a posted entry. German law forbids changing an entry so that its original content can no longer be determined, including changes whose origin, original or later, is unclear (§ 239 (3) HGB; § 146 (4) AO). A chamber of commerce summary of the GoBD puts the practical rule as: correct by reversal, not by overwriting. So post a **reversing entry** and then the right entry, each with a reference and a reason.
 
 ## Worked example
 
-Illustration with invented amounts. A cost of 80 for travel was booked to "Office supplies expense" instead of "Travel expense".
+Invented amounts. A travel cost of 80 was booked to "Office supplies expense" instead of "Travel expense".
 
-| Step | Account | Debit | Credit |
-|---|---|---|---|
-| Original (wrong) | Office supplies expense | 80 | |
-| | Bank | | 80 |
-| Correction | Travel expense | 80 | |
-| | Office supplies expense | | 80 |
+| Step | Debit | Credit |
+|---|---|---|
+| Original (wrong) | Office supplies expense 80 | Bank 80 |
+| Reversal | Bank 80 | Office supplies expense 80 |
+| Correct entry | Travel expense 80 | Bank 80 |
 
-The trial balance was balanced before and after, so it would never have shown this error. Only a review of the account or the receipt would.
+Many teams shorten the two correcting steps into one entry (debit Travel expense 80, credit Office supplies expense 80); the end result is the same, and the history stays visible. The trial balance was balanced before and after, so it never showed this error. Only a review of the account or the voucher would.
 
 ## Key takeaways
 
-- A consistent chart of accounts makes books comparable; in Germany SKR03 and SKR04 are common examples.
-- Journal records in time order, ledger by account, trial balance checks that debits equal credits.
-- A balanced trial balance does not prove the entries are right.
-- Accrual basis follows when something is earned or incurred, cash basis follows payment.
-- Never erase a posted entry; reverse and re-book with an explanation.
+- The first four steps of the accounting cycle are the daily work: analyse, journal, post, trial balance.
+- A chart of accounts, in Germany often built from SKR 03 or SKR 04, keeps accounts consistent.
+- A balanced trial balance does not catch wrong accounts, duplicates or omissions.
+- Book VAT separately from the net amount.
+- Never erase a posted entry; reverse and re-book with a reason.

@@ -4,73 +4,101 @@ competency: bookkeeping-fundamentals
 level: foundation
 title: "Grundlagen der Buchführung: Warum wir Geschäftsvorfälle erfassen, Konten, Soll und Haben, doppelte Buchführung, Belege und einfache Buchungssätze"
 objectives:
-  - "Erklären, warum ein Unternehmen Bücher führt und was eine Erfassung enthalten muss."
-  - "Ein Konto sowie die Bedeutung von Soll (links) und Haben (rechts) beschreiben."
-  - "Die doppelte Buchführung erklären: Jeder Geschäftsvorfall berührt mindestens zwei Konten und beide Seiten sind gleich hoch."
+  - "Erklären, warum ein Unternehmen Bücher führt und was das Handelsgesetzbuch dazu verlangt."
+  - "Ein Konto beschreiben und die Soll- und Haben-Regeln für Vermögen, Schulden, Erträge und Aufwendungen anwenden."
+  - "Die doppelte Buchführung erklären: Jeder Geschäftsvorfall berührt mindestens zwei Konten, und Soll und Haben sind gleich hoch."
   - "Die Rolle von Belegen als Nachweis für jede Buchung benennen."
   - "Einen einfachen Buchungssatz für einen Alltagsfall bilden."
 minutes: 25
 resources:
+  - gesetze-hgb-238
+  - gesetze-hgb-239
+  - gesetze-ao-146
+  - openstax-fin-acc-journal-entries
+  - ihk-freiburg-aufbewahrung-geschaeftsunterlagen
+  - uni-mannheim-lernvideos-externes-rechnungswesen
+  - wikipedia-double-entry-bookkeeping
   - wikipedia-de-doppelte-buchfuehrung
   - wikipedia-de-buchungssatz
-  - wikipedia-double-entry-bookkeeping
 status: ai-draft
 sources:
-  - title: "Double-entry bookkeeping"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Double-entry_bookkeeping
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
+  - title: "Handelsgesetzbuch (HGB), § 238 Buchführungspflicht"
+    author: "Bundesministerium der Justiz"
+    url: https://www.gesetze-im-internet.de/hgb/__238.html
+    license: free-access
+    licenseUrl: https://www.gesetze-im-internet.de/hgb/__238.html
     usage: cited
-  - title: "Doppelte Buchführung"
-    author: Wikipedia contributors
-    url: https://de.wikipedia.org/wiki/Doppelte_Buchführung
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/deed.de
+  - title: "Handelsgesetzbuch (HGB), § 239 Führung der Handelsbücher"
+    author: "Bundesministerium der Justiz"
+    url: https://www.gesetze-im-internet.de/hgb/__239.html
+    license: free-access
+    licenseUrl: https://www.gesetze-im-internet.de/hgb/__239.html
     usage: cited
-  - title: "Buchungssatz"
-    author: Wikipedia contributors
-    url: https://de.wikipedia.org/wiki/Buchungssatz
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/deed.de
+  - title: "Abgabenordnung (AO), § 146 Ordnungsvorschriften für die Buchführung und für Aufzeichnungen"
+    author: "Bundesministerium der Justiz"
+    url: https://www.gesetze-im-internet.de/ao_1977/__146.html
+    license: free-access
+    licenseUrl: https://www.gesetze-im-internet.de/ao_1977/__146.html
+    usage: cited
+  - title: "Principles of Accounting, Volume 1, 3.5 Use journal entries to record transactions and post to T-accounts"
+    author: "Franklin, Graybeal, Cooper (OpenStax)"
+    url: https://openstax.org/books/principles-financial-accounting/pages/3-5-use-journal-entries-to-record-transactions-and-post-to-t-accounts
+    license: CC-BY-NC-SA-4.0
+    licenseUrl: https://creativecommons.org/licenses/by-nc-sa/4.0/
+    usage: cited
+  - title: "Aufbewahrung von Geschäftsunterlagen nach handels- und steuerrechtlichen Vorschriften"
+    author: "IHK Südlicher Oberrhein"
+    url: https://www.ihk.de/freiburg/unternehmen-beraten/recht-steuern/steuerrecht/aufbewahrung-von-geschaeftsunterlagen-6784604
+    license: free-access
+    licenseUrl: https://www.ihk.de/freiburg/unternehmen-beraten/recht-steuern/steuerrecht/aufbewahrung-von-geschaeftsunterlagen-6784604
     usage: cited
 ---
 
 ## Warum das wichtig ist
 
-Jede Zahl in einem Finanzbericht beginnt als einzelner erfasster Geschäftsvorfall: ein Verkauf, ein Einkauf, eine Zahlung. Sind diese Aufzeichnungen unvollständig oder falsch, ist alles darauf Aufbauende ebenfalls falsch. **Buchführung** ist die systematische Erfassung der finanziellen Geschäftsvorfälle eines Unternehmens. Im Finanz- und Rechnungswesen ist sie die Grundlage deiner Arbeit.
+Jede Zahl in einem Finanzbericht beginnt als erfasster Geschäftsvorfall: ein Verkauf, ein Einkauf, eine Zahlung. Sind diese Aufzeichnungen unvollständig oder falsch, ist alles darauf Aufbauende falsch. **Buchführung** ist die systematische Erfassung der Geschäftsvorfälle eines Unternehmens, die Grundlage der Arbeit in Finanzen und Rechnungswesen.
 
-## Konten
+In **Deutschland** müssen Kaufleute nach dem Handelsgesetzbuch (HGB) Bücher führen und ihre Geschäftsvorfälle nach den Grundsätzen ordnungsmäßiger Buchführung (GoB) ersichtlich machen. Die Buchführung muss einem sachverständigen Dritten innerhalb angemessener Zeit einen Überblick über die Geschäftsvorfälle und die Lage des Unternehmens geben, und jeder Vorfall muss sich von der Entstehung bis zur Abwicklung verfolgen lassen (§ 238 HGB). Die Regeln unterscheiden sich nach Rechtsform und Größe; diese Einheit folgt der Regel für Kaufleute.
 
-Ein **Konto** ist eine Aufzeichnung für eine Art von Sachverhalt, zum Beispiel "Bank", "Büromaterial (Aufwand)" oder "Umsatzerlöse". Jedes Konto hat eine linke und eine rechte Seite. Die linke Seite heißt **Soll**, die rechte **Haben**. Die Wörter bedeuten nicht "gut" oder "schlecht" und haben nichts mit einem Guthaben im Alltagssinn zu tun; sie geben nur an, auf welcher Seite ein Betrag steht. Welche Seite ein Konto erhöht, hängt von der Kontoart ab: Aktiv- und Aufwandskonten nehmen im Soll zu, Passiv-, Eigenkapital- und Ertragskonten im Haben.
+## Konten, Soll und Haben
 
-## Doppelte Buchführung
+Ein **Konto** ist die Aufzeichnung für eine Art von Dingen, zum Beispiel „Bank“, „Aufwand für Büromaterial“ oder „Umsatzerlöse“. Es hat eine linke Seite, **Soll**, und eine rechte Seite, **Haben**. Die Wörter sind Fachbegriffe: Sie haben nichts mit Bankkarten zu tun und bedeuten weder gut noch schlecht. Ein Lehrbuch von OpenStax nennt die Regeln für die wichtigsten Kontenarten:
 
-Die meisten Unternehmen nutzen die **doppelte Buchführung** (kurz Doppik): Jeder Geschäftsvorfall wird auf mindestens zwei Konten erfasst, und die Summe der Sollbeträge ist gleich der Summe der Habenbeträge. So bleibt die Buchführung im Gleichgewicht, und viele Fehler fallen auf, denn eine Buchung, die nicht ausgeglichen ist, ist per Definition falsch. Die Wikipedia-Artikel zur doppelten Buchführung beschreiben das Prinzip und seine Geschichte.
+| Kontenart | Zunahme im | Abnahme im |
+|---|---|---|
+| Vermögen (Bank, Forderung, Ausstattung) | Soll | Haben |
+| Schulden (Lieferantenverbindlichkeit, Darlehen) | Haben | Soll |
+| Erträge | Haben | |
+| Aufwendungen | Soll | |
+| Eigenkapital (zum Beispiel Stammkapital) | Haben | Soll |
 
-## Belege als Nachweis
+Die Zeile zum Eigenkapital folgt dem Beispiel Stammkapital aus dem Lehrbuch; eine allgemeine Eigenkapitalregel nennt der hier gelesene Teil nicht.
 
-Eine Buchung ohne Nachweis ist eine Behauptung, keine Aufzeichnung. Der **Beleg** ist das Dokument hinter der Buchung: Rechnung, Kontoauszug, Kassenbon. Gute Praxis lautet: keine Buchung ohne Beleg, und der Beleg zeigt Datum, Beteiligte, was gekauft oder verkauft wurde und den Betrag. Lege Belege so ab, dass eine andere Person zu jeder Buchung den passenden Beleg findet.
+## Doppelte Buchführung und Buchungssatz
 
-## Der Buchungssatz
+Bei der **doppelten Buchführung** wird jeder Geschäftsvorfall auf mindestens zwei Konten erfasst, und die Summe im Soll entspricht der Summe im Haben. Ein **Buchungssatz** hält ihn in fester Form fest: Datum, das Sollkonto zuerst links, danach das Habenkonto rechts, die Beträge und eine kurze Beschreibung. Das Journal ist das „Buch der ursprünglichen Eintragung“, in dem ein Vorfall zuerst festgehalten wird; später wird er auf die Sachkonten gebucht. Deutsche Lehrbücher schreiben „Konto A an Konto B“ für „Soll A, Haben B“.
 
-Ein **Buchungssatz** gibt an, welche Konten im Soll und im Haben angesprochen werden und mit welchen Beträgen. Im Deutschen schreibt man ihn oft als "Konto A an Konto B", das heißt: Soll A, Haben B.
+## Belege und Regeln für Buchungen
+
+Eine Buchung ohne Nachweis ist eine Behauptung, keine Aufzeichnung. Ein **Beleg** wie Rechnung, Kontoauszug oder Kassenzettel zeigt, dass der Buchung ein tatsächlicher Geschäftsvorfall zugrunde liegt. Ein Merkblatt der IHK fasst es so zusammen: „Keine Buchung ohne Beleg“. In Deutschland müssen Belege außerdem eine bestimmte Zeit aufbewahrt werden (siehe Einheit „Experte“).
+
+Für die Buchungen selbst setzt das Gesetz Regeln. Sie müssen vollständig, richtig, zeitgerecht und geordnet sein (§ 239 Abs. 2 HGB; § 146 Abs. 1 AO ergänzt, dass sie einzeln vorgenommen werden), und Kasseneinnahmen und -ausgaben werden täglich festgehalten (§ 146 Abs. 1 AO). Abkürzungen und Symbole brauchen eine eindeutig festgelegte Bedeutung, und eine Buchung darf nicht so verändert werden, dass ihr ursprünglicher Inhalt nicht mehr feststellbar ist (§ 239 Abs. 1, 3 HGB).
 
 ## Beispiel
 
-Nur zur Übung; die Beträge sind erfunden. Ein Unternehmen kauft Druckerpapier und bezahlt sofort vom Bankkonto. Das Papier ist ein Aufwand von 50.
+Erfundene Beträge, die Umsatzsteuer lassen wir zunächst weg. Ein Unternehmen kauft Druckerpapier für 50 und zahlt von seinem Bankkonto; später stellt es einem Kunden 1.000 in Rechnung, und der Kunde zahlt.
 
-| Konto | Soll | Haben |
+| Vorfall | Soll | Haben |
 |---|---|---|
-| Büromaterial (Aufwand) | 50 | |
-| Bank | | 50 |
+| Papier gekauft und bezahlt | Aufwand Büromaterial 50 | Bank 50 |
+| Verkauf in Rechnung gestellt | Forderung 1.000 | Umsatzerlöse 1.000 |
+| Kunde zahlt | Bank 1.000 | Forderung 1.000 |
 
-Das Aufwandskonto nimmt im Soll zu, das Bankkonto (ein Aktivkonto) nimmt im Haben ab. Soll (50) und Haben (50) sind gleich. Der Beleg für das Papier wird der Buchung zugeordnet. In Deutschland wäre bei einem solchen Einkauf auch die Umsatzsteuer zu beachten; die Einheit für Fortgeschrittene führt sie als Konzept ein.
+In der ersten Zeile nimmt der Aufwand (Soll) zu und das Vermögenskonto Bank (Haben) ab. In der zweiten steigt die Forderung als Vermögen im Soll und der Ertrag im Haben. In der dritten ersetzt ein Vermögenswert den anderen. Jede Zeile geht auf, und jede Buchung hat ihren Beleg.
 
 ## Das Wichtigste in Kürze
 
-- Buchführung erfasst alle finanziellen Geschäftsvorfälle systematisch; Berichte bauen darauf auf.
-- Ein Konto hat eine Soll-Seite (links) und eine Haben-Seite (rechts); die Begriffe sind Fachbegriffe, keine Wertungen.
-- Doppik: Jeder Vorfall berührt mindestens zwei Konten, Soll und Haben sind gleich hoch.
-- Keine Buchung ohne Beleg, der zeigt, wer, was, wann und wie viel.
-- Ein Buchungssatz nennt die Konten im Soll und im Haben samt Beträgen.
+- Buchführung erfasst jeden Geschäftsvorfall; deutsche Kaufleute müssen Bücher führen, denen ein sachverständiger Dritter folgen kann (§ 238 HGB).
+- Soll ist die linke, Haben die rechte Seite; Vermögen und Aufwand wachsen im Soll, Schulden, Erträge und Stammkapital im Haben.
+- Doppelte Buchführung: mindestens zwei Konten pro Vorfall, Soll gleich Haben.
+- Keine Buchung ohne Beleg; Buchungen sind vollständig, richtig, zeitgerecht und geordnet und werden nie so geändert, dass das Original verloren geht.
