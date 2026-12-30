@@ -1,5 +1,12 @@
 # Status
 
+## 2026-12-30 (quality agent, Wed evening) — accounts-payable
+
+- Ledger row 45 done: units (en/de, three levels) rewritten on UStG § 14, BGB §§ 286 and 288, Microsoft Learn on three-way matching, Europol, NCA and NCSC Ireland on invoice fraud, the Washington State Auditor and Journal of Accountancy on segregation of duties and vendor controls, the ACFE 2026 report and an IHK Köln e-invoice summary. Worked examples: default interest and lump sum, matching with a quantity gap, Skonto annualised, call-back verification. 18 items (6 per level) rewritten as scenarios or calculations (0 warnings). 10 new resources, knowledge note `docs/knowledge/accounts-payable.md`, human-review row (risk high).
+- Not verified: BMF letter original and § 27 UStG transition rules, base rate § 247 BGB, § 271a BGB, the unread parts of the ACFE report, GR/IR accrual practice (no source), any video (none verifiable); no systematic review on AP controls found.
+- Counts: 14 roles, 130 competencies, 728 units, 1582 items, 1222 resources. Validator: 0 errors, 10 warnings (none for accounts-payable; all in other competencies).
+- Stop reason: three competencies done in this run (rows 43, 44, 45), the per-run maximum of CLAUDE.md section 14.
+
 ## 2026-12-30 (quality agent, Wed evening) — bookkeeping-fundamentals
 
 - Ledger row 44 done: units (en/de, three levels) rewritten on the statute texts (HGB §§ 238, 239, 257; AO § 146), an IHK retention leaflet, the existing IHK GoBD summary, DATEV's SKR page and two OpenStax sections; retention table with a date calculation, reversal rule, VAT split example, accrual/deferral arithmetic, trial-balance limits and control accounts. 18 items (6 per level) rewritten as scenarios or calculations (0 warnings). 7 new resources plus one lecture-video page; knowledge note `docs/knowledge/bookkeeping-fundamentals.md`; human-review row (risk high).
@@ -11,7 +18,7 @@
 - Ledger row 43 done: units (en/de, three levels) rewritten and re-sourced on the GNU Bash manual 5.3 (exit statuses, pipeline status, `set -e` exceptions, pipefail, `set -u`, `trap`), Microsoft Learn PowerShell pages (-WhatIf, -Confirm, -ErrorAction, ShouldProcess), the Google SRE book chapter on toil (link only; the 50 % rule labelled as one team's), the OWASP secrets cheat sheet (least privilege, dynamic credentials, rotation, revocation) and Dong et al. 2022 (ShellCheck results on 1.35 million public Bash scripts). Break-even arithmetic and a shell sketch added; two units shortened to the 800-word limit. 19 items (7 foundation, 6 practitioner, 6 advanced) rewritten as scenarios or calculations; length and absolute-word cues fixed (0 warnings for this competency). 8 new resources; knowledge note `docs/knowledge/scripting-automation.md`; human-review row added.
 - Not verified: BSI ORP.4 requirements (PDF could not be opened), the GNU Bash manual licence line and the part after about 45 %, the OWASP sheet beyond about 60 % and its licence footer in this run, the second half of Dong et al. (bug analysis, limitations), NIST SP 800-53 AC-6 (not opened); the Rahman et al. 2018 preprint was read only in part and not used; no video added (the TIB FrOSCon talk's duration is unknown; no English video found).
 - Counts: 14 roles, 130 competencies, 728 units, 1570 items, 1205 resources. Validator: 0 errors, warnings in open ledger rows only.
-- Stop reason: one competency done in this run; the next open row (44, bookkeeping-fundamentals) is left for the next run so the session stays within its slice budget while the PR merges.
+- Stop reason: this slice finished; the run continued with rows 44 and 45 (see the entries above).
 
 ## 2026-12-29 (quality agent, Tue evening) — change-asset-management
 

@@ -2,88 +2,94 @@
 id: accounts-payable-practitioner
 competency: accounts-payable
 level: practitioner
-title: "Kreditorenbuchhaltung in der Praxis: Zwei- und Drei-Wege-Abgleich, Freigabegrenzen und Vier-Augen-Prinzip, Zahlungsläufe, Skonto und Liquidität, Reklamationen und Gutschriften"
+title: "Kreditorenbuchhaltung in der Praxis: Zwei- und Drei-Wege-Abgleich, Toleranzen, Freigabegrenzen, Zahlungslauf, Skonto, Reklamationen und Gutschriften"
 objectives:
-  - "Zwei- und Drei-Wege-Abgleich erklären und sagen, wann eine Toleranzregel genutzt wird."
+  - "Den Zwei- und den Drei-Wege-Abgleich erklären und sagen, was eine Toleranzregel leistet."
   - "Freigabegrenzen und das Vier-Augen-Prinzip bei der Rechnungsfreigabe beschreiben."
-  - "Einen Zahlungslauf anhand von Fälligkeiten und Skontofristen planen."
-  - "Entscheiden, ob die Nutzung von Skonto sinnvoll ist."
-  - "Reklamationen und Gutschriften korrekt behandeln."
+  - "Einen Zahlungslauf nach Fälligkeiten und Skontofristen planen."
+  - "Berechnen, ob sich ein Skontoabzug lohnt."
+  - "Strittige Rechnungen und Gutschriften behandeln und die Kosten verspäteter Zahlung in Deutschland abschätzen."
 minutes: 30
 resources:
+  - ms-learn-three-way-matching-policies
+  - gesetze-bgb-286
+  - gesetze-bgb-288
+  - gesetze-ustg-14
+  - nca-invoice-fraud-infosheet
   - openstax-fin-accounting-current-liabilities
-  - wikipedia-de-skonto
-  - wikipedia-de-kreditorenbuchhaltung
+  - wikipedia-accounts-payable
   - wikipedia-segregation-of-duties
+  - wikipedia-de-skonto
 status: ai-draft
 sources:
-  - title: "Accounts payable"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Accounts_payable
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
+  - title: "Three-way matching policies (Dynamics 365 Finance)"
+    author: "Microsoft Learn"
+    url: https://learn.microsoft.com/en-us/dynamics365/finance/accounts-payable/three-way-matching-policies
+    license: free-access
+    licenseUrl: https://learn.microsoft.com/en-us/dynamics365/finance/accounts-payable/three-way-matching-policies
     usage: cited
-  - title: "Separation of duties"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Separation_of_duties
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
+  - title: "Invoice fraud infosheet"
+    author: "National Crime Agency (United Kingdom)"
+    url: https://www.nationalcrimeagency.gov.uk/who-we-are/publications/787-invoice-fraud-infosheet/file
+    license: free-access
+    licenseUrl: https://www.nationalcrimeagency.gov.uk/who-we-are/publications/787-invoice-fraud-infosheet/file
     usage: cited
-  - title: "Skonto"
-    author: Wikipedia contributors
-    url: https://de.wikipedia.org/wiki/Skonto
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/deed.de
+  - title: "Bürgerliches Gesetzbuch (BGB), § 286 Verzug des Schuldners"
+    author: "Bundesministerium der Justiz"
+    url: https://www.gesetze-im-internet.de/bgb/__286.html
+    license: free-access
+    licenseUrl: https://www.gesetze-im-internet.de/bgb/__286.html
     usage: cited
-  - title: "Vier-Augen-Prinzip"
-    author: Wikipedia contributors
-    url: https://de.wikipedia.org/wiki/Vier-Augen-Prinzip
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/deed.de
+  - title: "Bürgerliches Gesetzbuch (BGB), § 288 Verzugszinsen und sonstiger Verzugsschaden"
+    author: "Bundesministerium der Justiz"
+    url: https://www.gesetze-im-internet.de/bgb/__288.html
+    license: free-access
+    licenseUrl: https://www.gesetze-im-internet.de/bgb/__288.html
     usage: cited
-  - title: "Rechnung"
-    author: Wikipedia contributors
-    url: https://de.wikipedia.org/wiki/Rechnung
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/deed.de
+  - title: "Umsatzsteuergesetz (UStG), § 14 Ausstellung von Rechnungen"
+    author: "Bundesministerium der Justiz"
+    url: https://www.gesetze-im-internet.de/ustg_1980/__14.html
+    license: free-access
+    licenseUrl: https://www.gesetze-im-internet.de/ustg_1980/__14.html
     usage: cited
 ---
 
-## Abgleich: Passt die Rechnung zu Bestellung und Lieferung?
+## Warum das wichtig ist
 
-Die sachliche Prüfung einer Rechnung erfolgt oft per **Abgleich**. Beim **Drei-Wege-Abgleich** (Three-Way-Match) wird die Rechnung mit der Bestellung (was wurde zu welchem Preis bestellt) und dem Wareneingang bzw. Lieferschein (was ist tatsächlich angekommen) verglichen. Stimmen alle drei überein, kann die Rechnung bezahlt werden. Der einfachste Fall ist der **Zwei-Wege-Abgleich** zwischen Rechnung und Bestellung, etwa bei Leistungen ohne Wareneingang.
+Der Abgleich verhindert, dass die Kreditorenbuchhaltung für Dinge zahlt, die nie angekommen sind, und der Zahlungslauf steuert die Liquidität. Beides ist Routine, und beides ist der Ort, an dem kleine Fehler sich tausendfach wiederholen.
 
-Der Drei-Wege-Abgleich kann die Zahlung verlangsamen. Deshalb wird er oft angepasst: Er gilt nur für hohe Rechnungsbeträge, oder eine Rechnung wird automatisch akzeptiert, wenn die gelieferte Menge innerhalb eines festgelegten Prozentsatzes der bestellten Menge liegt (**Toleranz**). Die Toleranzwerte legt dein Unternehmen fest; denke dir keine eigenen aus.
+## Zwei- und Drei-Wege-Abgleich
+
+Beim **Zwei-Wege-Abgleich** wird die Rechnung mit der Bestellung verglichen (Preis, bestellte Menge). Der **Drei-Wege-Abgleich** nimmt den Wareneingang hinzu, die Rechnung wird also auch mit dem abgeglichen, was tatsächlich ankam. Die Dokumentation von Microsoft zu einem ERP-Produkt beschreibt die Idee: Die Rechnungsmenge wird gegen den Wareneingang geprüft, der Preis gegen die Bestellung innerhalb einer **Toleranz** (als Prozentsatz, Betrag oder beides), und eine fehlerhafte Position lässt sich erst buchen, wenn jemand die Buchung mit Abweichung freigibt. Andere Systeme arbeiten anders, die Logik ist aber verbreitet. Dienstleistungen haben keinen Wareneingang; an seine Stelle tritt die Bestätigung der anfordernden Person, dass die Leistung erbracht wurde.
+
+Eine Toleranz lässt kleine Abweichungen, etwa einen Preis 1 % über der Bestellung, automatisch durch und leitet größere an eine Person. Wähle sie so, dass die Prüfung nicht mehr kostet, als sie schützt.
 
 ## Freigabegrenzen und Vier-Augen-Prinzip
 
-Nicht jede Person darf jede Rechnung freigeben. **Freigabegrenzen** koppeln den Rechnungsbetrag an eine Rolle: Kleine Beträge darf eine Teamleitung freigeben, größere erfordern eine höhere Ebene. Das **Vier-Augen-Prinzip** bedeutet, dass bestimmte Schritte nur dann abgeschlossen werden, wenn mindestens zwei Personen zustimmen; Ziel ist es, das Risiko von Fehlern und Missbrauch zu senken. In der Kreditorenbuchhaltung sollten Bestellende, Freigebende und die Person, die die Zahlung auslöst, nicht dieselbe Person sein. Ein häufiges Beispiel: Wer neue Lieferanten anlegt, erfasst nicht auch deren Rechnungen.
+Viele Unternehmen koppeln die Freigabe an den Betrag: Die Budgetverantwortung gibt bis zu einer Grenze frei, darüber die Führungskraft (die Grenzen sind Unternehmensregeln, kein Gesetz). Das **Vier-Augen-Prinzip** bedeutet, dass die freigebende Person nicht diejenige ist, die die Zahlung erfasst oder auslöst. Das Informationsblatt der britischen National Crime Agency zu Rechnungsbetrug empfiehlt aus genau diesem Grund, dass eine zweite Person hohe Zahlungen autorisiert.
 
-## Zahlungsläufe und Liquidität
+## Der Zahlungslauf
 
-Statt jede Rechnung einzeln zu bezahlen, nutzen viele Unternehmen einen **Zahlungslauf**: An festen Terminen wählt das System alle offenen Rechnungen aus, die fällig sind (oder vor dem nächsten Lauf fällig werden), erzeugt die Zahlungen und übergibt sie an die Bank. Ein Zahlungslauf ist nur so gut wie seine Daten. Gesperrte Rechnungen (Reklamation, fehlende Freigabe) müssen deshalb ausgeschlossen werden.
+Ein **Zahlungslauf** bündelt fällige Rechnungen zu einem Stapel. Die Planung wählt nach Fälligkeit und Skontodatum aus und prüft die Liquidität. Viel zu früh zu zahlen verschenkt Liquidität; nach Fälligkeit zu zahlen riskiert Verzug (§ 286 BGB). Prüfe vor der Freigabe den Stapel selbst, nicht nur die einzelnen Rechnungen: Eine geänderte Bankverbindung oder eine doppelte Rechnung fällt in der Liste am ehesten auf.
 
-Das Timing zählt in beide Richtungen: Wer früher zahlt als nötig, verringert die verfügbare Liquidität. Wer nach Fälligkeit zahlt, riskiert Zinsen und Ärger mit Lieferanten.
+## Skonto
 
-## Skonto: Preisnachlass für schnelle Zahlung
-
-Lieferanten bieten manchmal **Skonto** an: einen Preisnachlass, wenn die Rechnung innerhalb einer kurzen Frist bezahlt wird. Eine typische Bedingung lautet: "innerhalb von 14 Tagen 2 % Skonto, innerhalb von 30 Tagen netto". Im Grundsatz wird damit ein Zinsvorteil vom Lieferanten an den Kunden weitergegeben. Wichtig: Die Skontobasis muss in den Zahlungsbedingungen geregelt sein (manchmal nur ein Teil des Betrags). Und wer nach Ablauf der Skontofrist Skonto abzieht, muss damit rechnen, dass der Lieferant den Betrag zurückfordert. Maßgeblich ist, wann gezahlt wird. Plane Zahlungsläufe deshalb nach dem Skontotermin, nicht nach dem Nettotermin.
+Konditionen wie „2 % innerhalb von 10 Tagen, netto 30 Tage“ bieten einen Preisnachlass für frühe Zahlung. Wer am Tag 10 statt am Tag 30 zahlt, zieht die Zahlung um 20 Tage vor und spart 2 % der Rechnung, das sind 2 / 98 = 2,04 % des tatsächlich gezahlten Betrags. Auf das Jahr gerechnet mit einfacher Verzinsung: 2,04 % x 365 / 20 = rund 37 % pro Jahr. Liegen die Finanzierungskosten des Unternehmens deutlich darunter, nutze das Skonto. Die Zahlen sind erfunden; prüfe immer die echten Konditionen und die echten Kapitalkosten.
 
 ## Reklamationen und Gutschriften
 
-Ist eine Rechnung falsch (falscher Preis, nicht gelieferte Menge, mangelhafte Ware), zahle weder stillschweigend noch ignoriere sie. **Sperre** die Rechnung im System, dokumentiere den Grund, kläre den Fall mit der bestellenden Stelle und dem Lieferanten und fordere eine **Gutschrift** (ein Dokument, das den geschuldeten Betrag verringert) oder eine korrigierte Rechnung an. Den unstrittigen Teil zahlst du nur, wenn die interne Richtlinie das erlaubt. Eine Gutschrift wird gegen die ursprüngliche Verbindlichkeit gebucht, der offene Saldo beim Lieferanten sinkt. Im Alltag wird "Gutschrift" auch für eine Rechnungskorrektur zugunsten des Käufers verwendet.
+Ist eine Rechnung falsch, zahle den strittigen Teil nicht. Dokumentiere den Grund, kontaktiere den Lieferanten und bitte um eine **Gutschrift** (Rechnungsminderung) oder eine korrigierte Rechnung. Eine Gutschrift wird als Umkehr der Rechnung gebucht: Soll Verbindlichkeiten, Haben Aufwand und Vorsteuer. Vorsicht beim Begriff: Im deutschen Umsatzsteuerrecht kann *Gutschrift* auch eine vom Empfänger ausgestellte Rechnung bedeuten, die vorher vereinbart sein und als „Gutschrift“ bezeichnet sein muss (§ 14 Abs. 2 und 4 UStG). Ob eine Reklamation den Verzug ausschließt, ist eine Rechtsfrage (§ 286 Abs. 4 BGB: kein Verzug, solange die Nichtleistung nicht vom Schuldner zu vertreten ist); bei größeren Beträgen beziehe die Rechtsabteilung ein.
 
-## Beispiel
+## Durchgerechnetes Beispiel
 
-Nur zur Veranschaulichung; alle Beträge und Bedingungen sind erfunden. Bestellt sind 100 Stück zu je 10. Laut Wareneingang sind 90 Stück angekommen, die Rechnung weist 100 Stück aus, 1.000. Der Drei-Wege-Abgleich schlägt bei der Menge fehl. Die Kreditorenbuchhaltung sperrt die Rechnung und fordert eine Gutschrift über 100 für die fehlenden Stücke an. Nach Eingang der Gutschrift beträgt die Schuld 900.
+Erfundene Zahlen. Bestellung: 100 Stück zu 10,00 netto, zusammen 1.000. Wareneingang: 90 Stück. Rechnung: 100 Stück, 1.000 netto, 1.190 brutto. Der Drei-Wege-Abgleich scheitert an der Menge. Möglichkeiten: 90 x 10,00 = 900 netto für die gelieferten Stücke zahlen und eine Gutschrift über 100 netto verlangen, oder die Rechnung zurückhalten, bis die letzten 10 Stück da sind. Falsch wäre es, 1.000 freizugeben, „weil der Lieferant zuverlässig ist“.
 
-Zum Zahlungstermin: Angenommen die Bedingungen lauten "10 Tage 2 % Skonto, 30 Tage netto" auf 900. Bei Zahlung innerhalb von 10 Tagen sparst du 18 (2 % von 900), gezahlt werden 882 statt 900. Das Unternehmen zahlt 20 Tage früher für 18. Als einfacher Jahreszins ausgedrückt sind das grob 37 % (18 / 882 × 365 / 20). Das liegt vermutlich über den Finanzierungskosten des Unternehmens, die Skontonutzung lohnt sich also wahrscheinlich. Vergleiche immer mit den eigenen Finanzierungskosten.
+Kosten der Verspätung: Angenommen sei ein Basiszinssatz von 2,0 % (erfunden, nur zur Rechnung). Verzugszinsen zwischen Unternehmen liegen neun Punkte darüber, also bei 11 % im Jahr. Auf 1.190 für 30 Tage sind das 1.190 x 0,11 x 30 / 365 = rund 10,76, plus 40 Euro Pauschale, zusammen etwa 50,76. Pro Rechnung wenig, aber es wiederholt sich.
 
-## Das Wichtigste in Kürze
+## Wichtigste Punkte
 
-- Drei-Wege-Abgleich: Rechnung, Bestellung und Wareneingang stimmen überein; Zwei-Wege-Abgleich: Rechnung und Bestellung.
-- Toleranzen und Betragsgrenzen sind Unternehmensregeln, keine persönliche Entscheidung.
-- Freigabegrenzen und Vier-Augen-Prinzip senken Fehler- und Betrugsrisiko.
-- Ein Zahlungslauf bündelt fällige Posten; gesperrte Rechnungen gehören nicht hinein.
-- Skonto kann sich lohnen; vergleiche mit der Alternative und halte die Frist ein.
-- Strittige Rechnung: sperren, dokumentieren, Gutschrift oder Korrektur anfordern.
+- Der Drei-Wege-Abgleich prüft Rechnung, Bestellung und Wareneingang; Toleranzen lassen Kleinigkeiten durch.
+- Freigabegrenzen und Vier-Augen-Prinzip verhindern, dass eine Person allein über eine Zahlung entscheidet.
+- Prüfe den Zahlungsstapel, nicht nur einzelne Rechnungen.
+- Skonto schlägt oft die Finanzierungskosten: rechne nach.
+- Strittige Beträge nicht zahlen; Gutschrift oder korrigierte Rechnung anfordern.

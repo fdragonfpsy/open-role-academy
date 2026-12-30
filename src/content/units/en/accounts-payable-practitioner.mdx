@@ -2,88 +2,94 @@
 id: accounts-payable-practitioner
 competency: accounts-payable
 level: practitioner
-title: "Accounts payable in practice: two- and three-way matching, approval limits and four-eyes principle, payment runs, Skonto and cash timing, disputes and credit notes"
+title: "Accounts payable in practice: two- and three-way matching, tolerances, approval limits, payment runs, cash discount (Skonto), disputes and credit notes"
 objectives:
-  - "Explain two-way and three-way matching and when a tolerance rule is used."
+  - "Explain two-way and three-way matching and what a tolerance rule does."
   - "Describe approval limits and the four-eyes principle in invoice approval."
-  - "Plan a payment run around due dates and cash discount deadlines."
-  - "Decide whether taking a cash discount (Skonto) is worthwhile."
-  - "Handle invoice disputes and credit notes correctly."
+  - "Plan a payment run around due dates and discount deadlines."
+  - "Calculate whether taking a cash discount (Skonto) is worthwhile."
+  - "Handle disputed invoices and credit notes and estimate the cost of late payment in Germany."
 minutes: 30
 resources:
+  - ms-learn-three-way-matching-policies
+  - gesetze-bgb-286
+  - gesetze-bgb-288
+  - gesetze-ustg-14
+  - nca-invoice-fraud-infosheet
   - openstax-fin-accounting-current-liabilities
   - wikipedia-accounts-payable
   - wikipedia-segregation-of-duties
   - wikipedia-de-skonto
 status: ai-draft
 sources:
-  - title: "Accounts payable"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Accounts_payable
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
+  - title: "Three-way matching policies (Dynamics 365 Finance)"
+    author: "Microsoft Learn"
+    url: https://learn.microsoft.com/en-us/dynamics365/finance/accounts-payable/three-way-matching-policies
+    license: free-access
+    licenseUrl: https://learn.microsoft.com/en-us/dynamics365/finance/accounts-payable/three-way-matching-policies
     usage: cited
-  - title: "Separation of duties"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Separation_of_duties
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
+  - title: "Invoice fraud infosheet"
+    author: "National Crime Agency (United Kingdom)"
+    url: https://www.nationalcrimeagency.gov.uk/who-we-are/publications/787-invoice-fraud-infosheet/file
+    license: free-access
+    licenseUrl: https://www.nationalcrimeagency.gov.uk/who-we-are/publications/787-invoice-fraud-infosheet/file
     usage: cited
-  - title: "Skonto"
-    author: Wikipedia contributors
-    url: https://de.wikipedia.org/wiki/Skonto
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/deed.de
+  - title: "Bürgerliches Gesetzbuch (BGB), § 286 Verzug des Schuldners"
+    author: "Bundesministerium der Justiz"
+    url: https://www.gesetze-im-internet.de/bgb/__286.html
+    license: free-access
+    licenseUrl: https://www.gesetze-im-internet.de/bgb/__286.html
     usage: cited
-  - title: "Vier-Augen-Prinzip"
-    author: Wikipedia contributors
-    url: https://de.wikipedia.org/wiki/Vier-Augen-Prinzip
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/deed.de
+  - title: "Bürgerliches Gesetzbuch (BGB), § 288 Verzugszinsen und sonstiger Verzugsschaden"
+    author: "Bundesministerium der Justiz"
+    url: https://www.gesetze-im-internet.de/bgb/__288.html
+    license: free-access
+    licenseUrl: https://www.gesetze-im-internet.de/bgb/__288.html
     usage: cited
-  - title: "Rechnung"
-    author: Wikipedia contributors
-    url: https://de.wikipedia.org/wiki/Rechnung
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/deed.de
+  - title: "Umsatzsteuergesetz (UStG), § 14 Ausstellung von Rechnungen"
+    author: "Bundesministerium der Justiz"
+    url: https://www.gesetze-im-internet.de/ustg_1980/__14.html
+    license: free-access
+    licenseUrl: https://www.gesetze-im-internet.de/ustg_1980/__14.html
     usage: cited
 ---
 
-## Matching: does the invoice fit what we ordered and received?
+## Why this matters
 
-The factual check of an invoice is often done by **matching**. In a **three-way match** the invoice is compared with the purchase order (what we ordered, at which price) and the goods receipt or packing slip (what actually arrived). If all three agree, the invoice can be paid. The simplest case is a **two-way match** between invoice and purchase order, which is used when there is no goods receipt, for example for some services.
+Matching is how accounts payable avoids paying for things that never arrived, and the payment run is how it manages cash. Both are routine, and both are where small errors repeat thousands of times.
 
-Three-way matching can slow payment down, so companies modify it: it may be limited to large-value invoices, or an invoice is accepted automatically if the received quantity is within a defined percentage of the ordered quantity (a **tolerance**). Your company defines the tolerance values; never invent your own.
+## Two-way and three-way matching
 
-## Approval limits and the four-eyes principle
+**Two-way matching** compares the invoice with the purchase order (price, quantity ordered). **Three-way matching** adds the goods receipt, so the invoice is also checked against what actually arrived. Microsoft's documentation for one ERP product describes the idea: the invoice quantity is checked against the product receipt, the price is checked against the order within a **tolerance** given as a percentage, an amount or both, and a failed line cannot be posted until someone approves posting with the discrepancy. Other systems work differently, but the logic is common. Services have no goods receipt, so the requester's confirmation that the work was done takes its place.
 
-Not everyone may approve every invoice. **Approval limits** link the amount of an invoice to a role: small amounts a team lead may approve, larger ones need a higher level. The **four-eyes principle** (German: Vier-Augen-Prinzip) means that certain steps are only completed when at least two people agree; the aim is to reduce errors and misuse. In AP the person who orders, the person who approves and the person who releases the payment should not all be the same. A common example is that the person who creates a new supplier is not the one who enters invoices for it.
+A tolerance lets small differences, for example a price 1 % above the order, pass automatically while larger ones go to a person. Set it so that the cost of checking does not exceed what it protects.
 
-## Payment runs and cash timing
+## Approval limits and four-eyes
 
-Instead of paying each invoice individually, many companies use a **payment run**: at fixed dates the system selects all open invoices that are due (or will become due before the next run), creates the payments and sends them to the bank. A payment run is only as good as the data in it, so blocked invoices (disputes, missing approval) must be excluded.
+Many companies tie approval to amount: the budget owner approves up to a limit, a manager above it (the limits are company policy, not law). The **four-eyes principle** means the person who approves is not the one who enters or releases the payment. The UK National Crime Agency's invoice-fraud sheet recommends that a second colleague authorise high-value payments for exactly this reason.
 
-Timing matters in both directions. Paying earlier than needed reduces cash on hand. Paying after the due date can cost interest and damage the relationship.
+## The payment run
 
-## Skonto: cash discount for fast payment
+A **payment run** collects due invoices into one batch. The planner chooses by due date and discount date and checks the cash position. Paying much earlier than needed wastes liquidity; paying after the due date risks default (§ 286 BGB). Review the batch itself before release, not just the single invoices: a changed bank detail or a doubled invoice is easiest to see in the list.
 
-A supplier may offer **Skonto**: a price reduction if the invoice is paid within a short period. A typical term reads "within 14 days 2 % Skonto, within 30 days net". It is in effect a financing benefit passed on from supplier to customer. Important rules: the Skonto base must be stated in the payment terms (sometimes only part of the amount), and if you deduct Skonto after the deadline, the supplier can claim the deducted amount back. The deadline counts when the payment is made, so schedule payment runs with the Skonto date in mind, not the net due date.
+## Cash discount (Skonto)
+
+Terms such as "2 % within 10 days, net 30 days" offer a price cut for paying early. Paying on day 10 instead of day 30 brings the payment forward by 20 days and saves 2 % of the invoice, which is 2 / 98 = 2.04 % of the amount actually paid. Annualised with simple interest: 2.04 % x 365 / 20 = about 37 % per year. If the company's borrowing cost is far below that, take the discount. The numbers are invented; always check the real terms and the real cost of money.
 
 ## Disputes and credit notes
 
-If an invoice is wrong (wrong price, quantity not delivered, defective goods), do not pay silently and do not ignore it. **Block** the invoice in the system, document the reason, contact the buyer or requester and the supplier, and ask for a **credit note** (a document that reduces the amount owed) or a corrected invoice. Pay the undisputed amount only if your policy allows it. A credit note is booked against the original liability, so the open balance of the supplier is reduced. In everyday German speech "Gutschrift" is also used for a correction in favour of the buyer.
+When an invoice is wrong, do not pay the disputed part. Document the reason, contact the supplier, and ask for a **credit note** (a reduction of the invoice) or a corrected invoice. A credit note is booked as the reverse of the invoice: debit accounts payable, credit expense and input VAT. Beware the term: in German VAT law a *Gutschrift* can also mean an invoice issued by the recipient, which needs prior agreement and must be labelled "Gutschrift" (§ 14 (2) and (4) UStG). Whether a dispute prevents default is a legal question (§ 286 (4) BGB: no default while non-payment is not the debtor's fault); involve legal for larger amounts.
 
 ## Worked example
 
-Illustration only; all amounts and terms are invented. The purchase order is for 100 items at 10 each. The goods receipt says 90 items arrived, the invoice says 100 items, 1,000. The three-way match fails on quantity. AP blocks the invoice and asks for a credit note of 100 for the missing items. After the credit note arrives, the amount owed is 900.
+Invented figures. Purchase order: 100 units at 10.00 net, 1,000 in total. Goods receipt: 90 units. Invoice: 100 units, 1,000 net, 1,190 gross. Three-way matching fails on quantity. Options: pay 90 x 10.00 = 900 net for the delivered units and ask for a credit note of 100 net, or hold the invoice until the last 10 units arrive. The wrong choice is to approve 1,000 "because the supplier is reliable".
 
-For payment timing, assume terms "10 days 2 % Skonto, 30 days net" on 900. Paying within 10 days saves 18 (2 % of 900), so 882 is paid instead of 900. The company pays 20 days earlier for 18. Expressed as a simple annual rate that is roughly 37 % (18 / 882 × 365 / 20), which is likely higher than the company's financing costs, so taking the discount is probably worthwhile. Always compare with your own financing costs.
+Cost of being late: assume a base rate of 2.0 % (invented, for the arithmetic only). Default interest between businesses is 9 points above it, 11 % a year. On 1,190 for 30 days that is 1,190 x 0.11 x 30 / 365 = about 10.76, plus the 40 euro lump sum, about 50.76 in total. Small per invoice, but it repeats.
 
 ## Key takeaways
 
-- Three-way match: invoice, purchase order and goods receipt agree; two-way match: invoice and purchase order.
-- Tolerances and large-value limits are company rules, not personal choices.
-- Approval limits and the four-eyes principle reduce errors and fraud.
-- A payment run bundles due items; blocked invoices must be excluded.
-- Skonto can be worth more than the money's alternative use; compare, and respect the deadline.
-- Disputed invoice: block, document, request credit note or correction.
+- Three-way matching checks invoice, order and goods receipt; tolerances let trivial differences pass.
+- Approval limits and four-eyes keep one person from controlling a payment alone.
+- Review the payment batch, not only single invoices.
+- A cash discount often beats the cost of borrowing: compute it.
+- Do not pay disputed amounts; ask for a credit note or a corrected invoice.
