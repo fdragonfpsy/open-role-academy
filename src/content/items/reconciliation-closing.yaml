@@ -1,290 +1,434 @@
 competency: reconciliation-closing
 items:
-  - id: rc-f-purpose
-    level: foundation
-    difficulty: 900
-    type: single
-    stem:
-      en: "What is the main purpose of reconciling two sets of accounting records?"
-      de: "Was ist der Hauptzweck, zwei Buchhaltungsdatenbestände abzustimmen?"
-    options:
-      - en: "To confirm that records agree and to find errors or missing entries early"
-        de: "Zu bestätigen, dass die Daten übereinstimmen, und Fehler oder fehlende Buchungen früh zu finden"
-        correct: true
-      - en: "To adjust reported profit so that actual results match the budget set for the period"
-        de: "Den ausgewiesenen Gewinn anzupassen, damit die Ist-Werte zum Budget der Periode passen"
-        correct: false
-      - en: "To delete old transactions"
-        de: "Alte Buchungen zu löschen"
-        correct: false
-      - en: "To avoid ever posting adjusting entries"
-        de: "Korrekturbuchungen für immer zu vermeiden"
-        correct: false
-    explanation:
-      en: "Reconciliation ensures that two sets of records, usually two account balances, agree. Differences point to errors, missing entries or timing gaps."
-      de: "Abstimmung stellt sicher, dass zwei Datenbestände, meist zwei Kontensalden, übereinstimmen. Differenzen weisen auf Fehler, fehlende Buchungen oder zeitliche Lücken hin."
-    source: https://en.wikipedia.org/wiki/Bank_reconciliation
-  - id: rc-f-outstanding
-    level: foundation
-    difficulty: 950
-    type: single
-    stem:
-      en: "In a bank reconciliation, a payment is posted in your books but has not yet appeared on the bank statement. What is it?"
-      de: "Bei einer Bankabstimmung ist eine Zahlung in deinen Büchern gebucht, steht aber noch nicht auf dem Kontoauszug. Was ist das?"
-    options:
-      - en: "A timing difference (outstanding item) that clears on its own"
-        de: "Eine zeitliche Differenz (offener Posten), die sich von selbst auflöst"
-        correct: true
-      - en: "A bank error, because every payment you post should appear on the statement the same day"
-        de: "Ein Bankfehler, weil jede gebuchte Zahlung am selben Tag auf dem Auszug erscheinen müsste"
-        correct: false
-      - en: "Revenue for the period"
-        de: "Ein Ertrag der Periode"
-        correct: false
-      - en: "A depreciation entry"
-        de: "Eine Abschreibungsbuchung"
-        correct: false
-    explanation:
-      en: "A posted payment that the bank has not processed yet is an outstanding item. It needs no correction and is listed until it appears on the statement."
-      de: "Eine gebuchte Zahlung, die die Bank noch nicht ausgeführt hat, ist ein offener Posten. Er braucht keine Korrektur und bleibt gelistet, bis er auf dem Auszug erscheint."
-    source: https://en.wikipedia.org/wiki/Bank_reconciliation
-  - id: rc-f-bankcharge
-    level: foundation
-    difficulty: 1000
-    type: single
-    stem:
-      en: "Bank charges appear on the statement but are not yet in your books. What do you do?"
-      de: "Bankgebühren stehen auf dem Kontoauszug, aber noch nicht in deinen Büchern. Was tust du?"
-    options:
-      - en: "Post them, because they are real transactions you had not yet recorded"
-        de: "Du buchst sie in deinen Büchern, weil es echte, noch nicht erfasste Vorgänge sind"
-        correct: true
-      - en: "Ignore them, treating them as a timing difference that will clear on its own"
-        de: "Du ignorierst sie und behandelst sie als zeitliche Differenz, die sich von selbst auflöst"
-        correct: false
-      - en: "Ask the bank to remove them from the statement"
-        de: "Du bittest die Bank, sie vom Auszug zu entfernen"
-        correct: false
-      - en: "Wait until next year"
-        de: "Du wartest bis zum nächsten Jahr"
-        correct: false
-    explanation:
-      en: "Items that are on the statement but missing in your books need a posting; unlike outstanding items they will not clear on their own."
-      de: "Posten, die auf dem Auszug stehen, aber in deinen Büchern fehlen, brauchen eine Buchung; anders als offene Posten lösen sie sich nicht von selbst auf."
-    source: https://en.wikipedia.org/wiki/Bank_reconciliation
-  - id: rc-f-accrual
-    level: foundation
-    difficulty: 1040
-    type: single
-    stem:
-      en: "Electricity used in December is billed in January. What does accrual accounting do at the end of December?"
-      de: "Der im Dezember verbrauchte Strom wird erst im Januar abgerechnet. Was macht die periodengerechte Buchführung Ende Dezember?"
-    options:
-      - en: "It records the expense in December, when it was incurred"
-        de: "Sie erfasst den Aufwand im Dezember, wenn er entstanden ist"
-        correct: true
-      - en: "It records the expense only in January, when the invoice arrives and is paid"
-        de: "Sie erfasst den Aufwand erst im Januar, wenn die Rechnung eintrifft und bezahlt wird"
-        correct: false
-      - en: "It records no expense at all"
-        de: "Sie erfasst gar keinen Aufwand"
-        correct: false
-      - en: "It records revenue instead"
-        de: "Sie erfasst stattdessen einen Ertrag"
-        correct: false
-    explanation:
-      en: "Accrual accounting recognises expenses when they are incurred, not necessarily when cash is paid."
-      de: "Die periodengerechte Buchführung erfasst Aufwand, wenn er entsteht, nicht zwingend, wenn gezahlt wird."
-    source: https://en.wikipedia.org/wiki/Accrual
-  - id: rc-p-subledger
-    level: practitioner
-    difficulty: 1150
-    type: single
-    stem:
-      en: "At period end, the open items of the accounts receivable sub-ledger total 50,000 and the control account in the general ledger shows 48,000. What is the correct first step?"
-      de: "Zum Periodenende ergeben die offenen Posten der Debitorenbuchhaltung 50.000, das Sammelkonto im Hauptbuch zeigt 48.000. Was ist der richtige erste Schritt?"
-    options:
-      - en: "Investigate the 2,000 difference, e.g. manual postings to the control account"
-        de: "Die Differenz von 2.000 klären, z. B. manuelle Buchungen auf das Sammelkonto"
-        correct: true
-      - en: "Adjust the sub-ledger by 2,000 so it matches the control account, since the ledger is the leading record"
-        de: "Das Nebenbuch um 2.000 anpassen, damit es zum Sammelkonto passt, da das Hauptbuch führend ist"
-        correct: false
-      - en: "Post the difference to revenue"
-        de: "Die Differenz als Ertrag buchen"
-        correct: false
-      - en: "Do nothing, since 2,000 is small"
-        de: "Nichts tun, weil 2.000 klein sind"
-        correct: false
-    explanation:
-      en: "A sub-ledger must equal its control account. Find the cause first; do not force the numbers to match or ignore the difference."
-      de: "Ein Nebenbuch muss dem Sammelkonto entsprechen. Such zuerst die Ursache; gleiche die Zahlen nicht einfach an und ignoriere die Differenz nicht."
-    source: https://en.wikipedia.org/wiki/Adjusting_entry
-  - id: rc-p-prepaid
-    level: practitioner
-    difficulty: 1220
-    type: single
-    stem:
-      en: "A company pays 600 in November for rent of the following month. What is the correct treatment at the November closing?"
-      de: "Ein Unternehmen zahlt im November 600 Miete für den Folgemonat. Wie ist das beim Novemberabschluss richtig?"
-    options:
-      - en: "Defer it: show a prepaid expense (asset) and expense it in the following month"
-        de: "Abgrenzen: als aktiven Rechnungsabgrenzungsposten zeigen und im Folgemonat als Aufwand erfassen"
-        correct: true
-      - en: "Expense the full 600 in November, since the cash left the bank in that month and the books follow payment"
-        de: "Die vollen 600 im November als Aufwand erfassen, da das Geld in diesem Monat abfloss und die Bücher der Zahlung folgen"
-        correct: false
-      - en: "Record it as revenue"
-        de: "Als Ertrag erfassen"
-        correct: false
-      - en: "Do not record it until the following month"
-        de: "Erst im Folgemonat erfassen"
-        correct: false
-    explanation:
-      en: "Cash paid for a later period is deferred so the expense lands in the period it belongs to."
-      de: "Eine Zahlung für eine spätere Periode wird abgegrenzt, damit der Aufwand in der Periode landet, in die er gehört."
-    source: https://en.wikipedia.org/wiki/Adjusting_entry
-  - id: rc-p-straightline
-    level: practitioner
-    difficulty: 1280
-    type: single
-    stem:
-      en: "An asset costs 9,000 with an assumed residual value of 0 and an assumed useful life of 3 years. What is the yearly straight-line depreciation?"
-      de: "Ein Gegenstand kostet 9.000, angenommener Restwert 0, angenommene Nutzungsdauer 3 Jahre. Wie hoch ist die jährliche lineare Abschreibung?"
-    options:
-      - en: "3,000"
-        de: "3.000"
-        correct: true
-      - en: "9,000"
-        de: "9.000"
-        correct: false
-      - en: "27,000"
-        de: "27.000"
-        correct: false
-      - en: "1,500"
-        de: "1.500"
-        correct: false
-    explanation:
-      en: "Straight-line depreciation is (cost minus residual value) divided by useful life: (9,000 - 0) / 3 = 3,000 per year."
-      de: "Lineare Abschreibung = (Kosten minus Restwert) geteilt durch Nutzungsdauer: (9.000 - 0) / 3 = 3.000 pro Jahr."
-    source: https://en.wikipedia.org/wiki/Depreciation
-  - id: rc-p-documentation
-    level: practitioner
-    difficulty: 1340
-    type: single
-    stem:
-      en: "Which documentation of a reconciliation is most useful for a reviewer?"
-      de: "Welche Dokumentation einer Abstimmung ist für Prüfende am nützlichsten?"
-    options:
-      - en: "Date, preparer, both balances, each difference with explanation, action and owner"
-        de: "Datum, Ersteller, beide Salden, jede Differenz mit Erklärung, Maßnahme und Verantwortlichem"
-        correct: true
-      - en: "Only the final total and a signature, since the reviewer can recalculate the rest alone"
-        de: "Nur die Endsumme und eine Unterschrift, da die prüfende Person den Rest selbst nachrechnen kann"
-        correct: false
-      - en: "A verbal confirmation"
-        de: "Eine mündliche Bestätigung"
-        correct: false
-      - en: "The list of items without any explanation"
-        de: "Die Postenliste ohne jede Erklärung"
-        correct: false
-    explanation:
-      en: "A reviewer must be able to follow the work without asking. That needs the balances, explained differences, actions and owners."
-      de: "Prüfende müssen die Arbeit ohne Rückfrage nachvollziehen können. Dafür braucht es Salden, erklärte Differenzen, Maßnahmen und Verantwortliche."
-    source: https://en.wikipedia.org/wiki/Adjusting_entry
-  - id: rc-a-rootcause
-    level: advanced
-    difficulty: 1480
-    type: single
-    stem:
-      en: "The same reconciling difference between an interface and the ledger appears every month and is corrected manually each time. What is the best response?"
-      de: "Dieselbe Abstimmdifferenz zwischen Schnittstelle und Hauptbuch tritt jeden Monat auf und wird jedes Mal manuell korrigiert. Was ist die beste Reaktion?"
-    options:
-      - en: "Do a root cause analysis and fix the cause, for example the interface or the rule"
-        de: "Eine Ursachenanalyse durchführen und die Ursache beheben, zum Beispiel Schnittstelle oder Regel"
-        correct: true
-      - en: "Keep correcting it manually each month, since the manual fix is quick, documented in the checklist, and the cause is only cosmetic"
-        de: "Weiter jeden Monat manuell korrigieren, da die Korrektur schnell geht, in der Checkliste steht und die Ursache nur kosmetisch ist"
-        correct: false
-      - en: "Write the difference off without documentation"
-        de: "Die Differenz ohne Dokumentation ausbuchen"
-        correct: false
-      - en: "Stop reconciling that account"
-        de: "Dieses Konto nicht mehr abstimmen"
-        correct: false
-    explanation:
-      en: "A recurring difference is a symptom. Removing the root cause saves time and reduces risk."
-      de: "Eine wiederkehrende Differenz ist ein Symptom. Wer die Ursache beseitigt, spart Zeit und senkt das Risiko."
-    source: https://en.wikipedia.org/wiki/Root_cause_analysis
-  - id: rc-a-materiality
-    level: advanced
-    difficulty: 1540
-    type: single
-    stem:
-      en: "A small unexplained difference keeps appearing and might point to a systematic error. How does materiality apply?"
-      de: "Eine kleine ungeklärte Differenz tritt immer wieder auf und könnte auf einen systematischen Fehler hinweisen. Wie wirkt Wesentlichkeit hier?"
-    options:
-      - en: "Do not treat it as trivial only because of its size; investigate the pattern"
-        de: "Sie nicht allein wegen ihrer Größe als unwichtig behandeln; das Muster untersuchen"
-        correct: true
-      - en: "Ignore it, because amounts below the materiality threshold never need to be investigated"
-        de: "Ignorieren, weil Beträge unterhalb der Wesentlichkeitsgrenze nie untersucht werden müssen"
-        correct: false
-      - en: "Set your own personal threshold and skip it"
-        de: "Eine eigene Schwelle festlegen und sie überspringen"
-        correct: false
-      - en: "Delete the item from the report"
-        de: "Den Posten aus dem Bericht streichen"
-        correct: false
-    explanation:
-      en: "Thresholds guide effort, but a small difference that signals a systematic error or possible fraud still deserves investigation."
-      de: "Schwellen lenken den Aufwand, aber eine kleine Differenz, die auf einen systematischen Fehler oder möglichen Betrug hindeutet, verdient weiter Klärung."
-    source: https://en.wikipedia.org/wiki/Root_cause_analysis
-  - id: rc-a-signoff
-    level: advanced
-    difficulty: 1600
-    type: single
-    stem:
-      en: "Who should review and sign off a reconciliation, and why?"
-      de: "Wer sollte eine Abstimmung prüfen und freigeben, und warum?"
-    options:
-      - en: "A person other than the preparer, for segregation of duties"
-        de: "Eine andere Person als die erstellende, wegen der Funktionstrennung"
-        correct: true
-      - en: "The preparer, because they know the details best and can explain every difference"
-        de: "Die erstellende Person, weil sie die Details am besten kennt und jede Differenz erklären kann"
-        correct: false
-      - en: "No one, if the totals agree"
-        de: "Niemand, wenn die Summen stimmen"
-        correct: false
-      - en: "Any system, without human involvement"
-        de: "Irgendein System ohne menschliche Beteiligung"
-        correct: false
-    explanation:
-      en: "Separation of duties means no single person controls a task from start to finish, so preparer and reviewer must differ."
-      de: "Funktionstrennung heißt, dass niemand einen Vorgang allein von Anfang bis Ende kontrolliert; erstellende und prüfende Person müssen verschieden sein."
-    source: https://en.wikipedia.org/wiki/Separation_of_duties
-  - id: rc-a-reversing
-    level: advanced
-    difficulty: 1650
-    type: single
-    stem:
-      en: "At month end an expense accrual of 800 is booked. Why is it usually reversed at the start of the next period?"
-      de: "Zum Monatsende wird eine Aufwandsabgrenzung von 800 gebucht. Warum wird sie üblicherweise zu Beginn der Folgeperiode zurückgebucht?"
-    options:
-      - en: "So the expense is not counted twice when the real invoice is posted"
-        de: "Damit der Aufwand nicht doppelt erfasst wird, wenn die echte Rechnung gebucht wird"
-        correct: true
-      - en: "To move the expense into the new period, so that monthly results look smoother"
-        de: "Um den Aufwand in die neue Periode zu verschieben, damit die Monatsergebnisse glatter wirken"
-        correct: false
-      - en: "To hide the original entry"
-        de: "Um die ursprüngliche Buchung zu verbergen"
-        correct: false
-      - en: "Because accruals are not allowed"
-        de: "Weil Abgrenzungen nicht erlaubt sind"
-        correct: false
-    explanation:
-      en: "The reversal cancels the accrual so that the invoice, when posted, records the expense once in the new period."
-      de: "Die Rückbuchung hebt die Abgrenzung auf, sodass die später gebuchte Rechnung den Aufwand nur einmal erfasst."
-    source: https://en.wikipedia.org/wiki/Adjusting_entry
+- id: rc-f-first
+  level: foundation
+  difficulty: 900
+  type: single
+  stem:
+    en: Your ledger shows 9,400 for the bank account, the statement shows 9,700. What is the first step?
+    de: Dein Buch zeigt 9.400 für das Bankkonto, der Auszug 9.700. Was ist der erste Schritt?
+  options:
+  - en: Tick off the entries on both and list what is left
+    de: Die Buchungen auf beiden Seiten abhaken und den Rest auflisten
+    correct: true
+  - en: Post a 300 correction to the bank account right away
+    de: Eine Ausgleichsbuchung von 300 sofort auf das Bankkonto buchen
+    correct: false
+  - en: Ask the bank to change the statement balance
+    de: Die Bank bitten, den Auszugssaldo zu ändern
+    correct: false
+  - en: Wait for next month and compare again then
+    de: Bis zum nächsten Monat warten und dann erneut vergleichen
+    correct: false
+  explanation:
+    en: A difference is a symptom, not yet a correction. Matching the entries shows which items explain the 300 and whether each is a timing difference or an error. A plug entry would hide the cause.
+    de: Eine Differenz ist ein Symptom, noch keine Korrektur. Das Abhaken zeigt, welche Posten die 300 erklären und ob es zeitliche Unterschiede oder Fehler sind. Eine Ausgleichsbuchung würde die Ursache verbergen.
+  source: https://openstax.org/books/principles-financial-accounting/pages/8-6-define-the-purpose-of-a-bank-reconciliation-and-prepare-a-bank-reconciliation-and-its-associated-journal-entries
+- id: rc-f-timing
+  level: foundation
+  difficulty: 950
+  type: single
+  stem:
+    en: A supplier payment of 500 is posted in your books but the bank has not debited it yet. How do you treat it in the reconciliation?
+    de: Eine Lieferantenzahlung über 500 ist gebucht, die Bank hat sie aber noch nicht belastet. Wie behandelst du sie in der Abstimmung?
+  options:
+  - en: 'A timing difference: no entry, it clears by itself'
+    de: Als zeitlichen Unterschied ohne Buchung, er löst sich von selbst
+    correct: true
+  - en: As an error that must be reversed in the books today
+    de: Als Fehler, der heute im Buch storniert werden muss, bevor die Bank bucht
+    correct: false
+  - en: As a bank error that the bank must correct at once
+    de: Als Bankfehler, den die Bank sofort korrigieren muss
+    correct: false
+  - en: As a missing entry that must be posted a second time
+    de: Als fehlende Buchung, die ein zweites Mal gebucht werden muss
+    correct: false
+  explanation:
+    en: The payment is already in your books and will reach the statement when the bank processes it. Reversing it would create a real error. The textbook calls such items outstanding payments.
+    de: Die Zahlung steht schon im Buch und erscheint auf dem Auszug, sobald die Bank sie verarbeitet. Sie zu stornieren, würde einen echten Fehler erzeugen. Das Lehrbuch nennt solche Posten ausstehende Zahlungen.
+  source: https://openstax.org/books/principles-financial-accounting/pages/8-6-define-the-purpose-of-a-bank-reconciliation-and-prepare-a-bank-reconciliation-and-its-associated-journal-entries
+- id: rc-f-fees
+  level: foundation
+  difficulty: 1000
+  type: single
+  stem:
+    en: The statement shows bank charges of 200 that are not in your books. What do you post?
+    de: Der Auszug zeigt Bankgebühren von 200, die nicht in deinem Buch stehen. Was buchst du?
+  options:
+  - en: Debit bank charges 200, credit bank 200
+    de: Soll Bankgebühren 200, Haben Bank 200
+    correct: true
+  - en: Debit bank 200, credit bank charges 200
+    de: Soll Bank 200, Haben Bankgebühren 200
+    correct: false
+  - en: Nothing, because it is a timing difference
+    de: Nichts, weil es ein zeitlicher Unterschied ist
+    correct: false
+  - en: Debit revenue 200, credit bank 200
+    de: Soll Erlöse 200, Haben Bank 200
+    correct: false
+  explanation:
+    en: The bank has already taken the money, so the book balance is too high by 200 and the expense is missing. Fees are an item on the book side that needs an entry; a timing item would already be in the books.
+    de: Die Bank hat das Geld schon abgebucht, also ist der Buchsaldo um 200 zu hoch und der Aufwand fehlt. Gebühren sind ein Posten auf der Buchseite, der eine Buchung braucht; ein zeitlicher Posten stünde schon im Buch.
+  source: https://openstax.org/books/principles-financial-accounting/pages/8-6-define-the-purpose-of-a-bank-reconciliation-and-prepare-a-bank-reconciliation-and-its-associated-journal-entries
+- id: rc-f-insurance
+  level: foundation
+  difficulty: 1050
+  type: single
+  stem:
+    en: On 1 November you pay 3,600 for insurance covering twelve months. How much is expense of the financial year ending 31 December?
+    de: Am 1. November zahlst du 3.600 für eine Versicherung über zwölf Monate. Wie viel ist Aufwand des Geschäftsjahres bis 31. Dezember?
+  options:
+  - en: '600'
+    de: '600'
+    correct: true
+  - en: 3,600
+    de: '3.600'
+    correct: false
+  - en: '300'
+    de: '300'
+    correct: false
+  - en: 3,000
+    de: '3.000'
+    correct: false
+  explanation:
+    en: '3,600 / 12 = 300 a month, and two months (November and December) fall in this year: 600. The other 3,000 relates to the next year and is carried as an aktiver Rechnungsabgrenzungsposten (§ 250 (1) HGB).'
+    de: '3.600 / 12 = 300 im Monat, und zwei Monate (November und Dezember) fallen in dieses Jahr: 600. Die übrigen 3.000 betreffen das nächste Jahr und stehen als aktiver Rechnungsabgrenzungsposten (§ 250 Abs. 1 HGB).'
+  source: https://www.gesetze-im-internet.de/hgb/__250.html
+- id: rc-f-passive
+  level: foundation
+  difficulty: 1000
+  type: single
+  stem:
+    en: On 15 December a customer prepays 2,400 for a twelve-month subscription that starts on 1 January. How does the year-end show the 2,400?
+    de: Am 15. Dezember zahlt eine Kundschaft 2.400 für ein Zwölf-Monats-Abo im Voraus, das am 1. Januar beginnt. Wie zeigt der Jahresabschluss die 2.400?
+  options:
+  - en: As a passiver Rechnungsabgrenzungsposten on the liability side
+    de: Als passiven Rechnungsabgrenzungsposten auf der Passivseite
+    correct: true
+  - en: As revenue of the current year, because the cash is already received
+    de: Als Erlös des laufenden Jahres, weil das Geld bereits eingegangen ist
+    correct: false
+  - en: As an aktiver Rechnungsabgrenzungsposten on the asset side
+    de: Als aktiven Rechnungsabgrenzungsposten auf der Aktivseite
+    correct: false
+  - en: As a receivable from the customer
+    de: Als Forderung gegen die Kundschaft
+    correct: false
+  explanation:
+    en: Money received before the balance-sheet date that is income for a specific time after it goes on the liability side (§ 250 (2) HGB). The income is recognised in the year in which the subscription runs (§ 252 (1) no. 5 HGB).
+    de: Einnahmen vor dem Stichtag, die Ertrag für eine bestimmte Zeit danach sind, stehen auf der Passivseite (§ 250 Abs. 2 HGB). Der Ertrag wird in dem Jahr erfasst, in dem das Abo läuft (§ 252 Abs. 1 Nr. 5 HGB).
+  source: https://www.gesetze-im-internet.de/hgb/__250.html
+- id: rc-f-deadline
+  level: foundation
+  difficulty: 1050
+  type: single
+  stem:
+    en: Which statement about § 264 (1) HGB fits a corporation whose financial year ends on 31 December?
+    de: Welche Aussage zu § 264 Abs. 1 HGB passt zu einer Kapitalgesellschaft mit Geschäftsjahresende am 31. Dezember?
+  options:
+  - en: The annual accounts are prepared in the first three months after the year-end
+    de: Der Jahresabschluss wird in den ersten drei Monaten nach dem Stichtag aufgestellt
+    correct: true
+  - en: The annual accounts are prepared within twelve months after the end of the financial year
+    de: Der Jahresabschluss wird innerhalb von zwölf Monaten nach dem Stichtag aufgestellt
+    correct: false
+  - en: The annual accounts are prepared on the last day of the year itself
+    de: Der Jahresabschluss wird am letzten Tag des Geschäftsjahres selbst aufgestellt
+    correct: false
+  - en: The annual accounts are prepared within one month of the year-end
+    de: Der Jahresabschluss wird innerhalb eines Monats nach dem Stichtag aufgestellt
+    correct: false
+  explanation:
+    en: § 264 (1) sentence 3 sets the first three months; small companies may take up to six months if that matches proper business practice (sentence 4). Disclosure deadlines are a separate rule.
+    de: § 264 Abs. 1 Satz 3 nennt die ersten drei Monate; kleine Gesellschaften dürfen bis zu sechs Monate brauchen, wenn das ordnungsmäßigem Geschäftsgang entspricht (Satz 4). Offenlegungsfristen sind eine eigene Regel.
+  source: https://www.gesetze-im-internet.de/hgb/__264.html
+- id: rc-p-control
+  level: practitioner
+  difficulty: 1150
+  type: single
+  stem:
+    en: The receivables sub-ledger sums to 148,300; the control account shows 150,100. What do you do?
+    de: Das Debitoren-Nebenbuch summiert sich auf 148.300; das Sammelkonto zeigt 150.100. Was tust du?
+  options:
+  - en: Trace the 1,800, for example manual postings to the control account
+    de: Die 1.800 verfolgen, etwa manuelle Buchungen auf das Sammelkonto
+    correct: true
+  - en: Book 1,800 to the sub-ledger so both totals agree today
+    de: 1.800 im Nebenbuch buchen, damit beide Summen heute stimmen
+    correct: false
+  - en: Adjust the control account to 148,300 without any investigation first
+    de: Das Sammelkonto ohne jede vorherige Untersuchung auf 148.300 anpassen
+    correct: false
+  - en: Leave it open until the annual audit finds the cause
+    de: Es offen lassen, bis die Jahresprüfung die Ursache findet
+    correct: false
+  explanation:
+    en: The two totals must agree; a plug entry hides the cause. Common causes are manual postings straight to the control account, wrong-period postings and interface failures. Trace, correct the cause and document.
+    de: Beide Summen müssen übereinstimmen; eine Ausgleichsbuchung verbirgt die Ursache. Häufige Gründe sind manuelle Buchungen direkt auf das Sammelkonto, Buchungen in der falschen Periode und Schnittstellenfehler. Verfolgen, die Ursache beheben und dokumentieren.
+  source: https://www.gesetze-im-internet.de/hgb/__252.html
+- id: rc-p-provision
+  level: practitioner
+  difficulty: 1250
+  type: single
+  stem:
+    en: At year-end a supplier claims damages for a delivery failure. Your lawyer expects a payment but cannot yet name the amount. What does § 249 (1) HGB point to?
+    de: Zum Jahresende fordert ein Lieferant Schadensersatz wegen einer Lieferstörung. Eure Anwältin erwartet eine Zahlung, kann den Betrag aber noch nicht nennen. Worauf weist § 249 Abs. 1 HGB hin?
+  options:
+  - en: A provision for an uncertain liability, with a documented estimate
+    de: Eine Rückstellung für eine ungewisse Verbindlichkeit, geschätzt und dokumentiert
+    correct: true
+  - en: No entry until the court has decided the claim and the amount is final
+    de: Keine Buchung, bis das Gericht über die Forderung und ihre Höhe rechtskräftig entschieden hat
+    correct: false
+  - en: An aktiver Rechnungsabgrenzungsposten for the expected payment
+    de: Ein aktiver Rechnungsabgrenzungsposten für die erwartete Zahlung
+    correct: false
+  - en: A receivable from the supplier for the same amount
+    de: Eine Forderung gegen den Lieferanten in gleicher Höhe
+    correct: false
+  explanation:
+    en: Provisions are required for uncertain liabilities. Existence is likely, the amount uncertain, so you estimate and document. Waiting for judgement ignores the prudence rule; a deferral item relates to payments made in advance, not to expected payments.
+    de: Rückstellungen sind für ungewisse Verbindlichkeiten vorgeschrieben. Das Bestehen ist wahrscheinlich, der Betrag ungewiss, also schätzt und dokumentierst du. Das Urteil abzuwarten, missachtet die Vorsicht; ein Abgrenzungsposten betrifft im Voraus gezahlte Beträge, nicht erwartete Zahlungen.
+  source: https://www.gesetze-im-internet.de/hgb/__249.html
+- id: rc-p-depr
+  level: practitioner
+  difficulty: 1300
+  type: single
+  stem:
+    en: A machine costing 12,000 with a four-year useful life and no residual value is bought on 1 October. What is the straight-line depreciation for the first year under § 7 (1) EStG?
+    de: Eine Maschine für 12.000 mit vier Jahren Nutzungsdauer und ohne Restwert wird am 1. Oktober gekauft. Wie hoch ist die lineare Abschreibung im ersten Jahr nach § 7 Abs. 1 EStG?
+  options:
+  - en: '750'
+    de: '750'
+    correct: true
+  - en: 3,000
+    de: '3.000'
+    correct: false
+  - en: 1,000
+    de: '1.000'
+    correct: false
+  - en: 2,250
+    de: '2.250'
+    correct: false
+  explanation:
+    en: 'The annual amount is 12,000 / 4 = 3,000. Nine full months precede October, so the amount is reduced by 9/12: 3,000 × 3 / 12 = 750. 2,250 would be the result for an April purchase; 1,000 divides by twelve months without the useful life.'
+    de: 'Der Jahresbetrag ist 12.000 / 4 = 3.000. Neun volle Monate liegen vor dem Oktober, der Betrag wird um 9/12 gekürzt: 3.000 × 3 / 12 = 750. 2.250 wäre das Ergebnis bei einem Kauf im April; 1.000 teilt nur durch zwölf Monate, ohne die Nutzungsdauer.'
+  source: https://www.gesetze-im-internet.de/estg/__7.html
+- id: rc-p-release
+  level: practitioner
+  difficulty: 1300
+  type: single
+  stem:
+    en: A provision of 5,000 for a warranty risk still stands, the risk has not lapsed, but the year's profit is below target. May management release it?
+    de: Eine Rückstellung von 5.000 für ein Gewährleistungsrisiko besteht weiter, das Risiko ist nicht entfallen, doch der Jahresgewinn liegt unter dem Ziel. Darf die Geschäftsführung sie auflösen?
+  options:
+  - en: No, a provision may be released only when the reason for it has lapsed
+    de: Nein, eine Rückstellung darf nur aufgelöst werden, wenn ihr Grund entfallen ist
+    correct: true
+  - en: Yes, provisions may be released whenever the profit is below the target
+    de: Ja, Rückstellungen dürfen aufgelöst werden, wenn der Gewinn unter dem Ziel liegt
+    correct: false
+  - en: Yes, if the auditor is told about the release afterwards
+    de: Ja, wenn die Abschlussprüfung nachträglich informiert wird
+    correct: false
+  - en: Yes, but only half of it in the current year
+    de: Ja, aber nur die Hälfte im laufenden Jahr
+    correct: false
+  explanation:
+    en: '§ 249 (2) HGB: provisions may be released only if the reason has lapsed. A profit target is not a reason. Releasing to smooth the result also conflicts with the prudence principle in § 252 (1) no. 4.'
+    de: '§ 249 Abs. 2 HGB: Rückstellungen dürfen nur aufgelöst werden, wenn der Grund entfallen ist. Ein Gewinnziel ist kein Grund. Eine Auflösung zur Ergebnisglättung widerspricht auch dem Vorsichtsprinzip in § 252 Abs. 1 Nr. 4.'
+  source: https://www.gesetze-im-internet.de/hgb/__249.html
+- id: rc-p-degressive
+  level: practitioner
+  difficulty: 1350
+  type: single
+  stem:
+    en: A movable asset with a five-year useful life is bought in 2026. Straight-line is 20 % a year. What is the highest declining-balance rate § 7 (2) EStG allows?
+    de: Ein bewegliches Wirtschaftsgut mit fünf Jahren Nutzungsdauer wird 2026 gekauft. Linear sind das 20 % im Jahr. Welcher degressive Satz ist nach § 7 Abs. 2 EStG höchstens erlaubt?
+  options:
+  - en: 30 %
+    de: 30 %
+    correct: true
+  - en: 60 %
+    de: 60 %
+    correct: false
+  - en: 20 %
+    de: 20 %
+    correct: false
+  - en: 40 %
+    de: 40 %
+    correct: false
+  explanation:
+    en: The cap is three times the straight-line rate (60 %) but at most 30 %, so 30 % applies. The option covers movable assets acquired after 30 June 2025 and before 1 January 2028; it is a tax rule, and the commercial plan under § 253 (3) HGB can differ.
+    de: Die Obergrenze ist das Dreifache des linearen Satzes (60 %), aber höchstens 30 %, also gilt 30 %. Die Option gilt für bewegliche Wirtschaftsgüter, die nach dem 30. Juni 2025 und vor dem 1. Januar 2028 angeschafft werden; sie ist eine Steuerregel, und der handelsrechtliche Plan nach § 253 Abs. 3 HGB kann abweichen.
+  source: https://www.gesetze-im-internet.de/estg/__7.html
+- id: rc-p-deadline
+  level: practitioner
+  difficulty: 1200
+  type: single
+  stem:
+    en: A small GmbH has a financial year ending 31 December 2026 and proper business practice allows a later preparation. By when must the annual accounts be prepared at the latest under § 264 (1) HGB?
+    de: Eine kleine GmbH hat das Geschäftsjahr bis 31. Dezember 2026, und der ordnungsmäßige Geschäftsgang erlaubt eine spätere Aufstellung. Bis wann muss der Jahresabschluss nach § 264 Abs. 1 HGB spätestens aufgestellt sein?
+  options:
+  - en: 30 June 2027
+    de: 30. Juni 2027
+    correct: true
+  - en: 31 March 2027
+    de: 31. März 2027
+    correct: false
+  - en: 31 July 2027
+    de: 31. Juli 2027
+    correct: false
+  - en: 31 May 2027
+    de: 31. Mai 2027
+    correct: false
+  explanation:
+    en: Small companies (§ 267 (1)) may prepare the annual accounts later if that matches proper business practice, but within the first six months, so by 30 June 2027. Three months (31 March) is the general deadline.
+    de: Kleine Gesellschaften (§ 267 Abs. 1) dürfen den Jahresabschluss später aufstellen, wenn das ordnungsmäßigem Geschäftsgang entspricht, aber innerhalb der ersten sechs Monate, also bis 30. Juni 2027. Drei Monate (31. März) sind die allgemeine Frist.
+  source: https://www.gesetze-im-internet.de/hgb/__264.html
+- id: rc-a-multi
+  level: advanced
+  difficulty: 1500
+  type: single
+  stem:
+    en: Statement 61,400; deposit in transit 4,200; outstanding payments 2,600; the bank wrongly credited 500 of another customer's deposit to you. Ledger 62,350; bank fee 95 and interest 245 not booked. Both sides agree at 62,500. Which entries do you post?
+    de: Auszug 61.400; Einzahlung unterwegs 4.200; ausstehende Zahlungen 2.600; die Bank hat dir irrtümlich 500 aus der Einzahlung einer anderen Kundschaft gutgeschrieben. Buch 62.350; Bankgebühr 95 und Zinsen 245 nicht gebucht. Beide Seiten stimmen bei 62.500. Welche Buchungen machst du?
+  options:
+  - en: The fee and the interest only; report the 500 to the bank
+    de: Nur Gebühr und Zinsen; die 500 der Bank melden
+    correct: true
+  - en: All four items, including deposit, payments and the 500
+    de: Alle vier Posten, auch Einzahlung, Zahlungen und die 500
+    correct: false
+  - en: Only the net of fee and interest, 150, as one entry
+    de: Nur den Saldo aus Gebühr und Zinsen, 150, in einer Buchung
+    correct: false
+  - en: The deposit and the payments, because they are the largest
+    de: Einzahlung und Zahlungen, weil sie die größten Posten sind
+    correct: false
+  explanation:
+    en: 'Bank side: 61,400 + 4,200 − 2,600 − 500 = 62,500. Book side: 62,350 − 95 + 245 = 62,500. Deposits in transit and outstanding payments clear by themselves, and a bank error is corrected by the bank. Fee and interest are separate entries so each account stays traceable.'
+    de: 'Bankseite: 61.400 + 4.200 − 2.600 − 500 = 62.500. Buchseite: 62.350 − 95 + 245 = 62.500. Einzahlung unterwegs und ausstehende Zahlungen lösen sich von selbst, ein Bankfehler wird von der Bank korrigiert. Gebühr und Zinsen werden getrennt gebucht, damit jedes Konto nachvollziehbar bleibt.'
+  source: https://openstax.org/books/principles-financial-accounting/pages/8-6-define-the-purpose-of-a-bank-reconciliation-and-prepare-a-bank-reconciliation-and-its-associated-journal-entries
+- id: rc-a-cause
+  level: advanced
+  difficulty: 1450
+  type: single
+  stem:
+    en: 'In a quarter, 50 reconciliation differences arose: 30 from manual postings to control accounts, 12 from a late interface, 8 from unclear cut-off. What do you tackle first?'
+    de: 'In einem Quartal gab es 50 Abstimmdifferenzen: 30 aus manuellen Buchungen auf Sammelkonten, 12 aus einer verspäteten Schnittstelle, 8 aus unklarem Buchungsschluss. Was gehst du zuerst an?'
+  options:
+  - en: Block manual postings to the control accounts and regulate approvals
+    de: Manuelle Buchungen auf den Sammelkonten technisch sperren und Freigaben regeln
+    correct: true
+  - en: Clear all 50 faster by adding staff in the close week
+    de: Alle 50 schneller klären, indem in der Abschlusswoche mehr Personal arbeitet
+    correct: false
+  - en: Fix the interface first, because it is a technical issue
+    de: Zuerst die Schnittstelle beheben, weil sie ein technisches Problem ist
+    correct: false
+  - en: Write off differences below an agreed amount in bulk
+    de: Differenzen unter einem vereinbarten Betrag gesammelt ausbuchen
+    correct: false
+  explanation:
+    en: 30 of 50 is 60 percent, so the largest single cause gives the biggest effect. A posting block removes the cause rather than the symptom. Faster clearing or bulk write-offs leave the cause in place.
+    de: 30 von 50 sind 60 Prozent, die größte Einzelursache bringt also die größte Wirkung. Eine Buchungssperre beseitigt die Ursache statt des Symptoms. Schnelleres Klären oder Ausbuchen im Block lässt die Ursache bestehen.
+  source: https://www.gesetze-im-internet.de/hgb/__238.html
+- id: rc-a-impair
+  level: advanced
+  difficulty: 1550
+  type: single
+  stem:
+    en: A machine has a book value of 9,000. After a technology change its value is permanently 6,500. What does § 253 (3) HGB require?
+    de: Eine Maschine hat einen Buchwert von 9.000. Nach einem Technologiewechsel beträgt ihr Wert dauernd 6.500. Was verlangt § 253 Abs. 3 HGB?
+  options:
+  - en: An unscheduled write-down of 2,500 to the lower value
+    de: Eine außerplanmäßige Abschreibung von 2.500 auf den niedrigeren Wert
+    correct: true
+  - en: No change; the planned depreciation simply continues
+    de: Keine Änderung; die planmäßige Abschreibung läuft einfach unverändert weiter
+    correct: false
+  - en: A write-down of 6,500 to a value of 2,500
+    de: Eine Abschreibung von 6.500 auf einen Wert von 2.500
+    correct: false
+  - en: A write-down in the next year, when the loss is confirmed
+    de: Eine Abschreibung im nächsten Jahr, wenn der Verlust bestätigt ist
+    correct: false
+  explanation:
+    en: For fixed assets with an expected permanent loss of value, an unscheduled write-down to the lower value at the balance-sheet date is required, here 9,000 − 6,500 = 2,500. Waiting a year postpones a loss that is already foreseeable (§ 252 (1) no. 4).
+    de: Bei voraussichtlich dauernder Wertminderung des Anlagevermögens ist eine außerplanmäßige Abschreibung auf den niedrigeren Wert am Stichtag vorgeschrieben, hier 9.000 − 6.500 = 2.500. Ein Jahr zu warten, verschiebt einen schon absehbaren Verlust (§ 252 Abs. 1 Nr. 4).
+  source: https://www.gesetze-im-internet.de/hgb/__253.html
+- id: rc-a-method
+  level: advanced
+  difficulty: 1500
+  type: single
+  stem:
+    en: A manager wants to switch a machine from straight-line to a method that lowers this year's depreciation, although the machine's use has not changed. What does § 252 HGB say?
+    de: Eine Führungskraft will eine Maschine von linearer auf eine Methode umstellen, die die Abschreibung dieses Jahres senkt, obwohl sich die Nutzung nicht geändert hat. Was sagt § 252 HGB?
+  options:
+  - en: Methods are kept; a departure needs a justified exceptional case
+    de: Methoden werden beibehalten; eine Abweichung braucht einen begründeten Ausnahmefall
+    correct: true
+  - en: Any method may be chosen freely each year, whatever the previous year used
+    de: Jede Methode darf jedes Jahr frei gewählt werden
+    correct: false
+  - en: A change is fine if the auditor receives a note afterwards
+    de: Eine Änderung ist in Ordnung, wenn die Abschlussprüfung nachträglich einen Hinweis erhält
+    correct: false
+  - en: A change is fine if profit stays above the budget
+    de: Eine Änderung ist in Ordnung, solange der Gewinn über dem Budget bleibt
+    correct: false
+  explanation:
+    en: § 252 (1) no. 6 requires the valuation methods of the previous annual accounts to be kept, and paragraph 2 allows departures only in justified exceptional cases. A wish for a better result is not such a case.
+    de: § 252 Abs. 1 Nr. 6 verlangt, die Bewertungsmethoden des vorigen Jahresabschlusses beizubehalten, und Absatz 2 erlaubt Abweichungen nur in begründeten Ausnahmefällen. Der Wunsch nach einem besseren Ergebnis ist kein solcher Fall.
+  source: https://www.gesetze-im-internet.de/hgb/__252.html
+- id: rc-a-pattern
+  level: advanced
+  difficulty: 1550
+  type: single
+  stem:
+    en: Every month the bank reconciliation shows a 40 difference with the same supplier. The write-off threshold is 100. What is the right response?
+    de: Jeden Monat zeigt die Bankabstimmung eine Differenz von 40 beim selben Lieferanten. Die Ausbuchungsgrenze liegt bei 100. Was ist die richtige Reaktion?
+  options:
+  - en: Investigate the pattern; repeating small amounts may signal fraud or error
+    de: Das Muster untersuchen, da es auf Fehler oder Betrug hindeuten kann
+    correct: true
+  - en: Write it off every month, because each single amount is below the threshold
+    de: Jeden Monat ausbuchen, weil er unter der Grenze liegt
+    correct: false
+  - en: Raise the threshold so the item no longer appears
+    de: Die Grenze anheben, damit der Posten nicht mehr erscheint
+    correct: false
+  - en: Ask the reviewer to skip this line during sign-off
+    de: Die prüfende Person bitten, diese Zeile bei der Freigabe zu überspringen
+    correct: false
+  explanation:
+    en: 'Thresholds guide effort but do not excuse systematic differences. A repeating amount at one supplier is a pattern worth tracing: duplicate payments, a wrong rate or a diverted amount. The sum over a year (480) also exceeds the single-item threshold.'
+    de: 'Schwellen steuern den Aufwand, entschuldigen aber keine systematischen Differenzen. Ein wiederkehrender Betrag bei einem Lieferanten ist ein Muster, das verfolgt werden muss: doppelte Zahlungen, ein falscher Satz oder ein abgezweigter Betrag. Die Jahressumme (480) übersteigt zudem die Einzelgrenze.'
+  source: https://www.gesetze-im-internet.de/hgb/__238.html
+- id: rc-a-reversal
+  level: advanced
+  difficulty: 1500
+  type: single
+  stem:
+    en: In December you book an accrual of 800 for an unbilled service. In January the invoice of 800 is booked as expense without reversing the accrual. What results?
+    de: Im Dezember buchst du eine Abgrenzung von 800 für eine noch nicht berechnete Leistung. Im Januar wird die Rechnung über 800 als Aufwand gebucht, ohne die Abgrenzung zurückzubuchen. Was ergibt sich?
+  options:
+  - en: Cost is counted twice (1,600) and the accrual stays on the books
+    de: Die Kosten sind doppelt erfasst (1.600), die Abgrenzung bleibt
+    correct: true
+  - en: The cost is counted once, so the books are correct as they stand
+    de: Die Kosten werden einmal erfasst und die Buchhaltung ist richtig
+    correct: false
+  - en: The cost is counted once, but in the wrong year
+    de: Die Kosten werden einmal erfasst, aber im falschen Jahr
+    correct: false
+  - en: Both entries cancel and the expense is zero
+    de: Beide Buchungen heben sich auf und der Aufwand ist null
+    correct: false
+  explanation:
+    en: Expense of 800 in December plus expense of 800 in January is 1,600, and the accrued liability of 800 is never cleared. A reversing entry on day 1 (debit accrued liabilities, credit expense) or a booking of the invoice against the accrual avoids this.
+    de: Aufwand von 800 im Dezember plus Aufwand von 800 im Januar ergibt 1.600, und die abgegrenzte Verbindlichkeit von 800 wird nie ausgeglichen. Eine Rückbuchung am ersten Tag (Soll Verbindlichkeiten, Haben Aufwand) oder die Buchung der Rechnung gegen die Abgrenzung vermeidet das.
+  source: https://www.gesetze-im-internet.de/hgb/__252.html

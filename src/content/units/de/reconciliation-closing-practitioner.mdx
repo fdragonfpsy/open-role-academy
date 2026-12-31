@@ -2,95 +2,102 @@
 id: reconciliation-closing-practitioner
 competency: reconciliation-closing
 level: practitioner
-title: "Abstimmung und Abschluss in der Praxis: Nebenbuch und Hauptbuch abstimmen, Abgrenzungen buchen, lineare Abschreibung, Abschlusskalender und Differenzen dokumentieren"
+title: "Abstimmung und Abschluss in der Praxis: Nebenbuch zu Sammelkonto, Abgrenzungen und Rückstellungen, Abschreibung nach HGB und EStG, Abschlusskalender"
 objectives:
-  - "Ein Nebenbuch mit seinem Sammelkonto im Hauptbuch abstimmen."
-  - "Abgrenzungen mit Korrekturbuchungen erfassen."
-  - "Abschreibung erklären und die lineare Abschreibung berechnen."
-  - "Einem Abschlusskalender folgen und offene Differenzen dokumentieren."
+  - "Ein Nebenbuch mit seinem Sammelkonto abstimmen und die Differenz verfolgen."
+  - "Abgrenzungsposten, Rechnungsabgrenzungsposten und Rückstellungen unterscheiden (§§ 249, 250 HGB)."
+  - "Die lineare Abschreibung im ersten Jahr mit monatsgenauer Kürzung berechnen (§ 253 HGB, § 7 EStG)."
+  - "Einen Abschlusskalender aufbauen und jede Abstimmung dokumentieren."
+  - "Die Aufstellungsfristen des § 264 HGB nennen."
 minutes: 30
 resources:
+  - gesetze-hgb-249
+  - gesetze-hgb-250
+  - gesetze-hgb-253
+  - gesetze-estg-7
+  - gesetze-hgb-264
+  - openstax-principles-accounting-adjustments
+  - openstax-bank-reconciliation
   - wikipedia-adjusting-entry
-  - wikipedia-de-abschreibung
   - wikipedia-depreciation
-  - wikipedia-de-rechnungsabgrenzungsposten
+  - wikipedia-de-abschreibung
   - wikipedia-trial-balance
 status: ai-draft
 sources:
-  - title: "Adjusting entry"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Adjusting_entry
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
+  - title: "Handelsgesetzbuch (HGB), § 249 Rückstellungen"
+    author: "Bundesministerium der Justiz"
+    url: https://www.gesetze-im-internet.de/hgb/__249.html
+    license: free-access
+    licenseUrl: https://www.gesetze-im-internet.de/hgb/__249.html
     usage: cited
-  - title: "Depreciation"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Depreciation
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
+  - title: "Handelsgesetzbuch (HGB), § 250 Rechnungsabgrenzungsposten"
+    author: "Bundesministerium der Justiz"
+    url: https://www.gesetze-im-internet.de/hgb/__250.html
+    license: free-access
+    licenseUrl: https://www.gesetze-im-internet.de/hgb/__250.html
     usage: cited
-  - title: "Abschreibung"
-    author: Wikipedia contributors
-    url: https://de.wikipedia.org/wiki/Abschreibung
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/deed.de
+  - title: "Handelsgesetzbuch (HGB), § 253 Zugangs- und Folgebewertung"
+    author: "Bundesministerium der Justiz"
+    url: https://www.gesetze-im-internet.de/hgb/__253.html
+    license: free-access
+    licenseUrl: https://www.gesetze-im-internet.de/hgb/__253.html
     usage: cited
-  - title: "Rechnungsabgrenzungsposten"
-    author: Wikipedia contributors
-    url: https://de.wikipedia.org/wiki/Rechnungsabgrenzungsposten
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/deed.de
+  - title: "Einkommensteuergesetz (EStG), § 7 Absetzung für Abnutzung oder Substanzverringerung"
+    author: "Bundesministerium der Justiz"
+    url: https://www.gesetze-im-internet.de/estg/__7.html
+    license: free-access
+    licenseUrl: https://www.gesetze-im-internet.de/estg/__7.html
     usage: cited
-  - title: "Trial balance"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Trial_balance
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
+  - title: "Handelsgesetzbuch (HGB), § 264 Pflicht zur Aufstellung; Befreiung"
+    author: "Bundesministerium der Justiz"
+    url: https://www.gesetze-im-internet.de/hgb/__264.html
+    license: free-access
+    licenseUrl: https://www.gesetze-im-internet.de/hgb/__264.html
     usage: cited
 ---
 
 ## Warum das wichtig ist
 
-Auf Fortgeschrittenen-Niveau verantwortest du Abstimmungen selbst. Du vergleichst die Detaildaten der Nebenbücher mit dem Hauptbuch, buchst die Perioden-Korrekturen, die Aufwand und Ertrag in die richtige Periode bringen, und hinterlässt eine Spur, der andere folgen können.
+Auf Fortgeschrittenen-Niveau verantwortest du Abstimmungen. Du vergleichst Nebenbücher mit dem Hauptbuch, machst die Buchungen zum Periodenende, die Aufwand und Ertrag ins richtige Jahr bringen, und hinterlässt eine Spur, der andere folgen können. Rechtlicher Rahmen: Deutschland (HGB, EStG); das ist Bildung, keine Steuerberatung.
 
-## Nebenbuch und Hauptbuch
+## Nebenbuch zu Hauptbuch
 
-Die Debitoren- und Kreditorenbuchhaltung führen die Details je Kundschaft bzw. Lieferant. Im Hauptbuch gibt es je ein **Sammelkonto** (Abstimmkonto) mit der Summe. Zum Stichtag muss die Summe der offenen Posten im Nebenbuch dem Saldo des Sammelkontos entsprechen. Differenzen entstehen meist durch manuelle Buchungen direkt auf das Sammelkonto, Buchungen in der falschen Periode oder Schnittstellenfehler. Dasselbe Prinzip gilt für andere Nebenbücher, etwa Anlagen oder Lager. Eine Summen- und Saldenliste mit allen Kontensalden hilft, auffällige Konten zu erkennen.
+Die Nebenbücher für Forderungen und Verbindlichkeiten halten die Einzelheiten je Kundschaft oder Lieferant. Das Hauptbuch hält ein **Sammelkonto** mit der Summe. Zum Periodenende muss die Summe der offenen Posten dem Saldo des Sammelkontos entsprechen. Differenzen entstehen meist durch manuelle Buchungen direkt auf das Sammelkonto, Buchungen in der falschen Periode oder Schnittstellenfehler. Dieselbe Logik gilt für Anlagen und Vorräte. Eine Summen- und Saldenliste hilft, auffällige Konten zu erkennen.
 
-## Abgrenzungen buchen
+## Abgrenzungen und Rückstellungen
 
-Korrekturbuchungen werden am Periodenende gebucht, um Erträge und Aufwendungen der Periode zuzuordnen, in der sie tatsächlich entstanden sind. Typische Fälle:
+Neben den Rechnungsabgrenzungsposten aus der Grundlagen-Einheit (§ 250 HGB) kommen zum Jahresende weitere Fälle vor.
 
-- **Sonstige Verbindlichkeit (Aufwand ohne Rechnung)**: Leistung bezogen, aber noch nicht berechnet; Soll Aufwand, Haben sonstige Verbindlichkeiten.
-- **Sonstige Forderung (Ertrag ohne Rechnung)**: Leistung erbracht, aber noch nicht berechnet; Soll sonstige Forderungen, Haben Ertrag.
-- **Aktiver Rechnungsabgrenzungsposten**: Zahlung für eine spätere Periode; der Betrag steht als Aktivposten und wird mit der Zeit zu Aufwand.
-- **Passiver Rechnungsabgrenzungsposten**: Zahlungseingang vor der Leistung; der Betrag bleibt Passivposten, bis geleistet wurde.
+- **Aufwandsabgrenzung:** Eine Leistung wurde empfangen, aber noch nicht berechnet. Soll Aufwand, Haben sonstige Verbindlichkeiten.
+- **Ertragsabgrenzung:** Eine Leistung wurde erbracht, aber noch nicht berechnet. Soll sonstige Forderungen, Haben Erlöse.
+- **Rückstellung:** § 249 Abs. 1 HGB verlangt Rückstellungen für ungewisse Verbindlichkeiten und für drohende Verluste aus schwebenden Geschäften. Eine Rückstellung darf nur aufgelöst werden, wenn der Grund entfallen ist (§ 249 Abs. 2). Ob eine noch nicht berechnete Leistung eine abgegrenzte Verbindlichkeit oder eine Rückstellung ist, hängt von der Sicherheit ab; das entscheidet deine Buchhaltung.
 
-Ist der genaue Betrag noch unbekannt, nutze eine dokumentierte Schätzung und korrigiere sie später.
+Ist der Betrag noch unbekannt, nimm eine dokumentierte Schätzung und korrigiere später.
 
 ## Abschreibung
 
-Abschreibung erfasst die Wertminderung von Vermögensgegenständen und verteilt die Anschaffungs- oder Herstellungskosten bei langlebigen Gütern über die Nutzung. Sie ist Aufwand ohne aktuelle Zahlung. Die einfachste Methode ist die **lineare Abschreibung**: Anschaffungskosten abzüglich erwartetem Restwert, geteilt durch die Nutzungsdauer. Nutzungsdauer und Methode ergeben sich aus Unternehmensrichtlinie und geltenden Regeln. In Deutschland verlangt das HGB planmäßige Abschreibungen bei begrenzter Nutzungsdauer, das Steuerrecht nutzt eigene Begriffe (zum Beispiel Absetzung für Abnutzung); klär Details mit deiner Richtlinie und der Steuerberatung.
+Bei Vermögensgegenständen mit begrenzter Nutzungsdauer verlangt § 253 Abs. 3 HGB planmäßige Abschreibungen: Der Plan muss die Anschaffungs- oder Herstellungskosten auf die Geschäftsjahre verteilen, in denen der Gegenstand voraussichtlich nutzbar ist. Steuerlich regelt § 7 Abs. 1 EStG die lineare Abschreibung in gleichen Jahresbeträgen über die betriebsgewöhnliche Nutzungsdauer; im Anschaffungsjahr wird der Betrag für jeden vollen Monat vor dem Anschaffungsmonat um ein Zwölftel gekürzt. Für bewegliche Wirtschaftsgüter, die nach dem 30. Juni 2025 und vor dem 1. Januar 2028 angeschafft werden, erlaubt § 7 Abs. 2 EStG zusätzlich die degressive Abschreibung mit einem festen Prozentsatz vom Buchwert, höchstens das Dreifache des linearen Satzes und höchstens 30 Prozent. Handels- und Steuerwerte können daher abweichen; folge der Unternehmensrichtlinie und deiner Steuerberatung.
 
 ## Abschlusskalender und Dokumentation
 
-Ein **Abschlusskalender** ordnet jedem Schritt eine verantwortliche Person und einen Arbeitstag zu: Buchungsschluss, Abstimmungen, Abgrenzungen, Abschreibungslauf, Prüfung, Sperrung. Dokumentiere jede Abstimmung mit Datum, Ersteller, den beiden verglichenen Salden, jeder Differenz mit Erklärung und Maßnahme. Offene Differenzen bekommen eine verantwortliche Person und einen Zieltermin.
+Ein **Abschlusskalender** gibt jedem Schritt eine verantwortliche Person und einen Arbeitstag: Buchungsschluss, Abstimmungen, Abgrenzungen, Abschreibungslauf, Prüfung, Sperrung. Dokumentiere jede Abstimmung mit Datum, Ersteller, beiden Salden, jeder Differenz mit Erklärung und Maßnahme. Offene Differenzen haben eine verantwortliche Person und einen Zieltermin. Die gesetzliche Frist ist die Obergrenze: § 264 Abs. 1 HGB verlangt von Kapitalgesellschaften die Aufstellung des Jahresabschlusses in den ersten drei Monaten, bei kleinen bis zu sechs, wenn der ordnungsmäßige Geschäftsgang das erlaubt.
 
-## Beispiel zur Veranschaulichung
+## Rechenbeispiel
 
-Nur zur Illustration; die Beträge sind erfunden. Eine Maschine kostet 12.000, angenommener Restwert 0, angenommene Nutzungsdauer 4 Jahre (für das Beispiel gewählt, keine Vorgabe). Lineare Abschreibung: 12.000 / 4 = 3.000 pro Jahr, also 250 pro Monat. Die Monatsbuchung:
+Erfundene Beträge. Eine Maschine kostet 12.000, Restwert 0, Nutzungsdauer 4 Jahre, gekauft am 1. April. Die Jahresabschreibung beträgt 12.000 / 4 = 3.000. Im ersten Jahr gehen 3 volle Monate dem April voraus, also 3.000 × 9 / 12 = 2.250:
 
 | Konto | Soll | Haben |
 |---|---|---|
-| Abschreibungen (Aufwand) | 250 | |
-| Kumulierte Abschreibungen bzw. Anlagenkonto | | 250 |
+| Abschreibungen | 2.250 | |
+| Kumulierte Abschreibung (oder Anlagekonto) | | 2.250 |
 
-Außerdem wurde eine Miete von 600 für den Folgemonat schon in diesem Monat gezahlt. Die Abgrenzung nimmt sie aus dem Aufwand: Soll aktiver Rechnungsabgrenzungsposten 600, Haben Mietaufwand 600.
+Zweiter Fall: Die Miete für Januar über 600 wurde im Dezember gezahlt. Soll aktiver Rechnungsabgrenzungsposten 600, Haben Mietaufwand 600.
 
-## Wichtigste Punkte
+Dritter Fall: Das Nebenbuch zeigt offene Posten von 148.300, das Sammelkonto 150.100. Die Differenz von 1.800 führt auf eine manuelle Buchung auf das Sammelkonto zurück; sie wird storniert, und die Person wird angewiesen, über das Nebenbuch zu buchen.
 
-- Die Summe eines Nebenbuchs muss dem Sammelkonto entsprechen; jede Differenz wird geklärt.
-- Korrekturbuchungen ordnen Aufwand und Ertrag der richtigen Periode zu.
-- Die lineare Abschreibung verteilt Kosten minus Restwert gleichmäßig über die Nutzungsdauer.
-- Ein Abschlusskalender mit Verantwortlichen macht den Abschluss planbar.
-- Dokumentiere jede Abstimmung so, dass Prüfende sie ohne Rückfrage nachvollziehen können.
+## Das Wichtigste in Kürze
+
+- Die Summe des Nebenbuchs muss dem Sammelkonto entsprechen; jede Differenz wird verfolgt.
+- Abgrenzungen und Rückstellungen bringen Kosten ins richtige Jahr; § 249 und § 250 HGB definieren die deutschen Fälle.
+- Das HGB verlangt einen Abschreibungsplan; § 7 EStG gibt die Steuerregel inklusive monatsgenauer Kürzung.
+- Dokumentiere jede Abstimmung so, dass eine prüfende Person sie ohne Rückfrage nachvollzieht.

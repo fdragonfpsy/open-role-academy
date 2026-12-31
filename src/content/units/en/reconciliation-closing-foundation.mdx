@@ -2,98 +2,100 @@
 id: reconciliation-closing-foundation
 competency: reconciliation-closing
 level: foundation
-title: "Reconciliation and closing basics: why we reconcile, bank reconciliation steps, accruals and deferrals, and the idea of a closing checklist"
+title: "Reconciliation and closing basics: bank reconciliation, reconciling items, the accrual principle, prepaid items and the closing routine"
 objectives:
-  - "Explain why accounting records are reconciled."
-  - "Carry out the basic steps of a bank reconciliation and name typical timing differences."
-  - "Explain in simple terms what accruals and deferrals are."
-  - "Describe the idea of a period-end closing checklist."
+  - "Explain why accounts are reconciled."
+  - "Prepare a simple bank reconciliation and sort the differences into timing differences and errors."
+  - "State the accrual principle and what an aktiver and a passiver Rechnungsabgrenzungsposten is (§§ 252, 250 HGB)."
+  - "Calculate a prepaid expense at year-end."
+  - "Describe the closing routine and the preparation deadline for annual accounts (§ 264 HGB)."
 minutes: 25
 resources:
+  - openstax-bank-reconciliation
+  - gesetze-hgb-250
+  - gesetze-hgb-252
+  - gesetze-hgb-264
   - wikipedia-bank-reconciliation
   - wikipedia-accrual
   - wikipedia-de-rechnungsabgrenzungsposten
-  - wikipedia-de-jahresabschluss
+  - wikipedia-de-monatsabschluss
 status: ai-draft
 sources:
-  - title: "Bank reconciliation"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Bank_reconciliation
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
+  - title: "Principles of Accounting, Volume 1, 8.6 Bank reconciliation and its journal entries"
+    author: "OpenStax"
+    url: https://openstax.org/books/principles-financial-accounting/pages/8-6-define-the-purpose-of-a-bank-reconciliation-and-prepare-a-bank-reconciliation-and-its-associated-journal-entries
+    license: CC-BY-NC-SA-4.0
+    licenseUrl: https://creativecommons.org/licenses/by-nc-sa/4.0/
     usage: cited
-  - title: "Accrual"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Accrual
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
+  - title: "Handelsgesetzbuch (HGB), § 250 Rechnungsabgrenzungsposten"
+    author: "Bundesministerium der Justiz"
+    url: https://www.gesetze-im-internet.de/hgb/__250.html
+    license: free-access
+    licenseUrl: https://www.gesetze-im-internet.de/hgb/__250.html
     usage: cited
-  - title: "Rechnungsabgrenzungsposten"
-    author: Wikipedia contributors
-    url: https://de.wikipedia.org/wiki/Rechnungsabgrenzungsposten
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/deed.de
+  - title: "Handelsgesetzbuch (HGB), § 252 Allgemeine Bewertungsgrundsätze"
+    author: "Bundesministerium der Justiz"
+    url: https://www.gesetze-im-internet.de/hgb/__252.html
+    license: free-access
+    licenseUrl: https://www.gesetze-im-internet.de/hgb/__252.html
     usage: cited
-  - title: "Jahresabschluss"
-    author: Wikipedia contributors
-    url: https://de.wikipedia.org/wiki/Jahresabschluss
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/deed.de
+  - title: "Handelsgesetzbuch (HGB), § 264 Pflicht zur Aufstellung; Befreiung"
+    author: "Bundesministerium der Justiz"
+    url: https://www.gesetze-im-internet.de/hgb/__264.html
+    license: free-access
+    licenseUrl: https://www.gesetze-im-internet.de/hgb/__264.html
     usage: cited
 ---
 
 ## Why this matters
 
-Reconciliation means making sure that two sets of records agree, usually the balances of two accounts. Mistakes, missing entries and timing gaps creep into any set of books. Reconciling regularly finds them early, before they end up in the financial statements. It also helps to discourage fraud, because unexplained differences stand out.
+Reconciliation means checking that two sets of records agree, usually the balances of two accounts. Mistakes, missing entries and timing gaps creep into any set of books. Reconciling regularly finds them early, before they reach the financial statements, and unexplained differences also stand out if someone tries to hide a theft. Closing a period is the routine that brings all of this together. This unit uses Germany and the EU as the legal frame.
 
 ## Bank reconciliation, step by step
 
 The most common reconciliation compares the bank account in your books with the bank statement.
 
-1. Take the closing balance on the bank statement and the balance of the bank account in the ledger for the same date.
+1. Take the closing balance on the statement and the ledger balance of the bank account for the same date.
 2. Tick off every ledger entry that also appears on the statement.
 3. List what is left on each side. These are the **reconciling items**.
-4. Decide for each item whether it is a **timing difference** or an **error or missing entry**.
+4. Decide for each item: **timing difference** or **error or missing entry**.
 5. Correct what is wrong in your books; leave genuine timing differences listed until they clear.
-6. Confirm that the adjusted balances agree, and keep the finished reconciliation as evidence.
+6. Confirm that both adjusted balances agree and keep the reconciliation as evidence.
 
-Typical timing differences are **outstanding items**: a payment you have posted that the bank has not yet processed, or a deposit you recorded that has not yet reached the statement. They need no correction, because they clear on their own. Typical items that need a booking are bank charges or interest that appear on the statement but not yet in your books.
+An open textbook (OpenStax, US) lists the usual items and the side they adjust. On the bank side: deposits in transit are added and outstanding payments are deducted. On the book side: bank fees and returned payments are deducted, and interest or amounts the bank collected for you are added. An error is corrected on the side that made it. With transfers instead of cheques, the typical timing item is a payment you have posted that the bank has not yet debited.
 
-## Accruals and deferrals
+## Accrual principle and prepaid items
 
-Accrual accounting recognises revenue and expenses when they are earned or incurred, not necessarily when cash moves. At period end, two kinds of adjustment fix the timing:
+German commercial law requires expenses and income of the financial year to be recognised regardless of when the money moves (§ 252 (1) no. 5 HGB). Two period-end adjustments follow. Money paid before the year-end that is an expense for a specific time after it goes on the asset side as an **aktiver Rechnungsabgrenzungsposten** (§ 250 (1) HGB). Money received before the year-end that is income for a specific time after it goes on the liability side as a **passiver Rechnungsabgrenzungsposten** (§ 250 (2)).
 
-- **Accrual**: the service has been received (or delivered), but nothing has been paid (or invoiced) yet. Example: December electricity is used but billed in January. You record the expense now.
-- **Deferral**: cash has moved, but the benefit belongs to a later period. Example: a rent paid in advance for next year is not an expense of this year. In German bookkeeping such items are called Rechnungsabgrenzungsposten.
+## Closing is a routine
 
-Both make sure the expense or revenue lands in the period it belongs to.
-
-## The closing checklist idea
-
-Closing a period is a list of repeatable steps: post all invoices and payments, reconcile bank and other accounts, post accruals, deferrals and depreciation, review the trial balance, and then lock the period. A written checklist makes sure nothing is forgotten and shows who did what. Rules for the annual financial statements differ by country; for Germany the Jahresabschluss is governed by commercial law (HGB), which your company's accountants apply.
+Closing a period is a list of repeatable steps: post all invoices and payments, reconcile bank and other accounts, post accruals, deferrals and depreciation, review the trial balance and lock the period. A written checklist shows who did what. For a corporation, § 264 (1) HGB requires the annual accounts to be prepared in the first three months after the year-end; small companies may take up to six months if that matches proper business practice.
 
 ## Worked example
 
-Illustration only; the amounts are invented. At month end the bank statement shows 9,700 and the bank account in the ledger shows 9,400. Two items explain the gap: a supplier payment of 500 was posted in the books but has not yet left the bank (outstanding), and bank charges of 200 appear on the statement but not yet in the books.
+Illustration only; the amounts are invented. The statement shows 9,700 and the ledger 9,400. A supplier payment of 500 is posted but not yet debited by the bank, and bank charges of 200 are on the statement but not in the books.
 
 | Statement side | Amount |
 |---|---|
 | Statement balance | 9,700 |
-| Less: outstanding supplier payment (clears later) | -500 |
-| Adjusted bank balance | 9,200 |
+| Less: payment not yet debited | -500 |
+| Adjusted | 9,200 |
 
 | Ledger side | Amount |
 |---|---|
 | Ledger balance | 9,400 |
-| Less: bank charges not yet booked | -200 |
-| Adjusted ledger balance | 9,200 |
+| Less: bank charges not booked | -200 |
+| Adjusted | 9,200 |
 
-Both sides show 9,200, so the reconciliation is complete. The outstanding payment needs no entry; the bank charges are booked (debit bank charges expense 200, credit bank 200). If the two sides had still differed, the remaining difference would be investigated, never ignored.
+Both sides show 9,200. The payment needs no entry; book the charges: debit bank charges 200, credit bank 200.
+
+Prepaid example: an insurance premium of 1,200 for 12 months is paid on 1 October. At 31 December, 3 of the 12 months have passed, so 300 is expense of this year and 900 belongs to next year: debit prepaid expense (aktiver Rechnungsabgrenzungsposten) 900, credit insurance expense 900.
 
 ## Key takeaways
 
-- Reconciliation checks that two sets of records agree and finds errors early.
-- In a bank reconciliation, sort differences into timing differences and errors or missing entries.
-- Accruals record what is owed or earned but not yet settled; deferrals move cash already paid or received to the period it belongs to.
-- A closing checklist makes period-end work repeatable and traceable.
+- Reconciliation checks that two records agree and finds errors early.
+- Sort bank differences into timing differences and errors or missing entries.
+- Expenses and income belong to the year they relate to, not the year of payment (§ 252 (1) no. 5 HGB).
+- Prepaid items and income received in advance become Rechnungsabgrenzungsposten (§ 250 HGB).
 - Never leave an unexplained difference unexamined.

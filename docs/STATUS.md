@@ -1,5 +1,11 @@
 # Status
 
+## 2026-12-31 (quality agent, Thu evening) — reconciliation-closing
+
+- Ledger row 47 done: units (en/de, three levels) rewritten on HGB §§ 249, 250, 252, 253 and 264, HGB § 238 (carried over), EStG § 7 and the OpenStax bank-reconciliation page. Worked examples: bank reconciliation, prepaid insurance, first-year depreciation with monthly pro-rating, control-account difference, multi-item reconciliation, root-cause counting, impairment, reversing entry. 18 items (6 per level) rewritten as scenarios or calculations (0 warnings). 4 new resources, 4 existing resources tagged, knowledge note `docs/knowledge/reconciliation-closing.md`, human-review row (risk high).
+- Not verified: HGB § 253 (stored copy of Dec 2025), later amendments to EStG § 7 (2), German practice for accrued liability versus provision, GoBD rules on closing, any video, any paper (none found).
+- Counts: 14 roles, 130 competencies, 728 units, 1595 items, 1235 resources. Validator: 0 errors, warnings none for reconciliation-closing.
+
 ## 2026-12-31 (quality agent, Thu evening) — accounts-receivable
 
 - Ledger row 46 done: units (en/de, three levels) rewritten on BGB §§ 271a, 286, 288 and 199, the IHK Braunschweig limitation guide, ZPO § 688, UStG §§ 14 and 17, HGB §§ 252 and 253, the Commission page on the Late Payment Directive (with the directive text from the UK National Archives copy, EUR-Lex returned empty pages), the IHK München receivables guide and a CC BY open-textbook page on allowance methods. Worked examples: due-date counting, entries with VAT, credit note after a short delivery, default interest plus the 40 euro lump sum, limitation date, DSO gross versus net, cost of a longer payment term, aging allowance, VAT correction, credit-limit decision. 19 items (6 foundation, 7 practitioner, 6 advanced; 1 multi-select) rewritten as scenarios or calculations (0 warnings). 9 new resources, 4 existing resources tagged, knowledge note `docs/knowledge/accounts-receivable.md`, human-review row (risk high).
