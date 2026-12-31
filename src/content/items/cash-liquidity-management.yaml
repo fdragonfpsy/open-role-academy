@@ -1,290 +1,386 @@
 competency: cash-liquidity-management
 items:
-  - id: clm-f-profit-cash
-    level: foundation
-    difficulty: 900
-    type: single
-    stem:
-      en: "Why can a profitable company still run short of cash?"
-      de: "Warum kann ein profitables Unternehmen trotzdem knapp bei Kasse sein?"
-    options:
-      - en: "Profit is recorded when earned, but cash arrives and leaves at different times"
-        de: "Der Gewinn wird erfasst, wenn er entsteht, Geld fließt aber zu anderen Zeitpunkten"
-        correct: true
-      - en: "Profit already equals cash received, but the company spends the profit on assets before year end"
-        de: "Der Gewinn entspricht bereits dem Zahlungseingang, aber das Unternehmen gibt ihn vor Jahresende für Anlagen aus"
-        correct: false
-      - en: "Profitable companies never pay suppliers"
-        de: "Profitable Unternehmen zahlen nie Lieferanten"
-        correct: false
-      - en: "Cash only changes at year end"
-        de: "Cash ändert sich nur zum Jahresende"
-        correct: false
-    explanation:
-      en: "Revenue is recorded when earned, but customers pay later, and expenses are paid on their own schedule. A company can have profit and still not be able to meet payments on time."
-      de: "Erträge werden erfasst, wenn sie entstehen, die Kundschaft zahlt aber später, und Aufwendungen werden nach eigenem Zeitplan bezahlt. Ein Unternehmen kann Gewinn haben und trotzdem Zahlungen nicht pünktlich leisten."
-    source: https://en.wikipedia.org/wiki/Working_capital
-  - id: clm-f-inflow
-    level: foundation
-    difficulty: 950
-    type: single
-    stem:
-      en: "Which of these is a cash outflow?"
-      de: "Welche dieser Positionen ist eine Auszahlung?"
-    options:
-      - en: "Paying salaries"
-        de: "Gehälter zahlen"
-        correct: true
-      - en: "A customer paying an invoice"
-        de: "Eine Kundenzahlung auf eine Rechnung"
-        correct: false
-      - en: "Interest received on a deposit"
-        de: "Erhaltene Zinsen auf eine Einlage"
-        correct: false
-      - en: "Receiving a loan payout"
-        de: "Eine Kreditauszahlung erhalten"
-        correct: false
-    explanation:
-      en: "Money leaving the company, such as salaries, supplier payments, rent or taxes, is an outflow. The other options are money coming in."
-      de: "Geld, das das Unternehmen verlässt, etwa Gehälter, Lieferantenzahlungen, Miete oder Steuern, ist eine Auszahlung. Die anderen Optionen sind Geldeingänge."
-    source: https://en.wikipedia.org/wiki/Cash_flow
-  - id: clm-f-position
-    level: foundation
-    difficulty: 1000
-    type: single
-    stem:
-      en: "How is a simple daily cash position built?"
-      de: "Wie entsteht eine einfache tägliche Liquiditätsposition?"
-    options:
-      - en: "Start from bank balances, add expected inflows and subtract payments that are certain"
-        de: "Von den Kontoständen ausgehen, erwartete Eingänge addieren und sichere Zahlungen abziehen"
-        correct: true
-      - en: "Take last year's profit and divide by 365 to get an average daily amount of available cash"
-        de: "Den Vorjahresgewinn nehmen und durch 365 teilen, um einen durchschnittlichen verfügbaren Tagesbetrag zu erhalten"
-        correct: false
-      - en: "Count only the invoices sent this month"
-        de: "Nur die in diesem Monat gestellten Rechnungen zählen"
-        correct: false
-      - en: "Use the balance sheet total"
-        de: "Die Bilanzsumme verwenden"
-        correct: false
-    explanation:
-      en: "A cash position starts from today's bank balances and adjusts for known coming inflows and outflows. Profit or balance sheet totals say nothing about daily liquidity."
-      de: "Die Liquiditätsposition beginnt mit den heutigen Kontoständen und berücksichtigt bekannte kommende Ein- und Auszahlungen. Gewinn oder Bilanzsumme sagen nichts über die tägliche Liquidität aus."
-    source: https://en.wikipedia.org/wiki/Cash_management
-  - id: clm-f-reconcile
-    level: foundation
-    difficulty: 1050
-    type: single
-    stem:
-      en: "The bank balance is lower than the balance in your records. What is a sensible first step?"
-      de: "Der Kontostand der Bank liegt unter dem Stand in deinen Aufzeichnungen. Was ist ein sinnvoller erster Schritt?"
-    options:
-      - en: "Reconcile the bank statement with your records to find the differences"
-        de: "Kontoauszug und Aufzeichnungen abgleichen, um die Differenzen zu finden"
-        correct: true
-      - en: "Ignore the difference and keep using your own records, as they are usually more current"
-        de: "Die Differenz ignorieren und mit den eigenen Aufzeichnungen weiterarbeiten, da sie meist aktueller sind"
-        correct: false
-      - en: "Pay all open invoices at once"
-        de: "Alle offenen Rechnungen sofort bezahlen"
-        correct: false
-      - en: "Close the account"
-        de: "Das Konto schließen"
-        correct: false
-    explanation:
-      en: "Differences often come from timing, such as payments issued but not yet booked by the bank. A reconciliation explains them and shows whether either side has an error."
-      de: "Differenzen entstehen oft durch Zeitunterschiede, etwa ausgelöste, aber von der Bank noch nicht gebuchte Zahlungen. Ein Abgleich erklärt sie und zeigt, ob eine Seite einen Fehler enthält."
-    source: https://en.wikipedia.org/wiki/Bank_reconciliation
-  - id: clm-p-rolling
-    level: practitioner
-    difficulty: 1150
-    type: single
-    stem:
-      en: "What does a rolling weekly liquidity plan mean?"
-      de: "Was bedeutet ein rollierender wöchentlicher Liquiditätsplan?"
-    options:
-      - en: "The plan is updated regularly: the past week is replaced by actuals and a new week is added"
-        de: "Der Plan wird regelmäßig fortgeschrieben: Die vergangene Woche wird durch Ist-Werte ersetzt und eine neue Woche ergänzt"
-        correct: true
-      - en: "The plan is made once for the full year and kept unchanged so results can be compared against it"
-        de: "Der Plan wird einmal für das ganze Jahr erstellt und unverändert gelassen, damit Ergebnisse daran gemessen werden können"
-        correct: false
-      - en: "The plan only covers the past"
-        de: "Der Plan betrifft nur die Vergangenheit"
-        correct: false
-      - en: "The plan lists only profits"
-        de: "Der Plan enthält nur Gewinne"
-        correct: false
-    explanation:
-      en: "A liquidity plan is a typical rolling plan: it is continuously updated and adjusted as actuals become known."
-      de: "Ein Liquiditätsplan ist ein typischer rollierender Plan: Er wird fortlaufend aktualisiert und angepasst, sobald Ist-Werte vorliegen."
-    source: https://en.wikipedia.org/wiki/Cash_flow
-  - id: clm-p-wc
-    level: practitioner
-    difficulty: 1220
-    type: single
-    stem:
-      en: "Which formula describes working capital?"
-      de: "Welche Formel beschreibt das Working Capital?"
-    options:
-      - en: "Current assets minus current liabilities"
-        de: "Umlaufvermögen minus kurzfristige Verbindlichkeiten"
-        correct: true
-      - en: "Cash on hand minus the loans due this year, ignoring receivables and inventory"
-        de: "Kassenbestand minus die in diesem Jahr fälligen Kredite, ohne Forderungen und Vorräte"
-        correct: false
-      - en: "Total assets plus equity"
-        de: "Gesamtvermögen plus Eigenkapital"
-        correct: false
-      - en: "Cash plus fixed assets"
-        de: "Zahlungsmittel plus Anlagevermögen"
-        correct: false
-    explanation:
-      en: "Working capital is the difference between current assets and current liabilities. Revenue minus expenses is profit."
-      de: "Working Capital ist die Differenz zwischen Umlaufvermögen und kurzfristigen Verbindlichkeiten. Erträge minus Aufwendungen ist der Gewinn."
-    source: https://en.wikipedia.org/wiki/Working_capital
-  - id: clm-p-ccc
-    level: practitioner
-    difficulty: 1290
-    type: single
-    stem:
-      en: "Which change shortens the cash conversion cycle, all else equal?"
-      de: "Welche Änderung verkürzt den Cash Conversion Cycle, sonst gleiche Bedingungen?"
-    options:
-      - en: "Customers pay faster"
-        de: "Die Kundschaft zahlt schneller"
-        correct: true
-      - en: "Inventory is held longer"
-        de: "Die Vorräte werden länger gehalten"
-        correct: false
-      - en: "Customers receive longer payment terms"
-        de: "Die Kundschaft erhält längere Zahlungsziele"
-        correct: false
-      - en: "Suppliers are paid earlier"
-        de: "Lieferanten werden früher bezahlt"
-        correct: false
-    explanation:
-      en: "The cycle is inventory days plus receivables days minus payables days. Faster customer payment cuts receivables days. The other options lengthen the cycle."
-      de: "Der Zyklus ergibt sich aus Vorratstagen plus Forderungstagen minus Verbindlichkeitstagen. Schnellere Kundenzahlung senkt die Forderungstage. Die anderen Optionen verlängern den Zyklus."
-    source: https://en.wikipedia.org/wiki/Cash_conversion_cycle
-  - id: clm-p-timing
-    level: practitioner
-    difficulty: 1340
-    type: single
-    stem:
-      en: "A supplier offers a discount for payment within a short period. How should you decide whether to take it?"
-      de: "Ein Lieferant bietet für Zahlung innerhalb einer kurzen Frist einen Preisnachlass. Wie entscheidest du, ob du ihn nutzt?"
-    options:
-      - en: "Compare the saving with your financing costs and plan the payment before the discount deadline"
-        de: "Die Ersparnis mit den eigenen Finanzierungskosten vergleichen und die Zahlung vor Ablauf der Skontofrist einplanen"
-        correct: true
-      - en: "Always take it, because a discount is always a risk-free gain regardless of the current cash position"
-        de: "Immer nutzen, weil ein Skonto stets ein risikoloser Gewinn ist, unabhängig von der aktuellen Liquidität"
-        correct: false
-      - en: "Never take it"
-        de: "Nie nutzen"
-        correct: false
-      - en: "Pay after the deadline and deduct it anyway"
-        de: "Nach der Frist zahlen und trotzdem abziehen"
-        correct: false
-    explanation:
-      en: "A discount is a trade-off between earlier cash outflow and the saving. Compare with financing costs and respect the deadline."
-      de: "Ein Skonto ist ein Abwägen zwischen früherem Geldabfluss und Ersparnis. Vergleiche mit den Finanzierungskosten und halte die Frist ein."
-    source: https://de.wikipedia.org/wiki/Skonto
-  - id: clm-a-variance
-    level: advanced
-    difficulty: 1500
-    type: single
-    stem:
-      en: "Actual inflows were far below forecast. What is the most useful next step?"
-      de: "Die tatsächlichen Einzahlungen lagen weit unter der Prognose. Was ist der nützlichste nächste Schritt?"
-    options:
-      - en: "Find the causes of the variance and improve the forecast inputs"
-        de: "Die Ursachen der Abweichung finden und die Prognose-Eingangsdaten verbessern"
-        correct: true
-      - en: "Overwrite the forecast with the actuals so the variance disappears and the report looks clean"
-        de: "Die Prognose mit den Ist-Werten überschreiben, damit die Abweichung verschwindet und der Bericht sauber aussieht"
-        correct: false
-      - en: "Stop forecasting"
-        de: "Die Prognose einstellen"
-        correct: false
-      - en: "Blame the customers"
-        de: "Der Kundschaft die Schuld geben"
-        correct: false
-    explanation:
-      en: "A forecast improves when variances are traced to causes such as late payment or missing items and the inputs are corrected. A rolling plan feeds each review into the next update."
-      de: "Eine Prognose wird besser, wenn Abweichungen auf Ursachen wie verspätete Zahlungen oder fehlende Posten zurückgeführt und die Eingangsdaten korrigiert werden. Ein rollierender Plan lässt jede Auswertung in die nächste Aktualisierung einfließen."
-    source: https://de.wikipedia.org/wiki/Liquidit%C3%A4tsplan
-  - id: clm-a-levers
-    level: advanced
-    difficulty: 1550
-    type: single
-    stem:
-      en: "What is a risk of stretching supplier payments to improve cash?"
-      de: "Welches Risiko birgt es, Lieferantenzahlungen zu dehnen, um Liquidität zu verbessern?"
-    options:
-      - en: "It may strain supplier relationships and is not always sustainable"
-        de: "Es kann Lieferantenbeziehungen belasten und ist nicht immer tragfähig"
-        correct: true
-      - en: "It permanently improves profit, since the paid-later amount is booked as lower expense"
-        de: "Es verbessert dauerhaft den Gewinn, da der später gezahlte Betrag als geringerer Aufwand gebucht wird"
-        correct: false
-      - en: "It has no downside"
-        de: "Es hat keinen Nachteil"
-        correct: false
-      - en: "It shortens the due date"
-        de: "Es verkürzt das Fälligkeitsdatum"
-        correct: false
-    explanation:
-      en: "Strict collections combined with lax payments is described as not always sustainable. Later payment can also cost discounts and goodwill."
-      de: "Strenges Einfordern bei nachlässigem Zahlen wird als nicht immer tragfähig beschrieben. Spätere Zahlung kann auch Skonto und Vertrauen kosten."
-    source: https://en.wikipedia.org/wiki/Cash_conversion_cycle
-  - id: clm-a-fraud
-    level: advanced
-    difficulty: 1600
-    type: single
-    stem:
-      en: "A message supposedly from the CEO asks for an urgent payment to a new account and not to tell anyone. What do you do?"
-      de: "Eine Nachricht, angeblich von der Geschäftsführung, verlangt eine dringende Zahlung auf ein neues Konto und Geheimhaltung. Was tust du?"
-    options:
-      - en: "Do not pay; verify via a known channel and follow the dual authorisation process"
-        de: "Nicht zahlen; über einen bekannten Kanal prüfen und den Zwei-Personen-Freigabeprozess einhalten"
-        correct: true
-      - en: "Pay quickly because the CEO has the authority to override controls, and file the message afterwards"
-        de: "Schnell zahlen, weil die Geschäftsführung Kontrollen übersteuern darf, und die Nachricht danach ablegen"
-        correct: false
-      - en: "Reply to the sender to ask"
-        de: "Dem Absender antworten und nachfragen"
-        correct: false
-      - en: "Pay half to limit damage"
-        de: "Die Hälfte zahlen, um den Schaden zu begrenzen"
-        correct: false
-    explanation:
-      en: "Spoofed emails have been used to request payments in the name of senior managers. Urgency and secrecy are red flags; confirm independently and follow the approval process."
-      de: "Gefälschte E-Mails wurden genutzt, um im Namen von Führungskräften Zahlungen anzufordern. Dringlichkeit und Geheimhaltung sind Warnsignale; bestätige unabhängig und halte den Freigabeprozess ein."
-    source: https://en.wikipedia.org/wiki/Email_spoofing
-  - id: clm-a-dual
-    level: advanced
-    difficulty: 1650
-    type: single
-    stem:
-      en: "Which setup best follows segregation of duties for payments?"
-      de: "Welche Aufteilung entspricht am besten der Funktionstrennung bei Zahlungen?"
-    options:
-      - en: "One person prepares the payment and a different person releases it"
-        de: "Eine Person bereitet die Zahlung vor, eine andere gibt sie frei"
-        correct: true
-      - en: "One person prepares and releases"
-        de: "Eine Person bereitet vor und gibt frei"
-        correct: false
-      - en: "The person who changes bank details also releases payments, as they know the supplier best"
-        de: "Wer Bankdaten ändert, gibt auch Zahlungen frei, da er den Lieferanten am besten kennt"
-        correct: false
-      - en: "The payment needs no approval below any amount"
-        de: "Zahlungen brauchen unabhängig vom Betrag keine Freigabe"
-        correct: false
-    explanation:
-      en: "Segregation of duties means more than one person is needed for a task, to prevent fraud and errors. Preparing and releasing should be done by different people."
-      de: "Funktionstrennung heißt, dass für eine Aufgabe mehr als eine Person nötig ist, um Betrug und Fehler zu verhindern. Vorbereiten und Freigeben sollten verschiedene Personen übernehmen."
-    source: https://en.wikipedia.org/wiki/Separation_of_duties
+- id: clm-f-revenue
+  level: foundation
+  difficulty: 900
+  type: single
+  stem:
+    en: In March you invoice 10,000 net plus VAT; the customer pays in May. What is true on 31 March?
+    de: Im März stellst du 10.000 netto plus Umsatzsteuer in Rechnung; die Kundschaft zahlt im Mai. Was gilt am 31. März?
+  options:
+  - en: Revenue is recorded, but no cash has arrived
+    de: Der Erlös ist erfasst, aber es ist kein Geld eingegangen
+    correct: true
+  - en: Cash has arrived, but no revenue is recorded
+    de: Das Geld ist eingegangen, aber kein Erlös erfasst
+    correct: false
+  - en: Neither revenue nor cash exists until May
+    de: Weder Erlös noch Geld existiert vor Mai
+    correct: false
+  - en: Both revenue and cash are recorded in March
+    de: Erlös und Geld sind beide im März erfasst
+    correct: false
+  explanation:
+    en: Revenue follows the sale, cash follows the payment. This timing gap is why a profitable company can still run short of cash.
+    de: Der Erlös folgt dem Verkauf, das Geld folgt der Zahlung. Diese Zeitlücke ist der Grund, warum ein profitables Unternehmen trotzdem knapp bei Kasse sein kann.
+  source: https://www.ihk.de/hannover/hauptnavigation/gruendung-sicherung-nachfolge/unternehmenssicherung/liquiditaetsplanung-5281932
+- id: clm-f-vat
+  level: foundation
+  difficulty: 950
+  type: single
+  stem:
+    en: A customer pays 11,900 for a sale of 10,000 net plus 19 % VAT. How much is revenue, and what happens to the rest?
+    de: Eine Kundschaft zahlt 11.900 für einen Verkauf von 10.000 netto plus 19 % Umsatzsteuer. Wie hoch ist der Erlös, und was geschieht mit dem Rest?
+  options:
+  - en: Revenue is 10,000; the 1,900 leaves later with the VAT return
+    de: Der Erlös ist 10.000; die 1.900 gehen später mit der Umsatzsteuer-Voranmeldung ab
+    correct: true
+  - en: Revenue is 11,900; the VAT is part of the profit
+    de: Der Erlös ist 11.900; die Umsatzsteuer ist Teil des Gewinns
+    correct: false
+  - en: Revenue is 1,900; the net amount is a deposit
+    de: Der Erlös ist 1.900; der Nettobetrag ist eine Anzahlung
+    correct: false
+  - en: Revenue is 8,100; the VAT is deducted from it
+    de: Der Erlös ist 8.100; die Umsatzsteuer wird davon abgezogen
+    correct: false
+  explanation:
+    en: VAT is collected for the tax authority. The inflow is 11,900, revenue is 10,000, and 1,900 flows out again with the advance VAT return (due the tenth day after the period, § 18 UStG). Plan the outflow, or the balance is overstated.
+    de: Die Umsatzsteuer wird für das Finanzamt vereinnahmt. Die Einzahlung beträgt 11.900, der Erlös 10.000, und 1.900 fließen mit der Umsatzsteuer-Voranmeldung wieder ab (fällig am zehnten Tag nach dem Zeitraum, § 18 UStG). Plane die Auszahlung, sonst ist der Saldo zu hoch.
+  source: https://www.gesetze-im-internet.de/ustg_1980/__18.html
+- id: clm-f-illiquid
+  level: foundation
+  difficulty: 1000
+  type: single
+  stem:
+    en: According to § 17 (2) InsO, when is a debtor normally assumed to be unable to pay?
+    de: Wann wird ein Schuldner nach § 17 Abs. 2 InsO in der Regel als zahlungsunfähig angenommen?
+  options:
+  - en: When the debtor has stopped its payments
+    de: Wenn der Schuldner seine Zahlungen eingestellt hat
+    correct: true
+  - en: When the year-end profit is negative
+    de: Wenn der Jahresgewinn negativ ist
+    correct: false
+  - en: When the bank balance is lower than last month
+    de: Wenn der Kontostand niedriger ist als im Vormonat
+    correct: false
+  - en: When one customer has not paid its invoice
+    de: Wenn ein Kunde seine Rechnung nicht bezahlt hat
+    correct: false
+  explanation:
+    en: The statute defines illiquidity as being unable to meet due payment obligations and adds the rule of thumb that stopped payments indicate it. Profit and balance trends are not the test.
+    de: Das Gesetz definiert Zahlungsunfähigkeit als Unfähigkeit, fällige Zahlungspflichten zu erfüllen, und fügt die Regel hinzu, dass eingestellte Zahlungen sie anzeigen. Gewinn und Kontostandsentwicklung sind nicht der Maßstab.
+  source: https://www.gesetze-im-internet.de/inso/__17.html
+- id: clm-f-position
+  level: foundation
+  difficulty: 1000
+  type: single
+  stem:
+    en: 'Monday: balance 40,000. Certain outflows this week: 48,000. A customer payment of 15,000 is expected on Friday. What is the position after the certain outflows, before the expected inflow?'
+    de: 'Montag: Saldo 40.000. Sichere Auszahlungen diese Woche: 48.000. Eine Kundenzahlung von 15.000 wird für Freitag erwartet. Wie ist die Lage nach den sicheren Auszahlungen, vor der erwarteten Einzahlung?'
+  options:
+  - en: −8,000
+    de: −8.000
+    correct: true
+  - en: 7,000
+    de: '7.000'
+    correct: false
+  - en: 40,000
+    de: '40.000'
+    correct: false
+  - en: 15,000
+    de: '15.000'
+    correct: false
+  explanation:
+    en: 40,000 − 48,000 = −8,000. The expected inflow is not yet certain, so the plan shows the gap and the team acts before it happens. With the inflow the week would end at 7,000, which hides the shortfall in between.
+    de: 40.000 − 48.000 = −8.000. Die erwartete Einzahlung ist noch nicht sicher, also zeigt der Plan die Lücke, und das Team handelt davor. Mit der Einzahlung läge die Woche bei 7.000, was den Engpass dazwischen verdeckt.
+  source: https://www.ihk.de/hannover/hauptnavigation/gruendung-sicherung-nachfolge/unternehmenssicherung/liquiditaetsplanung-5281932
+- id: clm-f-booked
+  level: foundation
+  difficulty: 1050
+  type: single
+  stem:
+    en: The bank shows 40,000. You issued a payment of 5,000 that the bank has not debited yet. How much is really available?
+    de: Die Bank zeigt 40.000. Du hast eine Zahlung über 5.000 ausgelöst, die die Bank noch nicht belastet hat. Wie viel steht wirklich zur Verfügung?
+  options:
+  - en: 35,000
+    de: '35.000'
+    correct: true
+  - en: 40,000
+    de: '40.000'
+    correct: false
+  - en: 45,000
+    de: '45.000'
+    correct: false
+  - en: 5,000
+    de: '5.000'
+    correct: false
+  explanation:
+    en: The booked balance does not yet show the issued payment, so the available amount is 40,000 − 5,000 = 35,000. A cash position starts from the bank balance and then adjusts for payments that are certain.
+    de: Der gebuchte Saldo zeigt die ausgelöste Zahlung noch nicht, verfügbar sind also 40.000 − 5.000 = 35.000. Eine Liquiditätslage beginnt beim Banksaldo und berücksichtigt dann sichere Zahlungen.
+  source: https://www.ihk.de/hannover/hauptnavigation/gruendung-sicherung-nachfolge/unternehmenssicherung/liquiditaetsplanung-5281932
+- id: clm-p-depr
+  level: practitioner
+  difficulty: 1150
+  type: single
+  stem:
+    en: Which item does not belong in a liquidity plan?
+    de: Welcher Posten gehört nicht in einen Liquiditätsplan?
+  options:
+  - en: Depreciation of a machine
+    de: Abschreibung einer Maschine
+    correct: true
+  - en: Salaries paid on the 28th
+    de: Gehälter, die am 28. gezahlt werden
+    correct: false
+  - en: A loan repayment
+    de: Eine Darlehenstilgung
+    correct: false
+  - en: VAT paid to the tax office
+    de: An das Finanzamt gezahlte Umsatzsteuer
+    correct: false
+  explanation:
+    en: Depreciation is an expense but not a cash flow in the period, so it stays out. Salaries, repayments and VAT payments move cash on a date and must appear.
+    de: Abschreibung ist Aufwand, aber in der Periode kein Zahlungsstrom, sie bleibt also draußen. Gehälter, Tilgungen und Umsatzsteuerzahlungen bewegen an einem Tag Geld und müssen erscheinen.
+  source: https://www.ihk.de/hannover/hauptnavigation/gruendung-sicherung-nachfolge/unternehmenssicherung/liquiditaetsplanung-5281932
+- id: clm-p-lowpoint
+  level: practitioner
+  difficulty: 1300
+  type: single
+  stem:
+    en: 'Opening balance 50,000. Wednesday: payment run 28,000. Thursday: VAT 6,000. Friday morning: salaries 30,000; customer receipts of 35,000 arrive on Friday afternoon. What is the lowest balance of the week?'
+    de: 'Anfangssaldo 50.000. Mittwoch: Zahlungslauf 28.000. Donnerstag: Umsatzsteuer 6.000. Freitagvormittag: Gehälter 30.000; Kundenzahlungen von 35.000 gehen am Freitagnachmittag ein. Wie hoch ist der tiefste Saldo der Woche?'
+  options:
+  - en: −14,000
+    de: −14.000
+    correct: true
+  - en: 21,000
+    de: '21.000'
+    correct: false
+  - en: −8,000
+    de: −8.000
+    correct: false
+  - en: 16,000
+    de: '16.000'
+    correct: false
+  explanation:
+    en: 50,000 − 28,000 − 6,000 − 30,000 = −14,000 on Friday before the receipts. The closing balance of 21,000 hides this. −8,000 forgets the VAT payment. Look at the low point, because one day below zero is already a payment failure.
+    de: 50.000 − 28.000 − 6.000 − 30.000 = −14.000 am Freitag vor den Eingängen. Der Endsaldo von 21.000 verdeckt das. −8.000 vergisst die Umsatzsteuerzahlung. Schau auf den tiefsten Punkt, denn ein einziger Tag unter null ist schon ein Zahlungsausfall.
+  source: https://www.ihk.de/hannover/hauptnavigation/gruendung-sicherung-nachfolge/unternehmenssicherung/liquiditaetsplanung-5281932
+- id: clm-p-rolling
+  level: practitioner
+  difficulty: 1200
+  type: single
+  stem:
+    en: Each Friday you drop the past week from the plan, add a new week at the end and replace forecasts with actuals. What is this kind of plan called?
+    de: Jeden Freitag nimmst du die vergangene Woche aus dem Plan, fügst am Ende eine neue Woche hinzu und ersetzt Prognosen durch Ist-Werte. Wie heißt diese Planungsart?
+  options:
+  - en: A rolling plan
+    de: Eine rollierende Planung
+    correct: true
+  - en: A static annual budget
+    de: Ein starres Jahresbudget
+    correct: false
+  - en: A zero-based plan
+    de: Eine Nullbasisplanung
+    correct: false
+  - en: A post-mortem report
+    de: Ein Abschlussbericht im Nachhinein
+    correct: false
+  explanation:
+    en: A rolling plan is continuously updated and keeps a fixed horizon. The IHK Regensburg recommends weekly planning in a difficult period; the update with actuals is what makes the next forecast better.
+    de: Eine rollierende Planung wird laufend aktualisiert und behält einen festen Horizont. Die IHK Regensburg empfiehlt in schwierigen Zeiten wöchentliche Planung; die Aktualisierung mit Ist-Werten macht die nächste Prognose besser.
+  source: https://www.ihk.de/regensburg/fachthemen/finanzierung-und-krisenmanagement/krisenmanagement/liquiditaetsplanung-zur-sicherung-der-zahlungsfaehigkeit-4823068
+- id: clm-p-cycle
+  level: practitioner
+  difficulty: 1250
+  type: single
+  stem:
+    en: Inventory days 45, receivables days 40, payables days 25. What is the cash conversion cycle?
+    de: Lagertage 45, Forderungstage 40, Verbindlichkeitentage 25. Wie lang ist der Cash Conversion Cycle?
+  options:
+  - en: 60 days
+    de: 60 Tage
+    correct: true
+  - en: 110 days
+    de: 110 Tage
+    correct: false
+  - en: 30 days
+    de: 30 Tage
+    correct: false
+  - en: 10 days
+    de: 10 Tage
+    correct: false
+  explanation:
+    en: 'The cycle is inventory period plus receivables period minus payables period: 45 + 40 − 25 = 60 days. 110 forgets that payables finance part of the cycle.'
+    de: 'Der Zyklus ist Lagerdauer plus Forderungsdauer minus Verbindlichkeitsdauer: 45 + 40 − 25 = 60 Tage. 110 vergisst, dass Verbindlichkeiten einen Teil des Zyklus finanzieren.'
+  source: https://openstax.org/books/principles-finance/pages/19-1-what-is-working-capital
+- id: clm-p-freed
+  level: practitioner
+  difficulty: 1300
+  type: single
+  stem:
+    en: Annual sales are 7,300,000. You collect receivables 4 days faster. How much cash does this free?
+    de: Der Jahresumsatz beträgt 7.300.000. Du ziehst Forderungen 4 Tage schneller ein. Wie viel Geld wird dadurch frei?
+  options:
+  - en: 80,000
+    de: '80.000'
+    correct: true
+  - en: 20,000
+    de: '20.000'
+    correct: false
+  - en: 292,000
+    de: '292.000'
+    correct: false
+  - en: 800,000
+    de: '800.000'
+    correct: false
+  explanation:
+    en: One day of sales is 7,300,000 / 365 = 20,000. Four days earlier means 4 × 20,000 = 80,000 less tied up in receivables, a one-time release of cash.
+    de: Ein Tag Umsatz sind 7.300.000 / 365 = 20.000. Vier Tage früher bedeuten 4 × 20.000 = 80.000 weniger in Forderungen gebunden, eine einmalige Freisetzung von Geld.
+  source: https://openstax.org/books/principles-finance/pages/19-1-what-is-working-capital
+- id: clm-p-skonto
+  level: practitioner
+  difficulty: 1350
+  type: single
+  stem:
+    en: Terms are 2 % within 10 days, net 30. Roughly what annual rate does paying on day 10 instead of day 30 earn (simple interest)?
+    de: Die Bedingungen lauten 2 % bei Zahlung in 10 Tagen, netto 30. Welchen Jahreszins bringt grob die Zahlung am Tag 10 statt am Tag 30 (einfache Verzinsung)?
+  options:
+  - en: About 37 %
+    de: Rund 37 %
+    correct: true
+  - en: About 2 %
+    de: Rund 2 %
+    correct: false
+  - en: About 24 %
+    de: Rund 24 %
+    correct: false
+  - en: About 73 %
+    de: Rund 73 %
+    correct: false
+  explanation:
+    en: 'You pay 98 instead of 100, so 2 / 98 = 2.04 % for 20 days: 2.04 % × 365 / 20 = about 37 % a year. Compare it with your cost of financing. 73 % divides by 10 instead of 20 days.'
+    de: 'Du zahlst 98 statt 100, also 2 / 98 = 2,04 % für 20 Tage: 2,04 % × 365 / 20 = rund 37 % im Jahr. Vergleiche mit deinen Finanzierungskosten. 73 % teilt durch 10 statt 20 Tage.'
+  source: https://www.ihk.de/hannover/hauptnavigation/gruendung-sicherung-nachfolge/unternehmenssicherung/liquiditaetsplanung-5281932
+- id: clm-a-report
+  level: advanced
+  difficulty: 1500
+  type: single
+  stem:
+    en: Your plan shows a low point of −30,000 in week 3 and no agreed credit line. What do you do first?
+    de: Dein Plan zeigt in Woche 3 einen Tiefpunkt von −30.000 und keine vereinbarte Kreditlinie. Was tust du zuerst?
+  options:
+  - en: Report to management at once with the numbers and options
+    de: Der Geschäftsleitung sofort mit Zahlen und Optionen berichten
+    correct: true
+  - en: Wait for the next quarterly meeting to raise it
+    de: Bis zur nächsten Quartalsbesprechung warten, um es anzusprechen
+    correct: false
+  - en: Change the assumptions until the low point disappears
+    de: Die Annahmen ändern, bis der Tiefpunkt verschwindet
+    correct: false
+  - en: Pay suppliers early to keep relationships good
+    de: Lieferanten früh bezahlen, damit die Beziehungen gut bleiben
+    correct: false
+  explanation:
+    en: § 1 StaRUG expects the managing body to watch for developments that threaten survival, take countermeasures and report without delay to supervisory bodies. Management cannot act on a warning it has not received; adjusting assumptions hides the signal.
+    de: § 1 StaRUG erwartet, dass das Geschäftsleitungsorgan bestandsgefährdende Entwicklungen beobachtet, Gegenmaßnahmen ergreift und unverzüglich den Überwachungsorganen berichtet. Die Geschäftsleitung kann nicht auf eine Warnung reagieren, die sie nicht erhält; angepasste Annahmen verbergen das Signal.
+  source: https://www.gesetze-im-internet.de/starug/__1.html
+- id: clm-a-deadline
+  level: advanced
+  difficulty: 1550
+  type: single
+  stem:
+    en: A GmbH became illiquid on 1 March; there is no over-indebtedness. By when must the filing for insolvency be made at the latest under § 15a InsO?
+    de: Eine GmbH wurde am 1. März zahlungsunfähig; eine Überschuldung liegt nicht vor. Bis wann muss der Insolvenzantrag nach § 15a InsO spätestens gestellt werden?
+  options:
+  - en: 22 March
+    de: 22. März
+    correct: true
+  - en: 12 April
+    de: 12. April
+    correct: false
+  - en: 1 April
+    de: 1. April
+    correct: false
+  - en: 1 June
+    de: 1. Juni
+    correct: false
+  explanation:
+    en: The filing is due at the latest three weeks after illiquidity (22 March) and six weeks after over-indebtedness (12 April for a start on 1 March). The wording also requires filing without culpable delay, and late filing is punishable. Seek counsel early.
+    de: Der Antrag ist spätestens drei Wochen nach Zahlungsunfähigkeit (22. März) und sechs Wochen nach Überschuldung (12. April bei Beginn am 1. März) zu stellen. Der Wortlaut verlangt auch unverzügliches Handeln, und verspätete Antragstellung ist strafbar. Hole früh Rechtsrat ein.
+  source: https://www.gesetze-im-internet.de/inso/__15a.html
+- id: clm-a-bias
+  level: advanced
+  difficulty: 1500
+  type: single
+  stem:
+    en: 'Forecast and actual inflows over four weeks: (60, 45), (50, 52), (55, 40), (48, 50). What do they show?'
+    de: 'Prognose und Ist-Einzahlungen über vier Wochen: (60, 45), (50, 52), (55, 40), (48, 50). Was zeigen sie?'
+  options:
+  - en: Net bias of about −12 %, absolute error of about 16 %
+    de: Netto-Abweichung von rund −12 %, absoluter Fehler von rund 16 %
+    correct: true
+  - en: No bias, because two weeks are almost exact
+    de: Keine Abweichung, weil zwei Wochen fast stimmen
+    correct: false
+  - en: A pessimistic forecast, about 12 % too low
+    de: Eine pessimistische Prognose, rund 12 % zu niedrig
+    correct: false
+  - en: An absolute error of 12 %, the same as the bias
+    de: Ein absoluter Fehler von 12 %, gleich der Abweichung
+    correct: false
+  explanation:
+    en: 'Forecast 213, actual 187: net −26 / 213 = −12.2 %, forecast too high. Absolute errors 15 + 2 + 15 + 2 = 34 / 213 = 16.0 %. Bias gives the direction, absolute error the size; here weeks 1 and 3 drive both.'
+    de: 'Prognose 213, Ist 187: netto −26 / 213 = −12,2 %, Prognose zu hoch. Absolute Fehler 15 + 2 + 15 + 2 = 34 / 213 = 16,0 %. Die Abweichung gibt die Richtung, der absolute Fehler die Größe; hier treiben Woche 1 und 3 beides.'
+  source: https://www.ihk.de/regensburg/fachthemen/finanzierung-und-krisenmanagement/krisenmanagement/liquiditaetsplanung-zur-sicherung-der-zahlungsfaehigkeit-4823068
+- id: clm-a-terms
+  level: advanced
+  difficulty: 1600
+  type: single
+  stem:
+    en: A customer with 1,800,000 annual sales asks for 45 extra days to pay. Your cost of money is 4 %. What does the extra term cost per year?
+    de: Eine Kundschaft mit 1.800.000 Jahresumsatz bittet um 45 zusätzliche Zahlungstage. Deine Kapitalkosten betragen 4 %. Was kostet das Zusatzziel pro Jahr?
+  options:
+  - en: About 8,877
+    de: Rund 8.877
+    correct: true
+  - en: About 72,000
+    de: Rund 72.000
+    correct: false
+  - en: About 2,959
+    de: Rund 2.959
+    correct: false
+  - en: About 17,753
+    de: Rund 17.753
+    correct: false
+  explanation:
+    en: 45 extra days tie up 1,800,000 × 45 / 365 = about 221,918. At 4 % this costs about 8,877 a year. 2,959 is 15 days, 17,753 is double the rate, and 72,000 is a full year at 4 % of sales.
+    de: 45 zusätzliche Tage binden 1.800.000 × 45 / 365 = rund 221.918. Bei 4 % kostet das rund 8.877 im Jahr. 2.959 entsprechen 15 Tagen, 17.753 dem doppelten Satz, und 72.000 sind ein ganzes Jahr mit 4 % vom Umsatz.
+  source: https://openstax.org/books/principles-finance/pages/19-1-what-is-working-capital
+- id: clm-a-fraud
+  level: advanced
+  difficulty: 1500
+  type: single
+  stem:
+    en: An email asks for an urgent transfer of 85,000 to a new bank account and says it comes from a regular supplier. A second approver is available. What is the right control?
+    de: Eine E-Mail verlangt eine dringende Überweisung von 85.000 auf ein neues Konto und stammt angeblich von einem Stammlieferanten. Eine zweite freigebende Person ist verfügbar. Welche Kontrolle ist richtig?
+  options:
+  - en: Call a number you already hold, and release only after that check and the second approval
+    de: Unter einer bereits bekannten Nummer anrufen und erst nach dieser Prüfung und der zweiten Freigabe zahlen
+    correct: true
+  - en: Reply to the email and ask the sender to confirm the new account
+    de: Auf die E-Mail antworten und den Absender das neue Konto bestätigen lassen
+    correct: false
+  - en: Pay half now and the rest after the supplier confirms
+    de: Die Hälfte jetzt zahlen und den Rest nach Bestätigung des Lieferanten
+    correct: false
+  - en: Pay at once, because the supplier is a regular partner
+    de: Sofort zahlen, weil der Lieferant ein Stammpartner ist
+    correct: false
+  explanation:
+    en: Europol, the NCA and Ireland's NCSC describe the pattern of impersonation, changed bank details and urgency. Verify through contact details you already hold, and use a second person for high-value payments. A reply to the email goes to the fraudster.
+    de: Europol, die NCA und das irische NCSC beschreiben das Muster aus Vortäuschen, geänderten Bankdaten und Zeitdruck. Prüfe über Kontaktdaten, die du schon hast, und nimm bei hohen Beträgen eine zweite Person. Eine Antwort auf die E-Mail geht an den Betrüger.
+  source: https://www.europol.europa.eu/sites/default/files/documents/6_invoice_fraud.pdf

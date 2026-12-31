@@ -2,99 +2,109 @@
 id: cash-liquidity-management-advanced
 competency: cash-liquidity-management
 level: advanced
-title: "Cash control under pressure: forecast accuracy and variance review, working capital trade-offs, payment fraud controls, contingency planning and communication with banks and management"
+title: "Managing liquidity under pressure: management duties, forecast accuracy, working capital trade-offs, payment fraud controls and contingency"
 objectives:
-  - "Review forecast accuracy and explain variances."
-  - "Weigh working capital levers against their trade-offs."
-  - "Apply payment fraud controls: callback, dual authorisation and bank detail change checks."
-  - "Plan contingency actions when cash is tight."
-  - "Communicate the cash situation to banks and management."
+  - "Describe the monitoring and reporting duty of § 1 StaRUG and the filing deadlines of § 15a InsO."
+  - "Measure forecast bias and absolute error and act on the causes."
+  - "Cost a longer payment term and weigh it against its benefit."
+  - "Apply callback and dual-approval controls to a payment request."
+  - "Prepare a contingency decision against a minimum balance."
 minutes: 30
 resources:
+  - gesetze-starug-1
+  - gesetze-inso-17
+  - gesetze-inso-15a
   - openstax-finance-cash-management
+  - openstax-finance-working-capital
+  - europol-invoice-fraud-leaflet
+  - nca-invoice-fraud-infosheet
+  - ncsc-ie-bec-guidance
   - wikipedia-liquidity-risk
   - wikipedia-working-capital
-  - wikipedia-email-spoofing
   - wikipedia-segregation-of-duties
 status: ai-draft
 sources:
-  - title: "Liquidity risk"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Liquidity_risk
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
+  - title: "Unternehmensstabilisierungs- und -restrukturierungsgesetz (StaRUG), § 1 Krisenfrüherkennung und Krisenmanagement"
+    author: "Bundesministerium der Justiz"
+    url: https://www.gesetze-im-internet.de/starug/__1.html
+    license: free-access
+    licenseUrl: https://www.gesetze-im-internet.de/starug/__1.html
     usage: cited
-  - title: "Working capital"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Working_capital
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
+  - title: "Insolvenzordnung (InsO), § 17 Zahlungsunfähigkeit"
+    author: "Bundesministerium der Justiz"
+    url: https://www.gesetze-im-internet.de/inso/__17.html
+    license: free-access
+    licenseUrl: https://www.gesetze-im-internet.de/inso/__17.html
     usage: cited
-  - title: "Cash conversion cycle"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Cash_conversion_cycle
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
+  - title: "Insolvenzordnung (InsO), § 15a Antragspflicht bei juristischen Personen und rechtsfähigen Personengesellschaften"
+    author: "Bundesministerium der Justiz"
+    url: https://www.gesetze-im-internet.de/inso/__15a.html
+    license: free-access
+    licenseUrl: https://www.gesetze-im-internet.de/inso/__15a.html
     usage: cited
-  - title: "Email spoofing"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Email_spoofing
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
+  - title: "Principles of Finance, 19.1 What Is Working Capital?"
+    author: "OpenStax"
+    url: https://openstax.org/books/principles-finance/pages/19-1-what-is-working-capital
+    license: free-access
+    licenseUrl: https://openstax.org/books/principles-finance/pages/19-1-what-is-working-capital
     usage: cited
-  - title: "Separation of duties"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Separation_of_duties
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
+  - title: "Invoice fraud: what can you do? (leaflet)"
+    author: "Europol"
+    url: https://www.europol.europa.eu/sites/default/files/documents/6_invoice_fraud.pdf
+    license: free-access
+    licenseUrl: https://www.europol.europa.eu/sites/default/files/documents/6_invoice_fraud.pdf
     usage: cited
-  - title: "Cash management"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Cash_management
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
+  - title: "Invoice fraud infosheet"
+    author: "National Crime Agency (United Kingdom)"
+    url: https://www.nationalcrimeagency.gov.uk/who-we-are/publications/787-invoice-fraud-infosheet/file
+    license: free-access
+    licenseUrl: https://www.nationalcrimeagency.gov.uk/who-we-are/publications/787-invoice-fraud-infosheet/file
     usage: cited
-  - title: "Liquiditätsplan"
-    author: Wikipedia contributors
-    url: https://de.wikipedia.org/wiki/Liquidit%C3%A4tsplan
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/deed.de
+  - title: "Business email compromise and payment fraud: guidance"
+    author: "National Cyber Security Centre (Ireland), 25 July 2025"
+    url: https://ncsc.gov.ie/pdfs/NCSC_BEC_Guidance.pdf
+    license: free-access
+    licenseUrl: https://ncsc.gov.ie/pdfs/NCSC_BEC_Guidance.pdf
+    usage: cited
+  - title: "Cash Flow Management Strategies: A Systematic Review (preprint, not peer reviewed)"
+    author: "Preprints.org, submitted 18 January 2026"
+    url: https://www.preprints.org/manuscript/202601.1365
+    license: free-access
+    licenseUrl: https://www.preprints.org/manuscript/202601.1365
     usage: cited
 ---
 
+## Why this matters
+
+At advanced level you judge how reliable the forecast is, which levers to pull, what duties management has when cash is tight, and how to protect payments. Legal frame: Germany; this is education, not legal advice. When insolvency is near, get qualified counsel.
+
+## Management duties in a liquidity squeeze
+
+Under § 1 StaRUG, the managing body of a limited-liability company must continuously watch for developments that could threaten the company's survival, take suitable countermeasures if it sees them, and report without delay to the supervisory bodies. The test for insolvency is § 17 (2) InsO: unable to meet due payment obligations, assumed when payments are stopped. For a corporation, § 15a InsO requires the filing for insolvency at the latest three weeks after illiquidity and six weeks after over-indebtedness, and a late or missing filing is a criminal offence. Finance staff do not decide this, but a liquidity plan that shows a negative low point is the early warning that must go to management at once. Other duties (for example restrictions on payments in a crisis) exist and are not covered here.
+
 ## Forecast accuracy and variance review
 
-A cash forecast is only useful if you know how wrong it tends to be. Each period, compare forecast and actual for inflows and outflows separately, and ask why they differ: a customer paid late, a payment run moved, a one-off item was missing, or a timing assumption was wrong. Record the cause and fix the input, not just the number. The aim is a better next forecast. Because a liquidity plan is rolling, each review feeds the next update.
+Compare forecast and actual for inflows and outflows separately each period and ask why they differ. Invented four weeks of inflows (forecast, actual): (60, 45), (50, 52), (55, 40), (48, 50). Total forecast 213, actual 187: net bias −26, or −12.2 %, so the forecast is too optimistic. Absolute errors 15 + 2 + 15 + 2 = 34, or 16.0 % of the forecast: the size of the miss. Bias shows direction, absolute error shows size. Record causes (a late customer, an unplanned credit note, a moved payment run) and fix the input, not only the number. A 2026 preprint (not peer reviewed) summarising 24 articles on cash flow management in small and medium-sized firms reports that most evidence rests on surveys and case studies and does not measure the effect on liquidity directly, so treat claims about forecasting methods with caution.
 
-## Working capital levers and trade-offs
+## Working capital trade-offs
 
-The levers are receivables (collect faster), inventory (hold less) and payables (pay later). The working capital source states that companies strive to shorten the working capital cycle by collecting receivables quicker or sometimes stretching payables, and also warns that minimising working capital can hurt: unforeseen demand can exceed inventories, or a cash shortfall can restrict buying inputs. The cash conversion cycle source adds that a policy of strict collections and lax payments is not always sustainable. So each lever has a cost: tighter collection can strain customer relationships, lower inventory risks stock-outs, later payment can strain supplier relationships and forgo discounts. Choose levers with the people who own those relationships.
+Levers: collect faster, hold less inventory, pay later. Each has a cost: tighter collection strains customers, lower stock risks stock-outs, later payment strains suppliers and forgoes discounts. Choose levers with the owners of those relationships. Invented example: a customer asks for 60 instead of 30 days on 2,400,000 annual sales at 5 % cost of money; the extra term costs 2,400,000 × 30 / 365 × 0.05 = about 9,863 a year.
 
 ## Payment fraud controls
 
-Spoofed emails are used to deceive companies into financial losses, including fraudulent payment requests sent in the name of a senior manager. Controls that treasury and finance teams use:
+Fraudulent payment requests in the name of a supplier follow one pattern, described by Europol, the UK National Crime Agency and Ireland's NCSC: impersonation, changed bank details, urgency. Controls: confirm requests through contact details you already hold, never those in the request; treat every change of bank details as high risk; require a second person for high-value payments; hold large payments by default; contact the bank at once after a loss.
 
-- **Callback**: confirm a request through a known channel, not the one the request came on, and record it.
-- **Bank detail change checks**: treat any change request as high risk and verify before it takes effect.
-- **Dual authorisation**: no single person can both prepare and release a payment. Segregation of duties means more than one person is needed for a task, to prevent fraud and errors.
-- **Bank-side tools**: the cash management source mentions bank systems where managers create and authorise internal logon credentials for staff who send wires; check which options your bank offers and who holds which rights.
+## Contingency and communication
 
-## Contingency when cash is tight
-
-Define in advance who decides, with which triggers, and which steps come first. Typical options: bring in receivables, move non-urgent payments to their due date, delay discretionary spending, use an agreed credit line, or talk to the bank. Remember that liquidity risk compounds other risks: if a counterparty that owes you a payment defaults, you may have to raise cash elsewhere to make your own. Do not stretch suppliers silently; agree changes openly.
-
-## Communication with banks and management
-
-Tell management early, in short form: current position, the lowest expected balance in the plan, what drives the risk, the options and a recommendation. Tell banks before you need them, with a credible plan. Keep numbers consistent with the books and the plan, and say what is forecast and what is actual.
+Agree before cash is tight who decides, with which triggers and which steps first: collect receivables, move non-urgent payments to their due date, delay discretionary spending, use an agreed credit line, talk to the bank. Tell management early and briefly: current position, lowest expected balance, drivers, options, recommendation. Tell banks before you need them, with a credible plan and numbers that match the books.
 
 ## Worked example
 
-Illustration only; all amounts are invented. Forecast inflows for the week were 60,000; actual inflows were 45,000. Review: one customer paying 12,000 settled four days later and 3,000 was a credit note nobody had planned. Action: add a "customer announces delay" check to the weekly call, include open credit notes in the forecast, and prepare options in case the low point of next week falls below the agreed minimum balance.
+Invented. Minimum balance policy 20,000. The plan shows a low point of 12,000 on Thursday of week 3. Shortfall against policy 8,000. Options: ask the customer who owes 15,000 to pay 3 days earlier, move a supplier payment of 9,000 from Monday to its due date on Friday, or draw 8,000 on the agreed line. The plan goes to management with the recommendation to do the first two and keep the line as backup.
 
 ## Key takeaways
 
-- Review forecast versus actual by cause, and improve the inputs.
-- Every working capital lever has a cost; weigh it with the owners of the relationships.
-- Callback, bank detail change checks and dual authorisation reduce payment fraud.
-- Agree contingency steps and decision rights before cash is tight.
-- Inform management and banks early, with numbers that match the books.
+- A negative low point is an early warning that goes to management; § 1 StaRUG, § 17 and § 15a InsO set the frame.
+- Measure bias and absolute error of the forecast; fix causes.
+- Each working capital lever has a cost.
+- Callback, bank-detail checks and a second approver reduce payment fraud.
