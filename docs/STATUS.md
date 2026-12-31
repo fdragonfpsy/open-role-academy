@@ -1,5 +1,11 @@
 # Status
 
+## 2026-12-31 (quality agent, Thu evening) — accounts-receivable
+
+- Ledger row 46 done: units (en/de, three levels) rewritten on BGB §§ 271a, 286, 288 and 199, the IHK Braunschweig limitation guide, ZPO § 688, UStG §§ 14 and 17, HGB §§ 252 and 253, the Commission page on the Late Payment Directive (with the directive text from the UK National Archives copy, EUR-Lex returned empty pages), the IHK München receivables guide and a CC BY open-textbook page on allowance methods. Worked examples: due-date counting, entries with VAT, credit note after a short delivery, default interest plus the 40 euro lump sum, limitation date, DSO gross versus net, cost of a longer payment term, aging allowance, VAT correction, credit-limit decision. 19 items (6 foundation, 7 practitioner, 6 advanced; 1 multi-select) rewritten as scenarios or calculations (0 warnings). 9 new resources, 4 existing resources tagged, knowledge note `docs/knowledge/accounts-receivable.md`, human-review row (risk high).
+- Not verified: § 195, §§ 204 and 212 BGB on the official site, Directive Art. 3 and 6 on EUR-Lex, current status of the Late Payment Regulation (stored page of Nov 2026 shows ongoing), group allowances under HGB, when a claim is uncollectible for § 17 UStG, any receivables video (none suitable found), any open-access paper (none usable found).
+- Counts: 14 roles, 130 competencies, 728 units, 1589 items, 1231 resources. Validator: 0 errors, 10 warnings (none for accounts-receivable).
+
 ## 2026-12-30 (quality agent, Wed evening) — accounts-payable
 
 - Ledger row 45 done: units (en/de, three levels) rewritten on UStG § 14, BGB §§ 286 and 288, Microsoft Learn on three-way matching, Europol, NCA and NCSC Ireland on invoice fraud, the Washington State Auditor and Journal of Accountancy on segregation of duties and vendor controls, the ACFE 2026 report and an IHK Köln e-invoice summary. Worked examples: default interest and lump sum, matching with a quantity gap, Skonto annualised, call-back verification. 18 items (6 per level) rewritten as scenarios or calculations (0 warnings). 10 new resources, knowledge note `docs/knowledge/accounts-payable.md`, human-review row (risk high).
