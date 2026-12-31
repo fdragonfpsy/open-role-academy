@@ -4,88 +4,78 @@ competency: accounts-receivable
 level: foundation
 title: "Debitorenbuchhaltung Grundlagen: Order-to-Cash, korrekte Rechnung, Zahlungsbedingungen, offene Posten und Zahlungseingänge buchen"
 objectives:
-  - "Den Order-to-Cash-Ablauf beschreiben und sagen, wo die Debitorenbuchhaltung ansetzt."
-  - "Prüfen, ob eine Rechnung vor dem Versand korrekt ist."
-  - "Zahlungsbedingungen und Fälligkeit erklären."
-  - "Eine Offene-Posten-Liste lesen."
-  - "Eine Kundenrechnung und ihren Zahlungseingang als einfache Buchungssätze erfassen."
+  - "Den Order-to-Cash-Ablauf beschreiben und sagen, wo die Debitorenbuchhaltung steht."
+  - "Die wichtigsten Pflichtangaben einer deutschen Rechnung (§ 14 UStG) nennen und eine Rechnung vor dem Versand prüfen."
+  - "Die Fälligkeit aus Rechnungsdatum und Zahlungsziel berechnen und die Grenze für lange Ziele (§ 271a BGB) nennen."
+  - "Eine OP-Liste lesen."
+  - "Eine Kundenrechnung und ihre Bezahlung als Buchungssätze erfassen."
 minutes: 25
 resources:
+  - gesetze-ustg-14
+  - gesetze-bgb-271a
   - wikipedia-accounts-receivable
   - wikipedia-invoice
   - wikipedia-de-debitorenbuchhaltung
   - wikipedia-de-rechnung
 status: ai-draft
 sources:
-  - title: "Accounts receivable"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Accounts_receivable
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
+  - title: "Umsatzsteuergesetz (UStG), § 14 Ausstellung von Rechnungen"
+    author: "Bundesministerium der Justiz"
+    url: https://www.gesetze-im-internet.de/ustg_1980/__14.html
+    license: free-access
+    licenseUrl: https://www.gesetze-im-internet.de/ustg_1980/__14.html
     usage: cited
-  - title: "Invoice"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Invoice
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
-    usage: cited
-  - title: "Debitorenbuchhaltung"
-    author: Wikipedia contributors
-    url: https://de.wikipedia.org/wiki/Debitorenbuchhaltung
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/deed.de
-    usage: cited
-  - title: "Rechnung"
-    author: Wikipedia contributors
-    url: https://de.wikipedia.org/wiki/Rechnung
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/deed.de
+  - title: "Bürgerliches Gesetzbuch (BGB), § 271a Vereinbarungen über Zahlungs-, Überprüfungs- oder Abnahmefristen"
+    author: "Bundesministerium der Justiz"
+    url: https://www.gesetze-im-internet.de/bgb/__271a.html
+    license: free-access
+    licenseUrl: https://www.gesetze-im-internet.de/bgb/__271a.html
     usage: cited
 ---
 
 ## Warum das wichtig ist
 
-Forderungen aus Lieferungen und Leistungen (Debitoren) sind Geld, das Kundinnen und Kunden deinem Unternehmen für bereits gelieferte Waren oder erbrachte Leistungen schulden; sie stehen als Vermögenswert in der Bilanz. Verkaufen ist nur die halbe Arbeit: Solange das Geld nicht eingegangen ist, hilft der Verkauf der Liquidität nicht. Die Debitorenbuchhaltung sorgt dafür, dass Rechnungen korrekt sind, Zahlungen zeitnah gebucht werden und nichts unbemerkt offen bleibt.
+Forderungen aus Lieferungen und Leistungen (Debitoren) sind Geld, das Kundschaft deinem Unternehmen für bereits auf Rechnung gelieferte Waren oder Leistungen schuldet. Sie stehen als Vermögenswert in der Bilanz, sind aber kein Bargeld: Erst wenn das Geld eingeht, hilft der Verkauf der Liquidität. Die Debitorenbuchhaltung sorgt dafür, dass Rechnungen stimmen, Zahlungen zügig gebucht werden und nichts offen bleibt, ohne dass es jemand bemerkt. Diese Einheit nimmt Deutschland und die EU als rechtlichen Rahmen; in anderen Ländern gilt anderes.
 
-## Der Ablauf von der Bestellung bis zum Geldeingang
+## Der Order-to-Cash-Ablauf
 
-Ein typischer Verkauf läuft so: Die Kundschaft bestellt, Ware oder Leistung wird geliefert, eine Rechnung wird gestellt, der Kunde zahlt, die Zahlung wird gebucht und der Rechnung zugeordnet. Das nennt man oft **Order-to-Cash**. In einem ERP- oder Buchhaltungssystem hat jeder Kunde einen **Debitorenstammsatz** mit Name, Anschrift, Rechnungsdaten und Zahlungsbedingungen. Falsche Stammdaten führen zu falschen Rechnungen, halte sie also aktuell.
+Ein typischer Verkauf läuft so: Die Kundschaft bestellt, Ware oder Leistung wird geliefert, die Rechnung wird gestellt, die Kundschaft zahlt, und die Zahlung wird gebucht und der Rechnung zugeordnet. Das nennt man oft **Order-to-Cash**. Jede Kundschaft hat einen **Debitorenstammsatz** mit Name, Adresse, Rechnungsdaten und Zahlungsbedingungen. Falsche Stammdaten führen zu falschen Rechnungen, deshalb pflegst du sie sorgfältig.
 
 ## Eine korrekte Rechnung stellen
 
-Eine Rechnung ist ein Handelsdokument des Verkäufers an den Käufer. Sie führt Waren oder Leistungen auf, üblicherweise mit Mengen, Preisen und Verkaufsbedingungen. Eine korrekte Rechnung ist die beste Grundlage für pünktliche Zahlung: Findet die Kundschaft einen Fehler, verzögert sich die Zahlung in der Regel, bis er behoben ist. Prüfe vor dem Versand, ob Kunde, Anschrift, Beschreibung, Beträge und Zahlungsbedingungen zu Auftrag oder Vertrag passen. Viele Länder verlangen bestimmte Angaben auf Rechnungen, zum Beispiel zur Umsatzsteuer; diese unterscheiden sich je Land. Prüfe die Regeln deines Landes und die Vorgaben deines Unternehmens.
+Eine korrekte Rechnung ist der beste Weg zur pünktlichen Zahlung, denn wer einen Fehler findet, wartet meist auf eine korrigierte Rechnung. In Deutschland definiert § 14 UStG die Rechnung als jedes Dokument, mit dem über eine Leistung abgerechnet wird, und die **E-Rechnung** als Rechnung in einem strukturierten elektronischen Format, das automatisch weiterverarbeitet werden kann; ein einfaches PDF oder eine Papierrechnung ist eine „sonstige Rechnung“. Bei Leistungen an andere Unternehmen muss die Rechnung innerhalb von sechs Monaten ausgestellt werden. § 14 Abs. 4 nennt zehn Pflichtangaben. Die wichtigsten: Name und Anschrift beider Seiten, Steuernummer oder USt-IdNr. des Leistenden, Ausstellungsdatum, eine einmalige fortlaufende Nummer, Menge und Art der Lieferung oder Umfang der Leistung, Zeitpunkt der Leistung, das Entgelt nach Steuersätzen und der Steuerbetrag oder ein Hinweis auf eine Steuerbefreiung. Zu den Übergangsfristen der E-Rechnungspflicht siehe die Einheit zur Steuer.
 
-## Zahlungsbedingungen und offene Posten
+## Zahlungsbedingungen, Fälligkeit und offene Posten
 
-**Zahlungsbedingungen** legen fest, wann und wie die Kundschaft zahlen soll, zum Beispiel eine bestimmte Anzahl Tage nach Rechnungsdatum. Das daraus folgende **Fälligkeitsdatum** steuert alle weiteren Schritte. Ein **offener Posten** ist eine Rechnung, die noch nicht vollständig bezahlt ist. Die **Offene-Posten-Liste** zeigt alle offenen Posten je Kunde mit Rechnungsnummer, Betrag und Fälligkeit. Sie regelmäßig zu prüfen, ist die Kernroutine der Debitorenbuchhaltung.
+**Zahlungsbedingungen** legen fest, wann und wie die Kundschaft zahlt, zum Beispiel „30 Tage netto“. Die **Fälligkeit** ist Rechnungsdatum plus Zahlungsziel und bestimmt alles Weitere. Beliebig lang dürfen Ziele nicht sein: Nach § 271a BGB ist zwischen Unternehmen eine Frist von mehr als 60 Tagen nach Empfang der Leistung nur wirksam, wenn sie ausdrücklich vereinbart wurde und die Verkäuferseite nicht grob benachteiligt. Ein **offener Posten** ist eine noch nicht vollständig bezahlte Rechnung; die **OP-Liste** zeigt sie je Kundschaft mit Nummer, Betrag und Fälligkeit. Sie regelmäßig durchzugehen, ist die Kernroutine der Debitorenbuchhaltung.
 
 ## Zahlungseingänge buchen
 
-Geht Geld ein, buchst du es auf das Bankkonto und gleichst die passende Forderung aus, sodass der Posten aus der Offene-Posten-Liste verschwindet. Nutze Rechnungsnummer oder Verwendungszweck, um den richtigen Posten zu finden. Kannst du eine Zahlung nicht zuordnen, rate nicht, sondern lege sie zur Klärung zurück.
+Geht Geld ein, buchst du es auf das Bankkonto und gleichst die passende Forderung aus. Die Rechnungsnummer oder der Verwendungszweck führt dich zum richtigen Posten. Lässt sich eine Zahlung nicht zuordnen, rätst du nicht, sondern stellst sie auf ein Klärungskonto.
 
-## Beispiel
+## Rechenbeispiel
 
-Nur zur Veranschaulichung; die Beträge sind erfunden. Ein Unternehmen stellt einer Kundin eine Leistung in Rechnung: netto 1.000, Umsatzsteuer 190 (ein für das Beispiel gewählter Satz; nutze im echten Fall den richtigen), brutto 1.190. Buchung der Rechnung:
+Nur zur Veranschaulichung, die Beträge sind erfunden. Ein Unternehmen berechnet am 10. März eine Dienstleistung: netto 1.000, Umsatzsteuer 190 (19 %, der Regelsatz; siehe Einheit zur Steuer), brutto 1.190, Zahlungsziel 30 Tage netto. Fällig ist die Rechnung am 9. April.
 
 | Konto | Soll | Haben |
 |---|---|---|
-| Forderungen aus Lieferungen und Leistungen (Kunde) | 1.190 | |
-| Umsatzerlöse | | 1.000 |
-| Umsatzsteuer (Verbindlichkeit ggü. Finanzamt) | | 190 |
+| Forderungen (Kundschaft) | 1.190 | |
+| Erlöse aus Dienstleistungen | | 1.000 |
+| Umsatzsteuer | | 190 |
 
-Wenn die Kundin auf das Bankkonto zahlt:
+Am 9. April zahlt die Kundschaft 1.190 auf das Bankkonto:
 
 | Konto | Soll | Haben |
 |---|---|---|
 | Bank | 1.190 | |
-| Forderungen aus Lieferungen und Leistungen (Kunde) | | 1.190 |
+| Forderungen (Kundschaft) | | 1.190 |
 
-Die Forderung ist ausgeglichen, der offene Posten geschlossen. Die Behandlung der Umsatzsteuer hängt vom Land und vom steuerlichen Status des Unternehmens ab.
+Die Forderung ist ausgeglichen, der offene Posten verschwindet. Die 190 Umsatzsteuer gehören dem Finanzamt; sie waren nie Erlös.
 
 ## Das Wichtigste in Kürze
 
-- Forderungen sind Geld, das Kundschaft dir schuldet; sie sind ein Vermögenswert in der Bilanz.
-- Der Ablauf: Bestellung, Lieferung, Rechnung, Zahlung, Buchung und Zuordnung.
-- Eine korrekte Rechnung mit klaren Zahlungsbedingungen ist die beste Basis für pünktliche Zahlung.
-- Die Offene-Posten-Liste zeigt, was unbezahlt ist und wann es fällig ist; prüfe sie regelmäßig.
-- Buche Zahlungen auf die richtige Rechnung; unklare Zahlungen werden geklärt, nicht geraten.
+- Forderungen sind Geld, das Kundschaft dir schuldet; sie sind Vermögen, aber kein Bargeld.
+- Ablauf: Bestellung, Lieferung, Rechnung, Zahlung, Buchung und Zuordnung.
+- Eine vollständige, korrekte Rechnung (in Deutschland § 14 UStG) ist die beste Grundlage für pünktliche Zahlung.
+- Fälligkeit = Rechnungsdatum plus Zahlungsziel; sehr lange Ziele brauchen eine ausdrückliche Vereinbarung (§ 271a BGB).
+- Zahlungen werden der richtigen Rechnung zugeordnet; unklare Zahlungen werden geklärt, nicht geraten.

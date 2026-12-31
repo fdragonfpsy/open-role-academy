@@ -1,290 +1,458 @@
 competency: accounts-receivable
 items:
-  - id: ar-f-asset
-    level: foundation
-    difficulty: 900
-    type: single
-    stem:
-      en: "What is accounts receivable?"
-      de: "Was sind Forderungen aus Lieferungen und Leistungen (Debitoren)?"
-    options:
-      - en: "Money customers owe for goods or services delivered on credit, shown as an asset"
-        de: "Geld, das Kundschaft für auf Rechnung gelieferte Waren oder Leistungen schuldet, ausgewiesen als Vermögenswert"
-        correct: true
-      - en: "Money the business owes to its suppliers for goods received, shown as a liability"
-        de: "Geld, das das Unternehmen seinen Lieferanten für erhaltene Waren schuldet, ausgewiesen als Schuld"
-        correct: false
-      - en: "Cash already received from customers"
-        de: "Bargeld, das bereits von der Kundschaft eingegangen ist"
-        correct: false
-      - en: "The company's yearly profit"
-        de: "Der Jahresgewinn des Unternehmens"
-        correct: false
-    explanation:
-      en: "Accounts receivable is money owed by customers and is an asset on the balance sheet. Money owed to suppliers is accounts payable."
-      de: "Forderungen sind Geld, das Kundschaft schuldet, und ein Vermögenswert in der Bilanz. Geld, das Lieferanten zusteht, sind Verbindlichkeiten."
-    source: https://en.wikipedia.org/wiki/Accounts_receivable
-  - id: ar-f-flow
-    level: foundation
-    difficulty: 950
-    type: single
-    stem:
-      en: "Which sequence describes the usual order-to-cash flow?"
-      de: "Welche Reihenfolge beschreibt den üblichen Order-to-Cash-Ablauf?"
-    options:
-      - en: "Order, delivery, invoice, payment, posting and matching"
-        de: "Bestellung, Lieferung, Rechnung, Zahlung, Buchung und Zuordnung"
-        correct: true
-      - en: "Payment, order, invoice, delivery"
-        de: "Zahlung, Bestellung, Rechnung, Lieferung"
-        correct: false
-      - en: "Delivery, order, invoice, payment, posting and matching"
-        de: "Lieferung, Bestellung, Rechnung, Zahlung, Buchung und Zuordnung"
-        correct: false
-      - en: "Delivery, posting, order, payment"
-        de: "Lieferung, Buchung, Bestellung, Zahlung"
-        correct: false
-    explanation:
-      en: "A sale starts with the order, is delivered, invoiced, paid, and the payment is posted and matched to the invoice."
-      de: "Ein Verkauf beginnt mit der Bestellung, wird geliefert, in Rechnung gestellt und bezahlt; die Zahlung wird gebucht und der Rechnung zugeordnet."
-    source: https://en.wikipedia.org/wiki/Accounts_receivable
-  - id: ar-f-invoice
-    level: foundation
-    difficulty: 1000
-    type: single
-    stem:
-      en: "Why should you check an invoice before sending it to the customer?"
-      de: "Warum solltest du eine Rechnung vor dem Versand an die Kundschaft prüfen?"
-    options:
-      - en: "An error usually delays payment until it is fixed"
-        de: "Ein Fehler verzögert die Zahlung in der Regel, bis er behoben ist"
-        correct: true
-      - en: "Invoices are never allowed to be corrected"
-        de: "Rechnungen dürfen nie korrigiert werden"
-        correct: false
-      - en: "Customers' banks refuse transfers whenever an invoice contains a formatting error"
-        de: "Banken der Kundschaft lehnen Überweisungen ab, sobald eine Rechnung einen Formatfehler enthält"
-        correct: false
-      - en: "The check replaces the payment terms"
-        de: "Die Prüfung ersetzt die Zahlungsbedingungen"
-        correct: false
-    explanation:
-      en: "Customers often hold back payment when an invoice contains errors. Correct customer, description, amounts and terms speed up payment. Required details differ by country."
-      de: "Kundschaft hält Zahlungen oft zurück, wenn eine Rechnung Fehler enthält. Richtige Angaben zu Kunde, Beschreibung, Beträgen und Bedingungen beschleunigen die Zahlung. Pflichtangaben unterscheiden sich je Land."
-    source: https://en.wikipedia.org/wiki/Invoice
-  - id: ar-f-openitem
-    level: foundation
-    difficulty: 1040
-    type: single
-    stem:
-      en: "What does an open items list show?"
-      de: "Was zeigt eine Offene-Posten-Liste?"
-    options:
-      - en: "Invoices that are not yet paid in full, with amounts and due dates"
-        de: "Rechnungen, die noch nicht vollständig bezahlt sind, mit Beträgen und Fälligkeiten"
-        correct: true
-      - en: "Only invoices that were paid last month, with the payment date and the bank used"
-        de: "Nur Rechnungen, die im Vormonat bezahlt wurden, mit Zahlungsdatum und genutzter Bank"
-        correct: false
-      - en: "The company's bank balance"
-        de: "Den Kontostand des Unternehmens"
-        correct: false
-      - en: "All suppliers of the company"
-        de: "Alle Lieferanten des Unternehmens"
-        correct: false
-    explanation:
-      en: "An open item is an invoice not yet fully paid. The list helps you see what is unpaid and when it is due."
-      de: "Ein offener Posten ist eine noch nicht vollständig bezahlte Rechnung. Die Liste zeigt, was unbezahlt ist und wann es fällig wird."
-    source: https://de.wikipedia.org/wiki/Debitorenbuchhaltung
-  - id: ar-p-partial
-    level: practitioner
-    difficulty: 1150
-    type: single
-    stem:
-      en: "A customer pays only part of an invoice. What do you do?"
-      de: "Eine Kundin zahlt nur einen Teil einer Rechnung. Was tust du?"
-    options:
-      - en: "Clear only the amount received, leave the rest open and find out why"
-        de: "Nur den eingegangenen Betrag ausgleichen, den Rest offen lassen und die Ursache klären"
-        correct: true
-      - en: "Close the whole invoice, since the customer has shown willingness to pay and the rest is minor"
-        de: "Die ganze Rechnung schließen, da die Kundschaft Zahlungswillen gezeigt hat und der Rest geringfügig ist"
-        correct: false
-      - en: "Delete the invoice and issue a new one"
-        de: "Die Rechnung löschen und eine neue erstellen"
-        correct: false
-      - en: "Send the case straight to collections"
-        de: "Den Fall sofort ans Inkasso geben"
-        correct: false
-    explanation:
-      en: "A partial payment settles only its own amount. The remainder stays open until you know whether it is a dispute, a deduction or a mistake."
-      de: "Eine Teilzahlung gleicht nur ihren Betrag aus. Der Rest bleibt offen, bis klar ist, ob es ein Streitfall, ein Abzug oder ein Versehen ist."
-    source: https://en.wikipedia.org/wiki/Accounts_receivable
-  - id: ar-p-unref
-    level: practitioner
-    difficulty: 1220
-    type: single
-    stem:
-      en: "A payment arrives without a usable reference. What is the best approach?"
-      de: "Eine Zahlung geht ohne brauchbaren Verwendungszweck ein. Was ist das beste Vorgehen?"
-    options:
-      - en: "Park it on a clearing account, research amount and sender, and ask the customer if needed"
-        de: "Auf ein Verrechnungskonto buchen, Betrag und Absender recherchieren und bei Bedarf nachfragen"
-        correct: true
-      - en: "Allocate it to the customer with the most open items, since that customer is statistically the most likely payer"
-        de: "Dem Kunden mit den meisten offenen Posten zuordnen, da dieser statistisch am ehesten der Zahler ist"
-        correct: false
-      - en: "Refund it immediately without checking"
-        de: "Sofort ohne Prüfung zurückzahlen"
-        correct: false
-      - en: "Ignore it until the customer complains"
-        de: "Ignorieren, bis die Kundschaft sich meldet"
-        correct: false
-    explanation:
-      en: "Never allocate on a guess. A clearing account keeps the money visible while you find the right item."
-      de: "Ordne nie auf Verdacht zu. Ein Verrechnungskonto hält das Geld sichtbar, bis du den richtigen Posten gefunden hast."
-    source: https://de.wikipedia.org/wiki/Debitorenbuchhaltung
-  - id: ar-p-dunning
-    level: practitioner
-    difficulty: 1280
-    type: single
-    stem:
-      en: "Which reminder is best for a first, slightly overdue invoice?"
-      de: "Welche Erinnerung passt am besten zu einer ersten, leicht überfälligen Rechnung?"
-    options:
-      - en: "A friendly, factual reminder with invoice number, amount, due date and an offer to help"
-        de: "Eine freundliche, sachliche Erinnerung mit Rechnungsnummer, Betrag, Fälligkeit und Hilfsangebot"
-        correct: true
-      - en: "A formal notice threatening legal action, so the customer takes the overdue invoice seriously"
-        de: "Eine förmliche Mitteilung mit Androhung rechtlicher Schritte, damit die Kundschaft die überfällige Rechnung ernst nimmt"
-        correct: false
-      - en: "No contact until three months have passed"
-        de: "Kein Kontakt, bis drei Monate vergangen sind"
-        correct: false
-      - en: "A public list of late customers"
-        de: "Eine öffentliche Liste säumiger Kundschaft"
-        correct: false
-    explanation:
-      en: "A friendly first reminder assumes an oversight and keeps the relationship intact. Levels, timing and fees depend on company policy and your country's rules."
-      de: "Eine freundliche erste Erinnerung geht von einem Versehen aus und erhält die Beziehung. Stufen, Fristen und Gebühren hängen von Unternehmensrichtlinie und den Regeln deines Landes ab."
-    source: https://en.wikipedia.org/wiki/Dunning_letter
-  - id: ar-p-credit
-    level: practitioner
-    difficulty: 1340
-    type: single
-    stem:
-      en: "A customer is right about a billing error. How should the receivable be corrected?"
-      de: "Eine Kundin hat bei einem Rechnungsfehler recht. Wie wird die Forderung korrigiert?"
-    options:
-      - en: "Issue a credit note that reduces or cancels the receivable"
-        de: "Eine Gutschrift erstellen, die die Forderung mindert oder aufhebt"
-        correct: true
-      - en: "Delete the original invoice from the system and issue a new one with the right amount"
-        de: "Die ursprüngliche Rechnung aus dem System löschen und eine neue mit dem richtigen Betrag erstellen"
-        correct: false
-      - en: "Ask the customer to overpay next time"
-        de: "Die Kundschaft bitten, beim nächsten Mal mehr zu zahlen"
-        correct: false
-      - en: "Leave the item open forever"
-        de: "Den Posten dauerhaft offen lassen"
-        correct: false
-    explanation:
-      en: "A credit note documents the correction and keeps the audit trail. Deleting invoices hides what happened."
-      de: "Eine Gutschrift dokumentiert die Korrektur und erhält die Nachvollziehbarkeit. Das Löschen von Rechnungen verschleiert den Vorgang."
-    source: https://de.wikipedia.org/wiki/Debitorenbuchhaltung
-  - id: ar-a-limit
-    level: advanced
-    difficulty: 1480
-    type: single
-    stem:
-      en: "What is a customer credit limit?"
-      de: "Was ist ein Kreditlimit für Kundschaft?"
-    options:
-      - en: "A cap on the open amount the company allows for that customer"
-        de: "Eine Obergrenze für den offenen Betrag, den das Unternehmen für diese Kundschaft zulässt"
-        correct: true
-      - en: "The maximum cash discount a customer may deduct when paying within the discount period"
-        de: "Der höchste Skonto, den Kundschaft bei Zahlung innerhalb der Skontofrist abziehen darf"
-        correct: false
-      - en: "The number of invoices per year"
-        de: "Die Zahl der Rechnungen pro Jahr"
-        correct: false
-      - en: "A bank's interest rate"
-        de: "Der Zinssatz einer Bank"
-        correct: false
-    explanation:
-      en: "A credit limit controls exposure to non-payment. It should follow a documented policy and be reviewed regularly."
-      de: "Ein Kreditlimit steuert das Ausfallrisiko. Es sollte einer dokumentierten Richtlinie folgen und regelmäßig überprüft werden."
-    source: https://en.wikipedia.org/wiki/Accounts_receivable
-  - id: ar-a-dso
-    level: advanced
-    difficulty: 1540
-    type: single
-    stem:
-      en: "What should you do before comparing DSO figures from two companies?"
-      de: "Was solltest du tun, bevor du DSO-Werte zweier Unternehmen vergleichst?"
-    options:
-      - en: "Check how each figure is defined and calculated"
-        de: "Prüfen, wie jeder Wert definiert und berechnet wurde"
-        correct: true
-      - en: "Assume the formula is always identical"
-        de: "Davon ausgehen, dass die Formel immer identisch ist"
-        correct: false
-      - en: "Ignore the period used"
-        de: "Den verwendeten Zeitraum ignorieren"
-        correct: false
-      - en: "Use DSO as the single measure of credit quality, since it covers all risk"
-        de: "DSO als einziges Maß für Kreditqualität nutzen, da es alle Risiken abdeckt"
-        correct: false
-    explanation:
-      en: "DSO is a measure of how long collection takes on average, but formulas and periods vary. Without a clear definition, comparisons mislead."
-      de: "DSO misst, wie lange das Einziehen im Durchschnitt dauert, doch Formeln und Zeiträume unterscheiden sich. Ohne klare Definition führen Vergleiche in die Irre."
-    source: https://en.wikipedia.org/wiki/Days_sales_outstanding
-  - id: ar-a-fake
-    level: advanced
-    difficulty: 1600
-    type: single
-    stem:
-      en: "A customer emails a screenshot claiming the transfer was made, and asks for the goods to be released. What is the right check?"
-      de: "Eine Kundin mailt einen Screenshot, die Überweisung sei erfolgt, und bittet um Freigabe der Ware. Was ist die richtige Prüfung?"
-    options:
-      - en: "Verify the payment on your own bank statement before releasing"
-        de: "Die Zahlung vor der Freigabe am eigenen Kontoauszug prüfen"
-        correct: true
-      - en: "Release the goods because the screenshot looks real"
-        de: "Die Ware freigeben, weil der Screenshot echt aussieht"
-        correct: false
-      - en: "Ask the customer to resend the screenshot"
-        de: "Die Kundschaft bitten, den Screenshot erneut zu senden"
-        correct: false
-      - en: "Trust the email sender name"
-        de: "Dem Absendernamen der E-Mail vertrauen"
-        correct: false
-    explanation:
-      en: "Screenshots and emails can be forged. Only your own bank record proves that money arrived."
-      de: "Screenshots und E-Mails lassen sich fälschen. Nur dein eigener Bankbeleg beweist, dass Geld eingegangen ist."
-    source: https://en.wikipedia.org/wiki/Separation_of_duties
-  - id: ar-a-handoff
-    level: advanced
-    difficulty: 1650
-    type: single
-    stem:
-      en: "What should be checked before handing a claim to a collection agency?"
-      de: "Was solltest du vor der Übergabe einer Forderung an ein Inkassounternehmen prüfen?"
-    options:
-      - en: "That the claim is undisputed and documented, and that sales knows"
-        de: "Dass die Forderung unstrittig und dokumentiert ist und der Vertrieb Bescheid weiß"
-        correct: true
-      - en: "Nothing; handoff should be done as early as possible"
-        de: "Nichts; die Übergabe sollte so früh wie möglich erfolgen"
-        correct: false
-      - en: "That the customer has not yet received any reminder"
-        de: "Dass die Kundschaft noch keine Mahnung erhalten hat"
-        correct: false
-      - en: "That the invoice number is short"
-        de: "Dass die Rechnungsnummer kurz ist"
-        correct: false
-    explanation:
-      en: "A disputed or poorly documented claim wastes effort and harms relationships. Debt collection is often regulated, so check your country's rules."
-      de: "Eine strittige oder schlecht dokumentierte Forderung kostet Aufwand und schadet Beziehungen. Inkasso ist oft reguliert; prüfe die Regeln deines Landes."
-    source: https://en.wikipedia.org/wiki/Debt_collection
+- id: ar-f-asset
+  level: foundation
+  difficulty: 900
+  type: single
+  stem:
+    en: At year-end, customers still owe 50,000 for goods that were delivered and invoiced on credit. How does this appear on the balance sheet?
+    de: Zum Jahresende schuldet die Kundschaft noch 50.000 für gelieferte und auf Rechnung berechnete Ware. Wie erscheint das in der Bilanz?
+  options:
+  - en: As receivables, an asset that is not yet cash
+    de: Als Forderungen, Vermögen, das noch kein Bargeld ist
+    correct: true
+  - en: As accounts payable, a liability to customers
+    de: Als Verbindlichkeiten gegenüber der Kundschaft
+    correct: false
+  - en: As cash on hand, because the sale is complete
+    de: Als Kassenbestand, weil der Verkauf abgeschlossen ist
+    correct: false
+  - en: As equity, because the sale created profit
+    de: Als Eigenkapital, weil der Verkauf Gewinn erzeugt hat
+    correct: false
+  explanation:
+    en: Money customers owe is a receivable. It is an asset, but the cash only arrives when the customer pays. Money you owe suppliers is accounts payable.
+    de: Was die Kundschaft schuldet, ist eine Forderung. Sie ist Vermögen, aber das Geld kommt erst mit der Zahlung. Was du Lieferanten schuldest, sind Verbindlichkeiten.
+  source: https://en.wikipedia.org/wiki/Accounts_receivable
+- id: ar-f-due
+  level: foundation
+  difficulty: 950
+  type: single
+  stem:
+    en: An invoice is dated 10 March with terms of 30 days net. When is it due?
+    de: Eine Rechnung vom 10. März hat das Zahlungsziel 30 Tage netto. Wann ist sie fällig?
+  options:
+  - en: 9 April
+    de: 9. April
+    correct: true
+  - en: 30 March
+    de: 30. März
+    correct: false
+  - en: 10 April
+    de: 10. April
+    correct: false
+  - en: 30 April
+    de: 30. April
+    correct: false
+  explanation:
+    en: The due date is invoice date plus term. March has 31 days, so 10 March plus 30 days is 9 April. Count the days rather than adding a month.
+    de: Fälligkeit ist Rechnungsdatum plus Ziel. Der März hat 31 Tage, also ist der 10. März plus 30 Tage der 9. April. Zähle die Tage, statt einen Monat zu addieren.
+  source: https://www.gesetze-im-internet.de/bgb/__271a.html
+- id: ar-f-details
+  level: foundation
+  difficulty: 1000
+  type: multi
+  stem:
+    en: Which of these are among the required details of a German invoice to another business (§ 14 (4) UStG)? Select all that apply.
+    de: Welche dieser Angaben gehören zu den Pflichtangaben einer deutschen Rechnung an ein anderes Unternehmen (§ 14 Abs. 4 UStG)? Wähle alle zutreffenden aus.
+  options:
+  - en: A unique consecutive invoice number
+    de: Eine einmalige fortlaufende Rechnungsnummer
+    correct: true
+  - en: The date of the supply
+    de: Der Zeitpunkt der Lieferung oder Leistung
+    correct: true
+  - en: The customer's bank account number
+    de: Die Kontonummer der Kundschaft
+    correct: false
+  - en: The name of the sales representative
+    de: Der Name der zuständigen Vertriebsperson
+    correct: false
+  explanation:
+    en: The statute asks for names and addresses, the supplier's tax number or VAT ID, the issue date, a unique consecutive number, quantity and type or scope, the date of supply, the net amount by tax rate and the tax or an exemption note. Bank details of the customer and the sales contact are not on the list.
+    de: Das Gesetz verlangt Namen und Anschriften, Steuernummer oder USt-IdNr. des Leistenden, Ausstellungsdatum, eine einmalige fortlaufende Nummer, Menge und Art oder Umfang, den Leistungszeitpunkt, das Entgelt nach Steuersätzen und die Steuer oder einen Befreiungshinweis. Die Kontonummer der Kundschaft und die Vertriebsperson stehen nicht auf der Liste.
+  source: https://www.gesetze-im-internet.de/ustg_1980/__14.html
+- id: ar-f-post
+  level: foundation
+  difficulty: 1050
+  type: single
+  stem:
+    en: 'You invoice a service: net 2,000 plus 19 % VAT (380), gross 2,380. Which entry records the invoice?'
+    de: 'Du berechnest eine Dienstleistung: netto 2.000 plus 19 % Umsatzsteuer (380), brutto 2.380. Welche Buchung erfasst die Rechnung?'
+  options:
+  - en: Debit receivables 2,380; credit revenue 2,000, VAT 380
+    de: Soll Forderungen 2.380; Haben Erlöse 2.000, Umsatzsteuer 380
+    correct: true
+  - en: Debit receivables 2,000; credit revenue 2,000 and output VAT 380
+    de: Soll Forderungen 2.000; Haben Erlöse 2.000 und Umsatzsteuer 380
+    correct: false
+  - en: Debit bank 2,380; credit receivables 2,380
+    de: Soll Bank 2.380; Haben Forderungen 2.380
+    correct: false
+  - en: Debit revenue 2,380; credit receivables 2,380
+    de: Soll Erlöse 2.380; Haben Forderungen 2.380
+    correct: false
+  explanation:
+    en: The customer owes the gross amount, so receivables are debited with 2,380. Revenue is the net 2,000; the 380 VAT belongs to the tax authority. The bank entry comes later, when the customer pays.
+    de: Die Kundschaft schuldet den Bruttobetrag, also werden die Forderungen mit 2.380 belastet. Erlös ist das Netto von 2.000; die 380 Umsatzsteuer gehören dem Finanzamt. Die Bankbuchung folgt später bei Zahlung.
+  source: https://www.gesetze-im-internet.de/ustg_1980/__14.html
+- id: ar-f-clearing
+  level: foundation
+  difficulty: 1000
+  type: single
+  stem:
+    en: A payment of 500 arrives with no reference. Two different customers each have an open invoice of exactly 500. What do you do?
+    de: Eine Zahlung über 500 geht ohne Verwendungszweck ein. Zwei verschiedene Kunden haben je einen offenen Posten über genau 500. Was tust du?
+  options:
+  - en: Post it to a clearing account and research the sender
+    de: Auf ein Klärungskonto buchen und den Absender recherchieren
+    correct: true
+  - en: Allocate it to the customer with the older invoice
+    de: Dem Kunden mit der älteren Rechnung zuordnen
+    correct: false
+  - en: Split it 250 and 250 between both invoices
+    de: Je 250 auf beide Rechnungen aufteilen
+    correct: false
+  - en: Send a reminder to both customers for the full amount
+    de: Beiden Kunden eine Zahlungserinnerung über den vollen Betrag schicken
+    correct: false
+  explanation:
+    en: A guess can clear the wrong customer's item and trigger a reminder to someone who paid. Park the payment, check the sender name and bank details, and ask if needed.
+    de: Eine Vermutung kann den Posten der falschen Kundschaft ausgleichen und eine Mahnung an jemanden auslösen, der bezahlt hat. Parke die Zahlung, prüfe Absendername und Bankdaten und frage bei Bedarf nach.
+  source: https://en.wikipedia.org/wiki/Accounts_receivable
+- id: ar-f-term
+  level: foundation
+  difficulty: 1050
+  type: single
+  stem:
+    en: Your standard terms give business customers 90 days to pay. What does § 271a BGB say about such a period?
+    de: Deine Standardbedingungen geben Geschäftskunden 90 Tage Zeit zur Zahlung. Was sagt § 271a BGB zu einer solchen Frist?
+  options:
+  - en: Beyond 60 days only if expressly agreed and not grossly unfair to you
+    de: Über 60 Tage nur wirksam, wenn ausdrücklich vereinbart und nicht grob unbillig
+    correct: true
+  - en: It is effective whenever it appears in the standard terms the customer received
+    de: Sie ist wirksam, sobald sie in den Standardbedingungen steht, die der Kunde erhielt
+    correct: false
+  - en: It is void for every business contract
+    de: Sie ist in jedem Vertrag zwischen Unternehmen unwirksam
+    correct: false
+  - en: It is effective only for public authorities
+    de: Sie ist nur gegenüber öffentlichen Auftraggebern wirksam
+    correct: false
+  explanation:
+    en: Section 271a (1) allows a payment period of more than 60 days only if the parties expressly agreed it and it is not grossly unfair to the creditor. A clause hidden in standard terms may fail the express-agreement test. The rule does not apply where a consumer owes the money.
+    de: § 271a Abs. 1 erlaubt eine Zahlungsfrist von mehr als 60 Tagen nur, wenn sie ausdrücklich vereinbart wurde und die Gläubigerseite nicht grob benachteiligt. Eine in den Standardbedingungen versteckte Klausel kann an der ausdrücklichen Vereinbarung scheitern. Bei Verbrauchern als Schuldnern gilt die Regel nicht.
+  source: https://www.gesetze-im-internet.de/bgb/__271a.html
+- id: ar-p-allocate
+  level: practitioner
+  difficulty: 1150
+  type: single
+  stem:
+    en: 'A customer pays 5,950 with the note "invoices 101 and 103". Open items: 101 for 2,380, 102 for 1,000 and 103 for 3,570. What do you post?'
+    de: Eine Kundschaft zahlt 5.950 mit dem Vermerk „Rechnungen 101 und 103“. Offen sind 101 über 2.380, 102 über 1.000 und 103 über 3.570. Was buchst du?
+  options:
+  - en: Clear 101 and 103 in full and leave 102 open
+    de: 101 und 103 vollständig ausgleichen und 102 offen lassen
+    correct: true
+  - en: Clear 101 and 102 first and put 2,570 on 103
+    de: Zuerst 101 und 102 ausgleichen und 2.570 auf 103 buchen
+    correct: false
+  - en: Clear the oldest items first and ignore the note
+    de: Die ältesten Posten zuerst ausgleichen und den Vermerk ignorieren
+    correct: false
+  - en: Park the whole amount on a clearing account
+    de: Den gesamten Betrag auf ein Klärungskonto stellen
+    correct: false
+  explanation:
+    en: 2,380 + 3,570 = 5,950, so the note matches the amount exactly. Oldest-first is the fallback only when the customer gives no instruction.
+    de: 2.380 + 3.570 = 5.950, der Vermerk passt also genau zum Betrag. Älteste zuerst ist nur der Ausweg, wenn die Kundschaft nichts vorgibt.
+  source: https://en.wikipedia.org/wiki/Accounts_receivable
+- id: ar-p-default
+  level: practitioner
+  difficulty: 1250
+  type: single
+  stem:
+    en: The contract with a business customer says "payable by 15 October". On 16 October nothing has arrived and no reminder was sent. Is the customer in default?
+    de: Der Vertrag mit einem Geschäftskunden sagt „zahlbar bis 15. Oktober“. Am 16. Oktober ist nichts eingegangen und es wurde nicht gemahnt. Ist der Kunde in Verzug?
+  options:
+  - en: Yes, a calendar date was fixed, so no reminder is needed (§ 286 (2) BGB)
+    de: Ja, ein Kalendertag ist bestimmt, daher keine Mahnung nötig (§ 286 Abs. 2 BGB)
+    correct: true
+  - en: No, default starts only after a written reminder has been sent and received
+    de: Nein, Verzug beginnt erst, nachdem dem Kunden eine schriftliche Mahnung zugegangen ist
+    correct: false
+  - en: No, default starts only 60 days after the invoice
+    de: Nein, Verzug beginnt erst 60 Tage nach der Rechnung
+    correct: false
+  - en: Yes, but only if the customer is a consumer
+    de: Ja, aber nur, wenn der Kunde Verbraucher ist
+    correct: false
+  explanation:
+    en: The general rule needs a reminder (§ 286 (1)), but § 286 (2) no. 1 removes that need where the time for performance is set by the calendar. The 30-day rule in paragraph 3 is a backstop, and the 60-day figure belongs to § 271a, not to default.
+    de: Grundsätzlich braucht es eine Mahnung (§ 286 Abs. 1), doch § 286 Abs. 2 Nr. 1 macht sie entbehrlich, wenn die Leistungszeit nach dem Kalender bestimmt ist. Die 30-Tage-Regel in Absatz 3 ist ein Auffangtatbestand, und die 60 Tage gehören zu § 271a, nicht zum Verzug.
+  source: https://www.gesetze-im-internet.de/bgb/__286.html
+- id: ar-p-interest
+  level: practitioner
+  difficulty: 1300
+  type: single
+  stem:
+    en: A business customer in default pays a 5,000 invoice 20 days late. Assume a base rate of 2.0 % (invented). What is the default interest plus the lump sum under § 288 BGB?
+    de: Ein Geschäftskunde im Verzug zahlt eine Rechnung über 5.000 um 20 Tage zu spät. Angenommen wird ein Basiszinssatz von 2,0 % (erfunden). Wie hoch sind Verzugszinsen plus Pauschale nach § 288 BGB?
+  options:
+  - en: About 70.14 (30.14 interest at 11 % plus 40)
+    de: Rund 70,14 (30,14 Zinsen bei 11 % plus 40)
+    correct: true
+  - en: About 30.14, interest only
+    de: Rund 30,14, nur Zinsen
+    correct: false
+  - en: About 59.18 (19.18 interest at 7 % plus the 40)
+    de: Rund 59,18 (19,18 Zinsen bei 7 % plus die 40)
+    correct: false
+  - en: About 550, one month of interest at 11 %
+    de: Rund 550, ein Monat Zinsen bei 11 %
+    correct: false
+  explanation:
+    en: Without a consumer the rate is the base rate plus 9 points, here 11 %. Interest is 5,000 × 0.11 × 20 / 365 = 30.14. The 40 euro lump sum applies when the debtor is not a consumer. The 7 % rate (5 points) is the consumer rate, which comes without the lump sum.
+    de: Ohne Verbraucher gilt der Basiszinssatz plus 9 Punkte, hier 11 %. Die Zinsen betragen 5.000 × 0,11 × 20 / 365 = 30,14. Die Pauschale von 40 Euro gilt, wenn der Schuldner kein Verbraucher ist. Die 7 % (5 Punkte) sind der Verbrauchersatz, der ohne Pauschale kommt.
+  source: https://www.gesetze-im-internet.de/bgb/__288.html
+- id: ar-p-limitation
+  level: practitioner
+  difficulty: 1250
+  type: single
+  stem:
+    en: An invoice dated 20 November 2026 is unpaid. You have sent three reminder letters and nothing else. When does the regular limitation period end?
+    de: Eine Rechnung vom 20. November 2026 ist unbezahlt. Du hast drei Mahnschreiben geschickt und sonst nichts unternommen. Wann endet die regelmäßige Verjährungsfrist?
+  options:
+  - en: 31 December 2029
+    de: 31. Dezember 2029
+    correct: true
+  - en: 20 November 2029
+    de: 20. November 2029
+    correct: false
+  - en: 31 December 2036
+    de: 31. Dezember 2036
+    correct: false
+  - en: 31 December 2027
+    de: 31. Dezember 2027
+    correct: false
+  explanation:
+    en: The three-year period (§ 195 BGB) starts at the end of the year in which the claim arose and the creditor knew the facts (§ 199 (1) BGB), here 31 December 2026, and runs to 31 December 2029. Reminder letters neither stop nor extend it.
+    de: Die dreijährige Frist (§ 195 BGB) beginnt am Ende des Jahres, in dem der Anspruch entstand und die Gläubigerseite die Umstände kannte (§ 199 Abs. 1 BGB), hier am 31. Dezember 2026, und läuft bis 31. Dezember 2029. Mahnschreiben stoppen oder verlängern sie nicht.
+  source: https://www.ihk.de/braunschweig/beratung-und-service/rechtsthemen/wirtschaftsrecht-von-a-bis-z/vertragsrecht/die-verfaehrungsfristen-welche-frist-gilt-in-welchem-fall--4905928
+- id: ar-p-suspend
+  level: practitioner
+  difficulty: 1200
+  type: single
+  stem:
+    en: Which step suspends the limitation period of an unpaid claim?
+    de: Welcher Schritt hemmt die Verjährung einer unbezahlten Forderung?
+  options:
+  - en: The court dunning procedure or a lawsuit
+    de: Das gerichtliche Mahnverfahren oder eine Klage
+    correct: true
+  - en: A third, firmer reminder with a final deadline
+    de: Eine dritte, deutlichere Mahnung mit letzter Frist
+    correct: false
+  - en: A phone call to the accounts department
+    de: Ein Anruf bei der Buchhaltung des Kunden
+    correct: false
+  - en: An invoice copy emailed to the customer
+    de: Eine Rechnungskopie per E-Mail an die Kundschaft
+    correct: false
+  explanation:
+    en: Reminders and calls do not stop the clock. The chamber guidance lists the court dunning procedure and a lawsuit among the steps that suspend it; a part payment by the debtor can restart it.
+    de: Mahnungen und Anrufe halten die Uhr nicht an. Die IHK-Hinweise nennen das gerichtliche Mahnverfahren und die Klage unter den Schritten, die hemmen; eine Teilzahlung des Schuldners kann die Frist neu beginnen lassen.
+  source: https://www.ihk.de/braunschweig/beratung-und-service/rechtsthemen/wirtschaftsrecht-von-a-bis-z/vertragsrecht/die-verfaehrungsfristen-welche-frist-gilt-in-welchem-fall--4905928
+- id: ar-p-mahnbescheid
+  level: practitioner
+  difficulty: 1350
+  type: single
+  stem:
+    en: You have delivered half of an order and invoiced the full amount, which the customer refuses to pay until the second half arrives. Can you use a Mahnbescheid for the full invoice?
+    de: Du hast die Hälfte einer Bestellung geliefert und den vollen Betrag berechnet; die Kundschaft zahlt nicht, bevor die zweite Hälfte kommt. Kannst du für die ganze Rechnung einen Mahnbescheid beantragen?
+  options:
+  - en: No, it is excluded where payment depends on your own outstanding performance
+    de: Nein, ausgeschlossen, wenn die Zahlung von einer eigenen offenen Leistung abhängt
+    correct: true
+  - en: Yes, any unpaid invoice in euros qualifies once the due date has passed and a reminder went out
+    de: Ja, jede unbezahlte Rechnung in Euro genügt, sobald die Fälligkeit verstrichen und gemahnt wurde
+    correct: false
+  - en: Yes, if you add default interest and the 40 euro lump sum to the claim
+    de: Ja, wenn du Verzugszinsen und die 40-Euro-Pauschale in die Forderung aufnimmst
+    correct: false
+  - en: No, the procedure exists only for consumer claims and small amounts
+    de: Nein, das Verfahren gibt es nur für Verbraucherforderungen und kleine Beträge
+    correct: false
+  explanation:
+    en: § 688 (1) ZPO covers claims for a specific sum in euros, but paragraph 2 no. 2 excludes cases where enforcement depends on a counter-performance not yet rendered. Deliver first, or claim only what is already earned.
+    de: § 688 Abs. 1 ZPO erfasst Ansprüche auf eine bestimmte Geldsumme in Euro, doch Absatz 2 Nr. 2 schließt Fälle aus, in denen die Durchsetzung von einer noch nicht erbrachten Gegenleistung abhängt. Liefere zuerst oder mache nur das geltend, was bereits verdient ist.
+  source: https://www.gesetze-im-internet.de/zpo/__688.html
+- id: ar-a-dso
+  level: advanced
+  difficulty: 1500
+  type: single
+  stem:
+    en: Receivables are 2.4 million including 19 % VAT; annual credit sales are 14.6 million net. Which DSO compares like with like?
+    de: Die Forderungen betragen 2,4 Millionen einschließlich 19 % Umsatzsteuer; der jährliche Kreditumsatz beträgt netto 14,6 Millionen. Welche DSO vergleicht Gleiches mit Gleichem?
+  options:
+  - en: About 50 days (receivables 2.4 / 1.19 over sales 14.6, times 365)
+    de: Rund 50 Tage (Forderungen 2,4 / 1,19 durch Umsatz 14,6, mal 365)
+    correct: true
+  - en: About 60 days (gross receivables divided by net sales, times 365 days)
+    de: Rund 60 Tage (Bruttoforderungen durch den Nettoumsatz, mal 365 Tage)
+    correct: false
+  - en: About 73 days (receivables over half the sales)
+    de: Rund 73 Tage (Forderungen durch halben Umsatz)
+    correct: false
+  - en: About 36 days (receivables over sales times 2)
+    de: Rund 36 Tage (Forderungen durch doppelten Umsatz)
+    correct: false
+  explanation:
+    en: Gross receivables over net sales gives 2.4 / 14.6 × 365 = 60 days and overstates the figure by the VAT share. Net receivables are 2.4 / 1.19 = 2.017 million, so DSO is about 50 days. Define the formula before comparing DSO over time or between firms.
+    de: Bruttoforderungen durch Nettoumsatz ergeben 2,4 / 14,6 × 365 = 60 Tage und überzeichnen die Kennzahl um den Umsatzsteueranteil. Die Nettoforderungen sind 2,4 / 1,19 = 2,017 Millionen, die DSO liegt also bei rund 50 Tagen. Lege die Formel fest, bevor du die DSO im Zeitverlauf oder zwischen Firmen vergleichst.
+  source: https://courses.lumenlearning.com/tc3-accounting1/chapter/estimating-bad-debts/
+- id: ar-a-termcost
+  level: advanced
+  difficulty: 1550
+  type: single
+  stem:
+    en: A key customer with 2,400,000 annual sales asks for 60 instead of 30 days to pay. Your cost of money is 5 % (invented). What does the extra term cost per year?
+    de: Ein Schlüsselkunde mit 2.400.000 Jahresumsatz bittet um 60 statt 30 Tage Zahlungsziel. Deine Kapitalkosten betragen 5 % (erfunden). Was kostet das zusätzliche Ziel pro Jahr?
+  options:
+  - en: About 9,863
+    de: Rund 9.863
+    correct: true
+  - en: About 120,000
+    de: Rund 120.000
+    correct: false
+  - en: About 4,932
+    de: Rund 4.932
+    correct: false
+  - en: About 19,726
+    de: Rund 19.726
+    correct: false
+  explanation:
+    en: 30 extra days tie up 2,400,000 × 30 / 365 = about 197,260 for the whole year. At 5 % that costs about 9,863, or 0.41 % of sales. The longer term is worth giving only if the price or volume gain is larger. 4,932 would be 15 days; 19,726 would be 10 %.
+    de: 30 zusätzliche Tage binden 2.400.000 × 30 / 365 = rund 197.260 über das ganze Jahr. Bei 5 % kostet das rund 9.863, also 0,41 % des Umsatzes. Das längere Ziel lohnt nur, wenn Preis- oder Mengengewinn größer sind. 4.932 wären 15 Tage; 19.726 wären 10 %.
+  source: https://www.gesetze-im-internet.de/bgb/__271a.html
+- id: ar-a-aging
+  level: advanced
+  difficulty: 1600
+  type: single
+  stem:
+    en: 'Aging buckets (invented loss rates): not overdue 80,000 at 1 %, 1 to 30 days 30,000 at 4 %, 31 to 90 days 15,000 at 20 %, over 90 days 5,000 at 50 %. The allowance already stands at 2,000. What expense do you book to reach the required allowance?'
+    de: 'Altersklassen (erfundene Ausfallsätze): nicht überfällig 80.000 zu 1 %, 1 bis 30 Tage 30.000 zu 4 %, 31 bis 90 Tage 15.000 zu 20 %, über 90 Tage 5.000 zu 50 %. Die Wertberichtigung steht bereits bei 2.000. Welchen Aufwand buchst du, um die nötige Wertberichtigung zu erreichen?'
+  options:
+  - en: 5,500
+    de: '5.500'
+    correct: true
+  - en: 7,500
+    de: '7.500'
+    correct: false
+  - en: 9,500
+    de: '9.500'
+    correct: false
+  - en: 2,000
+    de: '2.000'
+    correct: false
+  explanation:
+    en: 'Required allowance: 800 + 1,200 + 3,000 + 2,500 = 7,500. The existing 2,000 already covers part of it, so the additional expense is 7,500 − 2,000 = 5,500. Booking 7,500 would double-count the old balance. The method comes from a US textbook; German statements follow HGB §§ 252 and 253.'
+    de: 'Nötige Wertberichtigung: 800 + 1.200 + 3.000 + 2.500 = 7.500. Die vorhandenen 2.000 decken schon einen Teil ab, der zusätzliche Aufwand ist also 7.500 − 2.000 = 5.500. 7.500 zu buchen würde den alten Bestand doppelt zählen. Die Methode stammt aus einem US-Lehrbuch; deutsche Abschlüsse folgen HGB §§ 252 und 253.'
+  source: https://courses.lumenlearning.com/tc3-accounting1/chapter/estimating-bad-debts/
+- id: ar-a-hgb
+  level: advanced
+  difficulty: 1550
+  type: single
+  stem:
+    en: At year-end you learn that a customer is insolvent and you expect to collect only 10 % of its 40,000 receivable (invented). What does German commercial law (HGB) point to?
+    de: Zum Jahresende erfährst du, dass ein Kunde zahlungsunfähig ist und du nur etwa 10 % seiner Forderung über 40.000 erwartest (erfunden). Worauf weist das deutsche Handelsrecht (HGB) hin?
+  options:
+  - en: Write it down individually to the expected value; foreseeable risks up to the balance-sheet date count
+    de: Einzeln auf den erwarteten Wert abschreiben; vorhersehbare Risiken bis zum Stichtag zählen
+    correct: true
+  - en: Keep it at 40,000 until the insolvency proceedings have ended and the final payout is known for certain
+    de: Bei 40.000 belassen, bis das Insolvenzverfahren beendet und die endgültige Quote sicher bekannt ist
+    correct: false
+  - en: Net it against the receivables of other customers who are still paying on time
+    de: Mit den Forderungen anderer Kunden verrechnen, die noch pünktlich zahlen
+    correct: false
+  - en: Book the loss next year, when the cash is definitely missing and the file is closed
+    de: Den Verlust im nächsten Jahr buchen, wenn das Geld sicher fehlt und die Akte geschlossen ist
+    correct: false
+  explanation:
+    en: § 252 (1) no. 3 requires individual valuation and no. 4 requires prudence, including risks known between the balance-sheet date and the preparation of the accounts. § 253 (4) writes current assets down to the lower value at the balance-sheet date. Waiting for the end of proceedings or netting against other customers ignores both rules.
+    de: § 252 Abs. 1 Nr. 3 verlangt Einzelbewertung und Nr. 4 Vorsicht, auch für Risiken, die zwischen Stichtag und Aufstellung bekannt werden. § 253 Abs. 4 schreibt Umlaufvermögen auf den niedrigeren Wert am Stichtag ab. Das Ende des Verfahrens abzuwarten oder mit anderen Kunden zu verrechnen, missachtet beides.
+  source: https://www.gesetze-im-internet.de/hgb/__252.html
+- id: ar-a-vat
+  level: advanced
+  difficulty: 1550
+  type: single
+  stem:
+    en: A receivable of 5,950 (5,000 net plus 950 VAT) has become uncollectible. How does VAT treat it under § 17 UStG?
+    de: Eine Forderung über 5.950 (5.000 netto plus 950 Umsatzsteuer) ist uneinbringlich geworden. Wie behandelt das Umsatzsteuerrecht sie nach § 17 UStG?
+  options:
+  - en: The seller corrects the 950 VAT owed; a later payment reverses it
+    de: Die leistende Seite berichtigt die 950 Umsatzsteuer; spätere Zahlung kehrt das um
+    correct: true
+  - en: The 950 stays payable to the tax office because the invoice was already issued
+    de: Die 950 bleiben an das Finanzamt zu zahlen, weil die Rechnung bereits ausgestellt wurde
+    correct: false
+  - en: The 950 becomes input VAT that the seller deducts
+    de: Die 950 werden zur Vorsteuer, die die leistende Seite abzieht
+    correct: false
+  - en: The full 5,950 is booked again as revenue
+    de: Die vollen 5.950 werden erneut als Erlös gebucht
+    correct: false
+  explanation:
+    en: '§ 17 (2) no. 1 with (1) UStG: when the agreed consideration becomes uncollectible, the supplier corrects the tax owed; a later collection reverses the correction. The statute sets no waiting period and does not define uncollectible, so the timing is a question for the tax adviser.'
+    de: '§ 17 Abs. 2 Nr. 1 mit Abs. 1 UStG: Wird das vereinbarte Entgelt uneinbringlich, berichtigt die leistende Seite die geschuldete Steuer; eine spätere Vereinnahmung macht die Berichtigung rückgängig. Das Gesetz nennt keine Wartefrist und definiert „uneinbringlich“ nicht; den Zeitpunkt klärst du mit der Steuerberatung.'
+  source: https://www.gesetze-im-internet.de/ustg_1980/__17.html
+- id: ar-a-limit
+  level: advanced
+  difficulty: 1500
+  type: single
+  stem:
+    en: A customer has a credit limit of 8,000 and open items of 6,500, of which 2,000 are 90 days overdue. A new order of 2,500 arrives. Which response fits a documented credit policy?
+    de: Eine Kundschaft hat ein Kreditlimit von 8.000 und offene Posten von 6.500, davon 2.000 seit 90 Tagen überfällig. Eine neue Bestellung über 2.500 geht ein. Welche Reaktion passt zu einer dokumentierten Kreditrichtlinie?
+  options:
+  - en: Hold the order and ask for the overdue 2,000 or 1,000 prepaid
+    de: Bestellung anhalten, überfällige 2.000 oder 1.000 Vorauszahlung verlangen
+    correct: true
+  - en: Ship now and send a reminder next month if nothing has arrived
+    de: Jetzt liefern und im nächsten Monat mahnen, falls nichts eingegangen ist
+    correct: false
+  - en: Raise the limit to 10,000 so the system releases the order automatically
+    de: Das Limit auf 10.000 erhöhen, damit das System die Bestellung automatisch freigibt
+    correct: false
+  - en: Send the 6,500 straight to a Mahnbescheid
+    de: Die 6.500 sofort im Mahnverfahren geltend machen
+    correct: false
+  explanation:
+    en: Open plus new is 9,000, which exceeds the 8,000 limit by 1,000, and a quarter of the open balance is already overdue. Holding the order until the overdue part or 1,000 is covered limits exposure. Raising the limit just to release an order undermines the limit.
+    de: Offen plus neu sind 9.000 und überschreiten das Limit um 1.000; zudem ist schon ein Drittel des offenen Saldos überfällig. Die Bestellung anzuhalten, bis der überfällige Teil oder 1.000 gedeckt sind, begrenzt das Risiko. Das Limit nur anzuheben, um eine Bestellung freizugeben, höhlt es aus.
+  source: https://www.ihk-muenchen.de/ratgeber/unternehmensfuehrung/krisenmanagement/forderungsmanagement/
+- id: ar-a-screenshot
+  level: advanced
+  difficulty: 1500
+  type: single
+  stem:
+    en: Goods are on hold for non-payment. The customer emails a screenshot of a transfer confirmation and asks you to release them. What is the right control?
+    de: Ware ist wegen offener Zahlung angehalten. Die Kundschaft mailt einen Screenshot einer Überweisungsbestätigung und bittet um Freigabe. Welche Kontrolle ist richtig?
+  options:
+  - en: Release the goods after the money shows on your own bank statement
+    de: Ware freigeben, sobald das Geld auf dem eigenen Kontoauszug steht
+    correct: true
+  - en: Release them now, because a confirmation shows the customer has paid
+    de: Jetzt freigeben, weil eine Bestätigung zeigt, dass die Kundschaft gezahlt hat
+    correct: false
+  - en: Ask the customer to resend the screenshot as a PDF
+    de: Die Kundschaft bitten, den Screenshot als PDF erneut zu senden
+    correct: false
+  - en: Release half of the goods until the payment arrives
+    de: Die Hälfte der Ware freigeben, bis die Zahlung eingeht
+    correct: false
+  explanation:
+    en: 'A screenshot is easy to fake and a transfer can be recalled. Only your own bank statement shows that the money arrived. The same logic applies to changed bank details for refunds: confirm by calling a number you already hold.'
+    de: 'Ein Screenshot ist leicht zu fälschen, und eine Überweisung kann zurückgerufen werden. Nur dein eigener Kontoauszug zeigt, dass das Geld da ist. Dasselbe gilt für geänderte Bankdaten bei Erstattungen: Bestätige per Anruf unter einer bereits bekannten Nummer.'
+  source: https://www.ihk-muenchen.de/ratgeber/unternehmensfuehrung/krisenmanagement/forderungsmanagement/

@@ -2,90 +2,80 @@
 id: accounts-receivable-foundation
 competency: accounts-receivable
 level: foundation
-title: "Accounts receivable basics: the order-to-cash flow, issuing a correct invoice, payment terms, open items and posting incoming payments"
+title: "Accounts receivable basics: order-to-cash, a correct invoice, payment terms, open items and posting incoming payments"
 objectives:
   - "Describe the order-to-cash flow and where accounts receivable fits."
-  - "Check that an invoice is correct before it is sent."
-  - "Explain payment terms and due dates."
+  - "List the main details a German business invoice needs (§ 14 UStG) and check an invoice before it is sent."
+  - "Work out a due date from the invoice date and payment term and name the limit on long terms (§ 271a BGB)."
   - "Read an open items list."
-  - "Record a customer invoice and its payment as simple journal entries."
+  - "Record a customer invoice and its payment as journal entries."
 minutes: 25
 resources:
+  - gesetze-ustg-14
+  - gesetze-bgb-271a
   - wikipedia-accounts-receivable
   - wikipedia-invoice
   - wikipedia-de-debitorenbuchhaltung
   - wikipedia-de-rechnung
 status: ai-draft
 sources:
-  - title: "Accounts receivable"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Accounts_receivable
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
+  - title: "Umsatzsteuergesetz (UStG), § 14 Ausstellung von Rechnungen"
+    author: "Bundesministerium der Justiz"
+    url: https://www.gesetze-im-internet.de/ustg_1980/__14.html
+    license: free-access
+    licenseUrl: https://www.gesetze-im-internet.de/ustg_1980/__14.html
     usage: cited
-  - title: "Invoice"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Invoice
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
-    usage: cited
-  - title: "Debitorenbuchhaltung"
-    author: Wikipedia contributors
-    url: https://de.wikipedia.org/wiki/Debitorenbuchhaltung
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/deed.de
-    usage: cited
-  - title: "Rechnung"
-    author: Wikipedia contributors
-    url: https://de.wikipedia.org/wiki/Rechnung
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/deed.de
+  - title: "Bürgerliches Gesetzbuch (BGB), § 271a Vereinbarungen über Zahlungs-, Überprüfungs- oder Abnahmefristen"
+    author: "Bundesministerium der Justiz"
+    url: https://www.gesetze-im-internet.de/bgb/__271a.html
+    license: free-access
+    licenseUrl: https://www.gesetze-im-internet.de/bgb/__271a.html
     usage: cited
 ---
 
 ## Why this matters
 
-Accounts receivable (AR) is money that customers owe your business for goods or services already delivered on credit; it appears as an asset on the balance sheet. Selling is only half the job: until the money arrives, the sale has not helped your cash. The AR team makes sure that invoices are correct, payments are recorded promptly and nothing stays open without anyone noticing.
+Accounts receivable (AR) is money that customers owe your business for goods or services already delivered on credit. It is an asset on the balance sheet, but it is not cash: the sale only helps liquidity when the money arrives. The AR team makes sure that invoices are correct, payments are posted promptly and nothing stays open without someone noticing. This unit uses Germany and the EU as the legal frame; other countries differ.
 
 ## The order-to-cash flow
 
-A typical sale runs like this: the customer orders, the goods or services are delivered, an invoice is issued, the customer pays, and the payment is posted and matched to the invoice. This is often called **order-to-cash**. In an ERP or accounting system each customer has a **customer master record** (German: Debitorenstammsatz) with name, address, billing details and payment terms. Wrong master data leads to wrong invoices, so keep it accurate.
+A typical sale runs: the customer orders, the goods or services are delivered, an invoice is issued, the customer pays, and the payment is posted and matched to the invoice. This is often called **order-to-cash**. Each customer has a **customer master record** (German: Debitorenstammsatz) with name, address, billing details and payment terms. Wrong master data produces wrong invoices, so keep it accurate.
 
 ## Issuing a correct invoice
 
-An invoice is a commercial document from a seller to a buyer. It lists the goods or services, usually with quantities, prices and the terms of sale. A correct invoice is the best way to get paid on time: if the customer finds an error, payment is typically delayed until it is fixed. Before sending, check that customer, address, description, amounts and payment terms match the order or contract. Many countries require specific details on invoices, for example for VAT; these differ by country, so check your country's rules and your company's guidelines.
+A correct invoice is the best way to be paid on time, because a customer who finds an error usually waits for a corrected one. In Germany, § 14 UStG defines an invoice as any document billing a supply, and an **e-invoice** as one in a structured electronic format that can be processed automatically; a plain PDF or paper invoice is an "other invoice". For supplies to another business the invoice has to be issued within six months. Paragraph 14 (4) lists ten required details. The main ones: names and addresses of both parties, the supplier's tax number or VAT ID, the issue date, a unique consecutive number, quantity and type of the goods or scope of the service, the date of supply, the net amount by tax rate, and the tax amount or a note on an exemption. For the transition dates of the e-invoice duty, see the tax unit.
 
-## Payment terms and open items
+## Payment terms, due date and open items
 
-**Payment terms** state when and how the customer should pay, for example a number of days after the invoice date. The resulting **due date** drives everything that follows. An **open item** (German: offener Posten) is an invoice that has not yet been paid in full. The **open items list** shows all open items by customer with invoice number, amount and due date. Reviewing it regularly is the core routine of AR.
+**Payment terms** say when and how the customer pays, for example "30 days net". The **due date** is invoice date plus term and drives everything that follows. Terms are not unlimited: under § 271a BGB a period of more than 60 days after receipt of the goods or service is effective between businesses only if it was expressly agreed and is not grossly unfair to the seller. An **open item** (offener Posten) is an invoice not yet paid in full; the **open items list** shows them by customer with number, amount and due date. Reviewing it regularly is the core routine of AR.
 
 ## Posting incoming payments
 
-When money arrives, you post it to the bank account and clear the matching receivable, so the item disappears from the open items list. Use the invoice number or payment reference to find the right item. If you cannot identify the payment, do not guess; park it for clarification.
+When money arrives, you post it to the bank account and clear the matching receivable. Use the invoice number or payment reference to find the item. If you cannot identify the payment, do not guess; park it on a clearing account for clarification.
 
 ## Worked example
 
-Illustration only; the amounts are invented. A company invoices a customer for a service: net 1,000, VAT 190 (a rate chosen for the example; use the real rate for your case), gross 1,190. Recording the invoice:
+Illustration only; the amounts are invented. A company invoices a service on 10 March: net 1,000, VAT 190 (19 %, the standard German rate; see the tax unit), gross 1,190, terms 30 days net. The due date is 9 April.
 
 | Account | Debit | Credit |
 |---|---|---|
 | Accounts receivable (customer) | 1,190 | |
 | Service revenue | | 1,000 |
-| Output VAT (payable to tax authority) | | 190 |
+| Output VAT | | 190 |
 
-When the customer pays into the bank account:
+On 9 April the customer pays 1,190 into the bank account:
 
 | Account | Debit | Credit |
 |---|---|---|
 | Bank | 1,190 | |
 | Accounts receivable (customer) | | 1,190 |
 
-The receivable is cleared and the open item closes. VAT handling depends on the country and the company's tax status.
+The receivable is cleared and the open item disappears. The VAT of 190 belongs to the tax authority; it was never revenue.
 
 ## Key takeaways
 
-- Accounts receivable is money customers owe you; it is an asset on the balance sheet.
+- Accounts receivable is money customers owe you; it is an asset, not cash.
 - The flow: order, delivery, invoice, payment, posting and matching.
-- A correct invoice with clear payment terms is the best basis for timely payment.
-- The open items list shows what is unpaid and when it is due; review it regularly.
+- A complete, correct invoice (§ 14 UStG in Germany) is the best basis for timely payment.
+- Due date = invoice date plus payment term; very long terms need express agreement (§ 271a BGB).
 - Post payments against the right invoice; unclear payments are clarified, not guessed.
