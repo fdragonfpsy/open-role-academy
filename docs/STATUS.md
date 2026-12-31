@@ -1,5 +1,12 @@
 # Status
 
+## 2026-12-31 (quality agent, Thu evening) — cash-liquidity-management
+
+- Ledger row 48 done: units (en/de, three levels) rewritten on InsO §§ 17 and 15a, StaRUG § 1, UStG § 18 (carried over), IHK Hannover and IHK Regensburg liquidity-planning pages, OpenStax 19.1, Europol, NCA and NCSC Ireland payment-fraud guidance, and one preprint (labelled, not peer reviewed). Worked examples: daily cash table, VAT as cash item, lowest balance of a week, cash conversion cycle and freed cash, annualised Skonto, forecast bias versus absolute error, cost of a longer term, minimum-balance decision. 16 items (5 foundation, 6 practitioner, 5 advanced) rewritten as scenarios or calculations (0 warnings). 6 new resources, 4 existing resources tagged, knowledge note `docs/knowledge/cash-liquidity-management.md`, human-review row (risk high).
+- Not verified: §§ 15a and 17 InsO and § 1 StaRUG beyond stored copies, § 15b InsO (not covered), the OpenStax licence statement, the preprint's licence and peer-review status, any video, any peer-reviewed paper (none found).
+- Counts: 14 roles, 130 competencies, 728 units, 1599 items, 1241 resources. Validator: 0 errors, 9 warnings (none for cash-liquidity-management).
+- Stop reason: three competencies done in this run (rows 46, 47, 48), the per-run maximum of CLAUDE.md section 14.
+
 ## 2026-12-31 (quality agent, Thu evening) — reconciliation-closing
 
 - Ledger row 47 done: units (en/de, three levels) rewritten on HGB §§ 249, 250, 252, 253 and 264, HGB § 238 (carried over), EStG § 7 and the OpenStax bank-reconciliation page. Worked examples: bank reconciliation, prepaid insurance, first-year depreciation with monthly pro-rating, control-account difference, multi-item reconciliation, root-cause counting, impairment, reversing entry. 18 items (6 per level) rewritten as scenarios or calculations (0 warnings). 4 new resources, 4 existing resources tagged, knowledge note `docs/knowledge/reconciliation-closing.md`, human-review row (risk high).
