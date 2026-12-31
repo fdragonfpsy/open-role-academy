@@ -2,94 +2,90 @@
 id: reconciliation-closing-advanced
 competency: reconciliation-closing
 level: advanced
-title: "Leading the close: root causes of recurring differences, materiality, review and sign-off, close acceleration, audit-ready documentation and reversing entries"
+title: "Leading the close: root causes, materiality, review and sign-off, judgement in reconciliations, valuation points and reversing entries"
 objectives:
-  - "Find and remove root causes of recurring reconciliation differences."
-  - "Explain materiality as a concept for prioritising differences."
-  - "Design review and sign-off with segregation of duties."
-  - "Describe ways to accelerate and automate the close."
-  - "Explain reversing entries and audit-ready documentation."
+  - "Group recurring differences by cause and remove the largest cause."
+  - "Explain materiality and who sets thresholds."
+  - "Complete a reconciliation with several kinds of items and decide which need entries."
+  - "Apply the continuity and impairment rules (§ 252 (1) no. 6, § 253 (3) HGB)."
+  - "Use reversing entries to avoid double counting."
 minutes: 30
 resources:
-  - wikipedia-root-cause-analysis
-  - wikipedia-segregation-of-duties
+  - gesetze-hgb-238
+  - gesetze-hgb-252
+  - gesetze-hgb-253
+  - gesetze-hgb-249
+  - openstax-principles-accounting-internal-control
+  - openstax-bank-reconciliation
   - wikipedia-adjusting-entry
-  - wikipedia-de-gob
-  - wikipedia-de-jahresabschluss
+  - wikipedia-trial-balance
+  - wikipedia-data-reconciliation
 status: ai-draft
 sources:
-  - title: "Root cause analysis"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Root_cause_analysis
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
+  - title: "Handelsgesetzbuch (HGB), § 238 Buchführungspflicht"
+    author: "Bundesministerium der Justiz"
+    url: https://www.gesetze-im-internet.de/hgb/__238.html
+    license: free-access
+    licenseUrl: https://www.gesetze-im-internet.de/hgb/__238.html
     usage: cited
-  - title: "Separation of duties"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Separation_of_duties
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
+  - title: "Handelsgesetzbuch (HGB), § 252 Allgemeine Bewertungsgrundsätze"
+    author: "Bundesministerium der Justiz"
+    url: https://www.gesetze-im-internet.de/hgb/__252.html
+    license: free-access
+    licenseUrl: https://www.gesetze-im-internet.de/hgb/__252.html
     usage: cited
-  - title: "Adjusting entry"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Adjusting_entry
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
+  - title: "Handelsgesetzbuch (HGB), § 253 Zugangs- und Folgebewertung"
+    author: "Bundesministerium der Justiz"
+    url: https://www.gesetze-im-internet.de/hgb/__253.html
+    license: free-access
+    licenseUrl: https://www.gesetze-im-internet.de/hgb/__253.html
     usage: cited
-  - title: "Grundsätze ordnungsmäßiger Buchführung"
-    author: Wikipedia contributors
-    url: https://de.wikipedia.org/wiki/Grundsätze_ordnungsmäßiger_Buchführung
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/deed.de
+  - title: "Handelsgesetzbuch (HGB), § 249 Rückstellungen"
+    author: "Bundesministerium der Justiz"
+    url: https://www.gesetze-im-internet.de/hgb/__249.html
+    license: free-access
+    licenseUrl: https://www.gesetze-im-internet.de/hgb/__249.html
     usage: cited
-  - title: "Jahresabschluss"
-    author: Wikipedia contributors
-    url: https://de.wikipedia.org/wiki/Jahresabschluss
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/deed.de
+  - title: "Principles of Accounting, Volume 1, 8.6 Bank reconciliation and its journal entries"
+    author: "OpenStax"
+    url: https://openstax.org/books/principles-financial-accounting/pages/8-6-define-the-purpose-of-a-bank-reconciliation-and-prepare-a-bank-reconciliation-and-its-associated-journal-entries
+    license: CC-BY-NC-SA-4.0
+    licenseUrl: https://creativecommons.org/licenses/by-nc-sa/4.0/
     usage: cited
 ---
 
 ## Why this matters
 
-When you lead or review the close, the aim shifts from clearing differences to preventing them. A close that needs the same corrections every month is slow and fragile. At this level you remove causes, decide what matters, and make sure the result stands up to a reviewer or auditor.
+When you lead or review the close, the aim shifts from clearing differences to preventing them and to deciding which ones matter. A close that repeats the same corrections each month is slow and fragile. Legal frame: Germany (HGB); this is education, not audit advice.
 
 ## Root causes of recurring differences
 
-Treat a difference that comes back as a symptom. Use a root cause analysis: ask why repeatedly, group differences by cause and count them. Common causes are manual postings to control accounts, master data that differs between systems, interfaces that fail or run late, cut-off rules that are unclear, and different people applying different habits. Fix the cause (a rule, a system setting, a control) instead of correcting the symptom each month. Track the number and age of open differences as a simple quality measure.
+Treat a difference that returns as a symptom. Group the differences of a quarter by cause and count them. Invented example: of 40 differences, 24 came from manual postings to control accounts, 9 from a late interface and 7 from unclear cut-off. The first cause explains 60 percent, so a posting block on the control accounts removes more than any amount of clearing. Track the number and age of open differences as a simple quality measure.
 
-## Materiality
+## Materiality and effort
 
-Materiality is the idea that an item matters if leaving it out or getting it wrong could influence decisions of people who use the financial statements. In practice, teams agree thresholds for how much effort a difference deserves, and the company and its auditors set them; do not invent them yourself. Small differences may be cleared in bulk with a documented rule, but a small difference that points to a systematic error, or to possible fraud, is never trivial.
+Something is material if getting it wrong could influence decisions of people who use the statements. Thresholds for how much effort a difference deserves are set by the company with its auditors, so do not invent them. A documented rule may clear tiny differences in bulk, but a small difference that points to a systematic error or to possible fraud always needs follow-up.
 
 ## Review and sign-off
 
-Every reconciliation has a **preparer** and a **reviewer**; the reviewer is not the preparer. This is segregation of duties: no single person controls a transaction from start to finish. Sign-off states that the reconciliation is complete, differences are explained, and open items have owners. Reviewers check evidence, not just totals, and look at ageing of reconciling items.
+Every reconciliation has a **preparer** and a **reviewer**, and they are different people (segregation of duties). Sign-off says that the reconciliation is complete, differences are explained and open items have owners. Reviewers check evidence and the age of reconciling items, not only totals. Under § 238 HGB the books must let a knowledgeable third party follow the transactions, which is the standard your documentation has to meet.
 
-## Faster and more automated closing
+## Judgement in the reconciliation
 
-Closing can be accelerated by doing work earlier (continuous reconciliation during the month), by automated matching of bank and sub-ledger items with rules, by standard recurring accrual templates, and by removing steps that add no control. Automation should keep the audit trail; it shifts people from matching to investigating exceptions.
+Invented figures. Statement balance 84,200; deposit in transit 6,000; outstanding payments 3,500; the bank debited 900 to your account by mistake. Adjusted bank balance: 84,200 + 6,000 − 3,500 + 900 = 87,600. Ledger balance 87,350; bank fees 120 not booked; interest of 370 not booked: 87,350 − 120 + 370 = 87,600. Both sides agree. Only the fees and the interest need journal entries. The deposit and the payments clear by themselves, and the bank error is reported to the bank, not booked.
 
-## Reversing entries and audit-ready documentation
+## Valuation points at the close
 
-A **reversing entry** cancels an adjusting entry at the start of the next period, so that the accrual does not stay on the books twice when the real invoice arrives. It keeps accrual handling simple and is often generated automatically. Audit-ready documentation means that each balance can be explained: a reconciliation, supporting evidence, who prepared and reviewed it and when. In Germany, bookkeeping must follow the Grundsätze ordnungsmäßiger Buchführung (GoB), which include traceability; your company's rules and advisers define the details.
+Methods used in the previous annual accounts are to be kept (§ 252 (1) no. 6 HGB), so a changed depreciation method needs a reason. If an asset's value falls permanently below its book value, § 253 (3) HGB requires an unscheduled write-down to the lower value. Invented example: book value 7,500, value now 5,000 after a permanent loss, write-down 2,500. Provisions are released only when the reason has lapsed (§ 249 (2)); releasing one to improve the result is not allowed.
 
-## Worked example
+## Reversing entries and faster closing
 
-Illustration only; the amounts are invented. At month end, an accrual of 800 is booked for a service received but not invoiced: debit expense 800, credit accrued liabilities 800. Next month the supplier invoices 800.
-
-| Step | Debit | Credit |
-|---|---|---|
-| Month end: accrual | Expense 800 | Accrued liabilities 800 |
-| Next month, day 1: reversal | Accrued liabilities 800 | Expense 800 |
-| Invoice arrives | Expense 800 | Accounts payable 800 |
-
-Without the reversal the expense would be counted twice. Had the same difference of this kind appeared three months in a row, the lead would ask why the accrual was missed and fix the process.
+A **reversing entry** cancels an accrual on day 1 of the next period so the real invoice does not count the cost twice: accrual of 800 (debit expense, credit accrued liabilities), reversal on day 1 (the opposite), invoice of 800 (debit expense, credit payables). Net expense is 800, not 1,600. Closing can be accelerated by continuous reconciliation during the month, rule-based matching, templates for recurring accruals and by dropping steps that add no control; automation should keep the audit trail and move people from matching to exceptions.
 
 ## Key takeaways
 
-- Recurring differences point to causes; fix the cause, not the symptom.
-- Materiality guides effort, but thresholds are set by the company, and systematic errors always matter.
-- Preparer and reviewer must be different people.
-- Earlier work and automated matching speed up the close without losing the audit trail.
-- Reversing entries prevent double counting of accruals; documentation makes balances explainable.
+- Count differences by cause and fix the biggest cause.
+- Materiality thresholds are set by the company and auditors; systematic errors always matter.
+- Preparer and reviewer are different people; evidence beats totals.
+- Not every reconciling item is booked: fees and interest yes, timing items and bank errors no.
+- Reversal entries prevent double counting; valuation methods are kept unless there is a reason.

@@ -2,95 +2,102 @@
 id: reconciliation-closing-practitioner
 competency: reconciliation-closing
 level: practitioner
-title: "Reconciliation and closing in practice: sub-ledger to general ledger, posting accruals and deferrals, straight-line depreciation, the closing calendar and documenting differences"
+title: "Reconciliation and closing in practice: sub-ledger to control account, accruals, deferrals and provisions, depreciation under HGB and EStG, the closing calendar"
 objectives:
-  - "Reconcile a sub-ledger to its control account in the general ledger."
-  - "Post accruals and deferrals with adjusting entries."
-  - "Explain depreciation and calculate straight-line depreciation."
-  - "Follow a closing calendar and document open differences."
+  - "Reconcile a sub-ledger to its control account and trace the difference."
+  - "Distinguish accrued items, deferrals and provisions (§§ 249, 250 HGB)."
+  - "Calculate first-year straight-line depreciation with monthly pro-rating (§ 253 HGB, § 7 EStG)."
+  - "Build a closing calendar and document each reconciliation."
+  - "State the preparation deadlines of § 264 HGB."
 minutes: 30
 resources:
+  - gesetze-hgb-249
+  - gesetze-hgb-250
+  - gesetze-hgb-253
+  - gesetze-estg-7
+  - gesetze-hgb-264
+  - openstax-principles-accounting-adjustments
+  - openstax-bank-reconciliation
   - wikipedia-adjusting-entry
   - wikipedia-depreciation
   - wikipedia-de-abschreibung
-  - wikipedia-de-rechnungsabgrenzungsposten
   - wikipedia-trial-balance
 status: ai-draft
 sources:
-  - title: "Adjusting entry"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Adjusting_entry
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
+  - title: "Handelsgesetzbuch (HGB), § 249 Rückstellungen"
+    author: "Bundesministerium der Justiz"
+    url: https://www.gesetze-im-internet.de/hgb/__249.html
+    license: free-access
+    licenseUrl: https://www.gesetze-im-internet.de/hgb/__249.html
     usage: cited
-  - title: "Depreciation"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Depreciation
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
+  - title: "Handelsgesetzbuch (HGB), § 250 Rechnungsabgrenzungsposten"
+    author: "Bundesministerium der Justiz"
+    url: https://www.gesetze-im-internet.de/hgb/__250.html
+    license: free-access
+    licenseUrl: https://www.gesetze-im-internet.de/hgb/__250.html
     usage: cited
-  - title: "Abschreibung"
-    author: Wikipedia contributors
-    url: https://de.wikipedia.org/wiki/Abschreibung
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/deed.de
+  - title: "Handelsgesetzbuch (HGB), § 253 Zugangs- und Folgebewertung"
+    author: "Bundesministerium der Justiz"
+    url: https://www.gesetze-im-internet.de/hgb/__253.html
+    license: free-access
+    licenseUrl: https://www.gesetze-im-internet.de/hgb/__253.html
     usage: cited
-  - title: "Rechnungsabgrenzungsposten"
-    author: Wikipedia contributors
-    url: https://de.wikipedia.org/wiki/Rechnungsabgrenzungsposten
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/deed.de
+  - title: "Einkommensteuergesetz (EStG), § 7 Absetzung für Abnutzung oder Substanzverringerung"
+    author: "Bundesministerium der Justiz"
+    url: https://www.gesetze-im-internet.de/estg/__7.html
+    license: free-access
+    licenseUrl: https://www.gesetze-im-internet.de/estg/__7.html
     usage: cited
-  - title: "Trial balance"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Trial_balance
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
+  - title: "Handelsgesetzbuch (HGB), § 264 Pflicht zur Aufstellung; Befreiung"
+    author: "Bundesministerium der Justiz"
+    url: https://www.gesetze-im-internet.de/hgb/__264.html
+    license: free-access
+    licenseUrl: https://www.gesetze-im-internet.de/hgb/__264.html
     usage: cited
 ---
 
 ## Why this matters
 
-At practitioner level you own reconciliations, not just attend to them. You compare the detailed records of the sub-ledgers with the general ledger, make the period-end adjustments that put expenses and revenue in the right period, and leave a trail that someone else can follow.
+At practitioner level you own reconciliations. You compare sub-ledgers with the general ledger, make the period-end entries that put expenses and revenue in the right year, and leave a trail someone else can follow. Legal frame: Germany (HGB, EStG); this is education, not tax advice.
 
 ## Sub-ledger to general ledger
 
-The accounts receivable and accounts payable sub-ledgers hold the detail per customer or supplier. In the general ledger each has a **control account** (reconciliation account) holding the total. At period end the sum of open items in the sub-ledger must equal the control account balance. Differences usually come from manual postings straight to the control account, postings in the wrong period, or interface failures between systems. The same logic applies to other sub-ledgers such as fixed assets or inventory. A trial balance, a list of all ledger balances, is a good starting point for spotting accounts that look wrong.
+The receivables and payables sub-ledgers hold the detail per customer or supplier. The general ledger holds a **control account** (Sammelkonto) with the total. At period end the sum of open items must equal the control account balance. Differences usually come from manual postings straight to the control account, postings in the wrong period or interface failures. The same logic applies to fixed assets and inventory. A trial balance helps to spot accounts that look wrong.
 
-## Posting accruals and deferrals
+## Accruals, deferrals and provisions
 
-Adjusting entries are journal entries made at the end of a period to allocate income and expenditure to the period in which they actually occurred. Typical cases:
+Besides the Rechnungsabgrenzungsposten of the foundation unit (§ 250 HGB), two further cases appear at year-end.
 
-- **Accrued expense**: a service was received but not yet invoiced; debit expense, credit accrued liabilities.
-- **Accrued revenue**: a service was delivered but not yet invoiced; debit accrued receivable, credit revenue.
-- **Prepaid expense (deferral)**: cash paid for a later period; the amount sits as an asset and is expensed as time passes. In German practice: aktiver Rechnungsabgrenzungsposten.
-- **Unearned revenue (deferral)**: cash received before delivery; it is a liability until the service is delivered. German: passiver Rechnungsabgrenzungsposten.
+- **Accrued expense:** a service was received but not yet invoiced. Debit expense, credit accrued liabilities.
+- **Accrued revenue:** a service was delivered but not yet invoiced. Debit accrued receivable, credit revenue.
+- **Provision (Rückstellung):** § 249 (1) HGB requires provisions for uncertain liabilities and for impending losses from pending transactions. A provision may be released only when the reason for it has lapsed (§ 249 (2)). Whether an unbilled service is an accrued liability or a provision depends on how certain it is; your accountants decide.
 
-Where the exact amount is not yet known, use a documented estimate and true it up later.
+Where the amount is not yet known, use a documented estimate and true it up later.
 
 ## Depreciation
 
-Depreciation allocates the cost of a long-lived asset over the periods in which it is used. It is an expense that needs no current cash payment, and it is usually collected in an accumulated depreciation account that reduces the asset's carrying amount on the balance sheet. The simplest method is **straight-line**: cost minus expected residual value, divided by the useful life. The useful life and method come from company policy and applicable rules; in Germany the commercial code requires scheduled depreciation for assets with limited useful life, and tax rules use their own terms, so check with your policy and tax advisers.
+For assets with a limited useful life, § 253 (3) HGB requires scheduled depreciation: the plan has to spread the cost over the financial years in which the asset is expected to be usable. For tax purposes § 7 (1) EStG sets straight-line depreciation in equal annual amounts over the usual useful life, and in the year of acquisition the amount is reduced by one twelfth for each full month before the month of acquisition. For movable assets acquired after 30 June 2025 and before 1 January 2028, § 7 (2) EStG also allows declining-balance depreciation at a fixed percentage of the book value, capped at three times the straight-line rate and at 30 percent. Commercial and tax figures can therefore differ; follow company policy and your tax adviser.
 
 ## Closing calendar and documentation
 
-A **closing calendar** assigns each step to an owner and a working day: cut-off of postings, reconciliations, accruals, depreciation run, review, lock. Document every reconciliation with the date, preparer, the two balances compared, each difference with an explanation and an action. Open differences carry an owner and a target date.
+A **closing calendar** gives each step an owner and a working day: posting cut-off, reconciliations, accruals, depreciation run, review, lock. Document each reconciliation with date, preparer, both balances, each difference with explanation and action. Open differences carry an owner and a target date. The statutory deadline is the outer limit: § 264 (1) HGB asks corporations to prepare the annual accounts within three months of the year-end, small ones within six if proper business practice allows.
 
 ## Worked example
 
-Illustration only; the amounts are invented. A machine costs 12,000 with an assumed residual value of 0 and an assumed useful life of 4 years (chosen for the example, not a rule). Straight-line depreciation is 12,000 / 4 = 3,000 a year, or 250 a month. The monthly entry:
+Invented amounts. A machine costs 12,000, residual value 0, useful life 4 years, bought on 1 April. Annual depreciation is 12,000 / 4 = 3,000. In the first year, 3 full months precede April, so the amount is 3,000 × 9 / 12 = 2,250:
 
 | Account | Debit | Credit |
 |---|---|---|
-| Depreciation expense | 250 | |
-| Accumulated depreciation | | 250 |
+| Depreciation expense | 2,250 | |
+| Accumulated depreciation (or asset) | | 2,250 |
 
-Separately, a rent of 600 for the next month was paid this month. The adjusting entry moves it out of expense: debit prepaid expense 600, credit rent expense 600.
+Second case: rent of 600 for January was paid in December. Debit prepaid expense 600, credit rent expense 600.
+
+Third case: a sub-ledger shows open items of 148,300; the control account shows 150,100. The 1,800 difference is traced to a manual posting to the control account; it is reversed and the person is told to post through the sub-ledger.
 
 ## Key takeaways
 
-- Sub-ledger totals must equal their control accounts; investigate every difference.
-- Adjusting entries put expenses and revenue in the period they belong to.
-- Straight-line depreciation spreads cost minus residual value evenly over the useful life.
-- A closing calendar with owners keeps the close predictable.
-- Document each reconciliation so a reviewer can follow it without asking you.
+- Sub-ledger totals must equal their control accounts; trace every difference.
+- Accruals, deferrals and provisions put costs in the right year; § 249 and § 250 HGB define the German cases.
+- HGB requires a depreciation plan; EStG § 7 gives the tax rule, including month-by-month pro-rating.
+- Document each reconciliation so a reviewer can follow it without asking.
