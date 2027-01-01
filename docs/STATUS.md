@@ -1,5 +1,11 @@
 # Status
 
+## 2027-01-01 (quality agent, Fri evening) — budgeting-forecasting
+
+- Ledger row 49 done: units (en/de, three levels) rewritten on OpenStax 8.2 and 8.5 (price and quantity variances, sign convention, explanation range, budget slack), BDU GoP 2022 (approved plan not changed, revolving planning, tolerance ranges, three scenarios), IHK München monthly Soll/Ist, StaRUG § 1 (Germany), OpenStax 5.4 and a CC BY review on forecast evaluation (MAPE limits, naive benchmark), one CC BY case study on rolling forecasts; slack and Beyond Budgeting reviews used from abstracts only. Worked examples: sign labels, explanation threshold, forecast update, material price/quantity split, sales split, sensitivity, bias versus MAE. 20 items (6 foundation, 6 practitioner, 8 advanced) rewritten as scenarios or calculations (0 warnings). 7 new resources, 1 existing tagged, knowledge note `docs/knowledge/budgeting-forecasting.md`, human-review row (risk medium).
+- Not verified: BDU GoP last ~8k characters (summary), Henttu-Aho licence and findings (summary), full text of Daumoser et al. and Nguyen et al., OpenStax 7.2 (could not be opened), Wikipedia-derived definitions carried over, any video (none suitable found).
+- Counts: 14 roles, 130 competencies, 728 units, 1607 items, 1248 resources. Validator: 0 errors, 9 warnings (none for budgeting-forecasting).
+
 ## 2026-12-31 (quality agent, Thu evening) — cash-liquidity-management
 
 - Ledger row 48 done: units (en/de, three levels) rewritten on InsO §§ 17 and 15a, StaRUG § 1, UStG § 18 (carried over), IHK Hannover and IHK Regensburg liquidity-planning pages, OpenStax 19.1, Europol, NCA and NCSC Ireland payment-fraud guidance, and one preprint (labelled, not peer reviewed). Worked examples: daily cash table, VAT as cash item, lowest balance of a week, cash conversion cycle and freed cash, annualised Skonto, forecast bias versus absolute error, cost of a longer term, minimum-balance decision. 16 items (5 foundation, 6 practitioner, 5 advanced) rewritten as scenarios or calculations (0 warnings). 6 new resources, 4 existing resources tagged, knowledge note `docs/knowledge/cash-liquidity-management.md`, human-review row (risk high).

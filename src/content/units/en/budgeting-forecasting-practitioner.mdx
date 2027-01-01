@@ -2,41 +2,48 @@
 id: budgeting-forecasting-practitioner
 competency: budgeting-forecasting
 level: practitioner
-title: "Building and steering a budget: working with budget owners, documented assumptions, variance calculation, rolling forecasts and spreadsheet hygiene"
+title: "Building and steering a budget: budget owners, documented assumptions, variance thresholds, rolling forecasts and spreadsheet hygiene"
 objectives:
   - "Run a budget round with department owners and agree responsibilities."
   - "Document assumptions so that budget figures are traceable."
-  - "Calculate variances and classify them as favourable or unfavourable."
-  - "Describe the idea of a rolling forecast and how it relates to the budget."
+  - "Calculate variances with a stated sign convention and apply a threshold for explanations."
+  - "Update a forecast as actuals arrive and compare it with the approved budget."
   - "Apply basic spreadsheet hygiene to a budget file."
 minutes: 30
 resources:
+  - openstax-managerial-variance-analysis-use
+  - openstax-managerial-materials-variances
+  - bdu-gop-planung
+  - ihk-muenchen-geschaeftsplan-kennzahlen
   - openstax-managerial-operating-budgets
   - openstax-finance-forecasting-importance
-  - wikipedia-budget
-  - wikipedia-variance-accounting
-  - wikipedia-forecasting
   - wikipedia-zero-based-budgeting
   - wikipedia-management-accounting
 status: ai-draft
 sources:
-  - title: "Budget"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Budget
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
+  - title: "Principles of Accounting, Volume 2, 8.5: Describe How Companies Use Variance Analysis"
+    author: OpenStax
+    url: https://openstax.org/books/principles-managerial-accounting/pages/8-5-describe-how-companies-use-variance-analysis
+    license: free-access
+    licenseUrl: https://openstax.org/books/principles-managerial-accounting/pages/8-5-describe-how-companies-use-variance-analysis
     usage: cited
-  - title: "Variance (accounting)"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Variance_(accounting)
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
+  - title: "Principles of Accounting, Volume 2, 8.2: Compute and Evaluate Materials Variances"
+    author: OpenStax
+    url: https://openstax.org/books/principles-managerial-accounting/pages/8-2-compute-and-evaluate-materials-variances
+    license: free-access
+    licenseUrl: https://openstax.org/books/principles-managerial-accounting/pages/8-2-compute-and-evaluate-materials-variances
     usage: cited
-  - title: "Forecasting"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Forecasting
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
+  - title: "Grundsätze ordnungsgemäßer Planung (GoP), Version 3.0"
+    author: "BDU - Bundesverband Deutscher Unternehmensberatungen"
+    url: https://www.bdu.de/media/3706/gop-grundsaetze-ordnungsgemaesser-planung.pdf
+    license: free-access
+    licenseUrl: https://www.bdu.de/media/3706/gop-grundsaetze-ordnungsgemaesser-planung.pdf
+    usage: cited
+  - title: "The role of rolling forecasting in budgetary control systems: reactive and proactive types of planning"
+    author: "Henttu-Aho"
+    url: https://link.springer.com/article/10.1007/s00187-018-00273-6
+    license: CC-BY-4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0/
     usage: cited
   - title: "Zero-based budgeting"
     author: Wikipedia contributors
@@ -44,57 +51,55 @@ sources:
     license: CC-BY-SA-4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
     usage: cited
-  - title: "Management accounting"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Management_accounting
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
-    usage: cited
 ---
 
 ## Building the budget with department owners
 
-A budget works best when the people who spend the money help to plan it. Typical steps: finance prepares a template and the planning calendar, the company's targets and general guidance are shared, each budget owner proposes figures for their cost centre, finance checks them for consistency and completeness, the proposals are discussed and adjusted, and management approves the result. Top-down means targets are set from the top and broken down; bottom-up means the smallest units plan first and the figures are added up. A mix of both is common. Your role is to coordinate, challenge politely and keep the numbers consistent, not to decide for the owners.
+A budget works best when the people who spend the money help to plan it. *Practice, not from a cited source:* finance prepares a template and calendar; budget owners propose figures for their cost centre; finance checks them for consistency and completeness; the proposals are discussed; management approves. Your role is to coordinate, challenge politely and keep the numbers consistent, not to decide for the owners. Once the governing bodies have approved the plan, the German BDU guideline says it is normally not changed any more; later expectations go into forecasts.
 
-Two methods are worth knowing. **Incremental** budgeting starts from the previous period. **Zero-based budgeting** requires all expenses to be justified and approved in each new budget period, starting from a zero base. The Wikipedia article notes that it can take time, effort and additional staff, so some organisations apply it to only some areas each year.
+**Zero-based budgeting** asks for every expense to be justified from zero in each period, instead of starting from the previous period. It takes effort, so some organisations apply it only to selected areas each year.
 
 ## Assumptions documentation
 
-Every budget figure rests on assumptions: volumes, prices, headcount, timing, exchange rates, inflation. Keep an **assumptions sheet** in the file, with one row per assumption: what it is, the value, who provided it, where it comes from and the date. When something changes later you can update one cell and see the effect, and when a variance appears you can check whether the assumption or the execution was wrong.
+Every budget figure rests on assumptions: volumes, prices, headcount, timing, exchange rates, inflation. Keep an **assumptions sheet** with one row per assumption: what it is, the value, who provided it, where it comes from and the date. The OpenStax chapter on variance analysis warns that standards and targets can contain **budget slack**, a cushion built in by the person who proposes them. Documented assumptions make slack visible because someone can ask for the source of each value.
 
-## Calculating variances
+## Calculating variances and deciding which to explain
 
-The variance is the difference between the budgeted amount and the actual amount; it applies to costs and revenues. It is favourable when the result is better than expected and adverse (unfavourable) when worse. Be careful with signs: for revenue, actual above budget is favourable; for costs, actual below budget is favourable. Teams use different sign conventions, so define yours once in the report legend and mark each line (F) or (A). Show absolute amounts and, where useful, percentages of budget.
+Use one sign convention and state it. Here: variance = actual minus budget. For costs, a positive number is adverse (A) and a negative number is favourable (F); for revenue it is the other way round. OpenStax states that management must explain variances outside a certain range, and that some companies require explanations only for unfavourable variances while many require both. The BDU guideline asks for the same logic: a regular comparison of plan and actual (monthly, quarterly or yearly) should lead, when a **tolerance range** is exceeded, to a cause analysis and first measures. Agree the tolerance range in advance; it is a company policy, not a law.
 
-## From budget to rolling forecast
+## Updating the forecast
 
-A budget is fixed for its period. A **rolling forecast** is a general planning idea rather than a single formula: at regular intervals, for example every quarter, you update the outlook and keep a constant horizon by adding a new period at the end as one period closes. The Forecasting article stresses that forecasts allow flexibility and that data must be up to date to make a forecast as accurate as possible. Keep the budget as the agreed reference and show the latest forecast next to it.
+The BDU guideline describes *revolving* planning: plan values are replaced by the current actual values as they arrive. In a **rolling forecast** you also add a new period at the end, so the horizon stays constant (for example always four quarters ahead). *Practice, not from a cited source:* keep the approved budget as the fixed reference and show the latest forecast next to it. A 2018 case study of three Finnish paper-industry firms (22 interviews) describes reactive and proactive ways of using rolling forecasts; it is one small study and does not show what works in general.
 
 ## Spreadsheet hygiene
+
+*Practice, not from a cited source:*
 
 - Keep inputs (assumptions) separate from calculations and outputs.
 - No hard-coded numbers inside formulas; refer to the assumption cell.
 - One row, one meaning; consistent formulas across a row.
 - Add checks: totals equal the sum of the parts; budget totals match the approved figure.
 - Version the file name and date, and keep the approved budget read-only.
-- Lock formula cells and note who may change what.
 
 ## Worked example
 
-Illustration only; all amounts are invented. A marketing cost centre has a quarterly budget.
+Illustration only; all amounts are invented. A marketing cost centre has a quarterly budget. Convention: variance = actual minus budget. Company policy (invented): explain a line when it is more than 10 % of its budget **and** more than 500 over or under.
 
-| Line | Budget | Actual | Variance (budget - actual) | Label |
-|---|---|---|---|---|
-| Travel | 4,000 | 4,600 | -600 | (A) |
-| Software | 2,500 | 2,300 | +200 | (F) |
-| **Total** | 6,500 | 6,900 | -400 | (A) |
+| Line | Budget | Actual | Variance | % of budget | Label | Explain? |
+|---|---|---|---|---|---|---|
+| Travel | 4,000 | 4,600 | +600 | 15 % | (A) | yes |
+| Software | 2,500 | 2,300 | -200 | 8 % | (F) | no |
+| **Total** | 6,500 | 6,900 | +400 | 6.2 % | (A) | no |
 
-Here the convention is variance = budget minus actual for costs, so a positive number means under budget. Travel is 600 over budget, software 200 under; in total 400 over. The cause of the travel overrun is unknown from the numbers alone, so you ask the budget owner and record the answer. Next, update the forecast for the remaining quarters: if the travel level continues, the forecast changes, and the owner can decide on actions.
+The numbers do not tell the cause of the travel overrun, so you ask the budget owner and record the answer.
+
+Forecast: the annual travel budget is 16,000 (four quarters of 4,000). If the remaining three quarters stay on budget, the forecast is 4,600 + 3 x 4,000 = 16,600. If the first-quarter level continues, it is 4 x 4,600 = 18,400. The forecast now depends on the owner's answer, which is why the conversation matters more than the table.
 
 ## Key takeaways
 
 - Involve budget owners; finance coordinates and checks, owners decide their figures.
-- Write every assumption down with value, owner, source and date.
-- Define the variance sign convention once and label each line favourable (F) or adverse (A).
-- A rolling forecast keeps the outlook current by adding a new period as one closes.
-- Separate inputs from calculations, avoid hard-coded numbers, add check cells and version your files.
+- Write every assumption down with value, owner, source and date; it is how you spot slack.
+- State one sign convention and label each line (F) or (A).
+- Agree a tolerance range in advance: variances beyond it get a cause analysis and first measures.
+- A rolling forecast replaces plan values with actuals and keeps the horizon constant; the approved budget stays as reference.
+- Separate inputs from calculations, avoid hard-coded numbers and add check cells.
