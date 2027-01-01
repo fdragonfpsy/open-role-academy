@@ -2,61 +2,58 @@
 id: financial-analysis-kpis-practitioner
 competency: financial-analysis-kpis
 level: practitioner
-title: "Calculating ratios from statement figures: margins, liquidity, equity ratio, return on equity, pitfalls and KPI selection"
+title: "Calculating and comparing ratios: margins and ROE, three liquidity measures, debt and coverage ratios, definition pitfalls and comparing with German benchmarks"
 objectives:
-  - "Calculate gross margin, net margin, current ratio, quick ratio, equity ratio and return on equity from given figures."
-  - "Explain why ratio definitions differ between companies and how to avoid mismatches."
-  - "Choose a few suitable KPIs for a question instead of calculating everything."
+  - "Calculate margins, ROE, liquidity, solvency and fixed-asset coverage ratios from statements."
+  - "State definitions so that ratios can be reproduced."
+  - "Explain why two ratios with the same name can differ."
+  - "Read a benchmark table critically."
 minutes: 30
 resources:
+  - openstax-finance-2e-liquidity-ratios
+  - openstax-finance-2e-solvency-ratios
+  - bundesbank-verhaeltniszahlen-erlaeuterungen
+  - gesetze-hgb-266
   - openstax-finance-ratios-overview
-  - openstax-finance-liquidity-ratios
   - wikipedia-financial-ratio
   - wikipedia-return-on-equity
   - wikipedia-profit-margin
   - wikipedia-current-ratio
-  - wikipedia-income-statement
 status: ai-draft
 sources:
-  - title: "Financial ratio"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Financial_ratio
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
+  - title: "Principles of Finance 2e, 6.3: Liquidity Ratios"
+    author: "OpenStax"
+    url: https://openstax.org/books/principles-finance-2e/pages/6-3-liquidity-ratios
+    license: free-access
+    licenseUrl: https://openstax.org/books/principles-finance-2e/pages/6-3-liquidity-ratios
+    usage: cited
+  - title: "Principles of Finance 2e, 6.4: Solvency Ratios"
+    author: "OpenStax"
+    url: https://openstax.org/books/principles-finance-2e/pages/6-4-solvency-ratios
+    license: free-access
+    licenseUrl: https://openstax.org/books/principles-finance-2e/pages/6-4-solvency-ratios
+    usage: cited
+  - title: "Erläuterungen zu Verhältniszahlen aus Jahresabschlüssen deutscher Unternehmen (Statistische Sonderveröffentlichung 6)"
+    author: "Deutsche Bundesbank"
+    url: https://bundesbank.de/resource/blob/803472/1ab235f820eb3b66ebc392368cc295f9/472B63F073F071307366337C94F8C870/erlaeuterungen-verhaeltniszahlen-aus-jahresabschluessen-deutscher-unternehmen-data.pdf
+    license: free-access
+    licenseUrl: https://bundesbank.de/resource/blob/803472/1ab235f820eb3b66ebc392368cc295f9/472B63F073F071307366337C94F8C870/erlaeuterungen-verhaeltniszahlen-aus-jahresabschluessen-deutscher-unternehmen-data.pdf
+    usage: cited
+  - title: "Handelsgesetzbuch (HGB), § 266 Gliederung der Bilanz"
+    author: "Bundesministerium der Justiz"
+    url: https://www.gesetze-im-internet.de/hgb/__266.html
+    license: free-access
+    licenseUrl: https://www.gesetze-im-internet.de/hgb/__266.html
     usage: cited
   - title: "Return on equity"
-    author: Wikipedia contributors
+    author: "Wikipedia contributors"
     url: https://en.wikipedia.org/wiki/Return_on_equity
     license: CC-BY-SA-4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
     usage: cited
   - title: "Profit margin"
-    author: Wikipedia contributors
+    author: "Wikipedia contributors"
     url: https://en.wikipedia.org/wiki/Profit_margin
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
-    usage: cited
-  - title: "Current ratio"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Current_ratio
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
-    usage: cited
-  - title: "Equity ratio"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Equity_ratio
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
-    usage: cited
-  - title: "Income statement"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Income_statement
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
-    usage: cited
-  - title: "Key performance indicator"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Key_performance_indicator
     license: CC-BY-SA-4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
     usage: cited
@@ -64,52 +61,51 @@ sources:
 
 ## From statement to ratio
 
-At this level you take figures from the income statement and balance sheet and calculate the ratios yourself. Write down the formula first, then the inputs, then the result with its unit. The Financial ratio article notes that statements' data depends on the accounting method and standards used, so always note which statements and which period the inputs come from.
+Write the formula first, then the inputs with their source and period, then the result with its unit. Reproducibility is the point: a colleague should get your number from your note.
 
 ## Profitability
 
-- **Gross margin** = (revenue minus cost of goods sold) divided by revenue, times 100. The Financial ratio article lists gross margin as net sales minus COGS, divided by net sales.
-- **Net margin** = net profit divided by revenue, times 100. The Profit margin article stresses that it is calculated with revenue as the base. A *markup* uses cost as the base instead, so a markup and a margin on the same sale are different numbers.
-- **Return on equity (ROE)** = net income divided by equity. The Return on equity article describes it as a year's net income divided by total equity (after preferred dividends and excluding preferred shares), shown as a percentage. Many analysts use average equity, others use equity at the start or end of the year. State which one you used.
+- **Gross margin** = (revenue - cost of goods sold) / revenue.
+- **Net margin** = net profit / revenue. Revenue is the base; a *markup* uses cost as the base, so a margin and a markup on the same sale differ.
+- **Return on equity (ROE)** = net income / equity. Some analysts use average equity, others opening or closing equity; state which. Predicting a share price from ROE alone is not useful, because too many other factors matter.
+- The Bundesbank, in its explanatory notes to ratios from German annual accounts, uses the result before profit taxes in percent of turnover as its profitability measure and notes that for small non-incorporated firms the owner's own pay ("Unternehmerlohn") sits inside the result, which lifts the turnover return.
 
-## Liquidity
+## Liquidity (three levels)
 
 - **Current ratio** = current assets / current liabilities.
-- **Quick ratio** = (current assets minus inventory) / current liabilities. The Current ratio article says the quick ratio excludes current assets that may not be easily liquidated, like prepaid expenses and inventory; some sources also subtract other items, so write your definition down.
+- **Quick ratio** (OpenStax) = (cash + short-term investments + accounts receivable) / current liabilities; it leaves out inventory and prepaid expenses. Other sources use current assets minus inventory; write your definition down.
+- **Cash ratio** = cash and equivalents / current liabilities, the most conservative; 1.0 means cash covers current liabilities. Idle cash earns little, so a low value is not always bad.
 
-## Capital structure
+## Solvency and structure
 
-- **Equity ratio** = equity / total assets. The Equity ratio article says that, when liabilities and equity are the only sources of financing, equity ratio and debt ratio are complementary: a higher equity ratio means a lower proportion of assets financed by debt.
+- **Debt-to-assets** = total liabilities / total assets; **debt-to-equity** = total liabilities / equity. OpenStax points out they carry the same information.
+- **Times interest earned** = EBIT / interest expense; a higher value means less risk for lenders.
+- **Fixed-asset coverage** (Anlagendeckung, Bundesbank) = long-term capital in percent of fixed assets. The Bundesbank's long-term capital includes adjusted equity, pension provisions and long-term liabilities; the simplified example below uses equity plus long-term liabilities.
 
 ## Pitfalls
 
-1. **Definitions differ.** The Financial ratio article warns that there is no international standard for calculating the summary data in financial statements and that terminology is not always consistent between companies, industries, countries and time periods. Compare like with like.
-2. **Accounting methods differ.** Ratios may not be directly comparable between companies that use different accounting methods or standards.
-3. **Context matters.** The Current ratio article says acceptable values vary across industries, and that a low value can be justified if a business collects cash from customers well before it pays suppliers. Do not apply a rule of thumb without context.
-4. **One ratio is not a diagnosis.** The Return on equity article notes that predicting a company's stock value from ROE alone depends on too many other factors to be useful.
-
-## Choosing KPIs
-
-The Key performance indicator article says that the selection of KPIs depends on an organisation's priorities and context. Start with the question: "Can we pay our bills?" points to liquidity; "Do we earn enough on sales?" points to margins; "How much is financed by debt?" points to the equity ratio. Pick two or three ratios for the question instead of a long list.
+1. **Same name, different formula:** quick ratio, ROE with average or closing equity, equity ratio with adjusted figures. The Bundesbank builds its ratios on adjusted equity and adjusted total assets, so its figures may differ from your balance-sheet calculation.
+2. **Accounting flexibility:** estimates and choices make items comparable only with care.
+3. **Benchmarks:** the Bundesbank warns that weighted averages are dominated by large firms, recommends quartiles, and advises caution with groups of fewer than about 30 firms.
+4. **No single ratio decides.** OpenStax advises using ratios together and with industry averages and trends.
 
 ## Worked example
 
-Illustration only; all amounts are invented. Revenue 800,000; cost of goods sold 480,000; net income 48,000; current assets 250,000 including inventory 100,000; current liabilities 200,000; total assets 1,000,000; equity at the start of the year 350,000 and at the end 450,000.
+Illustration only; all amounts are invented. Revenue 800,000; cost of goods sold 480,000; net income 48,000; EBIT 70,000; interest 10,000. Assets: cash 40,000; receivables 90,000; inventory 100,000; other current assets 20,000; fixed assets 750,000 (total 1,000,000). Liabilities: current 200,000; long-term 350,000. Equity 350,000 at the start of the year, 450,000 at the end.
 
-- Gross margin = (800,000 - 480,000) / 800,000 x 100 = 40%.
-- Net margin = 48,000 / 800,000 x 100 = 6%.
+- Gross margin = 320,000 / 800,000 = 40 %; net margin = 6 %.
 - Current ratio = 250,000 / 200,000 = 1.25.
-- Quick ratio = (250,000 - 100,000) / 200,000 = 0.75.
-- Equity ratio (end of year) = 450,000 / 1,000,000 = 45%.
-- ROE with average equity (350,000 + 450,000) / 2 = 400,000: 48,000 / 400,000 = 12%. With opening equity it would be about 13.7%, with closing equity about 10.7%.
-
-The same profit gives three different ROE values depending on the definition, which is why you always state it.
+- Quick ratio (OpenStax) = (40,000 + 90,000) / 200,000 = 0.65; with current assets minus inventory: 150,000 / 200,000 = 0.75.
+- Cash ratio = 40,000 / 200,000 = 0.20.
+- Debt-to-assets = 550,000 / 1,000,000 = 55 %; debt-to-equity = 550,000 / 450,000, about 1.22; equity ratio = 45 %.
+- Times interest earned = 70,000 / 10,000 = 7.
+- Fixed-asset coverage (simplified) = (450,000 + 350,000) / 750,000, about 107 %.
+- ROE: average equity 400,000 gives 12 %; opening equity about 13.7 %; closing about 10.7 %.
 
 ## Key takeaways
 
-- Write formula, inputs, result and unit every time.
-- Gross margin and net margin use revenue as the base; a markup uses cost.
-- ROE and other averages depend on which equity figure you use; say which.
-- Definitions, accounting methods and industry context differ; compare like with like.
-- Pick a few KPIs that answer the actual question.
----
+- Write formula, inputs, source, period and unit every time.
+- Margins use revenue as the base; ROE depends on which equity figure you use.
+- Quick ratio and structure ratios have several definitions; state yours.
+- Debt-to-assets and debt-to-equity carry the same information.
+- Benchmarks hide spread; prefer quartiles and check group size and definitions.

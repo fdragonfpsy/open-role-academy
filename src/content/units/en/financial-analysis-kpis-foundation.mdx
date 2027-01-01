@@ -2,48 +2,57 @@
 id: financial-analysis-kpis-foundation
 competency: financial-analysis-kpis
 level: foundation
-title: "Reading financial ratios: what a ratio is, profitability, liquidity and capital structure, comparing over time"
+title: "Reading financial ratios: what a ratio is, the main groups, net margin, current ratio, equity ratio and comparing over time"
 objectives:
-  - "Explain what a financial ratio is and where its inputs come from."
-  - "Read a profit margin, a current ratio and an equity ratio when the formula is stated."
-  - "Say why a ratio needs a basis for comparison, such as earlier periods."
-  - "Name the main groups of financial ratios."
+  - "Explain what a financial ratio is and name the main ratio groups."
+  - "Calculate net margin, current ratio and equity ratio from statement figures."
+  - "Say where in a German balance sheet the inputs come from."
+  - "Explain why a ratio needs a comparison."
 minutes: 25
 resources:
   - openstax-finance-ratios-overview
+  - openstax-finance-2e-liquidity-ratios
+  - openstax-finance-2e-solvency-ratios
+  - gesetze-hgb-266
   - wikipedia-financial-ratio
   - wikipedia-profit-margin
   - wikipedia-current-ratio
   - wikipedia-balance-sheet
 status: ai-draft
 sources:
+  - title: "Principles of Finance, 6.1: Ratios: Condensing Information into Smaller Pieces"
+    author: "OpenStax"
+    url: https://openstax.org/books/principles-finance/pages/6-1-ratios-condensing-information-into-smaller-pieces
+    license: free-access
+    licenseUrl: https://openstax.org/books/principles-finance/pages/6-1-ratios-condensing-information-into-smaller-pieces
+    usage: cited
+  - title: "Principles of Finance 2e, 6.3: Liquidity Ratios"
+    author: "OpenStax"
+    url: https://openstax.org/books/principles-finance-2e/pages/6-3-liquidity-ratios
+    license: free-access
+    licenseUrl: https://openstax.org/books/principles-finance-2e/pages/6-3-liquidity-ratios
+    usage: cited
+  - title: "Principles of Finance 2e, 6.4: Solvency Ratios"
+    author: "OpenStax"
+    url: https://openstax.org/books/principles-finance-2e/pages/6-4-solvency-ratios
+    license: free-access
+    licenseUrl: https://openstax.org/books/principles-finance-2e/pages/6-4-solvency-ratios
+    usage: cited
+  - title: "Handelsgesetzbuch (HGB), § 266 Gliederung der Bilanz"
+    author: "Bundesministerium der Justiz"
+    url: https://www.gesetze-im-internet.de/hgb/__266.html
+    license: free-access
+    licenseUrl: https://www.gesetze-im-internet.de/hgb/__266.html
+    usage: cited
   - title: "Financial ratio"
-    author: Wikipedia contributors
+    author: "Wikipedia contributors"
     url: https://en.wikipedia.org/wiki/Financial_ratio
     license: CC-BY-SA-4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
     usage: cited
   - title: "Profit margin"
-    author: Wikipedia contributors
+    author: "Wikipedia contributors"
     url: https://en.wikipedia.org/wiki/Profit_margin
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
-    usage: cited
-  - title: "Current ratio"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Current_ratio
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
-    usage: cited
-  - title: "Equity ratio"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Equity_ratio
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
-    usage: cited
-  - title: "Balance sheet"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Balance_sheet
     license: CC-BY-SA-4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
     usage: cited
@@ -51,53 +60,38 @@ sources:
 
 ## Why this matters
 
-A set of financial statements contains many numbers, and a single number such as "profit of 30,000" says little on its own. According to the Financial ratio article, a financial ratio states the relative magnitude of two numerical values taken from an enterprise's financial statements. Putting one figure in relation to another lets you ask useful questions: how much of each unit of revenue is left as profit, can the company pay its short-term bills, how is it financed? Managers, owners and creditors all use ratios for this.
+A set of financial statements contains many numbers, and a single number such as "profit of 30,000" says little alone. A **financial ratio** relates two figures from the statements. OpenStax names four main groups: **liquidity** (can the firm pay short-term bills?), **solvency** (how is it financed and can it carry its debt?), **efficiency** (how well are assets used?) and **profitability** (how much is earned?). Because a ratio divides one figure by another, it removes some of the differences in company size.
 
 ## Where the numbers come from
 
-The article explains that the values used in ratios are taken from the balance sheet, the income statement, the statement of cash flows or sometimes the statement of changes in equity. That is why the unit on financial statements comes first. Remember that the figures depend on the accounting method and standards the organisation uses, so two companies' numbers are not automatically built the same way.
-
-A ratio can be shown as a decimal (0.10) or as an equivalent percentage (10%). Always read the unit that is shown.
-
-## Groups of ratios
-
-The Financial ratio article groups ratios by the aspect of the business they measure:
-
-- **Profitability ratios** measure how well the firm uses assets and controls expenses to generate a return.
-- **Liquidity ratios** measure the availability of cash to pay debt.
-- **Efficiency (activity) ratios** measure how quickly non-cash assets are converted to cash.
-- **Debt ratios** measure the ability to repay long-term debt.
-- **Market ratios** concern investor response to a company's stock.
-
-In this unit we look at one example each from profitability, liquidity and capital structure.
+Inputs come from the balance sheet and the income statement. For a German company under the commercial code, § 266 HGB sets the balance-sheet layout. On the asset side: fixed assets, current assets (inventories, receivables, securities, cash and bank balances), prepaid items and deferred taxes. On the liabilities side: equity, provisions, liabilities, deferred items. Small companies may use a shortened layout. Figures depend on accounting choices; OpenStax notes that the flexibility in accounting estimates lets firms present similar items differently, so two companies are not automatically built the same way.
 
 ## Three simple ratios
 
-Always check which formula is used. Here are the ones for this unit.
+- **Net margin** = net profit / revenue (x 100 for a percentage). It shows how much of each unit of revenue remains as profit.
+- **Current ratio** = current assets / current liabilities. According to OpenStax, above 1 means a buffer for short-term obligations; below 1 means you should look closely at the makeup of current assets and the timing of current liabilities. It does not say a firm is in trouble by itself.
+- **Equity ratio** = equity / total assets. It shows the share of assets financed by equity; the rest is financed by debt. If assets equal liabilities plus equity, the equity ratio equals 1 minus OpenStax's debt-to-assets ratio (liabilities / total assets).
 
-- **Profit margin (net)** = net profit divided by revenue, times 100. The Profit margin article describes it as the percentage of profit a company earns in relation to its revenue: a 35% margin means 0.35 of profit from each unit of sales.
-- **Current ratio** = current assets divided by current liabilities. The Current ratio article describes it as a liquidity ratio showing whether a firm has enough resources to meet its short-term obligations. A value below 1 may indicate problems meeting short-term obligations, but the article adds that this depends on how fast inventory turns to cash and how quickly bills fall due.
-- **Equity ratio** = equity divided by total assets (both from the balance sheet). The Equity ratio article says it shows the proportion of a company's assets financed by equity; the rest is financed by creditors.
+Always check the formula and the unit (0.10 or 10 %).
 
-## Comparing over time
+## Comparing over time and with others
 
-According to the Financial ratio article, ratios are generally not useful unless benchmarked against something else, such as past performance or another company. Comparing a company with its own earlier periods is called time-series analysis. It shows trends and year-to-year changes. For this to be fair, use the same formula and the same period length each time.
+OpenStax advises comparing a ratio with the industry, close competitors and the firm's own history, and warns that past performance does not always predict the future. Start with the same company's earlier periods, using the same formula and the same period length. Ratios are generally not useful unless benchmarked against something.
 
 ## Worked example
 
-Illustration only; all amounts are invented. A small company shows these figures for this year: revenue 200,000, net profit 20,000, current assets 60,000, current liabilities 40,000, equity 150,000, total assets 500,000. Last year its net margin was 8%.
+Illustration only; all amounts are invented. Revenue 200,000; net profit 20,000; current assets 60,000; current liabilities 40,000; equity 150,000; total assets 500,000. Last year's net margin was 8 %.
 
-- Net margin = 20,000 / 200,000 x 100 = 10%. Compared with 8% last year, the margin is 2 percentage points higher.
+- Net margin = 20,000 / 200,000 = 10 %; that is 2 percentage points above last year.
 - Current ratio = 60,000 / 40,000 = 1.5.
-- Equity ratio = 150,000 / 500,000 = 0.30, or 30%.
+- Equity ratio = 150,000 / 500,000 = 30 %. Liabilities are 350,000, so debt-to-assets is 70 % = 1 - 0.30.
 
-The numbers alone do not say "good" or "bad". The next step is to ask why the margin changed and whether the current ratio fits how fast the company collects cash.
+The numbers do not say "good" or "bad". Next ask why the margin rose and whether a current ratio of 1.5 fits how fast the company collects cash.
 
 ## Key takeaways
 
-- A financial ratio relates two figures from the financial statements.
-- Main groups: profitability, liquidity, efficiency, debt and market ratios.
-- Always know the formula and the unit (decimal or percent) before reading a ratio.
+- A ratio relates two figures; the main groups are liquidity, solvency, efficiency and profitability.
+- Know the formula and the unit before you read a ratio.
 - Net margin = net profit / revenue; current ratio = current assets / current liabilities; equity ratio = equity / total assets.
-- A ratio needs a basis for comparison; start with the same company's earlier periods.
----
+- A German balance sheet follows § 266 HGB; small companies may shorten it.
+- A ratio needs a comparison: earlier periods, industry or competitors.
