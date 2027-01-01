@@ -2,90 +2,90 @@
 id: financial-analysis-kpis-advanced
 competency: financial-analysis-kpis
 level: advanced
-title: "Ein Kennzahlen-Dashboard aufbauen und Ergebnisse vermitteln: wenige KPIs, klare Definitionen, ehrliche Diagramme, Benchmarking-Vorsicht, Grenzen von Kennzahlen"
+title: "Analyse, die trägt: ROE zerlegen, KPI-Steckbriefe und Manipulationsrisiko, ehrliche Diagramme, Grenzen des Benchmarkings und Berichten an Nicht-Finanzleute"
 objectives:
-  - "Ein kleines KPI-Dashboard mit Definition, Datenquelle, Verantwortlichen und Aktualisierungsrhythmus je KPI entwerfen."
-  - "Irreführende Diagramme erkennen und vermeiden."
-  - "Vorsichtsregeln beim Benchmarking von Kennzahlen erklären."
-  - "Ergebnisse für Kolleginnen und Kollegen ohne Finanzhintergrund mit klarer Kernaussage darstellen."
+  - "Die Eigenkapitalrendite in Marge, Kapitalumschlag und Hebel zerlegen."
+  - "Einen KPI-Steckbrief schreiben und Manipulationsrisiken erwarten."
+  - "Ein Diagramm auf eine irreführende Achse prüfen."
+  - "Mit Benchmarks vergleichen und die Grenzen des Vergleichs nennen."
+  - "Ein Ergebnis in klarer Sprache berichten."
 minutes: 35
 resources:
-  - wikipedia-de-kennzahl
-  - wikipedia-de-rentabilitaet
-  - wikipedia-de-eigenkapitalquote
+  - openstax-finance-2e-liquidity-ratios
+  - bundesbank-verhaeltniszahlen-erlaeuterungen
+  - correll-2020-truncating-y-axis
+  - wikipedia-performance-indicator
+  - wikipedia-misleading-graph
+  - wikipedia-return-on-equity
+  - wikipedia-financial-ratio
 status: ai-draft
 sources:
-  - title: "Kennzahl"
-    author: Wikipedia contributors
-    url: https://de.wikipedia.org/wiki/Kennzahl
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/deed.de
+  - title: "Erläuterungen zu Verhältniszahlen aus Jahresabschlüssen deutscher Unternehmen (Statistische Sonderveröffentlichung 6)"
+    author: "Deutsche Bundesbank"
+    url: https://bundesbank.de/resource/blob/803472/1ab235f820eb3b66ebc392368cc295f9/472B63F073F071307366337C94F8C870/erlaeuterungen-verhaeltniszahlen-aus-jahresabschluessen-deutscher-unternehmen-data.pdf
+    license: free-access
+    licenseUrl: https://bundesbank.de/resource/blob/803472/1ab235f820eb3b66ebc392368cc295f9/472B63F073F071307366337C94F8C870/erlaeuterungen-verhaeltniszahlen-aus-jahresabschluessen-deutscher-unternehmen-data.pdf
     usage: cited
-  - title: "Rentabilität"
-    author: Wikipedia contributors
-    url: https://de.wikipedia.org/wiki/Rentabilität
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/deed.de
+  - title: "Truncating the Y-Axis: Threat or Menace?"
+    author: "Correll, Bertini, Franconeri"
+    url: https://arxiv.org/pdf/1907.02035
+    license: free-access
+    licenseUrl: https://arxiv.org/pdf/1907.02035
     usage: cited
-  - title: "Eigenkapitalquote"
-    author: Wikipedia contributors
-    url: https://de.wikipedia.org/wiki/Eigenkapitalquote
+  - title: "Reviewing and theorizing the unintended consequences of performance management systems"
+    author: "Franco-Santos, Otley"
+    url: https://eprints.lancs.ac.uk/125634
+    license: free-access
+    licenseUrl: https://eprints.lancs.ac.uk/125634
+    usage: cited
+  - title: "Performance indicator"
+    author: "Wikipedia contributors"
+    url: https://en.wikipedia.org/wiki/Performance_indicator
     license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/deed.de
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
+    usage: cited
+  - title: "Return on equity"
+    author: "Wikipedia contributors"
+    url: https://en.wikipedia.org/wiki/Return_on_equity
+    license: CC-BY-SA-4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
     usage: cited
 ---
 
-## Ein Dashboard ist eine Sammlung von Entscheidungen
+## Eine Kennzahl zerlegen
 
-Ein KPI-Dashboard (KPI = Key Performance Indicator, Leistungskennzahl) ist nur nützlich, wenn jede Zahl jemandem bei einer Entscheidung oder Handlung hilft. Laut dem Artikel Kennzahl sollen Interessierte sich anhand von Kennzahlen eine Meinung bilden, Beurteilungen abgeben, Rangfolgen herstellen oder Entscheidungen treffen. Der Artikel warnt zugleich: Die Fokussierung auf eine einzige Kennzahl statt eines ganzheitlichen Kennzahlensystems birgt die Gefahr fehlerhafter Interpretation bis hin zu Fehlverhalten. Halte ein Dashboard daher klein: wenige KPIs, die zu Fragen des Publikums passen, aber nicht nur eine einzige.
+Die Eigenkapitalrendite lässt sich algebraisch in drei Teile zerlegen: ROE = Umsatzrendite x Kapitalumschlag x Hebel, mit Kapitalumschlag = Umsatz / Bilanzsumme und Hebel = Bilanzsumme / Eigenkapital. Die Zerlegung zeigt, ob eine Veränderung daher kommt, dass mehr je Verkauf verdient wird, dass das Vermögen stärker genutzt wird oder dass mehr Schulden im Spiel sind. Nutze Jahresend- oder Durchschnittswerte einheitlich.
 
-## Mischung der Indikatorarten
+## Ein Dashboard ist eine Menge von Entscheidungen
 
-Der Artikel unterscheidet nachlaufende Indikatoren (ergebnisorientiert, z. B. der Jahresumsatz; leicht zu messen, aber schwer direkt zu beeinflussen) von vorlaufenden Indikatoren (Treiber, die künftige Ergebnisse vorhersagen, z. B. die Zahl der Kundenangebote; besser steuerbar, aber schwerer mit dem Ergebnis in Verbindung zu bringen) und Input-Indikatoren (eingesetzte Ressourcen). Er warnt, dass eine Überbetonung nachlaufender quantitativer Indikatoren zu Kurzfristdenken und zum "Gaming" von Kennzahlen führen kann. Der Ansatz der Balanced Scorecard mit Finanz-, Kunden-, Prozess- und Lern- und Entwicklungsperspektive verhindert, dass man sich allein auf Finanzkennzahlen verlässt.
-
-## Eine Definitionskarte je KPI
-
-Notiere für jede KPI im Dashboard:
-
-1. **Name und Zweck:** welche Frage sie beantwortet.
-2. **Formel:** Zähler, Nenner, Einheit, Zeitraum.
-3. **Datenquelle:** welches System oder welcher Abschluss, und welche Anpassungen.
-4. **Verantwortliche Person:** wer Veränderungen erklärt und handelt.
-5. **Aktualisierung:** wie oft und wann die Zahl neu berechnet wird.
-6. **Vergleichsbasis:** frühere Perioden, Plan oder ein vereinbarter Bezugswert.
-
-Ohne Karte berechnen zwei Kolleginnen oder Kollegen "Marge" unterschiedlich und streiten über Zahlen statt über Ursachen.
+Jede Kennzahl sollte eine Frage beantworten, auf die jemand reagiert. *Praxiswissen, nicht aus einer zitierten Quelle:* Schreibe je Kennzahl einen Steckbrief mit Name und Zweck, Formel (Zähler, Nenner, Einheit, Zeitraum), Datenquelle, Verantwortlichen, Aktualisierungsrhythmus und Vergleichsbasis. Ohne ihn berechnen zwei Kolleginnen „Marge“ verschieden und streiten über Zahlen statt über Ursachen. Ein Überblick über die Forschung zu Performance-Management-Systemen (Franco-Santos und Otley, 2018; Abstract gelesen) nennt als auffälligste unbeabsichtigte Folgen: Manipulation der Kennzahl (Gaming), Informationsmanipulation, selektive Aufmerksamkeit, Kontrollillusion und veränderte Beziehungen; sie sind wahrscheinlicher, je größer die Lücke zwischen angenommenen und wirklichen Zielen ist. Halte die Auswahl also klein, benenne, wer jede Kennzahl beeinflussen kann, und prüfe, wie sie manipuliert werden könnte. Mische Indikatortypen: nachlaufende Ergebnisse wie der Umsatz sind leicht zu messen, aber schwer zu beeinflussen; vorlaufende Treiber wie versandte Angebote sind besser steuerbar, brauchen aber eine geprüfte Verbindung zum Ergebnis (übliche Begriffe der Leistungsmessung, nur Hintergrund).
 
 ## Ehrliche Diagramme
 
-Diagramme können Unterschiede übertreiben, etwa durch abgeschnittene Achsen. Zeige die Basislinie, beschrifte Achsen und Einheiten und wähle einen Diagrammtyp, der zur Frage passt. Wenn du eine Achse kürzen musst, weise im Diagramm darauf hin.
+In Online-Experimenten mit 40 und 32 Teilnehmenden (Correll, Bertini und Franconeri, ein Preprint) ließ eine stärker gekürzte y-Achse einen Unterschied gravierender wirken: Begann ein Balkendiagramm bei 25 % statt bei 0 %, stieg die mittlere Bewertung um 0,36 auf einer Skala von 1 bis 5; Balken gegenüber Linie machte keinen signifikanten Unterschied. Es ist eine frühe Studie mit Crowd-Arbeitenden, aber die praktische Regel kostet wenig: Beginne Balken bei null oder kennzeichne den Schnitt, und beschrifte Achsen und Einheiten.
 
-## Vorsicht beim Benchmarking
+## Benchmarking mit Grenzen
 
-Der Artikel Eigenkapitalquote nennt externe Gruppen wie Banken, Gläubiger und Ratingagenturen, die Kennzahlen zur Beurteilung der Kreditwürdigkeit nutzen. Das heißt aber nicht, dass ein fremder Wert für dein Unternehmen ein Ziel ist. Vor jedem Vergleich prüfe Definition, Periode, Rechnungslegung und Geschäftsmodell. Dort, wo es keine einheitliche Definition gibt (Artikel Kennzahl), ist ein Vergleich ohne Abstimmung der Formel wertlos.
+Prüfe vor dem Vergleich mit einem Benchmark Definition, Zeitraum, Bilanzierungsmethode und Geschäftsmodell. Die Erläuterungen der Bundesbank nennen, dass ihre Kennzahlen berichtigtes Eigenkapital und berichtigte Bilanzsumme nutzen, dass gewichtete Durchschnitte von Großunternehmen dominiert werden, dass Quartile die Streuung zeigen und dass Gruppen unter etwa 30 Unternehmen Vorsicht verlangen; die Zahlen betreffen zudem bestimmte Jahre. Ein Benchmark ist ein Bezugspunkt, kein Ziel.
 
-## Ergebnisse für Kolleginnen und Kollegen ohne Finanzhintergrund
+## Berichten an Nicht-Finanzleute
 
-Beginne mit der Kernaussage: Was hat sich verändert, warum ist das wichtig und was empfiehlst du? Zeige dann ein oder zwei stützende Zahlen. Vermeide Fachjargon oder erkläre ihn in einem Satz, und nenne die Definition und die wichtigste Grenze der Zahl.
+*Praxiswissen, nicht aus einer zitierten Quelle:* Beginne mit dem, was sich geändert hat, warum es zählt und was du empfiehlst; dann ein oder zwei Zahlen, die Definition und die wichtigste Grenze. Kennzahlen verdichten Information, blicken zurück und nennen keine Ursache; nutze sie, um Fragen zu finden.
 
-## Grenzen von Kennzahlen
+## Rechenbeispiel
 
-Kennzahlen verdichten Information und verbergen damit Details. Sie schauen zurück, hängen von Bilanzierungsentscheidungen ab und nennen keine Ursachen. Nutze sie, um Fragen zu finden, und untersuche dann die Ursachen.
+Nur zur Veranschaulichung; alle Beträge sind erfunden.
 
-## Beispiel
+**Zerlegung.** Jahresüberschuss 48.000; Umsatz 800.000; Bilanzsumme 1.000.000; Eigenkapital am Jahresende 450.000. Umsatzrendite 6 %; Kapitalumschlag 0,8; Hebel 1.000.000 / 450.000 = 2,22. ROE = 0,06 x 0,8 x 2,22, etwa 10,7 %, was 48.000 / 450.000 entspricht. Bleiben Rendite und Umschlag im nächsten Jahr gleich, das Eigenkapital wächst aber durch einbehaltene Gewinne auf 600.000, sinkt der Hebel auf 1,67 und der ROE auf 8 %: Die Kennzahl fiel, obwohl sich am Geschäft nichts änderte.
 
-Nur zur Veranschaulichung; alle Beträge sind erfunden. Der Umsatz stieg von 1.000.000 auf 1.200.000 (+20 %). Der Jahresüberschuss ging von 100.000 auf 96.000 zurück. Die Umsatzrendite sank von 100.000 / 1.000.000 = 10 % auf 96.000 / 1.200.000 = 8 %.
+**Kernaussage.** Der Umsatz stieg von 1.000.000 auf 1.200.000 (+20 %); der Jahresüberschuss ging von 100.000 auf 96.000; die Rendite fiel von 10 % auf 8 %. Zahlenhalde: „Umsatz +20 %, Gewinn -4 %, Rendite 8 %.“ Besser: „Der Umsatz stieg um 200.000, wir behielten aber 4.000 weniger Gewinn als im Vorjahr, weil die Kosten schneller wuchsen. Bevor wir mehr Menge schieben, sollten wir Rabatte und Lieferkosten prüfen. Rendite = Jahresüberschuss / Umsatz; die Zahlen sind ungeprüft.“
 
-- Zahlenfriedhof: "Umsatz +20 %, Überschuss -4 %, Rendite 8 %."
-- Kernaussage für die Vertriebsleitung: "Der Umsatz ist um 200.000 gestiegen, aber wir behalten 4.000 weniger Gewinn als im Vorjahr, weil die Kosten schneller gewachsen sind als der Umsatz. Bevor wir mehr Menge verkaufen, sollten wir Rabatte und Lieferkosten prüfen. Rendite = Jahresüberschuss / Umsatz; die Zahlen sind ungeprüft."
-
-Diagramm-Check: Zwei Balken zeigen 98 und 102. Auf einer Achse, die bei 96 beginnt, sind sie 2 und 6 hoch; der zweite wirkt dreimal so groß, obwohl der echte Anstieg 4 / 98, also etwa 4,1 %, beträgt. Beginne die Achse bei null oder kennzeichne den Schnitt.
+**Diagramm-Check.** Zwei Balken zeigen 98 und 102. Auf einer Achse ab 96 haben sie die Höhen 2 und 6; der zweite wirkt dreimal so groß, während der wahre Anstieg 4 / 98, etwa 4,1 %, beträgt.
 
 ## Das Wichtigste in Kürze
 
-- Ein Dashboard braucht wenige KPIs, je mit Definitionskarte: Formel, Quelle, Verantwortliche, Aktualisierung, Vergleich.
-- Balanciere nachlaufende und vorlaufende Indikatoren; achte auf Gaming und Kurzfristdenken.
-- Gestalte Diagramme ehrlich: Basislinie, Achsen, Einheiten.
-- Benchmarke erst, wenn Definition, Periode, Rechnungslegung und Geschäftsmodell geprüft sind.
-- Beginne mit der Kernaussage; nenne Definition und Grenzen.
----
+- Zerlege eine Kennzahl, um zu sehen, welcher Hebel sich bewegt hat; ein sinkender ROE kann von weniger Hebel kommen.
+- KPI-Steckbriefe legen Definitionen fest; prüfe, wie jede Kennzahl manipuliert werden könnte.
+- Beginne Balkenachsen bei null oder kennzeichne den Schnitt.
+- Ein Benchmark braucht gleiche Definitionen und eine genannte Vergleichsgruppe.
+- Beginne mit der Kernaussage und nenne Definition und Grenzen.

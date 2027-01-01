@@ -1,290 +1,458 @@
 competency: financial-analysis-kpis
 items:
-  - id: fak-f-ratio
+  - id: fak-f-group
     level: foundation
     difficulty: 900
     type: single
     stem:
-      en: "What is a financial ratio?"
-      de: "Was ist eine Kennzahl im Sinne einer Finanzkennzahl (Verhältniszahl)?"
+      en: "Which question does a liquidity ratio help to answer?"
+      de: "Welche Frage hilft eine Liquiditätskennzahl zu beantworten?"
     options:
-      - en: "A statement of the relative size of two figures taken from a company's financial statements"
-        de: "Eine Aussage über die relative Größe zweier Zahlen aus dem Jahresabschluss eines Unternehmens"
+      - en: "How much profit remains from each unit of revenue?"
+        de: "Wie viel Gewinn bleibt von jeder Umsatzeinheit?"
+        correct: false
+      - en: "Can the firm pay its short-term bills?"
+        de: "Kann das Unternehmen seine kurzfristigen Rechnungen bezahlen?"
         correct: true
-      - en: "The total of all items on the income statement"
-        de: "Die Summe aller Posten der Gewinn- und Verlustrechnung"
+      - en: "How quickly are inventories turned over?"
+        de: "Wie schnell werden Vorräte umgeschlagen?"
         correct: false
-      - en: "A legal limit on how much profit a company may report"
-        de: "Eine gesetzliche Grenze dafür, wie viel Gewinn ein Unternehmen ausweisen darf"
-        correct: false
-      - en: "The market price of one share"
-        de: "Der Marktpreis einer einzelnen Aktie"
+      - en: "How much of the assets is financed by equity?"
+        de: "Wie viel der Vermögenswerte ist durch Eigenkapital finanziert?"
         correct: false
     explanation:
-      en: "A financial ratio relates two figures from the financial statements, for example profit to revenue. It is not a total, a legal limit or a share price."
-      de: "Eine Finanzkennzahl setzt zwei Zahlen aus dem Jahresabschluss ins Verhältnis, zum Beispiel Gewinn zu Umsatz. Sie ist weder eine Summe noch eine gesetzliche Grenze noch ein Aktienkurs."
-    source: https://en.wikipedia.org/wiki/Financial_ratio
+      en: "Liquidity ratios look at short-term obligations. Profit per sale is profitability, stock turnover is efficiency, and the share financed by equity is solvency or structure."
+      de: "Liquiditätskennzahlen betrachten kurzfristige Verpflichtungen. Gewinn je Umsatz ist Rentabilität, Vorratsumschlag ist Effizienz, und der Eigenfinanzierungsanteil gehört zu Solvenz und Struktur."
+    source: https://openstax.org/books/principles-finance/pages/6-1-ratios-condensing-information-into-smaller-pieces
   - id: fak-f-margin
     level: foundation
-    difficulty: 950
+    difficulty: 940
     type: single
     stem:
-      en: "Net margin = net profit / revenue x 100. A company has revenue of 200,000 and net profit of 30,000. What is its net margin?"
-      de: "Umsatzrendite = Jahresüberschuss / Umsatz x 100. Ein Unternehmen hat 200.000 Umsatz und 30.000 Jahresüberschuss. Wie hoch ist die Umsatzrendite?"
+      en: "Revenue is 200,000 and net profit 20,000. What is the net margin?"
+      de: "Der Umsatz beträgt 200.000, der Jahresüberschuss 20.000. Wie hoch ist die Umsatzrendite?"
     options:
-      - en: "15 %"
-        de: "15 %"
+      - en: "90 %"
+        de: "90 %"
+        correct: false
+      - en: "1,000 %"
+        de: "1.000 %"
+        correct: false
+      - en: "10 %"
+        de: "10 %"
         correct: true
-      - en: "6,7 %"
-        de: "6,7 %"
-        correct: false
-      - en: "30 %"
-        de: "30 %"
-        correct: false
-      - en: "85 %"
-        de: "85 %"
+      - en: "0.1 %"
+        de: "0,1 %"
         correct: false
     explanation:
-      en: "30,000 / 200,000 x 100 = 15%. 85% is the share of revenue that is not kept as profit, and 6.7 is the inverted ratio (revenue divided by profit); 30% does not follow from the given figures."
-      de: "30.000 / 200.000 x 100 = 15 %. 85 % ist der Anteil des Umsatzes, der nicht als Gewinn bleibt, und 6,7 ist der Kehrwert (Umsatz geteilt durch Gewinn); 30 % folgt nicht aus den Zahlen."
-    source: https://en.wikipedia.org/wiki/Profit_margin
+      en: "Net margin = 20,000 / 200,000 = 0.10, or 10 %. 90 % is costs as a share of revenue; 1,000 % inverts the fraction; 0.1 % forgets to convert 0.10 into percent."
+      de: "Umsatzrendite = 20.000 / 200.000 = 0,10 oder 10 %. 90 % wäre der Kostenanteil; 1.000 % kehrt den Bruch um; 0,1 % vergisst die Umrechnung von 0,10 in Prozent."
+    source: https://openstax.org/books/principles-finance/pages/6-1-ratios-condensing-information-into-smaller-pieces
   - id: fak-f-current
     level: foundation
-    difficulty: 1000
+    difficulty: 980
     type: single
     stem:
-      en: "Current ratio = current assets / current liabilities. Current assets are 90,000 and current liabilities are 60,000. What is the current ratio?"
-      de: "Liquiditätsgrad 3 = Umlaufvermögen / kurzfristige Verbindlichkeiten. Das Umlaufvermögen beträgt 90.000, die kurzfristigen Verbindlichkeiten 60.000. Wie hoch ist der Liquiditätsgrad 3?"
+      en: "Current assets are 60,000 and current liabilities 40,000. What is the current ratio?"
+      de: "Das Umlaufvermögen beträgt 60.000, die kurzfristigen Verbindlichkeiten 40.000. Wie hoch ist die Current Ratio?"
     options:
-      - en: "1.5"
-        de: "1,5"
-        correct: true
       - en: "0.67"
         de: "0,67"
         correct: false
-      - en: "30,000"
-        de: "30.000"
+      - en: "1.5"
+        de: "1,5"
+        correct: true
+      - en: "20,000"
+        de: "20.000"
         correct: false
-      - en: "0.15"
-        de: "0,15"
+      - en: "100,000"
+        de: "100.000"
         correct: false
     explanation:
-      en: "90,000 / 60,000 = 1.5. The inverted fraction (0.67) answers a different question, and 30,000 is the difference in amounts, not a ratio."
-      de: "90.000 / 60.000 = 1,5. Der Kehrwert (0,67) beantwortet eine andere Frage, und 30.000 ist der Unterschied der Beträge, keine Verhältniszahl."
-    source: https://en.wikipedia.org/wiki/Current_ratio
+      en: "Current ratio = 60,000 / 40,000 = 1.5. 0.67 inverts the fraction; 20,000 is the difference (net working capital), not a ratio. A value above 1 is a buffer for short-term obligations."
+      de: "Current Ratio = 60.000 / 40.000 = 1,5. 0,67 kehrt den Bruch um; 20.000 ist die Differenz (Nettoumlaufvermögen), keine Verhältniszahl. Ein Wert über 1 ist ein Puffer für kurzfristige Verpflichtungen."
+    source: https://openstax.org/books/principles-finance-2e/pages/6-3-liquidity-ratios
   - id: fak-f-equity
+    level: foundation
+    difficulty: 1010
+    type: single
+    stem:
+      en: "Equity is 150,000 and total assets are 500,000. What share of the assets is financed by debt?"
+      de: "Das Eigenkapital beträgt 150.000, die Bilanzsumme 500.000. Welcher Anteil der Vermögenswerte ist durch Schulden finanziert?"
+    options:
+      - en: "30 %"
+        de: "30 %"
+        correct: false
+      - en: "43 %"
+        de: "43 %"
+        correct: false
+      - en: "233 %"
+        de: "233 %"
+        correct: false
+      - en: "70 %"
+        de: "70 %"
+        correct: true
+    explanation:
+      en: "Equity ratio = 150,000 / 500,000 = 30 %. The rest, 70 %, is financed by liabilities (debt-to-assets = 350,000 / 500,000). 30 % is the equity share, not the debt share."
+      de: "Eigenkapitalquote = 150.000 / 500.000 = 30 %. Der Rest, 70 %, ist durch Verbindlichkeiten finanziert (Schulden zu Vermögen = 350.000 / 500.000). 30 % ist der Eigenkapital-, nicht der Schuldenanteil."
+    source: https://openstax.org/books/principles-finance-2e/pages/6-4-solvency-ratios
+  - id: fak-f-low
+    level: foundation
+    difficulty: 1030
+    type: single
+    stem:
+      en: "A firm's current ratio is 0.9. Which is the most sensible first reaction?"
+      de: "Die Current Ratio eines Unternehmens beträgt 0,9. Was ist die sinnvollste erste Reaktion?"
+    options:
+      - en: "Conclude that the firm is insolvent"
+        de: "Schließen, dass das Unternehmen zahlungsunfähig ist"
+        correct: false
+      - en: "Accept it, because any positive ratio is fine"
+        de: "Hinnehmen, weil jeder positive Wert in Ordnung ist"
+        correct: false
+      - en: "Conclude that the firm makes a loss"
+        de: "Schließen, dass das Unternehmen Verlust macht"
+        correct: false
+      - en: "Look at the makeup of current assets and the timing of liabilities"
+        de: "Die Zusammensetzung des Umlaufvermögens und die Fälligkeiten der Verbindlichkeiten ansehen"
+        correct: true
+    explanation:
+      en: "Below 1 means current liabilities exceed current assets, which calls for a closer look at what the assets are and when the bills are due. The ratio alone does not show insolvency or a loss."
+      de: "Unter 1 übersteigen die kurzfristigen Verbindlichkeiten das Umlaufvermögen, was einen genaueren Blick darauf verlangt, woraus das Vermögen besteht und wann die Rechnungen fällig sind. Die Kennzahl allein zeigt weder Zahlungsunfähigkeit noch Verlust."
+    source: https://openstax.org/books/principles-finance-2e/pages/6-3-liquidity-ratios
+  - id: fak-f-compare
     level: foundation
     difficulty: 1050
     type: single
     stem:
-      en: "Equity ratio = equity / total assets x 100. Equity is 150,000 and total assets are 500,000. What is the equity ratio?"
-      de: "Eigenkapitalquote = Eigenkapital / Bilanzsumme x 100. Das Eigenkapital beträgt 150.000, die Bilanzsumme 500.000. Wie hoch ist die Eigenkapitalquote?"
+      en: "Firm X (retail) shows a net margin of 10 % and firm Y (wholesale) 6 %. Can you conclude that X is better managed?"
+      de: "Unternehmen X (Einzelhandel) hat eine Umsatzrendite von 10 %, Unternehmen Y (Großhandel) 6 %. Lässt sich schließen, dass X besser geführt wird?"
     options:
-      - en: "30 %"
-        de: "30 %"
+      - en: "Yes, because the higher margin always wins"
+        de: "Ja, weil die höhere Marge immer gewinnt"
+        correct: false
+      - en: "No, because ratios from different firms cannot be used"
+        de: "Nein, weil Kennzahlen verschiedener Unternehmen nicht nutzbar sind"
+        correct: false
+      - en: "Not yet; compare with industry figures and check the definitions"
+        de: "Noch nicht; mit Branchenwerten vergleichen und die Definitionen prüfen"
         correct: true
-      - en: "70 %"
-        de: "70 %"
-        correct: false
-      - en: "33.3 %"
-        de: "33,3 %"
-        correct: false
-      - en: "3.3 %"
-        de: "3,3 %"
+      - en: "Yes, because retail is less risky than wholesale"
+        de: "Ja, weil der Einzelhandel weniger riskant ist als der Großhandel"
         correct: false
     explanation:
-      en: "150,000 / 500,000 x 100 = 30%. The remaining 70% of the balance sheet total is financed by liabilities, not by equity."
-      de: "150.000 / 500.000 x 100 = 30 %. Die übrigen 70 % der Bilanzsumme sind durch Fremdkapital finanziert, nicht durch Eigenkapital."
-    source: https://en.wikipedia.org/wiki/Equity_ratio
-  - id: fak-p-gross
+      en: "Ratios need a fitting comparison: the industry, close competitors and the firm's own history, with the same formula. Different business models can have structurally different margins."
+      de: "Kennzahlen brauchen einen passenden Vergleich: Branche, enge Wettbewerber und die eigene Geschichte, mit derselben Formel. Verschiedene Geschäftsmodelle haben strukturell verschiedene Margen."
+    source: https://openstax.org/books/principles-finance/pages/6-1-ratios-condensing-information-into-smaller-pieces
+  - id: fak-p-quick
+    level: practitioner
+    difficulty: 1160
+    type: single
+    stem:
+      en: "Cash 40,000; receivables 90,000; inventory 100,000; other current assets 20,000; current liabilities 200,000. Using quick ratio = (cash + short-term investments + receivables) / current liabilities, what is it?"
+      de: "Liquide Mittel 40.000; Forderungen 90.000; Vorräte 100.000; sonstiges Umlaufvermögen 20.000; kurzfristige Verbindlichkeiten 200.000. Wie hoch ist die Quick Ratio mit (liquide Mittel + kurzfristige Anlagen + Forderungen) / kurzfristige Verbindlichkeiten?"
+    options:
+      - en: "0.75"
+        de: "0,75"
+        correct: false
+      - en: "1.25"
+        de: "1,25"
+        correct: false
+      - en: "0.65"
+        de: "0,65"
+        correct: true
+      - en: "0.20"
+        de: "0,20"
+        correct: false
+    explanation:
+      en: "(40,000 + 90,000) / 200,000 = 0.65. 0.75 subtracts only inventory from current assets (another common definition); 1.25 is the current ratio; 0.20 is the cash ratio. Write your definition down."
+      de: "(40.000 + 90.000) / 200.000 = 0,65. 0,75 zieht nur die Vorräte vom Umlaufvermögen ab (eine andere gängige Definition); 1,25 ist die Current Ratio; 0,20 die Cash Ratio. Halte deine Definition fest."
+    source: https://openstax.org/books/principles-finance-2e/pages/6-3-liquidity-ratios
+  - id: fak-p-roe
     level: practitioner
     difficulty: 1200
     type: single
     stem:
-      en: "Gross margin = (revenue - cost of goods sold) / revenue x 100. Revenue is 800,000 and cost of goods sold is 480,000. What is the gross margin?"
-      de: "Rohertragsmarge = (Umsatz - Wareneinsatz) / Umsatz x 100. Der Umsatz beträgt 800.000, der Wareneinsatz 480.000. Wie hoch ist die Rohertragsmarge?"
+      en: "Net income 48,000; equity 350,000 at the start and 450,000 at the end of the year. What is ROE based on average equity?"
+      de: "Jahresüberschuss 48.000; Eigenkapital 350.000 zu Jahresbeginn und 450.000 am Jahresende. Wie hoch ist der ROE auf Basis des durchschnittlichen Eigenkapitals?"
     options:
-      - en: "40 %"
-        de: "40 %"
-        correct: true
-      - en: "60 %"
-        de: "60 %"
-        correct: false
-      - en: "66.7 %"
-        de: "66,7 %"
-        correct: false
-      - en: "33.3 %"
-        de: "33,3 %"
-        correct: false
-    explanation:
-      en: "(800,000 - 480,000) / 800,000 x 100 = 320,000 / 800,000 x 100 = 40%. 60% is the cost share, and 66.7% would be a markup on cost (320,000 / 480,000), which uses a different base."
-      de: "(800.000 - 480.000) / 800.000 x 100 = 320.000 / 800.000 x 100 = 40 %. 60 % ist der Kostenanteil, und 66,7 % wäre ein Aufschlag auf die Kosten (320.000 / 480.000) mit anderer Bezugsgröße."
-    source: https://en.wikipedia.org/wiki/Profit_margin
-  - id: fak-p-quick
-    level: practitioner
-    difficulty: 1250
-    type: single
-    stem:
-      en: "Quick ratio = (current assets - inventory) / current liabilities. Current assets are 250,000, of which inventory is 100,000, and current liabilities are 200,000. What is the quick ratio?"
-      de: "Liquiditätsgrad 2 = (Umlaufvermögen - Vorräte) / kurzfristige Verbindlichkeiten. Das Umlaufvermögen beträgt 250.000, davon Vorräte 100.000, die kurzfristigen Verbindlichkeiten 200.000. Wie hoch ist der Liquiditätsgrad 2?"
-    options:
-      - en: "0.75"
-        de: "0,75"
-        correct: true
-      - en: "1.25"
-        de: "1,25"
-        correct: false
-      - en: "0.5"
-        de: "0,5"
-        correct: false
-      - en: "1.75"
-        de: "1,75"
-        correct: false
-    explanation:
-      en: "(250,000 - 100,000) / 200,000 = 0.75. 1.25 is the current ratio, which does not exclude inventory."
-      de: "(250.000 - 100.000) / 200.000 = 0,75. 1,25 wäre der Liquiditätsgrad 3, der die Vorräte nicht ausschließt."
-    source: https://en.wikipedia.org/wiki/Current_ratio
-  - id: fak-p-roe
-    level: practitioner
-    difficulty: 1300
-    type: single
-    stem:
-      en: "Return on equity = net income / average equity x 100, where average equity = (opening equity + closing equity) / 2. Net income is 48,000, opening equity 350,000, closing equity 450,000. What is the return on equity?"
-      de: "Eigenkapitalrentabilität = Jahresüberschuss / durchschnittliches Eigenkapital x 100, mit durchschnittlichem Eigenkapital = (Anfangswert + Endwert) / 2. Der Jahresüberschuss beträgt 48.000, das Eigenkapital zu Beginn 350.000, am Ende 450.000. Wie hoch ist die Eigenkapitalrentabilität?"
-    options:
-      - en: "12 %"
-        de: "12 %"
-        correct: true
-      - en: "10.7 %"
-        de: "10,7 %"
-        correct: false
       - en: "13.7 %"
         de: "13,7 %"
         correct: false
-      - en: "10.5 %"
-        de: "10,5 %"
+      - en: "10.7 %"
+        de: "10,7 %"
+        correct: false
+      - en: "12 %"
+        de: "12 %"
+        correct: true
+      - en: "6 %"
+        de: "6 %"
         correct: false
     explanation:
-      en: "Average equity is (350,000 + 450,000) / 2 = 400,000, so ROE = 48,000 / 400,000 x 100 = 12%. 10.7% uses closing equity and 13.7% uses opening equity; the stated formula uses the average."
-      de: "Das durchschnittliche Eigenkapital ist (350.000 + 450.000) / 2 = 400.000, also 48.000 / 400.000 x 100 = 12 %. 10,7 % nutzt den Endwert und 13,7 % den Anfangswert; die genannte Formel nutzt den Durchschnitt."
+      en: "Average equity = (350,000 + 450,000) / 2 = 400,000; 48,000 / 400,000 = 12 %. Opening equity gives about 13.7 %, closing equity about 10.7 %. The choice must be stated."
+      de: "Durchschnittliches Eigenkapital = (350.000 + 450.000) / 2 = 400.000; 48.000 / 400.000 = 12 %. Mit dem Anfangseigenkapital ergeben sich etwa 13,7 %, mit dem Endeigenkapital etwa 10,7 %. Die Wahl muss genannt werden."
     source: https://en.wikipedia.org/wiki/Return_on_equity
-  - id: fak-p-pitfall
+  - id: fak-p-markup
+    level: practitioner
+    difficulty: 1240
+    type: single
+    stem:
+      en: "A product costs 60 and sells for 100. What are the gross margin and the markup?"
+      de: "Ein Produkt kostet 60 und wird für 100 verkauft. Wie hoch sind Marge und Aufschlag?"
+    options:
+      - en: "Margin 40 %, markup 66.7 %"
+        de: "Marge 40 %, Aufschlag 66,7 %"
+        correct: true
+      - en: "Margin 66.7 %, markup 40 %"
+        de: "Marge 66,7 %, Aufschlag 40 %"
+        correct: false
+      - en: "Margin 40 %, markup 40 %"
+        de: "Marge 40 %, Aufschlag 40 %"
+        correct: false
+      - en: "Margin 60 %, markup 40 %"
+        de: "Marge 60 %, Aufschlag 40 %"
+        correct: false
+    explanation:
+      en: "Margin uses revenue as the base: 40 / 100 = 40 %. Markup uses cost as the base: 40 / 60 = 66.7 %. The same sale gives two different percentages."
+      de: "Die Marge nutzt den Umsatz als Basis: 40 / 100 = 40 %. Der Aufschlag nutzt die Kosten als Basis: 40 / 60 = 66,7 %. Derselbe Verkauf ergibt zwei verschiedene Prozentwerte."
+    source: https://en.wikipedia.org/wiki/Return_on_equity
+  - id: fak-p-debt
+    level: practitioner
+    difficulty: 1280
+    type: single
+    stem:
+      en: "Total assets are 1,000,000 and equity 450,000. What are debt-to-assets and debt-to-equity?"
+      de: "Die Bilanzsumme beträgt 1.000.000, das Eigenkapital 450.000. Wie hoch sind Schulden zu Vermögen und Schulden zu Eigenkapital?"
+    options:
+      - en: "45 % and 0.82"
+        de: "45 % und 0,82"
+        correct: false
+      - en: "55 % and 0.82"
+        de: "55 % und 0,82"
+        correct: false
+      - en: "45 % and 1.22"
+        de: "45 % und 1,22"
+        correct: false
+      - en: "55 % and 1.22"
+        de: "55 % und 1,22"
+        correct: true
+    explanation:
+      en: "Liabilities = 1,000,000 - 450,000 = 550,000. Debt-to-assets = 55 %; debt-to-equity = 550,000 / 450,000 = 1.22. 45 % and 0.82 are the equity-based mirror values. Both ratios carry the same information."
+      de: "Verbindlichkeiten = 1.000.000 - 450.000 = 550.000. Schulden zu Vermögen = 55 %; Schulden zu Eigenkapital = 550.000 / 450.000 = 1,22. 45 % und 0,82 sind die spiegelbildlichen Eigenkapitalwerte. Beide Kennzahlen tragen dieselbe Information."
+    source: https://openstax.org/books/principles-finance-2e/pages/6-4-solvency-ratios
+  - id: fak-p-tie
+    level: practitioner
+    difficulty: 1310
+    type: single
+    stem:
+      en: "EBIT is 70,000 and interest expense 10,000. What is times interest earned?"
+      de: "Das EBIT beträgt 70.000, der Zinsaufwand 10.000. Wie hoch ist die Zinsdeckung (Times Interest Earned)?"
+    options:
+      - en: "8"
+        de: "8"
+        correct: false
+      - en: "0.14"
+        de: "0,14"
+        correct: false
+      - en: "60,000"
+        de: "60.000"
+        correct: false
+      - en: "7"
+        de: "7"
+        correct: true
+    explanation:
+      en: "TIE = EBIT / interest = 70,000 / 10,000 = 7. 0.14 inverts the fraction; 60,000 is the difference. A higher value means lenders face less risk of non-payment."
+      de: "Zinsdeckung = EBIT / Zinsen = 70.000 / 10.000 = 7. 0,14 kehrt den Bruch um; 60.000 ist die Differenz. Ein höherer Wert bedeutet weniger Zahlungsrisiko für Kreditgeber."
+    source: https://openstax.org/books/principles-finance-2e/pages/6-4-solvency-ratios
+  - id: fak-p-bench
     level: practitioner
     difficulty: 1350
     type: single
     stem:
-      en: "Your company reports a net margin of 10% and a peer company reports 14%. What should you do first before concluding that the peer is more profitable?"
-      de: "Dein Unternehmen weist eine Umsatzrendite von 10 % aus, ein Vergleichsunternehmen 14 %. Was solltest du zuerst tun, bevor du folgerst, dass das Vergleichsunternehmen profitabler ist?"
+      en: "A benchmark table gives a weighted-average equity ratio for a group of 22 firms. How should you read it?"
+      de: "Eine Benchmark-Tabelle nennt eine gewichtete durchschnittliche Eigenkapitalquote für eine Gruppe von 22 Unternehmen. Wie liest du sie?"
     options:
-      - en: "Check that both figures use the same definition, period and accounting basis"
-        de: "Prüfen, ob beide Zahlen dieselbe Definition, Periode und Bilanzierungsgrundlage nutzen"
+      - en: "As the typical value for any firm in the group"
+        de: "Als typischen Wert für jedes Unternehmen der Gruppe"
+        correct: false
+      - en: "Carefully: large firms dominate weighted averages and the group is small"
+        de: "Mit Vorsicht: große Unternehmen dominieren gewichtete Durchschnitte, und die Gruppe ist klein"
         correct: true
-      - en: "Assume the higher figure is better and report it"
-        de: "Annehmen, dass die höhere Zahl besser ist, und sie melden"
+      - en: "As a target that every firm must reach"
+        de: "Als Ziel, das jedes Unternehmen erreichen muss"
         correct: false
-      - en: "Calculate the average of the two and use it as a target"
-        de: "Den Mittelwert beider bilden und als Ziel verwenden"
-        correct: false
-      - en: "Ignore the difference because ratios cannot be compared"
-        de: "Den Unterschied ignorieren, weil Kennzahlen nicht vergleichbar sind"
+      - en: "Without caution, because official statistics are exact"
+        de: "Ohne Vorsicht, weil amtliche Statistiken exakt sind"
         correct: false
     explanation:
-      en: "There is no international standard for calculating the figures in financial statements, and accounting methods differ, so ratios may not be directly comparable. Ratios can be compared once definition, period and basis are aligned."
-      de: "Es gibt keinen internationalen Standard für die Berechnung der Abschlusszahlen, und Bilanzierungsmethoden unterscheiden sich; Kennzahlen sind daher nicht ohne Weiteres vergleichbar. Nach Abgleich von Definition, Periode und Grundlage ist ein Vergleich möglich."
-    source: https://en.wikipedia.org/wiki/Financial_ratio
-  - id: fak-a-card
-    level: advanced
-    difficulty: 1450
-    type: single
-    stem:
-      en: "Which set of details makes a KPI definition on a dashboard complete enough that two colleagues compute the same number?"
-      de: "Welche Angaben machen eine KPI-Definition im Dashboard vollständig genug, dass zwei Kolleginnen oder Kollegen dieselbe Zahl berechnen?"
-    options:
-      - en: "Formula with unit and period, data source, owner and refresh rhythm"
-        de: "Formel mit Einheit und Periode, Datenquelle, verantwortliche Person und Aktualisierungsrhythmus"
-        correct: true
-      - en: "Only the name of the KPI and a colour"
-        de: "Nur der Name der KPI und eine Farbe"
-        correct: false
-      - en: "The target value and the chart type"
-        de: "Der Zielwert und der Diagrammtyp"
-        correct: false
-      - en: "The last value and the date it was shown"
-        de: "Der letzte Wert und das Datum der Anzeige"
-        correct: false
-    explanation:
-      en: "A clear definition, reliable data and appropriate interpretation make a KPI effective. Formula, source, owner and refresh rhythm remove ambiguity; a name, colour, target or last value does not."
-      de: "Eine klare Definition, verlässliche Daten und passende Interpretation machen eine KPI wirksam. Formel, Quelle, Verantwortliche und Aktualisierung beseitigen Mehrdeutigkeit; Name, Farbe, Ziel oder letzter Wert tun das nicht."
-    source: https://en.wikipedia.org/wiki/Key_performance_indicator
-  - id: fak-a-axis
-    level: advanced
-    difficulty: 1550
-    type: single
-    stem:
-      en: "A bar chart shows 98 and 102 on a value axis that starts at 96. Relative increase = (new - old) / old x 100. What is the true relative increase from 98 to 102, rounded to one decimal?"
-      de: "Ein Balkendiagramm zeigt 98 und 102 auf einer Wertachse, die bei 96 beginnt. Relativer Anstieg = (neu - alt) / alt x 100. Wie groß ist der tatsächliche relative Anstieg von 98 auf 102, auf eine Nachkommastelle gerundet?"
-    options:
-      - en: "4.1 %"
-        de: "4,1 %"
-        correct: true
-      - en: "3.9 %"
-        de: "3,9 %"
-        correct: false
-      - en: "4.0 %"
-        de: "4,0 %"
-        correct: false
-      - en: "200 %"
-        de: "200 %"
-        correct: false
-    explanation:
-      en: "(102 - 98) / 98 x 100 = 4.08%, about 4.1%. On the truncated axis the bars are 2 and 6 tall, so the second looks three times larger; this is why a truncated axis misleads."
-      de: "(102 - 98) / 98 x 100 = 4,08 %, etwa 4,1 %. Auf der gekürzten Achse sind die Balken 2 und 6 hoch, der zweite wirkt also dreimal so groß; deshalb führt eine gekürzte Achse in die Irre."
-    source: https://en.wikipedia.org/wiki/Misleading_graph
-  - id: fak-a-sowhat
-    level: advanced
-    difficulty: 1650
-    type: single
-    stem:
-      en: "Revenue rose from 1,000,000 to 1,200,000. Net profit fell from 100,000 to 96,000 (net margin = net profit / revenue). Which statement for a sales manager is correct and most useful?"
-      de: "Der Umsatz stieg von 1.000.000 auf 1.200.000. Der Jahresüberschuss sank von 100.000 auf 96.000 (Umsatzrendite = Jahresüberschuss / Umsatz). Welche Aussage für die Vertriebsleitung ist richtig und am nützlichsten?"
-    options:
-      - en: "Revenue grew but net margin fell from 10% to 8% and profit fell by 4,000; costs grew faster than revenue, so check discounts and costs before pushing more volume"
-        de: "Der Umsatz wuchs, aber die Umsatzrendite sank von 10 % auf 8 % und der Gewinn um 4.000; die Kosten wuchsen schneller als der Umsatz, prüfe daher Rabatte und Kosten, bevor mehr Menge verkauft wird"
-        correct: true
-      - en: "Revenue grew by 20%, so the year was clearly better"
-        de: "Der Umsatz wuchs um 20 %, das Jahr war also eindeutig besser"
-        correct: false
-      - en: "Net margin rose from 8% to 10%"
-        de: "Die Umsatzrendite stieg von 8 % auf 10 %"
-        correct: false
-      - en: "The ratios are not useful, so no message is possible"
-        de: "Die Kennzahlen sind nutzlos, daher ist keine Aussage möglich"
-        correct: false
-    explanation:
-      en: "96,000 / 1,200,000 = 8% versus 100,000 / 1,000,000 = 10%. A good message leads with the so-what, names the cause to check and says what to do, instead of listing numbers or celebrating revenue alone."
-      de: "96.000 / 1.200.000 = 8 % gegenüber 100.000 / 1.000.000 = 10 %. Eine gute Botschaft beginnt mit der Kernaussage, nennt die zu prüfende Ursache und eine Handlung, statt Zahlen aufzulisten oder nur den Umsatz zu feiern."
-    source: https://en.wikipedia.org/wiki/Key_performance_indicator
-  - id: fak-a-lagging
+      en: "The Bundesbank notes that weighted averages are dominated by large firms, recommends quartiles for the spread and advises caution with groups under about 30 firms."
+      de: "Die Bundesbank weist darauf hin, dass gewichtete Durchschnitte von großen Unternehmen dominiert werden, empfiehlt Quartile für die Streuung und rät bei Gruppen unter etwa 30 Unternehmen zur Vorsicht."
+    source: https://bundesbank.de/resource/blob/803472/1ab235f820eb3b66ebc392368cc295f9/472B63F073F071307366337C94F8C870/erlaeuterungen-verhaeltniszahlen-aus-jahresabschluessen-deutscher-unternehmen-data.pdf
+  - id: fak-a-roe-split
     level: advanced
     difficulty: 1500
     type: single
     stem:
-      en: "Which pair correctly names a lagging and a leading indicator?"
-      de: "Welches Paar nennt richtig einen nachlaufenden und einen vorlaufenden Indikator?"
+      en: "Net margin 6 %, asset turnover 0.8, total assets 1,000,000 stay constant, but equity rises from 450,000 to 600,000 through retained profit. What is ROE afterwards (ROE = margin x turnover x leverage)?"
+      de: "Umsatzrendite 6 %, Kapitalumschlag 0,8, die Bilanzsumme bleibt bei 1.000.000, aber das Eigenkapital steigt durch einbehaltene Gewinne von 450.000 auf 600.000. Wie hoch ist der ROE danach (ROE = Rendite x Umschlag x Hebel)?"
     options:
-      - en: "Annual revenue (lagging) and number of client proposals (leading)"
-        de: "Jahresumsatz (nachlaufend) und Anzahl der Kundenangebote (vorlaufend)"
+      - en: "10.7 %, unchanged"
+        de: "10,7 %, unverändert"
+        correct: false
+      - en: "8 %"
+        de: "8 %"
         correct: true
-      - en: "Number of client proposals (lagging) and annual revenue (leading)"
-        de: "Anzahl der Kundenangebote (nachlaufend) und Jahresumsatz (vorlaufend)"
+      - en: "12 %"
+        de: "12 %"
         correct: false
-      - en: "Annual revenue (leading) and year-end result (leading)"
-        de: "Jahresumsatz (vorlaufend) und Jahresergebnis (vorlaufend)"
-        correct: false
-      - en: "Both are lagging because all KPIs describe the past"
-        de: "Beide sind nachlaufend, weil alle KPIs die Vergangenheit beschreiben"
+      - en: "4.8 %"
+        de: "4,8 %"
         correct: false
     explanation:
-      en: "Lagging indicators measure outcomes of past activity (annual revenue); leading indicators are drivers that influence future outcomes (client proposals). A balanced set avoids over-focus on lagging measures."
-      de: "Nachlaufende Indikatoren messen Ergebnisse vergangener Tätigkeit (Jahresumsatz); vorlaufende Indikatoren sind Treiber künftiger Ergebnisse (Kundenangebote). Ein ausgewogenes Set vermeidet die Überbetonung nachlaufender Größen."
-    source: https://en.wikipedia.org/wiki/Key_performance_indicator
+      en: "Leverage = 1,000,000 / 600,000 = 1.67. ROE = 0.06 x 0.8 x 1.67 = 8 %, down from about 10.7 %. Operations are unchanged; less leverage lowers the ratio. 4.8 % forgets the leverage term."
+      de: "Hebel = 1.000.000 / 600.000 = 1,67. ROE = 0,06 x 0,8 x 1,67 = 8 %, gegenüber etwa 10,7 % zuvor. Das Geschäft ist unverändert; weniger Hebel senkt die Kennzahl. 4,8 % lässt den Hebel weg."
+    source: https://en.wikipedia.org/wiki/Return_on_equity
+  - id: fak-a-axis
+    level: advanced
+    difficulty: 1530
+    type: single
+    stem:
+      en: "Two bars show 98 and 102, drawn on an axis that starts at 96. How much larger does the second bar look, and what is the true increase?"
+      de: "Zwei Balken zeigen 98 und 102 auf einer Achse, die bei 96 beginnt. Wie viel größer wirkt der zweite Balken, und wie groß ist der echte Anstieg?"
+    options:
+      - en: "About 3 times as tall; the true increase is about 4 %"
+        de: "Etwa dreimal so hoch; der echte Anstieg beträgt etwa 4 %"
+        correct: true
+      - en: "About 4 % taller; the true increase is 3 times"
+        de: "Etwa 4 % höher; der echte Anstieg beträgt das Dreifache"
+        correct: false
+      - en: "About 2 times as tall; the true increase is about 2 %"
+        de: "Etwa doppelt so hoch; der echte Anstieg beträgt etwa 2 %"
+        correct: false
+      - en: "About the same height; the true increase is 4 %"
+        de: "Etwa gleich hoch; der echte Anstieg beträgt 4 %"
+        correct: false
+    explanation:
+      en: "Heights from 96 are 2 and 6, a factor of 3. The true change is 4 / 98, about 4.1 %. An early preprint experiment found that stronger truncation raised perceived severity; start bars at zero or label the cut."
+      de: "Die Höhen ab 96 sind 2 und 6, Faktor 3. Die echte Änderung beträgt 4 / 98, etwa 4,1 %. Ein Preprint-Experiment fand, dass stärkere Kürzung die wahrgenommene Schwere erhöht; beginne Balken bei null oder kennzeichne den Schnitt."
+    source: https://arxiv.org/pdf/1907.02035
+  - id: fak-a-window
+    level: advanced
+    difficulty: 1560
+    type: single
+    stem:
+      en: "Current assets 150,000 (of which cash 60,000), current liabilities 100,000. Just before quarter end the firm pays 50,000 of supplier invoices from cash. A bonus depends on the current ratio. What follows?"
+      de: "Umlaufvermögen 150.000 (davon liquide Mittel 60.000), kurzfristige Verbindlichkeiten 100.000. Kurz vor Quartalsende zahlt das Unternehmen 50.000 Lieferantenrechnungen aus liquiden Mitteln. Ein Bonus hängt von der Current Ratio ab. Was folgt?"
+    options:
+      - en: "The ratio rises to 2.0 while net working capital stays 50,000"
+        de: "Die Quote steigt auf 2,0, während das Nettoumlaufvermögen bei 50.000 bleibt"
+        correct: true
+      - en: "The ratio stays 1.5, because both sides fell by the same amount"
+        de: "Die Quote bleibt bei 1,5, weil beide Seiten um denselben Betrag sanken"
+        correct: false
+      - en: "The ratio falls to 1.0, because cash was spent"
+        de: "Die Quote sinkt auf 1,0, weil Geld ausgegeben wurde"
+        correct: false
+      - en: "The ratio rises to 2.0 and liquidity has clearly improved"
+        de: "Die Quote steigt auf 2,0 und die Liquidität hat sich klar verbessert"
+        correct: false
+    explanation:
+      en: "After payment: current assets 100,000, current liabilities 50,000, ratio 2.0, net working capital still 50,000. The ratio moved because of how it is built, not because the firm is better off: a gaming risk of tying a bonus to one ratio."
+      de: "Nach der Zahlung: Umlaufvermögen 100.000, kurzfristige Verbindlichkeiten 50.000, Quote 2,0, Nettoumlaufvermögen weiter 50.000. Die Quote bewegte sich wegen ihres Aufbaus, nicht weil das Unternehmen besser dasteht: ein Manipulationsrisiko, wenn ein Bonus an eine einzige Kennzahl geknüpft ist."
+    source: https://eprints.lancs.ac.uk/125634
+  - id: fak-a-bench
+    level: advanced
+    difficulty: 1580
+    type: single
+    stem:
+      en: "Your firm's turnover return is 8 %. A benchmark shows a weighted average of 5 % for a group of 25 firms, mostly large. What is the best way to report this?"
+      de: "Die Umsatzrendite deiner Firma beträgt 8 %. Ein Benchmark zeigt einen gewichteten Durchschnitt von 5 % für eine Gruppe von 25 überwiegend großen Firmen. Wie berichtest du das am besten?"
+    options:
+      - en: "\"We beat the benchmark by 3 points.\""
+        de: "„Wir schlagen den Benchmark um 3 Punkte.“"
+        correct: false
+      - en: "\"Benchmarks are unreliable, so we ignore them.\""
+        de: "„Benchmarks sind unzuverlässig, deshalb ignorieren wir sie.“"
+        correct: false
+      - en: "\"We are above a weighted average that large firms dominate; quartiles, group size and the definition of the result should be checked.\""
+        de: "„Wir liegen über einem gewichteten Durchschnitt, den große Firmen dominieren; Quartile, Gruppengröße und die Ergebnisdefinition sind zu prüfen.“"
+        correct: true
+      - en: "\"Our result is worse, because large firms are more efficient.\""
+        de: "„Unser Ergebnis ist schlechter, weil große Firmen effizienter sind.“"
+        correct: false
+    explanation:
+      en: "The Bundesbank notes that weighted averages are dominated by large firms, that quartiles show the spread, that groups under about 30 firms need caution and that the result measure (pre-tax, owner pay) matters. A benchmark is a reference, so state its limits."
+      de: "Die Bundesbank weist darauf hin, dass gewichtete Durchschnitte von Großunternehmen dominiert werden, dass Quartile die Streuung zeigen, dass Gruppen unter etwa 30 Unternehmen Vorsicht verlangen und dass das Ergebnismaß (vor Steuern, Unternehmerlohn) zählt. Ein Benchmark ist ein Bezugspunkt; nenne seine Grenzen."
+    source: https://bundesbank.de/resource/blob/803472/1ab235f820eb3b66ebc392368cc295f9/472B63F073F071307366337C94F8C870/erlaeuterungen-verhaeltniszahlen-aus-jahresabschluessen-deutscher-unternehmen-data.pdf
+  - id: fak-a-definition
+    level: advanced
+    difficulty: 1610
+    type: single
+    stem:
+      en: "Two analysts report an equity ratio of 40 % and 46 % for the same company and year. What do you check first?"
+      de: "Zwei Analysten nennen für dasselbe Unternehmen und Jahr eine Eigenkapitalquote von 40 % und 46 %. Was prüfst du zuerst?"
+    options:
+      - en: "Which analyst is more senior"
+        de: "Welcher Analyst erfahrener ist"
+        correct: false
+      - en: "Whether both used the same equity and total-assets figures and adjustments"
+        de: "Ob beide dieselben Eigenkapital- und Bilanzsummenwerte und Anpassungen genutzt haben"
+        correct: true
+      - en: "Whether the company's revenue is correct"
+        de: "Ob der Umsatz des Unternehmens stimmt"
+        correct: false
+      - en: "Which value is closer to the industry average"
+        de: "Welcher Wert näher am Branchendurchschnitt liegt"
+        correct: false
+    explanation:
+      en: "The same ratio name can rest on different definitions: adjusted equity or balance-sheet equity, adjusted total assets, items with equity character. The Bundesbank builds its ratios on adjusted figures. Reproduce both numbers from the formulas first."
+      de: "Derselbe Kennzahlenname kann auf verschiedenen Definitionen beruhen: berichtigtes oder bilanzielles Eigenkapital, berichtigte Bilanzsumme, Posten mit Eigenkapitalcharakter. Die Bundesbank baut ihre Kennzahlen auf berichtigten Größen auf. Reproduziere zuerst beide Zahlen aus den Formeln."
+    source: https://bundesbank.de/resource/blob/803472/1ab235f820eb3b66ebc392368cc295f9/472B63F073F071307366337C94F8C870/erlaeuterungen-verhaeltniszahlen-aus-jahresabschluessen-deutscher-unternehmen-data.pdf
+  - id: fak-a-sowhat
+    level: advanced
+    difficulty: 1630
+    type: single
+    stem:
+      en: "Revenue grew from 1,000,000 to 1,200,000; net profit fell from 100,000 to 96,000. Which message suits a sales director best?"
+      de: "Der Umsatz stieg von 1.000.000 auf 1.200.000; der Jahresüberschuss sank von 100.000 auf 96.000. Welche Botschaft passt am besten für eine Vertriebsleitung?"
+    options:
+      - en: "\"Net margin is 8 %.\""
+        de: "„Die Umsatzrendite beträgt 8 %.“"
+        correct: false
+      - en: "\"Revenue grew by 200,000, but we kept 4,000 less profit because costs grew faster; check discounts and delivery costs before pushing volume.\""
+        de: "„Der Umsatz stieg um 200.000, wir behielten aber 4.000 weniger Gewinn, weil die Kosten schneller wuchsen; vor mehr Menge Rabatte und Lieferkosten prüfen.“"
+        correct: true
+      - en: "\"Profit fell 4 %, so sales underperformed.\""
+        de: "„Der Gewinn sank um 4 %, also war der Vertrieb schwach.“"
+        correct: false
+      - en: "\"All ratios are attached; please review.\""
+        de: "„Alle Kennzahlen sind angehängt; bitte prüfen.“"
+        correct: false
+    explanation:
+      en: "Good reporting leads with what changed, why it matters and what to do, then gives the definition and limits. Revenue rose 20 %, so 'sales underperformed' would be wrong, and a bare ratio or a data dump leaves the decision to the reader."
+      de: "Gutes Berichten beginnt mit dem, was sich geändert hat, warum es zählt und was zu tun ist, und nennt dann Definition und Grenzen. Der Umsatz stieg um 20 %, „schwacher Vertrieb“ wäre also falsch, und eine nackte Kennzahl oder Zahlenhalde überlässt die Entscheidung dem Lesenden."
+    source: https://eprints.lancs.ac.uk/125634
+  - id: fak-a-lead
+    level: advanced
+    difficulty: 1650
+    type: single
+    stem:
+      en: "A sales dashboard should help managers act early. Which KPI is a leading indicator for revenue?"
+      de: "Ein Vertriebs-Dashboard soll Führungskräften frühes Handeln ermöglichen. Welche Kennzahl ist ein vorlaufender Indikator für den Umsatz?"
+    options:
+      - en: "Last year's annual revenue"
+        de: "Der Jahresumsatz des Vorjahres"
+        correct: false
+      - en: "Qualified proposals sent this month"
+        de: "In diesem Monat versandte qualifizierte Angebote"
+        correct: true
+      - en: "Net profit of the last quarter"
+        de: "Der Jahresüberschuss des letzten Quartals"
+        correct: false
+      - en: "Year-end equity ratio"
+        de: "Die Eigenkapitalquote zum Jahresende"
+        correct: false
+    explanation:
+      en: "Leading indicators describe drivers that tend to come before the outcome, such as proposals sent. Revenue and profit are lagging outcomes; the equity ratio is a balance-sheet structure measure. A leading KPI needs a checked link to the outcome and a gaming review."
+      de: "Vorlaufende Indikatoren beschreiben Treiber, die dem Ergebnis tendenziell vorausgehen, etwa versandte Angebote. Umsatz und Gewinn sind nachlaufende Ergebnisse; die Eigenkapitalquote misst die Bilanzstruktur. Ein vorlaufender KPI braucht eine geprüfte Verbindung zum Ergebnis und eine Manipulationsprüfung."
+    source: https://en.wikipedia.org/wiki/Performance_indicator

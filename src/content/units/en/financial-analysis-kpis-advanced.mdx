@@ -2,97 +2,90 @@
 id: financial-analysis-kpis-advanced
 competency: financial-analysis-kpis
 level: advanced
-title: "Building a KPI dashboard and communicating findings: few KPIs, clear definitions, honest charts, benchmarking cautions, limits of ratios"
+title: "Analysis that holds up: decomposing ROE, KPI cards and gaming risk, honest charts, benchmarking limits and reporting to non-finance colleagues"
 objectives:
-  - "Design a small KPI dashboard with definition, data source, owner and refresh rhythm for each KPI."
-  - "Spot and avoid misleading charts."
-  - "Explain cautions when benchmarking ratios against other companies."
-  - "Present findings to non-finance colleagues with a clear so-what."
+  - "Decompose ROE into margin, asset turnover and leverage."
+  - "Write a KPI definition card and anticipate gaming."
+  - "Judge a chart for a misleading axis."
+  - "Benchmark with the limits of the comparison stated."
+  - "Report a finding in plain language."
 minutes: 35
 resources:
+  - openstax-finance-2e-liquidity-ratios
+  - bundesbank-verhaeltniszahlen-erlaeuterungen
+  - correll-2020-truncating-y-axis
   - wikipedia-performance-indicator
   - wikipedia-misleading-graph
-  - wikipedia-financial-ratio
   - wikipedia-return-on-equity
+  - wikipedia-financial-ratio
 status: ai-draft
 sources:
-  - title: "Key performance indicator"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Key_performance_indicator
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
+  - title: "Erläuterungen zu Verhältniszahlen aus Jahresabschlüssen deutscher Unternehmen (Statistische Sonderveröffentlichung 6)"
+    author: "Deutsche Bundesbank"
+    url: https://bundesbank.de/resource/blob/803472/1ab235f820eb3b66ebc392368cc295f9/472B63F073F071307366337C94F8C870/erlaeuterungen-verhaeltniszahlen-aus-jahresabschluessen-deutscher-unternehmen-data.pdf
+    license: free-access
+    licenseUrl: https://bundesbank.de/resource/blob/803472/1ab235f820eb3b66ebc392368cc295f9/472B63F073F071307366337C94F8C870/erlaeuterungen-verhaeltniszahlen-aus-jahresabschluessen-deutscher-unternehmen-data.pdf
     usage: cited
-  - title: "Misleading graph"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Misleading_graph
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
+  - title: "Truncating the Y-Axis: Threat or Menace?"
+    author: "Correll, Bertini, Franconeri"
+    url: https://arxiv.org/pdf/1907.02035
+    license: free-access
+    licenseUrl: https://arxiv.org/pdf/1907.02035
     usage: cited
-  - title: "Financial ratio"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Financial_ratio
+  - title: "Reviewing and theorizing the unintended consequences of performance management systems"
+    author: "Franco-Santos, Otley"
+    url: https://eprints.lancs.ac.uk/125634
+    license: free-access
+    licenseUrl: https://eprints.lancs.ac.uk/125634
+    usage: cited
+  - title: "Performance indicator"
+    author: "Wikipedia contributors"
+    url: https://en.wikipedia.org/wiki/Performance_indicator
     license: CC-BY-SA-4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
     usage: cited
   - title: "Return on equity"
-    author: Wikipedia contributors
+    author: "Wikipedia contributors"
     url: https://en.wikipedia.org/wiki/Return_on_equity
     license: CC-BY-SA-4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
     usage: cited
 ---
 
+## Decomposing a ratio
+
+Return on equity can be split, by algebra, into three parts: ROE = net margin x asset turnover x leverage, with asset turnover = revenue / total assets and leverage = total assets / equity. The split shows whether a change comes from earning more per sale, using assets harder or using more debt. Use year-end or average figures consistently.
+
 ## A dashboard is a set of decisions
 
-A KPI dashboard is only useful if each number helps someone decide or act. The Key performance indicator article says KPIs provide a focus for improvement, support evidence-based decisions and that their effectiveness depends on clear definition, reliable data and appropriate interpretation; poorly designed indicators may create unintended incentives. So keep a dashboard small: a handful of KPIs tied to questions the audience actually has.
-
-## Mix of indicator types
-
-The article distinguishes lagging indicators (outcome-oriented, e.g. annual revenue; easy to measure but hard to influence directly) from leading indicators (drivers that predict future outcomes, e.g. number of client proposals; more actionable but harder to correlate) and input indicators (resources consumed). It warns that an overemphasis on lagging quantitative indicators can lead to short-termism and "gaming" of metrics, and that balanced scorecard thinking, with financial, customer, internal process and learning perspectives, prevents over-reliance on financial metrics alone.
-
-## A KPI definition card
-
-For every KPI on the dashboard, write down:
-
-1. **Name and purpose:** which question it answers.
-2. **Formula:** numerator, denominator, unit, period.
-3. **Data source:** which system or statement, and any adjustments.
-4. **Owner:** who explains changes and acts on them.
-5. **Refresh rhythm:** how often it is updated and when.
-6. **Comparison basis:** earlier periods, plan or another agreed reference.
-
-Without the card, two colleagues can calculate "margin" differently and argue about numbers instead of causes.
+Each KPI should answer a question someone will act on. *Practice, not from a cited source:* write a definition card per KPI with name and purpose, formula (numerator, denominator, unit, period), data source, owner, refresh rhythm and comparison basis. Without it, two colleagues calculate "margin" differently and argue about numbers instead of causes. A review of performance-management research (Franco-Santos and Otley, 2018; abstract read) names the most salient unintended consequences: gaming, information manipulation, selective attention, illusion of control and relationship transformation, more likely the larger the gap between assumed and real goals. So keep the set small, name who can influence each KPI and look at how it could be gamed. Mix indicator types: lagging outcomes such as revenue are easy to measure but hard to influence; leading drivers such as proposals sent are more actionable but need a checked link to the outcome (standard performance-measurement terms, background only).
 
 ## Honest charts
 
-The Misleading graph article describes ways charts can mislead; it has a section on truncated graphs, which compares a truncated axis with a full-scale one using the same data. As a rule: show the baseline, label axes and units, and choose a chart type that fits the question. If you must truncate an axis, say so in the chart.
+In online experiments with 40 and 32 participants (Correll, Bertini and Franconeri, a preprint), stronger truncation of the y-axis made a difference look more severe: starting a bar chart at 25 % instead of 0 % raised the mean rating by 0.36 on a 1 to 5 scale, and bar versus line made no significant difference. It is one early study with crowd workers, but the practical rule is cheap: start bars at zero, or label the cut, and label axes and units.
 
-## Benchmarking cautions
+## Benchmarking with limits
 
-The Financial ratio article says ratios are generally not useful unless benchmarked against past performance or another company, but also that firms in different industries face different risks, capital requirements and competition, so their ratios are usually hard to compare, and that different accounting methods can make ratios not directly comparable. Check definition, period, accounting standard and business model before comparing.
+Before comparing with a benchmark, check definition, period, accounting method and business model. The Bundesbank's notes explain that its ratios use adjusted equity and total assets, that weighted averages are dominated by large firms, that quartiles show the spread, and that groups under about 30 firms need caution; figures also cover specific years. A benchmark is a reference point, not a target.
 
-## Communicating to non-finance colleagues
+## Reporting to non-finance colleagues
 
-Lead with the so-what: what changed, why it matters and what you recommend. Then show one or two supporting numbers. Avoid jargon or explain it in one line, and state the definition and the main limit of the figure.
-
-## Limits of ratios
-
-Ratios compress information, so they hide detail. They look at the past, depend on accounting choices and give no cause by themselves. Use them to find questions, then investigate.
+*Practice, not from a cited source:* lead with what changed, why it matters and what you recommend; then one or two numbers, the definition and the main limit. Ratios compress information, look backward and give no cause; use them to find questions.
 
 ## Worked example
 
-Illustration only; all amounts are invented. Revenue grew from 1,000,000 to 1,200,000 (+20%). Net profit moved from 100,000 to 96,000. Net margin fell from 100,000 / 1,000,000 = 10% to 96,000 / 1,200,000 = 8%.
+Illustration only; all amounts are invented.
 
-- Number dump: "Revenue +20%, net profit -4%, margin 8%."
-- So-what version for the sales manager: "Revenue grew by 200,000, but we kept 4,000 less profit than last year, because costs grew faster than revenue. Before we push more volume, we should check discounts and delivery costs. Margin = net profit / revenue; the figures are unaudited."
+**Decomposition.** Net income 48,000; revenue 800,000; total assets 1,000,000; year-end equity 450,000. Net margin 6 %; asset turnover 0.8; leverage 1,000,000 / 450,000 = 2.22. ROE = 0.06 x 0.8 x 2.22, about 10.7 %, which equals 48,000 / 450,000. If next year margin and turnover stay the same but equity grows to 600,000 through retained profit, leverage falls to 1.67 and ROE to 8 %: the ratio fell although operations did not change.
 
-Chart check: two bars show 98 and 102. On an axis starting at 96 their heights are 2 and 6, so the second looks three times as large, while the true increase is 4 / 98, about 4.1%. Start the axis at zero or label the cut.
+**So-what.** Revenue grew from 1,000,000 to 1,200,000 (+20 %); net profit moved from 100,000 to 96,000; margin fell from 10 % to 8 %. Number dump: "Revenue +20 %, profit -4 %, margin 8 %." Better: "Revenue grew by 200,000, but we kept 4,000 less profit than last year because costs grew faster. Before pushing volume, we should check discounts and delivery costs. Margin = net profit / revenue; figures are unaudited."
+
+**Chart check.** Two bars show 98 and 102. On an axis starting at 96 their heights are 2 and 6, so the second looks three times as large; the true increase is 4 / 98, about 4.1 %.
 
 ## Key takeaways
 
-- A dashboard should have few KPIs, each with a definition card: formula, source, owner, refresh, comparison.
-- Balance lagging and leading indicators; beware gaming and short-termism.
-- Avoid misleading chart design: baseline, axes, units.
-- Benchmark only after checking definition, period, accounting method and business model.
-- Lead with the so-what; state definition and limits.
----
+- Decompose a ratio to see which lever moved; a falling ROE can come from less leverage.
+- KPI cards fix definitions; review how each KPI can be gamed.
+- Start bar axes at zero or label the cut.
+- A benchmark needs the same definitions and a stated comparison group.
+- Lead with the so-what and state definition and limits.

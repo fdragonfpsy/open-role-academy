@@ -1,5 +1,10 @@
 # Status
 
+## 2027-01-01 (quality agent, Fri evening) — financial-analysis-kpis
+
+- Ledger row 51 done: units (en/de, three levels) rewritten on OpenStax 6.1/6.3/6.4, § 266 HGB, the Bundesbank ratio notes, one review abstract on performance-measurement side effects and one preprint on truncated axes; carried-over Wikipedia definitions labelled. Worked examples: margins, current/quick/cash ratios, debt ratios, ROE variants and decomposition, so-what report, chart check. 19 items (6 foundation, 6 practitioner, 7 advanced) rewritten as calculations or scenarios (0 warnings). 6 new resources, 1 refreshed, knowledge note `docs/knowledge/financial-analysis-kpis.md`, human-review row (risk medium).
+- Not verified: OpenStax profitability page (not found), the Lancaster review beyond its abstract, the preprint's peer-review status and licence, Wikipedia-derived definitions, any video (none searched).
+
 ## 2027-01-01 (quality agent, Fri evening) — cost-accounting
 
 - Ledger row 50 done: units (en/de, three levels) rewritten on OpenStax 2.2, 3.2, 4.2, 10.1 and 10.3, § 255 HGB, a CC BY-SA Kostenstellen OER, and two ABC review abstracts; practice statements labelled. Worked examples: per-unit cost and volume, two allocation keys, unit cost, break-even and target profit, make-or-buy with opportunity cost, special order, CVP test. 19 items (6 foundation, 6 practitioner, 7 advanced) rewritten as scenarios or calculations (0 warnings). 5 new resources, 3 existing tagged, knowledge note `docs/knowledge/cost-accounting.md`, human-review row (risk medium).
