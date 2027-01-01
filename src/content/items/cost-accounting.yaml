@@ -1,290 +1,458 @@
 competency: cost-accounting
 items:
-  - id: ca-f-variable
+  - id: ca-f-per-unit
     level: foundation
     difficulty: 900
     type: single
     stem:
-      en: "Which of these costs typically behaves as a variable cost when output rises?"
-      de: "Welche dieser Kosten verhält sich bei steigender Produktion typischerweise variabel?"
+      en: "A bakery pays 900 rent per month and 0.60 for flour per loaf. What happens to the cost per loaf when output rises from 1,000 to 2,000 loaves?"
+      de: "Eine Bäckerei zahlt 900 Miete im Monat und 0,60 für Mehl je Brot. Was geschieht mit den Kosten je Brot, wenn die Menge von 1.000 auf 2.000 Brote steigt?"
     options:
-      - en: "Raw materials used per unit produced"
-        de: "Je Stück verbrauchtes Rohmaterial"
+      - en: "Flour stays 0.60; rent falls from 0.90 to 0.45 per loaf"
+        de: "Mehl bleibt bei 0,60; die Miete sinkt von 0,90 auf 0,45 je Brot"
         correct: true
-      - en: "Monthly rent of the factory hall"
-        de: "Monatliche Miete der Fertigungshalle"
+      - en: "Both stay the same, because the recipe does not change"
+        de: "Beides bleibt gleich, weil sich das Rezept nicht ändert"
         correct: false
-      - en: "Insurance premium for the building"
-        de: "Versicherungsprämie für das Gebäude"
+      - en: "Flour falls to 0.30; rent stays at 0.90 per loaf"
+        de: "Mehl sinkt auf 0,30; die Miete bleibt bei 0,90 je Brot"
         correct: false
-      - en: "Interest on a loan"
-        de: "Zinsen auf ein Darlehen"
+      - en: "Both halve, because output has doubled"
+        de: "Beides halbiert sich, weil sich die Menge verdoppelt hat"
         correct: false
     explanation:
-      en: "Variable costs change with the quantity produced, like materials used per unit. Rent, insurance premiums and interest are typical fixed costs for a period."
-      de: "Variable Kosten verändern sich mit der Menge, wie das je Stück verbrauchte Material. Miete, Versicherungsprämien und Zinsen sind typische Fixkosten einer Periode."
-    source: https://en.wikipedia.org/wiki/Variable_cost
+      en: "Variable cost per unit stays constant (0.60). Fixed cost is spread over more units: 900 / 1,000 = 0.90 and 900 / 2,000 = 0.45."
+      de: "Variable Kosten je Stück bleiben gleich (0,60). Fixe Kosten verteilen sich auf mehr Stücke: 900 / 1.000 = 0,90 und 900 / 2.000 = 0,45."
+    source: https://openstax.org/books/principles-managerial-accounting/pages/2-2-identify-and-apply-basic-cost-behavior-patterns
+  - id: ca-f-classify
+    level: foundation
+    difficulty: 940
+    type: single
+    stem:
+      en: "Oven electricity rises with the baking time and is shared between loaves and rolls. How do you classify it for the cost object \"loaves\"?"
+      de: "Der Backofenstrom steigt mit der Backzeit und wird von Broten und Brötchen gemeinsam genutzt. Wie ordnest du ihn für den Kostenträger „Brote“ ein?"
+    options:
+      - en: "Fixed and direct"
+        de: "Fix und Einzelkosten"
+        correct: false
+      - en: "Variable and direct"
+        de: "Variabel und Einzelkosten"
+        correct: false
+      - en: "Variable and indirect"
+        de: "Variabel und Gemeinkosten"
+        correct: true
+      - en: "Fixed and indirect"
+        de: "Fix und Gemeinkosten"
+        correct: false
+    explanation:
+      en: "It moves with output, so it is variable. It cannot be traced to loaves alone, so it is indirect (overhead). The two splits are independent."
+      de: "Er folgt der Menge und ist daher variabel. Er lässt sich nicht allein den Broten zurechnen und ist deshalb Gemeinkosten. Die beiden Einteilungen sind unabhängig voneinander."
+    source: https://openstax.org/books/principles-managerial-accounting/pages/4-2-describe-and-identify-the-three-major-components-of-product-costs-under-job-order-costing
   - id: ca-f-direct
     level: foundation
-    difficulty: 950
+    difficulty: 970
     type: single
     stem:
-      en: "A company wants to know the cost of product X. Which cost is a direct cost for product X?"
-      de: "Ein Unternehmen will die Kosten von Produkt X wissen. Welche Kostenart sind Einzelkosten für Produkt X?"
+      en: "A workshop builds a custom table for one customer. Which cost is a direct cost of that order?"
+      de: "Eine Werkstatt baut für einen Kunden einen Tisch nach Maß. Welche Kosten sind Einzelkosten dieses Auftrags?"
     options:
-      - en: "Wood used only to make product X"
-        de: "Holz, das nur für Produkt X verbraucht wird"
+      - en: "Rent of the workshop building"
+        de: "Miete des Werkstattgebäudes"
+        correct: false
+      - en: "Oak boards used for this table"
+        de: "Eichenbretter für diesen Tisch"
         correct: true
-      - en: "Rent of the building shared by all products"
-        de: "Miete des Gebäudes, das alle Produkte gemeinsam nutzen"
+      - en: "Salary of the workshop supervisor"
+        de: "Gehalt der Werkstattaufsicht"
         correct: false
-      - en: "Salary of the accounting department"
-        de: "Gehalt der Buchhaltungsabteilung"
-        correct: false
-      - en: "Electricity for the whole site"
-        de: "Strom für das gesamte Gelände"
+      - en: "Electricity for the lighting"
+        de: "Strom für die Beleuchtung"
         correct: false
     explanation:
-      en: "A direct cost can easily be traced to the cost object. Wood used only for product X can be; shared rent, administration and site-wide electricity are indirect costs (overheads)."
-      de: "Einzelkosten lassen sich dem Kostenträger direkt zurechnen. Holz nur für Produkt X geht das; gemeinsame Miete, Verwaltung und Strom für das ganze Gelände sind Gemeinkosten."
-    source: https://en.wikipedia.org/wiki/Cost_accounting
-  - id: ca-f-cost-centre
+      en: "Direct costs trace to the product: the boards. Rent, supervision and lighting support production for all orders and are overhead."
+      de: "Einzelkosten lassen sich dem Produkt zurechnen: die Bretter. Miete, Aufsicht und Beleuchtung unterstützen die Produktion für alle Aufträge und sind Gemeinkosten."
+    source: https://openstax.org/books/principles-managerial-accounting/pages/4-2-describe-and-identify-the-three-major-components-of-product-costs-under-job-order-costing
+  - id: ca-f-centre-object
     level: foundation
-    difficulty: 1000
+    difficulty: 990
     type: single
     stem:
-      en: "What is a cost centre?"
-      de: "Was ist eine Kostenstelle?"
+      en: "The IT department's costs are collected in one place, and the cost of a specific customer order is calculated separately. Which pair of terms fits?"
+      de: "Die Kosten der IT-Abteilung werden an einer Stelle gesammelt, und die Kosten eines bestimmten Kundenauftrags werden getrennt berechnet. Welches Begriffspaar passt?"
     options:
-      - en: "A department or activity to which costs are allocated, for example IT or the warehouse"
-        de: "Eine Abteilung oder Tätigkeit, der Kosten zugeordnet werden, zum Beispiel IT oder Lager"
+      - en: "Cost object: IT department; cost centre: customer order"
+        de: "Kostenträger: IT-Abteilung; Kostenstelle: Kundenauftrag"
+        correct: false
+      - en: "Cost centre: IT department; cost object: customer order"
+        de: "Kostenstelle: IT-Abteilung; Kostenträger: Kundenauftrag"
         correct: true
-      - en: "A product or service sold to customers"
-        de: "Ein an Kundschaft verkauftes Produkt oder eine Dienstleistung"
+      - en: "Both are cost centres, because both collect costs"
+        de: "Beide sind Kostenstellen, weil beide Kosten sammeln"
         correct: false
-      - en: "A bank account for paying costs"
-        de: "Ein Bankkonto zur Bezahlung von Kosten"
-        correct: false
-      - en: "The total of all fixed costs"
-        de: "Die Summe aller Fixkosten"
+      - en: "Both are cost objects, because both cause costs"
+        de: "Beide sind Kostenträger, weil beide Kosten verursachen"
         correct: false
     explanation:
-      en: "A cost centre shows where costs arise, for example a department. The product or service itself is the cost object (Kostenträger)."
-      de: "Eine Kostenstelle zeigt, wo Kosten entstehen, zum Beispiel eine Abteilung. Das Produkt oder die Dienstleistung selbst ist der Kostenträger."
-    source: https://en.wikipedia.org/wiki/Cost_centre
-  - id: ca-f-cost-object
+      en: "A cost centre is where costs arise (Kostenstelle); a cost object is what you want to know the cost of (Kostenträger)."
+      de: "Eine Kostenstelle ist der Ort, an dem Kosten entstehen; ein Kostenträger ist das, dessen Kosten du kennen willst."
+    source: https://duepublico2.uni-due.de/servlets/MCRFileNodeServlet/duepublico_derivate_00070658/15_Kostenstellen_-verteilung_OER.pdf
+  - id: ca-f-mixed
+    level: foundation
+    difficulty: 1020
+    type: single
+    stem:
+      en: "A phone plan charges 20 per month plus 0.10 per minute (Y = a + bx). What does a month with 300 minutes cost?"
+      de: "Ein Telefontarif kostet 20 im Monat plus 0,10 je Minute (Y = a + bx). Was kostet ein Monat mit 300 Minuten?"
+    options:
+      - en: "30"
+        de: "30"
+        correct: false
+      - en: "50"
+        de: "50"
+        correct: true
+      - en: "23"
+        de: "23"
+        correct: false
+      - en: "80"
+        de: "80"
+        correct: false
+    explanation:
+      en: "Y = 20 + 0.10 x 300 = 50. The fixed part is a = 20 and the variable part is b x = 30. 30 forgets the fixed part."
+      de: "Y = 20 + 0,10 x 300 = 50. Der fixe Teil ist a = 20, der variable Teil b x = 30. Mit 30 wird der fixe Teil vergessen."
+    source: https://openstax.org/books/principles-managerial-accounting/pages/2-2-identify-and-apply-basic-cost-behavior-patterns
+  - id: ca-f-range
     level: foundation
     difficulty: 1050
     type: single
     stem:
-      en: "Which of these is a cost object (Kostenträger)?"
-      de: "Was ist ein Kostenträger?"
+      en: "Rent of 1,000 per month covers a shop that fits up to 600 T-shirts of stock and production. For 700 shirts a second unit at 1,000 is needed. What does this show?"
+      de: "Eine Miete von 1.000 im Monat deckt einen Laden, in den Lager und Produktion für bis zu 600 T-Shirts passen. Für 700 Shirts braucht es eine zweite Einheit für 1.000. Was zeigt das?"
     options:
-      - en: "A product or service produced by the company"
-        de: "Ein vom Unternehmen hergestelltes Produkt oder eine Dienstleistung"
+      - en: "Rent is a variable cost"
+        de: "Die Miete ist eine variable Kostenart"
+        correct: false
+      - en: "Fixed costs stay fixed only within a relevant range of activity"
+        de: "Fixe Kosten bleiben nur in einem relevanten Bereich der Aktivität fix"
         correct: true
-      - en: "The IT department"
-        de: "Die IT-Abteilung"
+      - en: "Rent per shirt is constant at every volume"
+        de: "Die Miete je Shirt ist bei jeder Menge konstant"
         correct: false
-      - en: "Rent as a type of cost"
-        de: "Miete als Kostenart"
-        correct: false
-      - en: "The employee who books the costs"
-        de: "Die Person, die die Kosten bucht"
+      - en: "The extra rent is a sunk cost"
+        de: "Die zusätzliche Miete ist eine versunkene Kostenart"
         correct: false
     explanation:
-      en: "Cost objects are the products or services whose cost you want to know. The IT department is a cost centre and rent is a cost type."
-      de: "Kostenträger sind die Produkte oder Dienstleistungen, deren Kosten man wissen will. Die IT-Abteilung ist eine Kostenstelle, Miete eine Kostenart."
-    source: https://de.wikipedia.org/wiki/Kostenträger
-  - id: ca-p-allocation
+      en: "Within 0 to 600 shirts total rent is fixed at 1,000; at 700 shirts it is 2,000. Cost behaviour patterns hold within a relevant range."
+      de: "Im Bereich von 0 bis 600 Shirts ist die Miete mit 1.000 fix; bei 700 Shirts beträgt sie 2.000. Kostenverläufe gelten innerhalb eines relevanten Bereichs."
+    source: https://openstax.org/books/principles-managerial-accounting/pages/2-2-identify-and-apply-basic-cost-behavior-patterns
+  - id: ca-p-rate
     level: practitioner
-    difficulty: 1150
+    difficulty: 1160
     type: single
     stem:
-      en: "Overhead of 6,000 is allocated by floor area. Department X uses 200 square metres and department Y uses 100. How much is allocated to X?"
-      de: "Gemeinkosten von 6.000 werden nach Fläche umgelegt. Abteilung X nutzt 200 Quadratmeter, Abteilung Y 100. Wie viel wird X zugeordnet?"
+      en: "Estimated overhead is 180,000 and expected activity is 60,000 machine hours. A job uses 45 machine hours. How much overhead is allocated to it?"
+      de: "Die geschätzten Gemeinkosten betragen 180.000, die erwartete Aktivität 60.000 Maschinenstunden. Ein Auftrag nutzt 45 Maschinenstunden. Wie viele Gemeinkosten werden ihm zugeteilt?"
     options:
-      - en: "4,000"
-        de: "4.000"
+      - en: "15"
+        de: "15"
+        correct: false
+      - en: "135"
+        de: "135"
         correct: true
-      - en: "2,000"
-        de: "2.000"
+      - en: "225"
+        de: "225"
         correct: false
       - en: "3,000"
         de: "3.000"
         correct: false
-      - en: "6,000"
-        de: "6.000"
+    explanation:
+      en: "Rate = 180,000 / 60,000 = 3.00 per hour. Allocation = 3.00 x 45 = 135. 15 divides hours by the rate instead of multiplying."
+      de: "Satz = 180.000 / 60.000 = 3,00 je Stunde. Verteilung = 3,00 x 45 = 135. Bei 15 wurden die Stunden durch den Satz geteilt statt multipliziert."
+    source: https://openstax.org/books/principles-managerial-accounting/pages/4-2-describe-and-identify-the-three-major-components-of-product-costs-under-job-order-costing
+  - id: ca-p-key
+    level: practitioner
+    difficulty: 1210
+    type: single
+    stem:
+      en: "Maintenance overhead is 12,000. Product A used 300 machine hours and 100 labour hours; product B used 100 machine hours and 100 labour hours. What does B receive by machine hours and by labour hours?"
+      de: "Die Instandhaltungs-Gemeinkosten betragen 12.000. Produkt A nutzte 300 Maschinenstunden und 100 Fertigungsstunden; Produkt B 100 Maschinenstunden und 100 Fertigungsstunden. Was erhält B nach Maschinenstunden und nach Fertigungsstunden?"
+    options:
+      - en: "6,000 and 3,000"
+        de: "6.000 und 3.000"
+        correct: false
+      - en: "3,000 and 3,000"
+        de: "3.000 und 3.000"
+        correct: false
+      - en: "3,000 and 6,000"
+        de: "3.000 und 6.000"
+        correct: true
+      - en: "9,000 and 6,000"
+        de: "9.000 und 6.000"
         correct: false
     explanation:
-      en: "Rate = 6,000 / 300 = 20 per square metre. X receives 200 x 20 = 4,000 and Y receives 100 x 20 = 2,000."
-      de: "Satz = 6.000 / 300 = 20 je Quadratmeter. X erhält 200 x 20 = 4.000, Y erhält 100 x 20 = 2.000."
-    source: https://en.wikipedia.org/wiki/Cost_accounting
-  - id: ca-p-unit-cost
+      en: "Machine hours: 12,000 / 400 = 30 per hour, B gets 3,000. Labour hours: 12,000 / 200 = 60 per hour, B gets 6,000. The key doubles B's overhead, so justify it by what causes maintenance."
+      de: "Maschinenstunden: 12.000 / 400 = 30 je Stunde, B erhält 3.000. Fertigungsstunden: 12.000 / 200 = 60 je Stunde, B erhält 6.000. Der Schlüssel verdoppelt die Gemeinkosten von B; begründe ihn mit der Ursache der Instandhaltung."
+    source: https://duepublico2.uni-due.de/servlets/MCRFileNodeServlet/duepublico_derivate_00070658/15_Kostenstellen_-verteilung_OER.pdf
+  - id: ca-p-breakeven-target
     level: practitioner
     difficulty: 1250
     type: single
     stem:
-      en: "A product has direct costs of 10,000 and allocated overhead of 2,000 for 400 units. What is the unit cost?"
-      de: "Ein Produkt hat Einzelkosten von 10.000 und umgelegte Gemeinkosten von 2.000 bei 400 Stück. Wie hoch sind die Stückkosten?"
+      en: "Price 20, variable cost 12, fixed costs 4,000 per month. How many units must be sold to earn a monthly profit of 1,600?"
+      de: "Preis 20, variable Kosten 12, Fixkosten 4.000 im Monat. Wie viele Stück müssen verkauft werden, um einen Monatsgewinn von 1.600 zu erzielen?"
     options:
-      - en: "30"
-        de: "30"
+      - en: "500"
+        de: "500"
+        correct: false
+      - en: "200"
+        de: "200"
+        correct: false
+      - en: "700"
+        de: "700"
         correct: true
-      - en: "25"
-        de: "25"
-        correct: false
-      - en: "5"
-        de: "5"
-        correct: false
-      - en: "35"
-        de: "35"
+      - en: "280"
+        de: "280"
         correct: false
     explanation:
-      en: "Unit cost = (10,000 + 2,000) / 400 = 12,000 / 400 = 30. Using only direct costs gives 25, which leaves out the overhead."
-      de: "Stückkosten = (10.000 + 2.000) / 400 = 12.000 / 400 = 30. Nur die Einzelkosten ergäben 25 und lassen die Gemeinkosten aus."
-    source: https://en.wikipedia.org/wiki/Cost_accounting
-  - id: ca-p-cm
+      en: "Contribution margin = 20 - 12 = 8. Units = (4,000 + 1,600) / 8 = 700. 500 is break-even without the profit target; 200 is 1,600 / 8 without fixed costs."
+      de: "Deckungsbeitrag = 20 - 12 = 8. Stück = (4.000 + 1.600) / 8 = 700. 500 ist der Break-even ohne Gewinnziel; 200 ist 1.600 / 8 ohne Fixkosten."
+    source: https://openstax.org/books/principles-managerial-accounting/pages/3-2-calculate-a-break-even-point-in-units-and-dollars
+  - id: ca-p-revenue
     level: practitioner
-    difficulty: 1300
+    difficulty: 1290
     type: single
     stem:
-      en: "A product sells for 50 per unit. The variable cost is 32 per unit. What is the contribution margin per unit?"
-      de: "Ein Produkt wird für 50 je Stück verkauft. Die variablen Kosten betragen 32 je Stück. Wie hoch ist der Deckungsbeitrag je Stück?"
+      en: "Price 50, variable cost 30 per unit, fixed costs 8,000. What is the break-even revenue?"
+      de: "Preis 50, variable Kosten 30 je Stück, Fixkosten 8.000. Wie hoch ist der Break-even-Umsatz?"
     options:
+      - en: "16,000"
+        de: "16.000"
+        correct: false
+      - en: "400"
+        de: "400"
+        correct: false
+      - en: "26,667"
+        de: "26.667"
+        correct: false
+      - en: "20,000"
+        de: "20.000"
+        correct: true
+    explanation:
+      en: "Margin 20, ratio 20 / 50 = 0.40. Break-even revenue = 8,000 / 0.40 = 20,000 (400 units x 50). 400 is the quantity, not the revenue."
+      de: "Deckungsbeitrag 20, Quote 20 / 50 = 0,40. Break-even-Umsatz = 8.000 / 0,40 = 20.000 (400 Stück x 50). 400 ist die Menge, nicht der Umsatz."
+    source: https://openstax.org/books/principles-managerial-accounting/pages/3-2-calculate-a-break-even-point-in-units-and-dollars
+  - id: ca-p-unit-cost
+    level: practitioner
+    difficulty: 1320
+    type: single
+    stem:
+      en: "Product A: direct costs 12,000 for 1,500 units; allocated overhead 9,000. What is the unit cost?"
+      de: "Produkt A: Einzelkosten 12.000 für 1.500 Stück; verteilte Gemeinkosten 9.000. Wie hoch sind die Stückkosten?"
+    options:
+      - en: "8"
+        de: "8"
+        correct: false
+      - en: "6"
+        de: "6"
+        correct: false
+      - en: "14"
+        de: "14"
+        correct: true
       - en: "18"
         de: "18"
-        correct: true
-      - en: "32"
-        de: "32"
-        correct: false
-      - en: "82"
-        de: "82"
-        correct: false
-      - en: "50"
-        de: "50"
         correct: false
     explanation:
-      en: "Contribution margin per unit = price - variable cost per unit = 50 - 32 = 18. It is what each unit contributes to covering fixed costs."
-      de: "Deckungsbeitrag je Stück = Preis - variable Stückkosten = 50 - 32 = 18. Das ist der Beitrag jedes Stücks zur Deckung der Fixkosten."
-    source: https://en.wikipedia.org/wiki/Contribution_margin
-  - id: ca-p-breakeven
+      en: "(12,000 + 9,000) / 1,500 = 14: 8 direct plus 6 overhead per unit. 8 leaves out the overhead."
+      de: "(12.000 + 9.000) / 1.500 = 14: 8 Einzelkosten plus 6 Gemeinkosten je Stück. Bei 8 fehlen die Gemeinkosten."
+    source: https://openstax.org/books/principles-managerial-accounting/pages/4-2-describe-and-identify-the-three-major-components-of-product-costs-under-job-order-costing
+  - id: ca-p-hgb
     level: practitioner
     difficulty: 1350
     type: single
     stem:
-      en: "Price is 50 per unit, variable cost is 32 per unit and fixed costs are 9,000 per month. How many units must be sold to break even?"
-      de: "Der Preis beträgt 50 je Stück, die variablen Kosten 32 je Stück und die Fixkosten 9.000 pro Monat. Wie viele Stück müssen verkauft werden, um die Gewinnschwelle zu erreichen?"
+      en: "Under § 255 (2) HGB (Germany), which cost may not be included in the production cost of inventory?"
+      de: "Welche Kosten dürfen nach § 255 Abs. 2 HGB (Deutschland) nicht in die Herstellungskosten der Vorräte einbezogen werden?"
     options:
-      - en: "500"
-        de: "500"
+      - en: "Appropriate parts of production overhead"
+        de: "Angemessene Teile der Fertigungsgemeinkosten"
+        correct: false
+      - en: "Distribution costs"
+        de: "Vertriebskosten"
         correct: true
-      - en: "250"
-        de: "250"
+      - en: "Material costs of the product"
+        de: "Materialkosten des Produkts"
         correct: false
-      - en: "180"
-        de: "180"
-        correct: false
-      - en: "9,000"
-        de: "9.000"
+      - en: "Special costs of production for the product"
+        de: "Sonderkosten der Fertigung für das Produkt"
         correct: false
     explanation:
-      en: "Contribution margin = 50 - 32 = 18. Break-even quantity = 9,000 / 18 = 500 units. Dividing by the price (180) ignores the variable costs."
-      de: "Deckungsbeitrag = 50 - 32 = 18. Break-even-Menge = 9.000 / 18 = 500 Stück. Eine Division durch den Preis (180) ignoriert die variablen Kosten."
-    source: https://en.wikipedia.org/wiki/Contribution_margin
-  - id: ca-a-make-buy
+      en: "§ 255 (2) HGB requires material, production and special production costs and appropriate parts of production overhead; research and distribution costs may not be included. A management full cost with distribution costs is not the balance-sheet value."
+      de: "§ 255 Abs. 2 HGB verlangt Material-, Fertigungs- und Sonderkosten der Fertigung sowie angemessene Teile der Gemeinkosten; Forschungs- und Vertriebskosten dürfen nicht einbezogen werden. Ein Vollkostenwert der Kostenrechnung mit Vertriebskosten ist nicht der Bilanzwert."
+    source: https://www.gesetze-im-internet.de/hgb/__255.html
+  - id: ca-a-relevant
     level: advanced
     difficulty: 1500
     type: single
     stem:
-      en: "A company can make 5,000 parts in-house at a variable cost of 7 each, or buy them for 9 each. Fixed costs, including depreciation on a machine already bought for 50,000, stay the same either way. What is the better choice?"
-      de: "Ein Unternehmen kann 5.000 Teile selbst fertigen (variable Kosten 7 je Teil) oder für 9 je Teil zukaufen. Die Fixkosten, einschließlich der Abschreibung auf eine bereits für 50.000 gekaufte Maschine, bleiben in beiden Fällen gleich. Was ist die bessere Wahl?"
+      en: "Make or buy for 5,000 parts. Costs of making: variable 35,000; a supervisor (5,000) who would go if production stopped; allocated overhead 15,000 that continues either way; depreciation 10,000 on a machine already bought. Which costs are relevant?"
+      de: "Eigenfertigung oder Zukauf für 5.000 Teile. Kosten der Eigenfertigung: variabel 35.000; eine Aufsicht (5.000), die bei Produktionsstopp entfiele; verteilte Gemeinkosten 15.000, die in jedem Fall weiterlaufen; Abschreibung 10.000 auf eine bereits gekaufte Maschine. Welche Kosten sind relevant?"
     options:
-      - en: "Make; it is cheaper by 10,000"
-        de: "Eigenfertigung; sie ist um 10.000 günstiger"
+      - en: "Variable costs and the supervisor"
+        de: "Die variablen Kosten und die Aufsicht"
         correct: true
-      - en: "Buy; it is cheaper by 10,000"
-        de: "Zukauf; er ist um 10.000 günstiger"
+      - en: "Variable costs, supervisor, overhead and depreciation"
+        de: "Die variablen Kosten, die Aufsicht, die Gemeinkosten und die Abschreibung"
         correct: false
-      - en: "Buy, because the machine cost 50,000"
-        de: "Zukauf, weil die Maschine 50.000 gekostet hat"
+      - en: "Allocated overhead and depreciation"
+        de: "Die verteilten Gemeinkosten und die Abschreibung"
         correct: false
-      - en: "Both cost the same"
-        de: "Beides kostet gleich viel"
+      - en: "Variable costs only"
+        de: "Nur die variablen Kosten"
         correct: false
     explanation:
-      en: "Only relevant costs count: making costs 5,000 x 7 = 35,000, buying costs 5,000 x 9 = 45,000, so making saves 10,000. The machine price is a sunk cost and the unchanged fixed costs do not differ between the options."
-      de: "Nur relevante Kosten zählen: Fertigung kostet 5.000 x 7 = 35.000, Zukauf 5.000 x 9 = 45.000, die Eigenfertigung spart also 10.000. Der Maschinenpreis sind versunkene Kosten, und die unveränderten Fixkosten unterscheiden die Optionen nicht."
-    source: https://en.wikipedia.org/wiki/Sunk_cost
+      en: "Relevant costs are future and differ between alternatives. The variable costs and the supervisor disappear if you buy (40,000). Overhead continues and depreciation is sunk, so both are the same either way."
+      de: "Relevante Kosten sind künftig und unterscheiden sich zwischen den Alternativen. Variable Kosten und die Aufsicht entfallen beim Zukauf (40.000). Gemeinkosten laufen weiter und die Abschreibung ist versunken; beides ist in jedem Fall gleich."
+    source: https://openstax.org/books/principles-managerial-accounting/pages/10-1-identify-relevant-information-for-decision-making
+  - id: ca-a-make-buy
+    level: advanced
+    difficulty: 1540
+    type: single
+    stem:
+      en: "8,000 parts: making costs 6 variable per part plus 12,000 of avoidable fixed costs; 20,000 of allocated overhead continues either way. Buying costs 8 per part. What is the right decision?"
+      de: "8.000 Teile: Die Eigenfertigung kostet 6 variabel je Teil plus 12.000 vermeidbare Fixkosten; 20.000 verteilte Gemeinkosten laufen in jedem Fall weiter. Der Zukauf kostet 8 je Teil. Wie lautet die richtige Entscheidung?"
+    options:
+      - en: "Buy, because it is 16,000 cheaper than full-cost making"
+        de: "Zukaufen, weil es 16.000 günstiger ist als die Eigenfertigung zu Vollkosten"
+        correct: false
+      - en: "Make, because it is 4,000 cheaper on relevant costs"
+        de: "Selbst fertigen, weil es bei relevanten Kosten 4.000 günstiger ist"
+        correct: true
+      - en: "Buy, because it is 4,000 cheaper on relevant costs"
+        de: "Zukaufen, weil es bei relevanten Kosten 4.000 günstiger ist"
+        correct: false
+      - en: "Make, because it is 16,000 cheaper on relevant costs"
+        de: "Selbst fertigen, weil es bei relevanten Kosten 16.000 günstiger ist"
+        correct: false
+    explanation:
+      en: "Relevant cost of making = 8,000 x 6 + 12,000 = 60,000; buying = 64,000. Making is 4,000 cheaper. The full-cost view (80,000) wrongly includes the 20,000 that continues either way."
+      de: "Relevante Kosten der Eigenfertigung = 8.000 x 6 + 12.000 = 60.000; Zukauf = 64.000. Die Eigenfertigung ist 4.000 günstiger. Die Vollkostensicht (80.000) bezieht fälschlich die 20.000 ein, die in jedem Fall weiterlaufen."
+    source: https://openstax.org/books/principles-managerial-accounting/pages/10-3-evaluate-and-determine-whether-to-make-or-buy-a-component
+  - id: ca-a-opportunity
+    level: advanced
+    difficulty: 1570
+    type: single
+    stem:
+      en: "In the previous case, the capacity freed by buying could earn a contribution of 6,000 elsewhere. How does this change the decision?"
+      de: "Im vorigen Fall könnte die durch den Zukauf frei werdende Kapazität anderswo einen Deckungsbeitrag von 6.000 erzielen. Wie ändert das die Entscheidung?"
+    options:
+      - en: "It does not change it, because capacity is not a cost"
+        de: "Sie ändert sich nicht, weil Kapazität keine Kosten verursacht"
+        correct: false
+      - en: "Buying now costs 58,000 net against 60,000 for making, so buying wins"
+        de: "Der Zukauf kostet nun netto 58.000 gegen 60.000 für die Eigenfertigung, Zukauf gewinnt"
+        correct: true
+      - en: "Making now costs 66,000, so buying wins"
+        de: "Die Eigenfertigung kostet nun 66.000, daher gewinnt der Zukauf"
+        correct: false
+      - en: "Buying now costs 70,000 net, so making wins"
+        de: "Der Zukauf kostet nun netto 70.000, daher gewinnt die Eigenfertigung"
+        correct: false
+    explanation:
+      en: "The opportunity cost of making is the 6,000 given up. Compare 60,000 for making with 64,000 - 6,000 = 58,000 net for buying; the difference is 2,000 in favour of buying. Check that the 6,000 is realistic before acting on it."
+      de: "Die Opportunitätskosten der Eigenfertigung sind die entgangenen 6.000. Vergleiche 60.000 für die Eigenfertigung mit 64.000 - 6.000 = 58.000 netto für den Zukauf; 2.000 sprechen für den Zukauf. Prüfe, ob die 6.000 realistisch sind, bevor du danach handelst."
+    source: https://openstax.org/books/principles-managerial-accounting/pages/10-1-identify-relevant-information-for-decision-making
+  - id: ca-a-special
+    level: advanced
+    difficulty: 1590
+    type: single
+    stem:
+      en: "Full cost per unit is 14, variable cost 12. A customer offers 13 per unit for 500 units; capacity is idle and fixed costs do not change. What is the effect on profit?"
+      de: "Die Vollkosten je Stück betragen 14, die variablen Kosten 12. Ein Kunde bietet 13 je Stück für 500 Stück; die Kapazität ist frei und die Fixkosten ändern sich nicht. Wie wirkt sich das auf den Gewinn aus?"
+    options:
+      - en: "-500, because the price is below full cost"
+        de: "-500, weil der Preis unter den Vollkosten liegt"
+        correct: false
+      - en: "0, because fixed costs must be recovered first"
+        de: "0, weil zuerst die Fixkosten gedeckt sein müssen"
+        correct: false
+      - en: "+6,500, the revenue of the order"
+        de: "+6.500, der Erlös des Auftrags"
+        correct: false
+      - en: "+500, the contribution of 1 per unit"
+        de: "+500, der Deckungsbeitrag von 1 je Stück"
+        correct: true
+    explanation:
+      en: "Incremental profit = (13 - 12) x 500 = 500. Full cost includes fixed amounts that do not change, so the -500 view is misleading. Also check whether the lower price sets a precedent for other customers."
+      de: "Zusätzlicher Gewinn = (13 - 12) x 500 = 500. Die Vollkosten enthalten fixe Beträge, die sich nicht ändern; die Sicht mit -500 führt daher in die Irre. Prüfe auch, ob der niedrigere Preis andere Kunden beeinflusst."
+    source: https://openstax.org/books/principles-managerial-accounting/pages/10-1-identify-relevant-information-for-decision-making
   - id: ca-a-cost-plus
     level: advanced
-    difficulty: 1550
+    difficulty: 1610
     type: single
     stem:
-      en: "The full unit cost is 40. Cost-plus pricing adds a markup of 25 percent on cost. What is the price?"
-      de: "Die vollen Stückkosten betragen 40. Bei der Zuschlagskalkulation wird ein Aufschlag von 25 Prozent auf die Kosten addiert. Wie hoch ist der Preis?"
+      en: "Full cost per unit is 14; your policy is a 25 % markup, giving 17.50. The market price is 16 and variable cost is 12. What is the sensible use of the cost information?"
+      de: "Die Vollkosten je Stück betragen 14; deine Vorgabe ist ein Aufschlag von 25 %, das ergibt 17,50. Der Marktpreis liegt bei 16, die variablen Kosten bei 12. Wie nutzt du die Kosteninformation sinnvoll?"
     options:
-      - en: "50"
-        de: "50"
+      - en: "Refuse to sell below 17.50 to protect the policy"
+        de: "Nicht unter 17,50 verkaufen, um die Vorgabe zu schützen"
+        correct: false
+      - en: "Raise the markup until the price reaches the competitor"
+        de: "Den Aufschlag erhöhen, bis der Preis beim Wettbewerber liegt"
+        correct: false
+      - en: "Use 17.50 as a reference, test 16 against the variable cost of 12 and the expected volume"
+        de: "17,50 als Referenz nutzen und 16 gegen die variablen Kosten von 12 und die erwartete Menge prüfen"
         correct: true
-      - en: "45"
-        de: "45"
-        correct: false
-      - en: "65"
-        de: "65"
-        correct: false
-      - en: "40"
-        de: "40"
+      - en: "Ignore the cost figures, because the market decides"
+        de: "Die Kosten ignorieren, weil der Markt entscheidet"
         correct: false
     explanation:
-      en: "A markup on cost is 40 x 25% = 10, so the price is 40 + 10 = 50. Whether the market accepts that price is a separate question that cost-plus does not answer."
-      de: "Ein Aufschlag auf die Kosten beträgt 40 x 25 % = 10, der Preis also 40 + 10 = 50. Ob der Markt diesen Preis akzeptiert, ist eine eigene Frage, die die Zuschlagskalkulation nicht beantwortet."
-    source: https://en.wikipedia.org/wiki/Cost_accounting
-  - id: ca-a-abc
-    level: advanced
-    difficulty: 1600
-    type: single
-    stem:
-      en: "How does activity-based costing (ABC) assign overhead to products?"
-      de: "Wie ordnet die Prozesskostenrechnung (Activity-based Costing) Gemeinkosten den Produkten zu?"
-    options:
-      - en: "According to each product's actual consumption of activities"
-        de: "Nach dem tatsächlichen Verbrauch von Tätigkeiten durch das jeweilige Produkt"
-        correct: true
-      - en: "Equally to every product, regardless of use"
-        de: "Gleichmäßig auf jedes Produkt, unabhängig von der Nutzung"
-        correct: false
-      - en: "Only according to the selling price"
-        de: "Allein nach dem Verkaufspreis"
-        correct: false
-      - en: "It does not assign overhead at all"
-        de: "Sie ordnet Gemeinkosten gar nicht zu"
-        correct: false
-    explanation:
-      en: "ABC identifies activities and assigns each activity's cost to products according to their actual consumption, which turns more overhead into directly assigned cost."
-      de: "ABC identifiziert Tätigkeiten und ordnet deren Kosten den Produkten nach tatsächlichem Verbrauch zu, wodurch mehr Gemeinkosten direkt zugeordnet werden."
-    source: https://en.wikipedia.org/wiki/Activity-based_costing
+      en: "At 16 each unit contributes 4 toward fixed costs; whether that is enough depends on the volume. Cost-plus shows a reference, the variable cost sets the floor, and the market sets what is achievable."
+      de: "Bei 16 trägt jede Einheit 4 zu den Fixkosten bei; ob das reicht, hängt von der Menge ab. Die Zuschlagskalkulation liefert eine Referenz, die variablen Kosten setzen die Untergrenze, und der Markt bestimmt, was erreichbar ist."
+    source: https://openstax.org/books/principles-managerial-accounting/pages/10-1-identify-relevant-information-for-decision-making
   - id: ca-a-cvp
+    level: advanced
+    difficulty: 1630
+    type: single
+    stem:
+      en: "Price 20, variable cost 12, fixed costs 4,000 give a break-even of 500 units. The price drops to 18. What is the new break-even quantity?"
+      de: "Preis 20, variable Kosten 12 und Fixkosten 4.000 ergeben einen Break-even von 500 Stück. Der Preis sinkt auf 18. Wie hoch ist die neue Break-even-Menge?"
+    options:
+      - en: "500, because fixed costs have not changed"
+        de: "500, weil sich die Fixkosten nicht geändert haben"
+        correct: false
+      - en: "667, because the margin is now 6"
+        de: "667, weil der Deckungsbeitrag nun 6 beträgt"
+        correct: true
+      - en: "571, because the margin is now 7"
+        de: "571, weil der Deckungsbeitrag nun 7 beträgt"
+        correct: false
+      - en: "800, because the margin is now 5"
+        de: "800, weil der Deckungsbeitrag nun 5 beträgt"
+        correct: false
+    explanation:
+      en: "New margin = 18 - 12 = 6; 4,000 / 6 = 666.7, so 667 units. A 10 % price cut raises break-even by a third because the margin shrinks by a quarter. Re-running the formula with changed inputs is the point of a sensitivity check."
+      de: "Neuer Deckungsbeitrag = 18 - 12 = 6; 4.000 / 6 = 666,7, also 667 Stück. Eine Preissenkung um 10 % hebt den Break-even um ein Drittel, weil der Deckungsbeitrag um ein Viertel schrumpft. Die Formel mit geänderten Eingaben neu zu rechnen ist der Kern einer Sensitivitätsprüfung."
+    source: https://openstax.org/books/principles-managerial-accounting/pages/3-2-calculate-a-break-even-point-in-units-and-dollars
+  - id: ca-a-abc
     level: advanced
     difficulty: 1650
     type: single
     stem:
-      en: "Which simplifying assumption is typical for a basic break-even calculation?"
-      de: "Welche vereinfachende Annahme ist für eine einfache Break-even-Rechnung typisch?"
+      en: "Setup overhead of 100,000 is allocated by machine hours. Product X uses 50 % of machine hours but causes 10 % of the setups. What does activity-based costing change for X?"
+      de: "Rüst-Gemeinkosten von 100.000 werden nach Maschinenstunden verteilt. Produkt X nutzt 50 % der Maschinenstunden, verursacht aber 10 % der Rüstvorgänge. Was ändert die Prozesskostenrechnung für X?"
     options:
-      - en: "Price and variable cost per unit stay constant over the range considered"
-        de: "Preis und variable Stückkosten bleiben im betrachteten Bereich konstant"
+      - en: "X receives 10,000 instead of 50,000, because setups are the cost driver"
+        de: "X erhält 10.000 statt 50.000, weil die Rüstvorgänge der Kostentreiber sind"
         correct: true
-      - en: "Fixed costs never change, whatever the time horizon"
-        de: "Fixkosten ändern sich nie, egal wie lang der Zeitraum ist"
+      - en: "X receives 50,000 in both methods, because hours cannot be ignored"
+        de: "X erhält in beiden Verfahren 50.000, weil Stunden nicht außer Acht bleiben dürfen"
         correct: false
-      - en: "Every unit produced is always sold at a different price"
-        de: "Jede produzierte Einheit wird immer zu einem anderen Preis verkauft"
+      - en: "X receives 90,000 instead of 50,000, because it is the larger product"
+        de: "X erhält 90.000 statt 50.000, weil es das größere Produkt ist"
         correct: false
-      - en: "All costs are variable"
-        de: "Alle Kosten sind variabel"
+      - en: "X receives nothing, because setup costs are fixed"
+        de: "X erhält nichts, weil Rüstkosten fix sind"
         correct: false
     explanation:
-      en: "Basic break-even analysis splits costs into fixed and variable parts and assumes constant price and variable cost per unit. Treat the result as an estimate and test other values."
-      de: "Die einfache Break-even-Analyse teilt Kosten in fixe und variable Anteile und nimmt konstanten Preis und konstante variable Stückkosten an. Verstehe das Ergebnis als Schätzung und teste andere Werte."
-    source: https://en.wikipedia.org/wiki/Contribution_margin
+      en: "ABC assigns an activity's cost by its driver: 10 % of 100,000 = 10,000 for X, against 50,000 by machine hours. The other products then carry more, which can change pricing. The trade-off is the effort of collecting activity data."
+      de: "Die Prozesskostenrechnung weist die Kosten einer Aktivität nach ihrem Treiber zu: 10 % von 100.000 = 10.000 für X statt 50.000 nach Maschinenstunden. Die anderen Produkte tragen dann mehr, was Preise verändern kann. Der Preis dafür ist der Aufwand, Aktivitätsdaten zu erheben."
+    source: https://doaj.org/article/4d10b948e49049e5b0451a3ebed25dd9

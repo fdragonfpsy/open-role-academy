@@ -2,89 +2,106 @@
 id: cost-accounting-practitioner
 competency: cost-accounting
 level: practitioner
-title: "Allocating costs and finding break-even: overhead allocation keys, unit cost, contribution margin, break-even and cost reports"
+title: "From classification to calculation: overhead allocation keys, unit cost, break-even and target profit, and what the German commercial code counts as production cost"
 objectives:
-  - "Allocate an overhead cost to cost objects with a simple allocation key."
-  - "Calculate a unit cost from direct costs and allocated overhead."
-  - "Calculate a contribution margin and a break-even quantity."
-  - "Describe what a clear cost report for a cost centre contains."
+  - "Allocate overhead with a stated key and show how the choice of key changes results."
+  - "Calculate unit cost from direct costs and allocated overhead."
+  - "Calculate contribution margin, break-even and target-profit quantities."
+  - "Explain which costs German commercial law includes in production cost (§ 255 HGB)."
 minutes: 30
 resources:
+  - openstax-managerial-job-order-cost-components
+  - openstax-managerial-break-even
+  - openstax-managerial-contribution-margin
+  - heister-kostenstellenverteilung-oer
+  - gesetze-hgb-255
   - wikipedia-cost-accounting
   - wikipedia-contribution-margin
   - wikipedia-management-accounting
   - wikipedia-cost-centre
 status: ai-draft
 sources:
+  - title: "Principles of Accounting, Volume 2, 4.2: Three Major Components of Product Costs under Job Order Costing"
+    author: "OpenStax"
+    url: https://openstax.org/books/principles-managerial-accounting/pages/4-2-describe-and-identify-the-three-major-components-of-product-costs-under-job-order-costing
+    license: free-access
+    licenseUrl: https://openstax.org/books/principles-managerial-accounting/pages/4-2-describe-and-identify-the-three-major-components-of-product-costs-under-job-order-costing
+    usage: cited
+  - title: "Principles of Accounting, Volume 2, 3.2: Calculate a Break-Even Point in Units and Dollars"
+    author: "OpenStax"
+    url: https://openstax.org/books/principles-managerial-accounting/pages/3-2-calculate-a-break-even-point-in-units-and-dollars
+    license: free-access
+    licenseUrl: https://openstax.org/books/principles-managerial-accounting/pages/3-2-calculate-a-break-even-point-in-units-and-dollars
+    usage: cited
+  - title: "Kostenstellen und Kostenverteilung (OER-Folien, think4future)"
+    author: "Werner Heister, Hochschule Niederrhein"
+    url: https://duepublico2.uni-due.de/servlets/MCRFileNodeServlet/duepublico_derivate_00070658/15_Kostenstellen_-verteilung_OER.pdf
+    license: CC-BY-SA-4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/deed.de
+    usage: cited
+  - title: "Handelsgesetzbuch (HGB), § 255 Bewertungsmaßstäbe"
+    author: "Bundesministerium der Justiz"
+    url: https://www.gesetze-im-internet.de/hgb/__255.html
+    license: free-access
+    licenseUrl: https://www.gesetze-im-internet.de/hgb/__255.html
+    usage: cited
   - title: "Cost accounting"
-    author: Wikipedia contributors
+    author: "Wikipedia contributors"
     url: https://en.wikipedia.org/wiki/Cost_accounting
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
-    usage: cited
-  - title: "Contribution margin"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Contribution_margin
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
-    usage: cited
-  - title: "Cost centre"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Cost_centre
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
-    usage: cited
-  - title: "Management accounting"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Management_accounting
     license: CC-BY-SA-4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
     usage: cited
 ---
 
-## From classification to calculation
+## Allocating overhead with an allocation key
 
-At foundation level you learned to classify costs. Now you use that classification to calculate. Cost accounting records, classifies, analyses, allocates and reports costs; this unit covers the "allocate" and "analyse" steps with small, transparent calculations.
+Indirect costs cannot be traced to a cost object, so they are **allocated** using a measurable quantity that you believe is related to how the cost arises: direct labour hours, direct labour cost, machine hours, floor area, orders. OpenStax's job-costing chapter calls the result the overhead allocation rate:
 
-## Allocating overheads with an allocation key
+Rate = estimated overhead / expected activity. Allocated amount = rate x activity used by the cost object.
 
-Indirect costs cannot be traced to a cost object directly, so they are **allocated** using an **allocation key**: a measurable quantity that you believe is related to how the cost arises. Examples are machine hours, floor area, headcount or number of orders. The rule is simple: choose a key, compute a rate, apply it.
-
-Rate = overhead amount / total quantity of the key. Allocated amount = rate x quantity used by the cost object.
-
-Be aware that every key is a simplification. Two reasonable keys can give different results, so state which key you used and why. The German Deckungsbeitrag article makes the same point: an allocation will never be perfect, and the more costs are allocated, the less transparent it becomes whether a product still covers its costs.
+A German teaching text describes the same idea with a **Betriebsabrechnungsbogen**: overhead is first assigned to cost centres (directly or by a key), then internal-service centres are allocated on to the others, usually again by a key. Every key is a simplification. Two reasonable keys can give different results, so state which you used and why.
 
 ## Unit cost
 
-A **unit cost** is the cost of one unit of a product or service. A simple version is:
-
 Unit cost = (direct costs + allocated overhead) / number of units.
 
-## Contribution margin and break-even
+## Contribution margin, break-even and target profit
 
-The **contribution margin** per unit is the selling price per unit minus the variable cost per unit. It is the part of revenue that is not used up by variable costs and therefore contributes to covering fixed costs. This is a key building block of break-even analysis. The **break-even point** is where total cost and total revenue are equal, so there is neither profit nor loss. For a single product with a constant price and constant variable cost per unit:
+The **contribution margin** per unit is price minus variable cost per unit; the **contribution margin ratio** is the margin divided by price. For a single product:
 
-Break-even quantity = fixed costs / contribution margin per unit.
+- Break-even quantity = fixed costs / contribution margin per unit.
+- Break-even revenue = fixed costs / contribution margin ratio.
+- Quantity for a target profit = (fixed costs + target profit) / contribution margin per unit.
+
+OpenStax lists the usual assumptions behind these formulas: costs are linear and clearly fixed or variable within the relevant range, the price per unit is constant, inventory does not change (all units produced are sold), and for several products the sales mix is constant.
+
+## Production cost in the German balance sheet (§ 255 HGB)
+
+Management cost accounting and the annual accounts do not always count the same costs. Under § 255 (2) HGB, production cost (*Herstellungskosten*) includes material costs, production costs and special production costs, and appropriate parts of material overhead, production overhead and production-related depreciation. Appropriate parts of administration costs and certain social costs may be included. Research and distribution costs may not be included. Interest on borrowed capital is in general not part of production cost (§ 255 (3)). This is Germany-specific; other countries' rules differ. A full-cost figure from cost accounting that includes distribution costs is therefore not automatically the balance-sheet value.
 
 ## Cost reports
 
-A cost report for a cost centre usually shows actual costs by cost type next to the plan, the variance, and a short comment on causes. Because cost centre managers are responsible for their costs, the report should only show what they can influence, and should separate allocated amounts from their own costs.
+*Practice, not from a cited source:* a cost-centre report shows actual costs by cost type next to the plan, the variance and a short comment. Because managers answer for the costs they can influence, separate their own costs from allocated amounts.
 
 ## Worked example
 
 Illustration only; all amounts are invented.
 
-**Overhead allocation.** A workshop has 12,000 of maintenance overhead in a month. Product A used 300 machine hours and product B used 100. Total key quantity is 400 hours, so the rate is 12,000 / 400 = 30 per hour. Product A receives 300 x 30 = 9,000 and product B receives 100 x 30 = 3,000.
+**Two keys.** A workshop has 12,000 of maintenance overhead. Product A used 300 machine hours and 100 labour hours; product B used 100 machine hours and 100 labour hours.
 
-**Unit cost.** Product A had 1,500 units that month and direct costs of 12,000. Direct cost per unit is 12,000 / 1,500 = 8, allocated overhead per unit is 9,000 / 1,500 = 6, so the unit cost is 14.
+- By machine hours: rate 12,000 / 400 = 30; A gets 9,000, B gets 3,000.
+- By labour hours: rate 12,000 / 200 = 60; A gets 6,000, B gets 6,000.
 
-**Break-even.** Product A sells for 20 per unit. Assume the variable cost per unit is 12 and fixed costs are 4,000 per month. Contribution margin per unit = 20 - 12 = 8. Break-even quantity = 4,000 / 8 = 500 units, which corresponds to revenue of 500 x 20 = 10,000. Selling 600 units would leave a profit of 100 x 8 = 800.
+Product B's overhead doubles depending on the key. Which key reflects how maintenance is really caused? That is the question to ask.
+
+**Unit cost.** A made 1,500 units with direct costs of 12,000. With the machine-hour key: (12,000 + 9,000) / 1,500 = 14.
+
+**Break-even and target.** A sells at 20; variable cost 12; fixed costs 4,000 per month. Contribution margin 8; ratio 8 / 20 = 0.40. Break-even 4,000 / 8 = 500 units, or revenue 4,000 / 0.40 = 10,000. For a monthly profit of 1,600: (4,000 + 1,600) / 8 = 700 units.
 
 ## Key takeaways
 
-- Indirect costs are allocated with a stated key; every key is a simplification.
-- Rate = overhead / total key quantity; allocation = rate x use.
-- Unit cost = (direct costs + allocated overhead) / units.
-- Contribution margin per unit = price - variable cost per unit.
-- Break-even quantity = fixed costs / contribution margin per unit, under constant price and cost assumptions.
-- A good cost report shows plan, actual, variance and cause, and separates controllable from allocated costs.
+- Overhead is allocated with a stated key: rate = overhead / activity; allocation = rate x use.
+- The choice of key can change a product's cost a lot; justify it.
+- Break-even = fixed costs / contribution margin per unit; add the target profit to the fixed costs for a profit target.
+- The formulas need linear costs, a constant price and a constant mix.
+- For German balance-sheet values, § 255 (2) HGB decides which costs count; distribution and research costs are out.
