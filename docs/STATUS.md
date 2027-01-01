@@ -1,5 +1,10 @@
 # Status
 
+## 2027-01-01 (quality agent, Fri evening) — cost-accounting
+
+- Ledger row 50 done: units (en/de, three levels) rewritten on OpenStax 2.2, 3.2, 4.2, 10.1 and 10.3, § 255 HGB, a CC BY-SA Kostenstellen OER, and two ABC review abstracts; practice statements labelled. Worked examples: per-unit cost and volume, two allocation keys, unit cost, break-even and target profit, make-or-buy with opportunity cost, special order, CVP test. 19 items (6 foundation, 6 practitioner, 7 advanced) rewritten as scenarios or calculations (0 warnings). 5 new resources, 3 existing tagged, knowledge note `docs/knowledge/cost-accounting.md`, human-review row (risk medium).
+- Not verified: OpenStax 2.2 tail and 3.2 footer (summary), ABC reviews beyond abstracts, § 255 HGB beyond a stored copy, the BAB description beyond slides, any video (none found).
+
 ## 2027-01-01 (quality agent, Fri evening) — budgeting-forecasting
 
 - Ledger row 49 done: units (en/de, three levels) rewritten on OpenStax 8.2 and 8.5 (price and quantity variances, sign convention, explanation range, budget slack), BDU GoP 2022 (approved plan not changed, revolving planning, tolerance ranges, three scenarios), IHK München monthly Soll/Ist, StaRUG § 1 (Germany), OpenStax 5.4 and a CC BY review on forecast evaluation (MAPE limits, naive benchmark), one CC BY case study on rolling forecasts; slack and Beyond Budgeting reviews used from abstracts only. Worked examples: sign labels, explanation threshold, forecast update, material price/quantity split, sales split, sensitivity, bias versus MAE. 20 items (6 foundation, 6 practitioner, 8 advanced) rewritten as scenarios or calculations (0 warnings). 7 new resources, 1 existing tagged, knowledge note `docs/knowledge/budgeting-forecasting.md`, human-review row (risk medium).
