@@ -2,110 +2,126 @@
 id: budgeting-forecasting-advanced
 competency: budgeting-forecasting
 level: advanced
-title: "Abweichungs- und Forecast-Analyse vertieft: Preis-, Mengen- und Mixeffekte, Szenarien und Sensitivitäten, Prognosegüte, Prozessgestaltung und Kommunikation von Abweichungen"
+title: "Abweichungs- und Forecast-Analyse in der Tiefe: Preis-, Mengen- und Volumeneffekte, Sensitivitäten und Szenarien, Forecast-Verzerrung und Vergleichsmaßstäbe, Verhalten rund ums Budget und Berichtswesen"
 objectives:
-  - "Eine Abweichung in Preis- und Mengeneffekt zerlegen und die Idee des Mixeffekts erklären."
-  - "Szenario- und Sensitivitätsanalyse beschreiben und ihren Einsatz unterscheiden."
-  - "Die Prognosegüte messen und Verzerrungen (Bias) erkennen."
-  - "Gestaltungsoptionen im Budgetierungsprozess und ihre Verhaltenswirkungen abwägen."
-  - "Abweichungen für Nicht-Finanzfachleute verständlich erklären."
+  - "Eine Kostenabweichung in Preis- und Mengeneffekt und eine Umsatzabweichung in Mengen- und Preiseffekt zerlegen."
+  - "Eine Sensitivität mit einer Annahme rechnen und erklären, wie sich Szenarien unterscheiden."
+  - "Forecast-Verzerrung und absoluten Fehler messen und einen Forecast mit einer naiven Vergleichsprognose vergleichen."
+  - "Gestaltungsentscheidungen im Budgetprozess und ihre Verhaltenswirkungen abwägen."
+  - "Abweichungen Nicht-Finanzleuten in klarer Sprache berichten."
 minutes: 35
 resources:
+  - openstax-managerial-materials-variances
+  - openstax-managerial-variance-analysis-use
+  - openstax-datascience-forecast-evaluation
+  - hewamalage-2023-forecast-evaluation
+  - henttu-aho-2018-rolling-forecasting
+  - bdu-gop-planung
+  - gesetze-starug-1
   - openstax-finance-forecasting-importance
-  - wikipedia-de-prognose
-  - wikipedia-de-budgetierung
-  - wikipedia-de-soll-ist-vergleich
   - wikipedia-variance-accounting
+  - wikipedia-forecasting
+  - wikipedia-zero-based-budgeting
 status: ai-draft
 sources:
-  - title: "Prognose"
-    author: Wikipedia contributors
-    url: https://de.wikipedia.org/wiki/Prognose
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/deed.de
+  - title: "Principles of Accounting, Volume 2, 8.2: Compute and Evaluate Materials Variances"
+    author: OpenStax
+    url: https://openstax.org/books/principles-managerial-accounting/pages/8-2-compute-and-evaluate-materials-variances
+    license: free-access
+    licenseUrl: https://openstax.org/books/principles-managerial-accounting/pages/8-2-compute-and-evaluate-materials-variances
     usage: cited
-  - title: "Budgetierung"
-    author: Wikipedia contributors
-    url: https://de.wikipedia.org/wiki/Budgetierung
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/deed.de
+  - title: "Principles of Accounting, Volume 2, 8.5: Describe How Companies Use Variance Analysis"
+    author: OpenStax
+    url: https://openstax.org/books/principles-managerial-accounting/pages/8-5-describe-how-companies-use-variance-analysis
+    license: free-access
+    licenseUrl: https://openstax.org/books/principles-managerial-accounting/pages/8-5-describe-how-companies-use-variance-analysis
     usage: cited
-  - title: "Soll-Ist-Vergleich"
-    author: Wikipedia contributors
-    url: https://de.wikipedia.org/wiki/Soll-Ist-Vergleich
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/deed.de
+  - title: "Principles of Data Science, 5.4: Forecast Evaluation Methods"
+    author: OpenStax
+    url: https://openstax.org/books/principles-data-science/pages/5-4-forecast-evaluation-methods
+    license: free-access
+    licenseUrl: https://openstax.org/books/principles-data-science/pages/5-4-forecast-evaluation-methods
     usage: cited
-  - title: "Variance (accounting)"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Variance_(accounting)
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/deed.de
+  - title: "Forecast evaluation for data scientists: common pitfalls and best practices"
+    author: "Hewamalage, Ackermann, Bergmeir"
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC9718476
+    license: CC-BY-4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0/
     usage: cited
-  - title: "Forecasting"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Forecasting
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/deed.de
+  - title: "Grundsätze ordnungsgemäßer Planung (GoP), Version 3.0"
+    author: "BDU - Bundesverband Deutscher Unternehmensberatungen"
+    url: https://www.bdu.de/media/3706/gop-grundsaetze-ordnungsgemaesser-planung.pdf
+    license: free-access
+    licenseUrl: https://www.bdu.de/media/3706/gop-grundsaetze-ordnungsgemaesser-planung.pdf
+    usage: cited
+  - title: "Unternehmensstabilisierungs- und -restrukturierungsgesetz (StaRUG), § 1 Krisenfrüherkennung und Krisenmanagement"
+    author: "Bundesministerium der Justiz"
+    url: https://www.gesetze-im-internet.de/starug/__1.html
+    license: free-access
+    licenseUrl: https://www.gesetze-im-internet.de/starug/__1.html
+    usage: cited
+  - title: "Honesty in budgeting: a review of morality and control aspects in the budgetary slack literature"
+    author: "Daumoser, Hirsch, Sohn"
+    url: https://link.springer.com/doi/10.1007/s00187-018-0267-z
+    license: free-access
+    licenseUrl: https://link.springer.com/doi/10.1007/s00187-018-0267-z
+    usage: cited
+  - title: "Beyond budgeting: review and research agenda"
+    author: "Nguyen, Weigel, Hiebl"
+    url: https://www.emeraldinsight.com/doi/full/10.1108/JAOC-03-2017-0028
+    license: free-access
+    licenseUrl: https://www.emeraldinsight.com/doi/full/10.1108/JAOC-03-2017-0028
     usage: cited
   - title: "Sensitivity analysis"
     author: Wikipedia contributors
     url: https://en.wikipedia.org/wiki/Sensitivity_analysis
     license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/deed.de
-    usage: cited
-  - title: "Scenario planning"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Scenario_planning
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/deed.de
-    usage: cited
-  - title: "Zero-based budgeting"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Zero-based_budgeting
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/deed.de
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
     usage: cited
 ---
 
-## Ursachenanalyse von Abweichungen
+## Abweichungstreiber: Preis und Menge
 
-Die Abweichungsanalyse ist laut englischem Artikel ein Instrument der Budgetkontrolle und Leistungsbewertung: Sie untersucht Differenzen zwischen dem budgetierten oder Standardwert und dem tatsächlichen Wert. Die Quelle erklärt, dass sich eine Materialkostenabweichung in eine **Preisabweichung** und eine **Mengenabweichung** aufteilen lässt, Personalkosten in eine Satz- und eine Effizienzabweichung, und dass auch Mix- und Ausbeuteabweichungen berechnet werden können. Die deutsche Quelle ergänzt, dass nach der Abweichung die Ursache bestimmt wird, um Gegensteuerungsmaßnahmen einzuleiten. Zerlegst du eine Abweichung in Treiber, wird aus „wir liegen 2.300 unter Plan“ etwas, worauf Verantwortliche reagieren können.
+Eine Gesamtabweichung sagt Verantwortlichen wenig, ihre Treiber dagegen viel. OpenStax definiert für Material zwei. Die **Preisabweichung** ist (Ist-Preis - Standardpreis) x tatsächlich eingekaufte Menge. Die **Mengenabweichung** ist (tatsächlich verbrauchte Menge - Standardmenge für die tatsächliche Produktion) x Standardpreis. Mit „Ist minus Standard“ ist eine negative Kostenabweichung günstig. Dieselbe Logik gilt für den Umsatz: Der **Mengeneffekt** ist (Ist-Menge - Plan-Menge) x Planpreis; der **Preiseffekt** ist (Ist-Preis - Planpreis) x Ist-Menge. Ein **Mixeffekt** entsteht, wenn Produkte mit unterschiedlichen Margen in anderen Anteilen als geplant verkauft werden, selbst wenn die Gesamtmenge stimmt. Nenne im Bericht die Reihenfolge der Berechnung. Die Aufteilung beim Umsatz ist das Standardverfahren in entsprechender Anwendung, nicht aus einer zitierten Quelle.
 
-Für den Umsatz gilt dasselbe Vorgehen. Der **Mengeneffekt** fragt: Was wäre, wenn sich nur die Menge geändert hätte, zum Planpreis? Der **Preiseffekt** fragt: Was hat sich durch den abweichenden Preis geändert, bei der Ist-Menge? Der **Mixeffekt** entsteht, wenn du mehrere Produkte mit unterschiedlichen Margen verkaufst: Ein anderes Verhältnis der Produkte verändert das Durchschnittsergebnis, auch wenn die Gesamtmenge dem Plan entspricht. Die Reihenfolge der Berechnung beeinflusst das Ergebnis; nenne im Bericht, welche du gewählt hast.
+## Sensitivitäten und Szenarien
 
-## Szenarien und Sensitivitäten
+Eine **Sensitivitätsanalyse** ändert eine Annahme um einen festgelegten Betrag und zeigt, wie sich das Ergebnis bewegt; sie verrät, welche Annahmen am meisten zählen. **Szenarien** ändern mehrere Annahmen gemeinsam als stimmige Geschichte. Für die strategische Planung verlangen die BDU-Grundsätze mindestens drei: optimistisch, pessimistisch und eine mittlere Erwartung.
 
-**Sensitivitätsanalyse** untersucht laut englischem Artikel, wie sich die Unsicherheit im Ergebnis eines Modells auf verschiedene Unsicherheitsquellen in den Eingaben verteilen lässt. Im Budgetmodell: Du änderst eine Annahme, etwa Preis oder Menge, um einen festgelegten Betrag und siehst, wie sich das Ergebnis bewegt. So erkennst du, welche Annahmen am wichtigsten sind. **Szenarioplanung** ist eine strategische Planungsmethode, mit der manche Organisationen flexible langfristige Pläne erstellen; laut Quelle unterscheidet sie sich von der Sensitivitätsanalyse. In der Praxis sind Szenarien in sich stimmige Geschichten, zum Beispiel „schwache Nachfrage“, in denen sich mehrere Annahmen gemeinsam ändern. Nutze Sensitivitäten, um kritische Eingaben zu finden, und Szenarien, um dich auf verschiedene mögliche Entwicklungen vorzubereiten.
+## Forecast-Genauigkeit, Verzerrung und Vergleichsmaßstäbe
 
-## Prognosegüte prüfen
+Definiere den **Fehler** als Ist minus Forecast. Der **MAE** ist der Mittelwert der Absolutfehler; der **RMSE** gewichtet große Fehler stärker; der **MAPE** ist der Mittelwert der Absolutfehler im Verhältnis zu den Istwerten. OpenStax warnt, dass der MAPE bei Nullen oder negativen Werten nicht verwendet werden sollte, und ein offen zugänglicher Übersichtsartikel von 2023 zur Forecast-Bewertung nennt den MAPE für Reihen mit Werten zwischen -1 und 1 eindeutig ungeeignet. Verzerrung ist eine andere Frage als Größe: Mittele die *vorzeichenbehafteten* Fehler. Liegen sie dauerhaft auf einer Seite, ist der Forecast verzerrt, und die Korrektur gehört in die Annahmen. Frage schließlich, ob dein Forecast eine **naive Vergleichsprognose** wie „gleich wie letzte Periode“ schlägt; der Übersichtsartikel nennt die naive Prognose einen einfachen und oft konkurrenzfähigen Maßstab.
 
-Der Forecasting-Artikel definiert den Prognosefehler als Differenz zwischen Ist-Wert und Prognosewert der Periode: Fehler = Ist - Prognose. Er nennt Maße wie den mittleren absoluten Fehler und den mittleren absoluten prozentualen Fehler und weist darauf hin, dass Prognosen verzerrt sind, wenn die Fehler im Mittel von null abweichen. Ein einfacher Rückblick: Halte nach jeder Periode für die wichtigen Positionen Prognose, Ist und Fehler fest und achte auf die Größe der Fehler und auf eine systematische Richtung. Laut Artikel lässt sich die Genauigkeit nur an Daten beurteilen, die nicht zur Anpassung der Methode verwendet wurden. Nutze die Ergebnisse, um Annahmen zu verbessern, nicht um Schuldige zu suchen.
+## Verhalten rund um Budgets
 
-## Prozessgestaltung und Verhaltenswirkungen
+OpenStax weist darauf hin, dass Standards Budget-Puffer enthalten können und Führungskräfte „auf die Abweichungen hin steuern“ (manage to the variances) können. Ein Literaturüberblick von 2018 zur Forschung über Budgetpuffer (budgetary slack) fand, dass partizipative Budgetierung Puffer sowohl schaffen als auch verringern kann und dass wahrheitsfördernde Vergütungsmodelle weniger Puffer erzeugen (nur das Abstract gelesen). Ein systematischer Überblick von 2018 über 32 Arbeiten zu „Beyond Budgeting“ berichtet, dass viele der untersuchten Organisationen die klassische Budgetierung lieber verbessern als abschaffen würden (nur das Abstract gelesen). Den Forecast (beste Schätzung) vom Ziel zu trennen, ist eine *Praxis*-Gegenmaßnahme, nicht aus einer zitierten Quelle. In Deutschland verpflichtet § 1 StaRUG die Geschäftsleitung bestimmter haftungsbeschränkter Unternehmen, Entwicklungen, die den Fortbestand gefährden könnten, fortlaufend zu überwachen und den Aufsichtsorganen zu berichten; der Paragraf schreibt kein Verfahren vor, aber ein aktueller Forecast unterstützt das.
 
-*Praxiseinblick, nicht aus einer zitierten Quelle.* Gestaltungsentscheidungen verändern Verhalten. Werden Budgets sowohl zur Planung als auch für Belohnungen genutzt, kann es für Verantwortliche attraktiv sein, niedrige Ziele vorzuschlagen, ein Muster, das oft **Sandbagging** genannt wird, oder Restmittel zum Periodenende auszugeben, damit das nächste Budget nicht gekürzt wird. Gegenmaßnahmen, die Menschen nutzen: Forecast (beste Schätzung) und Ziel trennen, Annahmen mit Daten hinterfragen, Abweichungen zum Lernen auswerten und den Kalender kurz genug halten. Die deutsche Quelle zählt Funktionen der Budgetierung auf, etwa Koordination, Motivation und Kontrolle, und nennt als Verfahren neben der traditionellen Budgetierung auch Zero-Base-Budgeting und Beyond Budgeting. Wähle eine Gestaltung, die zur Größe und zum Bedarf deines Unternehmens passt.
+## Berichten an Nicht-Finanzleute
 
-## Abweichungen an Nicht-Finanzfachleute kommunizieren
+*Praxiswissen, nicht aus einer zitierten Quelle:* Beginne mit der Kernaussage, dann Zahl, Ursache und nötige Entscheidung. Schreibe „Die Kosten lagen wegen Reisen 400 über Plan“, nicht „(U) 400“.
 
-Beginne mit der Kernaussage, dann die Zahl, dann die Ursache, dann die nötige Entscheidung. Vermeide Fachjargon und Vorzeichenverwirrung: Schreibe „Die Kosten lagen 400 über Plan wegen Reisen“ statt „(A) 400“. Zeige wenige Treiber statt jeder Zeile, sage, wie sicher du dir bist, und nenne den nächsten Schritt.
+## Rechenbeispiel
 
-## Beispiel
+Nur zur Veranschaulichung; alle Beträge sind erfunden.
 
-Nur zur Veranschaulichung; alle Beträge sind erfunden. Plan-Umsatz: 1.000 Stück zu 50 = 50.000. Ist: 900 Stück zu 53 = 47.700. Gesamtabweichung = 47.700 - 50.000 = -2.300 (ungünstig).
+**Material.** Standard: 2 kg je Stück zu 5,00 je kg. Produktion 1.000 Stück, die Standardmenge beträgt also 2.000 kg. Ist: 2.150 kg eingekauft und verbraucht zu 4,80.
 
-| Effekt | Rechnung | Ergebnis |
-|---|---|---|
-| Menge | (900 - 1.000) x 50 | -5.000 |
-| Preis | (53 - 50) x 900 | +2.700 |
-| Summe | | -2.300 |
+- Preisabweichung: (4,80 - 5,00) x 2.150 = -430 (G)
+- Mengenabweichung: (2.150 - 2.000) x 5,00 = +750 (U)
+- Gesamt: -430 + 750 = +320 (U); das entspricht den Ist-Kosten von 10.320 minus den Standardkosten von 10.000.
 
-Aussage für die Vertriebsleitung: „Der Umsatz lag 2.300 unter Plan. Weniger Stück kosteten uns 5.000, höhere Preise brachten 2.700 zurück. Wir müssen klären, ob die Preiserhöhung den Mengenverlust verursacht hat.“ Dieser Satz liefert die Antwort und die nächste Frage.
+Aussage: „Die Materialkosten lagen 320 über Standard: Der günstigere Einkauf sparte 430, aber wir haben 150 kg zu viel verbraucht, das kostete 750. Wir müssen prüfen, ob das günstigere Material mehr Ausschuss verursacht.“
+
+**Umsatz.** Budget 1.000 Stück zu 50 = 50.000; Ist 900 zu 53 = 47.700. Menge (900 - 1.000) x 50 = -5.000; Preis (53 - 50) x 900 = +2.700; gesamt -2.300.
+
+**Sensitivität.** Im Budget der Grundlagen-Einheit (Umsatzwachstum 5 %, Material 25 % vom Umsatz, Überschuss 14.700) ergibt ein Prozentpunkt weniger Wachstum Erlöse von 124.800 (-1.200), Material von 31.200 (-300) und einen Überschuss von 13.800 (-900).
+
+**Forecast-Prüfung.** Istwerte für vier Monate: 100, 110, 120, 130. Forecasts: 110, 118, 128, 137. Fehler (Ist minus Forecast): -10, -8, -8, -7. Der mittlere Fehler beträgt -8,25 und der MAE 8,25: Alle Fehler haben dasselbe Vorzeichen, der Forecast ist also nach oben verzerrt und nicht nur ungenau. Für die Monate 2 bis 4 hat die naive Prognose (Istwert des Vormonats: 100, 110, 120) einen MAE von 10, der Forecast 7,67; er schlägt also den Vergleichsmaßstab, braucht aber trotzdem eine Überprüfung seiner Annahmen.
 
 ## Das Wichtigste in Kürze
 
-- Zerlege Abweichungen in Treiber wie Preis, Menge und Mix, um zu sehen, wer handeln kann.
-- Sensitivitäten verändern eine Annahme, Szenarien mehrere gemeinsam.
-- Verfolge den Prognosefehler, achte auf systematische Verzerrung und verbessere dann die Annahmen.
-- Die Budgetgestaltung beeinflusst Verhalten; Sandbagging ist ein Praxiseinblick, trenne wenn möglich Forecast und Ziel.
-- Berichte an Nicht-Finanzfachleute: Kernaussage, Zahl, Ursache, Entscheidung.
+- Zerlege Abweichungen in Treiber (Preis und Menge; Menge, Preis und Mix), damit die richtige Stelle handeln kann.
+- Sensitivitäten ändern eine Annahme; Szenarien ändern mehrere gemeinsam.
+- Verzerrung ist die Richtung der Fehler, Genauigkeit ihre Größe; vergleiche mit einer naiven Prognose und meide den MAPE nahe null.
+- Puffer und Tricksen sind dokumentierte Forschungsthemen; gestalte für ehrliche Forecasts.
+- Berichte: Kernaussage, Zahl, Ursache, Entscheidung.

@@ -5,286 +5,478 @@ items:
     difficulty: 900
     type: single
     stem:
-      en: "Which statement best describes the difference between a budget and a forecast?"
-      de: "Welche Aussage beschreibt den Unterschied zwischen Budget und Forecast am besten?"
+      en: "The approved annual training budget is 40,000. After the first quarter the team expects to spend 46,000 because of a new course. How should this be handled?"
+      de: "Das genehmigte Jahresbudget für Weiterbildung beträgt 40.000. Nach dem ersten Quartal erwartet das Team wegen eines neuen Kurses Ausgaben von 46.000. Wie gehst du vor?"
     options:
-      - en: "A budget is a fixed-term plan; a forecast is a flexible, updated estimate"
-        de: "Ein Budget ist ein zeitlich fester Plan, ein Forecast eine flexible, aktualisierte Schätzung"
+      - en: "Keep the budget at 40,000 and show 46,000 as the updated forecast"
+        de: "Das Budget bei 40.000 lassen und 46.000 als aktualisierten Forecast zeigen"
         correct: true
-      - en: "A budget records what actually happened in the period; a forecast is the plan set before it started"
-        de: "Ein Budget hält fest, was in der Periode tatsächlich passiert ist; ein Forecast ist der vorab festgelegte Plan"
+      - en: "Overwrite the budget with 46,000 so that no variance appears"
+        de: "Das Budget mit 46.000 überschreiben, damit keine Abweichung erscheint"
         correct: false
-      - en: "They are the same thing and are always identical"
-        de: "Beides ist dasselbe und immer identisch"
+      - en: "Drop the forecast because the budget has been approved already"
+        de: "Den Forecast weglassen, weil das Budget schon genehmigt ist"
         correct: false
-      - en: "A forecast is only used for personal finances"
-        de: "Ein Forecast wird nur für private Finanzen genutzt"
+      - en: "Report 46,000 as actual spending until the course is paid"
+        de: "46.000 als Ist-Ausgaben melden, bis der Kurs bezahlt ist"
         correct: false
     explanation:
-      en: "Budgets are fixed-term financial plans for resource allocation and control; forecasts estimate future performance and can be updated as circumstances change."
-      de: "Budgets sind zeitlich feste Finanzpläne für Ressourcenzuteilung und Kontrolle; Forecasts schätzen die künftige Entwicklung und können bei veränderten Umständen angepasst werden."
-    source: https://en.wikipedia.org/wiki/Forecasting
-  - id: bf-f-expense-line
+      en: "The budget is the agreed reference; the forecast carries the latest expectation. Overwriting the budget hides the change, and planned spending is not actual spending. German planning guidelines (BDU) say an approved plan is normally not changed afterwards."
+      de: "Das Budget ist die vereinbarte Referenz; der Forecast trägt die neueste Erwartung. Das Überschreiben des Budgets versteckt die Änderung, und geplante Ausgaben sind keine Ist-Ausgaben. Die deutschen Planungsgrundsätze (BDU) gehen davon aus, dass ein anerkannter Plan grundsätzlich nicht mehr verändert wird."
+    source: https://www.bdu.de/media/3706/gop-grundsaetze-ordnungsgemaesser-planung.pdf
+  - id: bf-f-income-line
     level: foundation
-    difficulty: 950
+    difficulty: 930
     type: single
     stem:
-      en: "Which of these is an expense line in a budget?"
-      de: "Welche dieser Positionen ist eine Aufwandsposition in einem Budget?"
+      en: "A team budget lists four lines. Which one is an income line?"
+      de: "Ein Teambudget enthält vier Positionen. Welche ist eine Ertragsposition?"
     options:
-      - en: "Product sales"
-        de: "Produktverkäufe"
+      - en: "Office rent for the team"
+        de: "Büromiete für das Team"
         correct: false
-      - en: "Rent"
-        de: "Miete"
+      - en: "Licence fees from partners"
+        de: "Lizenzgebühren von Partnern"
         correct: true
-      - en: "Fees received from customers"
-        de: "Von Kundschaft erhaltene Gebühren"
+      - en: "Conference travel costs"
+        de: "Kosten für Konferenzreisen"
         correct: false
-      - en: "Expected revenue"
-        de: "Erwarteter Umsatz"
+      - en: "Salaries of two analysts"
+        de: "Gehälter zweier Analysten"
         correct: false
     explanation:
-      en: "Expense lines show expected costs such as rent, salaries or software. Sales, fees and revenue are income lines."
-      de: "Aufwandspositionen zeigen erwartete Kosten wie Miete, Gehälter oder Software. Verkäufe, Gebühren und Umsatz sind Ertragspositionen."
-    source: https://en.wikipedia.org/wiki/Budget
-  - id: bf-f-variance-def
+      en: "Income lines show expected money coming in, such as fees or sales. Rent, travel and salaries are expense lines."
+      de: "Ertragspositionen zeigen erwartete Einnahmen, etwa Gebühren oder Verkäufe. Miete, Reisen und Gehälter sind Aufwandspositionen."
+    source: https://openstax.org/books/principles-managerial-accounting/pages/8-2-compute-and-evaluate-materials-variances
+  - id: bf-f-variance-cost
     level: foundation
-    difficulty: 1000
+    difficulty: 980
     type: single
     stem:
-      en: "What is a variance in budgeting?"
-      de: "Was ist eine Abweichung in der Budgetierung?"
+      en: "Software budget 2,500, actual 2,300. The report uses variance = actual minus budget. What is the variance and how is it labelled?"
+      de: "Softwarebudget 2.500, Ist 2.300. Der Bericht rechnet Abweichung = Ist minus Budget. Wie lautet die Abweichung und wie wird sie gekennzeichnet?"
     options:
-      - en: "The difference between the budgeted amount and the actual amount"
-        de: "Die Differenz zwischen dem budgetierten und dem tatsächlichen Betrag"
+      - en: "+200, favourable"
+        de: "+200, günstig"
+        correct: false
+      - en: "+200, adverse"
+        de: "+200, ungünstig"
+        correct: false
+      - en: "-200, adverse"
+        de: "-200, ungünstig"
+        correct: false
+      - en: "-200, favourable"
+        de: "-200, günstig"
         correct: true
-      - en: "The total of all expense lines, compared with the total of all income lines"
-        de: "Die Summe aller Aufwandspositionen im Vergleich zur Summe aller Ertragspositionen"
+    explanation:
+      en: "2,300 - 2,500 = -200. For costs, spending below plan is favourable, so the negative sign is good news here."
+      de: "2.300 - 2.500 = -200. Bei Kosten sind Ausgaben unter Plan günstig; das negative Vorzeichen ist hier also gut."
+    source: https://openstax.org/books/principles-managerial-accounting/pages/8-2-compute-and-evaluate-materials-variances
+  - id: bf-f-variance-revenue
+    level: foundation
+    difficulty: 1010
+    type: single
+    stem:
+      en: "Revenue budget 126,000, actual 123,000 (variance = actual minus budget). How do you label the result?"
+      de: "Erlösbudget 126.000, Ist 123.000 (Abweichung = Ist minus Budget). Wie kennzeichnest du das Ergebnis?"
+    options:
+      - en: "-3,000, adverse because less came in than planned"
+        de: "-3.000, ungünstig, weil weniger hereinkam als geplant"
+        correct: true
+      - en: "-3,000, favourable because the number is negative"
+        de: "-3.000, günstig, weil die Zahl negativ ist"
         correct: false
-      - en: "The budget for the next year"
-        de: "Das Budget für das nächste Jahr"
+      - en: "+3,000, favourable because the gap is a saving"
+        de: "+3.000, günstig, weil die Lücke eine Ersparnis ist"
         correct: false
-      - en: "A mistake in the accounting system"
-        de: "Ein Fehler im Buchhaltungssystem"
+      - en: "+3,000, adverse because the plan was too high"
+        de: "+3.000, ungünstig, weil der Plan zu hoch war"
         correct: false
     explanation:
-      en: "A variance is the difference between a budgeted or planned amount and the actual amount; it can be computed for costs and revenues."
-      de: "Eine Abweichung ist die Differenz zwischen einem budgetierten oder geplanten und dem tatsächlichen Betrag; sie lässt sich für Kosten und Erlöse bestimmen."
-    source: https://en.wikipedia.org/wiki/Variance_(accounting)
+      en: "123,000 - 126,000 = -3,000. For revenue, actual below plan is adverse. The sign alone does not tell you the label; it depends on whether the line is revenue or cost."
+      de: "123.000 - 126.000 = -3.000. Bei Erlösen ist ein Ist unter Plan ungünstig. Das Vorzeichen allein sagt nicht, wie du kennzeichnest; es kommt darauf an, ob die Zeile Erlös oder Kosten ist."
+    source: https://openstax.org/books/principles-managerial-accounting/pages/8-2-compute-and-evaluate-materials-variances
   - id: bf-f-last-year
+    level: foundation
+    difficulty: 1040
+    type: single
+    stem:
+      en: "Last year's actual salaries were 60,000. You assume a 3 % rise and write it on the assumptions sheet. What is next year's salary budget?"
+      de: "Die Ist-Gehälter des Vorjahres betrugen 60.000. Du nimmst 3 % Anstieg an und hältst das auf dem Annahmenblatt fest. Wie hoch ist das Gehaltsbudget des nächsten Jahres?"
+    options:
+      - en: "61,800"
+        de: "61.800"
+        correct: true
+      - en: "60,300"
+        de: "60.300"
+        correct: false
+      - en: "63,000"
+        de: "63.000"
+        correct: false
+      - en: "58,200"
+        de: "58.200"
+        correct: false
+    explanation:
+      en: "60,000 x 1.03 = 61,800. The typical slip is 60,000 + 300 (0.3 %), because the percentage sign was misread. Writing the 3 % as a labelled assumption lets others check it."
+      de: "60.000 x 1,03 = 61.800. Ein typischer Fehler ist 60.000 + 300 (0,3 %) durch falsch gelesene Prozente. Die 3 % als beschriftete Annahme festzuhalten, lässt andere sie prüfen."
+    source: https://www.ihk-muenchen.de/ratgeber/unternehmensfuehrung/krisenmanagement/geschaeftsplan-kennzahlenmanagement/
+  - id: bf-f-sign-legend
     level: foundation
     difficulty: 1050
     type: single
     stem:
-      en: "You build a budget from last year's actuals. What should you do with each adjustment, such as an expected salary increase?"
-      de: "Du erstellst ein Budget aus den Vorjahres-Istwerten. Was solltest du mit jeder Anpassung tun, etwa einer erwarteten Gehaltserhöhung?"
+      en: "A colleague's report shows travel as -400 (actual minus plan). Your own table uses plan minus actual. Plan 4,000, actual 4,400. What prevents a misreading when the tables are combined?"
+      de: "Der Bericht einer Kollegin zeigt Reisen mit -400 (Ist minus Plan). Deine Tabelle rechnet Plan minus Ist. Plan 4.000, Ist 4.400. Was verhindert eine Fehldeutung, wenn die Tabellen zusammengeführt werden?"
     options:
-      - en: "Apply it silently so the file stays tidy"
-        de: "Sie stillschweigend einrechnen, damit die Datei aufgeräumt bleibt"
+      - en: "Hiding the sign and showing only the absolute amount"
+        de: "Das Vorzeichen ausblenden und nur den Betrag zeigen"
         correct: false
-      - en: "Write it down as a named assumption"
-        de: "Sie als benannte Annahme festhalten"
+      - en: "Using your convention and dropping the other labels"
+        de: "Deine Regel verwenden und die anderen Kennzeichen entfernen"
+        correct: false
+      - en: "Stating one convention in the legend and marking each line (F) or (A)"
+        de: "Eine Regel in der Legende nennen und jede Zeile mit (G) oder (U) kennzeichnen"
         correct: true
-      - en: "Ignore it, because only last year counts"
-        de: "Sie ignorieren, weil nur das Vorjahr zählt"
-        correct: false
-      - en: "Wait until the actuals show the real number"
-        de: "Warten, bis die Istwerte die echte Zahl zeigen"
+      - en: "Adding both tables and dividing the total by two"
+        de: "Beide Tabellen addieren und die Summe durch zwei teilen"
         correct: false
     explanation:
-      en: "Documented assumptions let others check and update the budget. Copying last year without questioning it only repeats last year."
-      de: "Dokumentierte Annahmen erlauben anderen, das Budget zu prüfen und zu aktualisieren. Das Vorjahr ungeprüft fortzuschreiben wiederholt nur das Vorjahr."
-    source: https://en.wikipedia.org/wiki/Budget
-  - id: bf-p-fav-cost
+      en: "The same 400 overspend is +400 in one convention and -400 in the other. Both are adverse. A stated convention plus an (F) or (A) label on each line removes the ambiguity."
+      de: "Dieselbe Überschreitung von 400 ist in einer Regel +400, in der anderen -400. Beide sind ungünstig. Eine genannte Regel plus das Kennzeichen (G) oder (U) je Zeile beseitigt die Unklarheit."
+    source: https://openstax.org/books/principles-managerial-accounting/pages/8-2-compute-and-evaluate-materials-variances
+  - id: bf-p-tolerance
     level: practitioner
-    difficulty: 1150
+    difficulty: 1160
     type: single
     stem:
-      en: "A cost line has a budget of 5,000 and an actual of 4,700. How is this variance classified?"
-      de: "Eine Kostenposition hat ein Budget von 5.000 und ein Ist von 4.700. Wie ist diese Abweichung einzuordnen?"
+      en: "Policy: explain a line when it is over 10 % of its budget and more than 500 away from it. Line A: budget 8,000, actual 8,700. Line B: budget 3,000, actual 3,600. Line C: budget 10,000, actual 10,400. Which lines need an explanation?"
+      de: "Vorgabe: Eine Zeile wird erklärt, wenn sie mehr als 10 % ihres Budgets und mehr als 500 abweicht. Zeile A: Budget 8.000, Ist 8.700. Zeile B: Budget 3.000, Ist 3.600. Zeile C: Budget 10.000, Ist 10.400. Welche Zeilen brauchen eine Erklärung?"
     options:
-      - en: "Adverse, because the actual is lower"
-        de: "Ungünstig, weil das Ist niedriger ist"
+      - en: "Lines A and B"
+        de: "Zeilen A und B"
         correct: false
-      - en: "Favourable, because costs were lower than planned"
-        de: "Günstig, weil die Kosten niedriger waren als geplant"
+      - en: "Line A"
+        de: "Zeile A"
+        correct: false
+      - en: "Line B"
+        de: "Zeile B"
         correct: true
-      - en: "Neither, because it is below 10%"
-        de: "Weder noch, weil sie unter 10 % liegt"
-        correct: false
-      - en: "Favourable only if revenue also rose"
-        de: "Nur günstig, wenn auch der Umsatz stieg"
+      - en: "Lines B and C"
+        de: "Zeilen B und C"
         correct: false
     explanation:
-      en: "A variance is favourable when the result is better than planned. For a cost line, spending less than budget is better."
-      de: "Eine Abweichung ist günstig, wenn das Ergebnis besser ist als geplant. Bei einer Kostenposition ist weniger Ausgabe als budgetiert besser."
-    source: https://en.wikipedia.org/wiki/Variance_(accounting)
-  - id: bf-p-assumptions
+      en: "A: +700 is 8.75 % of budget, under 10 %. B: +600 is 20 % and above 500, so both tests are met. C: +400 is 4 % and below 500. Only B exceeds the tolerance range. Thresholds are company policy; the principle is that variances beyond them get a cause analysis."
+      de: "A: +700 sind 8,75 % des Budgets, unter 10 %. B: +600 sind 20 % und mehr als 500, beide Bedingungen sind erfüllt. C: +400 sind 4 % und weniger als 500. Nur B überschreitet den Toleranzbereich. Schwellen sind Unternehmensvorgabe; der Grundsatz lautet, dass Abweichungen darüber eine Ursachenanalyse erhalten."
+    source: https://www.bdu.de/media/3706/gop-grundsaetze-ordnungsgemaesser-planung.pdf
+  - id: bf-p-sign-revenue
     level: practitioner
-    difficulty: 1220
+    difficulty: 1200
     type: single
     stem:
-      en: "Why keep a separate assumptions sheet in a budget file?"
-      de: "Warum führt man in einer Budgetdatei ein eigenes Annahmenblatt?"
+      en: "Your cost-centre report uses variance = actual minus budget. A revenue line has budget 50,000 and actual 52,000. How do you label it?"
+      de: "Dein Kostenstellenbericht rechnet Abweichung = Ist minus Budget. Eine Erlöszeile hat Budget 50.000 und Ist 52.000. Wie kennzeichnest du sie?"
     options:
-      - en: "To make the file look longer"
-        de: "Damit die Datei umfangreicher aussieht"
+      - en: "(A), because the variance is positive like an overspend"
+        de: "(U), weil die Abweichung positiv ist wie bei einer Überschreitung"
         correct: false
-      - en: "So changes can be made in one place and variances traced to their assumption"
-        de: "Damit Änderungen an einer Stelle erfolgen und Abweichungen auf ihre Annahme zurückgeführt werden können"
+      - en: "(F), because revenue above plan helps the result"
+        de: "(G), weil ein Erlös über Plan dem Ergebnis hilft"
         correct: true
-      - en: "Because formulas must not refer to other sheets"
-        de: "Weil Formeln nicht auf andere Blätter verweisen dürfen"
+      - en: "No label, because revenue has no variances"
+        de: "Kein Kennzeichen, weil Erlöse keine Abweichungen haben"
         correct: false
-      - en: "To hide the numbers from budget owners"
-        de: "Um die Zahlen vor Budgetverantwortlichen zu verbergen"
+      - en: "(A), because the plan was set too low"
+        de: "(U), weil der Plan zu niedrig angesetzt war"
         correct: false
     explanation:
-      en: "Traceable assumptions (value, owner, source, date) let you update one cell and check whether a variance came from the assumption or from execution."
-      de: "Nachvollziehbare Annahmen (Wert, Zuständigkeit, Quelle, Datum) erlauben es, eine Zelle anzupassen und zu prüfen, ob eine Abweichung aus der Annahme oder der Umsetzung stammt."
-    source: https://de.wikipedia.org/wiki/Soll-Ist-Vergleich
+      en: "+2,000 on a revenue line is favourable: more came in than planned. The same positive sign on a cost line would be adverse. This is why the label, not the sign, carries the message."
+      de: "+2.000 bei einer Erlöszeile ist günstig: Es kam mehr herein als geplant. Dasselbe positive Vorzeichen bei einer Kostenzeile wäre ungünstig. Deshalb trägt das Kennzeichen die Aussage, nicht das Vorzeichen."
+    source: https://openstax.org/books/principles-managerial-accounting/pages/8-2-compute-and-evaluate-materials-variances
   - id: bf-p-rolling
     level: practitioner
-    difficulty: 1290
+    difficulty: 1250
     type: single
     stem:
-      en: "What is the basic idea of a rolling forecast?"
-      de: "Was ist die Grundidee eines rollierenden Forecasts?"
+      en: "The annual travel budget is 16,000 (4,000 per quarter). Q1 actual is 4,600. The owner confirms Q1 included a one-off conference and the other quarters stay on budget. What is the forecast for the year?"
+      de: "Das Jahresbudget für Reisen beträgt 16.000 (4.000 je Quartal). Das Ist im ersten Quartal ist 4.600. Die verantwortliche Person bestätigt, dass Q1 eine einmalige Konferenz enthielt und die übrigen Quartale im Budget bleiben. Wie lautet der Forecast fürs Jahr?"
     options:
-      - en: "The outlook is updated regularly and a new period is added so the horizon stays constant"
-        de: "Die Vorausschau wird regelmäßig aktualisiert und eine neue Periode angefügt, sodass der Horizont gleich bleibt"
+      - en: "18,400"
+        de: "18.400"
+        correct: false
+      - en: "16,000"
+        de: "16.000"
+        correct: false
+      - en: "16,600"
+        de: "16.600"
         correct: true
-      - en: "The budget is rewritten from zero at every update, ignoring the previous version and past actuals"
-        de: "Das Budget wird bei jeder Aktualisierung bei null neu geschrieben, ohne die Vorversion und Ist-Werte zu beachten"
-        correct: false
-      - en: "Past actuals are deleted once they are booked"
-        de: "Vergangene Istwerte werden gelöscht, sobald sie gebucht sind"
-        correct: false
-      - en: "The forecast is fixed for the full year and never changed"
-        de: "Der Forecast ist für das ganze Jahr fix und wird nie geändert"
+      - en: "12,000"
+        de: "12.000"
         correct: false
     explanation:
-      en: "A rolling forecast keeps a constant horizon by adding a period as one closes. Forecasts allow flexibility, while the budget remains the agreed reference."
-      de: "Ein rollierender Forecast hält den Horizont konstant, indem er eine Periode anfügt, sobald eine abgeschlossen ist. Forecasts erlauben Flexibilität, das Budget bleibt die vereinbarte Referenz."
-    source: https://en.wikipedia.org/wiki/Forecasting
+      en: "Replace Q1 with its actual and keep the remaining quarters: 4,600 + 3 x 4,000 = 16,600. 18,400 would continue the Q1 level, which the owner ruled out. 16,000 ignores the actual."
+      de: "Q1 durch das Ist ersetzen und die übrigen Quartale beibehalten: 4.600 + 3 x 4.000 = 16.600. 18.400 würde das Q1-Niveau fortschreiben, was die verantwortliche Person ausgeschlossen hat. 16.000 ignoriert das Ist."
+    source: https://www.bdu.de/media/3706/gop-grundsaetze-ordnungsgemaesser-planung.pdf
+  - id: bf-p-assumptions
+    level: practitioner
+    difficulty: 1280
+    type: single
+    stem:
+      en: "A budget owner proposes a 12 % cost increase without explanation. What is the best next step for finance?"
+      de: "Eine budgetverantwortliche Person schlägt eine Kostensteigerung von 12 % ohne Erklärung vor. Was ist der beste nächste Schritt für das Finanzteam?"
+    options:
+      - en: "Accept it, because the owner knows the area best"
+        de: "Übernehmen, weil die Person den Bereich am besten kennt"
+        correct: false
+      - en: "Cut the figure by 12 % to be safe"
+        de: "Die Zahl vorsichtshalber um 12 % kürzen"
+        correct: false
+      - en: "Replace it with last year's figure without discussion"
+        de: "Durch die Vorjahreszahl ersetzen, ohne zu sprechen"
+        correct: false
+      - en: "Ask for value, source and date behind each assumption"
+        de: "Nach Wert, Quelle und Datum hinter jeder Annahme fragen"
+        correct: true
+    explanation:
+      en: "Budget figures rest on assumptions, and standards can contain slack. Asking for the assumptions makes the increase checkable and keeps the decision with the owner. Accepting or cutting blindly skips the analysis."
+      de: "Budgetzahlen beruhen auf Annahmen, und Standards können Puffer enthalten. Die Nachfrage nach den Annahmen macht die Steigerung prüfbar und lässt die Entscheidung bei der verantwortlichen Person. Blindes Übernehmen oder Kürzen überspringt die Analyse."
+    source: https://openstax.org/books/principles-managerial-accounting/pages/8-5-describe-how-companies-use-variance-analysis
   - id: bf-p-hygiene
     level: practitioner
-    difficulty: 1340
+    difficulty: 1320
     type: single
     stem:
-      en: "Which practice is part of good spreadsheet hygiene for a budget file?"
-      de: "Welche Praxis gehört zu sauberer Tabellenarbeit bei einer Budgetdatei?"
+      en: "Forty cells contain the formula =B5*1.03 for a salary rise. HR now says the rise is 4 %. What is the cleanest fix?"
+      de: "Vierzig Zellen enthalten die Formel =B5*1,03 für eine Gehaltserhöhung. Das Personalteam sagt jetzt, die Erhöhung betrage 4 %. Was ist die sauberste Lösung?"
     options:
-      - en: "Typing the growth rate directly into each formula"
-        de: "Die Wachstumsrate direkt in jede Formel einzutippen"
+      - en: "Edit each of the forty formulas by hand"
+        de: "Alle vierzig Formeln einzeln von Hand ändern"
         correct: false
-      - en: "Using different formulas within one row to fit each month"
-        de: "Innerhalb einer Zeile je Monat andere Formeln zu verwenden"
-        correct: false
-      - en: "Keeping inputs separate and adding check cells for totals"
-        de: "Eingaben getrennt zu halten und Kontrollzellen für Summen einzubauen"
+      - en: "Put the rate in one labelled assumption cell and reference it"
+        de: "Den Satz in eine beschriftete Annahmenzelle schreiben und darauf verweisen"
         correct: true
-      - en: "Overwriting the approved budget when plans change"
-        de: "Das genehmigte Budget bei Planänderungen zu überschreiben"
+      - en: "Add a note next to the total that the rise is 4 %"
+        de: "Neben die Summe einen Hinweis schreiben, dass die Erhöhung 4 % beträgt"
+        correct: false
+      - en: "Hard-code 1.04 in the first cell and copy it down"
+        de: "1,04 fest in die erste Zelle schreiben und nach unten kopieren"
         correct: false
     explanation:
-      en: "Separating inputs from calculations, avoiding hard-coded numbers and adding checks make errors easier to find. The approved budget stays the reference."
-      de: "Eingaben von Berechnungen zu trennen, fest eingetippte Zahlen zu vermeiden und Kontrollen einzubauen macht Fehler leichter findbar. Das genehmigte Budget bleibt die Referenz."
-    source: https://de.wikipedia.org/wiki/Budgetierung
-  - id: bf-a-price-volume
+      en: "A hard-coded number in many formulas invites missed edits. One assumption cell is updated once and every formula follows. That is the point of separating inputs from calculations."
+      de: "Eine feste Zahl in vielen Formeln lädt zu vergessenen Änderungen ein. Eine Annahmenzelle wird einmal geändert, und alle Formeln folgen. Das ist der Sinn der Trennung von Eingaben und Berechnungen."
+    source: https://www.bdu.de/media/3706/gop-grundsaetze-ordnungsgemaesser-planung.pdf
+  - id: bf-p-overwrite
+    level: practitioner
+    difficulty: 1350
+    type: single
+    stem:
+      en: "After Q1, revenue is 8 % below plan. Your director asks you to overwrite the approved budget so that the variances disappear. What do you recommend?"
+      de: "Nach Q1 liegt der Umsatz 8 % unter Plan. Dein Vorstand bittet dich, das genehmigte Budget zu überschreiben, damit die Abweichungen verschwinden. Was empfiehlst du?"
+    options:
+      - en: "Overwrite the budget and keep the old one in an archive"
+        de: "Das Budget überschreiben und das alte im Archiv ablegen"
+        correct: false
+      - en: "Wait for the year end and then explain all variances together"
+        de: "Bis zum Jahresende warten und dann alle Abweichungen gemeinsam erklären"
+        correct: false
+      - en: "Delete the Q1 actuals until the cause is understood"
+        de: "Die Ist-Werte von Q1 löschen, bis die Ursache geklärt ist"
+        correct: false
+      - en: "Keep the budget as reference and update the forecast with the actuals"
+        de: "Das Budget als Referenz behalten und den Forecast mit den Ist-Werten aktualisieren"
+        correct: true
+    explanation:
+      en: "An approved plan is normally not rewritten; the forecast takes the actuals and the new outlook. The variance to the budget stays visible, and the director still gets a current view for decisions."
+      de: "Ein anerkannter Plan wird grundsätzlich nicht umgeschrieben; der Forecast nimmt Ist-Werte und neue Aussichten auf. Die Abweichung zum Budget bleibt sichtbar, und die Führung erhält trotzdem eine aktuelle Sicht für Entscheidungen."
+    source: https://www.bdu.de/media/3706/gop-grundsaetze-ordnungsgemaesser-planung.pdf
+  - id: bf-a-material-split
     level: advanced
     difficulty: 1500
     type: single
     stem:
-      en: "Budget: 200 units at 10. Actual: 180 units at 11. What is the volume effect, calculated at the budgeted price?"
-      de: "Budget: 200 Stück zu 10. Ist: 180 Stück zu 11. Wie hoch ist der Mengeneffekt, berechnet zum Planpreis?"
+      en: "Standard: 3 kg per unit at 4.00 per kg. Output 500 units. Actual: 1,560 kg bought and used at 3.80 per kg. What are the price and quantity variances (actual minus standard)?"
+      de: "Standard: 3 kg je Stück zu 4,00 je kg. Produktion 500 Stück. Ist: 1.560 kg eingekauft und verbraucht zu 3,80 je kg. Wie hoch sind Preis- und Mengenabweichung (Ist minus Standard)?"
     options:
-      - en: "-200"
-        de: "-200"
+      - en: "Price +312 (A), quantity -240 (F)"
+        de: "Preis +312 (U), Menge -240 (G)"
+        correct: false
+      - en: "Price -72 (F), quantity 0"
+        de: "Preis -72 (G), Menge 0"
+        correct: false
+      - en: "Price -312 (F), quantity +240 (A)"
+        de: "Preis -312 (G), Menge +240 (U)"
         correct: true
-      - en: "+180"
-        de: "+180"
-        correct: false
-      - en: "-20"
-        de: "-20"
-        correct: false
-      - en: "+200"
-        de: "+200"
+      - en: "Price -240 (F), quantity +312 (A)"
+        de: "Preis -240 (G), Menge +312 (U)"
         correct: false
     explanation:
-      en: "Volume effect = (180 - 200) x 10 = -200. The price effect is (11 - 10) x 180 = +180, so the total variance is 1,980 - 2,000 = -20."
-      de: "Mengeneffekt = (180 - 200) x 10 = -200. Der Preiseffekt ist (11 - 10) x 180 = +180, die Gesamtabweichung also 1.980 - 2.000 = -20."
-    source: https://en.wikipedia.org/wiki/Variance_(accounting)
+      en: "Standard quantity = 500 x 3 = 1,500 kg. Price: (3.80 - 4.00) x 1,560 = -312. Quantity: (1,560 - 1,500) x 4.00 = +240. Swapping the bases gives the distractor values."
+      de: "Standardmenge = 500 x 3 = 1.500 kg. Preis: (3,80 - 4,00) x 1.560 = -312. Menge: (1.560 - 1.500) x 4,00 = +240. Vertauschte Bezugsgrößen führen zu den falschen Werten."
+    source: https://openstax.org/books/principles-managerial-accounting/pages/8-2-compute-and-evaluate-materials-variances
+  - id: bf-a-material-read
+    level: advanced
+    difficulty: 1540
+    type: single
+    stem:
+      en: "In the previous case the total material variance is -72 (F). The purchasing manager asks for recognition for a favourable result. What is the most useful reading?"
+      de: "Im vorigen Fall beträgt die gesamte Materialabweichung -72 (G). Der Einkaufsleiter möchte für das günstige Ergebnis gewürdigt werden. Was ist die nützlichste Lesart?"
+    options:
+      - en: "The total is favourable, so no review is needed"
+        de: "Die Summe ist günstig, also ist keine Prüfung nötig"
+        correct: false
+      - en: "Production saved material, so purchasing is not involved"
+        de: "Die Produktion hat Material gespart, der Einkauf ist nicht beteiligt"
+        correct: false
+      - en: "Purchasing performed badly because the total is small"
+        de: "Der Einkauf war schlecht, weil die Summe klein ist"
+        correct: false
+      - en: "A price saving of 312 is offset by 240 extra usage; check whether the cheaper material causes waste"
+        de: "Eine Preisersparnis von 312 wird durch 240 Mehrverbrauch ausgeglichen; prüfen, ob das günstigere Material Ausschuss verursacht"
+        correct: true
+    explanation:
+      en: "The small total hides two opposite effects. The price saving may be real, but extra usage suggests a quality or waste question that only the split reveals."
+      de: "Die kleine Summe verbirgt zwei gegenläufige Effekte. Die Preisersparnis kann echt sein, doch der Mehrverbrauch wirft eine Qualitäts- oder Ausschussfrage auf, die erst die Aufteilung zeigt."
+    source: https://openstax.org/books/principles-managerial-accounting/pages/8-5-describe-how-companies-use-variance-analysis
+  - id: bf-a-sales-split
+    level: advanced
+    difficulty: 1570
+    type: single
+    stem:
+      en: "Budget: 400 units at 25 (10,000). Actual: 380 units at 26.50 (10,070). Volume effect at budget price and price effect at actual units?"
+      de: "Budget: 400 Stück zu 25 (10.000). Ist: 380 Stück zu 26,50 (10.070). Wie hoch sind Mengeneffekt zum Planpreis und Preiseffekt zur Ist-Menge?"
+    options:
+      - en: "Volume -500, price +570"
+        de: "Menge -500, Preis +570"
+        correct: true
+      - en: "Volume -500, price +600"
+        de: "Menge -500, Preis +600"
+        correct: false
+      - en: "Volume -570, price +640"
+        de: "Menge -570, Preis +640"
+        correct: false
+      - en: "Volume +70, price 0"
+        de: "Menge +70, Preis 0"
+        correct: false
+    explanation:
+      en: "Volume: (380 - 400) x 25 = -500. Price: (26.50 - 25) x 380 = +570. Total +70. The near-zero total hides a volume loss; the useful question is whether the price rise cost volume."
+      de: "Menge: (380 - 400) x 25 = -500. Preis: (26,50 - 25) x 380 = +570. Summe +70. Die fast neutrale Summe verbirgt einen Mengenverlust; die nützliche Frage ist, ob die Preiserhöhung Menge gekostet hat."
+    source: https://openstax.org/books/principles-managerial-accounting/pages/8-5-describe-how-companies-use-variance-analysis
   - id: bf-a-sensitivity
     level: advanced
-    difficulty: 1550
+    difficulty: 1590
     type: single
     stem:
-      en: "What does a sensitivity analysis on a budget model typically do?"
-      de: "Was leistet eine Sensitivitätsanalyse an einem Budgetmodell typischerweise?"
+      en: "Base revenue 100,000; growth assumed at 6 % (revenue 106,000). Variable costs are 40 % of revenue, fixed costs 30,000. How much does the surplus change if growth is 4 % instead?"
+      de: "Basisumsatz 100.000; angenommenes Wachstum 6 % (Umsatz 106.000). Die variablen Kosten betragen 40 % vom Umsatz, die Fixkosten 30.000. Wie ändert sich der Überschuss, wenn das Wachstum 4 % statt 6 % beträgt?"
     options:
-      - en: "It changes one assumption by a stated amount to see how the result moves"
-        de: "Sie ändert eine Annahme um einen festgelegten Betrag, um die Wirkung auf das Ergebnis zu sehen"
+      - en: "-2,000"
+        de: "-2.000"
+        correct: false
+      - en: "-800"
+        de: "-800"
+        correct: false
+      - en: "-1,200"
+        de: "-1.200"
         correct: true
-      - en: "It replaces the budget with last year's actuals"
-        de: "Sie ersetzt das Budget durch die Vorjahres-Istwerte"
-        correct: false
-      - en: "It proves that the forecast is correct by testing it against many extreme assumptions"
-        de: "Sie beweist, dass der Forecast richtig ist, indem sie ihn gegen viele extreme Annahmen testet"
-        correct: false
-      - en: "It removes all uncertain assumptions from the model"
-        de: "Sie entfernt alle unsicheren Annahmen aus dem Modell"
+      - en: "-3,600"
+        de: "-3.600"
         correct: false
     explanation:
-      en: "Sensitivity analysis studies how uncertainty in a model's output relates to uncertainty in its inputs. Scenarios, by contrast, change several assumptions together as a coherent story."
-      de: "Die Sensitivitätsanalyse untersucht, wie Unsicherheit im Ergebnis eines Modells mit Unsicherheit in den Eingaben zusammenhängt. Szenarien dagegen ändern mehrere Annahmen gemeinsam als stimmige Geschichte."
-    source: https://en.wikipedia.org/wiki/Sensitivity_analysis
+      en: "Revenue falls by 2,000 (to 104,000). Variable costs fall by 40 % of that, 800, so the surplus falls by 2,000 - 800 = 1,200. Fixed costs do not move with revenue."
+      de: "Der Umsatz sinkt um 2.000 (auf 104.000). Die variablen Kosten sinken um 40 % davon, 800; der Überschuss sinkt also um 2.000 - 800 = 1.200. Fixkosten bewegen sich nicht mit dem Umsatz."
+    source: https://www.bdu.de/media/3706/gop-grundsaetze-ordnungsgemaesser-planung.pdf
   - id: bf-a-bias
     level: advanced
-    difficulty: 1600
+    difficulty: 1610
     type: single
     stem:
-      en: "Forecast errors (actual minus forecast) for four months are +40, +25, +35, +30. What does this pattern suggest?"
-      de: "Die Prognosefehler (Ist minus Prognose) für vier Monate sind +40, +25, +35, +30. Was legt dieses Muster nahe?"
+      en: "Errors (actual minus forecast) over four months. Forecast A: +10, -10, +10, -10. Forecast B: +5, +5, +5, +5. Which statement is correct?"
+      de: "Fehler (Ist minus Forecast) über vier Monate. Forecast A: +10, -10, +10, -10. Forecast B: +5, +5, +5, +5. Welche Aussage stimmt?"
     options:
-      - en: "The forecast is unbiased because the errors are small"
-        de: "Die Prognose ist unverzerrt, weil die Fehler klein sind"
+      - en: "A is biased and B is unbiased, because A has larger errors"
+        de: "A ist verzerrt und B unverzerrt, weil A größere Fehler hat"
         correct: false
-      - en: "The forecast is systematically too low, so assumptions should be reviewed"
-        de: "Die Prognose ist systematisch zu niedrig, die Annahmen sollten geprüft werden"
+      - en: "Both are unbiased, because every absolute error is positive"
+        de: "Beide sind unverzerrt, weil jeder Absolutfehler positiv ist"
+        correct: false
+      - en: "A is more accurate, because its mean error is zero"
+        de: "A ist genauer, weil sein mittlerer Fehler null beträgt"
+        correct: false
+      - en: "B is biased low but has the smaller MAE (5 against 10)"
+        de: "B ist nach unten verzerrt, hat aber den kleineren MAE (5 gegen 10)"
         correct: true
-      - en: "The forecast is systematically too high"
-        de: "Die Prognose ist systematisch zu hoch"
+    explanation:
+      en: "A: mean error 0, MAE 10. B: mean error +5, MAE 5. B's actuals are always above its forecast, so it is biased low, yet its errors are smaller. Bias (direction) and accuracy (size) answer different questions."
+      de: "A: mittlerer Fehler 0, MAE 10. B: mittlerer Fehler +5, MAE 5. Die Ist-Werte liegen bei B stets über dem Forecast, er ist also nach unten verzerrt, hat aber kleinere Fehler. Verzerrung (Richtung) und Genauigkeit (Größe) beantworten verschiedene Fragen."
+    source: https://openstax.org/books/principles-data-science/pages/5-4-forecast-evaluation-methods
+  - id: bf-a-naive
+    level: advanced
+    difficulty: 1630
+    type: single
+    stem:
+      en: "Over the same eight months, your forecast has an MAE of 9 and the naive forecast (same as last month's actual) has an MAE of 7. What do you conclude?"
+      de: "Über dieselben acht Monate hat dein Forecast einen MAE von 9 und die naive Prognose (gleich wie Istwert des Vormonats) einen MAE von 7. Was schließt du?"
+    options:
+      - en: "The forecast is accurate, because 9 is a small number"
+        de: "Der Forecast ist genau, weil 9 eine kleine Zahl ist"
         correct: false
-      - en: "Forecast errors cannot be reviewed"
-        de: "Prognosefehler lassen sich nicht auswerten"
+      - en: "The forecast does worse than a trivial benchmark; review its method and assumptions"
+        de: "Der Forecast schneidet schlechter ab als ein trivialer Maßstab; Methode und Annahmen prüfen"
+        correct: true
+      - en: "The two MAE values cannot be compared across methods"
+        de: "Die beiden MAE-Werte lassen sich nicht über Methoden hinweg vergleichen"
+        correct: false
+      - en: "The naive forecast should replace the budget from now on"
+        de: "Die naive Prognose soll ab jetzt das Budget ersetzen"
         correct: false
     explanation:
-      en: "Error = actual - forecast. Positive errors every month mean the actual keeps exceeding the forecast. If the mean error is not near zero, the forecast is biased and the assumptions should be reviewed."
-      de: "Fehler = Ist - Prognose. Jeden Monat positive Fehler heißen, dass das Ist die Prognose ständig übertrifft. Weicht der mittlere Fehler von null ab, ist die Prognose verzerrt und die Annahmen sollten geprüft werden."
-    source: https://en.wikipedia.org/wiki/Forecasting
-  - id: bf-a-communicate
+      en: "A forecast that does not beat the simple benchmark adds no value for its effort. MAE values on the same data are comparable. The review says the naive forecast is a simple and often competitive benchmark. Replacing the budget is a different question."
+      de: "Ein Forecast, der den einfachen Maßstab nicht schlägt, bringt für seinen Aufwand keinen Nutzen. MAE-Werte auf denselben Daten sind vergleichbar. Der Übersichtsartikel nennt die naive Prognose einen einfachen und oft konkurrenzfähigen Maßstab. Das Budget zu ersetzen ist eine andere Frage."
+    source: https://pmc.ncbi.nlm.nih.gov/articles/PMC9718476
+  - id: bf-a-mape
+    level: advanced
+    difficulty: 1640
+    type: single
+    stem:
+      en: "A new product sold 0, 2 and 4 units in its first three months. You want a single error measure for your forecasts. Which problem must you expect with MAPE?"
+      de: "Ein neues Produkt verkaufte in den ersten drei Monaten 0, 2 und 4 Stück. Du willst ein einziges Fehlermaß für deine Forecasts. Welches Problem musst du beim MAPE erwarten?"
+    options:
+      - en: "It cannot show whether errors are positive or negative"
+        de: "Er kann nicht zeigen, ob Fehler positiv oder negativ sind"
+        correct: false
+      - en: "It gives the same value as MAE for any series"
+        de: "Er liefert für jede Reihe denselben Wert wie der MAE"
+        correct: false
+      - en: "It is undefined for a month with zero actual sales"
+        de: "Er ist für einen Monat mit null Ist-Verkäufen nicht definiert"
+        correct: true
+      - en: "It ignores errors in the first month of a series"
+        de: "Er ignoriert Fehler im ersten Monat einer Reihe"
+        correct: false
+    explanation:
+      en: "MAPE divides each error by the actual value, so an actual of 0 cannot be handled, and small actuals inflate the percentage. Use an absolute or scaled measure such as MAE instead, and state which measure is the main one."
+      de: "Der MAPE teilt jeden Fehler durch den Istwert; ein Istwert von 0 lässt sich also nicht verarbeiten, und kleine Istwerte blähen den Prozentwert auf. Nimm stattdessen ein absolutes oder skaliertes Maß wie den MAE und nenne das Hauptmaß."
+    source: https://openstax.org/books/principles-data-science/pages/5-4-forecast-evaluation-methods
+  - id: bf-a-slack
     level: advanced
     difficulty: 1650
     type: single
     stem:
-      en: "Which is the best way to report a cost variance to a non-finance manager?"
-      de: "Welche Darstellung ist die beste, um einem Nicht-Finanzmanager eine Kostenabweichung zu berichten?"
+      en: "A sales manager proposes a low revenue target, and a bonus pays out on beating the budget. Which design response addresses the incentive most directly?"
+      de: "Eine Vertriebsleiterin schlägt ein niedriges Umsatzziel vor, und ein Bonus wird bei Übertreffen des Budgets gezahlt. Welche Gestaltungsmaßnahme greift den Anreiz am direktesten auf?"
     options:
-      - en: "(A) 400 on line 4711"
-        de: "(A) 400 auf Zeile 4711"
+      - en: "Raise every target by 10 % for all managers"
+        de: "Alle Ziele für alle Führungskräfte um 10 % anheben"
         correct: false
-      - en: "Costs were 400 above plan because of travel; we will review bookings next month"
-        de: "Die Kosten lagen 400 über Plan wegen Reisen; wir prüfen die Buchungen im nächsten Monat"
+      - en: "Remove budgets and review results only at year end"
+        de: "Budgets abschaffen und Ergebnisse erst zum Jahresende prüfen"
+        correct: false
+      - en: "Separate the forecast from the target and challenge assumptions with data"
+        de: "Forecast und Ziel trennen und Annahmen mit Daten hinterfragen"
         correct: true
-      - en: "Send the complete ledger and let the manager find the cause"
-        de: "Das komplette Hauptbuch senden, die Ursache soll die Führungskraft selbst finden"
-        correct: false
-      - en: "Wait until the year end to mention it"
-        de: "Bis zum Jahresende warten, bevor man es erwähnt"
+      - en: "Ask the manager to promise honest figures in writing"
+        de: "Die Führungskraft bitten, ehrliche Zahlen schriftlich zuzusagen"
         correct: false
     explanation:
-      en: "Lead with the message, the number, the cause and the next step, in plain words. Avoid jargon, sign codes and data dumps."
-      de: "Beginne mit Kernaussage, Zahl, Ursache und nächstem Schritt in einfachen Worten. Vermeide Jargon, Vorzeichenkürzel und Datenhalden."
-    source: https://de.wikipedia.org/wiki/Soll-Ist-Vergleich
+      en: "Research on budgetary slack finds that participation can create or reduce slack and that truth-inducing pay schemes produce less of it. Separating the best-estimate forecast from the target, and challenging assumptions, reduces the reward for a low number. A flat raise punishes honest owners."
+      de: "Die Forschung zu Budgetpuffern findet, dass Beteiligung Puffer schaffen oder verringern kann und dass wahrheitsfördernde Vergütungsmodelle weniger davon erzeugen. Die Trennung von bester Schätzung (Forecast) und Ziel sowie das Hinterfragen der Annahmen verringern die Belohnung für eine niedrige Zahl. Ein pauschaler Aufschlag bestraft ehrliche Verantwortliche."
+    source: https://openstax.org/books/principles-managerial-accounting/pages/8-5-describe-how-companies-use-variance-analysis
