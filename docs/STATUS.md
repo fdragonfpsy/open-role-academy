@@ -1,5 +1,12 @@
 # Status
 
+## 2027-01-02 (quality agent, Sat evening) — discovery-needs-analysis
+
+- Ledger row 54 done: units (en/de, three levels) rewritten on OpenStax 1.5 and 15.3, the Fanshawe open textbook (SPIN 6.3, Solving Not Selling 3.2) and § 201 StGB (recording and transcribing calls). Worked examples: bakery needs types, SPIN with a 4-hours-a-week impact, payback of about 10 months from the customer's own numbers, stakeholder conflict, recording policy. 18 items (6 per level; scenarios or calculations; 0 warnings).
+- Not verified: Rackham's original study (cited by the chapter only), authorisation rules for recordings and video calls, Art. 5(1) GDPR (recorded 2026-11-17), Wikipedia pages (not re-read), any paper, any video (none searched).
+- Counts: 14 roles, 130 competencies, 728 units, 1627 items, 1267 resources. Validator: 0 errors, 9 warnings (none for this competency).
+- Stop reason: three competencies done in this run (rows 52, 53, 54), the per-run maximum of CLAUDE.md section 14. Next: row 55 (solution-presentation-demo).
+
 ## 2027-01-02 (quality agent, Sat evening) — prospecting-lead-qualification
 
 - Ledger row 53 done: units (en/de, three levels) rewritten on OpenStax 15.3, Fanshawe 3.7 (MANA), § 7 UWG (consent levels by channel, e-mail exception with four conditions) and Art. 21 GDPR (objection to direct marketing incl. related profiling), with Wu et al. 2023 as the research reference. Worked examples: qualifying a café lead, bought list blocked by § 7 (2) Nr. 2, scoring table (threshold 45), band cost calculation (-4,000 EUR vs +20,000 EUR). 18 items (6 per level; scenarios or calculations; 0 warnings).
