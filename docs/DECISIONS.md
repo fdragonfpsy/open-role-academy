@@ -2,6 +2,11 @@
 
 Format: date — decision — reason — alternatives considered.
 
+## 2027-01-02 — Weekly review: straw-man distractors in evidence items handled by a prompt rule, not a new validator check
+- **Decision:** `prompts/QUALITY.md` now says how to write "what does review X say" items (plausible misreadings, no reading-process notes in explanations, check for a journal version before calling a paper a preprint). No new validator rule.
+- **Reason:** the absolute-word warning is per competency (max 50 %), so one or two straw-man items per file pass; a per-item absolute-word error would flag many legitimate options ("only", "never" are sometimes correct).
+- **Alternatives:** a per-item warning for evidence items only (hard to detect reliably from text); lowering the 50 % threshold (would flag open rows that the quality agent handles anyway).
+
 ## 2026-12-27 — Learning design L3: pre-question stays in the mastery pool unless the check keeps its full length; guess not stored; labelled group instead of fieldset
 - **Decision:**
   - The pre-question is the lower median (by difficulty, then id) of the competency's items at the unit's level, with the nearest level as fallback. It is removed from the mastery check's pool only if at least 4 other items of that level remain; otherwise it is repeated on purpose and the answer panel says so.

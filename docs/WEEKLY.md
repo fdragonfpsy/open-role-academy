@@ -2,7 +2,54 @@
 
 QA and project-management reports by the weekly review run (CLAUDE.md §13). Newest first.
 
-## 2027-01-02 — Weekly review #7 (in progress)
+## 2027-01-02 — Weekly review #7 (scope: PRs #195–#215, merged 2026-12-26 to 2027-01-01)
+
+**Done (counts)**
+- 21 PRs merged: 17 quality slices (#197, #198, #200–#214) plus 1 stop-note PR (#215), 1 design slice (D3, #195) plus its log PR (#196), 1 learning-design element (L3, #199). 0 open, 0 started but not merged.
+- Phase Q: **51 of 130 ledger rows done** (+17; last week +9, the week before +13). **Finance & Accounting (10/10) and IT Support & Operations (10/10) are complete**; ticked here. 51 rows have a human-review entry. Phase L: L3 done. Phase D: D3 done (both ticked by their agents).
+- Content: 14 roles · 130 competencies · 728 units · items 1519 → 1621 · resources 1138 → 1258. Tests 181 → 207. Validator: 0 errors, 9 warnings, all in `open` ledger rows.
+- CI: 68 runs, 0 failures, `main` never red. Locally on `main`: lint, typecheck, tests, validate:content and build all pass.
+
+**Runs (Berlin time, first commit → last commit)**
+| Run | PRs | Note |
+|---|---|---|
+| Sat 26 Dec, 02:37–02:52 | #195, #196 | design D3 |
+| Sat 26 Dec, 20:07–20:42 | #197, #198 | quality, 2 rows |
+| Sun 27 Dec, 02:14–02:22 | #199 | learning design L3 |
+| **Sun 27 Dec, evening** | — | **no builder output** (third Sunday in four; #194 waits for the owner) |
+| Mon 28 – Fri 1 Jan, 20:07–20:40/20:51 | #200–#215 | quality, **3 rows every night**, 5–21 minutes per row |
+All agent commits fall inside the §11 windows. #208 merged at 00:29 on Thu 31 Dec only because GitHub queued its CI for 3.5 hours (run created 20:52, jobs started 00:27); the agent had stopped at 20:51. No fallback firing was needed.
+
+**QA verdict: good. Facts held up at almost twice last week's pace.** Three items with straw-man distractors and one paper mislabelled as a preprint; fixed here.
+Sampled: `reconciliation-closing-practitioner` in full (en/de) and the legal paragraph of `cash-liquidity-management-advanced` (en/de); 4 items from each of the 17 new competencies (68 items, en; de for 5); 2 paper claims; the L3 and D3 code.
+- Facts: § 7(1) EStG month-by-month reduction and § 7(2) declining balance for movable assets acquired 1 Jul 2025 – 31 Dec 2027 (max 3× straight-line, max 30 %); § 249(1)/(2), § 250, § 253(3), § 264(1) HGB; § 17(2) InsO; § 15a InsO three and six weeks; § 1 StaRUG (checked against the statute page and a law-firm note; it covers legal entities and limited-liability partnerships, the unit's "limited-liability company" is close enough); NIS 2 24 h / 72 h; § 14(1) UStG e-invoice definition. All calculations in the sampled items are correct (credit term 8,877, quick ratio 0.65, break-even 667, tolerance test, /26 subnetting, incremental restore sets, pipefail).
+- Paper claims: the ABC review (Sánchez-Rebull et al., SAGE Open 2023: 1,260 Scopus articles, 1988–2019, interest in health care and manufacturing, case studies most common) matches. The patch-management review (Dissanayake et al.) was called "a 2021 preprint … about five years old" in the unit, item and resource; it is **peer-reviewed in Information and Software Technology 144 (2022)** (DBLP). **Fixed** (en/de, resource note, knowledge note).
+- Items (§8/§14): advanced items are scenarios or calculations and explanations teach. **Fix:** three items had straw-man distractors: `em-a-patch-evidence` and `itsm-a-evidence` ("proves … in every organisation", "say nothing at all"; these "what does review X say" items are where the absolute-word cue survives, because the validator's threshold is per competency) and `bk-a-overtrust` ("make the dashboard greener", "backups are useless"). Rewritten as plausible misreadings, explanations extended (en/de). Nits left: `em-f-os-role` (a "different cable per OS" distractor), `usc-a-abuse-policy` ("his" for "one user").
+- Learner-facing text: two item explanations told learners "only part of it was read for this item"; removed (that disclosure belongs in the knowledge notes and HUMAN-REVIEW.md, where it already is). Units still say "(abstract only read)" next to paper findings in 4 places; left, as it is an honest strength signal.
+- Licensing (§6): new resources are `mode: link` with licence and date; papers carry DOI, year, study type and a retraction note. No embeds.
+- en/de: parallel structure and the same worked examples; German natural, du-form.
+- L3 (pre-question) against `docs/LEARNING-DESIGN.md`: one question, skippable, no timer, no storage, no θ change; the item stays out of the mastery check unless that would shorten it (then a note says it may repeat); focus moves sensibly; works without JS. Fine. Nit: the intro promises "the text covers the answer", but the item is picked by difficulty, not by what the unit covers.
+- D3 (unit reading) against `docs/DESIGN.md`: measure, rhythm, panels from tokens, no decoration or motion inside the text, contrast test extended; two packages declared that Astro already ships (DECISIONS 2026-12-26). No third-party requests. Fine.
+
+**Problems found**
+1. None serious. The worry from the last two reviews (speed costs wording) did not show this week, even with 3 rows a night in 30–45 minutes.
+2. "Evidence items" invite straw-man distractors, and the validator cannot see them per item. Prompt sharpened instead of a new check.
+3. The Sunday builder produced nothing again (27 Dec). Owner issue #194 is still open.
+4. #156 (link check) still unlabelled; #57 and #136 are closed row by row (51/130).
+5. §12: agent commits name Sonnet, as §14–§16 require. Nothing against §12.
+
+**Changes made (this PR, `claude/pm-weekly-2027-01-02`)**
+- Content: 3 items rewritten (`em-a-patch-evidence`, `itsm-a-evidence`, `bk-a-overtrust`), 1 explanation trimmed (`nf-a-evidence`), Dissanayake review relabelled as peer-reviewed in the unit (en/de), resource and knowledge note. Wording and citation only; no new facts.
+- `prompts/QUALITY.md`: rule for evidence items (plausible misreadings, no reading-process notes in explanations, check for a journal version before calling a paper a preprint).
+- `docs/ROADMAP.md`: Phase Q Finance & Accounting and IT Support & Operations ticked.
+- STATUS and DECISIONS entries.
+
+**Recommendations for the owner**
+- Phase Q: 79 rows left. At 15–17 rows a week that is about 5 weeks (early February). Keep the cap at 3 per run.
+- Run windows: no more windows. Each run uses 30–45 minutes of a 3-hour window; usage, not time, is the limit. This week ran 3 rows every night without a lost day, so the current budget looks sufficient.
+- Decide #194 (Sunday builder: pause it or make it log); it has now been idle three Sundays in four.
+- Still open: apply the Supabase migration (BLOCKERS); fill in the legal placeholders and the Cloudflare steps in `docs/LAUNCH.md`; delete the stale branches `claude/admiring-mayer-dn6uyq` (7th report) and `claude/design-d2-home` (merged).
+- Compare this report with the plan's usage meter: this was the heaviest quality week so far (15 rows Mon–Fri).
 
 ## 2026-12-26 — Weekly review #6 (scope: PRs #181–#192, merged 2026-12-19 to 2026-12-25)
 

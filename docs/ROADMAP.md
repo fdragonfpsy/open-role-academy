@@ -180,8 +180,8 @@ One role per task, in the order of CLAUDE.md §4.3. Each task = framework + cont
 **Owned by the quality agent. The builder does not work on these tasks.** Progress is tracked per competency in `docs/QUALITY.md`; tick a role when all its competencies are `done`.
 - [x] Legal & Compliance (rows 1–12, 2026-12-09)
 - [x] Human Resources (rows 19–26, 33, 34, 2026-12-25)
-- [ ] Finance & Accounting
-- [ ] IT Support & Operations
+- [x] Finance & Accounting (weekly review 2027-01-02)
+- [x] IT Support & Operations (weekly review 2027-01-02)
 - [ ] Sales
 - [ ] Marketing
 - [ ] Customer Service

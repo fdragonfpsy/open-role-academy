@@ -389,22 +389,22 @@ items:
   difficulty: 1540
   type: single
   stem:
-    en: 'A manager says: "Patching is purely a technical problem, so buying a better tool will fix our delays." What does a 2021 review of 72 studies say, and how strong is that evidence?'
-    de: 'Eine Führungskraft sagt: „Patchen ist ein rein technisches Problem, ein besseres Werkzeug löst unsere Verzögerungen.“ Was sagt ein Review von 2021 über 72 Studien, und wie belastbar ist das?'
+    en: 'A manager says: "Patching is purely a technical problem, so buying a better tool will fix our delays." A systematic review of 72 studies on security patch management is on the table. Which reply fits it?'
+    de: 'Eine Führungskraft sagt: „Patchen ist ein rein technisches Problem, ein besseres Werkzeug löst unsere Verzögerungen.“ Ein systematischer Review von 72 Studien zum Security-Patch-Management liegt vor. Welche Antwort passt dazu?'
   options:
-  - en: It lists 14 socio-technical challenges, such as weak collaboration and communication, and notes that only 20.8 % of solutions were rigorously evaluated in industry; it is an older preprint, so use it as a hint
-    de: Er nennt 14 sozio-technische Herausforderungen, etwa schwache Zusammenarbeit und Kommunikation, und stellt fest, dass nur 20,8 % der Lösungen in der Praxis streng evaluiert wurden; es ist ein älterer Preprint, nimm ihn als Hinweis
+  - en: Delays also come from coordination between teams and manual testing, so fix the process as well
+    de: Verzögerungen kommen auch aus der Abstimmung zwischen Teams und manuellen Tests, also auch den Prozess verbessern
     correct: true
-  - en: It proves that tools are irrelevant and that only training helps
-    de: Er beweist, dass Werkzeuge unwichtig sind und nur Schulung hilft
+  - en: A tool that automates deployment removes the main cause, because rollout is the slowest step
+    de: Ein Werkzeug, das die Verteilung automatisiert, beseitigt die Hauptursache, weil der Rollout der langsamste Schritt ist
     correct: false
-  - en: It shows that patch delays are caused by vendors in all cases, so internal processes need no change
-    de: Er zeigt, dass Patch-Verzögerungen in allen Fällen von Herstellern verursacht werden, interne Prozesse also nicht geändert werden müssen
+  - en: Most delays come from vendors releasing patches late, so internal changes would help little
+    de: Die meisten Verzögerungen entstehen, weil Hersteller Patches spät liefern, interne Änderungen helfen also wenig
     correct: false
-  - en: It confirms that automated testing is standard and that manual testing has disappeared
-    de: Er bestätigt, dass automatisiertes Testen Standard ist und manuelles Testen verschwunden ist
+  - en: The review found tested industry solutions for most challenges, so pick the best-rated one
+    de: Der Review fand für die meisten Herausforderungen in der Praxis erprobte Lösungen, also die bestbewertete wählen
     correct: false
   explanation:
-    en: The review reports 14 socio-technical challenges, that patch testing is mostly manual and that practitioners often delay or refuse patches, so people and processes matter alongside tools. It does not prove tools irrelevant, blame vendors alone or find automated testing standard, and as a 2021 preprint of studies up to 2020 it is a hint, not a verdict.
-    de: Der Review berichtet 14 sozio-technische Herausforderungen, dass Patch-Tests meist manuell laufen und Praktiker Patches oft verzögern oder ablehnen; Menschen und Prozesse zählen also neben Werkzeugen. Er beweist nicht, dass Werkzeuge unwichtig sind, gibt nicht allein den Herstellern die Schuld und findet automatisiertes Testen nicht als Standard; als Preprint von 2021 über Studien bis 2020 ist er ein Hinweis, kein Urteil.
+    en: The review (Dissanayake et al., Information and Software Technology, 2022) lists 14 socio-technical challenges, such as weak collaboration and communication, reports that patch testing is mostly manual and that practitioners often delay or refuse patches. So people and process matter alongside tools. It does not single out rollout or vendors as the main cause, and only 20.8 % of the proposed solutions were rigorously evaluated in industry, so there is no well-tested solution to pick off the shelf. The studies it covers end in 2020.
+    de: Der Review (Dissanayake et al., Information and Software Technology, 2022) nennt 14 sozio-technische Herausforderungen, etwa schwache Zusammenarbeit und Kommunikation, und berichtet, dass Patch-Tests meist manuell laufen und Praktiker Patches oft verzögern oder ablehnen. Menschen und Prozesse zählen also neben Werkzeugen. Er benennt weder den Rollout noch die Hersteller als Hauptursache, und nur 20,8 % der vorgeschlagenen Lösungen wurden in der Praxis streng evaluiert; eine gut erprobte Lösung von der Stange gibt es also nicht. Die ausgewerteten Studien enden 2020.
   source: https://arxiv.org/abs/2012.00544
