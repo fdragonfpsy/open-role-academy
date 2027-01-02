@@ -2,6 +2,8 @@
 
 QA and project-management reports by the weekly review run (CLAUDE.md §13). Newest first.
 
+## 2027-01-02 — Weekly review #7 (in progress)
+
 ## 2026-12-26 — Weekly review #6 (scope: PRs #181–#192, merged 2026-12-19 to 2026-12-25)
 
 **Done (counts)**
