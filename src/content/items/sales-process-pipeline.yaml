@@ -1,290 +1,434 @@
 competency: sales-process-pipeline
 items:
-  - id: spp-f-pipeline
-    level: foundation
-    difficulty: 900
-    type: single
-    stem:
-      en: "What does a sales pipeline show?"
-      de: "Was zeigt eine Vertriebspipeline?"
-    options:
-      - en: "All open deals sorted by the stage they are currently in"
-        de: "Alle offenen Deals, sortiert nach der Phase, in der sie sich gerade befinden"
-        correct: true
-      - en: "The list of products that your company is allowed to sell to customers"
-        de: "Die Liste der Produkte, die dein Unternehmen an Kundschaft verkaufen darf"
-        correct: false
-      - en: "The total number of calls that each salesperson made in the last week"
-        de: "Die Gesamtzahl der Anrufe, die jede Verkaufsperson in der letzten Woche geführt hat"
-        correct: false
-      - en: "The invoices that customers have already received and paid on time"
-        de: "Die Rechnungen, die Kundschaft bereits erhalten und pünktlich bezahlt hat"
-        correct: false
-    explanation:
-      en: "A pipeline lists deals by stage, usually with value and expected close date, so you can see what needs attention."
-      de: "Eine Pipeline listet Deals nach Phase, meist mit Wert und erwartetem Abschlussdatum, damit du siehst, was Aufmerksamkeit braucht."
-    source: https://en.wikipedia.org/wiki/Sales_process_engineering
-  - id: spp-f-order
-    level: foundation
-    difficulty: 950
-    type: single
-    stem:
-      en: "Which order of steps matches the seven-step selling process described by OpenStax?"
-      de: "Welche Reihenfolge entspricht dem Sieben-Schritte-Verkaufsprozess, den OpenStax beschreibt?"
-    options:
-      - en: "Presentation, prospecting, closing, approach, pre-approach, follow-up, handling objections"
-        de: "Präsentation, Prospecting, Abschluss, Approach, Pre-Approach, Nachbetreuung, Einwandbehandlung"
-        correct: false
-      - en: "Prospecting, pre-approach, approach, presentation, handling objections, closing, follow-up"
-        de: "Prospecting, Pre-Approach, Approach, Präsentation, Einwandbehandlung, Abschluss, Nachbetreuung"
-        correct: true
-      - en: "Approach, closing, presentation, pre-approach, prospecting, handling objections, follow-up"
-        de: "Approach, Abschluss, Präsentation, Pre-Approach, Prospecting, Einwandbehandlung, Nachbetreuung"
-        correct: false
-      - en: "Pre-approach, prospecting, handling objections, approach, presentation, follow-up, closing"
-        de: "Pre-Approach, Prospecting, Einwandbehandlung, Approach, Präsentation, Nachbetreuung, Abschluss"
-        correct: false
-    explanation:
-      en: "The model starts with finding and qualifying prospects, researches them, makes contact, presents, handles objections, asks for the order and follows up."
-      de: "Das Modell beginnt mit Finden und Qualifizieren, recherchiert, nimmt Kontakt auf, präsentiert, behandelt Einwände, fragt nach dem Auftrag und betreut nach."
-    source: https://openstax.org/books/principles-marketing/pages/15-3-steps-in-the-personal-selling-process
-  - id: spp-f-nextstep
-    level: foundation
-    difficulty: 1000
-    type: single
-    stem:
-      en: "Which CRM entry is the best next step for a deal after a first conversation?"
-      de: "Welcher CRM-Eintrag ist nach einem ersten Gespräch der beste nächste Schritt für einen Deal?"
-    options:
-      - en: "Stay in touch with the customer and see how things develop over time"
-        de: "Mit der Kundschaft in Kontakt bleiben und schauen, wie sich die Dinge mit der Zeit entwickeln"
-        correct: false
-      - en: "Wait until the customer contacts us again once they have made a decision"
-        de: "Abwarten, bis die Kundschaft sich wieder meldet, sobald sie eine Entscheidung getroffen hat"
-        correct: false
-      - en: "Send the offer on Thursday and call on Monday to ask who decides"
-        de: "Am Donnerstag das Angebot senden und am Montag anrufen, um zu fragen, wer entscheidet"
-        correct: true
-      - en: "Remember to follow up whenever there is some free time during the week"
-        de: "Daran denken, nachzufassen, sobald im Lauf der Woche etwas freie Zeit ist"
-        correct: false
-    explanation:
-      en: "A concrete action with a date keeps the deal moving and visible; vague entries let deals disappear."
-      de: "Eine konkrete Handlung mit Datum hält den Deal in Bewegung und sichtbar; vage Einträge lassen Deals verschwinden."
-    source: https://en.wikipedia.org/wiki/Sales_process_engineering
-  - id: spp-f-states
-    level: foundation
-    difficulty: 1050
-    type: multi
-    stem:
-      en: "Which statements about leads, opportunities and customers are correct? Select all that apply."
-      de: "Welche Aussagen zu Leads, Opportunities und Kundschaft sind richtig? Wähle alle zutreffenden aus."
-    options:
-      - en: "A lead is a contact that might need the offer but is not yet a deal"
-        de: "Ein Lead ist ein Kontakt, der das Angebot brauchen könnte, aber noch kein Deal ist"
-        correct: true
-      - en: "A deal is in exactly one stage of the pipeline at any given time"
-        de: "Ein Deal befindet sich zu jedem Zeitpunkt in genau einer Phase der Pipeline"
-        correct: true
-      - en: "After the customer has bought, the sales process is completely finished"
-        de: "Nachdem die Kundschaft gekauft hat, ist der Vertriebsprozess vollständig abgeschlossen"
-        correct: false
-      - en: "Follow-up and after-sales service can be part of the sales process"
-        de: "Nachbetreuung und Kundendienst können Teil des Vertriebsprozesses sein"
-        correct: true
-    explanation:
-      en: "Follow-up, service and complaints belong to the process; a deal sits in one stage; a lead is only a possible buyer."
-      de: "Nachbetreuung, Service und Beschwerden gehören zum Prozess; ein Deal liegt in einer Phase; ein Lead ist nur ein möglicher Kaufender."
-    source: https://de.wikipedia.org/wiki/Vertriebsprozess
-  - id: spp-p-exit
-    level: practitioner
-    difficulty: 1150
-    type: single
-    stem:
-      en: "Which exit criterion for the stage \"proposal sent\" is best?"
-      de: "Welches Austrittskriterium für die Phase „Angebot gesendet“ ist am besten?"
-    options:
-      - en: "The customer has described requirements and agreed to receive an offer"
-        de: "Die Kundschaft hat Anforderungen beschrieben und zugestimmt, ein Angebot zu erhalten"
-        correct: true
-      - en: "The seller feels positive about the deal after the last meeting and expects the customer to reply soon"
-        de: "Die Verkaufsperson fühlt sich nach dem letzten Termin positiv gestimmt über den Deal und erwartet, dass die Kundschaft bald antwortet"
-        correct: false
-      - en: "The deal value is above the average value of the other open deals"
-        de: "Der Dealwert liegt über dem Durchschnittswert der anderen offenen Deals"
-        correct: false
-      - en: "The deal has been open for longer than thirty days in the pipeline"
-        de: "Der Deal ist länger als dreißig Tage in der Pipeline offen"
-        correct: false
-    explanation:
-      en: "Good criteria describe something the customer can confirm; feelings, value and age say nothing about the buyer's commitment."
-      de: "Gute Kriterien beschreiben etwas, das die Kundschaft bestätigen kann; Gefühl, Wert und Alter sagen nichts über die Verbindlichkeit der Kundenseite."
-    source: https://en.wikipedia.org/wiki/Sales_process_engineering
-  - id: spp-p-backward
-    level: practitioner
-    difficulty: 1200
-    type: single
-    stem:
-      en: "Your goal is 40,000 EUR new revenue, the average deal is 5,000 EUR and one in four proposals is won. How many proposals do you need roughly?"
-      de: "Dein Ziel sind 40.000 EUR Neuumsatz, der durchschnittliche Deal beträgt 5.000 EUR und jedes vierte Angebot wird gewonnen. Wie viele Angebote brauchst du etwa?"
-    options:
-      - en: "About 8 proposals, because 40,000 divided by 5,000 gives eight"
-        de: "Etwa 8 Angebote, denn 40.000 geteilt durch 5.000 ergibt acht"
-        correct: false
-      - en: "About 32 proposals, because eight won deals at one in four need 32"
-        de: "Etwa 32 Angebote, denn acht gewonnene Deals bei einer Quote von eins zu vier brauchen 32"
-        correct: true
-      - en: "About 16 proposals, because one in four means half as many again"
-        de: "Etwa 16 Angebote, denn eins zu vier bedeutet die Hälfte mehr"
-        correct: false
-      - en: "About 160 proposals, because 40,000 divided by 250 per proposal"
-        de: "Etwa 160 Angebote, denn 40.000 geteilt durch 250 je Angebot"
-        correct: false
-    explanation:
-      en: "Eight deals are needed (40,000 / 5,000). With a win rate of 25 percent you need 8 / 0.25 = 32 proposals."
-      de: "Es braucht acht Deals (40.000 / 5.000). Bei 25 Prozent Abschlussquote brauchst du 8 / 0,25 = 32 Angebote."
-    source: https://en.wikipedia.org/wiki/Sales_process_engineering
-  - id: spp-p-stalled
-    level: practitioner
-    difficulty: 1250
-    type: multi
-    stem:
-      en: "A deal has stayed in \"proposal sent\" far longer than usual. Which actions are sensible? Select all that apply."
-      de: "Ein Deal liegt viel länger als üblich in „Angebot gesendet“. Welche Maßnahmen sind sinnvoll? Wähle alle zutreffenden aus."
-    options:
-      - en: "Ask the contact for the next step on their side and a date"
-        de: "Die Kontaktperson nach dem nächsten Schritt auf ihrer Seite und einem Datum fragen"
-        correct: true
-      - en: "Check whether the need is still real and who else is involved"
-        de: "Prüfen, ob der Bedarf noch echt ist und wer sonst beteiligt ist"
-        correct: true
-      - en: "Move the deal to \"negotiation\" so the forecast looks healthier"
-        de: "Den Deal auf „Verhandlung“ setzen, damit der Forecast gesünder aussieht"
-        correct: false
-      - en: "Close it as lost with a reason if there is no response after a final message"
-        de: "Ihn mit Grund als verloren schließen, wenn nach einer letzten Nachricht keine Antwort kommt"
-        correct: true
-    explanation:
-      en: "Re-qualify, agree dates or close honestly. Moving a deal forward without evidence distorts the pipeline."
-      de: "Neu qualifizieren, Termine vereinbaren oder ehrlich schließen. Einen Deal ohne Beleg nach vorn zu schieben verzerrt die Pipeline."
-    source: https://en.wikipedia.org/wiki/Sales_process_engineering
-  - id: spp-p-buyer
-    level: practitioner
-    difficulty: 1350
-    type: single
-    stem:
-      en: "A business customer is still writing the technical specification. What fits the buying process best?"
-      de: "Ein Geschäftskunde schreibt noch an der technischen Spezifikation. Was passt am besten zum Kaufprozess?"
-    options:
-      - en: "Send a full offer immediately so that you are ahead of every other supplier"
-        de: "Sofort ein vollständiges Angebot senden, damit du allen anderen Anbietern voraus bist"
-        correct: false
-      - en: "Ask the customer to skip the specification and go straight to signing a contract, which saves everyone time"
-        de: "Die Kundschaft bitten, die Spezifikation zu überspringen und gleich einen Vertrag zu unterschreiben, was allen Zeit spart"
-        correct: false
-      - en: "Move the deal to \"won\" because the customer is already working on the topic"
-        de: "Den Deal auf „gewonnen“ setzen, weil die Kundschaft schon an dem Thema arbeitet"
-        correct: false
-      - en: "Help clarify requirements and offer to review the specification, and hold the formal offer back"
-        de: "Bei der Klärung der Anforderungen helfen, die Spezifikation gegenzulesen anbieten und das förmliche Angebot zurückhalten"
-        correct: true
-    explanation:
-      en: "In the B2B buying process, specification precedes supplier search and proposal solicitation; supporting the buyer at the right stage builds trust, and a premature offer may not fit."
-      de: "Im B2B-Kaufprozess folgen Lieferantensuche und Angebotseinholung auf die Spezifikation; Unterstützung zur richtigen Zeit schafft Vertrauen, ein verfrühtes Angebot passt womöglich nicht."
-    source: https://openstax.org/books/principles-marketing/pages/4-4-stages-in-the-b2b-buying-process
-  - id: spp-a-coverage
-    level: advanced
-    difficulty: 1450
-    type: single
-    stem:
-      en: "Win rate on qualified opportunities is 25 percent. What pipeline do you roughly need for a 200,000 EUR target, ignoring timing?"
-      de: "Die Abschlussquote bei qualifizierten Opportunities liegt bei 25 Prozent. Welche Pipeline brauchst du grob für ein Ziel von 200.000 EUR, ohne Timing?"
-    options:
-      - en: "About 800,000 EUR of qualified pipeline, derived from your own win rate"
-        de: "Etwa 800.000 EUR qualifizierte Pipeline, abgeleitet aus deiner eigenen Abschlussquote"
-        correct: true
-      - en: "About 200,000 EUR, since the target equals the value you need to fill, so no extra pipeline is needed"
-        de: "Etwa 200.000 EUR, da das Ziel dem Wert entspricht, den du füllen musst, sodass keine zusätzliche Pipeline nötig ist"
-        correct: false
-      - en: "About 500,000 EUR, because a fixed ratio of 2.5 applies to every team"
-        de: "Etwa 500.000 EUR, weil für jedes Team ein festes Verhältnis von 2,5 gilt"
-        correct: false
-      - en: "About 50,000 EUR, because 25 percent of the target is enough"
-        de: "Etwa 50.000 EUR, weil 25 Prozent des Ziels genügen"
-        correct: false
-    explanation:
-      en: "Coverage is target divided by win rate: 200,000 / 0.25 = 800,000. Fixed ratios from other teams are only a starting guess."
-      de: "Abdeckung ist Ziel geteilt durch Abschlussquote: 200.000 / 0,25 = 800.000. Feste Verhältnisse anderer Teams sind nur eine Startannahme."
-    source: https://en.wikipedia.org/wiki/Sales_process_engineering
-  - id: spp-a-inflation
-    level: advanced
-    difficulty: 1500
-    type: single
-    stem:
-      en: "Reps move deals forward early to look good. Which response best addresses the cause?"
-      de: "Verkaufspersonen schieben Deals früh nach vorn, um gut dazustehen. Welche Reaktion geht die Ursache am besten an?"
-    options:
-      - en: "Remove the stages from the CRM so that nobody can move a deal too early"
-        de: "Die Phasen aus dem CRM entfernen, damit niemand einen Deal zu früh verschieben kann"
-        correct: false
-      - en: "Define evidence-based exit criteria and spot-check the evidence in deal reviews"
-        de: "Belegbasierte Austrittskriterien festlegen und die Belege in Deal-Reviews stichprobenartig prüfen"
-        correct: true
-      - en: "Publicly rank people by the number of deals they moved this month to create some healthy competition"
-        de: "Personen öffentlich nach der Zahl der in diesem Monat verschobenen Deals ranken, um gesunden Wettbewerb zu erzeugen"
-        correct: false
-      - en: "Ask managers to reduce each forecast by a fixed percentage every quarter"
-        de: "Führungskräfte bitten, jeden Forecast jedes Quartal um einen festen Prozentsatz zu kürzen"
-        correct: false
-    explanation:
-      en: "Stage inflation is fed by vague criteria and incentives. Evidence-based criteria and checks make inflation visible; blanket cuts or rankings treat symptoms or worsen them."
-      de: "Phaseninflation entsteht durch vage Kriterien und Anreize. Belegbasierte Kriterien und Prüfungen machen sie sichtbar; pauschale Kürzungen oder Rankings behandeln Symptome oder verschlimmern sie."
-    source: https://en.wikipedia.org/wiki/Sales_process_engineering
-  - id: spp-a-metrics
-    level: advanced
-    difficulty: 1600
-    type: multi
-    stem:
-      en: "Which pairings of a metric and a decision it informs are sensible? Select all that apply."
-      de: "Welche Paarungen aus Kennzahl und der dadurch gestützten Entscheidung sind sinnvoll? Wähle alle zutreffenden aus."
-    options:
-      - en: "Win rate by lead source: where to invest more prospecting effort"
-        de: "Abschlussquote nach Lead-Quelle: wohin mehr Aufwand für die Neukundengewinnung fließen sollte"
-        correct: true
-      - en: "Time in stage: which stage needs coaching or clearer exit criteria"
-        de: "Verweildauer je Phase: welche Phase Coaching oder klarere Austrittskriterien braucht"
-        correct: true
-      - en: "Number of calls per day alone: who should receive the sales bonus"
-        de: "Anzahl der Anrufe pro Tag allein: wer den Vertriebsbonus erhalten sollte"
-        correct: false
-      - en: "Stage-to-stage conversion: where deals leak out of the process"
-        de: "Konversion von Phase zu Phase: wo Deals aus dem Prozess herausfallen"
-        correct: true
-    explanation:
-      en: "Metrics are useful when tied to a decision. Activity counts alone invite gaming and say nothing about outcomes."
-      de: "Kennzahlen sind nützlich, wenn sie an eine Entscheidung gebunden sind. Aktivitätszahlen allein laden zum Tuning ein und sagen nichts über Ergebnisse."
-    source: https://en.wikipedia.org/wiki/Sales_process_engineering
-  - id: spp-a-standard
-    level: advanced
-    difficulty: 1650
-    type: single
-    stem:
-      en: "A team sells both small repeat orders and large multi-stakeholder projects with one process. What is the most defensible change?"
-      de: "Ein Team verkauft kleine Wiederholbestellungen und große Projekte mit vielen Beteiligten mit einem Prozess. Was ist die vertretbarste Änderung?"
-    options:
-      - en: "Force the small orders through all stages used for the large projects to keep reporting simple"
-        de: "Die kleinen Bestellungen durch alle Phasen der großen Projekte zwingen, um das Reporting einfach zu halten"
-        correct: false
-      - en: "Run two separate pipelines with unrelated stage names and report them independently"
-        de: "Zwei getrennte Pipelines mit unabhängigen Phasennamen betreiben und getrennt berichten"
-        correct: false
-      - en: "Reduce every deal to one stage called Open plus a won or lost flag to keep it simple"
-        de: "Jeden Deal auf eine Phase „Offen“ plus Gewonnen-/Verloren-Kennzeichen reduzieren, um es einfach zu halten"
-        correct: false
-      - en: "Keep shared stage names but add separate playbooks and criteria per deal type"
-        de: "Gemeinsame Phasennamen behalten, aber getrennte Playbooks und Kriterien je Dealtyp ergänzen"
-        correct: true
-    explanation:
-      en: "Shared language keeps reporting and handovers workable, while criteria differ by deal type, as simple re-buys skip stages that new purchases need."
-      de: "Gemeinsame Sprache hält Berichte und Übergaben handhabbar, während Kriterien je Dealtyp verschieden sind, da einfache Wiederholkäufe Stufen überspringen, die Neukäufe brauchen."
-    source: https://openstax.org/books/principles-marketing/pages/4-4-stages-in-the-b2b-buying-process
+- id: spp-f-pipeline
+  level: foundation
+  difficulty: 900
+  type: single
+  stem:
+    en: "You open your CRM on Monday and look at the pipeline view. What does it show you?"
+    de: "Du öffnest am Montag dein CRM und siehst dir die Pipeline-Ansicht an. Was zeigt sie dir?"
+  options:
+  - en: All open deals, sorted by the stage each one is in
+    de: "Alle offenen Deals, sortiert nach der Phase, in der sich jeder befindet"
+    correct: true
+  - en: All contacts in the database, sorted by the date they were created
+    de: Alle Kontakte in der Datenbank, sortiert nach dem Datum ihrer Anlage
+    correct: false
+  - en: All invoices sent this year, sorted by the amount of each one
+    de: Alle in diesem Jahr versendeten Rechnungen, sortiert nach dem Betrag jeder einzelnen Rechnung
+    correct: false
+  - en: All calls made by the team, sorted by the length of each call
+    de: Alle Anrufe des Teams, sortiert nach der Länge des Gesprächs
+    correct: false
+  explanation:
+    en: "A pipeline is the working view of open deals by stage, usually with value and expected closing date. This is common CRM practice; the OpenStax page describes the steps but does not use the word."
+    de: "Eine Pipeline ist die Arbeitsansicht der offenen Deals nach Phase, meist mit Wert und erwartetem Abschlussdatum. Das ist übliche CRM-Praxis; die OpenStax-Seite beschreibt die Schritte, verwendet das Wort aber nicht."
+  source: "https://openstax.org/books/principles-marketing/pages/15-3-steps-in-the-personal-selling-process"
+- id: spp-f-order
+  level: foundation
+  difficulty: 950
+  type: single
+  stem:
+    en: "In the seven-step selling process described by OpenStax, which step comes directly after the presentation?"
+    de: "Welcher Schritt folgt im Sieben-Schritte-Verkaufsprozess von OpenStax direkt auf die Präsentation?"
+  options:
+  - en: Handling objections
+    de: Einwandbehandlung
+    correct: true
+  - en: Pre-approach (researching the buyer)
+    de: Pre-Approach (Recherche zur Käuferseite)
+    correct: false
+  - en: Follow-up
+    de: Nachbetreuung
+    correct: false
+  - en: Closing
+    de: Abschluss
+    correct: false
+  explanation:
+    en: "The order is: prospect and qualify, pre-approach, approach, presentation, handle objections, closing, follow-up. Closing comes after the objections have been dealt with, and pre-approach (research) comes before the first contact."
+    de: "Die Reihenfolge lautet: Prospecting und Qualifizieren, Pre-Approach, Approach, Präsentation, Einwandbehandlung, Abschluss, Nachbetreuung. Der Abschluss folgt, nachdem Einwände behandelt sind, und der Pre-Approach (Recherche) liegt vor dem ersten Kontakt."
+  source: "https://openstax.org/books/principles-marketing/pages/15-3-steps-in-the-personal-selling-process"
+- id: spp-f-qualify
+  level: foundation
+  difficulty: 1000
+  type: multi
+  stem:
+    en: "Which of these are reasons named in OpenStax 15.3 to drop or question a lead during qualifying? Select all that apply."
+    de: "Welche dieser Punkte nennt OpenStax 15.3 als Gründe, einen Lead beim Qualifizieren auszusortieren oder zu hinterfragen? Wähle alle zutreffenden."
+  options:
+  - en: The lead has just bought a competitor's product
+    de: Der Lead hat gerade ein Produkt der Konkurrenz gekauft
+    correct: true
+  - en: The lead is not in a financial position to afford the product
+    de: Der Lead kann sich das Produkt finanziell nicht leisten
+    correct: true
+  - en: The lead works in a larger company than your own
+    de: Der Lead arbeitet in einem größeren Unternehmen als deinem
+    correct: false
+  - en: The lead asked detailed questions about delivery times
+    de: Der Lead hat detaillierte Fragen zu Lieferzeiten gestellt
+    correct: false
+  explanation:
+    en: "OpenStax gives a recent competitor purchase, lack of means and lack of decision authority as examples. Company size alone is not named, and detailed delivery questions usually signal interest rather than a reason to drop the lead."
+    de: "OpenStax nennt einen kürzlichen Kauf bei der Konkurrenz, fehlende Mittel und fehlende Entscheidungsbefugnis als Beispiele. Die Unternehmensgröße allein wird nicht genannt, und genaue Fragen zu Lieferzeiten zeigen meist Interesse und keinen Grund, den Lead aufzugeben."
+  source: "https://openstax.org/books/principles-marketing/pages/15-3-steps-in-the-personal-selling-process"
+- id: spp-f-nextstep
+  level: foundation
+  difficulty: 1000
+  type: single
+  stem:
+    en: "After a first conversation you must log the next step for a deal. Which CRM entry is the most useful?"
+    de: "Nach einem ersten Gespräch sollst du den nächsten Schritt für einen Deal eintragen. Welcher CRM-Eintrag ist am nützlichsten?"
+  options:
+  - en: Send the offer on Thursday; call Monday to ask who decides
+    de: "Angebot am Donnerstag senden; Montag anrufen und fragen, wer entscheidet"
+    correct: true
+  - en: Call back in the next few days to see how they are doing
+    de: In den nächsten Tagen zurückrufen und fragen, wie es aussieht
+    correct: false
+  - en: Wait for the customer's reply to the information already sent
+    de: Auf die Antwort der Kundschaft auf die bereits gesendeten Unterlagen und Infos warten
+    correct: false
+  - en: Follow up when the customer's budget round has finished
+    de: Nachfassen, wenn die Budgetrunde der Kundschaft abgeschlossen ist
+    correct: false
+  explanation:
+    en: "A concrete action with a date and a question keeps the deal visible. The other entries describe waiting or a vague intention, with no date you could check."
+    de: "Eine konkrete Handlung mit Datum und Frage hält den Deal sichtbar. Die anderen Einträge beschreiben Abwarten oder eine vage Absicht, ohne Datum, das du prüfen könntest."
+  source: "https://ecampusontario.pressbooks.pub/salesleadershipmgmt/chapter/3-3-the-seven-steps-of-selling/"
+- id: spp-f-states
+  level: foundation
+  difficulty: 1050
+  type: multi
+  stem:
+    en: "Which statements match the two open textbooks on leads, prospects and the selling process? Select all that apply."
+    de: "Welche Aussagen passen zu den beiden offenen Lehrbüchern über Leads, Prospects und den Verkaufsprozess? Wähle alle zutreffenden."
+  options:
+  - en: "A lead is a possible buyer; a prospect is confirmed as willing and able to buy"
+    de: "Ein Lead ist eine mögliche Käuferschaft; ein Prospect ist als kaufwillig und kaufkräftig bestätigt"
+    correct: true
+  - en: Follow-up after the order is the seventh and last step of the process
+    de: "Die Nachbetreuung nach der Bestellung ist der siebte und letzte Schritt des Prozesses"
+    correct: true
+  - en: The work on a customer is finished once the order has been received
+    de: "Die Arbeit an einer Kundschaft ist beendet, sobald die Bestellung eingegangen ist"
+    correct: false
+  - en: Every company must use exactly the seven stage names in its CRM
+    de: "Jedes Unternehmen muss in seinem CRM genau die sieben Phasennamen verwenden"
+    correct: false
+  explanation:
+    en: "The Fanshawe book separates lead and prospect, and both textbooks end with follow-up that supports repeat business and referrals. CRM stage names are a company choice."
+    de: "Das Fanshawe-Buch trennt Lead und Prospect, und beide Lehrbücher enden mit der Nachbetreuung, die Folgegeschäft und Empfehlungen stützt. Die Phasennamen im CRM wählt jedes Unternehmen selbst."
+  source: "https://ecampusontario.pressbooks.pub/salesleadershipmgmt/chapter/3-3-the-seven-steps-of-selling/"
+- id: spp-f-offer
+  level: foundation
+  difficulty: 1050
+  type: single
+  stem:
+    en: "In Germany you email a business customer an offer with product, quantity and price. It has no validity date and no clause excluding the binding. What does § 145 BGB mean for you?"
+    de: "Du schickst in Deutschland einer Firmenkundschaft per E-Mail ein Angebot mit Produkt, Menge und Preis. Es hat kein Gültigkeitsdatum und keine Klausel, die die Bindung ausschließt. Was bedeutet § 145 BGB für dich?"
+  options:
+  - en: "You are bound to the offer, and the customer can conclude the contract by accepting it"
+    de: "Du bist an das Angebot gebunden, und die Kundschaft kann den Vertrag durch Annahme schließen"
+    correct: true
+  - en: "You are bound once the customer has paid the first invoice that was issued for the order"
+    de: "Du bist gebunden, sobald die Kundschaft die erste für den Auftrag ausgestellte Rechnung bezahlt hat"
+    correct: false
+  - en: You are bound once your manager has confirmed the offer in the CRM
+    de: "Du bist gebunden, sobald deine Führungskraft das Angebot im CRM bestätigt hat"
+    correct: false
+  - en: You are bound once the customer has said yes to you in a phone call
+    de: Du bist gebunden, sobald die Kundschaft am Telefon ein Ja gesagt hat
+    correct: false
+  explanation:
+    en: "§ 145 BGB binds the person who makes the offer unless they excluded the binding. Payment, internal confirmation or a later call are not conditions for that binding. The offer expires under §§ 146 and 147 BGB, for example when it is not accepted in time."
+    de: "§ 145 BGB bindet die Person, die den Antrag macht, es sei denn, sie hat die Bindung ausgeschlossen. Zahlung, interne Bestätigung oder ein späterer Anruf sind keine Voraussetzungen dafür. Der Antrag erlischt nach §§ 146 und 147 BGB, zum Beispiel wenn er nicht rechtzeitig angenommen wird."
+  source: "https://www.gesetze-im-internet.de/bgb/__145.html"
+- id: spp-p-exit
+  level: practitioner
+  difficulty: 1200
+  type: single
+  stem:
+    en: "Which exit criterion for moving a deal from \"qualified\" to \"offer sent\" gives the most reliable pipeline?"
+    de: "Welches Austrittskriterium für den Wechsel von „qualifiziert“ zu „Angebot gesendet“ macht die Pipeline am verlässlichsten?"
+  options:
+  - en: "The customer described their requirements and agreed to receive an offer"
+    de: "Die Kundschaft hat ihre Anforderungen beschrieben und zugestimmt, ein Angebot zu erhalten"
+    correct: true
+  - en: "The salesperson feels the customer is interested after a warm conversation"
+    de: "Die Verkaufsperson hat nach einem netten Gespräch das Gefühl, die Kundschaft sei interessiert"
+    correct: false
+  - en: "The customer has opened an email with the company brochure at least once"
+    de: "Die Kundschaft hat eine E-Mail mit der Firmenbroschüre mindestens einmal geöffnet"
+    correct: false
+  - en: "The salesperson has logged three calls to the customer in the past month"
+    de: "Die Verkaufsperson hat im letzten Monat drei Anrufe bei der Kundschaft erfasst"
+    correct: false
+  explanation:
+    en: "A criterion should describe something the customer did or confirmed. Feelings, email opens and call counts measure the salesperson's activity or hope, so forecasts built on them are not comparable between people."
+    de: "Ein Kriterium sollte beschreiben, was die Kundschaft getan oder bestätigt hat. Gefühle, E-Mail-Öffnungen und Anrufzahlen messen Aktivität oder Hoffnung der Verkaufsperson, Prognosen darauf sind zwischen Personen nicht vergleichbar."
+  source: "https://ecampusontario.pressbooks.pub/salesleadershipmgmt/chapter/3-3-the-seven-steps-of-selling/"
+- id: spp-p-backward
+  level: practitioner
+  difficulty: 1250
+  type: single
+  stem:
+    en: "Your quarterly goal is 45,000 EUR, the average deal is 7,500 EUR, one in three offers is won and one in two qualified conversations leads to an offer. How many qualified conversations do you need?"
+    de: "Dein Quartalsziel beträgt 45.000 EUR, der durchschnittliche Deal 7.500 EUR, jedes dritte Angebot wird gewonnen und jedes zweite qualifizierte Gespräch führt zu einem Angebot. Wie viele qualifizierte Gespräche brauchst du?"
+  options:
+  - en: '36'
+    de: '36'
+    correct: true
+  - en: '18'
+    de: '18'
+    correct: false
+  - en: '54'
+    de: '54'
+    correct: false
+  - en: '6'
+    de: '6'
+    correct: false
+  explanation:
+    en: "45,000 ÷ 7,500 = 6 won deals; 6 × 3 = 18 offers; 18 × 2 = 36 qualified conversations. 18 is the number of offers, 54 treats both rates as one in three, and 6 is the number of won deals."
+    de: "45.000 ÷ 7.500 = 6 gewonnene Deals; 6 × 3 = 18 Angebote; 18 × 2 = 36 qualifizierte Gespräche. 18 ist die Zahl der Angebote, 54 setzt beide Raten als eins zu drei an, und 6 ist die Zahl der gewonnenen Deals."
+  source: "https://ecampusontario.pressbooks.pub/salesleadershipmgmt/chapter/3-3-the-seven-steps-of-selling/"
+- id: spp-p-changed
+  level: practitioner
+  difficulty: 1250
+  type: single
+  stem:
+    en: "You emailed a German business customer an offer. They reply: \"Accepted, but delivery in two weeks instead of four.\" Which pipeline status is correct under § 150 BGB?"
+    de: "Du hast einer deutschen Firmenkundschaft ein Angebot gemailt. Sie antwortet: „Angenommen, aber Lieferung in zwei statt vier Wochen.“ Welcher Pipeline-Status ist nach § 150 BGB richtig?"
+  options:
+  - en: "Negotiation: the reply is a rejection combined with a new offer that you may accept"
+    de: "Verhandlung: Die Antwort ist eine Ablehnung verbunden mit einem neuen Antrag, den du annehmen kannst"
+    correct: true
+  - en: "Won: the customer said accepted, so the contract exists on the original terms of your offer"
+    de: "Gewonnen: Die Kundschaft hat angenommen, also besteht der Vertrag zu den ursprünglichen Bedingungen deines Angebots"
+    correct: false
+  - en: "Won: the contract exists, with the customer's delivery time replacing yours"
+    de: "Gewonnen: Der Vertrag besteht, wobei die Lieferzeit der Kundschaft deine ersetzt"
+    correct: false
+  - en: "Lost: a reply with changes ends the deal and the customer must start again"
+    de: "Verloren: Eine Antwort mit Änderungen beendet den Deal, die Kundschaft muss neu beginnen"
+    correct: false
+  explanation:
+    en: "§ 150 BGB treats an acceptance with changes as a rejection combined with a new offer. Until you accept the new terms there is no contract, so \"won\" would overstate the pipeline; \"lost\" would throw away a live deal."
+    de: "§ 150 BGB behandelt eine Annahme mit Änderungen als Ablehnung verbunden mit einem neuen Antrag. Solange du die neuen Bedingungen nicht annimmst, gibt es keinen Vertrag; „gewonnen“ würde die Pipeline überzeichnen, „verloren“ einen lebenden Deal wegwerfen."
+  source: "https://www.gesetze-im-internet.de/bgb/__150.html"
+- id: spp-p-phone
+  level: practitioner
+  difficulty: 1300
+  type: single
+  stem:
+    en: "During a phone call with a customer in Germany you quote a price for ten units and say you will deliver. Two hours later they confirm by email. Which reading fits §§ 147 and 150 BGB best?"
+    de: "Du nennst einer Kundschaft in Deutschland am Telefon einen Preis für zehn Stück und sagst Lieferung zu. Zwei Stunden später bestätigt sie per E-Mail. Welche Lesart passt am besten zu §§ 147 und 150 BGB?"
+  options:
+  - en: "The email is a late acceptance and counts as a new offer that you may accept"
+    de: "Die E-Mail ist eine verspätete Annahme und gilt als neuer Antrag, den du annehmen kannst"
+    correct: true
+  - en: "The email accepts your offer, because the customer had two hours to think it over and reply"
+    de: "Die E-Mail nimmt dein Angebot an, weil die Kundschaft zwei Stunden Zeit hatte, es zu prüfen und zu antworten"
+    correct: false
+  - en: The email has no legal effect until you have answered it in writing
+    de: "Die E-Mail hat keine rechtliche Wirkung, bis du sie schriftlich beantwortet hast"
+    correct: false
+  - en: "The email ends your offer and both sides must negotiate the price again"
+    de: "Die E-Mail beendet dein Angebot, und beide Seiten müssen den Preis neu verhandeln"
+    correct: false
+  explanation:
+    en: "Under § 147 (1) BGB an offer made person to person by phone can only be accepted immediately. A later acceptance is a new offer under § 150 (1) BGB. You may accept it, which is the usual practical step, but no contract existed before you did."
+    de: "Nach § 147 Abs. 1 BGB kann ein Antrag, der am Telefon von Person zu Person gemacht wird, nur sofort angenommen werden. Eine spätere Annahme ist nach § 150 Abs. 1 BGB ein neuer Antrag. Du kannst ihn annehmen, was der übliche praktische Schritt ist, aber vor deiner Annahme bestand kein Vertrag."
+  source: "https://www.gesetze-im-internet.de/bgb/__147.html"
+- id: spp-p-stalled
+  level: practitioner
+  difficulty: 1300
+  type: multi
+  stem:
+    en: "A deal has stayed in \"offer sent\" much longer than usual. Which actions are sensible? Select all that apply."
+    de: "Ein Deal steht viel länger als üblich in „Angebot gesendet“. Welche Maßnahmen sind sinnvoll? Wähle alle zutreffenden."
+  options:
+  - en: Ask the contact for the next step on their side and a date
+    de: "Die Kontaktperson nach dem nächsten Schritt auf ihrer Seite und einem Datum fragen"
+    correct: true
+  - en: Close the deal as lost with a reason if nobody answers a last message
+    de: "Den Deal mit Grund als verloren schließen, wenn niemand auf eine letzte Nachricht antwortet"
+    correct: true
+  - en: Leave the deal at the same stage so the forecast value stays high
+    de: Den Deal in der Phase lassen, damit der Prognosewert hoch bleibt
+    correct: false
+  - en: Cut the price in the offer without talking to the customer first
+    de: "Den Preis im Angebot senken, ohne vorher mit der Kundschaft zu sprechen"
+    correct: false
+  explanation:
+    en: "A decision date or an honest close keeps the data usable. Leaving the deal in place props up the forecast with a number nobody believes, and a price cut without a conversation spends margin before you know why the deal is stuck."
+    de: "Ein Entscheidungsdatum oder ein ehrlicher Abschluss hält die Daten brauchbar. Den Deal stehen zu lassen stützt die Prognose mit einer Zahl, der niemand glaubt, und eine Preissenkung ohne Gespräch gibt Marge her, bevor du weißt, warum der Deal stockt."
+  source: "https://ecampusontario.pressbooks.pub/salesleadershipmgmt/chapter/3-3-the-seven-steps-of-selling/"
+- id: spp-p-rates
+  level: practitioner
+  difficulty: 1300
+  type: single
+  stem:
+    en: "Last quarter you had 200 qualified leads, sent 50 offers and won 15 deals. What is your offer-to-won rate, and what is the rate from qualified lead to won?"
+    de: "Im letzten Quartal hattest du 200 qualifizierte Leads, hast 50 Angebote gesendet und 15 Deals gewonnen. Wie hoch ist deine Angebots-zu-Auftrag-Rate und wie hoch die Rate von qualifiziertem Lead zu Auftrag?"
+  options:
+  - en: 30 percent and 7.5 percent
+    de: 30 Prozent und 7,5 Prozent
+    correct: true
+  - en: 25 percent and 7.5 percent
+    de: 25 Prozent und 7,5 Prozent
+    correct: false
+  - en: 30 percent and 25 percent
+    de: 30 Prozent und 25 Prozent
+    correct: false
+  - en: 7.5 percent and 30 percent
+    de: 7,5 Prozent und 30 Prozent
+    correct: false
+  explanation:
+    en: "Offer to won is 15 ÷ 50 = 30 percent; qualified lead to won is 15 ÷ 200 = 7.5 percent. 25 percent is the step from qualified lead to offer (50 ÷ 200), and the last option swaps the two rates."
+    de: "Angebot zu Auftrag ist 15 ÷ 50 = 30 Prozent; qualifizierter Lead zu Auftrag ist 15 ÷ 200 = 7,5 Prozent. 25 Prozent ist der Schritt von qualifiziertem Lead zu Angebot (50 ÷ 200), und die letzte Option vertauscht die beiden Raten."
+  source: "https://pmc.ncbi.nlm.nih.gov/articles/PMC9890437/"
+- id: spp-a-coverage
+  level: advanced
+  difficulty: 1500
+  type: single
+  stem:
+    en: "Your target is 120,000 EUR won. Segment A wins 40 percent of its pipeline value, segment B 10 percent. Your pipeline is 30 percent A and 70 percent B by value. Roughly how much pipeline do you need?"
+    de: "Dein Ziel sind 120.000 EUR gewonnener Umsatz. Segment A gewinnt 40 Prozent seines Pipeline-Werts, Segment B 10 Prozent. Deine Pipeline besteht wertmäßig zu 30 Prozent aus A und zu 70 Prozent aus B. Wie viel Pipeline brauchst du etwa?"
+  options:
+  - en: About 632,000 EUR
+    de: Etwa 632.000 EUR
+    correct: true
+  - en: About 480,000 EUR
+    de: Etwa 480.000 EUR
+    correct: false
+  - en: About 300,000 EUR
+    de: Etwa 300.000 EUR
+    correct: false
+  - en: About 1,200,000 EUR
+    de: Etwa 1.200.000 EUR
+    correct: false
+  explanation:
+    en: "Blended win rate: 0.3 × 40 + 0.7 × 10 = 19 percent, so 120,000 ÷ 0.19 ≈ 632,000 EUR. 480,000 uses a flat 25 percent, 300,000 uses A's rate alone, and 1,200,000 uses B's rate alone. The mix decides the answer."
+    de: "Gemischte Gewinnrate: 0,3 × 40 + 0,7 × 10 = 19 Prozent, also 120.000 ÷ 0,19 ≈ 632.000 EUR. 480.000 nutzt pauschale 25 Prozent, 300.000 nur die Rate von A und 1.200.000 nur die Rate von B. Die Mischung entscheidet."
+  source: "https://pmc.ncbi.nlm.nih.gov/articles/PMC9890437/"
+- id: spp-a-inflation
+  level: advanced
+  difficulty: 1550
+  type: single
+  stem:
+    en: "Your team's win rate from \"negotiation\" fell from 55 to 35 percent in the quarter after a bonus for reaching that stage was introduced. What is the most defensible first step?"
+    de: "Die Gewinnrate deines Teams aus „Verhandlung“ sank von 55 auf 35 Prozent im Quartal, nachdem ein Bonus für das Erreichen dieser Phase eingeführt wurde. Was ist der vertretbarste erste Schritt?"
+  options:
+  - en: "Check a sample of deals in that stage against the exit criterion and its evidence"
+    de: "Eine Stichprobe von Deals in dieser Phase gegen das Austrittskriterium und seinen Beleg prüfen"
+    correct: true
+  - en: "Send the team to closing training because the new figure shows weak closing skills"
+    de: "Das Team in ein Abschlusstraining schicken, weil die neue Zahl schwache Abschlusskompetenz zeigt"
+    correct: false
+  - en: "Cut the target for the quarter because the market has probably become harder"
+    de: "Das Quartalsziel senken, weil der Markt vermutlich schwieriger geworden ist"
+    correct: false
+  - en: "Switch off the bonus at once and restore the old win rate as the team goal"
+    de: "Den Bonus sofort abschaffen und die alte Gewinnrate als Teamziel wiederherstellen"
+    correct: false
+  explanation:
+    en: "The timing points to a behavioural explanation (stage inflation) that a sample check can test cheaply. Training, a lower target or dropping the bonus each act on an explanation that has not been tested yet."
+    de: "Der Zeitpunkt deutet auf eine Verhaltenserklärung hin (Phasen-Inflation), die sich mit einer Stichprobe günstig prüfen lässt. Training, ein niedrigeres Ziel oder das Abschaffen des Bonus wirken jeweils auf eine Erklärung, die noch nicht geprüft ist."
+  source: "https://openstax.org/books/principles-marketing/pages/15-3-steps-in-the-personal-selling-process"
+- id: spp-a-offers
+  level: advanced
+  difficulty: 1600
+  type: single
+  stem:
+    en: "Your offer template has no validity period and no wording that excludes the binding. 40 offers are open, but you can deliver only 25 orders this month. Which statement is the best judgement for a German B2B team?"
+    de: "Deine Angebotsvorlage hat keine Gültigkeitsfrist und keine Formulierung, die die Bindung ausschließt. 40 Angebote sind offen, du kannst aber nur 25 Aufträge in diesem Monat liefern. Welche Aussage ist das beste Urteil für ein deutsches B2B-Team?"
+  options:
+  - en: "The open offers are commitments, so add validity wording after legal review and track them against capacity"
+    de: "Die offenen Angebote sind Verpflichtungen; Gültigkeitsformulierung nach juristischer Prüfung ergänzen und gegen die Kapazität verfolgen"
+    correct: true
+  - en: "Win rates are below 100 percent, so the open offers carry no real risk and need no action from the team this month"
+    de: "Die Gewinnraten liegen unter 100 Prozent, also bergen die offenen Angebote kein echtes Risiko und brauchen in diesem Monat keine Maßnahme des Teams"
+    correct: false
+  - en: "Offers without a clause bind only for 24 hours after they are sent to the customer"
+    de: "Angebote ohne Klausel binden nur 24 Stunden, nachdem sie der Kundschaft gesendet wurden"
+    correct: false
+  - en: "Delete the 15 offers with the lowest win probability from the CRM to reduce the risk"
+    de: "Die 15 Angebote mit der niedrigsten Gewinnwahrscheinlichkeit aus dem CRM löschen, um das Risiko zu senken"
+    correct: false
+  explanation:
+    en: "§ 145 BGB binds you unless you excluded the binding, and § 147 (2) BGB lets an absent customer accept until you could normally expect an answer. A win rate lowers the expected number of acceptances but not the possible one, and deleting CRM entries does not withdraw an offer. There is no 24-hour rule in these sections."
+    de: "§ 145 BGB bindet dich, wenn du die Bindung nicht ausgeschlossen hast, und § 147 Abs. 2 BGB lässt eine abwesende Kundschaft annehmen, bis du die Antwort normalerweise erwarten darfst. Eine Gewinnrate senkt die erwartete, nicht die mögliche Zahl der Annahmen, und das Löschen von CRM-Einträgen nimmt kein Angebot zurück. Eine 24-Stunden-Regel enthalten diese Paragrafen nicht."
+  source: "https://www.gesetze-im-internet.de/bgb/__145.html"
+- id: spp-a-metrics
+  level: advanced
+  difficulty: 1550
+  type: multi
+  stem:
+    en: "Which pairings of a pipeline metric and the decision it informs are sensible? Select all that apply."
+    de: "Welche Paarungen aus Pipeline-Kennzahl und der Entscheidung, die sie stützt, sind sinnvoll? Wähle alle zutreffenden."
+  options:
+  - en: Time in stage, to decide where to coach or remove a bottleneck
+    de: "Verweildauer je Phase, um zu entscheiden, wo gecoacht oder ein Engpass beseitigt wird"
+    correct: true
+  - en: Win rate by lead source, to decide where to invest in prospecting
+    de: "Gewinnrate nach Lead-Quelle, um zu entscheiden, wo in Prospecting investiert wird"
+    correct: true
+  - en: Number of calls made, to decide whether offers are priced correctly
+    de: Zahl der Anrufe, um zu entscheiden, ob Angebote richtig bepreist sind
+    correct: false
+  - en: "Length of the sales cycle, to decide whether the product quality is high"
+    de: "Länge des Verkaufszyklus, um zu entscheiden, ob die Produktqualität hoch ist"
+    correct: false
+  explanation:
+    en: "A metric fits a decision when it varies with the thing you can change. Call counts say little about pricing, and cycle length alone says little about product quality; both pairings skip the evidence that would connect them."
+    de: "Eine Kennzahl passt zu einer Entscheidung, wenn sie mit dem variiert, was du ändern kannst. Anrufzahlen sagen wenig über Preise, die Zykluslänge allein wenig über die Produktqualität; beide Paarungen überspringen den Beleg, der sie verbinden würde."
+  source: "https://pmc.ncbi.nlm.nih.gov/articles/PMC9890437/"
+- id: spp-a-sandbag
+  level: advanced
+  difficulty: 1600
+  type: single
+  stem:
+    en: "Three quarters in a row, your team beat its forecast by more than 40 percent, and many deals closed in the first week of the next quarter. Which change is the most defensible?"
+    de: "Dein Team hat seine Prognose drei Quartale in Folge um mehr als 40 Prozent übertroffen, und viele Deals schlossen in der ersten Woche des Folgequartals. Welche Änderung ist am vertretbarsten?"
+  options:
+  - en: "Track forecast error in both directions, discuss it without penalty and check how bonuses reward timing"
+    de: "Prognosefehler in beide Richtungen verfolgen, ohne Sanktion besprechen und prüfen, wie Boni den Zeitpunkt belohnen"
+    correct: true
+  - en: "Raise every quota by the average overshoot so that next quarter's forecast is met exactly and no gap remains"
+    de: "Jede Quote um die durchschnittliche Übererfüllung anheben, damit die Prognose des nächsten Quartals exakt erreicht wird"
+    correct: false
+  - en: "Penalise every deal that closes after the forecast date so that reps stop delaying"
+    de: "Jeden Deal sanktionieren, der nach dem Prognosedatum schließt, damit niemand mehr verzögert"
+    correct: false
+  - en: "Stop forecasting by deal and use last year's total as the plan for the new quarter"
+    de: "Die Prognose nach Deals einstellen und die Gesamtzahl des Vorjahres als Plan für das neue Quartal nutzen"
+    correct: false
+  explanation:
+    en: "Consistent overshoot with deals slipping just over the quarter line suggests sandbagging (practice pattern). Measuring error in both directions and checking the incentive addresses the cause. Raising quotas or adding penalties can make hiding deals pay off even more, and dropping the forecast loses the information."
+    de: "Anhaltende Übererfüllung mit Deals, die knapp hinter die Quartalsgrenze rutschen, deutet auf Sandbagging hin (Praxismuster). Den Fehler in beide Richtungen zu messen und den Anreiz zu prüfen, setzt an der Ursache an. Höhere Quoten oder Sanktionen können das Verstecken von Deals noch lohnender machen, und der Verzicht auf die Prognose vernichtet Information."
+  source: "https://openstax.org/books/principles-marketing/pages/15-3-steps-in-the-personal-selling-process"
+- id: spp-a-standard
+  level: advanced
+  difficulty: 1650
+  type: single
+  stem:
+    en: "A team sells both small repeat orders and large multi-stakeholder projects with one process. Which change is the most defensible?"
+    de: "Ein Team verkauft kleine Folgeaufträge und große Projekte mit vielen Beteiligten mit einem Prozess. Welche Änderung ist am vertretbarsten?"
+  options:
+  - en: "Keep shared stage names but set separate exit criteria and playbooks per deal type"
+    de: "Gemeinsame Phasennamen behalten, aber getrennte Austrittskriterien und Playbooks je Dealtyp festlegen"
+    correct: true
+  - en: "Require every stage and every criterion for all deals so the data stay comparable"
+    de: "Jede Phase und jedes Kriterium für alle Deals aller Dealtypen verlangen, damit die Daten vergleichbar bleiben"
+    correct: false
+  - en: "Give each deal type its own stage names and its own CRM with no shared reports"
+    de: "Jedem Dealtyp eigene Phasennamen und ein eigenes CRM ohne gemeinsame Berichte geben"
+    correct: false
+  - en: "Remove all stage criteria and let each rep decide when a deal moves to the next stage"
+    de: "Alle Phasenkriterien streichen und jede Verkaufsperson entscheiden lassen, wann ein Deal weiterrückt"
+    correct: false
+  explanation:
+    en: "A shared language keeps reports and handovers usable; separate criteria respect that a repeat order and a project need different evidence. A single rigid process burdens small deals, fully separate systems lose comparability, and no criteria bring back guesswork."
+    de: "Eine gemeinsame Sprache hält Berichte und Übergaben nutzbar; getrennte Kriterien tragen dem Rechnung, dass ein Folgeauftrag und ein Projekt unterschiedliche Belege brauchen. Ein starrer Einheitsprozess belastet kleine Deals, völlig getrennte Systeme verlieren die Vergleichbarkeit, und ohne Kriterien kehrt das Raten zurück."
+  source: "https://pmc.ncbi.nlm.nih.gov/articles/PMC9890437/"

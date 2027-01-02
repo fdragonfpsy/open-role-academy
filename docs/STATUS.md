@@ -1,5 +1,12 @@
 # Status
 
+## 2027-01-02 (quality agent, Sat evening) — sales-process-pipeline
+
+- Ledger row 52 done (first Sales row): units (en/de, three levels) rewritten on OpenStax 15.3, the Fanshawe open textbook *Sales Leadership Management* 3.3, §§ 145, 146, 147 and 150 BGB (offer binds unless excluded; acceptance period; late or changed acceptance is a new offer, so not yet "won") and one lead-scoring systematic review (link only). Worked examples: exit criteria, backward planning (45,000 EUR → 36 qualified conversations), stage-to-stage rates, per-segment coverage (632,000 EUR), open offers against capacity. 18 items (6 per level; scenarios or calculations; 0 warnings).
+- Not verified: OpenStax 4.4 (fetch refused; eight-stage and re-buy claims removed), Wu et al. 2023 last ~5,000 characters and its inconsistent Table 4, Wikipedia pages (not re-read), § 148 BGB (not covered), any open-access pipeline study (none found), any video (none verified).
+- Counts: 14 roles, 130 competencies, 728 units, 1627 items, 1262 resources. Validator: 0 errors, 9 warnings (none for sales-process-pipeline).
+- Stop reason: one competency finished; continuing with row 53 if time allows, otherwise next run.
+
 ## 2027-01-02 (design agent, Sat night) — D4 quiz and mastery check
 
 - D4 done: shared answer rows (`.choice`), right/wrong/missed marked by icon plus words, calm verdict panel, completion panel with badge and the level track in the level-up box, primary-button hover, L3 pre-question panel restyled to match. Details in `docs/DESIGN.md` §6 and the log. No tokens added; contrast test +8 pairs; 3 new UI string pairs (en/de); 3 Lucide icons in `docs/ASSETS.md`.
