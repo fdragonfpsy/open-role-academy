@@ -2,71 +2,72 @@
 id: prospecting-lead-qualification-advanced
 competency: prospecting-lead-qualification
 level: advanced
-title: "Qualification models under uncertainty: scoring judgement, bias and the cost of a wrong call"
+title: "Testing a scoring model, shared definitions and the limits of profiling"
 objectives:
-  - "Weigh the cost of false positives and false negatives when setting qualification thresholds."
-  - "Validate a scoring model against won and lost deals and refine it."
-  - "Align marketing and sales on shared lead definitions."
-  - "Recognise bias and privacy implications of profiling in lead scoring."
+  - "Judge a lead-scoring threshold by weighing the cost of false positives and false negatives."
+  - "Validate a model against won and lost deals and avoid survivorship bias."
+  - "Agree written lead definitions and reason codes between marketing and sales."
+  - "Recognise that scoring cannot cure a missing consent (§ 7 UWG) and that profiling for direct marketing can be objected to (Art. 21 GDPR)."
 minutes: 30
 resources:
+  - wu-2023-lead-scoring-review
+  - gesetze-uwg-7
+  - eurlex-gdpr-regulation-2016-679
   - wikipedia-lead-scoring
   - wikipedia-de-lead-management
-  - openstax-marketing-b2b-buying-process
-  - eurlex-gdpr-regulation-2016-679
 status: ai-draft
 sources:
-  - title: "Lead scoring"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Lead_scoring
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
+  - title: "The state of lead scoring models and their impact on sales performance"
+    author: Wu, Andreev, Benyoucef
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC9890437/
+    license: free-access
+    licenseUrl: https://pmc.ncbi.nlm.nih.gov/articles/PMC9890437/
     usage: cited
-  - title: "Lead Management"
-    author: Wikipedia contributors
-    url: https://de.wikipedia.org/wiki/Lead_Management
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/deed.de
-    usage: cited
-  - title: "Principles of Marketing, 4.4: Stages in the B2B Buying Process"
-    author: OpenStax
-    url: https://openstax.org/books/principles-marketing/pages/4-4-stages-in-the-b2b-buying-process
-    license: CC-BY-NC-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-nc-sa/4.0/
+  - title: "Gesetz gegen den unlauteren Wettbewerb (UWG), § 7 Unzumutbare Belästigungen"
+    author: Bundesministerium der Justiz
+    url: https://www.gesetze-im-internet.de/uwg_2004/__7.html
+    license: free-access
+    licenseUrl: https://www.gesetze-im-internet.de/uwg_2004/__7.html
     usage: cited
   - title: "Regulation (EU) 2016/679 (General Data Protection Regulation)"
     author: European Union
     url: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679
+    license: free-access
+    licenseUrl: https://eur-lex.europa.eu/content/legal-notice/legal-notice.html
     usage: cited
 ---
 
 ## Why this matters
 
-At advanced level the question is no longer how to score leads but whether the scoring is any good, and what it costs when it is wrong. The Lead scoring article describes scoring as ranking prospects by perceived value so that the receiving function engages them in priority order. A model is a hypothesis about what makes a lead valuable. It deserves the same testing as any other hypothesis. Figures below are invented.
+At advanced level the question is not how to score leads but whether the scoring is any good and what it costs when it is wrong. A scoring model is a hypothesis about what makes a lead valuable and deserves the same testing as any other. The research base is thin: the 2023 systematic review by Wu, Andreev and Benyoucef covers lead scoring models in inside sales and reports that the lead conversion rate is the most-used performance metric (12 studies); it does not tell you a threshold. The rest of this unit is reasoning from your own data and from the statutes. Figures are invented.
 
 ## Two kinds of error
 
-A **false positive** is a lead the model rates highly that does not buy; it wastes seller time and breeds distrust in marketing leads. A **false negative** is a good lead that was rated low and ignored; it costs revenue you never see. Which error is more expensive depends on context: with few, large deals, missing one is costly, so thresholds should be lower; with many small deals and scarce seller time, higher thresholds are sensible. State the trade-off explicitly rather than copying a threshold from another company.
+A **false positive** is a lead that scores high and does not buy; it wastes seller time. A **false negative** is a good lead that scored low and was ignored; it costs revenue you never see. Put numbers on it. Illustration: a seller hour costs 60 EUR and working a lead takes 3 hours, so 180 EUR. Average deal margin is 4,000 EUR. Band A (score 60 or more): 100 leads, 20 won. Band B (40 to 59): 200 leads, 8 won. Working band B costs 200 × 180 = 36,000 EUR and yields 8 × 4,000 = 32,000 EUR of margin, a loss of 4,000 EUR; working band A costs 18,000 EUR and yields 80,000 EUR. With a cheaper first touch, for example 1 hour per lead, band B would return 32,000 − 12,000 = 20,000 EUR. The threshold depends on cost per lead as much as on the model.
 
 ## Validating the model
 
-Compare scores at the time of qualification with outcomes: group won and lost deals by score band and check whether win rates rise with the score. If they do not, the criteria are not predictive. Beware small samples: ten deals in a band prove little. Also watch for survivorship: if only high-scored leads are worked, you cannot learn whether low scores would have converted. Practice insight: work a small random sample of lower-scored leads to test the model.
+Group won and lost deals by score band and check whether win rates rise with the score. If they do not, the criteria are not predictive. Ten deals in a band prove little. Beware survivorship: if only high-scored leads are worked, you never learn whether low scores would have converted. Practice: work a small random sample of lower-scored leads and compare.
 
 ## Shared definitions
 
-The German article on Lead Management describes the hand-over from marketing's lead process to sales as the interface between the two. Disputes arise when marketing and sales mean different things by "qualified". Write down the definition, the hand-over criteria and the feedback loop: sales states why a lead was rejected, using a short list of reason codes, and marketing adapts. Agree who owns each stage so that no lead falls between teams.
+Disputes arise when marketing and sales mean different things by "qualified". Write down the definition, the hand-over criteria and the feedback loop: sales records why a lead was rejected using a short list of reason codes, and marketing adapts. Agree who owns each stage (practice).
 
-## Bias, profiling and data
+## Scoring does not cure consent
 
-Scores built on behaviour and demographics can encode bias, for example by ranking down contacts from smaller or less well-documented companies although they fit. Check segments for unexplained gaps. Scoring based on profiling is also personal-data processing. The GDPR text on direct marketing (Art. 21(2)) explicitly covers profiling to the extent it relates to such marketing, so a person's objection extends to it. Check with data-protection experts whether your scoring and data sources are justified and documented, and keep the data minimal.
+A score answers "who is worth contacting", not "may I contact them". Under § 7 (2) no. 2 UWG, e-mail advertising needs the addressee's prior express consent; the exception in § 7 (3) covers only your own customers under four conditions. A bought list of business addresses with a high fit score still cannot be used for advertising e-mails. The same holds for consumer phone calls without prior express consent (§ 7 (2) no. 1). Build the consent status into the lead record and let it block a campaign regardless of score.
+
+## Profiling and bias
+
+Scores built from behaviour and demographics can encode bias, for example by ranking down smaller companies that fit well. Check segments for unexplained gaps. Art. 21 (2) GDPR covers profiling to the extent it relates to direct marketing, so an objection ends the use of the person's data for that purpose, including in the score. Document your data sources with your data-protection contact and keep the data minimal.
 
 ## Worked example
 
-Marketing sends 200 leads per month, sales rejects half as "not ready". You agree reason codes (no need, no authority, wrong size, no timing). After three months, 60 percent of rejections are "no timing" because the score rewards downloads but ignores contract end dates. You add a timing question to the form and weight it. Rejections for timing fall, and you keep a 5 percent random sample of low-scored leads to see whether you are missing buyers.
+Marketing sends 200 leads a month and sales rejects half as "not ready". You agree reason codes (no need, no authority, wrong size, no timing). After three months 60 percent of rejections are "no timing" because the score rewards downloads but ignores contract end dates. You add a timing question to the form and weight it. You also keep a 5 percent random sample of low-scored leads to see whether you miss buyers, and you add a consent flag that blocks e-mail campaigns to contacts without prior express consent or an eligible customer relationship.
 
 ## Key takeaways
 
-- A scoring model is a hypothesis: test it against won and lost deals.
-- Choose thresholds by weighing the cost of false positives and false negatives.
-- Agree written lead definitions and feedback loops between marketing and sales.
-- Check scoring for bias and treat profiling as data processing that needs justification.
+- A scoring threshold is a cost decision: compare the cost of working a lead with the margin it returns per band.
+- Validate against won and lost deals, and work a random low-score sample.
+- Write lead definitions and reason codes together with marketing.
+- A high score never replaces consent; objections under Art. 21 GDPR remove the person from direct-marketing use, including scoring.

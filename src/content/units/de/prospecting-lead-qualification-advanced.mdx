@@ -2,71 +2,72 @@
 id: prospecting-lead-qualification-advanced
 competency: prospecting-lead-qualification
 level: advanced
-title: "Qualifizierungsmodelle unter Unsicherheit: Scoring-Urteil, Verzerrung und die Kosten eines Fehlurteils"
+title: "Ein Scoring-Modell testen, gemeinsame Definitionen und die Grenzen des Profilings"
 objectives:
-  - "Die Kosten falsch positiver und falsch negativer Einstufungen beim Festlegen von Qualifizierungsschwellen abwägen."
-  - "Ein Scoring-Modell an gewonnenen und verlorenen Deals prüfen und verfeinern."
-  - "Marketing und Vertrieb auf gemeinsame Lead-Definitionen ausrichten."
-  - "Verzerrungen und Datenschutzfolgen von Profiling beim Lead-Scoring erkennen."
+  - "Eine Scoring-Schwelle beurteilen, indem du die Kosten falsch-positiver und falsch-negativer Leads abwägst."
+  - "Ein Modell an gewonnenen und verlorenen Deals prüfen und Überlebensverzerrung vermeiden."
+  - "Schriftliche Lead-Definitionen und Ablehnungsgründe zwischen Marketing und Vertrieb vereinbaren."
+  - "Erkennen, dass Scoring eine fehlende Einwilligung nicht heilt (§ 7 UWG) und dass Profiling für Direktwerbung widersprochen werden kann (Art. 21 DSGVO)."
 minutes: 30
 resources:
+  - wu-2023-lead-scoring-review
+  - gesetze-uwg-7
+  - eurlex-gdpr-regulation-2016-679
   - wikipedia-lead-scoring
   - wikipedia-de-lead-management
-  - openstax-marketing-b2b-buying-process
-  - eurlex-gdpr-regulation-2016-679
 status: ai-draft
 sources:
-  - title: "Lead scoring"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Lead_scoring
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
+  - title: "The state of lead scoring models and their impact on sales performance"
+    author: Wu, Andreev, Benyoucef
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC9890437/
+    license: free-access
+    licenseUrl: https://pmc.ncbi.nlm.nih.gov/articles/PMC9890437/
     usage: cited
-  - title: "Lead Management"
-    author: Wikipedia contributors
-    url: https://de.wikipedia.org/wiki/Lead_Management
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/deed.de
-    usage: cited
-  - title: "Principles of Marketing, 4.4: Stages in the B2B Buying Process"
-    author: OpenStax
-    url: https://openstax.org/books/principles-marketing/pages/4-4-stages-in-the-b2b-buying-process
-    license: CC-BY-NC-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-nc-sa/4.0/
+  - title: "Gesetz gegen den unlauteren Wettbewerb (UWG), § 7 Unzumutbare Belästigungen"
+    author: Bundesministerium der Justiz
+    url: https://www.gesetze-im-internet.de/uwg_2004/__7.html
+    license: free-access
+    licenseUrl: https://www.gesetze-im-internet.de/uwg_2004/__7.html
     usage: cited
   - title: "Regulation (EU) 2016/679 (General Data Protection Regulation)"
     author: European Union
     url: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679
+    license: free-access
+    licenseUrl: https://eur-lex.europa.eu/content/legal-notice/legal-notice.html
     usage: cited
 ---
 
 ## Warum das wichtig ist
 
-Auf Experten-Niveau lautet die Frage nicht mehr, wie man Leads bewertet, sondern ob die Bewertung taugt und was ein Fehlurteil kostet. Der Artikel zum Lead scoring beschreibt Scoring als Rangfolge von Interessierten nach wahrgenommenem Wert, damit die empfangende Funktion sie in dieser Reihenfolge bearbeitet. Ein Modell ist eine Hypothese darüber, was einen Lead wertvoll macht, und verdient dieselbe Prüfung wie jede andere Hypothese. Die Zahlen unten sind erfunden.
+Auf Experten-Niveau lautet die Frage nicht, wie man Leads bewertet, sondern ob die Bewertung etwas taugt und was es kostet, wenn sie falsch liegt. Ein Scoring-Modell ist eine Hypothese darüber, was einen Lead wertvoll macht, und verdient denselben Test wie jede andere. Die Forschungsbasis ist dünn: Der systematische Review von 2023 von Wu, Andreev und Benyoucef behandelt Lead-Scoring-Modelle im Inside Sales und berichtet, dass die Lead-Konversionsrate die meistgenutzte Leistungskennzahl ist (12 Studien); eine Schwelle nennt er nicht. Der Rest dieser Einheit ist Überlegung aus deinen eigenen Daten und aus den Gesetzen. Die Zahlen sind erfunden.
 
-## Zwei Fehlerarten
+## Zwei Arten von Fehlern
 
-Ein **falsch positiver** Lead wird hoch bewertet, kauft aber nicht; er kostet Verkaufszeit und weckt Misstrauen gegenüber Marketing-Leads. Ein **falsch negativer** Lead ist gut, wurde aber niedrig bewertet und ignoriert; er kostet Umsatz, den du nie siehst. Welcher Fehler teurer ist, hängt vom Kontext ab: Bei wenigen, großen Deals ist ein verpasster Lead teuer, daher sollten Schwellen niedriger liegen; bei vielen kleinen Deals und knapper Verkaufszeit sind höhere Schwellen sinnvoll. Benenne die Abwägung ausdrücklich, statt eine Schwelle aus einem anderen Unternehmen zu übernehmen.
+Ein **falsch positiver** Lead hat einen hohen Score und kauft nicht; er kostet Verkaufszeit. Ein **falsch negativer** Lead ist ein guter Lead mit niedrigem Score, der übergangen wurde; er kostet Umsatz, den du nie siehst. Rechne mit Zahlen. Beispiel: Eine Verkaufsstunde kostet 60 EUR, einen Lead zu bearbeiten dauert 3 Stunden, also 180 EUR. Die durchschnittliche Marge je Deal beträgt 4.000 EUR. Band A (Score 60 oder mehr): 100 Leads, 20 gewonnen. Band B (40 bis 59): 200 Leads, 8 gewonnen. Band B zu bearbeiten kostet 200 × 180 = 36.000 EUR und bringt 8 × 4.000 = 32.000 EUR Marge, ein Minus von 4.000 EUR; Band A kostet 18.000 EUR und bringt 80.000 EUR. Bei einem günstigeren Erstkontakt, etwa 1 Stunde je Lead, brächte Band B 32.000 − 12.000 = 20.000 EUR. Die Schwelle hängt ebenso von den Kosten je Lead ab wie vom Modell.
 
 ## Das Modell prüfen
 
-Vergleiche die Scores zum Zeitpunkt der Qualifizierung mit den Ergebnissen: Gruppiere gewonnene und verlorene Deals nach Score-Band und prüfe, ob die Abschlussquote mit dem Score steigt. Wenn nicht, sind die Kriterien nicht aussagekräftig. Vorsicht bei kleinen Stichproben: Zehn Deals in einem Band beweisen wenig. Achte auch auf Überlebensverzerrung: Wenn nur hoch bewertete Leads bearbeitet werden, kannst du nicht lernen, ob niedrig bewertete konvertiert hätten. Praxiseinsicht: Bearbeite eine kleine Zufallsstichprobe niedriger bewerteter Leads, um das Modell zu testen.
+Gruppiere gewonnene und verlorene Deals nach Score-Band und prüfe, ob die Gewinnraten mit dem Score steigen. Wenn nicht, sind die Kriterien nicht aussagekräftig. Zehn Deals in einem Band beweisen wenig. Achte auf Überlebensverzerrung: Wenn nur hoch bewertete Leads bearbeitet werden, erfährst du nie, ob niedrig bewertete konvertiert hätten. Praxis: Bearbeite eine kleine Zufallsstichprobe niedrig bewerteter Leads und vergleiche.
 
 ## Gemeinsame Definitionen
 
-Der deutsche Artikel zum Lead Management beschreibt die Übergabe aus dem Lead-Prozess des Marketings an den Vertrieb als Schnittstelle zwischen beiden. Streit entsteht, wenn Marketing und Vertrieb unter „qualifiziert“ Verschiedenes verstehen. Halte die Definition, die Übergabekriterien und die Rückmeldeschleife schriftlich fest: Der Vertrieb nennt den Grund einer Ablehnung über eine kurze Liste von Gründen, und das Marketing passt an. Lege fest, wer jede Phase verantwortet, damit kein Lead zwischen den Teams verloren geht.
+Streit entsteht, wenn Marketing und Vertrieb unter „qualifiziert" Verschiedenes verstehen. Schreibe die Definition, die Übergabekriterien und die Rückkopplung auf: Der Vertrieb hält mit einer kurzen Liste von Ablehnungsgründen fest, warum ein Lead abgelehnt wurde, und das Marketing passt sich an. Vereinbare, wer welche Stufe verantwortet (Praxis).
 
-## Verzerrung, Profiling und Daten
+## Scoring heilt keine fehlende Einwilligung
 
-Scores aus Verhalten und demografischen Merkmalen können Verzerrungen enthalten, etwa indem Kontakte kleinerer oder schlechter dokumentierter Unternehmen niedriger eingestuft werden, obwohl sie passen. Prüfe Segmente auf unerklärte Lücken. Scoring auf Basis von Profiling ist außerdem Verarbeitung personenbezogener Daten. Der DSGVO-Text zur Direktwerbung (Art. 21 Abs. 2) nennt Profiling ausdrücklich, soweit es mit dieser Werbung in Verbindung steht, sodass sich der Widerspruch einer Person darauf erstreckt. Kläre mit Datenschutzfachleuten, ob dein Scoring und deine Datenquellen gerechtfertigt und dokumentiert sind, und halte die Daten minimal.
+Ein Score beantwortet „Wer lohnt einen Kontakt?", nicht „Darf ich ihn kontaktieren?". Nach § 7 Abs. 2 Nr. 2 UWG braucht E-Mail-Werbung die vorherige ausdrückliche Einwilligung der adressierten Person; die Ausnahme in § 7 Abs. 3 deckt nur die eigene Kundschaft unter vier Bedingungen ab. Eine gekaufte Liste geschäftlicher Adressen mit hohem Passungs-Score darf nicht für Werbe-E-Mails verwendet werden. Dasselbe gilt für Telefonanrufe bei Verbrauchern ohne vorherige ausdrückliche Einwilligung (§ 7 Abs. 2 Nr. 1). Bau den Einwilligungsstatus in den Lead-Datensatz ein und lass ihn eine Kampagne unabhängig vom Score sperren.
 
-## Praxisbeispiel
+## Profiling und Verzerrung
 
-Das Marketing liefert monatlich 200 Leads, der Vertrieb lehnt die Hälfte als „noch nicht reif“ ab. Ihr einigt euch auf Ablehngründe (kein Bedarf, keine Entscheidungsbefugnis, falsche Größe, kein Zeitplan). Nach drei Monaten sind 60 Prozent der Ablehnungen „kein Zeitplan“, weil der Score Downloads belohnt, aber Vertragsenden ignoriert. Du ergänzt eine Zeitplan-Frage im Formular und gewichtest sie. Die Ablehnungen wegen Zeitplan sinken, und du behältst eine Zufallsstichprobe von 5 Prozent niedrig bewerteter Leads, um zu sehen, ob dir Kaufende entgehen.
+Scores aus Verhalten und demografischen Merkmalen können Verzerrungen enthalten, etwa indem sie kleine Unternehmen abwerten, die gut passen. Prüfe Segmente auf unerklärte Lücken. Art. 21 Abs. 2 DSGVO erfasst Profiling, soweit es mit Direktwerbung zusammenhängt; ein Widerspruch beendet also die Nutzung der Daten der Person für diesen Zweck, auch im Score. Dokumentiere deine Datenquellen mit deiner Datenschutz-Ansprechperson und halte die Daten minimal.
 
-## Wichtigste Erkenntnisse
+## Durchgespieltes Beispiel
 
-- Ein Scoring-Modell ist eine Hypothese: Prüfe es an gewonnenen und verlorenen Deals.
-- Wähle Schwellen, indem du die Kosten falsch positiver und falsch negativer Einstufungen abwägst.
-- Vereinbare schriftliche Lead-Definitionen und Rückmeldeschleifen zwischen Marketing und Vertrieb.
-- Prüfe Scoring auf Verzerrung und behandle Profiling als rechtfertigungsbedürftige Datenverarbeitung.
+Das Marketing schickt 200 Leads im Monat, der Vertrieb lehnt die Hälfte als „noch nicht so weit" ab. Ihr vereinbart Ablehnungsgründe (kein Bedarf, keine Befugnis, falsche Größe, kein Zeitpunkt). Nach drei Monaten sind 60 Prozent der Ablehnungen „kein Zeitpunkt", weil der Score Downloads belohnt, Vertragsenden aber ignoriert. Du fügst dem Formular eine Frage zum Zeitpunkt hinzu und gewichtest sie. Außerdem hältst du eine Zufallsstichprobe von 5 Prozent niedrig bewerteter Leads, um zu sehen, ob dir Käufer entgehen, und ergänzt ein Einwilligungs-Flag, das E-Mail-Kampagnen an Kontakte ohne vorherige ausdrückliche Einwilligung oder ohne passende Kundenbeziehung sperrt.
+
+## Das Wichtigste in Kürze
+
+- Eine Scoring-Schwelle ist eine Kostenentscheidung: Vergleiche je Band die Kosten der Bearbeitung mit der Marge, die sie bringt.
+- Prüfe gegen gewonnene und verlorene Deals und bearbeite eine Zufallsstichprobe mit niedrigem Score.
+- Schreibe Lead-Definitionen und Ablehnungsgründe gemeinsam mit dem Marketing auf.
+- Ein hoher Score ersetzt nie die Einwilligung; Widersprüche nach Art. 21 DSGVO nehmen die Person aus der Direktwerbung heraus, auch aus dem Scoring.
