@@ -4,39 +4,55 @@ competency: sales-process-pipeline
 level: advanced
 title: "Designing and improving a sales process: metrics, coverage and honest trade-offs"
 objectives:
-  - "Design stages and metrics for a sales process and justify them from data."
-  - "Judge pipeline coverage with your own win rates instead of a rule of thumb."
-  - "Recognise distortions such as stage inflation and sandbagging and counter them."
+  - "Choose pipeline metrics that each inform a decision, and justify them from your own data."
+  - "Compute pipeline coverage from win rates per segment instead of a rule of thumb."
+  - "Recognise stage inflation, sandbagging and metric gaming and judge counter-measures."
+  - "Treat open offers as commitments when you plan capacity and wording (Germany)."
   - "Decide where standardisation helps and where it hurts."
 minutes: 30
 resources:
+  - wu-2023-lead-scoring-review
+  - gesetze-bgb-145
+  - gesetze-bgb-147
+  - gesetze-bgb-150
+  - openstax-marketing-selling-process
   - wikipedia-sales-process-engineering
-  - openstax-marketing-b2b-buying-process
-  - wikipedia-de-vertriebsprozess
   - wikipedia-purchase-funnel
 status: ai-draft
 sources:
-  - title: "Sales process engineering"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Sales_process_engineering
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
+  - title: "The state of lead scoring models and their impact on sales performance"
+    author: Wu, Andreev, Benyoucef
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC9890437/
+    license: free-access
+    licenseUrl: https://pmc.ncbi.nlm.nih.gov/articles/PMC9890437/
     usage: cited
-  - title: "Principles of Marketing, 4.4: Stages in the B2B Buying Process"
+  - title: "Bürgerliches Gesetzbuch (BGB), § 145 Bindung an den Antrag"
+    author: Bundesministerium der Justiz
+    url: https://www.gesetze-im-internet.de/bgb/__145.html
+    license: free-access
+    licenseUrl: https://www.gesetze-im-internet.de/bgb/__145.html
+    usage: cited
+  - title: "Bürgerliches Gesetzbuch (BGB), § 147 Annahmefrist"
+    author: Bundesministerium der Justiz
+    url: https://www.gesetze-im-internet.de/bgb/__147.html
+    license: free-access
+    licenseUrl: https://www.gesetze-im-internet.de/bgb/__147.html
+    usage: cited
+  - title: "Bürgerliches Gesetzbuch (BGB), § 150 Verspätete und abändernde Annahme"
+    author: Bundesministerium der Justiz
+    url: https://www.gesetze-im-internet.de/bgb/__150.html
+    license: free-access
+    licenseUrl: https://www.gesetze-im-internet.de/bgb/__150.html
+    usage: cited
+  - title: "Principles of Marketing, 15.3: Steps in the Personal Selling Process"
     author: OpenStax
-    url: https://openstax.org/books/principles-marketing/pages/4-4-stages-in-the-b2b-buying-process
+    url: https://openstax.org/books/principles-marketing/pages/15-3-steps-in-the-personal-selling-process
     license: CC-BY-NC-SA-4.0
     licenseUrl: https://creativecommons.org/licenses/by-nc-sa/4.0/
     usage: cited
-  - title: "Vertriebsprozess"
+  - title: "Sales process engineering"
     author: Wikipedia contributors
-    url: https://de.wikipedia.org/wiki/Vertriebsprozess
-    license: CC-BY-SA-4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/deed.de
-    usage: cited
-  - title: "Purchase funnel"
-    author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Purchase_funnel
+    url: https://en.wikipedia.org/wiki/Sales_process_engineering
     license: CC-BY-SA-4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
     usage: cited
@@ -44,33 +60,40 @@ sources:
 
 ## Why this matters
 
-At advanced level you are responsible for how the process itself works. The Sales process engineering article describes treating sales as a process that can be designed and improved with metrics, drawing on quality-management ideas. Its practical core is simple: a well-defined process, measures to judge improvement and continuous adjustment. The hard part is judgement: what to measure, and how not to distort the very data you rely on. Figures below are invented.
+At advanced level you are responsible for how the process itself works. The hard part is judgement: what to measure, how much pipeline is enough, and how not to distort the very data you rely on. Most of what follows is reasoning from your own numbers and from the statutes that turn an offer into a commitment; where a statement is practice rather than a finding, it says so. All figures are invented.
 
 ## Choose metrics that answer a decision
 
-Useful pipeline measures (practice insight): conversion between stages, average time in each stage, win rate, average deal size and sales-cycle length. For each metric, name the decision it informs. Time-in-stage informs where to coach; win rate by lead source informs where to invest in prospecting. Metrics without a decision are noise.
+Useful pipeline measures (practice): conversion between stages, time in each stage, win rate, average deal size and sales-cycle length. For each metric, name the decision it informs. Time in stage tells you where to coach; win rate by lead source tells you where to invest in prospecting. A metric without a decision is noise. The research literature shows how narrow the common choice is: in a 2023 systematic review of lead scoring, the lead conversion rate was the most-used performance metric (12 studies). That is a statement about what researchers measure, not a recommendation; it does not tell you which metric your decision needs.
 
 ## Coverage from your own data
 
-Teams often quote a fixed ratio of pipeline value to target. Treat such ratios as a starting guess, not as a fact. Derive coverage from history: if your win rate on opportunities of this type is 20 percent, a target of 100,000 EUR needs roughly 500,000 EUR of qualified pipeline, before accounting for timing. If win rate varies by segment, calculate per segment. Also check quality: a large pipeline made of unqualified deals gives false comfort.
+Teams often quote a fixed ratio of pipeline value to target. Treat any such ratio as a starting guess. Derive coverage from history, per segment, because an average hides the mix. Illustration: target 120,000 EUR of won revenue. Segment A wins 40 percent of its pipeline value, segment B wins 10 percent. If the pipeline is 30 percent A and 70 percent B, the blended win rate is 0.3 × 40 + 0.7 × 10 = 19 percent, so you need about 120,000 ÷ 0.19 ≈ 632,000 EUR of pipeline, not the 480,000 EUR that a flat 25 percent would suggest. Also check quality (a large pipeline of unqualified deals gives false comfort) and timing (a deal that closes next quarter does not help this quarter).
 
 ## Distortions
 
-- **Stage inflation:** deals are pushed forward to look good. Counter with evidence-based exit criteria and spot checks of the evidence.
-- **Sandbagging:** deals are held back to beat a forecast. Counter by reviewing forecast accuracy as a team habit, not as punishment.
-- **Metric gaming:** if only the number of calls is rewarded, calls rise and quality falls. Pair activity measures with outcome measures.
+- **Stage inflation** (practice): deals are pushed forward to look good. Counter with exit criteria that need evidence and spot checks of that evidence.
+- **Sandbagging** (practice): deals are held back to beat a forecast. Counter by reviewing forecast error in both directions as a team habit, and check whether bonus rules reward the timing.
+- **Metric gaming** (practice): if only calls are rewarded, calls rise and quality falls. Pair activity measures with outcome measures.
+
+These three patterns are described from experience here, not from a study. When a number changes after you change a rule, a good first step is to test the cheap explanation (the rule changed behaviour) on a sample of deals before you change training, targets or tools.
+
+## Open offers are commitments (Germany)
+
+Your pipeline of offers is also a list of obligations. Under § 145 BGB you are bound by an offer unless you excluded the binding. Under § 147 BGB an absent customer may accept until the time you could normally expect an answer, and an acceptance that comes later counts as a new offer under § 150 BGB that you may decline. If your offer template has no validity period and no wording that excludes the binding, every open offer is a possible order at the quoted price and quantity, whatever your capacity or cost is by then. Advanced practice: state validity in the template, have the wording checked by legal, and count open offers against capacity alongside their win probability. This is a teaching summary for Germany and not legal advice.
 
 ## Standardise where it helps
 
-A common process makes handovers, coaching and forecasting easier. But a one-size process can fail for different segments: a small repeat order and a multi-stakeholder project need different steps. The B2B buying process described by OpenStax shows why: simple re-buys skip stages that new purchases need. Practical resolution: one shared language for stages, separate playbooks per deal type.
+A common process makes handovers, coaching and forecasting easier. A one-size process can fail for different segments: a small repeat order and a multi-stakeholder project need different steps. The resolution is practical: one shared language for stages, separate exit criteria and playbooks per deal type.
 
 ## Worked example
 
-Your data show that deals stay 45 days in "proposal sent" and win rates are 12 percent when no second stakeholder is involved by then, but 31 percent when one is. You add an exit criterion for "proposal sent": a second stakeholder is named. You review the effect after a quarter by comparing win rate and cycle time, and you keep the old stage report for comparison.
+Your data show that deals stay 45 days in "offer sent", and the win rate is 12 percent when no second stakeholder is involved by then but 31 percent when one is. You add an exit criterion for "offer sent": a second stakeholder is named. After a quarter you compare win rate and cycle time with the old report, and you check a sample of deals for the new evidence. At the same time you find that your template has no validity period; you add one after legal review and list the open offers against delivery capacity.
 
 ## Key takeaways
 
-- Every metric should inform a decision; process design is guided by data.
-- Compute coverage from your own win rates per segment.
-- Anticipate stage inflation, sandbagging and gaming; use evidence and paired measures.
-- Standardise the language, not necessarily every step for every deal type.
+- Every metric should inform a decision; the common research metric (lead conversion rate) is not automatically yours.
+- Compute coverage from win rates per segment; the mix changes the answer.
+- Stage inflation, sandbagging and gaming are practice patterns; test the behavioural explanation on a deal sample first.
+- In Germany an open offer is a commitment (§§ 145, 147, 150 BGB): manage validity and capacity.
+- Standardise the language, not every step for every deal type.
