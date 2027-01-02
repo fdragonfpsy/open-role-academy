@@ -1,5 +1,12 @@
 # Status
 
+## 2027-01-02 (quality agent, Sat evening) — prospecting-lead-qualification
+
+- Ledger row 53 done: units (en/de, three levels) rewritten on OpenStax 15.3, Fanshawe 3.7 (MANA), § 7 UWG (consent levels by channel, e-mail exception with four conditions) and Art. 21 GDPR (objection to direct marketing incl. related profiling), with Wu et al. 2023 as the research reference. Worked examples: qualifying a café lead, bought list blocked by § 7 (2) Nr. 2, scoring table (threshold 45), band cost calculation (-4,000 EUR vs +20,000 EUR). 18 items (6 per level; scenarios or calculations; 0 warnings).
+- Not verified: case law on presumed consent, Art. 21 revised text, Wu et al. tail and Table 4, Wikipedia pages (not re-read), any open-access qualification study, any video.
+- Counts: 14 roles, 130 competencies, 728 units, 1627 items, 1264 resources. Validator: 0 errors, 9 warnings (none for this competency).
+- Next: row 54 (discovery-needs-analysis).
+
 ## 2027-01-02 (quality agent, Sat evening) — sales-process-pipeline
 
 - Ledger row 52 done (first Sales row): units (en/de, three levels) rewritten on OpenStax 15.3, the Fanshawe open textbook *Sales Leadership Management* 3.3, §§ 145, 146, 147 and 150 BGB (offer binds unless excluded; acceptance period; late or changed acceptance is a new offer, so not yet "won") and one lead-scoring systematic review (link only). Worked examples: exit criteria, backward planning (45,000 EUR → 36 qualified conversations), stage-to-stage rates, per-segment coverage (632,000 EUR), open offers against capacity. 18 items (6 per level; scenarios or calculations; 0 warnings).

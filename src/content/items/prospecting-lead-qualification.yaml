@@ -1,290 +1,434 @@
 competency: prospecting-lead-qualification
 items:
-  - id: plq-f-purpose
-    level: foundation
-    difficulty: 900
-    type: single
-    stem:
-      en: "What is the main purpose of qualifying a lead?"
-      de: "Was ist der Hauptzweck, einen Lead zu qualifizieren?"
-    options:
-      - en: "To decide whether the lead fits the offer and deserves sales effort"
-        de: "Zu entscheiden, ob der Lead zum Angebot passt und Vertriebsaufwand verdient"
-        correct: true
-      - en: "To get the lead to sign a contract as fast as possible in the first call"
-        de: "Den Lead im ersten Gespräch möglichst schnell zur Vertragsunterschrift zu bringen"
-        correct: false
-      - en: "To collect as much personal information as possible for later marketing use"
-        de: "Möglichst viele persönliche Informationen für spätere Marketingzwecke zu sammeln"
-        correct: false
-      - en: "To increase the number of contacts that are stored in the company database"
-        de: "Die Zahl der in der Unternehmensdatenbank gespeicherten Kontakte zu erhöhen"
-        correct: false
-    explanation:
-      en: "Qualification reduces a list of leads to those that fit and are likely to be receptive, so that effort goes where it can pay off."
-      de: "Qualifizierung verkleinert eine Leadliste auf jene, die passen und voraussichtlich aufgeschlossen sind, damit der Aufwand dort ankommt, wo er sich lohnen kann."
-    source: https://openstax.org/books/principles-marketing/pages/15-3-steps-in-the-personal-selling-process
-  - id: plq-f-bant
-    level: foundation
-    difficulty: 950
-    type: single
-    stem:
-      en: "What does BANT stand for?"
-      de: "Wofür steht BANT?"
-    options:
-      - en: "Brand, Audience, Network, Territory"
-        de: "Marke (Brand), Zielgruppe (Audience), Netzwerk (Network), Gebiet (Territory)"
-        correct: false
-      - en: "Budget, Authority, Need, Timeline"
-        de: "Budget, Entscheidungsbefugnis (Authority), Bedarf (Need), Zeitplan (Timeline)"
-        correct: true
-      - en: "Buyer, Agreement, Negotiation, Transfer"
-        de: "Käufer (Buyer), Vereinbarung (Agreement), Verhandlung (Negotiation), Übergabe (Transfer)"
-        correct: false
-      - en: "Benefit, Advantage, Novelty, Trust"
-        de: "Nutzen (Benefit), Vorteil (Advantage), Neuheit (Novelty), Vertrauen (Trust)"
-        correct: false
-    explanation:
-      en: "BANT is a qualification checklist: budget, authority, need and timeline."
-      de: "BANT ist eine Qualifizierungs-Checkliste: Budget, Entscheidungsbefugnis, Bedarf und Zeitplan."
-    source: https://en.wikipedia.org/wiki/Sales_process_engineering
-  - id: plq-f-sources
-    level: foundation
-    difficulty: 1000
-    type: multi
-    stem:
-      en: "Which of these are common sources of leads? Select all that apply."
-      de: "Welche davon sind gängige Quellen für Leads? Wähle alle zutreffenden aus."
-    options:
-      - en: "Personal referrals from existing customers or partners"
-        de: "Persönliche Empfehlungen von Bestandskundschaft oder Partnern"
-        correct: true
-      - en: "Trade shows and other events where interested people leave details"
-        de: "Messen und andere Veranstaltungen, bei denen Interessierte ihre Daten hinterlassen"
-        correct: true
-      - en: "Contact forms and downloads on the company website"
-        de: "Kontaktformulare und Downloads auf der Unternehmenswebsite"
-        correct: true
-      - en: "The internal payroll records of the company's own employees"
-        de: "Die internen Gehaltsabrechnungsdaten der eigenen Beschäftigten"
-        correct: false
-    explanation:
-      en: "Referrals, events and web forms are typical lead sources. Payroll records are internal data for another purpose and are not a lead source."
-      de: "Empfehlungen, Events und Webformulare sind typische Lead-Quellen. Gehaltsdaten sind interne Daten für einen anderen Zweck und keine Lead-Quelle."
-    source: https://en.wikipedia.org/wiki/Lead_generation
-  - id: plq-f-disqualify
-    level: foundation
-    difficulty: 1050
-    type: single
-    stem:
-      en: "After one call you learn that a contact has no need for your offer and none is expected. What is the best action?"
-      de: "Nach einem Gespräch erfährst du, dass ein Kontakt keinen Bedarf an deinem Angebot hat und auch keiner zu erwarten ist. Was ist die beste Maßnahme?"
-    options:
-      - en: "Keep calling every week until the person finally agrees to a meeting"
-        de: "Jede Woche weiter anrufen, bis die Person schließlich einem Termin zustimmt, auch wenn sie mehrfach gesagt hat, dass kein Bedarf besteht"
-        correct: false
-      - en: "Delete the notes so the CRM does not show an unsuccessful conversation"
-        de: "Die Notizen löschen, damit das CRM kein erfolgloses Gespräch zeigt"
-        correct: false
-      - en: "Keep the lead at the top of the pipeline because the contact was friendly"
-        de: "Den Lead ganz oben in der Pipeline lassen, weil der Kontakt freundlich war"
-        correct: false
-      - en: "Note the reason, close the lead politely and use your time on better fits"
-        de: "Den Grund notieren, den Lead freundlich schließen und die Zeit für besser passende nutzen"
-        correct: true
-    explanation:
-      en: "Disqualifying is a good outcome: it frees time and keeps the data honest. A note with the reason helps colleagues."
-      de: "Disqualifizieren ist ein gutes Ergebnis: Es schafft Zeit und hält die Daten ehrlich. Eine Notiz mit Grund hilft Kolleginnen und Kollegen."
-    source: https://en.wikipedia.org/wiki/Sales_process_engineering
-  - id: plq-p-icp
-    level: practitioner
-    difficulty: 1150
-    type: single
-    stem:
-      en: "What is the best basis for defining an ideal customer profile?"
-      de: "Was ist die beste Grundlage, um ein ideales Kundenprofil zu definieren?"
-    options:
-      - en: "Shared traits of customers you won and kept, written as testable criteria"
-        de: "Gemeinsame Merkmale gewonnener und gehaltener Kundschaft, formuliert als überprüfbare Kriterien"
-        correct: true
-      - en: "The company types that the sales team personally finds most interesting"
-        de: "Die Unternehmensarten, die das Vertriebsteam persönlich am interessantesten findet, unabhängig von bisherigen Abschlüssen"
-        correct: false
-      - en: "The largest companies in the region, regardless of whether they bought"
-        de: "Die größten Unternehmen der Region, unabhängig davon, ob sie gekauft haben"
-        correct: false
-      - en: "A copy of the profile that a competitor shows on its public website"
-        de: "Eine Kopie des Profils, das ein Wettbewerber auf seiner öffentlichen Website zeigt"
-        correct: false
-    explanation:
-      en: "An ICP should come from evidence about who actually buys and stays; testable criteria make ratings consistent."
-      de: "Ein ICP sollte aus Belegen darüber stammen, wer tatsächlich kauft und bleibt; überprüfbare Kriterien machen Bewertungen einheitlich."
-    source: https://en.wikipedia.org/wiki/Lead_generation
-  - id: plq-p-score
-    level: practitioner
-    difficulty: 1200
-    type: single
-    stem:
-      en: "In lead scoring, what is the difference between explicit and implicit data?"
-      de: "Was unterscheidet beim Lead-Scoring explizite von impliziten Daten?"
-    options:
-      - en: "Explicit data are always public; implicit data are always paid for from a data provider"
-        de: "Explizite Daten sind immer öffentlich; implizite Daten werden immer bei einem Datenanbieter gekauft"
-        correct: false
-      - en: "Explicit data describe the lead (such as industry or job title); implicit data come from behaviour"
-        de: "Explizite Daten beschreiben den Lead (etwa Branche oder Position); implizite Daten stammen aus dem Verhalten"
-        correct: true
-      - en: "Explicit data are about the product; implicit data are about the price of the product"
-        de: "Explizite Daten betreffen das Produkt; implizite Daten betreffen den Preis des Produkts"
-        correct: false
-      - en: "Explicit data come from sales staff; implicit data come from the finance department"
-        de: "Explizite Daten stammen vom Vertrieb; implizite Daten stammen aus der Finanzabteilung"
-        correct: false
-    explanation:
-      en: "Explicit data (size, industry, title, location) describe fit; implicit data (visits, downloads, clicks) show interest."
-      de: "Explizite Daten (Größe, Branche, Position, Ort) beschreiben die Passung; implizite Daten (Besuche, Downloads, Klicks) zeigen Interesse."
-    source: https://en.wikipedia.org/wiki/Lead_scoring
-  - id: plq-p-gdpr
-    level: practitioner
-    difficulty: 1250
-    type: multi
-    stem:
-      en: "Which statements about direct marketing under the EU GDPR (Art. 21) are correct? Select all that apply."
-      de: "Welche Aussagen zu Direktwerbung nach der EU-DSGVO (Art. 21) sind richtig? Wähle alle zutreffenden aus."
-    options:
-      - en: "The person can object at any time to processing for direct marketing"
-        de: "Die Person kann der Verarbeitung für Direktwerbung jederzeit widersprechen"
-        correct: true
-      - en: "After an objection, the data may no longer be processed for that purpose"
-        de: "Nach einem Widerspruch dürfen die Daten für diesen Zweck nicht mehr verarbeitet werden"
-        correct: true
-      - en: "The right to object must be brought to attention at the latest at first contact"
-        de: "Auf das Widerspruchsrecht muss spätestens beim ersten Kontakt hingewiesen werden"
-        correct: true
-      - en: "An objection only counts if it is sent by registered post to the company"
-        de: "Ein Widerspruch zählt nur, wenn er per Einschreiben an das Unternehmen geschickt wird"
-        correct: false
-    explanation:
-      en: "Art. 21(2) to (4) give the right to object at any time, stop processing after an objection and require explicit information at the latest at first communication. No registered post is required by those paragraphs."
-      de: "Art. 21 Abs. 2 bis 4 geben das Recht auf jederzeitigen Widerspruch, verlangen das Ende der Verarbeitung nach Widerspruch und ausdrückliche Information spätestens bei der ersten Kommunikation. Ein Einschreiben verlangen diese Absätze nicht."
-    source: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679
-  - id: plq-p-research
-    level: practitioner
-    difficulty: 1350
-    type: single
-    stem:
-      en: "A lead scores high on interest (several pricing-page visits) but you know little else. What is the most sensible next step?"
-      de: "Ein Lead hat einen hohen Interessenwert (mehrere Besuche der Preisseite), aber du weißt sonst wenig. Was ist der sinnvollste nächste Schritt?"
-    options:
-      - en: "Send the same standard offer that you send to every new contact right away"
-        de: "Sofort das gleiche Standardangebot senden, das alle neuen Kontakte bekommen"
-        correct: false
-      - en: "Wait for the lead to call so that you do not seem too pushy to them"
-        de: "Abwarten, bis der Lead anruft, damit du nicht zu aufdringlich wirkst"
-        correct: false
-      - en: "Mark the lead as won because interest data show a strong buying intent"
-        de: "Den Lead als gewonnen markieren, weil die Interessendaten eine starke Kaufabsicht zeigen, und sofort einen Vertragsentwurf ohne vorheriges Gespräch verschicken"
-        correct: false
-      - en: "Research the company and contact first, then reach out with a relevant, specific message"
-        de: "Unternehmen und Kontaktperson recherchieren und dann mit einer relevanten, konkreten Nachricht Kontakt aufnehmen"
-        correct: true
-    explanation:
-      en: "Interest shows activity, not fit. A short pre-approach (who decides, what do they use, any trigger event) makes the first contact relevant. Also check which contact channels are allowed."
-      de: "Interesse zeigt Aktivität, nicht Passung. Eine kurze Recherche (wer entscheidet, was wird genutzt, gibt es einen Auslöser) macht den Erstkontakt relevant. Prüfe auch, welche Kontaktwege erlaubt sind."
-    source: https://openstax.org/books/principles-marketing/pages/15-3-steps-in-the-personal-selling-process
-  - id: plq-a-errors
-    level: advanced
-    difficulty: 1450
-    type: single
-    stem:
-      en: "For few, large deals and plenty of seller time, how should you set the lead-contact threshold?"
-      de: "Wie solltest du bei wenigen großen Deals und reichlich Verkaufszeit die Schwelle zur Kontaktaufnahme setzen?"
-    options:
-      - en: "Lower, because missing a good lead (false negative) costs more than a wasted call"
-        de: "Niedriger, weil ein verpasster guter Lead (falsch negativ) mehr kostet als ein verschwendeter Anruf"
-        correct: true
-      - en: "Higher, because every unqualified call is a failure that the team must avoid"
-        de: "Höher, weil jeder unqualifizierte Anruf ein Misserfolg ist, den das Team vermeiden muss"
-        correct: false
-      - en: "Identical to another company, because thresholds are universal industry standards"
-        de: "Identisch mit einem anderen Unternehmen, weil Schwellen universelle Branchenstandards sind"
-        correct: false
-      - en: "Removed entirely, because scoring can never be relevant for large deals"
-        de: "Ganz entfernt, weil Scoring bei großen Deals nie relevant sein kann"
-        correct: false
-    explanation:
-      en: "The right threshold depends on the cost of each error. With few, valuable deals and spare capacity, a missed lead is costlier than an extra call."
-      de: "Die richtige Schwelle hängt von den Kosten jedes Fehlers ab. Bei wenigen, wertvollen Deals und freier Kapazität ist ein verpasster Lead teurer als ein zusätzlicher Anruf."
-    source: https://en.wikipedia.org/wiki/Lead_scoring
-  - id: plq-a-validate
-    level: advanced
-    difficulty: 1500
-    type: single
-    stem:
-      en: "Won deals show no higher win rate in high score bands than in low ones. What is the most reasonable conclusion?"
-      de: "Gewonnene Deals zeigen in hohen Score-Bändern keine höhere Abschlussquote als in niedrigen. Was ist die vernünftigste Schlussfolgerung?"
-    options:
-      - en: "The scoring is correct and the sales team is simply not working the leads well"
-        de: "Das Scoring ist korrekt, und das Vertriebsteam bearbeitet die Leads einfach schlecht"
-        correct: false
-      - en: "The criteria are probably not predictive, so revise them after checking sample size"
-        de: "Die Kriterien sind wohl nicht aussagekräftig, also überarbeiten, nachdem du die Stichprobengröße geprüft hast"
-        correct: true
-      - en: "The score is predictive, but only for leads that have never been contacted"
-        de: "Der Score ist aussagekräftig, aber nur für Leads, die nie kontaktiert wurden"
-        correct: false
-      - en: "Scores should be raised across all bands until the outcome looks different"
-        de: "Die Scores sollten in allen Bändern angehoben werden, bis das Ergebnis anders aussieht"
-        correct: false
-    explanation:
-      en: "A score is a hypothesis. If outcomes do not rise with the score, the criteria need rethinking; first check that bands hold enough deals to say anything."
-      de: "Ein Score ist eine Hypothese. Steigen die Ergebnisse nicht mit dem Score, müssen die Kriterien überdacht werden; prüfe zuerst, ob die Bänder genug Deals für eine Aussage enthalten."
-    source: https://en.wikipedia.org/wiki/Lead_scoring
-  - id: plq-a-sample
-    level: advanced
-    difficulty: 1600
-    type: single
-    stem:
-      en: "Only high-scored leads are worked. How can you learn whether low scores would have converted?"
-      de: "Nur hoch bewertete Leads werden bearbeitet. Wie kannst du erfahren, ob niedrig bewertete konvertiert hätten?"
-    options:
-      - en: "Remove all leads below the threshold from the CRM to keep data clean"
-        de: "Alle Leads unter der Schwelle aus dem CRM entfernen, um die Daten sauber zu halten"
-        correct: false
-      - en: "Assume they would not have converted, since the model scored them low"
-        de: "Annehmen, dass sie nicht konvertiert hätten, da das Modell sie niedrig bewertet hat, und sie dauerhaft nicht mehr bearbeiten"
-        correct: false
-      - en: "Work a small random sample of low-scored leads and compare outcomes"
-        de: "Eine kleine Zufallsstichprobe niedrig bewerteter Leads bearbeiten und die Ergebnisse vergleichen"
-        correct: true
-      - en: "Double the score of every lead that sales has already rejected once"
-        de: "Den Score jedes Leads verdoppeln, den der Vertrieb schon einmal abgelehnt hat"
-        correct: false
-    explanation:
-      en: "Without a sample from the ignored group you cannot test the model. A small random sample reveals missed buyers."
-      de: "Ohne Stichprobe aus der ignorierten Gruppe lässt sich das Modell nicht prüfen. Eine kleine Zufallsstichprobe deckt verpasste Kaufende auf."
-    source: https://en.wikipedia.org/wiki/Lead_scoring
-  - id: plq-a-profiling
-    level: advanced
-    difficulty: 1650
-    type: multi
-    stem:
-      en: "Which measures are sound when building behaviour-based lead scoring in the EU? Select all that apply."
-      de: "Welche Maßnahmen sind beim Aufbau eines verhaltensbasierten Lead-Scorings in der EU sinnvoll? Wähle alle zutreffenden aus."
-    options:
-      - en: "Check scoring segments for unexplained gaps that may encode bias"
-        de: "Scoring-Segmente auf unerklärte Lücken prüfen, die Verzerrungen enthalten könnten"
-        correct: true
-      - en: "Clarify with data-protection experts whether the profiling is justified and documented"
-        de: "Mit Datenschutzfachleuten klären, ob das Profiling gerechtfertigt und dokumentiert ist"
-        correct: true
-      - en: "Treat an objection to direct marketing as covering related profiling too"
-        de: "Einen Widerspruch gegen Direktwerbung auch auf damit verbundenes Profiling beziehen"
-        correct: true
-      - en: "Collect every available data point first and decide later what it is used for"
-        de: "Zuerst jeden verfügbaren Datenpunkt sammeln und später entscheiden, wofür er genutzt wird"
-        correct: false
-    explanation:
-      en: "Art. 21(2) covers profiling related to direct marketing. Bias checks and documented justification are sound practice; collecting everything without purpose contradicts data minimisation."
-      de: "Art. 21 Abs. 2 erfasst Profiling im Zusammenhang mit Direktwerbung. Verzerrungsprüfungen und dokumentierte Begründung sind gute Praxis; alles ohne Zweck zu sammeln widerspricht der Datenminimierung."
-    source: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679
+- id: plq-f-purpose
+  level: foundation
+  difficulty: 900
+  type: single
+  stem:
+    en: What is the main purpose of qualifying a lead?
+    de: Was ist der Hauptzweck, einen Lead zu qualifizieren?
+  options:
+  - en: To decide whether the lead deserves real sales effort
+    de: Zu entscheiden, ob der Lead echten Vertriebsaufwand verdient
+    correct: true
+  - en: To check that every contact detail in the record is spelled correctly
+    de: "Zu prüfen, dass jede Kontaktangabe im Datensatz richtig geschrieben ist"
+    correct: false
+  - en: To move the lead to the customer stage as quickly as possible
+    de: Den Lead so schnell wie möglich in die Kundenphase zu verschieben
+    correct: false
+  - en: To hand the lead to marketing so that it receives the newsletter
+    de: Den Lead ans Marketing zu geben, damit er den Newsletter erhält
+    correct: false
+  explanation:
+    en: "OpenStax describes qualifying as reducing a list to leads that fit the offer and are likely to be receptive, so that time goes where a sale is possible. Data tidying, speed of stage changes and newsletters serve other goals."
+    de: "OpenStax beschreibt das Qualifizieren als Verkleinern einer Liste auf Leads, die zum Angebot passen und voraussichtlich aufgeschlossen sind, damit Zeit dorthin geht, wo ein Verkauf möglich ist. Datenpflege, Tempo bei Phasenwechseln und Newsletter dienen anderen Zielen."
+  source: "https://openstax.org/books/principles-marketing/pages/15-3-steps-in-the-personal-selling-process"
+- id: plq-f-mana
+  level: foundation
+  difficulty: 950
+  type: single
+  stem:
+    en: "Which four questions make up the MANA technique in the Fanshawe open textbook?"
+    de: "Welche vier Fragen bilden die MANA-Technik im offenen Lehrbuch des Fanshawe College?"
+  options:
+  - en: Money, authority, need, access
+    de: Geld, Befugnis, Bedarf, Zugang
+    correct: true
+  - en: Money, authority, need, timeline
+    de: Geld, Befugnis, Bedarf, Zeitplan
+    correct: false
+  - en: Market, audience, need, advertising
+    de: Markt, Zielgruppe, Bedarf, Werbung
+    correct: false
+  - en: Money, audience, necessity, approach
+    de: Geld, Zielgruppe, Notwendigkeit, Ansprache
+    correct: false
+  explanation:
+    en: "MANA asks about money, authority, need and access. The second option is BANT (with timeline instead of access), a related checklist that is taught in practice but not defined on the textbook pages used here."
+    de: "MANA fragt nach Geld, Befugnis, Bedarf und Zugang. Die zweite Option ist BANT (mit Zeitplan statt Zugang), eine verwandte Checkliste, die in der Praxis gelehrt wird, auf den hier genutzten Lehrbuchseiten aber nicht definiert ist."
+  source: "https://ecampusontario.pressbooks.pub/salesleadershipmgmt/chapter/3-7-qualifying-your-prospects/"
+- id: plq-f-authority
+  level: foundation
+  difficulty: 1000
+  type: single
+  stem:
+    en: "A contact says: \"I like the product, but I cannot sign anything; my director decides.\" Which qualifying question is still open?"
+    de: "Ein Kontakt sagt: „Das Produkt gefällt mir, aber ich kann nichts unterschreiben; meine Geschäftsführung entscheidet.“ Welche Qualifizierungsfrage ist noch offen?"
+  options:
+  - en: "Authority: who can make the buying decision"
+    de: "Befugnis: Wer die Kaufentscheidung treffen kann"
+    correct: true
+  - en: "Need: whether the contact has a problem to solve"
+    de: "Bedarf: Ob der Kontakt ein Problem zu lösen hat"
+    correct: false
+  - en: "Money: whether the company can afford the product"
+    de: "Geld: Ob sich das Unternehmen das Produkt leisten kann"
+    correct: false
+  - en: "Access: whether the seller can phone the contact"
+    de: "Zugang: Ob die Verkaufsperson den Kontakt anrufen kann"
+    correct: false
+  explanation:
+    en: "The contact shows interest (need) and is reachable (access), but cannot decide. The open question is who decides, so the next step is to reach that person or ask the contact to involve them. Money is also still unknown, but the statement points at authority."
+    de: "Der Kontakt zeigt Interesse (Bedarf) und ist erreichbar (Zugang), kann aber nicht entscheiden. Offen ist, wer entscheidet; der nächste Schritt ist, diese Person zu erreichen oder den Kontakt zu bitten, sie einzubeziehen. Auch das Geld ist unbekannt, aber die Aussage zielt auf die Befugnis."
+  source: "https://ecampusontario.pressbooks.pub/salesleadershipmgmt/chapter/3-7-qualifying-your-prospects/"
+- id: plq-f-phone
+  level: foundation
+  difficulty: 1000
+  type: single
+  stem:
+    en: "Your team wants to phone owners of small businesses to advertise a new product. What does § 7 (2) no. 1 UWG require at least?"
+    de: "Dein Team will Inhaber:innen kleiner Unternehmen anrufen, um für ein neues Produkt zu werben. Was verlangt § 7 Abs. 2 Nr. 1 UWG mindestens?"
+  options:
+  - en: At least presumed consent of the person called
+    de: Zumindest die mutmaßliche Einwilligung der angerufenen Person
+    correct: true
+  - en: Prior express consent, as for consumers
+    de: Vorherige ausdrückliche Einwilligung, wie bei Verbrauchern
+    correct: false
+  - en: No consent, because they are businesses
+    de: Keine Einwilligung, weil es Unternehmen sind
+    correct: false
+  - en: Consent from the person's employer in writing
+    de: Die schriftliche Einwilligung des Arbeitgebers der Person
+    correct: false
+  explanation:
+    en: "For consumers the statute requires prior express consent; for other market participants, such as businesses, at least presumed consent. What counts as presumed consent is decided case by case and is not covered here, so ask your company before calling."
+    de: "Für Verbraucher verlangt das Gesetz die vorherige ausdrückliche Einwilligung; für sonstige Marktteilnehmer, etwa Unternehmen, zumindest die mutmaßliche Einwilligung. Was als mutmaßliche Einwilligung gilt, wird im Einzelfall entschieden und ist hier nicht behandelt; frag also dein Unternehmen, bevor du anrufst."
+  source: "https://www.gesetze-im-internet.de/uwg_2004/__7.html"
+- id: plq-f-email
+  level: foundation
+  difficulty: 1050
+  type: single
+  stem:
+    en: "Which e-mail can a German business send under the exception in § 7 (3) UWG without new consent?"
+    de: "Welche E-Mail darf ein deutsches Unternehmen nach der Ausnahme in § 7 Abs. 3 UWG ohne neue Einwilligung senden?"
+  options:
+  - en: "A message about similar products to a customer whose address came from a sale, with an opt-out notice and no earlier objection"
+    de: "Eine Nachricht über ähnliche Produkte an eine Kundschaft, deren Adresse aus einem Verkauf stammt, mit Widerspruchshinweis und ohne früheren Widerspruch"
+    correct: true
+  - en: "A message about a partner company's products to the same customer, with an opt-out notice and no earlier objection"
+    de: "Eine Nachricht über Produkte eines Partnerunternehmens an dieselbe Kundschaft, mit Widerspruchshinweis und ohne früheren Widerspruch"
+    correct: false
+  - en: "A message about similar products to addresses from a bought list, with an opt-out notice and no earlier objection"
+    de: "Eine Nachricht über ähnliche Produkte an Adressen aus einer gekauften Liste, mit Widerspruchshinweis und ohne früheren Widerspruch"
+    correct: false
+  - en: "A message about similar products to a customer who objected last year, with an opt-out notice in the footer"
+    de: "Eine Nachricht über ähnliche Produkte an eine Kundschaft, die im Vorjahr widersprochen hat, mit Widerspruchshinweis in der Fußzeile"
+    correct: false
+  explanation:
+    en: "§ 7 (3) needs all four conditions: the address came from a sale, the advertising is for your own similar goods or services, there is no objection, and the customer was clearly told about the right to object. Each wrong option breaks one condition."
+    de: "§ 7 Abs. 3 verlangt alle vier Bedingungen: Die Adresse stammt aus einem Verkauf, die Werbung gilt eigenen ähnlichen Waren oder Dienstleistungen, es gibt keinen Widerspruch, und die Kundschaft wurde klar auf das Widerspruchsrecht hingewiesen. Jede falsche Option verletzt eine Bedingung."
+  source: "https://www.gesetze-im-internet.de/uwg_2004/__7.html"
+- id: plq-f-objection
+  level: foundation
+  difficulty: 1050
+  type: single
+  stem:
+    en: "A contact writes: \"Please stop sending me advertising.\" What does Art. 21 GDPR mean for you?"
+    de: "Eine Kontaktperson schreibt: „Bitte schickt mir keine Werbung mehr.“ Was bedeutet Art. 21 DSGVO für dich?"
+  options:
+  - en: You must stop using the person's data for direct marketing
+    de: Du musst die Daten der Person nicht mehr für Direktwerbung verwenden
+    correct: true
+  - en: "You must delete every record of the person, including invoices, at once"
+    de: Du musst sofort jeden Datensatz der Person löschen, auch Rechnungen
+    correct: false
+  - en: You may finish the running campaign and stop after it has ended
+    de: Du darfst die laufende Kampagne beenden und danach aufhören
+    correct: false
+  - en: You may ask the person to explain the reasons before you act
+    de: "Du darfst die Person bitten, ihre Gründe zu erklären, bevor du handelst"
+    correct: false
+  explanation:
+    en: "Art. 21 (2) lets a person object to direct marketing at any time, and after the objection the data may no longer be processed for that purpose (Art. 21 (3)). The objection concerns marketing use; it is not an order to delete everything, and Art. 21 (2) does not ask for reasons."
+    de: "Art. 21 Abs. 2 erlaubt jederzeit den Widerspruch gegen Direktwerbung, und nach dem Widerspruch dürfen die Daten dafür nicht mehr verarbeitet werden (Art. 21 Abs. 3). Der Widerspruch betrifft die Werbenutzung; er ist keine Anordnung, alles zu löschen, und Art. 21 Abs. 2 verlangt keine Begründung."
+  source: "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679"
+- id: plq-p-icp
+  level: practitioner
+  difficulty: 1200
+  type: single
+  stem:
+    en: "Which ICP criterion is the most useful because two colleagues would rate the same lead the same way?"
+    de: "Welches ICP-Kriterium ist am nützlichsten, weil zwei Kolleg:innen denselben Lead gleich bewerten würden?"
+  options:
+  - en: Logistics companies with 20 to 200 staff and at least two sites
+    de: "Logistikunternehmen mit 20 bis 200 Beschäftigten und mindestens zwei Standorten"
+    correct: true
+  - en: Forward-looking companies with an open and innovative culture
+    de: Zukunftsorientierte Unternehmen mit offener und innovativer Kultur
+    correct: false
+  - en: Companies whose contact person seems friendly and interested
+    de: Unternehmen, deren Ansprechperson freundlich und interessiert wirkt
+    correct: false
+  - en: Well-known brands in any industry with a large marketing budget
+    de: Bekannte Marken aus beliebigen Branchen mit großem Marketingbudget
+    correct: false
+  explanation:
+    en: "A testable criterion uses facts that can be checked (industry, size, sites). Culture, friendliness and brand fame depend on the rater's impression, so scores would differ between people."
+    de: "Ein prüfbares Kriterium nutzt Fakten, die sich kontrollieren lassen (Branche, Größe, Standorte). Kultur, Freundlichkeit und Markenbekanntheit hängen vom Eindruck der bewertenden Person ab, die Scores würden also zwischen Personen abweichen."
+  source: "https://pmc.ncbi.nlm.nih.gov/articles/PMC9890437/"
+- id: plq-p-score
+  level: practitioner
+  difficulty: 1200
+  type: single
+  stem:
+    en: "Scoring: industry match 30, role match 20, pricing-page visit 15, leaflet download 5; contact threshold 45. Which lead reaches the threshold?"
+    de: "Scoring: Branche passt 30, Rolle passt 20, Besuch der Preisseite 15, Flyer-Download 5; Kontaktschwelle 45. Welcher Lead erreicht die Schwelle?"
+  options:
+  - en: Industry match and a pricing-page visit
+    de: Branche passt und Besuch der Preisseite
+    correct: true
+  - en: Role match and a leaflet download
+    de: Rolle passt und Flyer-Download
+    correct: false
+  - en: Industry match and a leaflet download
+    de: Branche passt und Flyer-Download
+    correct: false
+  - en: Role match and a pricing-page visit
+    de: Rolle passt und Besuch der Preisseite
+    correct: false
+  explanation:
+    en: "30 + 15 = 45 reaches the threshold. The others score 25, 35 and 35. Fit and interest points add up, and a score says only who is worth contacting, not whether contact is allowed."
+    de: "30 + 15 = 45 erreicht die Schwelle. Die anderen kommen auf 25, 35 und 35. Punkte für Passung und Interesse addieren sich, und ein Score sagt nur, wer einen Kontakt lohnt, nicht ob er erlaubt ist."
+  source: "https://pmc.ncbi.nlm.nih.gov/articles/PMC9890437/"
+- id: plq-p-partner
+  level: practitioner
+  difficulty: 1250
+  type: single
+  stem:
+    en: "A past customer's address came from an order and there was no objection. You want to e-mail about a partner company's product. Why does § 7 (3) UWG not cover this?"
+    de: "Die Adresse einer früheren Kundschaft stammt aus einer Bestellung, ein Widerspruch liegt nicht vor. Du willst über ein Produkt eines Partnerunternehmens mailen. Warum deckt § 7 Abs. 3 UWG das nicht ab?"
+  options:
+  - en: "It covers advertising for your own similar goods or services, not a partner's"
+    de: "Er gilt für Werbung für eigene ähnliche Waren oder Dienstleistungen, nicht für die eines Partners"
+    correct: true
+  - en: It covers consumers but not business customers, and this is a business
+    de: "Er gilt für Verbraucher, nicht für Geschäftskundschaft, und dies ist Geschäftskundschaft"
+    correct: false
+  - en: "It covers addresses collected within the last twelve months, and this one is older"
+    de: Er gilt für Adressen der letzten zwölf Monate, und diese ist älter
+    correct: false
+  - en: "It covers messages without a link, and your message contains an order link"
+    de: "Er gilt für Nachrichten ohne Link, und deine Nachricht enthält einen Bestelllink"
+    correct: false
+  explanation:
+    en: "The second condition of § 7 (3) is that the customer's address is used for direct advertising for the sender's own similar goods or services. The statute does not limit the exception to consumers, and the text read here has no twelve-month or link rule."
+    de: "Die zweite Bedingung des § 7 Abs. 3 lautet, dass die Adresse der Kundschaft für Direktwerbung für eigene ähnliche Waren oder Dienstleistungen verwendet wird. Das Gesetz beschränkt die Ausnahme nicht auf Verbraucher, und im hier gelesenen Text gibt es keine Zwölf-Monats- oder Link-Regel."
+  source: "https://www.gesetze-im-internet.de/uwg_2004/__7.html"
+- id: plq-p-objection
+  level: practitioner
+  difficulty: 1300
+  type: multi
+  stem:
+    en: "A customer objects to advertising during a call. Which actions fit Art. 21 GDPR? Select all that apply."
+    de: "Eine Kundschaft widerspricht im Gespräch der Werbung. Welche Maßnahmen passen zu Art. 21 DSGVO? Wähle alle zutreffenden."
+  options:
+  - en: Flag the objection in the CRM so that no marketing use follows
+    de: Den Widerspruch im CRM markieren, damit keine Werbenutzung folgt
+    correct: true
+  - en: Exclude the person from scoring that serves direct marketing
+    de: Die Person aus einem Scoring ausnehmen, das der Direktwerbung dient
+    correct: true
+  - en: Keep sending campaign e-mails until the running series has ended
+    de: Kampagnen-E-Mails weitersenden, bis die laufende Serie beendet ist
+    correct: false
+  - en: Ask for written reasons and continue marketing until they arrive
+    de: Schriftliche Gründe anfordern und bis zu deren Eingang weiter werben
+    correct: false
+  explanation:
+    en: "Art. 21 (2) covers direct marketing including related profiling, and after the objection the data may no longer be processed for that purpose. It does not allow a grace period, and it does not make the objection depend on reasons."
+    de: "Art. 21 Abs. 2 erfasst Direktwerbung einschließlich damit zusammenhängendem Profiling, und nach dem Widerspruch dürfen die Daten dafür nicht mehr verarbeitet werden. Eine Schonfrist sieht er nicht vor, und der Widerspruch hängt nicht von Gründen ab."
+  source: "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679"
+- id: plq-p-research
+  level: practitioner
+  difficulty: 1250
+  type: single
+  stem:
+    en: "What does OpenStax call research on a lead before the first contact, and where should the findings go?"
+    de: "Wie nennt OpenStax die Recherche zu einem Lead vor dem ersten Kontakt, und wohin sollen die Ergebnisse?"
+  options:
+  - en: Pre-approach, into the prospect's record in the CRM
+    de: Pre-Approach, in den Datensatz des Prospects im CRM
+    correct: true
+  - en: Approach, into the first call so that the prospect hears them
+    de: Approach, in das erste Gespräch, damit der Prospect sie hört
+    correct: false
+  - en: Prospecting, into a private notebook of the salesperson
+    de: Prospecting, in ein privates Notizbuch der Verkaufsperson
+    correct: false
+  - en: Presentation, into the first slide of the sales presentation
+    de: Präsentation, auf die erste Folie der Verkaufspräsentation
+    correct: false
+  explanation:
+    en: "OpenStax places the research in step 2, the pre-approach, and notes that findings are entered in the CRM prospect record so that colleagues and later steps can use them."
+    de: "OpenStax ordnet die Recherche Schritt 2 zu, dem Pre-Approach, und weist darauf hin, dass die Ergebnisse im CRM-Datensatz des Prospects erfasst werden, damit Kolleg:innen und spätere Schritte sie nutzen können."
+  source: "https://openstax.org/books/principles-marketing/pages/15-3-steps-in-the-personal-selling-process"
+- id: plq-p-threshold
+  level: practitioner
+  difficulty: 1300
+  type: single
+  stem:
+    en: "Many won deals started at a score of 40, while your contact threshold is 45. What is the most defensible next step?"
+    de: "Viele gewonnene Deals begannen bei einem Score von 40, deine Kontaktschwelle liegt bei 45. Was ist der vertretbarste nächste Schritt?"
+  options:
+  - en: "Compare recent won and lost deals by score band before changing the threshold"
+    de: "Aktuelle gewonnene und verlorene Deals nach Score-Band vergleichen, bevor du die Schwelle änderst"
+    correct: true
+  - en: "Lower the threshold to 40 at once because the wins prove that 45 is too high"
+    de: "Die Schwelle sofort auf 40 senken, weil die Gewinne beweisen, dass 45 zu hoch ist"
+    correct: false
+  - en: Raise the threshold to 55 so that only the strongest leads are worked
+    de: "Die Schwelle auf 55 anheben, damit nur die stärksten Leads bearbeitet werden"
+    correct: false
+  - en: Remove the scoring table because it does not predict every win
+    de: Die Scoring-Tabelle abschaffen, weil sie nicht jeden Gewinn vorhersagt
+    correct: false
+  explanation:
+    en: "Wins at 40 show that the threshold may be too high, but they say nothing about how many 40-point leads were lost. Comparing both won and lost deals by band shows the win rate at each level before you decide."
+    de: "Gewinne bei 40 zeigen, dass die Schwelle zu hoch sein könnte, sagen aber nichts darüber, wie viele Leads mit 40 Punkten verloren gingen. Der Vergleich gewonnener und verlorener Deals je Band zeigt die Gewinnrate auf jeder Stufe, bevor du entscheidest."
+  source: "https://pmc.ncbi.nlm.nih.gov/articles/PMC9890437/"
+- id: plq-a-cost
+  level: advanced
+  difficulty: 1500
+  type: single
+  stem:
+    en: "A seller hour costs 60 EUR and working a lead takes 3 hours. Band B has 200 leads, 8 won, margin 4,000 EUR per won deal. What is the net result of working all of band B?"
+    de: "Eine Verkaufsstunde kostet 60 EUR, einen Lead zu bearbeiten dauert 3 Stunden. Band B hat 200 Leads, 8 gewonnen, Marge 4.000 EUR je gewonnenem Deal. Wie ist das Nettoergebnis, wenn du ganz Band B bearbeitest?"
+  options:
+  - en: A loss of 4,000 EUR
+    de: Ein Minus von 4.000 EUR
+    correct: true
+  - en: A gain of 32,000 EUR
+    de: Ein Plus von 32.000 EUR
+    correct: false
+  - en: A loss of 36,000 EUR
+    de: Ein Minus von 36.000 EUR
+    correct: false
+  - en: A gain of 4,000 EUR
+    de: Ein Plus von 4.000 EUR
+    correct: false
+  explanation:
+    en: "Cost: 200 × 3 × 60 = 36,000 EUR. Margin: 8 × 4,000 = 32,000 EUR. Net: −4,000 EUR. 32,000 ignores the cost and 36,000 ignores the margin."
+    de: "Kosten: 200 × 3 × 60 = 36.000 EUR. Marge: 8 × 4.000 = 32.000 EUR. Netto: −4.000 EUR. 32.000 lässt die Kosten außer Acht und 36.000 die Marge."
+  source: "https://pmc.ncbi.nlm.nih.gov/articles/PMC9890437/"
+- id: plq-a-cheaper
+  level: advanced
+  difficulty: 1550
+  type: single
+  stem:
+    en: "With the same numbers (60 EUR per hour, 200 leads, 8 won, 4,000 EUR margin), what is the net result of band B if a first touch takes only 1 hour per lead?"
+    de: "Bei denselben Zahlen (60 EUR je Stunde, 200 Leads, 8 gewonnen, 4.000 EUR Marge): Wie ist das Nettoergebnis von Band B, wenn ein Erstkontakt nur 1 Stunde je Lead dauert?"
+  options:
+  - en: A gain of 20,000 EUR
+    de: Ein Plus von 20.000 EUR
+    correct: true
+  - en: A gain of 32,000 EUR
+    de: Ein Plus von 32.000 EUR
+    correct: false
+  - en: A gain of 12,000 EUR
+    de: Ein Plus von 12.000 EUR
+    correct: false
+  - en: A loss of 4,000 EUR
+    de: Ein Minus von 4.000 EUR
+    correct: false
+  explanation:
+    en: "Cost: 200 × 1 × 60 = 12,000 EUR. Margin stays 32,000 EUR if the short touch wins the same deals. Net: +20,000 EUR. The result depends on that assumption, so test it; the point is that the threshold depends on cost per lead as well as on the model."
+    de: "Kosten: 200 × 1 × 60 = 12.000 EUR. Die Marge bleibt bei 32.000 EUR, wenn der kurze Kontakt dieselben Deals gewinnt. Netto: +20.000 EUR. Das Ergebnis hängt von dieser Annahme ab, also teste sie; entscheidend ist, dass die Schwelle ebenso von den Kosten je Lead abhängt wie vom Modell."
+  source: "https://pmc.ncbi.nlm.nih.gov/articles/PMC9890437/"
+- id: plq-a-consent
+  level: advanced
+  difficulty: 1600
+  type: single
+  stem:
+    en: "Marketing bought 500 business e-mail addresses, and 100 of them score above 80 for fit. It plans an advertising campaign to those 100. What is the best judgement for a German team?"
+    de: "Das Marketing hat 500 geschäftliche E-Mail-Adressen gekauft, 100 davon erreichen beim Passungs-Score über 80. Es plant eine Werbekampagne an diese 100. Was ist das beste Urteil für ein deutsches Team?"
+  options:
+  - en: "Do not send advertising e-mails without prior express consent; clarify a consent route with legal"
+    de: "Keine Werbe-E-Mails ohne vorherige ausdrückliche Einwilligung senden; einen Einwilligungsweg mit der Rechtsabteilung klären"
+    correct: true
+  - en: "Send the campaign, because a high fit score shows that the recipients presumably agree"
+    de: "Die Kampagne senden, weil ein hoher Passungs-Score zeigt, dass die Empfangenden vermutlich zustimmen"
+    correct: false
+  - en: "Send the campaign with an opt-out link, because that satisfies the exception for customers"
+    de: "Die Kampagne mit Abmeldelink senden, weil das die Ausnahme für Bestandskundschaft erfüllt"
+    correct: false
+  - en: "Send the campaign to the top 100 only, because a smaller volume is less harassing"
+    de: "Die Kampagne nur an die besten 100 senden, weil ein kleineres Volumen weniger belästigt"
+    correct: false
+  explanation:
+    en: "§ 7 (2) no. 2 UWG requires the addressee's prior express consent for advertising e-mail, for consumers and businesses alike. A score measures fit, not consent, and the exception in § 7 (3) covers only your own customers under four conditions, which bought addresses do not meet."
+    de: "§ 7 Abs. 2 Nr. 2 UWG verlangt für Werbe-E-Mails die vorherige ausdrückliche Einwilligung der adressierten Person, bei Verbrauchern wie bei Unternehmen. Ein Score misst Passung, nicht Einwilligung, und die Ausnahme in § 7 Abs. 3 gilt nur für die eigene Kundschaft unter vier Bedingungen, die gekaufte Adressen nicht erfüllen."
+  source: "https://www.gesetze-im-internet.de/uwg_2004/__7.html"
+- id: plq-a-survivor
+  level: advanced
+  difficulty: 1550
+  type: single
+  stem:
+    en: "Only leads scoring 60 or more are worked, and 25 percent of them are won. What can you conclude about the model?"
+    de: "Nur Leads ab 60 Punkten werden bearbeitet, und 25 Prozent davon werden gewonnen. Was kannst du über das Modell schließen?"
+  options:
+  - en: Little, until you also work a random sample of lower-scored leads
+    de: "Wenig, bis du auch eine Zufallsstichprobe niedriger bewerteter Leads bearbeitest"
+    correct: true
+  - en: The model is valid because 25 percent is a high win rate
+    de: Das Modell ist gültig, weil 25 Prozent eine hohe Gewinnrate sind
+    correct: false
+  - en: Low-scored leads would convert at a much lower rate than 25 percent
+    de: "Niedrig bewertete Leads würden mit einer viel geringeren Rate als 25 Prozent konvertieren"
+    correct: false
+  - en: The threshold should move to 80 because the top band clearly works
+    de: "Die Schwelle sollte auf 80 steigen, weil das obere Band offensichtlich funktioniert"
+    correct: false
+  explanation:
+    en: "Without outcomes for low scores you cannot compare bands, so a 25 percent win rate cannot show that the score predicts anything. A small random sample of lower-scored leads supplies the missing comparison (survivorship bias)."
+    de: "Ohne Ergebnisse für niedrige Scores kannst du keine Bänder vergleichen; eine Gewinnrate von 25 Prozent kann also nicht zeigen, dass der Score etwas vorhersagt. Eine kleine Zufallsstichprobe niedriger bewerteter Leads liefert den fehlenden Vergleich (Überlebensverzerrung)."
+  source: "https://pmc.ncbi.nlm.nih.gov/articles/PMC9890437/"
+- id: plq-a-profiling
+  level: advanced
+  difficulty: 1600
+  type: multi
+  stem:
+    en: "A person has objected to direct marketing under Art. 21 (2) GDPR. Which actions are consistent with it? Select all that apply."
+    de: "Eine Person hat der Direktwerbung nach Art. 21 Abs. 2 DSGVO widersprochen. Welche Maßnahmen sind damit vereinbar? Wähle alle zutreffenden."
+  options:
+  - en: Stop using the person's data for direct marketing purposes
+    de: Die Daten der Person nicht mehr für Zwecke der Direktwerbung verwenden
+    correct: true
+  - en: Exclude the person from profiling that relates to direct marketing
+    de: "Die Person vom Profiling ausnehmen, das mit Direktwerbung zusammenhängt"
+    correct: true
+  - en: Keep scoring the person for marketing but stop sending the e-mails
+    de: "Die Person weiter für das Marketing bewerten, aber keine E-Mails mehr senden"
+    correct: false
+  - en: Use the data for marketing again after twelve months have passed
+    de: Die Daten nach Ablauf von zwölf Monaten wieder für Marketing nutzen
+    correct: false
+  explanation:
+    en: "Art. 21 (2) covers profiling to the extent it relates to direct marketing, and Art. 21 (3) ends processing for that purpose after the objection. Continuing to score for marketing is still processing for that purpose, and the text read has no twelve-month rule."
+    de: "Art. 21 Abs. 2 erfasst Profiling, soweit es mit Direktwerbung zusammenhängt, und Art. 21 Abs. 3 beendet nach dem Widerspruch die Verarbeitung für diesen Zweck. Weiteres Scoring für das Marketing ist noch Verarbeitung für diesen Zweck, und im gelesenen Text gibt es keine Zwölf-Monats-Regel."
+  source: "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679"
+- id: plq-a-timing
+  level: advanced
+  difficulty: 1550
+  type: single
+  stem:
+    en: "Sales rejects 60 percent of marketing leads as \"no timing\", while the score rewards downloads and ignores contract end dates. What is the best first step?"
+    de: "Der Vertrieb lehnt 60 Prozent der Marketing-Leads mit „kein Zeitpunkt“ ab, während der Score Downloads belohnt und Vertragsenden ignoriert. Was ist der beste erste Schritt?"
+  options:
+  - en: "Add a timing signal to the form and the score, then compare rejection reasons"
+    de: "Ein Zeitpunkt-Signal in Formular und Score aufnehmen und die Ablehnungsgründe vergleichen"
+    correct: true
+  - en: Tell marketing to send fewer leads so that fewer leads can be rejected
+    de: "Das Marketing anweisen, weniger Leads zu senden, damit weniger abgelehnt werden"
+    correct: false
+  - en: "Tell sales to accept every lead so that rejection codes are no longer needed"
+    de: "Dem Vertrieb sagen, jeden Lead anzunehmen, damit Ablehnungsgründe nicht mehr nötig sind"
+    correct: false
+  - en: Lower the threshold so that the same leads pass with a weaker score
+    de: "Die Schwelle senken, damit dieselben Leads mit schwächerem Score durchkommen"
+    correct: false
+  explanation:
+    en: "The reason codes point to a missing predictor: the score rewards downloads but not the timing of the buying decision. Adding a timing signal addresses the cause and the codes let you check the effect. Fewer leads, forced acceptance or a lower threshold leave the cause in place."
+    de: "Die Ablehnungsgründe zeigen einen fehlenden Prädiktor: Der Score belohnt Downloads, nicht den Zeitpunkt der Kaufentscheidung. Ein Zeitpunkt-Signal setzt an der Ursache an, und die Codes lassen dich die Wirkung prüfen. Weniger Leads, erzwungene Annahme oder eine niedrigere Schwelle lassen die Ursache bestehen."
+  source: "https://pmc.ncbi.nlm.nih.gov/articles/PMC9890437/"
