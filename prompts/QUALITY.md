@@ -21,6 +21,7 @@ You are the quality agent of the repository fdragonfpsy/open-role-academy. This 
    - one good video per language where one exists (link only);
    - the knowledge note docs/knowledge/<competency>.md;
    - items (to clear a length-cue warning, shorten the correct option; never pad distractors with extra clauses, which the validator now flags and which broke German grammar in #192);
+   - evidence items ("what does review X say?"): distractors are plausible misreadings of that paper (wrong direction, wrong scope, overstated strength), not absolute straw men ("proves", "in all cases"); the item must be answerable from the unit. Reading-process notes ("only part was read") go in the knowledge note and HUMAN-REVIEW.md, not in item explanations. Before calling a paper a preprint, check for a journal version (DBLP, Crossref);
    - before you stop early, write the real reason in docs/STATUS.md (time used, usage or rate limit, or research depth), not a generic phrase;
    - en/de;
    - the human-review entry;

@@ -389,22 +389,22 @@ items:
   difficulty: 1620
   type: single
   stem:
-    en: A plant's dashboard shows that all backups of its servers and machine controllers are valid. After a ransomware attack the plant is still down for days. Which lesson fits a 2026 review preprint on factory recovery?
-    de: Das Dashboard eines Werks zeigt, dass alle Sicherungen seiner Server und Maschinensteuerungen gültig sind. Nach einem Ransomware-Angriff steht das Werk trotzdem tagelang still. Welche Lehre passt zu einem Review-Preprint von 2026 zur Wiederherstellung in Fabriken?
+    en: A plant's dashboard shows that all backups of its servers and machine controllers are valid. After a ransomware attack the plant is still down for days. Which lesson fits best?
+    de: Das Dashboard eines Werks zeigt, dass alle Sicherungen seiner Server und Maschinensteuerungen gültig sind. Nach einem Ransomware-Angriff steht das Werk trotzdem tagelang still. Welche Lehre passt am besten?
   options:
-  - en: Backups are useless in factories, so money should go only to prevention.
-    de: Sicherungen sind in Fabriken nutzlos, das Geld sollte nur in Vorbeugung fließen.
+  - en: Run backups more often, so the restore point is closer to the attack.
+    de: Häufiger sichern, damit der Wiederherstellungspunkt näher am Angriff liegt.
     correct: false
-  - en: The dashboard should be made greener, because green status already proves a successful recovery.
-    de: Das Dashboard sollte grüner werden, weil grüner Status schon eine erfolgreiche Wiederherstellung beweist.
+  - en: Buy faster backup storage, because restore speed causes most of the downtime.
+    de: Schnelleren Sicherungsspeicher kaufen, weil die Rücksicherung den Großteil des Stillstands verursacht.
     correct: false
-  - en: Valid backups are not recovered production; test the end-to-end recovery of a minimal viable set of systems.
-    de: Gültige Sicherungen sind noch keine wiederhergestellte Produktion; die durchgängige Wiederherstellung einer minimal tragfähigen Menge von Systemen testen.
+  - en: Rehearse restoring a minimal working set of systems end to end, in order.
+    de: Die Wiederherstellung einer minimal arbeitsfähigen Menge von Systemen durchgängig und in Reihenfolge proben.
     correct: true
-  - en: The backups should be moved to a bigger disk, because recovery time depends only on disk size.
-    de: Die Sicherungen sollten auf eine größere Platte, weil die Wiederherstellungszeit nur von der Plattengröße abhängt.
+  - en: Keep an extra offline copy, because the attacker probably encrypted the backups.
+    de: Eine zusätzliche Offline-Kopie halten, weil der Angreifer die Sicherungen wohl verschlüsselt hat.
     correct: false
   explanation:
-    en: The preprint (a multivocal review of manufacturing recovery; only part was read) names backup over-trust as a failure mode and argues for restoring production capability, not only data. The practical lesson, to rehearse a whole recovery in the right order and with the people needed, applies beyond factories, but the paper is a preprint and not measured evidence.
-    de: Der Preprint (ein Multivocal-Review zur Wiederherstellung in der Fertigung; nur ein Teil wurde gelesen) nennt Übervertrauen in Sicherungen als Fehlermodus und plädiert dafür, die Produktionsfähigkeit wiederherzustellen, nicht nur Daten. Die praktische Lehre, eine ganze Wiederherstellung in der richtigen Reihenfolge und mit den nötigen Personen zu proben, gilt über Fabriken hinaus, aber das Paper ist ein Preprint und kein gemessener Beleg.
+    en: Valid backups are not yet running production. A 2026 review preprint on factory recovery names this over-trust in backups as a failure mode and argues for restoring production capability, not only data. More frequent backups shorten data loss (RPO), not downtime; faster storage helps one step only; and the stem says the backups were valid, so an offline copy would not have changed the outcome. The preprint is not measured evidence, but the lesson to rehearse a whole recovery in the right order, with the people needed, holds beyond factories.
+    de: Gültige Sicherungen sind noch keine laufende Produktion. Ein Review-Preprint von 2026 zur Wiederherstellung in Fabriken nennt dieses Übervertrauen in Sicherungen als Fehlermodus und plädiert dafür, die Produktionsfähigkeit wiederherzustellen, nicht nur Daten. Häufigeres Sichern verkürzt den Datenverlust (RPO), nicht den Stillstand; schnellerer Speicher hilft nur bei einem Schritt; und laut Aufgabe waren die Sicherungen gültig, eine Offline-Kopie hätte am Ergebnis also nichts geändert. Der Preprint ist kein gemessener Beleg, aber die Lehre, eine ganze Wiederherstellung in der richtigen Reihenfolge und mit den nötigen Personen zu proben, gilt über Fabriken hinaus.
   source: https://arxiv.org/pdf/2605.16167.pdf

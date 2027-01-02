@@ -1,5 +1,12 @@
 # Status
 
+## 2027-01-02 (weekly review, Sat night) — review #7
+
+- Audited PRs #195–#215 (17 quality rows, L3, D3). Verdict good; report in `docs/WEEKLY.md`.
+- Fixed: 3 items with straw-man distractors (`em-a-patch-evidence`, `itsm-a-evidence`, `bk-a-overtrust`), 1 explanation (`nf-a-evidence`); Dissanayake et al. relabelled as peer-reviewed (IST 2022). Prompt rule for evidence items. Phase Q Finance and IT ticked.
+- Counts: 14 roles, 130 competencies, 728 units, 1621 items, 1258 resources. Phase Q 51/130. Validator: 0 errors, 9 warnings (open rows only).
+- Next: quality agent continues with row 52.
+
 ## 2027-01-01 (quality agent, Fri evening) — financial-analysis-kpis
 
 - Ledger row 51 done: units (en/de, three levels) rewritten on OpenStax 6.1/6.3/6.4, § 266 HGB, the Bundesbank ratio notes, one review abstract on performance-measurement side effects and one preprint on truncated axes; carried-over Wikipedia definitions labelled. Worked examples: margins, current/quick/cash ratios, debt ratios, ROE variants and decomposition, so-what report, chart check. 19 items (6 foundation, 6 practitioner, 7 advanced) rewritten as calculations or scenarios (0 warnings). 6 new resources, 1 refreshed, knowledge note `docs/knowledge/financial-analysis-kpis.md`, human-review row (risk medium).
