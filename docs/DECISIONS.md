@@ -2,6 +2,11 @@
 
 Format: date — decision — reason — alternatives considered.
 
+## 2027-01-02 — Design D4: shared quiz parts as CSS component classes; icons as inline Lucide markup; screenshot script stops its server
+- **Decision:** the answer row, the primary button and the state badge are CSS component classes (`.choice`, `.btn-primary`, `.state-badge`) in `global.css`, used by the Preact quiz and by the L3 panel, which builds its DOM by hand. Right, wrong and missed rows are set through a `data-state` attribute. The three state icons (check, x, book-open) are Lucide path data in `src/lib/ui-icons.ts`, no icon library. `scripts/screenshots.mjs` runs `astro preview stop` after it starts its own server.
+- **Reason:** one look for three places that cannot share a component (Preact island and plain DOM); the "chosen" style uses `:has(input:checked)`, so the hand-built panel needs no script for it. `astro preview` keeps running after the npx wrapper is killed, so a later e2e run talked to a stale server and timed out twice.
+- **Alternatives:** a Preact component for the L3 panel (a behaviour and structure change, not a restyle); an icon package (runtime weight, and a dependency for three glyphs); CSS-only checked state via custom inputs (`appearance: none`, more code and a risk to native keyboard and forced-colours behaviour).
+
 ## 2027-01-02 — Weekly review: straw-man distractors in evidence items handled by a prompt rule, not a new validator check
 - **Decision:** `prompts/QUALITY.md` now says how to write "what does review X say" items (plausible misreadings, no reading-process notes in explanations, check for a journal version before calling a paper a preprint). No new validator rule.
 - **Reason:** the absolute-word warning is per competency (max 50 %), so one or two straw-man items per file pass; a per-item absolute-word error would flag many legitimate options ("only", "never" are sometimes correct).

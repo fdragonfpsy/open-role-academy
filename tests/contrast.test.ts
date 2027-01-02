@@ -36,6 +36,8 @@ const textPairs: [string, string][] = [
   ['muted', 'surface'],
   ['muted', 'sunken'],
   ['muted', 'brand-soft'],
+  ['muted', 'ok-soft'],
+  ['muted', 'note-soft'],
   ['brand', 'paper'],
   ['brand', 'surface'],
   ['brand', 'brand-soft'],
@@ -69,6 +71,13 @@ const uiPairs: [string, string][] = [
   ['ok', 'ok-soft'],
   ['danger', 'danger-soft'],
   ['note', 'note-soft'],
+  // D4: choice rows, state borders and icon badges (white glyph on a state colour)
+  ['brand', 'surface'],
+  ['ok', 'surface'],
+  ['danger', 'surface'],
+  ['surface', 'ok'],
+  ['surface', 'danger'],
+  ['surface', 'note'],
 ];
 
 describe('design tokens', () => {

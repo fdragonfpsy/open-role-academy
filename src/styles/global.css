@@ -226,3 +226,64 @@
     animation: level-up-in 400ms ease-out;
   }
 }
+
+/*
+ * D4 quiz parts (docs/DESIGN.md §6), shared by the quiz, the mastery check and the L3 pre-question panel.
+ * State is never colour alone: the checked input shows a choice, and after checking every marked row carries an icon and words.
+ */
+@layer components {
+  .btn-primary {
+    @apply inline-flex min-h-11 items-center justify-center rounded-md bg-brand px-5 py-2 font-semibold text-on-brand transition-colors hover:bg-brand-strong disabled:opacity-50 disabled:hover:bg-brand;
+  }
+
+  .choice {
+    @apply flex min-h-11 cursor-pointer items-start gap-3 rounded-md border border-line-strong bg-surface px-3 py-2.5 transition-colors;
+  }
+  .choice:hover {
+    border-color: var(--color-brand);
+  }
+  .choice input {
+    @apply mt-0.5 h-5 w-5 shrink-0;
+    accent-color: var(--color-brand);
+  }
+  /* Chosen, before checking */
+  .choice:has(input:checked) {
+    @apply border-brand bg-brand-soft;
+    box-shadow: inset 0 0 0 1px var(--color-brand);
+  }
+  /* After checking (set through data-state; declared later so that it wins over the rule above) */
+  label.choice[data-state] {
+    @apply cursor-default;
+  }
+  label.choice[data-state='plain'] {
+    @apply border-line bg-surface;
+    box-shadow: none;
+  }
+  label.choice[data-state='right'] {
+    @apply border-ok bg-ok-soft;
+    box-shadow: inset 0 0 0 1px var(--color-ok);
+  }
+  label.choice[data-state='missed'] {
+    @apply border-ok bg-surface;
+    box-shadow: inset 0 0 0 1px var(--color-ok);
+  }
+  label.choice[data-state='wrong'] {
+    @apply border-danger bg-danger-soft;
+    box-shadow: inset 0 0 0 1px var(--color-danger);
+  }
+  .choice-tag {
+    @apply mt-1 flex items-center gap-1.5 text-sm font-semibold;
+  }
+  .choice[data-state='right'] .choice-tag,
+  .choice[data-state='missed'] .choice-tag {
+    @apply text-ok;
+  }
+  .choice[data-state='wrong'] .choice-tag {
+    @apply text-danger;
+  }
+
+  /* Square badge with a white glyph: the same shape as the role icon squares, in a state colour. */
+  .state-badge {
+    @apply flex shrink-0 items-center justify-center rounded-sm text-surface;
+  }
+}
