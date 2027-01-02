@@ -1,5 +1,12 @@
 # Status
 
+## 2027-01-02 (design agent, Sat night) — D4 quiz and mastery check
+
+- D4 done: shared answer rows (`.choice`), right/wrong/missed marked by icon plus words, calm verdict panel, completion panel with badge and the level track in the level-up box, primary-button hover, L3 pre-question panel restyled to match. Details in `docs/DESIGN.md` §6 and the log. No tokens added; contrast test +8 pairs; 3 new UI string pairs (en/de); 3 Lucide icons in `docs/ASSETS.md`.
+- No behaviour, flow, engine or content change. Checks: lint, typecheck, 215 tests, validate:content (0 errors, 9 warnings in open rows), build, full e2e all green.
+- Fixed in the screenshot script: it now stops the preview server it starts (a stale server made e2e time out twice during this run).
+- Next: D5 dashboard. Stop reason: one slice per run.
+
 ## 2027-01-02 (weekly review, Sat night) — review #7
 
 - Audited PRs #195–#215 (17 quality rows, L3, D3). Verdict good; report in `docs/WEEKLY.md`.

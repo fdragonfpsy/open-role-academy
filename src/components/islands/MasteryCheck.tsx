@@ -2,6 +2,8 @@ import { useLayoutEffect, useRef, useState } from 'preact/hooks';
 import type { Lang } from '../../config/site';
 import {
   isLevelMastered,
+  LEVELS,
+  levelRank,
   levelUp,
   markLevelSeen,
   markUnitCompleted,
@@ -16,6 +18,7 @@ import { todayIso } from '../../lib/storage';
 import { useProgress } from '../../lib/use-progress';
 import { useSettings } from '../../lib/use-settings';
 import type { QuizItem } from '../../lib/types';
+import { Icon } from './Icon';
 import { QuizItemView } from './QuizItemView';
 import { SyncStatus } from './SyncStatus';
 
@@ -46,9 +49,9 @@ export default function MasteryCheck({ lang, unitId, competency, competencyTitle
   if (!loaded) return null;
   if (!state) {
     return (
-      <p class="rounded-md border border-line bg-paper p-4">
+      <p class="rounded-md border border-line bg-surface p-4">
         {t(lang, 'mastery.needStart')}{' '}
-        <a class="text-brand underline" href={localizePath(lang, '/start')}>
+        <a class="font-semibold text-brand underline underline-offset-2" href={localizePath(lang, '/start')}>
           {t(lang, 'nav.start')}
         </a>
       </p>
@@ -57,20 +60,39 @@ export default function MasteryCheck({ lang, unitId, competency, competencyTitle
 
   if (result !== null) {
     return (
-      <div ref={resultRef} tabIndex={-1} role="status" class={`rounded-lg border p-5 ${result ? 'border-ok bg-ok-soft' : 'border-note bg-note-soft'}`}>
-        <p class="mb-3 font-semibold">{result ? t(lang, 'mastery.passed') : t(lang, 'mastery.failed')}</p>
-        {leveledUp && !settings.hideGame && (
-          <div data-testid="level-up" class="level-up mb-3 rounded-md border border-signal bg-signal-soft p-3">
-            <p class="font-semibold">{t(lang, 'levelup.title')}</p>
-            <p>{fmt(t(lang, 'levelup.text'), { level: t(lang, `level.${leveledUp}`), competency: competencyTitle })}</p>
+      <div
+        ref={resultRef}
+        tabIndex={-1}
+        role="status"
+        class={`rounded-lg border p-5 sm:p-6 ${result ? 'border-ok bg-ok-soft' : 'border-note bg-note-soft'}`}
+      >
+        <div class="flex items-start gap-4">
+          <span class={`state-badge h-11 w-11 ${result ? 'bg-ok' : 'bg-note'}`}>
+            <Icon name={result ? 'check' : 'book-open'} class="h-6 w-6" />
+          </span>
+          <div class="min-w-0 flex-1">
+            <p class="text-lg font-semibold">{result ? t(lang, 'mastery.passed') : t(lang, 'mastery.failed')}</p>
+            {leveledUp && !settings.hideGame && (
+              <div data-testid="level-up" class="level-up mt-4 flex items-center gap-4 rounded-md border border-signal bg-signal-soft p-4">
+                <span class="flex h-7 shrink-0 gap-1" aria-hidden="true">
+                  {LEVELS.map((l) => (
+                    <span key={l} class={`w-3 rounded-sm ${levelRank(l) <= levelRank(leveledUp) ? 'bg-signal' : 'bg-surface'}`} />
+                  ))}
+                </span>
+                <div>
+                  <p class="font-semibold">{t(lang, 'levelup.title')}</p>
+                  <p>{fmt(t(lang, 'levelup.text'), { level: t(lang, `level.${leveledUp}`), competency: competencyTitle })}</p>
+                </div>
+              </div>
+            )}
+            {leveledUp && settings.hideGame && (
+              <p class="mt-3" data-testid="level-now">
+                {fmt(t(lang, 'mastery.levelNow'), { level: t(lang, `level.${leveledUp}`), competency: competencyTitle })}
+              </p>
+            )}
           </div>
-        )}
-        {leveledUp && settings.hideGame && (
-          <p class="mb-3" data-testid="level-now">
-            {fmt(t(lang, 'mastery.levelNow'), { level: t(lang, `level.${leveledUp}`), competency: competencyTitle })}
-          </p>
-        )}
-        <a class="inline-block rounded-md bg-brand min-h-11 px-4 py-2 font-semibold text-on-brand" href={localizePath(lang, '/dashboard')}>
+        </div>
+        <a class="btn-primary mt-5" href={localizePath(lang, '/dashboard')}>
           {t(lang, 'placement.toDashboard')}
         </a>
         <SyncStatus lang={lang} status={status} onRetry={retry} />
@@ -82,7 +104,7 @@ export default function MasteryCheck({ lang, unitId, competency, competencyTitle
     return (
       <button
         type="button"
-        class="rounded-md bg-brand min-h-11 px-4 py-2 font-semibold text-on-brand"
+        class="btn-primary"
         onClick={() => {
           startRef.current = state.competencies[competency];
           const selected = selectMasteryItems(items, level, state.competencies[competency]) as QuizItem[];

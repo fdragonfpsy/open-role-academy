@@ -215,7 +215,7 @@ One role per task, in the order of CLAUDE.md §4.3. Each task = framework + cont
 - [x] D1 Design foundation (direction, tokens, self-hosted font, screenshot and contrast scripts)
 - [x] D2 Home page
 - [x] D3 Unit reading experience
-- [ ] D4 Quiz and mastery check
+- [x] D4 Quiz and mastery check
 - [ ] D5 Dashboard
 - [ ] D6 Onboarding / start
 - [ ] D7 Catalog
